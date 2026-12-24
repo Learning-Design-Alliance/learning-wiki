@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "AI scoring shows a quality-conditioned pattern: strong agreement on fully correct and fully incorrect responses but substantial degradation on mid-range responses"
-description: "AI scoring shows a quality-conditioned pattern: strong agreement on fully correct and fully incorrect responses but substantial degradation on mid-range responses"
+title: "On two test items, AI graders agree well with the gold label on most of the best and worst answers and are usually more than two categories off on mid-range answers"
+description: "On two test items, AI graders agree well with the gold label on most of the best and worst answers and are usually more than two categories off on mid-range answers"
 id: ai-mid-range-scoring-degradation-u-shape
 status: review
 generated:
@@ -30,7 +30,7 @@ sources:
     rigour: 2
 ---
 
-# AI scoring shows a quality-conditioned pattern: strong agreement on fully correct and fully incorrect responses but substantial degradation on mid-range responses
+# On two test items, AI graders agree well with the gold label on most of the best and worst answers and are usually more than two categories off on mid-range answers
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
@@ -61,6 +61,21 @@ Abigail Victoria Gurin Schleifer, Moriah Ariely, Beata Beigman Klebanov, Asaf Sa
 Score-level analysis of mid-range responses (Results): "all but one of the 6×4×2 = 48 results show average distance of more than two categories from the gold label" across score levels 4-7 and both items.
 
 > "For all six GPT models, for each of the four score levels 4-7, for both items, all but one of the 6×4×2 = 48 results show average distance of more than two categories from the gold label."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Is AI scoring least trustworthy on partly correct, middling answers?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (3 design, 2 associational, 1 causal), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Abigail Victoria Gurin Schleifer 2026](https://doi.org/10.48550/arxiv.2605.07647) | q2 · design · r2 | i? | this claim |
+| [Greene Nolan 2023](https://doi.org/10.51388/20.500.12265/187) | q2 · associational · r2 | i? | [In Support & Evidence and Claim & Focus, teacher and AES scores agreed at the lowest and h](teacher-aes-agree-tails-diverge-middle.md) (qualifies) |
+| [Praveen Pathak 2026](https://doi.org/10.48550/arxiv.2608.20521) | q2 · causal · r1 | i? | [Round II raised exact question-part agreement from about 63% to about 70% and cut parts di](question-part-agreement-partial-credit-limits.md) (supports) |
+| [Brevik A 2026](https://doi.org/10.3389/feduc.2026.1904452) | q2 · design · r2 | i? | [LLM-based essay grading is not fully reproducible: repeated ChatGPT sessions on the same s](llm-grading-session-variability-limited-reproducibility.md) (qualifies) |
+| [Gao Xiaoxing 2026](https://doi.org/10.2196/95578) | q3 · associational · r2 | i? | [Proportional bias: AI assigned relatively higher scores at the lower end of the performanc](proportional-bias-ai-higher-scores-lower-end.md) (qualifies) |
+| [Jonah L. Donaldson 2026](https://doi.org/10.48550/arxiv.2605.23660) | q2 · design · r2 | i? | [When six earlier LLMs graded university physics solutions with a mark scheme, most over-ma](pb1-ai-grading-over-marking-o3-alignment.md) (qualifies) |
+<!-- synthesis:end -->
 
 ## Discussion
 

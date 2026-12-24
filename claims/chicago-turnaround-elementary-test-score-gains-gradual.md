@@ -61,6 +61,22 @@ Trend analysis of standardized reading and math scores four years after interven
 
 > "The gap in test scores between reformed elementary schools and the system average decreased by nearly half in reading and by almost two-thirds in math four years after the intervention took place."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does reforming the whole school at once raise achievement over similar schools?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (6 causal, 1 associational), `q2`–`q3`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| de la Torre 2013 | q3 · causal · r2 | i? | this claim |
+| Alyson Burnett 2021 | q3 · causal · r2 | i? | [Enrollment in a TurnNJ school produced positive, statistically significant math achievemen](turnnj-significant-math-gains-persist-four-years.md) (supports) |
+| Evan 2019 | q3 · causal · r? | i? | [A quasi-experimental evaluation found Perry Street students improved significantly more du](perry-street-quasi-experimental-achievement-gains.md) (supports) |
+| [Swain 2025](https://doi.org/10.54300/541.498) | q3 · causal · r2 | i? | [CCSPP community schools improved math achievement by 0.06 standard deviations, roughly 43 ](ccspp-math-gains-0-point-06-sd.md) (supports) |
+| Hallgren 2019 | q2 · causal · r? | i? | [After two years, the Turnaround Strategy is producing improvements in math performance in ](aps-turnaround-math-gains-targeted-schools.md) (qualifies) |
+| Orland 2010 | q2 · causal · r2 | i? | [Five years after US schools won federal grants to adopt comprehensive school reform models](csr-award-no-larger-achievement-growth-five-years.md) (counts against) |
+| Smylie 2003 | q2 · associational · r2 | i? | [Chicago elementary schools funded through the Annenberg Challenge, a loosely specified sch](annenberg-no-significant-achievement-gain-differences.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

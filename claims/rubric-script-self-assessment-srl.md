@@ -61,5 +61,5 @@ One study summarized in the review "demonstrated an association between rubric-r
 
 ## Related Claims
 - [Rubric use has a small, statistically non-significant pooled effect on self-regulated learning (g = 0.23)](rubrics-small-effect-self-regulated-learning.md) — related
-- [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) — a broader claim this one bears on
+- [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](self-assessment-improves-self-regulated-learning.md) — a broader claim this one bears on
 - [For self-regulated learning outcomes, rubrics combined with both self- and peer assessment show a significantly larger effect than rubrics with self-assessment alone](rubrics-srl-self-plus-peer-assessment-larger-effect.md) — related

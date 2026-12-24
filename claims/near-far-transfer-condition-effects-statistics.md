@@ -80,13 +80,14 @@ Fisher post hoc comparisons on far-transfer performance: conventional scores "we
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Worked examples show positive average effects on learning, but findings about their effects on transfer are mixed and depend on specific instructional practices](worked-example-transfer-effects-inconclusive.md) — the general claim this finding bears on, with the studies behind it
 - [Training with worked-out and completion problems yields higher transfer-test scores in statistics than training with conventional problems](conventional-lowest-transfer-scores-statistics.md) — related
 - [A worked-example intervention in regular high-school science classrooms yields significant and practically relevant gains in procedural and conceptual knowledge of USS and OMR, including near and far transfer, relative to a conventional-task control group](worked-examples-improve-uss-omr-knowledge.md) — related
 - [Self-explanation after worked/completion example pairs yields higher post-test problem-solving (near transfer) performance than concept map completion or model concept map study in novice physiotherapy students](self-explanation-higher-posttest-problem-solving-physiotherapy.md) — related
 - [Full fraction magnitude intervention produces superior fraction outcomes compared to control group on both near- and far-transfer measures](fm-intervention-superior-fraction-outcomes-vs-control.md) — related
 - [Self-explanation effects hold on far-transfer but not near-transfer questions in a geometry classroom study](self-explanation-far-transfer-geometry-classroom.md) — related
 - [Neither instructional sequence produced significant far-transfer effects in either experiment](no-significant-far-transfer-effect-either-sequence.md) — related
-- [Neither learning activity sequence was superior for post-intervention isomorphic, near transfer, or far transfer CK and CRS outcomes](no-sequence-superior-post-intervention.md) — related
+- [In one randomised study, doing the simulation before or after instruction made no detectable difference to knowledge or near-transfer clinical reasoning scores](no-sequence-superior-post-intervention.md) — related
 - [The integrated group outperformed the conventional group on case-based problem-solving and transfer tasks but not on multiple-choice questions](integrated-better-transfer-not-mcq.md) — related

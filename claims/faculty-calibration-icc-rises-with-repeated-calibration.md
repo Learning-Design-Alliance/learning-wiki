@@ -43,8 +43,9 @@ The review reports, citing its reference 11, that instructional rubrics with fac
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief frame-of-reference rater training made raters grade more stringently, closer to observers' overall level, but did not improve rating accuracy](rater-training-increases-stringency-toward-observers.md) — the general claim this finding bears on, with the studies behind it
 - [AI-based assessment of therapeutic communication skills showed high reliability (ICC > 0.97) in a cited quasi-experimental nursing study](ai-communication-assessment-high-reliability.md) — related
 - [Three instructors grading 1200 short bash exam responses independently with a shared question-specific rubric agreed almost perfectly (ICC = 0.949)](expert-triad-high-inter-rater-reliability-bash-grading.md) — related
 - [GPT-4 achieved almost perfect inter-rater reliability with faculty after three iterations of rubric engineering on three of four medical school OEQ questions](gpt4-almost-perfect-irr-after-rubric-engineering.md) — related

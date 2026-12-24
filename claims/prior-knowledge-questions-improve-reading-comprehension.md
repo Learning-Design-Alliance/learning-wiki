@@ -42,6 +42,20 @@ Quasi-experimental non-randomized control study: 30 experimental pupils at Ungwa
 
 > "Table 3 shows that the calculated value (7.062) is greater than the critical value of (2.201) at degree of freedom 29 and at 0.05 level of significance. Hence the null hypothesis is rejected, meaning prior knowledge questions influence pupils' performance in reading comprehension."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do questions or other activities before reading improve how well learners understand the text?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 associational), `q1`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Hanna Onyi Yusuf & Sadiq Mohammed 2013](https://doi.org/10.7575/aiac.alls.v.4n.1p.134) | q2 · causal · r1 | i? | this claim |
+| Ortlieb 2013 | q2 · causal · r1 | i2 | [Third-grade struggling readers taught with anticipatory reading guides scored higher on a ](anticipatory-reading-guides-improve-third-grade-comprehension.md) (supports) |
+| [Hana S. S. Al Rasheed 2014](https://doi.org/10.5539/elt.v7n11p79) | q1 · causal · r1 | i? | [The review reports that pre-reading activities have received abundant empirical support fo](prereading-activities-enhance-comprehension-empirical-support.md) (supports) |
+| Hanley Chiang 2017 | q2 · associational · r? | i? | [Focusing students' attention on the meaning of a text before reading, such as introducing ](pre-reading-meaning-focus-related-to-growth.md) (supports) |
+| [Fola-Adebayo 2014](https://doi.org/10.4102/rw.v5i1.51) | q3 · causal · r2 | i? | [Instructional strategy (Pre-question, genre-based, or combined) shows no significant main ](no-strategy-effect-reading-achievement-nigerian-undergraduates.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: Table 3 is inconsistent: the t of 7.062 used to reject the null hypothesis is printed in the control group's pre-test and post-test rows, the control pre-test mean is given as 51.50 there but 41.3 in Table 1, and the abstract says six weeks of teaching where the methods say eight.
 

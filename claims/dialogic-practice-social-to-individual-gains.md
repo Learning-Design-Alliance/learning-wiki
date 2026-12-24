@@ -43,9 +43,10 @@ The dissertation's intervention included a comparison group that engaged in the 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Dialogic argumentation practice increases overall counterargument usage in sixth graders on both the intervention topic and the nonintervention topic across domains](im-dialogue-raises-counterargument-usage-both-domains.md) — the general claim this finding bears on, with the studies behind it
 - [Apprenticeship-partnered adolescents generate more advanced counterarguments than similar-ability-paired peers](apprenticeship-partners-advanced-counterarguments.md) — related
 - [Adolescents paired with more skilled adult dialogic partners show greater skill using evidence to support claims than peers paired only with similar-ability partners](apprenticeship-partners-greater-evidence-use.md) — related
-- [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — a broader claim this one bears on
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — a broader claim this one bears on
 - [Adolescents who engaged in reflective activities alongside dialogic argumentation showed greater gains in using evidence to weaken the opposing position than peers who only argued](reflection-boosts-weakening-other-argument-skill.md) — related

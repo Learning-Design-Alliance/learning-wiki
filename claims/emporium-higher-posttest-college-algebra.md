@@ -62,8 +62,9 @@ General linear regression of posttest score on instruction method with covariate
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Computer-based teaching has a large, positive, significant effect on students' academic success compared with traditional teaching methods in Turkish studies from 2006-2014](cbt-large-positive-effect-academic-success-turkey-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 - [No reliable difference in college algebra pass rates was detected between math emporium and lecture sections (72% and 70%), although lecture instructors set their own tests and grading](emporium-pass-rate-no-difference.md) — related
 - [Class schedule, gender, and prior achievement moderated outcomes: TTH sections and higher high school GPA predicted better results, with gender effects differing by measure](schedule-gpa-gender-moderators-college-algebra.md) — related
 - [Intermediate algebra students in computer-lab "emporium" sections scored about five points higher on a common final exam than students in lecture sections, before adjusting for prior achievement](cb-emporium-higher-final-exam-college-algebra.md) — possibly the same claim (merge candidate)

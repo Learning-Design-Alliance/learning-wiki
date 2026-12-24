@@ -43,11 +43,12 @@ Same RP-RCT experiment (n = 72): for the judgement-of-learning and comprehension
 
 ## Discussion
 
-
 ## Learner Variables
 - [Metacognition](../learner-variables/metacognition.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [On-screen instructor presence does not reliably improve learning performance, retention, or transfer](instructor-presence-cognitive-outcomes-inconclusive.md) — the general claim this finding bears on, with the studies behind it
 - [Retention of concepts was higher among honest students randomized to instructor-absent video lectures](instructor-absent-videos-higher-retention.md) — related
 - [Instructor-present video lectures improved self-reported attention among honest students relative to instructor-absent lectures](instructor-present-videos-improved-attention.md) — related
 - [Showing the instructor's face in a foreign-language vocabulary video produced no statistically significant difference in vocabulary retention](instructor-presence-no-retention-effect-vocabulary-video.md) — related

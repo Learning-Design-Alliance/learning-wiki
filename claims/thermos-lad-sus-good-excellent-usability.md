@@ -45,8 +45,9 @@ A survey of 42 participants from various study programs completed the ten-item S
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reviews of teachers' technology acceptance name attitude towards technology most often, and perceived usefulness and ease of use less often](tam-predicts-teacher-technology-integration.md) — the general claim this finding bears on, with the studies behind it
 - [Older adults rated the KOKU digital programme with excellent usability and high acceptability](koku-high-usability-acceptability.md) — related
 - [Special-education practitioners rated AdaptED Stories as strongly usable, with a mean SUS score of 86.8 corresponding to an A grade](adapted-stories-high-sus-usability-practitioners.md) — related
 - [The FACTRIA-aware chatbot received good usability ratings (SUS 70.84) and high usefulness ratings from most of the 11 stakeholders](factria-chatbot-usability-sus-70-84.md) — related

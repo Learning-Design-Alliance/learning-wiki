@@ -43,8 +43,9 @@ Meta-analysis crossing disciplines and educational levels, pooling 82 studies an
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 - [PBL meta-analytic results show a lack of homogeneity (Q = 954.27), indicating moderating factors need examination](pbl-outcomes-heterogeneity-q-954.md) — related
 - [PBL shows significant advantages in critical thinking compared with traditional education or team-based learning in nursing and clinical student populations](pbl-improves-critical-thinking-versus-traditional-teaching.md) — a narrower finding that bears on this claim
 - [Modern teaching methods significantly improve nursing students' problem-solving abilities (SMD = 1.05)](modern-methods-improve-nursing-problem-solving-meta.md) — related

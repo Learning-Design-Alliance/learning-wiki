@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Digital game-based STEM education showed a moderate overall positive effect on students' learning achievement compared with non-digital game instruction (ES = 0.667)"
-description: "Digital game-based STEM education showed a moderate overall positive effect on students' learning achievement compared with non-digital game instruction (ES = 0.667)"
+title: "Digital game-based STEM education had a moderate positive effect on students' learning achievement compared with traditional or multimedia instruction (ES = 0.667)"
+description: "Digital game-based STEM education had a moderate positive effect on students' learning achievement compared with traditional or multimedia instruction (ES = 0.667)"
 id: digital-games-moderate-overall-effect-stem-achievement
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Digital game-based STEM education showed a moderate overall positive effect on students' learning achievement compared with non-digital game instruction (ES = 0.667)
+# Digital game-based STEM education had a moderate positive effect on students' learning achievement compared with traditional or multimedia instruction (ES = 0.667)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i2` medium
@@ -43,8 +43,9 @@ Meta-analysis of 33 studies published 2010–2020, searched via PRISMA across si
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [Digital games showed positive effects across science, mathematics, and technology/engineering, with science highest (ES = 0.750) but no significant between-discipline difference](science-highest-es-subject-discipline.md) — related
 - [Digital game-based instruction outperformed both traditional and multimedia control treatments, with no statistically significant difference between the two control types](control-treatment-traditional-multimedia-no-difference.md) — related
 - [A meta-analysis of 17 studies finds digital games have a small overall weighted effect (d = 0.37) on mathematics learning, with effect sizes varying widely across studies](dgbl-mathematics-meta-analysis-d-037.md) — related

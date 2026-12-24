@@ -43,11 +43,12 @@ Quasi-experimental non-equivalent control group with pretest-posttest; factorial
 
 ## Discussion
 
-
 ## Learner Variables
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Explicit multiplication instruction outperformed constructivist and control instruction for students with LD or behavior disorders](explicit-instruction-beats-constructivist-for-ld.md) — the general claim this finding bears on, with the studies behind it
 - [Open problems improve mathematical problem-solving ability more than closed problems](open-problems-improve-math-problem-solving-ability.md) — related
 - [Students taught with a hands-on active method scored higher on problem solving than classes taught with traditional or heuristic methods, which did not differ from each other, in a three-class quasi-experiment](active-training-best-for-problem-solving.md) — related
 - [Mathematics test practice does not improve domain-general problem-solving ability](math-practice-no-effect-domain-general-problem-solving.md) — reports the opposite

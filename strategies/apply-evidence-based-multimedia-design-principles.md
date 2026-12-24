@@ -42,13 +42,13 @@ The article closes by highlighting "a range of evidence-based strategies that co
 
 ## Claims
 
-- [Captioning second-language videos produces large benefits for comprehension and vocabulary acquisition](../claims/captioning-second-language-videos-large-benefits.md) [+W]
+- [Captions improve second-language learners' comprehension and vocabulary from video, by a large amount on average but with wide variation between studies](../claims/captioning-second-language-videos-large-benefits.md) [+W]
 - [Presenting related material contiguously in space and time yields large learning benefits](../claims/contiguity-spatial-temporal-large-learning-benefits.md) [+W]
 - [Design principle effects are larger in system-paced and in complex media, and learner prior knowledge was not a significant moderator (p = 0.14)](../claims/design-principle-effects-moderated-by-pacing-and-complexity.md) [+W]
 - [Multimedia design interventions yield small average improvements in cognitive load management (g = 0.22), with personalisation and modality showing the largest effects](../claims/design-principles-improve-cognitive-load-management.md) [+W]
 - [Modality effect: hearing text alongside visuals improves learning more than reading text alongside visuals](../claims/modality-effect-narration-over-text.md) [+W]
 - [Multimedia design principles improve learning by g = 0.38 on average across the 11 largest reviews, an effect the authors call moderate, with large differences between principles](../claims/multimedia-design-principles-improve-learning-overall.md) [+W]
-- [Signaling Improves Learning](../claims/signaling-improves-learning.md) [+M]
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](../claims/signaling-improves-learning.md) [+M]
 - [Signaling principle: highlighting essential words improves transfer from multimedia lessons](../claims/signaling-principle-mayer-2008.md) [+W]
 - [Segmenting Improves Multimedia Learning](../claims/segmenting-improves-multimedia-learning.md) [+M]
 

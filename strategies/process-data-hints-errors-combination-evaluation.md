@@ -17,7 +17,7 @@ sources:
 # Sequence collaboration and individual work on the same ITS problems, then compare error and hint process data across conditions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 against) · 3 studies (2 causal, 1 theoretical), `q2`–`q3` · 0 of 3 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors' methodological strategy is to analyze "the hints and errors of students over time from process data" to understand why a combined collaborative-individual condition performs differently, looking at error rates "both when working collaboratively and individually" and hint requests relative to the other conditions. This complements pre/post learning-gain comparisons with within-activity behavioral traces rather than relying on outcome scores alone.

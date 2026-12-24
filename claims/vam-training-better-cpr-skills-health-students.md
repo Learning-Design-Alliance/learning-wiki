@@ -65,6 +65,8 @@ The review reports a counter-result from one included trial: the "instructor-led
 Problems in the article itself, found on checking this page against it: The review contradicts itself on Roppolo et al. [9]: the results text says voice advisory manikin groups had significantly better skills, Table 3 says the only significant skill difference favoured the traditional group.
 
 ## Related Claims
+
+- [Randomized controlled trials show automated real-time and AI-based feedback improves surgical skill acquisition, particularly for under-performers](automated-feedback-rct-improves-surgical-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Theoretical BLS knowledge outcomes do not differ between instructor-led sessions and self-directed computer CD/DVD learning](bls-theory-instructor-vs-self-directed-no-difference.md) — related
 - [A serious game simulation complementing CPR instruction improved theoretical knowledge but not CPR skills](serious-game-improves-cpr-knowledge-not-skills.md) — related
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on

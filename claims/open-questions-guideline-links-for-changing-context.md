@@ -45,5 +45,4 @@ Design report from the project's process section: adapting VPs for an internatio
 
 
 ## Related Claims
-- [Virtual patient effectiveness was demonstrated in both high-income and low- and middle-income countries, supporting global applicability](vp-global-applicability-hic-lmic.md) — related
-- [Virtual patient effectiveness evidence comes from both high-income and low- and middle-income countries](vp-effectiveness-global-applicability.md) — related
+- [Virtual patient effectiveness was demonstrated in both high-income and low- and middle-income countries, supporting global applicability](vp-effectiveness-global-applicability.md) — related

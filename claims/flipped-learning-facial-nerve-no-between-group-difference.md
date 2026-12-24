@@ -43,8 +43,9 @@ Quasi-experimental pretest-posttest-follow-up study with 59 second-year dental s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — the general claim this finding bears on, with the studies behind it
 - [Within the flipped learning experimental group, pretest-posttest and pretest-follow-up gains were significant while the posttest-follow-up difference was not](flipped-group-within-gains-significant-retention.md) — a narrower finding that bears on this claim
 - [Both groups improved significantly from pretest to posttest, but improvement was significantly greater in the flipped classroom condition](flipped-rct-greater-within-group-gain.md) — reports the opposite
 - [No statistically significant differences in anatomy and physiology knowledge between Jigsaw and traditional teaching at post-intervention or three-month follow-up](no-knowledge-difference-jigsaw-vs-tt.md) — related

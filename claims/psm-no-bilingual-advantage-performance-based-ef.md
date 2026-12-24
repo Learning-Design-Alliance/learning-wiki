@@ -43,11 +43,12 @@ Propensity score matched comparison (252 pairs) on direct assessments: the WJ-II
 
 ## Discussion
 
-
 ## Learner Variables
 - [Reading and Language](../learner-variables/reading-and-language.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Studies comparing bilingual and monolingual people mostly report associations rather than effects of bilingualism, and any benefit of learning a foreign language at school for other subjects is only tentative](bilingual-cognitive-advantage-mixed-evidence.md) — the general claim this finding bears on, with the studies behind it
 - [After propensity score matching, bilingual kindergarteners show greater teacher-rated inhibitory control than matched monolinguals, and this effect is robust to unmeasured confounds](psm-bilingual-advantage-teacher-rated-inhibitory-control.md) — related
 - [Bilingual effect evidence appears for inhibition and cognitive flexibility but disappears for working memory in children and adolescents](bilingual-effect-inhibition-flexibility-not-working-memory.md) — related
 - [Bilingual children show advantages on EF measures compared to monolingual peers](bilingual-advantage-ef-preschoolers.md) — reports the opposite

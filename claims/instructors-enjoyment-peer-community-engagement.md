@@ -60,7 +60,7 @@ Study 1 thematic network analysis (Attride-Stirling method) of instructor interv
 - [Project-based and experiential learning approaches are reported as most effective for AI literacy education, and early exposure enhances learners' self-efficacy](early-exposure-enhances-ai-self-efficacy.md) — related
 - [Exposure to the HP Learning Studio raised student awareness that spread peer-to-peer and broadened students' sense of future possibilities](learning-studio-exposure-builds-student-awareness.md) — related
 - [Students reported satisfaction with the detailed analyses, personalized multi-dimensional recommendations and motivational guidance provided by the AI systems](students-satisfied-with-genai-feedback-quality.md) — related
-- [Student engagement in online courses is associated with satisfaction, motivation, reduced isolation, and improved performance](engagement-benefits-satisfaction-motivation-isolation-performance.md) — related
+- [An article on engagement strategies asserts, without giving data for it, that student engagement in online courses raises satisfaction, motivation and performance and reduces isolation](engagement-benefits-satisfaction-motivation-isolation-performance.md) — related
 - [Evaluations of parent education initiatives using experiential methods found positive results for parents](parent-education-experiential-evaluations-positive.md) — related
 - [A majority of YOUmedia participants report improved digital media skills due to the program](youmedia-majority-report-improved-digital-media-skills.md) — related
 - [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — related

@@ -83,9 +83,8 @@ Small-scale pilot study in which four students used the Help Tutor alongside the
 
 ## Related Claims
 
-- [Students' tutor actions conformed to the help-seeking model only 27% of the time, with Clicking Through Hints the most frequent bug (33%)](73-percent-help-seeking-errors-log-analysis.md) — related
+- [Students' tutor actions conformed to the help-seeking model only 27% of the time, with Clicking Through Hints the most frequent bug (33%)](help-seeking-error-rate-73-percent.md) — related
 - [Error rates per completed problem-solving step did not significantly differ between conditions](no-difference-error-rate-log.md) — related
 - [Mindful-condition students completed fewer problem-solving steps and requested fewer hints per step than Cognitive-condition students](mindful-condition-fewer-steps-hints.md) — related
-- [Frequency of meta-cognitive bugs strongly predicts lower post-test scores (partial r = -0.65), but the relation is correlational](bug-rate-correlates-with-learning-partial-r-065.md) — related
-- [Students' actions in the Geometry Cognitive Tutor's Angles unit did not conform to the help-seeking model 73% of the time, with Help Abuse and Clicking Through Hints the most frequent meta-cognitive errors](help-seeking-errors-73-percent-of-actions.md) — related
+- [Frequency of meta-cognitive bugs strongly predicts lower post-test scores (partial r = -0.65), but the relation is correlational](help-seeking-bug-rate-correlates-lower-posttest.md) — related
 - [Students' help-seeking error frequencies correlate strongly across different Cognitive Tutor units and cohorts (r = 0.89)](help-seeking-errors-stable-across-units.md) — related

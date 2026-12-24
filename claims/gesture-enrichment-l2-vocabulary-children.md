@@ -103,6 +103,8 @@ Experiment 2 replicated the gesture benefit with 43 children and a reduced 24-wo
 Problems in the article itself, found on checking this page against it: Experiment 1 prints identical interaction statistics for L1-L2 and L2-L1 translation (F(1, 53) = 22.57 and F(2, 106) = 3.51), and Experiment 2 prints η2p = 0.09 for F(2, 84) = 81.15 (about 0.66); likely copying or typing errors. The main effects of gesture enrichment are internally consistent.
 
 ## Related Claims
+
+- [Embodied learning significantly improves vocabulary learning outcomes compared with non-embodied conditions in between-subject designs (Hedges' g = 0.65)](embodied-learning-between-subject-vocabulary-g-0-65.md) — the general claim this finding bears on, with the studies behind it
 - [Children's age did not moderate gesture enrichment benefits on vocabulary test performance in Experiment 1](age-does-not-moderate-gesture-enrichment.md) — related
 - [Gesture enrichment enhanced children's vocabulary test performance compared with non-enriched learning for up to 6 months, and picture enrichment did not differ from gesture enrichment](enrichment-benefits-persist-six-months.md) — a broader claim this one bears on
 - [Gesture enrichment specifically aided translation of abstract words in Experiment 1, but this word-type specificity did not replicate in Experiment 2](gesture-benefit-abstract-word-specificity-mixed.md) — related

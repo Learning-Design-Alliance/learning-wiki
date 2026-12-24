@@ -43,8 +43,9 @@ Linear mixed models on data from a randomized trial of 45 preschoolers with exte
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [The STP-PreK Enhanced group shows greater growth in emotion knowledge than the other groups](emotion-knowledge-greater-growth-enhanced.md) — related
 - [The STP-PreK Enhanced group shows greater growth in emotion regulation and executive functioning than the other groups](self-regulation-greater-growth-enhanced.md) — related
 - [All three intervention programs were feasible, attended, and satisfying to families](three-program-feasibility-attendance-satisfaction.md) — related

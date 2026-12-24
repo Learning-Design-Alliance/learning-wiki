@@ -43,8 +43,9 @@ In the cluster-randomized trial, two blinded raters scored SPIKES compliance (14
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — the general claim this finding bears on, with the studies behind it
 - [A four-hour simulation-based breaking bad news training significantly improves communication skills measured with the mBAS versus a traditional ED rotation alone](bbn-simulation-training-improves-communication-skills.md) — related
 - [A four-hour simulation-based breaking bad news training added to an ED rotation significantly improves trainees' perceived self-efficacy compared with rotation alone](bbn-simulation-training-improves-self-efficacy.md) — related
 - [A 3-hour simulation-based breaking bad news curriculum improves OB/GYN residents' self-perceived preparedness to deliver bad news](simulation-breaking-bad-news-improves-obgyn-resident-self-perceived-preparedness.md) — related

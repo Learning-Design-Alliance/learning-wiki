@@ -44,8 +44,9 @@ The article reports a study by Nebel et al. (2017) on Jigsaw-structured means in
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The jigsaw classroom overall leads to positive effects, but findings vary depending on the academic subjects and psychosocial variables measured](jigsaw-overall-positive-effects-vary-by-subject-and-variable.md) — the general claim this finding bears on, with the studies behind it
 - [Prior knowledge and intervention condition predict repeated cognitive load and interest measures: prior knowledge lowers effort and difficulty and raises interest and understanding, and prompting groups perceive tasks as more difficult](prior-knowledge-and-prompting-moderate-load-and-interest.md) — related
 - [Negative performance feedback raises expected future mental effort and affects perceived effort and willingness to invest effort via challenge and threat (van Gog et al., 2024)](feedback-valence-affects-effort-via-challenge-threat.md) — related
 - [Invested mental effort and perceived task difficulty are strongly correlated yet relate differently to relative task difficulty, indicating the two ratings measure different aspects of overall cognitive load](mental-effort-and-task-difficulty-ratings-differ.md) — related

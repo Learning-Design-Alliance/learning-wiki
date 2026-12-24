@@ -43,8 +43,9 @@ Comparison of final exam scores in three clinical courses in semesters 6 and 7 b
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classroom shows increased short-term summative test scores compared to traditional classroom, but long-term effects are insignificant](flipped-classroom-short-term-score-gains-long-term-insignificant.md) — the general claim this finding bears on, with the studies behind it
 - [A class taught physiology with a flipped classroom scored higher than a lecture-taught class in follow-up basic medical courses (pathophysiology, pathology, pharmacology) one semester later](fc-long-term-basic-courses.md) — related
 - [A class taught physiology with a flipped classroom did not differ significantly from a lecture-taught class in other courses taken the same semester](fc-no-impact-concurrent-courses.md) — reports the opposite
 - [Flipped classroom shows a significant pooled advantage over lecture-based learning in dental education (SMD = 0.50)](flipped-classroom-significant-vs-lbl-dental.md) — a broader claim this one bears on

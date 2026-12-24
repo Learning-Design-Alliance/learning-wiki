@@ -45,5 +45,5 @@ Exploratory, hypothesis-generating Spearman correlation within each group of the
 
 
 ## Related Claims
-- [Prior knowledge moderates the benefit of interleaved practice: learners with lower pretest scores gained more from interleaving](prior-knowledge-moderates-interleaving.md) — related
+- [In one experiment, an exploratory correlation suggests that learners with lower prior knowledge benefit more from interleaved practice](prior-knowledge-moderates-interleaving.md) — related
 - [BPH students' knowledge gain scores exceeded B.Pharm controls' by a large margin (r = 0.824), robust across sensitivity analyses](between-group-gain-contrast-hi471.md) — related

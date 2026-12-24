@@ -45,4 +45,8 @@ Repeated-measures ANOVA comparison of post-COPT essay scores of experimental bat
 Problems in the article itself, found on checking this page against it: The article's text says the experimental batches beat the control, but its own Tables 2 and 3 show the March 2004 batch scored significantly below the control (29.47 vs 32.11); Table 3 differences are printed unsigned.
 
 ## Related Claims
+
+- [CBL improves medical students' case analysis ability more than LBL (pooled SMD 1.29, 3 RCTs)](cbl-improves-case-analysis-smd-1-29.md) — the general claim this finding bears on, with the studies behind it
+
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Essay exam scores of undergraduate physiology students were significantly higher in post-COPT blocks than in pre-COPT blocks.](copt-post-block-scores-higher-than-pre.md) — related

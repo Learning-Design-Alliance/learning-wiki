@@ -45,7 +45,7 @@ The review reports, citing Shute and Ke (2012) and Wouters et al. (2013), that f
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a feedback and reflection step after a simulation or shared exercise add to what learners gain from the experience itself?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **15 distinct studies** (6 causal, 5 quant-synthesis, 2 qualitative, 1 review, 1 design), `q1`–`q4`, 6 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a feedback and reflection step after a simulation or shared exercise add to what learners gain from the experience itself?* This table gathers the studies behind this claim and the 14 narrower claims that bear on it: **23 distinct studies** (11 causal, 7 quant-synthesis, 2 review, 2 qualitative, 1 design), `q1`–`q4`, 9 of 23 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -64,6 +64,14 @@ The review reports, citing Shute and Ke (2012) and Wouters et al. (2013), that f
 | [J. Vykopal 2026](https://doi.org/10.48550/arxiv.2607.28179) | q1 · design · r2 | i? | [In one design report on 25 cybersecurity tabletop exercises, the authors observed that tra](reflection-debriefing-time-underscheduled.md) (supports) |
 | [Zhiqi Gao 2026](https://doi.org/10.48550/arxiv.2606.17512) | q2 · qualitative · r3 | i? | [Several medical students preferred a debrief after an AI patient consultation over in-sess](feedback-timing-post-session-debrief-preference.md) (qualifies) |
 | [Elliott 2021](https://doi.org/10.30707/tlcsd5.1.1624982519.538001) | q2 · qualitative · r3 | i? | [Graduate students in a simulated clinical course reported positive experiences with its we](debriefing-psychometric-instruction-valued.md) (supports) |
+| [Fink Maximilian C. 2021](https://doi.org/10.1186/s12909-021-02937-9) | q3 · causal · r2 | i? | [Adding reflection phases to simulation-based learning with virtual patients yields no adde](reflection-phases-no-added-benefit-virtual-patients.md) (counts against) |
+| [Olga Chernikova 2020](https://doi.org/10.3102/0034654320933544) | q3 · quant-synthesis · r? | i?; i3 | [In one meta-analysis of simulations, reflection phases went with larger effects at higher ](prior-knowledge-moderates-scaffolding-effectiveness.md) (qualifies); [Presence versus absence of individual scaffolding types did not support the added-value hy](scaffolding-added-value-partly-supported.md) (counts against) |
+| [Eckhardt et al. 2012](https://doi.org/10.1007/s11251-012-9220-y) | q2 · causal · r1 | i0 · no reliable main effect of reflection, η² = .01 after session 1 and .00 after session 2 | [In one meta-analysis of simulations, reflection phases went with larger effects at higher ](prior-knowledge-moderates-scaffolding-effectiveness.md) (qualifies) |
+| [Kang Jiamin 2024](https://doi.org/10.1136/bmjopen-2023-075019) | q2 · review · r2 | i? | [Post-assessment debriefing supported positive effects on non-technical skills ability in f](debriefing-positive-effect-on-nts-ability.md) (supports) |
+| [Qinna Feng 2021](https://doi.org/10.3390/app112110426) | q3 · causal · r2 | i2 | [Debriefing significantly moderates the effect of IVR experience on behavioral performance ](debriefing-moderates-ivr-behavior-not-knowledge.md) (qualifies) |
+| [Li Xia 2026](https://doi.org/10.1155/jonm/4686851) | q3 · quant-synthesis · r3 | i? | [Debriefing presence shows a numerical trend toward stronger knowledge gains but the subgro](ivr-debriefing-knowledge-subgroup-trend.md) (qualifies) |
+| [Odongkara B 2020](https://doi.org/10.1080/16549716.2020.1743496) | q3 · causal · r2 | i? | [Adding video-debriefing to standard HBB training improved competence retention over 6 mont](video-debriefing-improved-hbb-competence-retention-6-months.md) (supports) |
+| [Phillips Anna C. 2017](https://doi.org/10.1186/s12909-017-0973-5) | q2 · causal · r1 | i? | [Optional video feedback added no apparent benefit to satisfaction, confidence, preparednes](optional-video-feedback-no-added-benefit.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

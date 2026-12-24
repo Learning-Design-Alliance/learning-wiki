@@ -44,8 +44,9 @@ Análisis de respuestas a la pregunta 4 del cuestionario en una prueba piloto co
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Astronomy misconceptions are numerous and persistent, yet student preconceptions can serve as resources for cognitive growth](astronomy-misconceptions-persistent-yet-productive.md) — the general claim this finding bears on, with the studies behind it
 - [The review reports that many preservice primary teachers hold alternative conceptions about the day-night cycle, Moon phases and the seasons](preservice-teachers-alternative-conceptions-astronomy-reported.md) — related
 - [En una prueba piloto con 16 futuras docentes, muchas explicaron las estaciones del año por el clima (causalidad inversa) y otras por la distancia al Sol](estaciones-causalidad-inversa-teoria-alejamiento.md) — related
 - [En la prueba piloto, ninguna encuestada se animó a explicar los temas lunares y muchas sorprendidas de que la Luna muestre siempre la misma cara](piloto-16-alumnas-preguntas-luna-sin-respuesta.md) — related

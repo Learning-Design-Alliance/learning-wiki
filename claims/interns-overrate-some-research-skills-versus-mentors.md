@@ -43,6 +43,7 @@ Meeting report describes Kardash's (2000) internship study comparing intern and 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students and teachers report that PRiSE research projects developed student skills, most often teamwork, research, data analysis, programming and presentation](prise-student-skills-development.md) — the general claim this finding bears on, with the studies behind it
 - [Students rate themselves significantly more positively than trainers on several communication sub-skills, with effect sizes from small to very high](students-overrate-communication-subskills.md) — a broader claim this one bears on

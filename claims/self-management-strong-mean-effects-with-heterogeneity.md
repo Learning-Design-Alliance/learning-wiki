@@ -63,8 +63,9 @@ Same systematic review of 56 single-case studies: alongside the strong mean effe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In small single-case studies, self-monitoring prompted by an app or vibrating device improves the on-task behaviour of school students, many of them with or at risk for disabilities](self-monitoring-improves-on-task-behavior.md) — the general claim this finding bears on, with the studies behind it
 - [There is a lack of consensus regarding student-, intervention-, and setting-level variables supporting self-monitoring use in schools](lack-of-consensus-sm-variables.md) — related
 - [Prompted self-monitoring is the most frequently used self-management configuration in school-based single-case research](prompted-self-monitoring-most-frequent-configuration.md) — related
 - [Substantial variability exists in the specific components used across self-management interventions despite established effectiveness](self-management-component-variability-remains.md) — related

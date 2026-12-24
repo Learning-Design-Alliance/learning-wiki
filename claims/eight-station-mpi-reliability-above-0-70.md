@@ -44,8 +44,9 @@ The article's proposed-modifications section cites the D study finding that "hav
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](many-tasks-needed-performance-assessment-generalizability.md) — the general claim this finding bears on, with the studies behind it
 - [The MPI's inter-interview reliability of 0.56 falls below accepted standards of 0.70–0.90, supporting only moderate confidence in consistent candidate discrimination](mpi-inter-interview-reliability-0-56-below-standards.md) — related
 - [A G study found only 17% of MPI score variance reflects true differences between applicants, with 52% from the combined station-and-applicant effect](mpi-score-variance-context-specificity-g-study.md) — related
 - [Low between-station correlations (r = 0.06–0.27) suggest the MPI's four stations insufficiently sample assessed constructs and do not overcome context specificity](mpi-between-station-correlations-insufficient-sampling.md) — related

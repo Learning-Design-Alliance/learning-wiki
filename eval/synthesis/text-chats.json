@@ -31,6 +31,68 @@
           "~"
         ]
       ]
+    },
+    {
+      "hub": "scmc-small-advantage-overall-l2-outcomes",
+      "question": "Does the channel learners interact through (face to face, video, text chat, discussion board) change the interaction and what language learners gain from it?",
+      "members": [
+        [
+          "no-significant-scmc-ftf-differences-l2-development",
+          "~"
+        ],
+        [
+          "scmc-ftf-interaction-significant-l2-development",
+          "+"
+        ],
+        [
+          "videoconferencing-more-negotiated-turns-than-chat-and-board",
+          "~"
+        ],
+        [
+          "discussion-board-no-negative-feedback-synchrony-required",
+          "~"
+        ],
+        [
+          "cmc-79-percent-positive-21-negative",
+          "+"
+        ],
+        [
+          "mode-specific-advantages-productive-written-vs-receptive-oral",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "synchronous-vs-asynchronous-communication-quality",
+      "question": "Is what learners write in live chat thinner than what they write when they have time to compose it?",
+      "members": [
+        [
+          "sync-messages-shorter-easier-less-academic-than-notes",
+          "+"
+        ],
+        [
+          "synchronous-social-presence-asynchronous-higher-thinking",
+          "+"
+        ],
+        [
+          "ofd-blog-no-difference-syntactic-complexity",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "sol-beats-asynchronous-cognitive-outcomes",
+      "question": "Do learners in live online sessions learn more than learners who study online in their own time?",
+      "members": [
+        [
+          "async-sync-no-difference-cr-total-score",
+          "-"
+        ],
+        [
+          "equal-knowledge-async-sync-online-formats",
+          "-"
+        ]
+      ]
     }
   ]
 }

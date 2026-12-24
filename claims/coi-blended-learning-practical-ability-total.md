@@ -43,8 +43,9 @@ Independent-samples t test on the NCEE checklist total in the two-group quasi-ex
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across trials of community nurse training, hybrid programmes show a larger effect on nurses' skills than onsite programmes, each compared with its own control group](hybrid-training-larger-skill-effects-than-onsite.md) — the general claim this finding bears on, with the studies behind it
 - [CoI-based blended learning produced higher perceived learning gains than face-to-face teaching in developing understanding, attitudes changing and integration of learning](coi-blended-learning-gains-subscale-improvement.md) — related
 - [CoI-based blended learning did not significantly improve overall SPD management knowledge scores compared with face-to-face teaching](coi-blended-learning-no-knowledge-total-gain.md) — related
 - [CoI-based blended learning improved skill performance and management efficiency subscores of practical ability more than face-to-face teaching](coi-blended-learning-skill-performance-efficiency.md) — a narrower finding that bears on this claim

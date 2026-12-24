@@ -41,6 +41,22 @@ Zero-order correlations (Table 1) in the 6-year longitudinal sample supported th
 
 > "In addition, social competence (positively) and externalizing problems (negatively) were prospectively related to academic achievement."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners with stronger social and emotional skills go on to achieve more in school?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **7 distinct studies** (6 associational, 1 theoretical), `q2`–`q3`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Valiente Carlos 2011](https://doi.org/10.1080/10409289.2010.505259) | q3 · associational · r2 | i? | this claim |
+| [Carpendale 2025](https://doi.org/10.1111/bjep.12735) | q2 · associational · r3 | i?; i0 | [Self-reported Self-Awareness and Self-Management in Year 6 remain significantly and positi](sel-competencies-predict-attainment-covariate-adjusted.md) (supports); [Students' self-reported Social Awareness, Relationship Skills and Responsible Decision-Mak](interpersonal-sel-competencies-no-meaningful-association.md) (counts against) |
+| [Torres 2015](https://doi.org/10.1016/j.appdev.2015.04.008) | q3 · associational · r2 | i3; i1 | [Preschool emotion knowledge predicts kindergarten academic achievement one year later](preschool-emotion-knowledge-predicts-kindergarten-achievement.md) (supports); [Positive preschool interpersonal relationships predict kindergarten academic achievement c](preschool-relationships-predict-kindergarten-achievement.md) (supports) |
+| [Ursache 2020](https://doi.org/10.1111/cdev.13432) | q3 · associational · r2 | i? | [Higher emotion knowledge at the end of pre-K predicts higher math and reading achievement ](prek-ek-predicts-math-reading-achievement-children-of-color.md) (supports) |
+| [Collie 2018](https://doi.org/10.1037/edu0000262) | q3 · associational · r2 | i? | [Kindergarten SEB profiles are associated with significantly different achievement in Grade](seb-profiles-predict-grade-3-5-achievement.md) (supports) |
+| [Donald E Grant Jr. & Jerell B. Hill 2020](https://doi.org/10.5539/jel.v9n5p45) | q2 · theoretical · r2 | i? | [Early prosocial behavior predicted later academic achievement more strongly than early aca](prosocial-behavior-predicts-achievement.md) (supports) |
+| [Le Diagon Sarah 2025](https://doi.org/10.1371/journal.pone.0324547) | q3 · associational · r2 | i? | [Social behavior measures were not associated with math or reading skills at both time poin](social-behavior-not-associated-academic-skills-both-timepoints.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

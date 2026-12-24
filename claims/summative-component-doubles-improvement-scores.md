@@ -43,7 +43,10 @@ Two-way ANOVA over two consecutive cohorts (129 Year 1, 130 Year 2) with improve
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students whose ECG examination was summative had about five times the odds of correctly identifying at least three of five diagnoses as students in other cohorts whose examination was formative](summative-assessment-increases-ecg-diagnosis-odds.md) — the general claim this finding bears on, with the studies behind it
+
+- [Students whose clicker questions were graded for right/wrong answers did better on those questions than students graded for participation, but no better on written exams](right-wrong-grading-clicker-questions-no-exam-carryover.md) — the general claim this finding bears on, with the studies behind it
 - [Year 2 students also scored significantly higher on the end-of-attachment post-test (61% vs 78%, p = 0.0004)](posttest-scores-higher-with-summative-component.md) — possibly the same claim (merge candidate)
 - [More students used the online cases, including purely optional ones, in the year when graded mini-tests were added than in the year before](summative-component-increases-optional-case-usage.md) — related

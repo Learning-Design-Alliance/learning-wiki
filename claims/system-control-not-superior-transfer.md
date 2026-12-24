@@ -44,10 +44,13 @@ The review attributes this conclusion to Salden, Paas, van der Pal and van Merri
 
 ## Discussion
 
-
 ## Related Claims
 
-- [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — reports the opposite
+- [Increasing-difficulty training benefited transfer when difficulty increased adaptively but cost transfer when increased in fixed steps](id-adaptive-benefit-fixed-cost.md) — the general claim this finding bears on, with the studies behind it
+
+- [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
+
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md) — reports the opposite
 - [Over-reliance on GAI risks weakening teaching and social presence and depriving students of foundational skill development](gai-overreliance-risks-presence-and-skills.md) — related
 - [Over-reliance on AI dialogue systems reduces students' critical and analytical thinking skills, especially when they become overly dependent on AI-generated content](overreliance-ai-dialogue-reduces-critical-analytical-thinking.md) — related
 - [Positive LLM tutor perceptions do not necessarily translate to learning gains, creating an over-reliance risk](llm-scaffolding-over-reliance-paradox.md) — related
@@ -61,5 +64,5 @@ The review attributes this conclusion to Salden, Paas, van der Pal and van Merri
 - [A key gap in personalized gamification research is static assignment of students to predetermined groups without fluidity](static-personalization-grouping-gap.md) — related
 - [Interactive simulations do not necessarily eliminate passiveness and can support poor learning outcomes](simulations-not-eliminate-passiveness.md) — related
 - [Static random exemplar selection outperforms similarity-based selection, and adding more exemplars does not enhance performance](static-random-exemplars-beat-similarity-selection.md) — a narrower finding that bears on this claim
-- [Adaptive scaffolding did not significantly predict gameplay learning performance, cognitive load, or self-regulation compared with nonadaptive scaffolding in a medical emergency game](adaptive-scaffolding-no-gameplay-differences-yoked-rct.md) — a narrower finding that bears on this claim
+- [Adaptive scaffolding did not significantly predict gameplay learning performance, cognitive load, or self-regulation compared with nonadaptive scaffolding in a medical emergency game](adaptive-vs-nonadaptive-scaffolding-no-differences-gbl.md) — a narrower finding that bears on this claim
 - [No differences between adaptive and nonadaptive conditions in transfer test performance or game engagement](no-transfer-engagement-differences-adaptive-scaffolding.md) — a narrower finding that bears on this claim

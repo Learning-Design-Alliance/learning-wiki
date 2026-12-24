@@ -83,6 +83,8 @@ Subgroup analysis for >2 lessons/week found no statistically significant effect 
 Problems in the article itself, found on checking this page against it: Table 5 prints a lower limit of 0.021 for ES 0.484 (SE 0.185); the standard error gives 0.121, so the printed limit looks like a misprint. The conclusion is unaffected.
 
 ## Related Claims
+
+- [Sport Education and Traditional Teaching both increase students' learning outcomes, but higher values are observed when Sport Education is implemented](sport-education-higher-learning-gains-than-traditional-teaching.md) — the general claim this finding bears on, with the studies behind it
 - [The optimal homework frequency in science is three or four times per week, with daily science homework showing no significant benefit over the baseline](science-homework-optimal-three-four-times-week.md) — related
 - [SEM effectiveness is greatest in small class sizes and non-significant in large classes](sem-class-size-moderator.md) — related
 - [SEM is effective for students without prior SEM experience](sem-novice-experience-moderator.md) — related

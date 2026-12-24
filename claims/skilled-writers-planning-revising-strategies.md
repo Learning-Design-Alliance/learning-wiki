@@ -44,8 +44,9 @@ Interview findings from nine English majors in Taiwan, named by their instructor
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students tended to make more edits than substantive revisions when responding to MI Write's automated feedback](more-edits-than-revisions-mi-write.md) — the general claim this finding bears on, with the studies behind it
 - [Global errors hinder communication while local errors affect only a single sentence element, and error treatment should differ by error type](global-versus-local-errors-correction.md) — related
 - [Struggling adult writers show limited planning and revision in their writing process, similar to younger writers](struggling-adult-writers-limited-planning-revision.md) — related
 - [SRL writing-stage clusters differed in production and revision but not in pausing](srl-writing-clusters-production-revision.md) — related

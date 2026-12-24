@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Corpus-based collocation instruction produced significantly higher collocation post-test scores than traditional single-item vocabulary instruction in Iranian EFL learners
-description: Corpus-based collocation instruction produced significantly higher collocation post-test scores than traditional single-item vocabulary instruction in Iranian EFL learners
+title: "Iranian EFL learners taught collocations with corpus-based materials scored higher on a collocation post-test than learners who were not taught collocations"
+description: "Iranian EFL learners taught collocations with corpus-based materials scored higher on a collocation post-test than learners who were not taught collocations"
 id: corpus-collocation-instruction-posttest-advantage
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Corpus-based collocation instruction produced significantly higher collocation post-test scores than traditional single-item vocabulary instruction in Iranian EFL learners
+# Iranian EFL learners taught collocations with corpus-based materials scored higher on a collocation post-test than learners who were not taught collocations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

@@ -63,8 +63,9 @@ The review's summarised finding from cited work on marker discrimination between
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Markers cannot reliably distinguish AI-produced student work from student-authored work, even with authentic assessment formats](markers-cannot-detect-genai-assessments.md) — the general claim this finding bears on, with the studies behind it
 - [Human markers detect purchased contract-cheating assignments at low rates, though priming and authorship-analysis software improve detection](markers-rarely-detect-contract-cheating.md) — a broader claim this one bears on
 - [AI-content detection tools achieve only marginally higher success than human reviewers, around 80% versus 78.4%](ai-detection-only-marginally-better-than-humans.md) — a broader claim this one bears on
 - [AI-text detectors misclassify authentic TOEFL essays by non-native English speakers at a mean false-positive rate of 61.3% across seven detectors, far more often than native-speaker essays](detector-61-3-percent-false-positives-non-native-toefl.md) — related

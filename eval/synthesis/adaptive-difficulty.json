@@ -125,6 +125,38 @@
         [
           "conscientiousness-moderates-difficulty-enjoyment-adaptive-its",
           "~"
+        ],
+        [
+          "adaptive-tutorial-dialogues-effect-size-069",
+          "+"
+        ],
+        [
+          "its-vs-non-intelligent-ts-mitigated",
+          "~"
+        ],
+        [
+          "learner-adapted-format-higher-gains",
+          "+"
+        ],
+        [
+          "arts-outperforms-standard-instruction-multiplication",
+          "+"
+        ],
+        [
+          "aee-knowledge-effect-not-significant",
+          "~"
+        ],
+        [
+          "adaptive-teaching-delayed-learning-benefit",
+          "~"
+        ],
+        [
+          "adaptive-system-small-nonsignificant-algebra-posttest-effect",
+          "-"
+        ],
+        [
+          "system-control-not-superior-transfer",
+          "~"
         ]
       ]
     },

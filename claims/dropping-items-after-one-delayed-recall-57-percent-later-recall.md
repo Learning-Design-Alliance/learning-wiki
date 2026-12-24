@@ -44,11 +44,12 @@ Analysis of pairs dropped by the Atkinson schedule: average first-trial recall a
 
 ## Discussion
 
-
 ## Learner Variables
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Allowing learners to drop flashcards they deem learned slightly lowered later recall (59% vs. 63%), and learners rated dropped items only about 50% likely to be recalled](dropping-flashcards-hurts-recall.md) — the general claim this finding bears on, with the studies behind it
 - [Items retrieved successfully more often during learning were more likely to be recalled on a final test, in two experiments and in a medical-student cross-over study](repeated-retrieval-success-predicts-final-recall.md) — a broader claim this one bears on
 - [Retrieval practice instructions led students to recall items to a criterion of about three correct retrievals before dropping them](instructions-promote-three-recall-criterion.md) — related
 - [Initial learning criterion effects do not reemerge after a one-month retention interval, and forgetting rates seem equivalent regardless of prior learning level](no-criterion-effect-reemergence-one-month-delay.md) — related

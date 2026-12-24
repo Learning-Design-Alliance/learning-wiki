@@ -43,8 +43,9 @@ In the same randomized study of 55 dental students, "The reduction in catastroph
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of simulation-based laparoscopic training argues it has the potential to increase patient safety, citing fewer operating-room errors by trained residents](simulation-training-contributes-to-patient-safety.md) — the general claim this finding bears on, with the studies behind it
 - [VR simulator practice produces significantly greater improvement in overall cavity preparation performance than conventional typodont practice alone](vr-simulator-greater-overall-performance-improvement-dental.md) — a broader claim this one bears on
 - [VR simulator practice is more effective for learning spatial parameters of cavity preparation than conventional practice](vr-simulator-effective-spatial-parameters-dental.md) — related
 - [Dental students who train on a VR haptic simulator before artificial-teeth practice score higher on preclinical access cavity preparation and self-assessment than students who practice on artificial teeth first](vr-first-higher-preclinical-dexterity-scores.md) — related

@@ -58,7 +58,8 @@ In the Georgia sample (203 students), the intervention group earned $5,783.50 ve
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An adult-education market report asserts, quoting earlier research it does not detail, that adult training yields better results the more closely it relates to a real job or occupation](employer-relevant-training-improves-adult-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [I-BEST has potentially positive effects on short-term employment (improvement index +10)](ibest-potentially-positive-short-term-employment.md) — related
 - [Year Up is likely to increase short-term earnings for low-income young adults](year-up-positive-short-term-earnings.md) — related

@@ -70,5 +70,5 @@ Direction of the significant three-way interaction on multiple-choice scores as 
 ## Related Claims
 - [Students' self-reported task effort rose under low contingent support when independent working time was short; when it was long, effort fell under both, but less with high contingency](contingency-working-time-task-effort-interaction.md) — related
 - [On the knowledge assignment, neither the occasion-by-contingency interaction nor the three-way interaction with independent working time was significant](knowledge-assignment-null-contingency-effects.md) — related
-- [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — a broader claim this one bears on
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md) — a broader claim this one bears on
 - [Higher levels of contingent support were related to higher appreciation of support, regardless of measurement occasion or independent working time](contingency-relates-to-appreciation-of-support.md) — related

@@ -62,8 +62,9 @@ A follow-up think-aloud study (N = 40) using the same four environments found st
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Self-explanation-based and inquiry learning environments elicit significantly more total learning-process instances than hypermedia and observational learning environments](generation-approaches-elicit-more-learning-processes.md) — related
 - [Observational learning devotes a significantly lower percentage of learning activity to elaborative processing than the other three approaches](observational-learning-lowest-elaborative-percentage.md) — related
 - [Self-explanation-based and inquiry learning elicit more elaborative processes than hypermedia and observational learning, fully for hypothesis testing and integrating and partly for giving explanations](generation-approaches-elicit-more-elaborative-processes.md) — related

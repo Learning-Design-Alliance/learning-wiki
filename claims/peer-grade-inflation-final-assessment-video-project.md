@@ -43,8 +43,9 @@ Observational analysis of peer and TA grades in the 344-student video project. T
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer marks and grades show acceptably high reliability with teachers' marks in most comparison studies, but a substantial minority report low reliability](peer-assessment-adequate-reliability-most-studies.md) — the general claim this finding bears on, with the studies behind it
 - [Students' second video submissions, made after peer review, were graded higher than their first, in a physics course with no comparison group](iterative-peer-review-improves-video-quality.md) — related
 - [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](peer-assessment-benefits-assessor.md) — a broader claim this one bears on
 - [Structured criteria in peer assessment are not shown to improve its effect on academic performance over freeform review](peer-assessment-structured-criteria-improve-learning.md) — related

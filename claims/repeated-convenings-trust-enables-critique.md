@@ -44,8 +44,11 @@ Interview participants in the three content-specific communities, each convened 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Longer face-to-face contact at a scientific event is associated with a higher likelihood that a researcher names the other as a new potential collaboration partner](contact-duration-predicts-new-collaboration-partner-selection.md) — the general claim this finding bears on, with the studies behind it
+
+- [A review of teacher collaboration finds that productive norms take time to develop and that critical inquiry needs trust](plc-norms-three-categories-trust-prerequisite.md) — the general claim this finding bears on, with the studies behind it
 - [District leaders reported the working group created a valued cross-district network, with 96 percent forming new connections to colleagues](sel-working-group-cross-district-connections.md) — related
 - [Social dynamics — trust, friendship, openness, and rudeness — shape the effectiveness of dialogic interactions](trust-and-social-dynamics-shape-dialogic-effectiveness.md) — a broader claim this one bears on
 - [In the Tucson household ethnography, exchanges within households' social networks were often reciprocal and built mutual trust through shared practical activities.](household-exchange-networks-are-reciprocal-and-build-trust.md) — related

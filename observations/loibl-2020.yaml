@@ -1,0 +1,928 @@
+# Loibl, Tillema, Rummel & van Gog (2020): order of instruction and problem solving, and contrasting
+# cases, in a 2 x 2 classroom experiment on variance. 181 Dutch ninth-graders, posttest straight after.
+#
+# Effects are printed as eta squared (not partial); "< 0.01" is recorded as a bound.
+#
+# Two oddities in the article. The pairwise p of 0.07 for order with contrasting cases does not fit the
+# two nearly identical intervals printed beside it. And Table 2 labels the hypotheses behind the last two
+# pairwise tests (1b, 1c) the other way round from the text; the text is followed here.
+# No sample is entered for the pairwise tests: the article prints only the cell sizes, which the arms carry.
+
+schema_version: 2
+study:
+  key: loibl-2020
+  citation: Loibl, K., Tillema, M., Rummel, N., & van Gog, T. (2020). The effect of contrasting cases
+    during problem solving prior to and after instruction. Instructional Science, 48(2), 115–136.
+  doi: 10.1007/s11251-020-09504-7
+  design:
+    family: randomized-controlled-trial
+    design_detail: 'Classroom experiment, 2 × 2 between-subjects design: order of learning phases (problem
+      solving first or instruction first) by contrasting cases in the problem-solving task (with or without).
+      Within each class, students were randomly assigned to one of the four conditions. Analysed by ANCOVAs
+      with prior mathematics grade as covariate; classes are not modelled.'
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+  - claim: delaying-instruction-alone-no-conceptual-gain
+    bearing: supports
+    anchor: loibl-2020
+  - claim: input-timing-no-effect-knowledge-case-comparison
+    bearing: supports
+    anchor: loibl-et-al-2020
+  - claim: instruction-first-fewer-better-solution-attempts
+    bearing: supports
+    anchor: loibl-2020
+  - claim: instruction-first-fewer-better-solution-attempts
+    bearing: supports
+    anchor: loibl-2020-2
+  - claim: unguided-contrasting-cases-no-learning-effect
+    bearing: supports
+    anchor: loibl-2020
+evidence_base:
+  unit: participants
+  size:
+    value: 181
+    unit: participants
+  additional_sizes:
+    - value: 222
+      unit: participants
+      note: students who took part, from 9 classrooms of 5 schools, before exclusions
+    - value: 182
+      unit: participants
+      note: students left after excluding 2 without data consent, 9 absent and one class of 29 whose posttest
+        was cut short; one more had no prior mathematics score
+    - value: 9
+      unit: classes
+      note: classrooms that took part; one was excluded
+    - value: 5
+      unit: schools
+      note: schools
+  population:
+    description: Students in the third year of Dutch secondary education (general secondary and pre-university
+      tracks); 93 female and 89 male in the sample of 182. The concept of variance had not yet been taught.
+    age_or_stage: cf. US ninth grade, age 14–15
+    age:
+      unit: years
+      mean: 14.53
+      sd: 0.67
+  context:
+    setting: 'Regular mathematics classes at the students’ schools; students worked individually. About
+      55 minutes in all: pretest, two learning phases, posttest. In four classes the first learning phase
+      came three days after the pretest.'
+    content: Variance (mean absolute deviation), through the task of comparing three soccer players on
+      consistency.
+  arms:
+    - id: ps-i
+      description: 'Problem solving, then instruction: 15 minutes generating as many methods as possible
+        to compare three data sets of ten seasons each, then a recorded video explaining the mean absolute
+        deviation.'
+      size:
+        value: 45
+        unit: participants
+      elements:
+        - term: problem solving
+          anchors:
+            - elements/problem-solving
+      dose:
+        amount: 30
+        unit: minutes
+        detail: two learning phases of 15 minutes; the video lasted 9 min 9 s
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+    - id: pscc-i
+      description: Problem solving with contrasting cases, then the same video. The data sets had three
+        to six data points and differed on range, sample size and distribution; no guidance on using the
+        contrasts was given.
+      size:
+        value: 42
+        unit: participants
+      elements:
+        - term: problem solving
+          anchors:
+            - elements/problem-solving
+        - term: contrasting cases
+      dose:
+        amount: 30
+        unit: minutes
+        detail: two learning phases of 15 minutes; the video lasted 9 min 9 s
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+    - id: i-ps
+      description: 'Instruction, then problem solving: the same video first, then the same task without
+        contrasting cases.'
+      size:
+        value: 47
+        unit: participants
+      elements:
+        - term: problem solving
+          anchors:
+            - elements/problem-solving
+      dose:
+        amount: 30
+        unit: minutes
+        detail: two learning phases of 15 minutes; the video lasted 9 min 9 s
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+    - id: i-pscc
+      description: The same video first, then the problem-solving task with contrasting cases, without
+        guidance on using them.
+      size:
+        value: 47
+        unit: participants
+      elements:
+        - term: problem solving
+          anchors:
+            - elements/problem-solving
+        - term: contrasting cases
+      dose:
+        amount: 30
+        unit: minutes
+        detail: two learning phases of 15 minutes; the video lasted 9 min 9 s
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+comparisons:
+  - id: instruction-first-vs-problem-solving-first
+    kind: between-groups
+    index_arm:
+      - i-ps
+      - i-pscc
+    reference_arm:
+      - ps-i
+      - pscc-i
+    description: Main effect of the order of learning phases, over both kinds of problem material.
+  - id: contrasting-cases-vs-none
+    kind: between-groups
+    index_arm:
+      - pscc-i
+      - i-pscc
+    reference_arm:
+      - ps-i
+      - i-ps
+    description: Main effect of contrasting cases in the problem-solving task, over both orders.
+  - id: order-by-contrasting-cases
+    kind: other
+    index_arm:
+      - pscc-i
+      - i-ps
+    reference_arm:
+      - ps-i
+      - i-pscc
+    description: Interaction of order and contrasting cases in the 2 × 2 design.
+  - id: ps-i-vs-i-ps
+    kind: between-groups
+    index_arm: ps-i
+    reference_arm: i-ps
+    description: Order of phases without contrasting cases (Hypothesis 1a).
+  - id: pscc-i-vs-i-pscc
+    kind: between-groups
+    index_arm: pscc-i
+    reference_arm: i-pscc
+    description: Order of phases with contrasting cases.
+  - id: pscc-i-vs-ps-i
+    kind: between-groups
+    index_arm: pscc-i
+    reference_arm: ps-i
+    description: Problem solving first, with against without contrasting cases.
+  - id: test-scoring
+    kind: none
+    description: Properties of the posttest over the whole sample; no contrast.
+observations:
+  - id: order-conceptual
+    sample:
+      value: 181
+      unit: participants
+    comparison_ref: instruction-first-vs-problem-solving-first
+    outcome:
+      construct: Conceptual understanding of variance
+      source_language: conceptual understanding
+      measure: 'Five posttest items: finding and explaining errors in wrong solutions, matching formula
+        components to graphs, comparing two data sets'
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the second learning phase
+    result:
+      measure_type: eta_squared
+      bound:
+        operator: <
+        value: 0.01
+      statistic: F(1, 176) = 0.74
+      p_value: '0.39'
+      model: ANCOVA, order by contrasting cases, prior mathematics score as covariate
+      interpretation: Not statistically significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: neither the order of the learning phases, F(1, 176) = 0.74, p = 0.39, η2 < 0.01
+    source_location: Results, Learning outcomes
+  - id: contrasting-cases-conceptual
+    sample:
+      value: 181
+      unit: participants
+    comparison_ref: contrasting-cases-vs-none
+    outcome:
+      construct: Conceptual understanding of variance
+      source_language: conceptual understanding
+      measure: 'Five posttest items: finding and explaining errors in wrong solutions, matching formula
+        components to graphs, comparing two data sets'
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the second learning phase
+    result:
+      measure_type: eta_squared
+      estimate: 0.02
+      statistic: F(1, 176) = 2.65
+      p_value: '0.11'
+      model: ANCOVA, order by contrasting cases, prior mathematics score as covariate
+      interpretation: Not statistically significant.
+      note: Table 2 means are lower with contrasting cases in both orders.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: nor the presence or absence of contrasting cases during problem solving, F(1, 176) =
+      2.65, p = 0.11, η2 = 0.02, significantly affected posttest scores.
+    source_location: Results, Learning outcomes
+  - id: interaction-conceptual
+    sample:
+      value: 181
+      unit: participants
+    comparison_ref: order-by-contrasting-cases
+    outcome:
+      construct: Conceptual understanding of variance
+      source_language: conceptual understanding
+      measure: 'Five posttest items: finding and explaining errors in wrong solutions, matching formula
+        components to graphs, comparing two data sets'
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the second learning phase
+    result:
+      measure_type: eta_squared
+      bound:
+        operator: <
+        value: 0.01
+      statistic: F(1, 176) = 0.76
+      p_value: '0.38'
+      model: ANCOVA, order by contrasting cases, prior mathematics score as covariate
+      interpretation: Not statistically significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: There was no significant interaction, F(1, 176) = 0.76, p = 0.38, η2 < 0.01.
+    source_location: Results, Learning outcomes
+  - id: delay-only-conceptual-pairwise
+    comparison_ref: ps-i-vs-i-ps
+    outcome:
+      construct: Conceptual understanding of variance
+      source_language: conceptual understanding
+      measure: 'Five posttest items: finding and explaining errors in wrong solutions, matching formula
+        components to graphs, comparing two data sets'
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the second learning phase
+    result:
+      measure_type: cohens_d
+      estimate: 0.2
+      p_value: '0.22'
+      model: LSD pairwise comparison after the ANCOVA
+      descriptives: 'confidence intervals, level not stated: PS-I [1.04, 1.93], I-PS [1.44, 2.31]; interval
+        for the difference -1.01 to 0.23'
+      interpretation: Not significant. The authors read the small effect and the interval as support for
+        their hypothesis that order alone makes no difference; no equivalence test was run.
+      note: The article prints d without a sign; Table 2 has the higher mean for instruction first.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: the difference between PS-I and I-PS was not significant (p = 0.22). ... the effect
+      size was very small (d = 0.2/η2 = 0.01) ... the confidence interval for the difference went from
+      negative to positive (− 1.01, 0.23).
+    source_location: Results, Learning outcomes
+  - id: delay-with-contrasting-cases-conceptual-pairwise
+    comparison_ref: pscc-i-vs-i-pscc
+    outcome:
+      construct: Conceptual understanding of variance
+      source_language: conceptual understanding
+      measure: 'Five posttest items: finding and explaining errors in wrong solutions, matching formula
+        components to graphs, comparing two data sets'
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the second learning phase
+    result:
+      measure_type: other
+      p_value: '0.07'
+      model: LSD pairwise comparison after the ANCOVA; Bonferroni-corrected level .0167
+      descriptives: intervals PScc-I [0.85, 1.77], I-PScc [0.87, 1.74]
+      interpretation: Not statistically significant.
+      note: The p-value does not fit the printed intervals, which have almost the same centre; recorded
+        as printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: the effect of the order of the learning phases was not significant (i.e., PScc-I vs.
+      I-PScc, p = 0.07) and the confidence intervals substantially overlapped (PScc-I [0.85, 1.77], I-PScc
+      [0.87, 1.74]).
+    source_location: Results, Learning outcomes
+  - id: contrasting-cases-before-instruction-conceptual-pairwise
+    comparison_ref: pscc-i-vs-ps-i
+    outcome:
+      construct: Conceptual understanding of variance
+      source_language: conceptual understanding
+      measure: 'Five posttest items: finding and explaining errors in wrong solutions, matching formula
+        components to graphs, comparing two data sets'
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the second learning phase
+    result:
+      measure_type: other
+      p_value: '0.60'
+      model: LSD pairwise comparison after the ANCOVA
+      descriptives: intervals PScc-I [0.85, 1.77], PS-I [1.04, 1.93]
+      interpretation: Not statistically significant. The descriptive result ran against the hypothesis.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: the analysis showed no significant difference between PScc-I and PS-I (p = 0.60)
+    source_location: Results, Learning outcomes
+  - id: order-procedural
+    sample:
+      value: 181
+      unit: participants
+    comparison_ref: instruction-first-vs-problem-solving-first
+    outcome:
+      construct: Procedural fluency in calculating mean absolute deviation
+      source_language: procedural fluency
+      measure: Two posttest items asking students to calculate the mean absolute deviation
+      scale: 0 to 2 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the second learning phase
+    result:
+      measure_type: eta_squared
+      estimate: 0.04
+      statistic: F(1, 176) = 7.92
+      p_value: '0.01'
+      model: ANCOVA, order by contrasting cases, prior mathematics score as covariate
+      interpretation: Better procedural fluency when instruction came first.
+      descriptives: instruction first M = 1.34 (SD 0.68); problem solving first M = 1.02 (SD 0.76)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: students performed significantly better on procedural fluency when they received instruction
+      before problem solving (M = 1.34, SD = 0.68), compared to students who engaged in problem solving
+      before receiving instruction (M = 1.02, SD = 0.76), F(1, 176) = 7.92, p = 0.01, η2 = 0.04.
+    source_location: Results, Learning outcomes
+  - id: contrasting-cases-procedural
+    sample:
+      value: 181
+      unit: participants
+    comparison_ref: contrasting-cases-vs-none
+    outcome:
+      construct: Procedural fluency in calculating mean absolute deviation
+      source_language: procedural fluency
+      measure: Two posttest items asking students to calculate the mean absolute deviation
+      scale: 0 to 2 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the second learning phase
+    result:
+      measure_type: eta_squared
+      bound:
+        operator: <
+        value: 0.01
+      statistic: F(1, 176) = 0.45
+      p_value: '0.50'
+      model: ANCOVA, order by contrasting cases, prior mathematics score as covariate
+      interpretation: Not statistically significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: no significant effect on procedural fluency, F(1, 176) = 0.45, p = 0.50, η2 < 0.01.
+    source_location: Results, Learning outcomes
+  - id: order-quantity-attempts
+    sample:
+      value: 181
+      unit: participants
+    comparison_ref: instruction-first-vs-problem-solving-first
+    outcome:
+      construct: Number of solution attempts
+      source_language: quantity of solution attempts
+      measure: Count of solution attempts generated in the problem-solving phase
+      scale: count
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 15-minute problem-solving phase (first or second phase, by condition)
+    result:
+      measure_type: eta_squared
+      estimate: 0.16
+      statistic: F(1, 176) = 32.42
+      p_value: <0.001
+      model: ANCOVA, order by contrasting cases, prior mathematics score as covariate
+      interpretation: Fewer attempts when instruction came first.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: a significant main effect for the order of learning phases, F(1, 176) = 32.42, p < 0.001,
+      η2 = 0.16.
+    source_location: Results, Quantity and quality of solution attempts
+  - id: contrasting-cases-quantity-attempts
+    sample:
+      value: 181
+      unit: participants
+    comparison_ref: contrasting-cases-vs-none
+    outcome:
+      construct: Number of solution attempts
+      source_language: quantity of solution attempts
+      measure: Count of solution attempts generated in the problem-solving phase
+      scale: count
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 15-minute problem-solving phase (first or second phase, by condition)
+    result:
+      measure_type: eta_squared
+      estimate: 0.02
+      statistic: F(1, 176) = 3.99
+      p_value: '0.05'
+      model: ANCOVA, order by contrasting cases, prior mathematics score as covariate
+      interpretation: Fewer attempts with contrasting cases; the article calls it significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: There was also a significant effect of contrasting cases, F(1, 176) = 3.99, p = 0.05,
+      η2 = 0.02, with students who received contrasting cases generating fewer solution attempts.
+    source_location: Results, Quantity and quality of solution attempts
+  - id: order-quality-attempts
+    sample:
+      value: 181
+      unit: participants
+    comparison_ref: instruction-first-vs-problem-solving-first
+    outcome:
+      construct: Quality of the best solution attempt
+      source_language: quality of the best solution attempt
+      measure: Number of the four functional components of the method included in the best attempt
+      scale: 0 to 4 components
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 15-minute problem-solving phase (first or second phase, by condition)
+    result:
+      measure_type: eta_squared
+      estimate: 0.34
+      statistic: F(1, 176) = 91.18
+      p_value: <0.001
+      model: ANCOVA, order by contrasting cases, prior mathematics score as covariate
+      interpretation: Better attempts when instruction came first.
+      note: Students who had instruction first had just been taught the method, so this measures use of
+        the taught procedure, not invention.
+      descriptives: mean 2.32 components with instruction first, 0.34 with problem solving first (Discussion)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: a significant main effect for the order of learning phases, F(1, 176) = 91.18, p < 0.001,
+      η2 = 0.34.
+    source_location: Results, Quantity and quality of solution attempts
+  - id: contrasting-cases-quality-attempts
+    sample:
+      value: 181
+      unit: participants
+    comparison_ref: contrasting-cases-vs-none
+    outcome:
+      construct: Quality of the best solution attempt
+      source_language: quality of the best solution attempt
+      measure: Number of the four functional components of the method included in the best attempt
+      scale: 0 to 4 components
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the 15-minute problem-solving phase (first or second phase, by condition)
+    result:
+      measure_type: eta_squared
+      bound:
+        operator: <
+        value: 0.01
+      statistic: F(1, 176) = 0.53
+      p_value: '0.47'
+      model: ANCOVA, order by contrasting cases, prior mathematics score as covariate
+      interpretation: Not statistically significant.
+    moderators:
+      reported: []
+      candidate:
+        - The authors suggest the missing effect may be due to giving no guidance on how to use the contrasting
+          cases; the study did not vary guidance.
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: the effect of contrasting cases, F(1, 176) = 0.53, p = 0.47, η2 < 0.01
+    source_location: Results, Quantity and quality of solution attempts
+  - id: mean-conceptual-ps-i
+    sample:
+      value: 45
+      unit: participants
+    arm_ref: ps-i
+    outcome:
+      construct: Conceptual understanding of variance
+      source_language: conceptual understanding
+      measure: 'Five posttest items: finding and explaining errors in wrong solutions, matching formula
+        components to graphs, comparing two data sets'
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the second learning phase
+    result:
+      measure_type: mean
+      estimate: 1.43
+      sd: 1.81
+      unit: points out of 8
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Conceptual understanding posttest score (max. 8) 1.43 (1.81) 1.25 (1.41) 1.82 (1.93)
+      1.46 (1.53)
+    source_location: Table 2
+  - id: mean-conceptual-pscc-i
+    sample:
+      value: 42
+      unit: participants
+    arm_ref: pscc-i
+    outcome:
+      construct: Conceptual understanding of variance
+      source_language: conceptual understanding
+      measure: 'Five posttest items: finding and explaining errors in wrong solutions, matching formula
+        components to graphs, comparing two data sets'
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the second learning phase
+    result:
+      measure_type: mean
+      estimate: 1.25
+      sd: 1.41
+      unit: points out of 8
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Conceptual understanding posttest score (max. 8) 1.43 (1.81) 1.25 (1.41) 1.82 (1.93)
+      1.46 (1.53)
+    source_location: Table 2
+  - id: mean-conceptual-i-ps
+    sample:
+      value: 47
+      unit: participants
+    arm_ref: i-ps
+    outcome:
+      construct: Conceptual understanding of variance
+      source_language: conceptual understanding
+      measure: 'Five posttest items: finding and explaining errors in wrong solutions, matching formula
+        components to graphs, comparing two data sets'
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the second learning phase
+    result:
+      measure_type: mean
+      estimate: 1.82
+      sd: 1.93
+      unit: points out of 8
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Conceptual understanding posttest score (max. 8) 1.43 (1.81) 1.25 (1.41) 1.82 (1.93)
+      1.46 (1.53)
+    source_location: Table 2
+  - id: mean-conceptual-i-pscc
+    sample:
+      value: 47
+      unit: participants
+    arm_ref: i-pscc
+    outcome:
+      construct: Conceptual understanding of variance
+      source_language: conceptual understanding
+      measure: 'Five posttest items: finding and explaining errors in wrong solutions, matching formula
+        components to graphs, comparing two data sets'
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the second learning phase
+    result:
+      measure_type: mean
+      estimate: 1.46
+      sd: 1.53
+      unit: points out of 8
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Conceptual understanding posttest score (max. 8) 1.43 (1.81) 1.25 (1.41) 1.82 (1.93)
+      1.46 (1.53)
+    source_location: Table 2
+  - id: mean-procedural-ps-i
+    sample:
+      value: 45
+      unit: participants
+    arm_ref: ps-i
+    outcome:
+      construct: Procedural fluency in calculating mean absolute deviation
+      source_language: procedural fluency
+      measure: Two posttest items asking students to calculate the mean absolute deviation
+      scale: 0 to 2 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the second learning phase
+    result:
+      measure_type: mean
+      estimate: 1.04
+      sd: 0.76
+      unit: points out of 2
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Procedural fluency posttest score (max. 2) 1.04 (0.76) 1.00 (0.77) 1.22 (0.71) 1.46
+      (0.64)
+    source_location: Table 2
+  - id: mean-procedural-pscc-i
+    sample:
+      value: 42
+      unit: participants
+    arm_ref: pscc-i
+    outcome:
+      construct: Procedural fluency in calculating mean absolute deviation
+      source_language: procedural fluency
+      measure: Two posttest items asking students to calculate the mean absolute deviation
+      scale: 0 to 2 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the second learning phase
+    result:
+      measure_type: mean
+      estimate: 1.0
+      sd: 0.77
+      unit: points out of 2
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Procedural fluency posttest score (max. 2) 1.04 (0.76) 1.00 (0.77) 1.22 (0.71) 1.46
+      (0.64)
+    source_location: Table 2
+  - id: mean-procedural-i-ps
+    sample:
+      value: 47
+      unit: participants
+    arm_ref: i-ps
+    outcome:
+      construct: Procedural fluency in calculating mean absolute deviation
+      source_language: procedural fluency
+      measure: Two posttest items asking students to calculate the mean absolute deviation
+      scale: 0 to 2 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the second learning phase
+    result:
+      measure_type: mean
+      estimate: 1.22
+      sd: 0.71
+      unit: points out of 2
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Procedural fluency posttest score (max. 2) 1.04 (0.76) 1.00 (0.77) 1.22 (0.71) 1.46
+      (0.64)
+    source_location: Table 2
+  - id: mean-procedural-i-pscc
+    sample:
+      value: 47
+      unit: participants
+    arm_ref: i-pscc
+    outcome:
+      construct: Procedural fluency in calculating mean absolute deviation
+      source_language: procedural fluency
+      measure: Two posttest items asking students to calculate the mean absolute deviation
+      scale: 0 to 2 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the second learning phase
+    result:
+      measure_type: mean
+      estimate: 1.46
+      sd: 0.64
+      unit: points out of 2
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Procedural fluency posttest score (max. 2) 1.04 (0.76) 1.00 (0.77) 1.22 (0.71) 1.46
+      (0.64)
+    source_location: Table 2
+  - id: alpha-conceptual
+    comparison_ref: test-scoring
+    outcome:
+      construct: Conceptual understanding of variance
+      source_language: conceptual understanding
+      measure: 'Five posttest items: finding and explaining errors in wrong solutions, matching formula
+        components to graphs, comparing two data sets'
+      scale: 0 to 8 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the second learning phase
+    result:
+      measure_type: reliability
+      estimate: 0.65
+      reliability:
+        statistic: cronbach_alpha
+        over: items
+      interpretation: The authors name the low internal consistency as a reason to read the null results
+        with caution.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The sample the alpha was computed on is not stated.
+    source_quote: Internal consistency was good for procedural fluency (Cronbach’s α = 0.83), and lower
+      for conceptual understanding (Cronbach’s α = 0.65).
+    source_location: Materials and scoring, Posttest
+not_yet_extracted:
+  - 'Interactions on procedural fluency (F = 1.14, p = 0.29), quantity (F = 0.22, p = 0.64) and quality
+    of attempts (F = 2.21, p = 0.14): none significant.'
+  - Cell means for quantity and quality of solution attempts (Table 2).
+  - Correlations of prior mathematics score with procedural fluency (r = 0.31), conceptual understanding
+    (r = 0.45), quantity (r = 0.17) and quality of attempts (r = 0.29); the pretest correlated with none
+    of them.
+  - 'Prior mathematics score as a split-half factor: no significant interaction with condition on any
+    measure (p = 0.24, 0.06, 0.11, 0.16).'
+  - Interrater reliability (ICC 0.96 to 1.00) and the alpha of 0.83 for procedural fluency.

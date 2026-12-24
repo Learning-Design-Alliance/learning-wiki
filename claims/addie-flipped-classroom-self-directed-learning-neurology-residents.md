@@ -43,8 +43,9 @@ Assessed after week four with a 150-point self-learning ability scale (Cronbach'
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classroom teaching raises nursing students' self-rated self-directed learning compared with traditional teaching](fc-improves-self-directed-learning.md) — the general claim this finding bears on, with the studies behind it
 - [ADDIE-based flipped classroom training improved neurology residents' critical thinking scores significantly more than traditional teaching](addie-flipped-classroom-critical-thinking-neurology-residents.md) — related
 - [Neurology residents taught with an ADDIE-based flipped classroom scored significantly higher on theoretical knowledge and clinical skills assessments than residents taught with traditional PBL/CBL/LBL methods](addie-flipped-classroom-higher-theory-skill-scores-neurology-residents.md) — related
 - [Residents and the programme rated teaching quality significantly higher for the ADDIE-based flipped classroom than for traditional teaching](addie-flipped-classroom-higher-teaching-quality-rating.md) — related

@@ -43,8 +43,9 @@ Internal meta-analysis of Studies 2-6 found "no effect of the perceptual richnes
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Realism effects on learning depend on knowledge type: advantages for surface learning, disadvantages for abstract content](knowledge-type-moderates-realism-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Elementary science books are dominated by perceptually rich visualizations, and their prevalence decreases with intended grade level](rich-visualizations-dominate-elementary-books.md) — related
 - [Reward techniques show positive meta-analytic effects for gamification and personalization, but perceptual fluency did not directly affect learning outcomes](reward-techniques-meta-analytic-effects-mixed.md) — a broader claim this one bears on
 - [When text is read aloud (reducing split visual attention), undergraduates generalize more broadly from bland than rich visualizations, but the text and visualization cues' effects do not compound](study7-bland-visualization-narration.md) — related

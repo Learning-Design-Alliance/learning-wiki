@@ -71,6 +71,8 @@ Authors' interpretation of the treatment-group correlation comparisons (Table 4)
 
 ## Related Claims
 
+- [Gender did not significantly influence the achievement of Nigerian SS1 students taught the mole concept with mastery learning instructional strategy.](mastery-learning-gender-no-significant-effect-mole-concept.md) — the general claim this finding bears on, with the studies behind it
+
 - [GenAI function, intervention duration, publication year, and gender were not significant moderators of GenAI's motivational effect](genai-motivation-null-moderators-function-duration-year-gender.md) — the general claim this finding bears on, with the studies behind it
 
 - [Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes](mastery-learning-effects-larger-for-lower-aptitude-students.md) — the general claim this finding bears on, with the studies behind it

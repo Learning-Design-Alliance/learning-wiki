@@ -43,10 +43,11 @@ Multi-arm parallel group randomized trial (194 analyzed: 68 video, 62 live, 64 c
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Meta-analysis of seven dental-education trials finds psychomotor skills scores significantly improved following video demonstrations compared to live demonstrations (Cohen's d = 0.68), with high heterogeneity driven by one study](video-demonstration-psychomotor-skills-dental-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 - [Buccal canine retractor construction scores did not differ significantly between students shown a video demonstration and students shown the video followed by a live demonstration](video-and-combined-demonstration-equal-bcr-construction.md) — related
-- [Procedural video and live demonstration produce equivalent blind-assessed Adam's Clasp fabrication scores in fourth-year dental students](procedural-video-equivalent-live-demonstration-adams-clasp.md) — related
+- [Fourth-year dental students taught by procedural video or live demonstration did not differ significantly in blind-assessed Adam's clasp fabrication scores](procedural-video-equivalent-live-demonstration-adams-clasp.md) — related
 - [Theoretical knowledge scores did not differ significantly across live, video and combined demonstration groups](theoretical-essay-scores-no-difference-three-groups.md) — related
 - [Students who watched video demonstrations rate video more favorably than live-group peers](video-group-rates-video-more-favorably.md) — related
 - [Flipped and face-to-face classrooms produce no significant difference in overall orthodontic wire-bending scores](flipped-vs-face-to-face-no-score-difference-wirebending.md) — related

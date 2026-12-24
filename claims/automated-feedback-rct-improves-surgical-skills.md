@@ -60,6 +60,21 @@ A second randomized controlled trial on suturing tasks found "AI-based automated
 
 > "They showed that AI-based automated feedback—provided in the form of video clips demonstrating ideal performance—significantly improved needle handling scores, particularly for under-performers."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does automatic feedback or cueing during simulator practice improve the skill learners end up with?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (3 review, 2 causal, 1 quant-synthesis), `q2`–`q3`, 2 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Laughlin Jacob L. BS 2025](https://doi.org/10.14797/mdcvj.1667) | q3 · review · r2 | i? | this claim |
+| [Lin Yiqun 2025](https://doi.org/10.1016/j.resplu.2025.100939) | q3 · quant-synthesis · r3 | i2; i1 | [CPR feedback devices during training improve overall CPR quality immediately after trainin](feedback-devices-improve-overall-cpr-quality-acquisition.md) (supports) |
+| [Sabery Mahdieh 2026](https://doi.org/10.1186/s12873-026-01553-4) | q3 · review · r2 | i? | [Real-time feedback systems generally improve CPR quality in simulation-based training, par](real-time-feedback-improves-cpr-quality-simulation.md) (supports) |
+| [Flavien Lebrun 2025](https://doi.org/10.1109/tvcg.2025.3549547) | q3 · causal · r2 | i3 | [Expert-provided augmented feedback (visual or visual-haptic) during VR training improves t](expert-augmented-feedback-improves-vr-trajectory-learning.md) (supports) |
+| [Carlo Harvey 2021](https://doi.org/10.1007/s00371-019-01702-w) | q3 · causal · r2 | i? | [Aim Assist guidance in a VR shooting serious game significantly improves hits scored, and ](aim-assist-improves-hits-persists-testing.md) (supports) |
+| [García-Suárez 2019](https://doi.org/10.3390/ijerph16050768) | q2 · review · r3 | i? | [Voice advisory mannequin training produces better CPR skill acquisition than other trainin](vam-training-better-cpr-skills-health-students.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

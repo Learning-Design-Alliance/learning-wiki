@@ -50,7 +50,7 @@ Between-group comparison of pre-post immediate change scores in a quasi-experime
 
 ## Related Claims
 
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 
 - [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Immediate advantages of a hands-on session in self-reported knowledge of cognition and AI engagement were no longer significant after five weeks](five-week-convergence-aie-mkc.md) — related

@@ -67,14 +67,14 @@ Schunn, C., Godley, A., & DeMartino, S. (2016). The reliability and validity of 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How accurately do learners judge work, and what does the accuracy of their judgments depend on?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **14 distinct studies** (5 associational, 5 causal, 2 quant-synthesis, 1 review, 1 qualitative), `q2`–`q4`, 3 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How accurately do learners judge work, and what does the accuracy of their judgments depend on?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **15 distinct studies** (5 associational, 5 causal, 3 quant-synthesis, 1 review, 1 qualitative), `q2`–`q4`, 3 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Wu & Schunn 2023](https://doi.org/10.1037/edu0000768) | q2 · associational · r? | i? | this claim |
 | [Schunn et al. 2016](https://doi.org/10.1002/jaal.525) | q2 · associational · r2 | i? | this claim |
-| [Kostons et al. 2012](https://doi.org/10.1016/j.learninstruc.2011.08.004) | q3 · causal · r? | i2 · medium effect, ηp²=.10 | [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) (qualifies) |
-| [Falchikov & Boud 1989](https://doi.org/10.2307/1170205) | q4 · quant-synthesis · r? | i? | [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) (qualifies) |
+| [Kostons et al. 2012](https://doi.org/10.1016/j.learninstruc.2011.08.004) | q3 · causal · r? | i2 · medium effect, ηp²=.10 | [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-](self-assessment-accuracy-is-low-without-training.md) (qualifies) |
+| [Falchikov & Boud 1989](https://doi.org/10.2307/1170205) | q4 · quant-synthesis · r? | i? | [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-](self-assessment-accuracy-is-low-without-training.md) (qualifies) |
 | [Zell & Krizan 2014](https://doi.org/10.1177/1745691613518075) | q4 · quant-synthesis · r? | i2 · medium, mean r=.29 (SD=.11), individual meta-analytic effects .09–.63 | [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) (qualifies) |
 | [Hacker et al. 2000](https://doi.org/10.1037/0022-0663.92.1.160) | q2 · associational · r? | i? | [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) (qualifies) |
 | [Peters 2018](https://doi.org/10.1007/s10212-017-0344-y) | q2 · causal · r? | i? | [FAS support partially improves internal feedback: more comments on and fewer ignored erron](fas-partially-improves-internal-feedback.md) (qualifies); [FAS support does not increase detection of missing information or improvement suggestions ](fas-no-gain-missing-info-suggestions-own-draft.md) (qualifies) |
@@ -85,6 +85,7 @@ Schunn, C., Godley, A., & DeMartino, S. (2016). The reliability and validity of 
 | [Banihashem 2024](https://doi.org/10.1186/s41239-024-00455-4) | q2 · associational · r2 | i1 | [Peers outperformed ChatGPT in identifying problems within essays](peers-better-problem-identification-feedback.md) (qualifies) |
 | [Kulkarni 2015](https://doi.org/10.1007/978-3-319-06823-7_9) | q2 · causal · r1 | i? | [In a large online class, peer grades correlated highly with staff-assigned grades; in the ](peer-grades-correlate-highly-with-staff-grades-mooc.md) (qualifies); [Aggregating peer grades with the median improves agreement with staff grades compared with](median-aggregation-improves-peer-grade-agreement.md) (qualifies); [Students rated peers' work from their own country 3.6% higher than work from elsewhere](in-group-favoritism-peer-grading-country.md) (qualifies) |
 | [Xie 2025](https://doi.org/10.3390/bs15070884) | q2 · qualitative · r2 | i? | [Doctoral students described peer feedback as prompting critical reflection, collaboration ](peer-feedback-soft-evaluative-judgement-statistics.md) (qualifies) |
+| Li 2014 | q3 · quant-synthesis · r2 | i? | [Graduate courses show significantly higher peer-teacher agreement than undergraduate cours](graduate-courses-higher-peer-teacher-agreement.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

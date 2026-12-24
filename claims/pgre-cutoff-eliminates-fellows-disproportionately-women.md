@@ -46,5 +46,7 @@ Numerical breakdown in Table 1 of fellows below PGRE percentile thresholds from 
 Problems in the article itself, found on checking this page against it: The article contradicts itself: Table 1 gives 65 fellows below the 60th percentile, the discussion says 64. 65 of 149 is 43.6%.
 
 ## Related Claims
+
+- [GRE score gaps by race, gender, and citizenship, combined with cutoff use, select against underrepresented groups in physics admissions](gre-cutoffs-select-against-underrepresented-groups.md) — the general claim this finding bears on, with the studies behind it
 - [PGRE score shows no statistically significant correlation with first-author papers published during or exiting graduate school among prize fellows](pgre-no-correlation-graduate-publications.md) — related
 - [Admissions predictions show a rough physics GRE cutoff around 700 that high GPA can partially compensate below](rough-physics-gre-cutoff-700-gpa-compensation.md) — related

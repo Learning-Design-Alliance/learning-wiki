@@ -43,8 +43,9 @@ Final planned comparison from the ANCOVA on ITBS Total Reading in the randomized
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Providing matched books alone produced no achievement advantage over control on ITBS Total Reading](books-only-no-itbs-advantage-over-control.md) — related
 - [Books with oral reading and comprehension scaffolding raised ITBS Total Reading scores significantly above control in a randomized summer reading experiment](itbs-gain-oral-comprehension-scaffolding-vs-control.md) — related
 - [Adding comprehension scaffolding to oral reading scaffolding did not significantly improve ITBS Total Reading over oral reading scaffolding alone](oral-comprehension-vs-oral-only-scaffolding-no-difference.md) — related

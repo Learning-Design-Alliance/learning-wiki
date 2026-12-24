@@ -42,8 +42,11 @@ Intragroup t tests for related samples in the quasi-experimental EG compared pre
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In 11 of 12 studies synthesised, preservice teachers showed greater awareness of diverse learners after service-learning placements with ELLs](sl-with-ells-heightens-pst-awareness.md) — the general claim this finding bears on, with the studies behind it
+
+- [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](service-learning-improves-civic-and-personal-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [A semester-long seminar co-taught by educational specialists with intellectual disabilities showed no statistically significant scale-level pre–post changes in pre-service teachers' inclusion attitudes or self-efficacy](seminar-cotaught-id-no-scale-level-attitude-change.md) — related
 - [Service-learning participation is associated with a large increase in dental students' empathy toward community service](service-learning-empathy-increase-dental-students.md) — related
 - [Within the experimental group, POESPBEE produced significant gains in attitudes and behaviors that were maintained at follow-up, with large within-group effect sizes](poespbee-within-group-gains-maintained-followup.md) — related

@@ -43,7 +43,8 @@ Systematic review of 11 studies (4 RCTs, 7 single-group pretest–posttest) of v
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In surgical training, video-based coaching produces significantly larger improvement in technical skill from baseline to final assessment than control conditions](vbc-larger-change-scores-baseline.md) — the general claim this finding bears on, with the studies behind it
 - [Video review improves resident behaviours in clinical practice (Kirkpatrick level 3), including leadership, prescribing accuracy and communication](video-review-kirkpatrick-level-3-behaviour.md) — a narrower finding that bears on this claim
 - [Video review improves patient outcomes (Kirkpatrick level 4) in the single study reporting this level](video-review-kirkpatrick-level-4-patient-outcome.md) — a narrower finding that bears on this claim

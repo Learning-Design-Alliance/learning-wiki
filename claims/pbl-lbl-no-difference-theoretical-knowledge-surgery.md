@@ -43,8 +43,9 @@ Meta-analysis of five articles (6 studies) of theoretical knowledge, 870 cases (
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Four meta-analyses, all carried out in China, found PBL more effective than lecture-based learning for knowledge and other skills](chinese-meta-analyses-favor-pbl.md) — the general claim this finding bears on, with the studies behind it
 - [PBL produces better clinical competence than LBL in surgical education (SMD = 0.81)](pbl-better-clinical-competence-than-lbl-surgery.md) — related
 - [PBL and LBL show no significant difference in comprehensive scores in surgical education](pbl-lbl-no-difference-comprehensive-scores-surgery.md) — related
 - [Eight new teaching methods (PBL + CBL, PBL + CP, CBL + WeChat, PBL + WeChat, TBL, PBL, PBL + EBM, CBL) each significantly outperform LBL on residents' theoretical scores](new-methods-outperform-lbl-theoretical-scores.md) — related

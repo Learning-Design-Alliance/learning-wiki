@@ -45,8 +45,9 @@ Repeated-measures ANOVA comparing self-explanation (collapsed across partial and
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — the general claim this finding bears on, with the studies behind it
 - [Students across all conditions demonstrated significant pre-post learning gains on near-transfer physics questions, but not on far-transfer questions](significant-near-transfer-learning-gains-all-conditions.md) — related
 - [Students with better inhibitory control (attention-test executive scores below 46.72 ms) were predicted to score higher on the post-test after the self-explanation game than after the explanatory feedback game](inhibitory-control-threshold-self-explanation-benefit.md) — related
 - [After controlling for highest level completed, students in the self-explanation condition scored higher on near-transfer post-test items than students in the explanatory feedback condition](self-explanation-advantage-near-transfer-controlling-levels.md) — related

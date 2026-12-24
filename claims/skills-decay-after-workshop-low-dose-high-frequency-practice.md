@@ -62,8 +62,9 @@ Synthesis of facility-based studies in Africa and Asia attributing mortality and
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Spaced CPR training is associated with improved skill retention compared with single-session massed instruction](spaced-cpr-training-improves-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Frontline users identify sufficient workshop practice time, adequate simulator ratios, and a system for ongoing practice as key ways to maintain provider skills](hbb-users-practice-and-ongoing-system-priorities.md) — a narrower finding that bears on this claim
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
 - [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skill decay was found 4–6 months after training](hbb-simulation-reduced-mortality-skill-decay.md) — a narrower finding that bears on this claim

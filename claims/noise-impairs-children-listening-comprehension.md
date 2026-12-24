@@ -56,6 +56,19 @@ The review reports this simulated-classroom study found "signiﬁcant impairment
 
 > "Valente et al. (2012) reported signiﬁcant impairments in discourse comprehension in 8- to 12-year-olds due to broadband noise combined with reverberation. The noise effects found in these studies could not be attributed to impaired identiﬁcation."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does noise in or around the classroom hurt children's listening, reading and memory?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **4 distinct studies** (2 review, 2 causal), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Klatte M 2013](https://doi.org/10.3389/fpsyg.2013.00578) | q2 / q3 · review · r3 | i? | this claim; [Chronic aircraft noise exposure is associated with lower reading comprehension in children](chronic-aircraft-noise-lower-reading-comprehension.md) (supports); [Chronic exposure to indoor noise and reverberation at school is associated with poorer chi](chronic-indoor-classroom-noise-reading-prereading.md) (supports); [Meaningful background speech impairs delayed memory for texts in teenagers more consistent](meaningful-speech-impairs-prose-memory-teenagers.md) (qualifies); [In the RANCH study, increasing road traffic noise exposure was associated with enhanced ep](ranch-road-traffic-noise-enhanced-episodic-memory.md) (counts against) |
+| [Gary Rance 2023](https://doi.org/10.1038/s41539-023-00157-y) | q3 · causal · r2 | i? | [Reading fluency development is greater during enclosed-classroom phases than open-plan pha](enclosed-classroom-faster-reading-fluency-development.md) (supports) |
+| [Wetzel N 2014](https://doi.org/10.3389/fpsyg.2014.01000) | q2 · review · r2 | i? | [Children are more susceptible than adults to the effects of environmental noise on cogniti](children-more-susceptible-to-noise-than-adults.md) (supports) |
+| [Levy 2025](https://doi.org/10.1038/s41539-025-00392-5) | q3 · causal · r2 | i? | [Adding construction noise does not significantly affect comprehension accuracy or interest](noise-no-effect-comprehension-interest.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

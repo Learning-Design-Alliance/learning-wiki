@@ -43,11 +43,12 @@ Exposure-only comparison condition in the cluster randomized trial; comparison c
 
 ## Discussion
 
-
 ## Learner Variables
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Dialogic reading styles significantly increase children's word learning from shared storybook reading relative to non-dialogic styles](dialogic-reading-style-moderates-word-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Embedded vocabulary lessons in prerecorded storybooks produce large vocabulary learning gains relative to hearing the same stories without lessons](embedded-lessons-vocabulary-gains-story-friends.md) — related
 - [Preschoolers hearing stories with embedded vocabulary and comprehension lessons did not score significantly higher on story comprehension than children hearing the stories alone](no-comprehension-effect-asc.md) — related
 - [Vocabulary learning under embedded instruction declined over the course of the school year](vocabulary-learning-decline-over-units.md) — related

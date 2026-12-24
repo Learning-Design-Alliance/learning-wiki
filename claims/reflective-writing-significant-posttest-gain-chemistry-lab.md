@@ -40,8 +40,9 @@ Pre-/post-intervention study of 382 first-semester pharmacy and health sciences 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](reflective-practice-evidence-mixed-in-professional-education.md) — the general claim this finding bears on, with the studies behind it
 - [Students taught with a cooperative learning strategy scored significantly higher on laboratory reports than students taught with an individualistic strategy in a general chemistry laboratory course](cooperative-learning-higher-lab-report-scores-chemistry.md) — related
 - [The cooperative group scored significantly higher than the individualistic group on the final semester examination in the general chemistry laboratory course](cooperative-group-higher-final-exam-chemistry-lab.md) — related
 - [Mobile learning applications improve undergraduate academic achievement compared with traditional lecture-based instruction](mobile-learning-improves-achievement-quasi-experiment.md) — related

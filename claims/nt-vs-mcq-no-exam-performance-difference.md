@@ -43,8 +43,9 @@ Cluster-randomised controlled crossover trial of 173 first-year physiotherapy st
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student-generated MCQ writing shows mostly positive effects on medical students' learning in terms of both perception and performance, with some countervailing results](mcq-writing-positive-learning-medical-students.md) — the general claim this finding bears on, with the studies behind it
 - [The absence of an exam-performance difference is interpreted via distinct cognitive pathways: NT supporting organisation and rehearsal, MCQ creation demanding deeper generative processing offset by higher cognitive load for novices](cognitive-accounts-of-null-nt-mcq-difference.md) — related
 - [Students who began the sequence with MCQ creation showed a higher preference for the MCQ method than those who began with note-taking](mcq-first-order-increases-mcq-preference.md) — related
 - [Students strongly preferred note-taking over MCQ creation as a learning-support method when forced to choose one](students-prefer-note-taking-over-mcq.md) — related

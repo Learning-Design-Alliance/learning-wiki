@@ -45,7 +45,7 @@ Meta-analytic moderator analysis of program characteristics across the 24 includ
 
 ## Related Claims
 
-- [The evidence base for school mindfulness interventions is promising but too variable for definitive practice recommendations](mbi-evidence-base-variability-limitation.md) — the general claim this finding bears on, with the studies behind it
+- [School mindfulness programmes share common practices but vary a lot in how they are carried out, for example in length](mbi-evidence-base-variability-limitation.md) — the general claim this finding bears on, with the studies behind it
 - [Mindfulness interventions delivered during late adolescence (15–18) show the largest effects on youth mental health and well-being outcomes](mindfulness-late-adolescence-largest-effects.md) — related
 - [School-based mindfulness interventions produce small-to-moderate significant pre-post improvements in youth mental health and well-being compared to control groups](school-mindfulness-small-moderate-effect-youth-mental-health.md) — a broader claim this one bears on
 - [The mental health effects of school mindfulness programs varied with students' age, the kind of activities and who led them](individual-differences-program-characteristics-shape-mindfulness-effectiveness.md) — related

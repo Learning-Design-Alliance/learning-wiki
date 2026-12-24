@@ -19,7 +19,7 @@ This routine provides a structured approach to using worked examples in teaching
 
 ## Design Implications
 
-The routine addresses the central failure mode of example-based learning: learners skim a completed solution, experience fluency, and mistake recognition for understanding [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [-S]. By inserting discussion and self-explanation prompts between reading and independent practice, the routine forces learners to reconstruct the reasoning behind each step, which builds schemas more effectively than silent study [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [+S].
+The routine addresses the central failure mode of example-based learning: learners skim a completed solution, experience fluency, and mistake recognition for understanding [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](../claims/worked-examples-with-practice-improve-transfer.md) [-S]. By inserting discussion and self-explanation prompts between reading and independent practice, the routine forces learners to reconstruct the reasoning behind each step, which builds schemas more effectively than silent study [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](../claims/worked-examples-with-practice-improve-transfer.md) [+S].
 
 ### Context
 #### Requirements

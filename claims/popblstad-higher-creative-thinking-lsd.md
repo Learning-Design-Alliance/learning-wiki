@@ -44,11 +44,12 @@ LSD posthoc test following ANCOVA on corrected average creative thinking scores 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Creativity](../learner-variables/creativity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Hybrid-PjBL produces significantly higher creative thinking skills than conventional instruction in preservice teacher education](hybrid-pjbl-higher-creative-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [Learning Model Effect Critical Creative Thinking Ancova](learning-model-effect-critical-creative-thinking-ancova.md)
 - [POPBLSTAD showed high effect sizes for creative thinking versus STAD (0.66), POPBL (0.55), and conventional learning (0.83)](popblstad-creative-thinking-effect-sizes-high.md) — possibly the same claim (merge candidate)
 - [POPBLSTAD integration produced higher critical thinking scores than STAD, POPBL, and conventional learning](popblstad-higher-critical-thinking-lsd.md) — related

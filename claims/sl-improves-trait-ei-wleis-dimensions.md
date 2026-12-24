@@ -44,11 +44,12 @@ Mixed between-within ANOVA analysis contrasting students who completed the six-m
 
 ## Discussion
 
-
 ## Learner Variables
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](service-learning-improves-civic-and-personal-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [WLEIS and ARP scores did not differ significantly by gender, years of study or age in either group](no-demographic-differences-ei-aq-scores.md) — related
 - [Business undergraduates at one Hong Kong university who chose a six-month service learning programme improved more on all four CO2RE adversity quotient domains than non-participants (non-randomised comparison)](sl-improves-adversity-quotient-co2re.md) — related
 - [Self-emotional appraisal is the emotional intelligence dimension most strongly correlated with humanistic care competence (r = 0.402)](self-emotional-appraisal-strongest-correlation.md) — related

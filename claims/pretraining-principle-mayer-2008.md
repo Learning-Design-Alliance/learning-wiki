@@ -92,7 +92,7 @@ Both independent studies favour pretraining, but neither repeats the original te
 
 - [Multimedia design principles improve learning by g = 0.38 on average across the 11 largest reviews, an effect the authors call moderate, with large differences between principles](multimedia-design-principles-improve-learning-overall.md) — the general claim this finding bears on, with the studies behind it
 - [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](pretraining-improves-transfer.md) — related
-- [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](part-task-practice-reduces-load-for-novices.md) — related
+- [Learners new to a complex task tend to rate its load or complexity lower when they study its parts before the whole, with mixed results on tests](part-task-practice-reduces-load-for-novices.md) — related
 - [Pre-training before the animation outperformed identical training after it on pump transfer in Experiment 3](pretraining-order-effect-pump-transfer.md) — a narrower finding that bears on this claim
 - [Pre-training improved retention in Experiments 1 and 2 but not in Experiment 3](pretraining-retention-benefit-mixed-across-experiments.md) — related
 - [Component-model pre-training improved problem-solving transfer from narrated animations in Experiments 1 and 2](pretraining-transfer-benefit-brakes-experiments-1-2.md) — one of the original experiments behind the summary

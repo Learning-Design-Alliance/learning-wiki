@@ -43,8 +43,9 @@ Multisite individually randomised controlled trial in English secondary schools;
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Intelligent tutoring raised test scores by a median of 0.66 standard deviations over conventional instruction across 50 controlled evaluations](its-meta-analysis-median-es-066-sd.md) — the general claim this finding bears on, with the studies behind it
 - [Greater Medly engagement was positively associated with post-test attainment, treated as exploratory rather than causal](medly-engagement-attainment-associational.md) — related
 - [Implementation varied substantially across teacher trials, and business-as-usual revision was often already technology-rich](medly-implementation-varied-technology-rich-control.md) — related
 - [Positive subject-specific effects of Medly in Physics, Chemistry and Biology, with no evidence the effect differed across subjects](medly-positive-effects-all-three-science-subjects.md) — a narrower finding that bears on this claim

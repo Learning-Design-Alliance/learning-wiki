@@ -43,8 +43,9 @@ Independent-samples t-tests comparing the field-independent (n=17) and field-dep
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Field-independent students show higher problem-solving ability than field-dependent students in junior high social studies](field-independent-higher-problem-solving-than-field-dependent.md) — the general claim this finding bears on, with the studies behind it
 - [Input flood benefits field-dependent learners over control only on the immediate post-test, not the delayed post-test](field-dependent-input-flood-benefit-immediate-only.md) — related
 - [Field-independent learners in the input flood group outperform field-independent control learners on both post-tests](field-independent-input-flood-vs-control.md) — related
 - [Input flood treatment improves EFL learners' collocation knowledge relative to regular instruction in both immediate and delayed post-tests](input-flood-improves-collocation-knowledge-short-and-long-term.md) — a broader claim this one bears on

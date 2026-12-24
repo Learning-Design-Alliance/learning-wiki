@@ -44,8 +44,9 @@ Between-group ANCOVA on post-intervention scores of 40 synchronous-online and 44
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Post-intervention academic motivation was significantly higher for dental students taught with the jigsaw method than for those taught with tutorials, with no baseline difference between groups](jigsaw-tutorial-academic-motivation-postintervention.md) — the general claim this finding bears on, with the studies behind it
 - [Synchronous online classes produced no significant change in intrinsic or extrinsic academic motivation before and after the intervention](synchronous-online-no-motivation-change.md) — related
 - [Both intrinsic and extrinsic dimensions of academic motivation increased significantly in the flipped-jigsaw group (p = 0.003 and p = 0.031)](flipped-jigsaw-intrinsic-extrinsic-dimensions-increased.md) — a narrower finding that bears on this claim
 - [Nursing students' self-reported academic motivation was significantly higher after nine online flipped-jigsaw sessions than before (p = 0.002)](flipped-jigsaw-increased-total-academic-motivation.md) — a narrower finding that bears on this claim

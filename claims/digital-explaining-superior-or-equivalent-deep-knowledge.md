@@ -43,8 +43,9 @@ The authors report that "learning by digital explaining was superior (Experiment
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Learners' level of extraversion significantly moderates the benefits of learning by digital explaining regarding deep-level knowledge](extraversion-moderates-digital-explaining-benefits.md) — related
 - [Restudying lecture slides led to better surface-level knowledge on an immediate test than explaining the lecture in a digital message](restudy-fosters-surface-level-knowledge.md) — related
 - [The modality of oral explaining (audio + video vs. audio only) does not substantially affect learning outcomes in learning by digital explaining](modality-of-oral-explaining-no-substantial-difference.md) — related

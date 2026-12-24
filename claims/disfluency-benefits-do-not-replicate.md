@@ -41,6 +41,20 @@ The authors' synthesis of the six special-issue studies, which collectively exam
 
 > "The conclusion from the impressive body of research reported in this special issue seems inescapable: The remarkable and intriguing benefits of disfluency reported by Diemand-Yauman et al. do not replicate, at least not in any general way."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does making text harder to read lead learners to process it more deeply and learn more?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **5 distinct studies** (3 review, 2 causal), `q2`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Bjork 2016](https://doi.org/10.1007/s11409-016-9156-8) | q2 / q3 · review · r2 | i? | this claim; [Disfluency does not automatically elicit effortful processing; test expectancy improves re](disfluency-no-effect-test-expectancy.md) (supports); [Disfluency benefits retention and comprehension only for learners with high working memory](disfluency-benefits-high-working-memory-only.md) (qualifies) |
+| [Tim Kühl & Alexander Eitel 2016](https://doi.org/10.1007/s11409-016-9154-x) | q2 · review · r2 | i? | [All 13 special-issue studies failed to show overall better performance due to disfluency](thirteen-studies-null-disfluency-performance.md) (supports) |
+| [Melina Klepsch 2020](https://doi.org/10.1007/s11251-020-09502-9) | q3 · causal · r1 | i? | [GCL-raising activations did not improve learning outcomes: neither prompted imagination no](gcl-activation-no-task-performance-effect.md) (supports) |
+| [Sophia C. Weissgerber 2024](https://doi.org/10.1007/s11409-023-09366-7) | q3 · causal · r2 | i? | [In a pre-registered direct replication (N = 96), the disfluency × WMC interaction did not ](replication-null-wmc-disfluency-interaction-retention.md) (supports) |
+| [Muhmenthaler MC 2023](https://doi.org/10.3389/fcogn.2023.1125700) | q3 · review · r2 | i? | [Perceptual disfluency effects on memory are inconsistent and moderated by cognitive load: ](disfluency-memory-load-moderated.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

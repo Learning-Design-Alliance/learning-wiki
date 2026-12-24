@@ -43,7 +43,7 @@ Building on the finding that perspectives evolved from merit-based to systemic t
 
 - [Some physicians' perspectives evolved from individualistic merit-based frameworks toward systemic understanding through patient care, educational and professional experiences](../claims/perspective-evolution-toward-systemic-understanding.md) [+W]
 - [Supporters and non-supporters of race-conscious admissions differed in whether they viewed race and socioeconomic status as intertwined structural forces or separate variables](../claims/intersectional-versus-separate-race-ses-views.md) [+W]
-- [Building Empathy Improves Intergroup Attitudes](../claims/building-empathy-improves-intergroup-attitudes.md) [+S]
+- [Inducing empathy or teaching perspective-taking improves self-reported attitudes toward outgroups in several experiments, though publication bias and mostly light-touch tests leave the usual size of the effect uncertain](../claims/building-empathy-improves-intergroup-attitudes.md) [+S]
 
 ## Related Strategies
 

@@ -5,6 +5,26 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-24 · Study tables for every design page, 114 study records, question pages, and a checking standard
+
+- **1,335 study tables, from 480.** 98% of claims rest on one study, so a designer reading one claim met one result. For each of the 306 principle and pattern pages an agent read every claim the page cites
+  (11,300 in no table), searched for null and contrary results, and grouped what tests one question under the claim that answers it most generally (`scripts/install_synthesis_specs.py` folds the groupings into
+  `eval/synthesis/`; the rule is three distinct studies or no table). About 10,000 claims now sit in a table.
+- **Every new table was judged blind by a second reader**: shown the general claim's evidence with its title withheld, they wrote what it shows, then coded each member's direction without seeing the first reader's.
+  The two agreed on 85% of 8,160 placements and were opposite on 5. A member the second reader said does not test the question was taken out; where directions differed the member is `~`. 28 tables were dropped.
+- **The read-back caught 251 titles wider than their evidence.** Two models then read the full entry, quotations included: 166 retitled to what the reader found, 47 objections dismissed, the rest left as they
+  are and recorded (`eval/readback/hubs.ndjson`).
+- **Reported problems settled**: 462 claims the readers flagged gave 96 merges of one finding written twice, 89 retitles, 55 corrections, 29 citations taken off pages they are not about, 13 markers. The rest needed
+  nothing. `merge_claims.py` now relinks once for a whole list (it took 25 seconds a pair).
+- **`disagreements.md`** (generated, `build_disagreements.py`): the questions on which at least two studies stand on each side, and the tables of eight or more studies with no contrary result, where a search for
+  nulls would teach most. `eval/readback/no-general-claim.json` holds 148 questions several studies bear on with no claim general enough to head a table.
+- **Study records**: 114 of the 120 studies design pages rely on most now have a record in `observations/` (376 studies, 3,993 results). Six had only a preview page or no usable result.
+- **`questions/`**: 52 plain-language pages for people who are not researchers. One agent wrote each and another tested it as a reader, then checked its statements: about 900 checked, 109 minor faults and 30
+  misleading ones, all fixed. The fixes have not had a second check.
+- **A checking standard, worked out and never declared** (`scripts/page_standard.py`, shown on `checks.md`). It, the read-back and the rule that a check lapses when what it checked changes come from the
+  standard of the mathematics library `formal-math-library/quantum-topology`.
+- A claim in a study table is exempt from Tier B pruning: it is often the null result.
+
 ## 2026-12-24 (evening) · Recovered articles read, study tables unstuck, and the claims designs lean on re-judged
 
 - **The 232 open copies found by the "could not open" search are used up.** 88 were articles whose claims had already been checked against the full text this week; 136 new ones were

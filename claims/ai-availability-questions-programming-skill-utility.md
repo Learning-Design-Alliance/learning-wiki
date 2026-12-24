@@ -59,7 +59,7 @@ In the same utility-value section, seven students maintained programming was ess
 
 
 ## Related Claims
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Some students described confidence in programming that depended on AI being available](ai-dependent-confidence-expectancy.md) — related
 - [Peer AI use diminished some students' sense of their own effort's value through social comparison, independent of their own AI use](peer-ai-use-social-comparison-devalues-effort.md) — related
 - [Computing students often voiced fear about AI's impact on their careers, and some described peers who care more about the degree than the learning](career-fear-apathy-outcomes-over-process.md) — possibly the same claim (merge candidate)

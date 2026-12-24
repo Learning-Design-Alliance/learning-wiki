@@ -48,9 +48,9 @@ The review reports, citing Barnett (1998), that self-regulated reading strategie
 - [Self-Regulation](../learner-variables/self-regulation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — a broader claim this one bears on
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — a broader claim this one bears on
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — a broader claim this one bears on
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — a broader claim this one bears on
 - [Self Regulated Learning Predicts Achievement](self-regulated-learning-predicts-achievement.md) — a broader claim this one bears on
 - [Students' SRL profile under automated scoring was uneven, and only Execution-and-Monitoring was significantly associated with score gains](srl-uneven-only-execution-monitoring-predicts-gains.md) — related
-- [Strategy Instruction Improves Academic Performance](strategy-instruction-improves-academic-performance.md) — a broader claim this one bears on
+- [Training school students in self-regulated learning has a medium average effect across performance, strategy use and motivation combined](strategy-instruction-improves-academic-performance.md) — a broader claim this one bears on

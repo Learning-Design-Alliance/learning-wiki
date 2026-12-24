@@ -44,6 +44,7 @@ Eight-week study with 7 Physics I students using tutorial-based interactive inst
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students answered questions requiring coordination of two or more representations less accurately than questions answerable from a single representation](coordination-of-two-representations-correctless.md) — the general claim this finding bears on, with the studies behind it
 - [Sensorimotor action supports learning when it makes concept-relevant relations easier to process](action-helps-when-concept-relevant-relations-easier.md) — related

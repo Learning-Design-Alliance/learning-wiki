@@ -41,7 +41,7 @@ The authors' design recommendations for MOOC providers are to implement a fully 
 
 - [Active KSX behaviors (stock trading, initiating and replying to discussions) reduce dropout hazard in discrete-time survival analysis](../claims/ksx-activity-reduces-dropout-hazard.md) [+W]
 - [KSX participants score higher on the MOOC final exam (M = 25.33 vs 24.26), an effect persisting after matching](../claims/ksx-participation-higher-exam-grades.md) [+W]
-- [KSX participation is associated with substantially higher MOOC completion rates (64.9% vs 6.4%), persisting after propensity score matching](../claims/ksx-participation-higher-mooc-completion.md) [+W]
+- [In one management MOOC, students who chose to join the KSX completed far more often than others (64.9% against 6.4%), a gap that may reflect who joined](../claims/ksx-participation-higher-mooc-completion.md) [+W]
 - [KSX participants perceive the platform as simultaneously collaborative and competitive (coopetitive)](../claims/ksx-perceived-coopetitive.md) [+W]
 - [MOOC∩KSX students interact far more in forums than MOOC-only students on both platforms](../claims/ksx-students-more-forum-interaction.md) [+W]
 - [Large-scale online platforms can run continuously-randomized trials across thousands of participants varying dozens or hundreds of parameters (per the article, citing prior work)](../claims/large-scale-platforms-randomized-trials.md) [+W]

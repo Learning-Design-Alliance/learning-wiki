@@ -48,7 +48,7 @@ Narrative review reporting Walton, Murphy, and colleagues' trial among students 
 - [Belonging](../learner-variables/belonging.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — related
+- [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](belonging-interventions-improve-outcomes.md) — related
 - [The customized belonging intervention increased socially disadvantaged students' continuous enrollment over one and two years at a broad-access university.](customized-belonging-intervention-persistence-gains.md) — related
 - [Prematriculation lay theory interventions cut the first-year full-time enrollment gap at a public flagship university by 40%](lay-theory-cut-public-university-enrollment-gap-40-percent.md) — related
 - [Wise interventions are predicted to be most potent at the intersection of vulnerability to negative views and contexts affording adaptive views](vulnerability-opportunity-intersection-potency.md) — a broader claim this one bears on

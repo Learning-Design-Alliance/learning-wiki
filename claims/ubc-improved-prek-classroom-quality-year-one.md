@@ -43,8 +43,9 @@ Cluster-randomized trial of 64 schools serving mainly low-income families, rando
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher coaching programs improve teachers' instructional practice by a pooled 0.49 SD across 43 causal studies](coaching-pooled-instruction-effect-0-49-sd.md) — the general claim this finding bears on, with the studies behind it
 - [Providing books and a single workshop without ongoing coaching did not improve prekindergarten classroom quality](minimal-books-workshop-intervention-insufficient.md) — related
 - [Two years of preschool teacher workshops and coaching in Chile produced no reliable difference in children's language, literacy or socioemotional skills, although observed classroom quality rose](ubc-no-significant-child-outcomes.md) — related
 - [Preschool classrooms in the validation sample scored lowest on Instructional Support relative to Emotional Support and Classroom Organization](ece-sample-instructional-support-lowest-class-domain.md) — related

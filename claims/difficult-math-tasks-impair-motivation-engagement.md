@@ -41,6 +41,21 @@ MANCOVA in a randomized 2x2 experiment with 479 fourth graders; difficulty main 
 
 > "Difficulty level had a significant effect in the expected direction on all outcome 10 variables, except for the non-significant effect on autonomy satisfaction. Children solving the 11 more difficult exercises r eported more autonomy and competence frustration and less 12 competence satisfaction, they felt more irritated and perceived the exercises to be less enjoyable 13 and interesting."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do harder tasks lower learners' interest and willingness to take them on?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (3 causal, 2 qualitative, 1 associational), `q1`–`q3`, 2 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Baten 2020](https://doi.org/10.1037/edu0000444) | q3 · causal · r3 | i2 | this claim |
+| [Koskinen 2023](https://doi.org/10.1016/j.compedu.2022.104694) | q3 · causal · r2 | i1; i? | [Major downward difficulty adaptation increases situational interest in game-based math lea](difficulty-adaptation-strength-direction-situational-interest.md) (supports) |
+| [Jie Liu 2025](https://doi.org/10.1038/s41539-025-00343-0) | q2 · associational · r2 | i? | [When math problems were hard, people with high math anxiety accepted significantly fewer o](hma-avoid-high-difficulty-math-acceptance.md) (qualifies) |
+| [Bobby Hoffman 2010](https://doi.org/10.1007/s11423-009-9134-9) | q2 · qualitative · r2 | i? | [In gamers' interview reports, sustained gaming engagement appeared closely related to cont](optimal-challenge-sustains-gaming-engagement.md) (qualifies) |
+| [Kokarida 2026](https://doi.org/10.1007/s11251-026-09780-9) | q1 · qualitative · r? | i? | [Students perceive manageable challenge matched to their skills, with a sense of accomplish](challenge-accomplishment-fun-primary.md) (qualifies) |
+| [Ines Zeitlhofer 2026](https://doi.org/10.1007/s11251-026-09807-1) | q3 · causal · r? | i? | [Task complexity and desirable difficulties do not significantly affect intrinsic interest ](complexity-and-difficulty-no-effect-self-task-perception.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

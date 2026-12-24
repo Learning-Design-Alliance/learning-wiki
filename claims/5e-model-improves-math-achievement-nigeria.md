@@ -43,8 +43,9 @@ Four senior secondary schools in Ibadan, Nigeria, were randomly assigned, two to
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The 5E and related instructional models significantly improve pre-K–12 science achievement (g = 0.82)](5e-model-improves-science-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Nigerian secondary students in two schools taught mathematics with the 5E model reported more interest in mathematics afterwards than students in two schools taught traditionally](5e-model-improves-math-interest-nigeria.md) — related
 - [In a quasi-experiment with 40 fifth-grade girls in Kermanshah, Iran, those taught science through inquiry-based instruction supported by the 5E learning cycle achieved significantly higher post-test scores than those taught by traditional methods](5e-inquiry-higher-achievement-than-traditional.md) — related
 - [5E-model teaching of lamp brightness produced higher posttest achievement than traditional teaching in a quasi-experiment with 62 11th-grade students](5e-model-lamp-brightness-posttest-achievement.md) — a narrower finding that bears on this claim

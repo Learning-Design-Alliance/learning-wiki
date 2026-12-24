@@ -41,7 +41,7 @@ Beyond matching styles, the article recommends intervention by assisting student
 ## Claims
 
 - [Learning style/teaching style congruency is related to academic performance and to student evaluations of the course and instructor, and S–N preference discrepancy appears to contribute to student dissatisfaction](../claims/mbti-congruency-performance-evaluations.md) [~W]
-- [Learning Styles Matching Does Not Improve Learning](../claims/learning-styles-matching-does-not-improve-learning.md) [+S]
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](../claims/learning-styles-matching-does-not-improve-learning.md) [+S]
 - [Strong unmet learning-style preferences produce stronger negative effects on performance than moderate or weak unmet preferences](../claims/strong-preferences-stronger-mismatch-effects.md) [-W]
 
 ## Related Strategies

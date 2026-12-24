@@ -65,7 +65,7 @@ The review reports, citing Robb and Rosenbaum's 2023 study through situated lear
 
 ## Related Claims
 - [Feedback from multiple sources, peer assessment, SA format, and learner/teacher training are key factors informing medical students' self-assessment practices](informing-factors-of-medical-self-assessment.md) — related
-- [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) — related
+- [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](self-assessment-improves-self-regulated-learning.md) — related
 - [Regular self-assessment enhances knowledge, clinical and surgical performance, and non-technical skills in medical learners](sa-enhances-learning-level-outcomes.md) — related
 - [Self-assessment overestimates ultrasound skills relative to external examination, while meta-analyses show moderate self-assessment accuracy overall](self-assessment-overestimates-ultrasound-skills.md) — reports the opposite
 - [Trainees who overestimated themselves were rated less competent by the expert](overestimators-rated-less-competent.md) — related

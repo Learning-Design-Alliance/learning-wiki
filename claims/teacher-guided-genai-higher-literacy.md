@@ -42,8 +42,9 @@ Quasi-experimental ANCOVA of 102 pre-service teachers in three intact classes (n
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-directed and instruction-based learning showed no significant difference in knowledge or performance at the end of year two in physical therapy education](sdl-ibl-equal-study-outcomes-pt.md) — the general claim this finding bears on, with the studies behind it
 - [After controlling for pretest achievement, Treatment students scored significantly higher on posttest mathematics achievement than Control students, with an adjusted mean difference of 5.15 points](cognitively-grounded-blended-math-higher-posttest.md) — related
 - [Self-directed GenAI use does not significantly differ from traditional instruction on posttest Teaching Self-efficacy](self-directed-genai-no-efficacy-gain.md) — related
 - [Self-directed GenAI use does not significantly differ from traditional instruction on posttest GenAI literacy](self-directed-genai-no-literacy-gain.md) — related

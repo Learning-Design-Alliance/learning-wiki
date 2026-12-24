@@ -1,7 +1,7 @@
 ---
 type: claim
-title: TBL improves some nursing core competencies (clinical competence, self-leadership, communication, self-directed learning) but effects on problem-solving and critical thinking are mixed across trials
-description: TBL improves some nursing core competencies (clinical competence, self-leadership, communication, self-directed learning) but effects on problem-solving and critical thinking are mixed across trials
+title: "In a review of six studies, TBL was favoured over lectures on some competencies in one trial, while results for problem-solving were mixed"
+description: "In a review of six studies, TBL was favoured over lectures on some competencies in one trial, while results for problem-solving were mixed"
 id: tbl-competency-effects-mixed
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# TBL improves some nursing core competencies (clinical competence, self-leadership, communication, self-directed learning) but effects on problem-solving and critical thinking are mixed across trials
+# In a review of six studies, TBL was favoured over lectures on some competencies in one trial, while results for problem-solving were mixed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r3` · `q3`
@@ -59,6 +59,22 @@ Zhang Q, Tang X, Zhao Y and Wang Z. (2023). Team-based learning vs. lecture-base
 Same review synthesis: problem-solving was reported in three studies; Lee et al. found "similar problem-solving ability scores between TBL and LBL groups (p = 0.431)", while Yang and Kim studies favored TBL. Equivalence was not tested.
 
 > "While Lee et al.' study found similar problem-solving ability scores between TBL and LBL groups (p = 0.431)."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does team-based learning build self-directed learning, communication and problem solving more than lectures do?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **7 distinct studies** (3 causal, 3 quant-synthesis, 1 review), `q2`–`q3`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Zhang Q 2023](https://doi.org/10.3389/fpubh.2022.1044014) | q3 · review · r3 | i? | this claim |
+| [Lee Sunhee 2021](https://doi.org/10.4069/kjwhn.2021.11.16) | q2 · causal · r2 | i? | [Nursing students' self-reported self-directed learning ability rose more with TBL than wit](tbl-improves-self-directed-learning-nursing.md) (supports); [Nursing students' self-reported problem-solving ability in high-risk pregnancy nursing ros](tbl-improves-problem-solving-high-risk-pregnancy.md) (qualifies); [Nursing students' self-reported communication ability did not rise significantly more afte](tbl-no-communication-effect-three-sessions.md) (counts against) |
+| [Chen Minjian 2018](https://doi.org/10.1186/s12909-018-1179-1) | q3 · quant-synthesis · r2 | i3 | [Students taught with TBL rated their self-directed learning skill higher than students tau](tbl-increases-learning-skill.md) (supports) |
+| [Fu Jie 2026](https://doi.org/10.1186/s12909-026-09468-1) | q3 · quant-synthesis · r2 | i3 | [In Chinese neurology education, TBL alone or combined with other methods is associated wit](tbl-improves-self-study-communication-teamwork.md) (supports) |
+| [Lang Bingchen 2019](https://doi.org/10.1186/s12909-019-1724-6) | q3 · quant-synthesis · r2 | i? | [More TBL than LBL students report that their pedagogy greatly developed their self-study a](tbl-increases-self-study-ability-questionnaires.md) (supports); [More TBL than LBL students report that their pedagogy greatly enhanced their communication](tbl-enhances-communication-skills-questionnaires.md) (supports) |
+| [Kang 2021](https://doi.org/10.1186/s12909-021-02508-y) | q3 · causal · r1 | i? | [The FC with TBL blended learning group showed a much larger improvement in problem-solving](fc-tbl-improved-problem-solving.md) (qualifies) |
+| [Huang 2025](https://doi.org/10.3390/educsci15091207) | q2 · causal · r1 | i? | [Students taught a large general education course with team-based learning reported slightl](team-based-learning-large-class-higher-self-reported-self-monitoring-than-lecture.md) (supports) |
+<!-- synthesis:end -->
 
 ## Discussion
 

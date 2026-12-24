@@ -46,7 +46,7 @@ Randomised controlled experiment with 195 postgraduate students in a 13-week app
 
 ## Related Claims
 - [Even with the guide, few comments displayed all five S.P.A.R.K. traits, showing limited comprehensive feedback ability](comprehensive-feedback-remains-limited.md) — related
-- [The guide increased the percentage of feedback comments displaying at least one S.P.A.R.K. quality trait](feedback-guide-increases-spark-trait-presence.md) — related
+- [Students trained to give feedback wrote a higher percentage of comments with traits of high-quality feedback than untrained students, though no test of the difference is reported](feedback-guide-increases-spark-trait-presence.md) — related
 - [The guide increased co-occurrence of multiple S.P.A.R.K. traits within a single feedback comment](feedback-guide-increases-trait-co-occurrence.md) — related
 - [Specific feedback was the most common trait and actionable feedback the least common in both trained and untrained groups](specific-most-actionable-least-trait.md) — related
 - [Detailed reflection instructions produced longer comments than general instructions in an online experiment](detailed-instructions-longer-comments-online.md) — related

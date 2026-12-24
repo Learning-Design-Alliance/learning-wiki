@@ -1,0 +1,619 @@
+# Höbaus & Schmidmaier (2025): individual against group reflection in two large medical lectures, Vienna.
+#
+# Quasi-experimental cross-over of two student groups. Both conditions reflected; there was no group without
+# reflection, so the study tests the added value of peer interaction and not whether reflection helps.
+# Results are printed per lecture, so each lecture and time is its own observation.
+#
+# The scores are printed as "0.47 ± 0.27" without saying what the second figure is; it is kept in the notes and
+# not entered as an SD. The article does not print how many students answered at the end of the lectures, nor the
+# t values or their degrees of freedom, so it cannot be told whether the tests ran over students or questions.
+
+schema_version: 2
+study:
+  key: hobaus-2025
+  citation: Höbaus, C., & Schmidmaier, R. (2025). Individual and group reflection in lecture-based large groups
+    lead to comparable learning success. Wiener klinische Wochenschrift, 138(5–6), 179–185.
+  doi: 10.1007/s00508-025-02610-x
+  design:
+    family: quasi-experimental
+    design_detail: Cross-over of two pseudo-randomized student groups formed by the central administration. Group
+      A had lecture 1 with group reflection and lecture 2 with individual reflection; group B the reverse. Each
+      comparison is between the two groups within one lecture, by unpaired t-test because the anonymous responses
+      could not be matched. No condition without reflection.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: reflective-practice-evidence-mixed-in-professional-education
+  bearing: qualifies
+  anchor: höbaus-schmidmaier-2025
+evidence_base:
+  unit: participants
+  size:
+    value: 656
+    unit: participants
+  additional_sizes:
+  - value: 285
+    unit: participants
+    note: students in group A as allocated
+  - value: 371
+    unit: participants
+    note: students in group B as allocated
+  - value: 115
+    unit: participants
+    note: students with complete results in the voluntary follow-up
+  - value: 18
+    unit: items
+    note: multiple-choice questions, nine per lecture
+  population:
+    description: All registered fourth-year students of the six-year medical curriculum at the Medical University
+      of Vienna.
+    age_or_stage: Fourth year of undergraduate medical education
+    age: unreported
+  context:
+    setting: Two successive mandatory large-group medicine lectures, 15 minutes apart, given by the same teacher
+      with the same material; three case-based topics of 10 to 12 minutes per lecture, on content already taught
+      in earlier theoretical lectures.
+  arms:
+  - id: individual-reflection
+    description: Two minutes after each topic to process the information and make personal notes alone, on a prompt
+      asking what was learned and what still needs thought.
+    elements:
+    - term: individual reflection
+      anchors:
+      - elements/individual-reflection
+    dose:
+      amount: 3
+      unit: reflection phases of 2 minutes per lecture
+    delivery:
+      grouping: individual
+      role: core-curriculum
+      basis: inferred
+  - id: group-reflection
+    description: 'Two minutes after each topic, same prompt, following think-pair-share: reflect alone, compare
+      with neighbours, share with the whole hall through an audience response system.'
+    elements:
+    - term: group reflection (think-pair-share)
+      anchors:
+      - elements/reflection
+      - strategies/think-pair-share-three-phase-strategy
+    dose:
+      amount: 3
+      unit: reflection phases of 2 minutes per lecture
+    delivery:
+      grouping: mixed
+      role: core-curriculum
+      basis: inferred
+    implementation_notes:
+    - Participation in the share part reached at most 40 to 47%
+comparisons:
+- id: gr-vs-ir
+  kind: between-groups
+  index_arm: group-reflection
+  reference_arm: individual-reflection
+  description: Group against individual reflection within one lecture, between the two student groups; roles swapped
+    in the other lecture.
+- id: instrument
+  kind: none
+  description: A property of the test; no contrast.
+observations:
+- id: gr-vs-ir-l1-end-of-lecture
+  comparison_ref: gr-vs-ir
+  outcome:
+    construct: Recall of lecture content, lecture 1
+    source_language: memory retention
+    measure: Nine type A multiple-choice questions on lecture 1 (three per case-based topic)
+    scale: mean MCQ score, proportion correct
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the lecture
+  result:
+    measure_type: other
+    statistic: Student's unpaired t-test (t value not printed)
+    p_value: '0.867'
+    descriptives: IR 0.47 ± 0.27 vs GR 0.49 ± 0.31
+    interpretation: No statistically significant difference between individual and group reflection.
+    note: No effect size, interval or equivalence test is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The number of students who answered is not printed; responses were anonymous and varied by
+    question.
+  source_quote: The ARS results between IR and GR measured at the end of the lecture were similar for L1 (0.47 ±
+    0.27 vs. 0.49 ± 0.31, p = 0.867)
+  source_location: Results, Analyses of reflection methods, Short-term
+- id: mean-individual-l1-end-of-lecture
+  arm_ref: individual-reflection
+  outcome:
+    construct: Recall of lecture content, lecture 1
+    source_language: memory retention
+    measure: Nine type A multiple-choice questions on lecture 1 (three per case-based topic)
+    scale: mean MCQ score, proportion correct
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the lecture
+  result:
+    measure_type: mean
+    estimate: 0.47
+    unit: proportion of MCQ correct
+    note: Printed as 0.47 ± 0.27. The article does not say what the figure after the plus-minus sign is, so it is
+      not entered as an SD.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The number of students who answered is not printed; responses were anonymous and varied by
+    question.
+  source_quote: The ARS results between IR and GR measured at the end of the lecture were similar for L1 (0.47 ±
+    0.27 vs. 0.49 ± 0.31, p = 0.867)
+  source_location: Results, Analyses of reflection methods, Short-term
+- id: mean-group-l1-end-of-lecture
+  arm_ref: group-reflection
+  outcome:
+    construct: Recall of lecture content, lecture 1
+    source_language: memory retention
+    measure: Nine type A multiple-choice questions on lecture 1 (three per case-based topic)
+    scale: mean MCQ score, proportion correct
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the lecture
+  result:
+    measure_type: mean
+    estimate: 0.49
+    unit: proportion of MCQ correct
+    note: Printed as 0.49 ± 0.31. The article does not say what the figure after the plus-minus sign is, so it is
+      not entered as an SD.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The number of students who answered is not printed; responses were anonymous and varied by
+    question.
+  source_quote: The ARS results between IR and GR measured at the end of the lecture were similar for L1 (0.47 ±
+    0.27 vs. 0.49 ± 0.31, p = 0.867)
+  source_location: Results, Analyses of reflection methods, Short-term
+- id: gr-vs-ir-l2-end-of-lecture
+  comparison_ref: gr-vs-ir
+  outcome:
+    construct: Recall of lecture content, lecture 2
+    source_language: memory retention
+    measure: Nine type A multiple-choice questions on lecture 2 (three per case-based topic)
+    scale: mean MCQ score, proportion correct
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the lecture
+  result:
+    measure_type: other
+    statistic: Student's unpaired t-test (t value not printed)
+    p_value: '0.971'
+    descriptives: IR 0.49 ± 0.17 vs GR 0.49 ± 0.17
+    interpretation: No statistically significant difference between individual and group reflection.
+    note: No effect size, interval or equivalence test is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The number of students who answered is not printed; responses were anonymous and varied by
+    question.
+  source_quote: as well as L2 (0.49 ± 0.17 vs. 0.49 ± 0.17, p = 0.971)
+  source_location: Results, Analyses of reflection methods, Short-term
+- id: mean-individual-l2-end-of-lecture
+  arm_ref: individual-reflection
+  outcome:
+    construct: Recall of lecture content, lecture 2
+    source_language: memory retention
+    measure: Nine type A multiple-choice questions on lecture 2 (three per case-based topic)
+    scale: mean MCQ score, proportion correct
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the lecture
+  result:
+    measure_type: mean
+    estimate: 0.49
+    unit: proportion of MCQ correct
+    note: Printed as 0.49 ± 0.17. The article does not say what the figure after the plus-minus sign is, so it is
+      not entered as an SD.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The number of students who answered is not printed; responses were anonymous and varied by
+    question.
+  source_quote: as well as L2 (0.49 ± 0.17 vs. 0.49 ± 0.17, p = 0.971)
+  source_location: Results, Analyses of reflection methods, Short-term
+- id: mean-group-l2-end-of-lecture
+  arm_ref: group-reflection
+  outcome:
+    construct: Recall of lecture content, lecture 2
+    source_language: memory retention
+    measure: Nine type A multiple-choice questions on lecture 2 (three per case-based topic)
+    scale: mean MCQ score, proportion correct
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the lecture
+  result:
+    measure_type: mean
+    estimate: 0.49
+    unit: proportion of MCQ correct
+    note: Printed as 0.49 ± 0.17. The article does not say what the figure after the plus-minus sign is, so it is
+      not entered as an SD.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The number of students who answered is not printed; responses were anonymous and varied by
+    question.
+  source_quote: as well as L2 (0.49 ± 0.17 vs. 0.49 ± 0.17, p = 0.971)
+  source_location: Results, Analyses of reflection methods, Short-term
+- id: gr-vs-ir-l1-60-days
+  sample:
+    value: 115
+    unit: participants
+  comparison_ref: gr-vs-ir
+  outcome:
+    construct: Recall of lecture content, lecture 1
+    source_language: memory retention
+    measure: Nine type A multiple-choice questions on lecture 1 (three per case-based topic)
+    scale: mean MCQ score, proportion correct
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 60 days after the lectures
+    offset:
+      value: 60
+      unit: days
+      from: the two lectures
+  result:
+    measure_type: other
+    statistic: Student's unpaired t-test (t value not printed)
+    p_value: '0.885'
+    descriptives: IR 0.40 ± 0.13 vs GR 0.40 ± 0.15
+    interpretation: No statistically significant difference between individual and group reflection.
+    note: No effect size, interval or equivalence test is printed. The order of the two figures is not restated
+      for the follow-up; it is taken to be IR then GR as at the end of the lecture, which fits the reported changes
+      from the end of the lecture.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: 115 students in all completed the follow-up; the number per reflection condition is not printed.
+  source_quote: The results of the MCQ Moodle test showed similar results between both reflection methods for L1
+    (0.40 ± 0.13 vs. 0.40 ± 0.15 p = 0.885)
+  source_location: Results, Analyses of reflection methods, Long-term
+- id: mean-individual-l1-60-days
+  arm_ref: individual-reflection
+  outcome:
+    construct: Recall of lecture content, lecture 1
+    source_language: memory retention
+    measure: Nine type A multiple-choice questions on lecture 1 (three per case-based topic)
+    scale: mean MCQ score, proportion correct
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 60 days after the lectures
+    offset:
+      value: 60
+      unit: days
+      from: the two lectures
+  result:
+    measure_type: mean
+    estimate: 0.4
+    unit: proportion of MCQ correct
+    note: Printed as 0.40 ± 0.13. The article does not say what the figure after the plus-minus sign is, so it is
+      not entered as an SD.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: 115 students in all completed the follow-up; the number per reflection condition is not printed.
+  source_quote: The results of the MCQ Moodle test showed similar results between both reflection methods for L1
+    (0.40 ± 0.13 vs. 0.40 ± 0.15 p = 0.885)
+  source_location: Results, Analyses of reflection methods, Long-term
+- id: mean-group-l1-60-days
+  arm_ref: group-reflection
+  outcome:
+    construct: Recall of lecture content, lecture 1
+    source_language: memory retention
+    measure: Nine type A multiple-choice questions on lecture 1 (three per case-based topic)
+    scale: mean MCQ score, proportion correct
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 60 days after the lectures
+    offset:
+      value: 60
+      unit: days
+      from: the two lectures
+  result:
+    measure_type: mean
+    estimate: 0.4
+    unit: proportion of MCQ correct
+    note: Printed as 0.40 ± 0.15. The article does not say what the figure after the plus-minus sign is, so it is
+      not entered as an SD.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: 115 students in all completed the follow-up; the number per reflection condition is not printed.
+  source_quote: The results of the MCQ Moodle test showed similar results between both reflection methods for L1
+    (0.40 ± 0.13 vs. 0.40 ± 0.15 p = 0.885)
+  source_location: Results, Analyses of reflection methods, Long-term
+- id: gr-vs-ir-l2-60-days
+  sample:
+    value: 115
+    unit: participants
+  comparison_ref: gr-vs-ir
+  outcome:
+    construct: Recall of lecture content, lecture 2
+    source_language: memory retention
+    measure: Nine type A multiple-choice questions on lecture 2 (three per case-based topic)
+    scale: mean MCQ score, proportion correct
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 60 days after the lectures
+    offset:
+      value: 60
+      unit: days
+      from: the two lectures
+  result:
+    measure_type: other
+    statistic: Student's unpaired t-test (t value not printed)
+    p_value: '0.945'
+    descriptives: IR 0.51 ± 0.17 vs GR 0.50 ± 0.17
+    interpretation: No statistically significant difference between individual and group reflection.
+    note: No effect size, interval or equivalence test is printed. The order of the two figures is not restated
+      for the follow-up; it is taken to be IR then GR as at the end of the lecture, which fits the reported changes
+      from the end of the lecture.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: 115 students in all completed the follow-up; the number per reflection condition is not printed.
+  source_quote: and L2 (0.51 ± 0.17 vs. 0.50 ± 0.17, p = 0.945)
+  source_location: Results, Analyses of reflection methods, Long-term
+- id: mean-individual-l2-60-days
+  arm_ref: individual-reflection
+  outcome:
+    construct: Recall of lecture content, lecture 2
+    source_language: memory retention
+    measure: Nine type A multiple-choice questions on lecture 2 (three per case-based topic)
+    scale: mean MCQ score, proportion correct
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 60 days after the lectures
+    offset:
+      value: 60
+      unit: days
+      from: the two lectures
+  result:
+    measure_type: mean
+    estimate: 0.51
+    unit: proportion of MCQ correct
+    note: Printed as 0.51 ± 0.17. The article does not say what the figure after the plus-minus sign is, so it is
+      not entered as an SD.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: 115 students in all completed the follow-up; the number per reflection condition is not printed.
+  source_quote: and L2 (0.51 ± 0.17 vs. 0.50 ± 0.17, p = 0.945)
+  source_location: Results, Analyses of reflection methods, Long-term
+- id: mean-group-l2-60-days
+  arm_ref: group-reflection
+  outcome:
+    construct: Recall of lecture content, lecture 2
+    source_language: memory retention
+    measure: Nine type A multiple-choice questions on lecture 2 (three per case-based topic)
+    scale: mean MCQ score, proportion correct
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 60 days after the lectures
+    offset:
+      value: 60
+      unit: days
+      from: the two lectures
+  result:
+    measure_type: mean
+    estimate: 0.5
+    unit: proportion of MCQ correct
+    note: Printed as 0.50 ± 0.17. The article does not say what the figure after the plus-minus sign is, so it is
+      not entered as an SD.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: 115 students in all completed the follow-up; the number per reflection condition is not printed.
+  source_quote: and L2 (0.51 ± 0.17 vs. 0.50 ± 0.17, p = 0.945)
+  source_location: Results, Analyses of reflection methods, Long-term
+- id: retention-change
+  comparison_ref: gr-vs-ir
+  outcome:
+    construct: Change in recall over two months
+    source_language: memory retention
+    measure: Same multiple-choice questions at the end of the lecture and 60 days later
+    scale: percent change from end of lecture to follow-up
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 60 days after the lectures
+    offset:
+      value: 60
+      unit: days
+      from: the two lectures
+  result:
+    measure_type: other
+    descriptives: 'Lecture 1: reduced by 14% (IR) and 18% (GR). Lecture 2: increase of 4% (IR) and 2% (GR).'
+    interpretation: Described by the authors as good memory retention with similar results for both methods; no
+      test of the change is printed.
+    note: Different sets of students answered at the two times and individual students could not be matched.
+  moderators:
+    reported: []
+    candidate:
+    - Testing at the end of the lecture may itself have aided recall at follow-up
+    - Volunteers for the follow-up may have been more interested or preparing for examinations
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: for L1 memory retention was reduced by 14% for IR and 18% for GR at follow-up, while for L2 memory
+    retention was stable with a slight increase of 4% for IR and 2% for GR
+  source_location: Results, Memory retention
+- id: mcq-alpha
+  comparison_ref: instrument
+  outcome:
+    construct: Internal consistency of the follow-up test
+    source_language: Cronbach’s alpha
+    measure: The 18 multiple-choice questions, shuffled
+    scale: Cronbach's alpha
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 60 days after the lectures
+    offset:
+      value: 60
+      unit: days
+      from: the two lectures
+  result:
+    measure_type: reliability
+    estimate: 0.82
+    reliability:
+      statistic: cronbach_alpha
+      over: items
+    note: The article gives the alpha in describing the 18 follow-up questions and does not say which administration
+      it was computed on.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The students were invited to answer the same 18 MCQ (Cronbach’s alpha 0.82) given after the lecture
+    in a shuffled format.
+  source_location: Methods, Data acquisition
+- id: preference-for-group-reflection
+  comparison_ref: gr-vs-ir
+  outcome:
+    construct: Student judgement of which reflection method helps memory more
+    source_language: preference for GR
+    measure: Question to students through the audience response system
+    scale: percent of responding students
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: end of the lecture
+  result:
+    measure_type: other
+    descriptives: 69% preferred group reflection in the lecture hall; by the follow-up nearly equal numbers favoured
+      each method and one third regarded both as equal.
+    note: Self-report. 72% of students said reflection will have an impact on memory retention. The number responding
+      is not printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: There was a preference for GR with 69% during the response in the lecture hall. Over time those
+    results shifted to a nearly equal number of students
+  source_location: Results, Self-assessment of students
+not_yet_extracted:
+- No correlation between number of votes cast and question difficulty (GR p = 0.508, IR p = 0.781)
+- Time taken on the follow-up test (17 ± 11 minutes)

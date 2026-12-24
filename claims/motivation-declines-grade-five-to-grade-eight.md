@@ -44,7 +44,8 @@ Mann–Whitney U tests compared motivation variables between grades five (N = 33
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Intrinsic motivation shows a significant linear decrease from third through eighth grade when measured independently of extrinsic motivation](intrinsic-motivation-linear-decline-grades-3-8.md) — the general claim this finding bears on, with the studies behind it
 - [Attainment value and utility value do not mediate the relationship between math anxiety and math achievement in either grade](attainment-utility-value-no-mediation.md) — related
 - [Students' expectancy, intrinsic value, and utility value decline significantly while perceived psychological and effort costs increase during the first half of gateway math courses](first-half-semester-motivational-decline-gateway-math.md) — related

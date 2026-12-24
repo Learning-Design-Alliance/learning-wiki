@@ -43,7 +43,8 @@ Class-randomized posttest-only trial with two intact sixth-grade sections; analy
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Both posttest components, multiple-choice and open-ended items, separately favored the Project-Based Learning condition](pbl-favored-mcq-and-open-ended-components.md) — related
 - [CBL is the highest-ranked strategy for enhancing medical students' theoretical test scores, with CBL, PBL, SBL and FC each significantly outperforming LBL](cbl-highest-ranked-theoretical-test-scores-nma.md) — related

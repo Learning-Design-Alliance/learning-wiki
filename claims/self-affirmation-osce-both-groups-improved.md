@@ -81,8 +81,9 @@ Same OSCE ANCOVA reported a main effect of ethnicity, F(4,334) = 4.18; p = 0.042
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [White and ethnic minority students' essays differed very little in word usage, except that ethnic minority students used significantly more 'hearing' words](liwc-essay-word-differences-ethnicity.md) — related
 - [A brief written self-affirmation intervention produced a significant ethnicity by intervention interaction on adjusted written examination scores, driven by lower performance in white intervention students rather than improved ethnic minority performance](self-affirmation-written-interaction-reversed-direction.md) — reports the opposite
 - [Ethnic minority medical students scored lower than white students on the adjusted post-intervention written assessment (main effect of ethnicity)](ethnic-gap-written-assessment-main-effect.md) — related

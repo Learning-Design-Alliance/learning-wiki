@@ -81,8 +81,9 @@ The review reports, citing Chatzikyriakidou and McCartney (2020), that pre-post 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interviewed biology students at one university welcomed physics and mathematics applications when they saw them as relevant to biology, and some resisted when they did not](authentic-relevance-drives-life-science-student-engagement.md) — the general claim this finding bears on, with the studies behind it
 - [Traditional lecture science courses tend to deteriorate student epistemic expectations, while epistemology-focused pedagogies produce positive gains](lecture-courses-deteriorate-expectations-epistemology-pedagogies-gain.md) — related
 - [One student reported that biologically authentic instruction changed how she saw physics and math in biology, while another still saw equations as separate from biology](student-epistemology-shifts-interdisciplinary-biology.md) — related
 - [In one case study, a life-science student who began with high physics anxiety later reported using physics to reason through everyday phenomena, in contrast to the common deterioration of relevance beliefs](contrasting-case-student-finds-physics-relevant-in-daily-life.md) — related

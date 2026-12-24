@@ -14,7 +14,7 @@ grain_size: lesson
 # Direct Problem-Based Learning (DPBL)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 14 claims (7 for, 7 mixed) · 15 studies (10 causal, 1 quant-synthesis, 1 review, 1 associational, 1 theoretical), `q1`–`q3` · 2 of 15 report an effect size · 13 claims rest on one study
+> **Evidence** · 19 claims (10 for, 9 mixed) · 24 studies (11 causal, 5 quant-synthesis, 3 review, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 6 of 24 report an effect size · 16 claims rest on one study
 
 ## Description and scope
 
@@ -84,6 +84,16 @@ Ask for three facts when the brief omits them: **what learners can already do wi
 | `online-self-paced` | Group work is not available; replace phase 3 with an individual attempt and later written comparison with a model solution | untested proposal |
 | `workplace`, one short session | Teach only the one procedure the task needs, use a task from the learners' own work, and keep the group phase to one problem | untested proposal |
 | Graded or high-stakes use | Base any credit on each learner's own answer to a new problem, not on the group product | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do students taught with problem-based learning learn more than students taught directly or by lecture, and how reliably?* [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](../claims/pbl-overall-effect-modest-large-heterogeneity.md) [+M]
+- *Does problem-based learning make students better problem solvers than ordinary teaching does?* [PBL is more effective than lecture-based learning for problem-solving and self-learning skills in undergraduate medical education](../claims/pbl-superior-problem-solving-self-learning.md) [+W]
+- *Teach the method first, or let learners attempt problems before instruction?* [Productive Failure Improves Conceptual Learning](../claims/productive-failure-improves-conceptual-learning.md) [~M]
+- *What makes problem-based learning hard to run?* [PBL implementation challenges include increased workload, larger-than-recommended group sizes, and need for specialized training (review-reported)](../claims/pbl-implementation-challenges-workload-group-size.md) [~W]
+- *Are students and teachers more satisfied with PBL than with lectures or direct instruction?* [PBL is superior to conventional instruction for skill development and for satisfaction of students and teachers](../claims/pbl-superior-skill-development-satisfaction.md) [+W]
 
 ## Elements and limits
 

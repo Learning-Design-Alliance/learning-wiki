@@ -43,8 +43,9 @@ In the same randomized controlled trial, video-recorded sLP attempts were timed.
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peyton’s 4-step teaching approach produces small-to-moderately better procedural skill performance than standard teaching at post-acquisition testing](peyton-four-step-post-acquisition-skill-acquisition.md) — the general claim this finding bears on, with the studies behind it
 - [Checklist scores, task completion speed, and confidence change show no significant bivariate correlations in a simulated lumbar puncture workshop cohort](no-correlation-among-slp-outcome-measures.md) — related
 - [Peyton's 4-step method and \"see one, do one\" produce no statistically significant difference in simulated lumbar puncture checklist scores among first-year medical students](peyton-vs-see-one-do-one-no-checklist-score-difference-slp.md) — related
 - [The authors hypothesize that the cognitive load of complex procedures dilutes the additional visual repetitions of Peyton's 4-step approach](cognitive-load-hypothesis-peyton-complex-procedures.md) — related

@@ -43,8 +43,9 @@ Meta-analysis of 54 effect sizes from 38 experimental studies with control class
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](cbl-positive-overall-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Innovative learning models produce a large pooled effect on mathematical and statistical critical thinking compared with conventional instruction](innovative-models-large-effect-critical-thinking-math-stat.md) — related
 - [RME effects at university level are significantly smaller than at primary and secondary levels](rme-effect-smaller-at-university-level.md) — related
 - [RME learning has a large positive overall effect on Indonesian students' mathematical literacy (g = 1.031)](rme-large-positive-effect-mathematical-literacy-indonesia.md) — related

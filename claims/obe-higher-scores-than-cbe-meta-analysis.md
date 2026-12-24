@@ -60,6 +60,18 @@ Heterogeneity assessment using I², Cochrane's Q and Tau statistics (REML) acros
 
 > "There was substantial heterogeneity in the meta‐analysis results, indicated by an I 2 value of 97%. This reflects significant variability in the study outcomes."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does letting students use a book, notes or an aid sheet in an exam raise their scores?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 quant-synthesis), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Mizori R 2025](https://doi.org/10.1111/tct.13839) | q3 · quant-synthesis · r1 | i? | this claim; [Three of eight reviewed studies found no significant exam-score difference between open-bo](narrative-mixed-results-three-studies-no-difference.md) (qualifies) |
+| [Sato 2015](https://doi.org/10.1187/cbe.14-08-0121) | q3 · causal · r2 | i? | [Random assignment to open- versus closed-note conditions produces no significant differenc](open-note-no-overall-performance-difference.md) (counts against) |
+| Larwin et al. 2008 | q2 · causal · r2 | i? | [Students allowed an open textbook during exams performed significantly worse than students](open-textbook-condition-worse-than-no-aids-and-instructor-aids.md) (counts against); [Student-prepared aids did not yield significantly better exam performance than standard no](student-prepared-aids-not-significantly-better-than-no-aids.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

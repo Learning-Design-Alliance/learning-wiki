@@ -41,7 +41,7 @@ The Stages of Concern (SoC) concept, generalized from Fuller's work on teacher c
 - [Individual teachers' concern profiles vary widely and can diverge from group trends during implementation](../claims/individual-concern-profiles-vary-widely.md) [+W]
 - [Management concerns never predominated for any group in the SCIS implementation, contrary to other innovation studies](../claims/management-concerns-never-predominated-scis.md) [+W]
 - [Anticipating a workshop versus having prior workshop experience differentiates teachers' concern profiles](../claims/prior-workshop-experience-differentiates-concerns.md) [+W]
-- [Teachers' concerns follow a developmental trend from lower to higher stages during curriculum implementation](../claims/stages-of-concern-developmental-trend.md) [+W]
+- [In one year-long study of thirty elementary teachers using a new science curriculum, concerns showed a general developmental trend](../claims/stages-of-concern-developmental-trend.md) [+W]
 - [After a two-week SCIS workshop, participants' concerns were lower at the early stages and higher at the later stages than before it, with no comparison group](../claims/workshop-shifts-concerns-toward-user-profile.md) [+W]
 
 ## Related Theories

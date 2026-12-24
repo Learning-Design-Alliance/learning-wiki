@@ -44,7 +44,8 @@ End-of-semester assessment in the algebra-based course using free-response conce
 
 ## Discussion
 
-
 ## Related Claims
+
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [Peer discussion substantially increases the number of students answering a ConcepTest correctly when the initial percentage correct is between 35% and 70%, and students rarely change from correct to incorrect (6%)](pi-discussion-increases-conceptest-correct-answers.md) — a broader claim this one bears on
 - [Nearly 80% of students answering both end-of-semester questions correctly were consistent, with 29 of 37 correct on both the free cart examination and the balls-on-ramps question](free-cart-and-ramps-consistent-correct.md) — related

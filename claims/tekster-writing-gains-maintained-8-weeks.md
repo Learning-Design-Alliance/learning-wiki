@@ -43,11 +43,12 @@ Specific contrast analysis of Group 1 students, who completed Tekster in the fir
 
 ## Discussion
 
-
 ## Learner Variables
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [SRSD intervention effects on elements and words decrease from posttest to maintenance but remain statistically significant](srsd-effects-decay-but-maintain.md) — the general claim this finding bears on, with the studies behind it
 - [The effect of Tekster differs by grade level, with slightly smaller gains in Grade 6 than in Grades 4 and 5](tekster-effect-varies-by-grade-level.md) — related
 - [Tekster, a strategy-focused writing instruction program, statistically significantly improves the writing quality of upper-elementary students, with an overall effect size of 0.32](tekster-improves-writing-quality-es-032.md) — related
 - [The effect of Tekster does not depend on students' initial writing proficiency](tekster-effect-independent-of-writing-proficiency.md) — related

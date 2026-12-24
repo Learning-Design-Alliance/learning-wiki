@@ -1,0 +1,74 @@
+{
+  "principle": "patterns/research-integrated-teaching",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "cures-develop-skills-inclusive-environment",
+      "question": "Does doing real research inside a course build scientific skills more than a traditional lab course?",
+      "members": [
+        [
+          "cure-eedat-experimental-design-gains",
+          "~"
+        ],
+        [
+          "ccure-edat-experimental-design-advantage",
+          "~"
+        ],
+        [
+          "ec-cure-edat-experimental-design-gains",
+          "~"
+        ],
+        [
+          "ec-cure-tosls-no-difference",
+          "-"
+        ],
+        [
+          "cure-duration-null-learning-outcomes",
+          "-"
+        ],
+        [
+          "pepper-salt-no-significant-outcome-differences",
+          "-"
+        ],
+        [
+          "similar-lab-skill-confidence-gains-cure-traditional-lab",
+          "-"
+        ],
+        [
+          "cdbrc-better-research-skills-self-assessed",
+          "~"
+        ],
+        [
+          "igem-acbl-research-ability-gains",
+          "+"
+        ],
+        [
+          "phage-discovery-pilot-survey-advantage",
+          "+"
+        ],
+        [
+          "cure-reflections-engagement-difficulty",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "student-research-course-publication-output",
+      "question": "Can research done by students in a course or training programme lead to published papers?",
+      "members": [
+        [
+          "cure-student-research-led-to-publications",
+          "+"
+        ],
+        [
+          "publication-goal-graduate-course-learning-outcomes",
+          "+"
+        ],
+        [
+          "rtci-higher-publication-output-than-osbc",
+          "+"
+        ]
+      ]
+    }
+  ]
+}

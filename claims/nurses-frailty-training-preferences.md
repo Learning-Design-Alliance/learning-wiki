@@ -43,8 +43,9 @@ Descriptive analysis of an 11-item educational-needs questionnaire among the 558
 
 ## Discussion
 
-
 ## Related Claims
+
+- [After experiencing exclusive e-learning, a majority of Croatian health sciences students preferred a future combination of classroom and e-learning over either alone](students-prefer-blended-future.md) — the general claim this finding bears on, with the studies behind it
 - [New nurse managers most request training in risk management and leadership (94.1%) and prefer face-to-face, short-term, in-house training delivered by academic staff with management experience](nurse-manager-training-preferences-risk-leadership.md) — related
 - [Nurses in southwestern China show moderately high frailty-management KAP, with attitude scoring highest and practice lowest relative to its maximum](nurses-frailty-kap-attitude-high-practice-low.md) — related
 - [Frailty education can improve health professionals' knowledge and recognition of frailty, especially when it includes practical strategies and mixes online with face-to-face demonstrations or mentoring](blended-practical-frailty-education-effective.md) — related

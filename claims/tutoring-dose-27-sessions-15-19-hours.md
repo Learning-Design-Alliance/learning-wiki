@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Gains were achieved with a relatively small tutoring dose: about 27 sessions averaging 25–45 minutes, roughly 15–19 hours across one school year"
-description: "Gains were achieved with a relatively small tutoring dose: about 27 sessions averaging 25–45 minutes, roughly 15–19 hours across one school year"
+title: "In one randomized trial of after-school literacy tutoring, students received about 27 sessions of 25 to 45 minutes on average, and those tutored both semesters received roughly 15 to 19 hours over the school year"
+description: "In one randomized trial of after-school literacy tutoring, students received about 27 sessions of 25 to 45 minutes on average, and those tutored both semesters received roughly 15 to 19 hours over the school year"
 id: tutoring-dose-27-sessions-15-19-hours
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Gains were achieved with a relatively small tutoring dose: about 27 sessions averaging 25–45 minutes, roughly 15–19 hours across one school year
+# In one randomized trial of after-school literacy tutoring, students received about 27 sessions of 25 to 45 minutes on average, and those tutored both semesters received roughly 15 to 19 hours over the school year
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

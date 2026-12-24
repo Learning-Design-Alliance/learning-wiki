@@ -64,5 +64,5 @@ The review attributes this finding to Walton and Cohen (2011), describing the in
 
 
 ## Related Claims
-- [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — related
+- [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](belonging-interventions-improve-outcomes.md) — related
 - [Brief social-belonging interventions improve academic outcomes and well-being, especially for students facing identity threat, but risk being used to fix students rather than structures](social-belonging-intervention-improves-outcomes-but-misuse-risk.md) — related

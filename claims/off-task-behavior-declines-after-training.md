@@ -45,7 +45,8 @@ Off-task behavior was recorded at five-minute intervals in the 21 treatment and 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom management programmes reduce disruptive behaviour on average, but the size ranges from large in one review to small in randomised trials, and one large trial finds no reliable effect](universal-classroom-management-reduces-problem-behavior.md) — the general claim this finding bears on, with the studies behind it
 - [After brief 1–2 day training, participants showed behaviors consistent with movement from Stage 0–1 toward Stage 1–2, and sustained courses were associated with Stage 3–4 behaviors (observational; no pre/post measure or comparison group)](ncstate-brief-training-stage-movement.md) — related
 - [Teachers in both conditions provided similarly effective classroom instruction, with no significant differences in organization, warmth, or on-task behavior](instructional-effectiveness-equivalent-conditions.md) — reports the opposite

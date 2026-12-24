@@ -43,7 +43,8 @@ Nonparametric Mann-Whitney U test on grade 3 posttests (control n = 30, experime
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Schema-based instruction significantly improves seventh-grade students' proportional problem solving at posttest compared with business-as-usual instruction](sbi-improves-proportional-problem-solving-posttest.md) — the general claim this finding bears on, with the studies behind it
 - [At-risk grade 2 students taught word problems with the Problem Patterns approach scored significantly higher on the posttest than control students taught traditionally](pp-approach-grade2-posttest-significant.md) — related
 - [Undergraduates taught with a scenario-based, Polya-integrated Go approach did not score significantly higher on a problem-solving posttest than those given conventional instruction](sbl-polya-go-posttest-control-difference-not-significant.md) — reports the opposite

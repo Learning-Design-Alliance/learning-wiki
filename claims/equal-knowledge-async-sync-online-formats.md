@@ -62,8 +62,9 @@ ANCOVA controlling for years of education confirmed the results "did not differ 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Synchronous online learning produces a statistically significant small advantage over asynchronous online learning for cognitive outcomes (g = 0.37)](sol-beats-asynchronous-cognitive-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Recorded lectures on a learning platform are more accepted than live webinars among paramedics after a two-hour online course](learning-platform-more-accepted-than-webinar-paramedics.md) — related
 - [Webinar training induces more perceived pressure/tension than learning-platform training, while perceived competence is equal](webinar-more-pressure-equal-competence.md) — related
 - [Live webinars foster greater intrinsic motivation than recorded lectures, an effect fully mediated by perceived choice](webinar-intrinsic-motivation-mediated-by-perceived-choice.md) — related

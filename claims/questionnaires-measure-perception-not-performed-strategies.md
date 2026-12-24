@@ -45,8 +45,9 @@ The editorial's methodological-considerations section states this validity chall
 
 ## Discussion
 
-
 ## Related Claims
+
+- [When SRL is measured at a fine grain size (specific strategies), self-reports show low calibration with behavioral measures](fine-grained-srl-self-reports-low-calibration.md) — the general claim this finding bears on, with the studies behind it
 - [Learners hold positive attitudes toward glosses, but whether they can judge which gloss type works best was not established](gloss-perceptions-mismatch-performance.md) — a narrower finding that bears on this claim
 - [Students accurately perceive differences between clear and unclear lessons regardless of concept structure](students-perceive-lesson-clarity.md) — related
 - [Students' perceptions of mastery, emotions, and satisfaction were similarly high across all three feedback conditions](student-perceptions-similarly-high-ai-and-teacher-feedback.md) — related

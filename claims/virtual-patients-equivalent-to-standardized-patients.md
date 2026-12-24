@@ -45,6 +45,8 @@ Randomized trial (Triola et al. 2006, USA) in which 55 health care providers rec
 Problems in the article itself, found on checking this page against it: The review prints telemedicine posttest 8.20 ± 1.34 (n = 44) and in-person 8.69 ± 1.22 (n = 914) with p = 1.0 for the difference; those figures give p of about .02, so the p value looks wrong.
 
 ## Related Claims
+
+- [Virtual simulations and mannequins or real persons show no significant difference in fostering clinical reasoning, but the evidence is inconclusive](vs-mannequin-rp-no-difference-clinical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [AI-powered simulations show short-term gains in communication confidence and structured knowledge in RCTs, with limited or inferior effects for tactile psychomotor skills](ai-simulation-short-term-gains-nursing.md) — related
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related
 - [Virtual standardized patient training improved alcohol screening and brief intervention skills and diagnostic accuracy for depression and PTSD in two RCTs, while a suicide risk assessment RCT found no significant effect](vsp-training-skills-rct-mixed-results.md) — related

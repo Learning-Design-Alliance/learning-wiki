@@ -66,6 +66,5 @@ Paired sample t-tests in the control group (n = 20) comparing gain scores of low
 
 ## Related Claims
 - [Low-proficiency EFL students explicitly taught formulaic sequences on top of a coursebook course scored higher on receptive form-meaning tests than students taught with the coursebook alone, with large effect sizes](explicit-fs-teaching-beats-coursebook-only.md) — related
-- [Students given about 160 minutes of explicit teaching of formulaic sequences alongside their coursebook knew more of them than students who only met them in the coursebook, and still did three weeks later](explicit-plus-incidental-fs-superior.md) — related
 - [Classroom experiments test whether instructional procedures that increase the salience and cognitive processing of targeted words in reading texts can support L2 vocabulary acquisition](vocabulary-enhancement-activities-support-reading-acquisition.md) — related
 - [Adding sentence context to explicit teaching of formulaic sequences does not improve learning gains compared to explicit teaching without context for low-proficiency learners.](no-context-benefit-explicit-fs-low-proficiency.md) — related

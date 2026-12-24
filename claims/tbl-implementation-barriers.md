@@ -43,8 +43,9 @@ The review reported that "Low pre-reading completion rates (27.6%) were reported
 
 ## Discussion
 
-
 ## Related Claims
+
+- [TBL requires more student preparation time than LBL](tbl-requires-more-preparation-time-than-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [Contextual resource constraints in low- and middle-income settings may limit implementation of structured, feedback-intensive clinical teaching models](resource-constraints-limit-model-transferability.md) — a broader claim this one bears on
 - [Competing priorities for instructional time (environmental context) was the most salient barrier to teachers' implementation of a supplemental language curriculum](competing-time-priorities-dominant-barrier-language-curriculum.md) — a broader claim this one bears on
 - [Teachers reported that insufficient instructional minutes during the school year prevented them from teaching all required ERWC modules with fidelity](insufficient-instructional-minutes-blocked-full-erwc-coverage.md) — a broader claim this one bears on

@@ -41,6 +41,82 @@
         [
           "format-consistency-moderates-classroom-testing-effect",
           "~"
+        ],
+        [
+          "low-stakes-quizzes-associated-with-class-performance",
+          "+"
+        ],
+        [
+          "classroom-quizzing-boosts-unit-exams",
+          "+"
+        ],
+        [
+          "testing-benefits-extend-to-classroom",
+          "+"
+        ],
+        [
+          "testing-effect-endodontics-final-exam",
+          "+"
+        ],
+        [
+          "repeated-testing-improves-re-c-achievement-blended",
+          "+"
+        ],
+        [
+          "repeated-review-raises-exam-scores-letter-grade",
+          "+"
+        ],
+        [
+          "quizzes-associated-with-increased-odds-of-passing",
+          "+"
+        ],
+        [
+          "daily-assessments-improved-final-exam-topics",
+          "~"
+        ],
+        [
+          "interim-assessment-raises-formal-examination-score",
+          "+"
+        ],
+        [
+          "responders-higher-raw-summative-scores",
+          "+"
+        ],
+        [
+          "quiz-completion-count-not-associated-outcomes",
+          "-"
+        ],
+        [
+          "retrieval-practice-review-50-classroom-experiments",
+          "+"
+        ],
+        [
+          "quizzes-improve-exam-performance-behavior-analytic-replication",
+          "+"
+        ],
+        [
+          "kahoot-testing-effect-higher-exam-scores",
+          "+"
+        ],
+        [
+          "testing-effect-persists-without-immediate-feedback",
+          "+"
+        ],
+        [
+          "practice-test-frequency-predicts-exam-performance",
+          "+"
+        ],
+        [
+          "measured-self-testing-predicts-course-score",
+          "+"
+        ],
+        [
+          "tel-mcq-no-effect-basic-science-neuroanesthesia",
+          "-"
+        ],
+        [
+          "arps-no-significant-itt-late-effect-mooc",
+          "-"
         ]
       ]
     },
@@ -94,6 +170,18 @@
         ],
         [
           "instructions-increase-learning-time-allocation",
+          "~"
+        ],
+        [
+          "undergraduate-study-habits-survey",
+          "+"
+        ],
+        [
+          "individual-feedback-superior-to-general-instruction-long-term",
+          "~"
+        ],
+        [
+          "intervention-increases-intent-not-reported-use",
           "~"
         ]
       ]

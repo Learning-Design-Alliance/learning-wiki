@@ -46,6 +46,8 @@ Problems in the article itself, found on checking this page against it: The AI v
 
 ## Related Claims
 
+- [AI-powered PBL/CBL outperforms traditional lectures for knowledge acquisition, but shows no significant advantage over AI-free PBL/CBL](ai-pbl-cbl-knowledge-subgroups.md) — the general claim this finding bears on, with the studies behind it
+
 - [AI-powered PBL/CBL significantly improves students' knowledge acquisition compared with PBL/CBL without AI or traditional lectures](ai-pbl-cbl-improves-knowledge-acquisition.md) — related
 - [Students report generally high satisfaction with AI-powered PBL/CBL](ai-pbl-cbl-high-satisfaction.md) — related
 - [Included RCT evidence is of generally low methodologic quality with high heterogeneity, limiting confidence in the PBL advantage](pbl-pediatric-rct-evidence-low-quality-heterogeneous.md) — related

@@ -44,8 +44,9 @@ The study's confusion matrix (Table 3) over all 78 submitted essays shows 42 hum
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Detection-centered academic integrity regimes are unreliable and potentially biased, making sole reliance on AI detectors unsuitable for high-stakes decisions](ai-detection-unreliable-biased-high-stakes.md) — the general claim this finding bears on, with the studies behind it
 - [False positives on human essays vary by length: short and long human essays were flagged more often than medium-length ones](essay-length-moderates-gptzero-false-positives.md) — related
 - [A detector can achieve high aggregate accuracy while producing materially different over-detection rates across author groups](aggregate-accuracy-group-fairness-detectors.md) — related
 - [Independent evaluation found commercial AI-text detectors neither sufficiently accurate nor sufficiently reliable for high-stakes use](detectors-insufficient-accuracy-high-stakes.md) — a broader claim this one bears on

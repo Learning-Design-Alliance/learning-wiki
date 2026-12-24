@@ -33,6 +33,34 @@
         [
           "immediate-elaborated-feedback-improves-programming-learning",
           "+"
+        ],
+        [
+          "applied-studies-immediate-feedback-es-028",
+          "+"
+        ],
+        [
+          "immediate-feedback-better-than-delayed-children",
+          "+"
+        ],
+        [
+          "list-learning-delay-timing-moderator-after-item-vs-after-test",
+          "~"
+        ],
+        [
+          "test-content-experiments-delayed-feedback-superior-es-neg036",
+          "~"
+        ],
+        [
+          "feedback-enhances-testing-effect-delayed-better",
+          "~"
+        ],
+        [
+          "feedback-timing-mixed-evidence",
+          "~"
+        ],
+        [
+          "manyclasses-no-feedback-timing-incentive-effect",
+          "~"
         ]
       ]
     },
@@ -119,6 +147,26 @@
         [
           "task-complexity-negatively-related-child-written-production",
           "~"
+        ],
+        [
+          "meaning-focused-only-no-accuracy-gain",
+          "+"
+        ],
+        [
+          "metalinguistic-feedback-improves-implicit-knowledge-esl",
+          "+"
+        ],
+        [
+          "feedback-groups-outperform-control-grammar-young-efl",
+          "+"
+        ],
+        [
+          "explicit-correction-improves-feedback-session-responses",
+          "~"
+        ],
+        [
+          "corrective-feedback-nonsignificant-trend-dcall",
+          "~"
         ]
       ]
     },
@@ -137,6 +185,222 @@
         [
           "aida-preferred-24-7-context-specific-feedback",
           "~"
+        ],
+        [
+          "self-controlled-kr-decided-after-trial-improves-motor-transfer",
+          "+"
+        ],
+        [
+          "self-controlled-kr-decided-before-trial-shows-no-benefit-over-yoked",
+          "~"
+        ],
+        [
+          "big-illusion-self-controlled-retention-advantage-dcd",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "feedback-enhances-retrieval-practice",
+      "question": "Does confirming or correcting each response add to learning from making the response?",
+      "members": [
+        [
+          "feedback-no-significant-moderation",
+          "~"
+        ],
+        [
+          "feedback-determines-whether-short-answer-retrieval-outperforms-multiple-choice",
+          "+"
+        ],
+        [
+          "multiple-choice-lures-can-be-learned-as-false-knowledge",
+          "+"
+        ],
+        [
+          "high-confidence-errors-improve-retention",
+          "+"
+        ],
+        [
+          "outcome-feedback-impedes-complex-task-learning-mcpl",
+          "~"
+        ],
+        [
+          "knowledge-of-results-no-effect-achievement-test-dimensionality",
+          "~"
+        ],
+        [
+          "overt-error-correction-speeds-young-children-learning",
+          "+"
+        ],
+        [
+          "feedback-reduces-lure-intrusions",
+          "+"
+        ],
+        [
+          "feedback-neutralizes-prior-study-effects",
+          "+"
+        ],
+        [
+          "feedback-after-multiple-choice-tests-halves-lure-intrusions",
+          "+"
+        ],
+        [
+          "repeated-recall-without-feedback-beats-repeated-study-at-one-week-but-not-five-minutes",
+          "~"
+        ],
+        [
+          "immediate-feedback-limits-downstream-error-learning",
+          "~"
+        ],
+        [
+          "detailed-answer-keys-improve-momentum-only",
+          "~"
+        ],
+        [
+          "mc-testing-effect-and-net-harm-boundary",
+          "+"
+        ],
+        [
+          "feedback-reduces-lure-production",
+          "+"
+        ],
+        [
+          "corrective-feedback-beats-second-guess-children-errors",
+          "+"
+        ],
+        [
+          "feedback-retrieval-outperforms-restudy-and-nrp",
+          "+"
+        ],
+        [
+          "quiz-feedback-improved-exam-item-performance",
+          "+"
+        ],
+        [
+          "exp1-feedback-removal-lowers-congruent-recognition",
+          "~"
+        ],
+        [
+          "feedback-benefits-sa-tests-not-mc-tests",
+          "~"
+        ],
+        [
+          "skipping-feedback-fixed-time-improves-recall",
+          "~"
+        ],
+        [
+          "feedback-no-added-benefit-mc-advantage-persists",
+          "-"
+        ],
+        [
+          "lecture-testing-effect-30-day-retention",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "feedback-based-cpr-training-improves-compression-performance",
+      "question": "Does a device that gives feedback during CPR practice improve how well learners perform compressions?",
+      "members": [
+        [
+          "feedback-devices-improve-depth-compliance-acquisition",
+          "+"
+        ],
+        [
+          "feedback-devices-improve-mean-compression-depth-acquisition",
+          "+"
+        ],
+        [
+          "cpr-feedback-devices-improve-skills-acquisition",
+          "+"
+        ],
+        [
+          "real-time-feedback-improves-cpr-quality-simulation",
+          "+"
+        ],
+        [
+          "real-time-feedback-improves-compression-target-hands-only-cpr",
+          "+"
+        ],
+        [
+          "real-time-feedback-improves-adult-cpr-performance",
+          "+"
+        ],
+        [
+          "some-feedback-devices-reduce-compression-depth",
+          "~"
+        ],
+        [
+          "human-feedback-equivalent-to-mechanical-devices",
+          "~"
+        ],
+        [
+          "feedback-cpr-no-change-recoil-hand-position",
+          "~"
+        ],
+        [
+          "cpr-tutor-no-overall-mistake-frequency-reduction",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "cpr-feedback-devices-retention-3-months",
+      "question": "Do CPR skills practised with a feedback device last for months after training?",
+      "members": [
+        [
+          "cpr-feedback-retention-9-12-months",
+          "+"
+        ],
+        [
+          "feedback-devices-skill-retention-three-months",
+          "~"
+        ],
+        [
+          "realtime-feedback-better-compression-depth-one-month",
+          "+"
+        ],
+        [
+          "realtime-feedback-compression-rate-one-month",
+          "+"
+        ],
+        [
+          "zone0-iv-cpr-quality-retention",
+          "+"
+        ],
+        [
+          "cpr-performance-retained-improved-3-6-months",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "feedback-timing-frequency-no-effect-cpr-retention",
+      "question": "In practising a physical skill, does feedback during or after each attempt, or on fewer attempts, change what is retained?",
+      "members": [
+        [
+          "movement-duration-and-feedback-null-findings",
+          "+"
+        ],
+        [
+          "high-frequency-feedback-smoother-global-procedural-performance",
+          "-"
+        ],
+        [
+          "terminal-feedback-transfer-test-advantage",
+          "-"
+        ],
+        [
+          "concurrent-feedback-superior-during-practice-only",
+          "~"
+        ],
+        [
+          "feedback-hypotheses-fail-older-kp-results",
+          "~"
+        ],
+        [
+          "checklist-performance-no-significant-group-difference",
+          "+"
         ]
       ]
     }

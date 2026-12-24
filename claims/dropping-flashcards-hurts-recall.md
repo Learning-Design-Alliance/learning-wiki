@@ -41,6 +41,18 @@ The review reports the authors' computerized flashcard experiments with two 20-i
 
 > "In fact, the opposite happened: Performance was better when people could not drop items (63% accuracy vs. 59%)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can an item be dropped from practice once the learner has recalled it?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Kornell 2007 | q2 · review · r2 | i? | this claim |
+| [Pavlik 2008](https://doi.org/10.1037/1076-898x.14.2.101) | q2 · causal · r2 | i? | [Dropping a word pair from practice after one correct recall following a delay leaves it of](dropping-items-after-one-delayed-recall-57-percent-later-recall.md) (supports) |
+| [Pyc 2007](https://doi.org/10.3758/bf03192925) | q3 · causal · r2 | i? | [A short-ISI dropout schedule (5-drop) used significantly fewer trials but yielded lower fi](short-isi-dropout-lower-performance.md) (supports); [A 23-item-ISI dropout schedule achieved final cued-recall performance similar to conventio](dropout-long-isi-similar-performance-fewer-trials.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -43,8 +43,9 @@ Post-test outcome comparison from Table 1: the experimental group had more F gra
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Explicit multiplication instruction outperformed constructivist and control instruction for students with LD or behavior disorders](explicit-instruction-beats-constructivist-for-ld.md) — the general claim this finding bears on, with the studies behind it
 - [The constructive teaching method produced better quality performance than the explicit method in a university mathematics classroom experiment](constructive-method-better-quality-performance-university-math.md) — related
 - [In the 2010 posttest the experimental group averaged 57.72% versus 44.41% in the control group (N=70 each)](2010-posttest-means-experimental-vs-control.md) — reports the opposite
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related

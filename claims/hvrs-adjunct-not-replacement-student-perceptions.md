@@ -43,8 +43,9 @@ Perception questionnaire completed by all 14 participants after both groups expe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — the general claim this finding bears on, with the studies behind it
 - [Augmenting conventional pre-clinical simulation with HVRS training produced no significant differences in pulpotomy performance scores, instructor prompts, or procedural time compared with conventional simulation alone](hvrs-augmentation-no-performance-difference-pulpotomy.md) — related
 - [Dental students trained with HVRS reported higher agreement than mannequin-trained peers on items of visual realism, tissue differentiation, tactile feedback and fine motor skill improvement](hvrs-higher-perceived-realism-motor-skills.md) — related
 - [The null performance effect of HVRS augmentation is bounded by the pilot's small sample, single procedure, and participants' prior experience with both simulators](hvrs-pilot-study-limitations.md) — related

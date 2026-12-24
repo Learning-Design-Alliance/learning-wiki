@@ -15,7 +15,7 @@ grain_size: course
 # Online Course Design (Community of Inquiry)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 64 claims (33 for, 30 mixed, 1 against) · 61 studies (19 causal, 18 associational, 8 quant-synthesis, 6 qualitative, 5 design, 3 review, 2 theoretical), `q1`–`q4` · 22 of 61 report an effect size · 55 claims rest on one study
+> **Evidence** · 66 claims (34 for, 31 mixed, 1 against) · 62 studies (20 causal, 18 associational, 8 quant-synthesis, 6 qualitative, 5 design, 3 review, 2 theoretical), `q1`–`q4` · 23 of 62 report an effect size · 57 claims rest on one study
 
 ## Description and scope
 
@@ -130,6 +130,10 @@ Do not promise a gain from "using the CoI framework" or "designing for three int
 - *What should an online discussion prompt ask learners to do?* [Discussion prompts targeting the exchange of information produced higher levels of collaborative transactive discourse than prompts asking teachers to reflect on their content understanding or classroom practice](../claims/information-exchange-prompts-higher-transactivity.md) [+W]
 - *Do all three kinds of interaction (with content, teacher and peers) matter for achievement at a distance?* [A meta-analysis quantitatively verified the importance of three types of interaction in distance and online learning](../claims/three-interaction-types-verified-meta-analysis-distance-learning.md) [+W] (second-hand report)
 - *Is the gap in online completion explained by dissatisfaction with the course?* [Expressed dissatisfaction is not the primary reason for dropping](../claims/dissatisfaction-not-primary-drop-reason.md) [~W]
+- *Do learners who post and interact more in an online course's discussions get better grades?* [In asynchronous online courses, students who interacted more often had higher posttest scores or grades, though not in every case](../claims/interaction-quantity-correlates-posttest-online-groups.md) [+M]
+- *Which kind of interaction do online learners value most: with the teacher, with the content or with each other?* [In one survey of 155 online students, learner-to-instructor engagement strategies seemed to be the most valued of the three interaction types](../claims/learner-to-instructor-strategies-most-valued-online.md) [~M]
+- *Does feeling that other people are present in an online course go with satisfaction and learning?* [Social presence correlates with satisfaction and perceived learning in online environments, but its relationship with learning performance is weaker and causally untested](../claims/social-presence-learning-correlates.md) [+M]
+- *Does community in an online course have to be designed for, and which moves are reported to build it?* [Authors of one case study argue that online learning communities need to be designed for and scaffolded through teaching and assessment activities](../claims/online-communities-must-be-designed-and-scaffolded.md) [+W]
 
 ## Further evidence, not yet read against this model
 <!-- Claims this page cited before the 2026-10-05 rewrite, and neighbouring claims found while converting it, which are not used as core evidence above. Each marker keeps its old direction, capped by the claim's recorded evidence. -->

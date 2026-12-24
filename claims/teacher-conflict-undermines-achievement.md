@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Conflict with teachers after the transition directly undermines subsequent academic achievement, and low achievement predicts increased later conflict with teachers
-description: Conflict with teachers after the transition directly undermines subsequent academic achievement, and low achievement predicts increased later conflict with teachers
+title: "Conflict with teachers after a school transition predicts lower later achievement, and low achievement predicts more later conflict, while closeness to teachers has no unique effect on later achievement or well-being"
+description: "Conflict with teachers after a school transition predicts lower later achievement, and low achievement predicts more later conflict, while closeness to teachers has no unique effect on later achievement or well-being"
 id: teacher-conflict-undermines-achievement
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Conflict with teachers after the transition directly undermines subsequent academic achievement, and low achievement predicts increased later conflict with teachers
+# Conflict with teachers after a school transition predicts lower later achievement, and low achievement predicts more later conflict, while closeness to teachers has no unique effect on later achievement or well-being
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r3` · `q3`
@@ -43,8 +43,9 @@ Combined cross-lagged SEM for conflict (N = 848). The article reports both cross
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Positive teacher–student relationships are associated with greater student engagement and, more weakly, with achievement](teacher-student-relationships-improve-engagement.md) — the general claim this finding bears on, with the studies behind it
 - [Conflict with teachers predicts later school stress, conflict with parents predicts lower later satisfaction, and school stress predicts later conflict with parents, friends, and teachers](conflict-school-stress-reciprocal-associations.md) — related
 - [School satisfaction indirectly promotes achievement through increased closeness to parents, and school stress indirectly hinders achievement through increased conflict with teachers](wellbeing-promotes-achievement-via-relationships.md) — related
 - [Kindergarten teacher-child conflict and low self-regulation jointly predict decreases in school engagement, which in turn predicts first-grade academic competence](conflict-and-self-regulation-reduce-engagement-then-competence.md) — related

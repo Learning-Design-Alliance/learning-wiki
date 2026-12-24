@@ -44,8 +44,9 @@ The review's discussion summary table concludes that "Skill retention after tech
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Procedural skill performance declines in nearly all students within 3 to 6 months regardless of teaching method](skill-decline-nearly-all-students.md) — the general claim this finding bears on, with the studies behind it
 - [Learning curves: residents require roughly 45–90 attempts to achieve competency in neuraxial procedures](learning-curve-attempts-neuraxial-competency.md) — related
 - [Proficiency-based training, including mastery learning, is effective for achieving competence in neuraxial access](proficiency-based-training-effective-neuraxial-competence.md) — related
 - [A scoping review found better outcomes at several Kirkpatrick levels after simulation-based training in neuraxial access, mostly in single-group studies](simulation-based-training-enhances-neuraxial-outcomes.md) — related

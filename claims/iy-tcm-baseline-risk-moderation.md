@@ -76,4 +76,3 @@ Moderation analysis of teacher-rated academic competence in the same HLM framewo
 - [Children's social problem-solving strategies improve significantly after IY-TCM, with small effect sizes ranging from 0.19 to 0.25](iy-tcm-problem-solving-strategy-gains.md) — related
 - [Children's teacher-rated social and emotional skills rose significantly from baseline to post-intervention in a single-group pre-post study of the IY-TCM program, with small effect sizes](iy-tcm-teacher-rated-social-emotional-gains.md) — related
 - [Training and coaching K-3 teachers in Incredible Years classroom management slightly improved teacher-rated student emotional regulation compared with a wait-list](iytcm-improves-emotional-regulation.md) — related
-- [Training and coaching K-3 teachers in Incredible Years classroom management slightly improved teacher-rated student social competence and prosocial behavior compared with a wait-list](iytcm-improves-social-competence.md) — related

@@ -113,6 +113,26 @@
         [
           "retrieval-practice-effects-more-robust-when-initial-retrieval-success-exceeds-75-percent",
           "~"
+        ],
+        [
+          "testing-with-feedback-enhances-recall-over-restudy",
+          "+"
+        ],
+        [
+          "no-testing-advantage-24h-all-trials",
+          "-"
+        ],
+        [
+          "post-testing-effect-dna-course-latimier",
+          "+"
+        ],
+        [
+          "restudy-beat-retrieval-with-memory-ratings-spaced-practice",
+          "-"
+        ],
+        [
+          "recall-no-superiority-vocabulary-learning-thorndike",
+          "~"
         ]
       ]
     },
@@ -163,6 +183,34 @@
         [
           "moderators-congruency-elaborated-retrieval-initial-test-performance",
           "~"
+        ],
+        [
+          "testing-effect-transfer-final-test-experiment-1",
+          "+"
+        ],
+        [
+          "testing-effect-transfer-final-test-experiment-2",
+          "+"
+        ],
+        [
+          "testing-promotes-transfer-across-domains",
+          "+"
+        ],
+        [
+          "practice-tests-probably-more-effective-than-restudying",
+          "+"
+        ],
+        [
+          "transfer-across-term-definition-formats-mixed",
+          "~"
+        ],
+        [
+          "retrieval-practice-premise-recall-not-inference-transfer",
+          "-"
+        ],
+        [
+          "math-practice-no-effect-domain-general-problem-solving",
+          "-"
         ]
       ]
     },
@@ -197,6 +245,22 @@
         [
           "unsuccessful-retrieval-smaller-benefit-than-successful",
           "+"
+        ],
+        [
+          "testing-effect-conditional-on-retrieval-success",
+          "+"
+        ],
+        [
+          "fewer-cues-better-retention-exp2",
+          "~"
+        ],
+        [
+          "retrieval-success-not-causal-for-testing-effect",
+          "-"
+        ],
+        [
+          "inverted-u-oet-recall",
+          "~"
         ]
       ]
     },
@@ -235,6 +299,26 @@
         [
           "adaptive-retrieval-posttest-retention-advantage",
           "+"
+        ],
+        [
+          "longer-lags-improve-delayed-final-test-recall",
+          "+"
+        ],
+        [
+          "spacing-retrieval-practice-within-semester-precalc",
+          "+"
+        ],
+        [
+          "spaced-recall-quizzes-improve-long-term-retention-fundamental-math-concepts",
+          "~"
+        ],
+        [
+          "classroom-experiments-retrieval-grades-and-spacing",
+          "+"
+        ],
+        [
+          "cumulative-midterms-no-final-exam-effect-frequent-testing",
+          "-"
         ]
       ]
     }

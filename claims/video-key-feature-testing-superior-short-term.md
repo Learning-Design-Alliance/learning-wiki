@@ -43,8 +43,9 @@ Primary endpoint of a randomised controlled cross-over study in which 93 fourth-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Two weeks after the course, live and video CCD formats no longer differ but both outperform printed cases on clinical reasoning](delayed-post-test-live-video-beat-paper.md) — the general claim this finding bears on, with the studies behind it
 - [Presentation format in formative exams reverses the format effect: students score higher on text items than video items regardless of learning format](exam-format-alignment-reverses-video-advantage.md) — related
 - [Clinical reasoning performance scores rose from entry exam to exit and retention tests after repeated computer-based key feature testing, in one uncontrolled pre-post study](repeated-key-feature-testing-large-gains.md) — related
 - [Long-term advantage of video-based over text-based key feature testing is statistically non-significant, with only weak Bayesian support](video-testing-retention-weak-evidence.md) — related

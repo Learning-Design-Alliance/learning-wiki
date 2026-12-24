@@ -43,8 +43,9 @@ Year 3 of a multigated longitudinal randomized trial: 28 treatment students with
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Tier 3 interventions produce significant positive effects for K–3 inadequate responders when compared with control groups of also-inadequate responders, in three of four studies with comparable controls](tier3-significant-growth-inadequate-responders.md) — the general claim this finding bears on, with the studies behind it
 - [Treated inadequate responders also outperform comparison students on standardized word identification (Hedge's g = 0.49)](grade8-intensive-reading-word-identification-gain.md) — related
 - [The treatment advantage in Grade 8 largely reflects maintained relative standing in treated students versus declining performance in comparison students, not accelerated growth](maintained-standing-versus-comparison-decline.md) — related
 - [When Tier 3 inadequate responders are compared with higher-responding peers, treatment groups show large negative effects, indicating they often fail to catch up](tier3-inadequate-responders-trail-responsive-peers.md) — related

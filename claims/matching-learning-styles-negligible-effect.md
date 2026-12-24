@@ -51,7 +51,7 @@ Synthesis of the four matching-hypothesis meta-analyses in the Visible Learning 
 ## Related Claims
 - [Correlational meta-analyses of learning styles and achievement average r = 0.24 but do not test or support the matching hypothesis](learning-style-achievement-correlations-r24.md) — related
 - [Among adolescent EFL learners who studied word pairs with pictures, visual-verbal learning style was not significantly correlated with test scores on correct word use](learning-style-no-correlation-pictorial-elucidation-effect.md) — related
-- [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — possibly the same claim (merge candidate)
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — possibly the same claim (merge candidate)
 - [Massa and Mayer's three experiments found no support for matching instruction to visualizer–verbalizer preferences](massa-mayer-no-meshing-support.md) — a narrower finding that bears on this claim
 - [Belief in learning styles remains near-universal among educators, with pre-service teachers believing more than qualified teachers](educator-belief-learning-styles-persists.md) — related
 - [Study preferences exist and show some stability, but this alone does not justify learning-styles assessment in education](study-preferences-exist-but-insufficient.md) — related

@@ -65,6 +65,8 @@ Longitudinal paired comparison of observation dimension scores between Workshops
 
 ## Related Claims
 
+- [Preservice teachers who used a video-based virtual learning environment gained more in multiperspective professional vision of classroom management and instructional support than a non-randomised, untreated control group](vle-improves-multiperspective-professional-vision.md) — the general claim this finding bears on, with the studies behind it
+
 - [Eight student groups scored higher overall on observation assignments after an authentic-video workshop than after the virtual-simulation workshop that preceded it, a difference confounded with order, topic and an added teacher session](av-outperforms-vs-total-observation-score.md) — the general claim this finding bears on, with the studies behind it
 - [Across sequential authentic-video workshops, eight student groups' analysis scores rose from Workshop 2 to Workshop 3 and then levelled off, with no control group](analysis-leap-plateau-trajectory.md) — related
 - [No significant difference between virtual simulation and authentic video on the basic observation dimension of assignments](vs-av-no-difference-observation-dimension.md) — related

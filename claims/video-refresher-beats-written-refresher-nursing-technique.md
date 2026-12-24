@@ -43,11 +43,16 @@ Two-arm RCT at Turin University: 223 students randomized to video (n = 112) or w
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video-based teaching interventions significantly improved surgical knowledge or skills in 14 of 22 included studies](video-based-surgical-education-improves-skills-14-of-22.md) — the general claim this finding bears on, with the studies behind it
+
+- [Replacing existing teaching with video produces small improvements in student learning in higher education (g = 0.28)](video-replacement-small-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
+
+- [Pre-class videos, whether filmed from a first-person or side view, raise pre-training checklist scores in ultrasound-guided CVC compared with no video](pre-class-video-higher-pre-training-checklist-cvc.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students who watched the bag mask ventilation demonstration video before class achieved higher BMV performance scores than those who did not](pre-class-video-higher-bmv-performance.md) — possibly the same claim (merge candidate)
 - [Medical laboratory science students recorded performing histology techniques and reviewing the video with expert feedback achieved significantly higher summative practical examination scores and final grades than control students receiving peer feedback](video-feedback-higher-practical-scores-final-grades.md) — related
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md) — related
 - [Medical students using EyelearnMR plus traditional teaching scored significantly higher on a video-based ocular motility assessment than students receiving traditional teaching alone, despite less clinical exposure time](eyelearnmr-higher-video-assessment-scores.md) — related
 - [Students reported that video was a more effective learning tool because they could remember what they saw and could stop, start and rewind it](video-stop-rewind-perceived-effectiveness.md) — related
 - [Students who watched the IVC video before class received fewer peer interventions during triad practice, but intervention count was not correlated with skill performance](pre-class-video-fewer-peer-interventions-ivc.md) — related

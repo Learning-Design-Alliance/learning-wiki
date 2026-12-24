@@ -62,8 +62,11 @@ Secondary analysis comparing standardized z-scores of the HMS nutrition subscore
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Multidisciplinary integration of basic science courses improved pharmacology understanding, retention and performance](multidisciplinary-integration-pharmacology-understanding.md) — the general claim this finding bears on, with the studies behind it
+
+- [Recent synthesis work, as reported in an opinion article on engineering education, finds no universal winner between subject-based and integrated curricula](no-universal-winner-integrated-versus-subject-based-curricula-engineering-review.md) — the general claim this finding bears on, with the studies behind it
 - [Students in an integrated nutrition curriculum are more likely to complete optional online nutrition training modules than students in a dedicated course](integrated-curriculum-higher-optional-module-use.md) — related
 - [Students in an integrated nutrition curriculum are less satisfied with the quantity and quality of their nutrition education than students in a dedicated course](integrated-curriculum-lower-nutrition-satisfaction.md) — related
 - [A transition from a dedicated to an integrated nutrition curriculum does not necessarily harm student attitudes and knowledge, though students may perceive their education as inadequate](integrated-nutrition-transition-not-detrimental.md) — possibly the same claim (merge candidate)

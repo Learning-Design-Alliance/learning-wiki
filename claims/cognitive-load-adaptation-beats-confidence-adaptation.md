@@ -43,8 +43,9 @@ The editorial reports, citing Obergassel et al. (2025), the issue's only direct 
 
 ## Discussion
 
-
 ## Related Claims
-- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — a broader claim this one bears on
+
+- [Increasing-difficulty training benefited transfer when difficulty increased adaptively but cost transfer when increased in fixed steps](id-adaptive-benefit-fixed-cost.md) — the general claim this finding bears on, with the studies behind it
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — a broader claim this one bears on
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — a broader claim this one bears on
 - [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — a broader claim this one bears on

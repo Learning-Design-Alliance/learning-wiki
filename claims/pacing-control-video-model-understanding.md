@@ -67,6 +67,8 @@ Eighty-six students with no statistics course behind them were randomly assigned
 The original study, reported here through a review, let people learn nautical knots at their own pace and found they needed less practice time. A study of statistics videos agrees that control matters more when material is harder, but it varied the choice of path and not pace alone, and learners with more control took more time.
 
 ## Related Claims
+
+- [Several meta-analyses broadly agree that whether learner control helps depends on what learners control and under which conditions](learner-control-pace-versus-pedagogical.md) — the general claim this finding bears on, with the studies behind it
 - [Segmenting complex dynamic visualizations into pieces with pauses improves learning outcomes, especially transfer performance, at least for novices, compared with non-segmented presentations](segmentation-improves-learning-dynamic-visualizations.md) — related
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — a broader claim this one bears on
 - [Segmenting Improves Multimedia Learning](segmenting-improves-multimedia-learning.md) — related

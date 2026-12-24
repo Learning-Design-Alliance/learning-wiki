@@ -48,5 +48,5 @@ The review reports Mattingly et al.'s (2002) meta-analysis of parent-involvement
 - [Parent engagement in physical activity promotion increases child physical activity and intervention efficacy](parent-engagement-increases-child-physical-activity.md) — reports the opposite
 - [Parent involvement is associated with higher academic achievement in meta-analyses of mostly correlational studies](parent-involvement-improves-achievement.md) — related
 - [Parent Involvement Improves Early Reading](parent-involvement-improves-early-reading.md) — reports the opposite
-- [Parent Implemented Intervention Improves Outcomes](parent-implemented-intervention-improves-outcomes.md) — reports the opposite
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](parent-implemented-intervention-improves-outcomes.md) — reports the opposite
 - [Non-academic student supports, including social-emotional learning strategies and parent and family outreach, are positively associated with early literacy intervention effects on alphabetics outcomes](non-academic-supports-positively-associated-alphabetics.md) — related

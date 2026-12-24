@@ -63,8 +63,9 @@ Review synthesis of four acute-effect studies in which 20–30-min PA sessions t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In-classroom physical activity breaks show no significant effect on primary school children's mathematics performance](icpab-no-effect-mathematics.md) — the general claim this finding bears on, with the studies behind it
 
 - [Large-scale Scandinavian multicomponent PA interventions showed no significant positive effects on mathematics performance, raising a possible upper-limit question](multicomponent-pa-scandinavian-null-math.md)
 - [Intervention effect sizes on mathematics are negatively associated with participants' age and intervention duration, while intervention type does not explain heterogeneity](pa-math-effect-modifiers-age-duration.md)

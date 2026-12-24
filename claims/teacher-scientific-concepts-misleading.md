@@ -65,5 +65,5 @@ In the analysis of Extract 2, Pat calls the 3D model's floating balls proteins, 
 
 ## Related Claims
 - [One student asked for a disciplinary explanation twelve times during a 53-minute problem-solving process without anyone clarifying it sufficiently](twelve-unanswered-conceptual-questions.md) — related
-- [Self-explanation beats unguided studying for equal time, but instructional explanations, problem solving and retrieval practice can be equally or more effective](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — related
+- [Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — related
 - [In one group's work in a CSCL environment, procedural-only website texts and the 3D model's storyline partly explained a focus on procedural problem solving, though the authors give the school's task focus as the main reason](website-inscriptions-procedural-only.md) — related

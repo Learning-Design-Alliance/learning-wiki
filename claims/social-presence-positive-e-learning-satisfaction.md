@@ -43,7 +43,8 @@ Univariate Spearman correlation analysis in a cross-sectional survey of 471 Ital
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Social presence correlates with satisfaction and perceived learning in online environments, but its relationship with learning performance is weaker and causally untested](social-presence-learning-correlates.md) — the general claim this finding bears on, with the studies behind it
 - [Co-regulation correlated more strongly than self-regulation with social and cognitive presence in an online case-based course; neither correlated significantly with teaching presence](co-regulation-stronger-presence-relationships-than-self-regulation.md) — related
 - [Cognitive presence (r = .586) and teaching presence (r = .510) correlate strongly with satisfaction, and social presence moderately (r = .447), with no significant differences among the three](presences-correlations-satisfaction.md) — related

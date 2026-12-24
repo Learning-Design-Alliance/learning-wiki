@@ -43,8 +43,9 @@ Only-posttest static-group comparison of 140 grade-ten students (70 PBL, 70 CL) 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL intervention has a moderate overall positive effect on critical thinking in higher education (SMD = 0.640, p < 0.001)](pbl-overall-positive-effect-critical-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [The Aptitude Treatment Interaction model has a significant effect on students' mathematical creative thinking abilities compared to the Problem Based Learning model](ati-outperforms-pbl-math-creative-thinking.md) — related
 - [Experimental group scored higher than control group on post-test critical thinking at .05 significance](experimental-higher-critical-thinking-posttest.md) — related
 - [Junior high students taught with culture-based RME scored higher on a critical mathematical thinking post-test than conventionally taught students (60.48 against 51.56 of 100), though they also started higher (26.60 against 20.24)](rme-culture-based-better-critical-thinking-posttest.md) — related

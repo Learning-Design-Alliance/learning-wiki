@@ -45,4 +45,4 @@ T-test on the 10 canonical idea units scored from video-recorded recalls (54 con
 ## Related Claims
 - [Recall networks differed by condition: ENA showed stronger connections in the high-embodied group centering on the hand-turning gesture](ena-recall-networks-differ-embodiment.md) — related
 - [Both conditions significantly preferred the 3D-printed haptic burette interface over the keyboard](device-preference-3d-printed-burette.md) — related
-- [High-embodied haptic and keyboard conditions showed equivalent posttest general chemistry knowledge in an RCT](mr-haptics-no-general-chemistry-advantage.md) — related
+- [In a randomised study of 136 undergraduates, a mixed-reality haptic burette condition and a keyboard condition did not differ significantly in posttest general chemistry knowledge](mr-haptics-no-general-chemistry-advantage.md) — related

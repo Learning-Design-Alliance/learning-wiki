@@ -49,7 +49,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (4 entries) · 2 causal `r2`–`r3` · `q3` · `i1` small · n=199 seventh graders
-> **Currency** · newest study 2023 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i1` In Experiment 1, ICC students used ratio to describe surface pressure more often than T&P students on the immediate transfer task (d = .27). [→ Schwartz 2011](#schwartz-2011)
@@ -95,15 +95,19 @@ Lim, S., Jung, J. Y., & Kalyuga, S. (2023). Effectiveness of invention tasks and
 
 `q3 · randomised experiment` · `i1 · partial eta squared = .030 for far transfer` · `n=199 seventh graders` · `causal · r2`
 
-Seventh graders (199) were randomly assigned to invent a crowdedness index first or to study it as a worked example first, using materials adapted from Schwartz et al. (2011). In the same session they had to find an index for the stiffness of trampolines, a new use of ratio. The invention-first group did better, p = .016, partial eta squared = .030. The advantage appeared only among students identified as gifted; for the others there was no difference. Materials that made the contrasts clear did not add to transfer. The comparison was a worked example, not a lecture followed by practice.
+Seventh graders (199) were randomly assigned to invent a crowdedness index first or to study it as a worked example first, using materials adapted from Schwartz et al. (2011). They then had to find an index for the stiffness of trampolines, a new use of ratio. The invention-first group did better, p = .016, partial eta squared = .030. The advantage appeared only among students identified as gifted; for the others there was no difference. Materials that made the contrasts clear did not add to transfer. The comparison was a worked example, not a lecture followed by practice.
 
 > "gifted students in the invention-first conditions (M = 3.74, SD = 3.79) performed better in far transfer tasks than those in the example-first conditions (M = 1.48, SD = 2.90), although there was no significant difference in performance for non-gifted students"
 
 ## Discussion
 
-The later study repeats the direction of the original result with a similar trampoline problem, but it narrows it. The benefit appeared only for students identified as gifted, whereas the original authors found that it did not depend on prior achievement. The two are not the same test: the comparison was a worked example rather than telling and then practising, the learners were a year younger, and transfer was tested in the same session rather than weeks later. Clearer contrasts between cases did not improve transfer. The authors also report that an earlier study with adapted materials (Glogger-Frey et al. 2015, not read here) found the opposite, with the worked-example group transferring better.
+The later study repeats the direction of the original result with a similar trampoline problem, but it narrows it. The benefit appeared only for students identified as gifted, whereas the original authors found that it did not depend on prior achievement. The two are not the same test: the comparison was a worked example rather than telling and then practising, the learners were a year younger, and no delay of weeks before the transfer test is reported. Clearer contrasts between cases did not improve transfer. The authors also report that an earlier study with adapted materials (Glogger-Frey et al. 2015, not read here) found the opposite, with the worked-example group transferring better.
 
 ## Related Claims
+
+- [Timing of instructional input (before vs. after case comparison) did not significantly affect conceptual knowledge acquisition](input-timing-no-effect-knowledge-case-comparison.md) — the general claim this finding bears on, with the studies behind it
+
+- [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Invention Tasks Prepare Future Learning](invention-tasks-prepare-future-learning.md) — a broader claim this one bears on
 - [ICC students transferred an understanding of ratio rather than a multiple-case strategy, maintaining their advantage on a single-case transfer problem](transferred-ratio-not-case-strategy.md) — related
 - [Telling first and inventing first produce equal proficiency at applying the formulas on standard word problems](equal-word-problem-proficiency.md) — related

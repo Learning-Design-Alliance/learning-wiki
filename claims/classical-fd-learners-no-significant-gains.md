@@ -62,8 +62,9 @@ Between-group comparison of percentage changes between the classical FD and FI g
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Field-independent students show higher problem-solving ability than field-dependent students in junior high social studies](field-independent-higher-problem-solving-than-field-dependent.md) — the general claim this finding bears on, with the studies behind it
 - [Modified cognitive style and learning module each have significant effects on knowledge gain and satisfaction in Friedman two-way analysis](cognitive-style-module-friedman-effects.md) — related
 - [A 100-minute mobile e-learning course produces significant gains in knowledge (median 50%) and competence (median 13%) in novice undergraduate medical students](mtel-knowledge-competence-gains-orl.md) — a broader claim this one bears on
 - [Field independent students outperform field dependent students on trigonometry concept understanding in both conditions](fi-outperform-fd-trigonometry-understanding.md) — related

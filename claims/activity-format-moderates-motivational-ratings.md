@@ -45,7 +45,7 @@ Comparing total assessments (average of interesting, instructional, fun) for eac
 
 
 ## Related Claims
-- [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — related
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — related
 - [Multimedia Principles Benefit Novices](expertise-reversal-effect.md) — related
 - [Multimedia introductory activities are rated as more interesting and instructive than fun, while traditional activities are rated similarly on all three features](multimedia-activities-less-fun-than-instructive.md) — related
 - [Media-rich videos combining text, pictures and voiceovers are rated more engaging than text-only videos](media-rich-videos-more-engaging-than-text-only.md) — related

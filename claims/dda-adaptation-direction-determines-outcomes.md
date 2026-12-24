@@ -45,8 +45,9 @@ The review reports a quasi-experimental VR study (n = 50) in which "rule-based d
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Increasing-difficulty training benefited transfer when difficulty increased adaptively but cost transfer when increased in fixed steps](id-adaptive-benefit-fixed-cost.md) — the general claim this finding bears on, with the studies behind it
 
 - [AI-supported game-based learning shows positive learning effects across diverse subject domains in the majority of included studies](ai-gbl-positive-knowledge-acquisition-effects.md) — a broader claim this one bears on
 - [In the agent-based model, task difficulty and AI quality set the baseline level of overreliance, with difficulty the dominant global factor](simulation-task-difficulty-ai-quality-set-overreliance-baseline.md) — related

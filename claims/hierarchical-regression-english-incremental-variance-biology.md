@@ -62,8 +62,9 @@ Second block of the same hierarchical regression. Adding the three English profi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The cognitive ability test battery (CATB) added small but significant incremental validity over the CPST and SJT](catb-small-incremental-validity.md) — the general claim this finding bears on, with the studies behind it
 - [English Proficiency Beats Gat Saat Bivariate Correlations](english-proficiency-beats-gat-saat-bivariate-correlations.md)
 - [Approximately 73% of the variance in biology performance remained unexplained by the admission criteria studied](73-percent-biology-variance-unexplained.md) — possibly the same claim (merge candidate)
 - [Communication and reading comprehension tests were the significant individual predictors of biology grades, while GAT and SAAT effects diminished once English measures were included](communication-reading-tests-significant-biology-predictors.md) — related

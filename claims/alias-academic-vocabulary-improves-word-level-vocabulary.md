@@ -42,6 +42,23 @@ Cluster-randomized field trial with 2,082 sixth-grade students in 14 urban middl
 
 > "the main effect of treatment was significant for a measure of academic word mastery (d = 0.41; p < .0001); word associations, a measure of depth of word knowledge (d = 0.22; p < .0001)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a programme of direct word teaching raise school learners' knowledge of the taught words over usual lessons?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (8 causal), `q2`–`q3`, 5 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Lesaux 2012 | q3 · causal · r2 | i2 | this claim |
+| [Coyne 2019](https://doi.org/10.1177/0014402918789162) | q3 · causal · r2 | i3 | [Tier-2 small-group vocabulary intervention improved at-risk kindergartners' expressive tar](tier2-vocabulary-intervention-improves-target-word-learning.md) (supports) |
+| [McKeown 2018](https://doi.org/10.3102/0002831217744181) | q2 · causal · r2 | i? | [Sixth graders taught with RAVE scored higher than control students on a researcher-designe](rave-improves-word-knowledge-year1.md) (supports) |
+| Graham 2015 | q3 · causal · r2 | i? | [Fourth graders receiving multi-component social studies vocabulary instruction made signif](multicomponent-vocab-cbm-gains.md) (supports) |
+| [Craigo L. 2017](https://doi.org/10.18870/hlrc.v7i1.350) | q3 · causal · r2 | i3 | [Explicit definitions gave the highest definition recall: definition-trained groups recalle](explicit-definitions-largest-definition-recall-gains.md) (supports) |
+| [Snow 2014](https://doi.org/10.1515/jjl-2014-0102) | q2 · causal · r1 | i? | [Quasi-experimental implementation of Word Generation in six Boston schools improved knowle](word-generation-boston-quasi-experiment-gains.md) (qualifies) |
+| Barth 2015 | q3 · causal · r2 | i2; i? | [About 28 hours of small-group read-aloud and text discussion improved struggling middle-sc](study1-vocabulary-gain-no-standardized-transfer.md) (supports) |
+| Filippini 2012 | q2 · causal · r1 | i2 | [Adding vocabulary instruction to a phonological awareness and decoding program did not pro](vocab-added-larger-target-vocabulary-gains.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

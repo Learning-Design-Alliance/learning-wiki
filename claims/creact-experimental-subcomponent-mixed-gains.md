@@ -43,8 +43,9 @@ Dependent samples t-tests on the TTCT subcomponent pre- and post-test scores of 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A 50-minute metacognitive strategy lesson raised secondary students' fluency, flexibility and originality of ideas more than a regular brainstorm lesson in both cohorts](strategy-instruction-improves-divergent-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [Control group showed no significant total creativity gain, improving significantly only on fluency](control-group-no-total-creativity-gain.md) — related
 - [CREACT groups outperformed control groups on all four TTCT subcomponents (fluency, flexibility, originality, elaboration)](creact-between-group-subcomponents-significant.md) — related
 - [Experimental group's total creativity rose significantly from pre-test to post-test after CREACT practice](creact-experimental-prepost-total-gain.md) — a broader claim this one bears on

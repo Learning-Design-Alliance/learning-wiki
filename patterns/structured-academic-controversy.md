@@ -21,7 +21,7 @@ grain_size: lesson
 # Structured Academic Controversy
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 12 claims (2 for, 10 mixed) · 25 studies (8 quant-synthesis, 7 causal, 6 review, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 7 of 25 report an effect size · 4 claims rest on one study
+> **Evidence** · 14 claims (4 for, 10 mixed) · 27 studies (9 causal, 8 quant-synthesis, 6 review, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 8 of 27 report an effect size · 6 claims rest on one study
 
 ## Description and scope
 
@@ -99,8 +99,11 @@ Do not rank SAC against debate, Socratic seminar or discussion from these claims
 
 ## The evidence by question
 
-- *Does structured argument with peers improve learners' individual argument and content learning?* [Argumentation Improves Reasoning](../claims/argumentation-improves-reasoning.md) [~M]
+- *Does structured argument with peers improve learners' individual argument and content learning?* [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](../claims/argumentation-improves-reasoning.md) [~M]
 - *Which structure matters: group rewards tied to each member's learning, assigned roles, or interdependence of any kind?* [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](../claims/cooperative-learning-group-rewards-and-individual-accountability.md) [~M]
+- *Does debating or discussing controversial issues build critical thinking more than lectures or ordinary lessons?* [Instructing critical thinking through debate significantly improves EFL learners' critical thinking skills compared to lecturing](../claims/debate-improves-efl-critical-thinking-skills.md) [+W]
+- *Does practising argument with peers get learners to deal with the opposing view?* [Dialogic argumentation practice increases overall counterargument usage in sixth graders on both the intervention topic and the nonintervention topic across domains](../claims/im-dialogue-raises-counterargument-usage-both-domains.md) [+W]
+- *Does structured cooperative group work raise achievement more than individualistic, competitive or traditional whole-class instruction?* [Cooperative Learning Improves Achievement](../claims/cooperative-learning-improves-achievement.md) [~M]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -119,7 +122,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [~S] — not settled: the text available could not confirm the entries (abstract)
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M] — not settled: the text available could not confirm the entries (abstract)
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M] — not settled: the text available could not confirm the entries (abstract)
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M] — not settled: the text available could not confirm the entries (abstract)
 - [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](../claims/specific-difficult-goals-lead-to-higher-performance.md) [~M] — not yet checked against its sources
 - [Students taught with academic controversy lessons significantly outperformed students taught by traditional lecture on the TUCE overall post-test score in post-secondary macroeconomics](../claims/academic-controversy-outperforms-lecture-tuce-macroeconomics.md) [+W] — attached 2026-11-01 from Craig F. Santicola (2015), which proposed "Academic controversy: a five-step cooperative group controversy procedure"; tests this page's relationship.
 
@@ -203,7 +206,7 @@ Structured Academic Controversy is a discussion pattern in which learners examin
 - Cognitive flexibility perspectives — switching positions encourages reevaluation of prior assumptions.
 - Dialogic learning perspectives — understanding is sharpened through structured engagement with alternatives.
 - [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [~M]
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M]
 
 ### Claims
 - [Self-explanation improves conceptual understanding and problem-solving performance.](../claims/self-explanation-improves-conceptual-understanding.md) [~S]
@@ -288,7 +291,7 @@ SAC is particularly useful when the topic involves legitimate disagreement and l
 #### Supporting
 - [Self-explanation improves conceptual understanding and problem-solving performance.](../claims/self-explanation-improves-conceptual-understanding.md) [~S]
 - [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [~M]
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M]
 #### Contradicting
 - [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](../claims/specific-difficult-goals-lead-to-higher-performance.md) [~M]
 

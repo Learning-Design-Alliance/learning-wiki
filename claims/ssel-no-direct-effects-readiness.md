@@ -41,8 +41,9 @@ Summary of the cluster randomized trial's SEM findings across both models; in th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Social-emotional skills directly predicted kindergarten readiness although SSEL did not improve them](se-directly-predicts-readiness.md) — related
 - [SSEL indirectly improved kindergarten readiness via gains in EF and pre-literacy/language skills](ssel-indirect-effect-ef-preliteracy.md) — related
 - [SSEL indirectly improved kindergarten readiness via gains in EF and pre-math skills](ssel-indirect-effect-ef-premath.md) — related

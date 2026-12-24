@@ -48,5 +48,5 @@ Online 2×2 quasi-experiment with 179 Master of Education student teachers from 
 ## Related Claims
 - [Neither form of educational reasoning (empirical findings vs. reflection example) differentially affected utility value ratings](educational-reasoning-type-no-effect-utility-value.md) — related
 - [Student teachers with an epistemic aim of understanding rate the perceived utility value of educational sciences higher](epistemic-aim-understanding-higher-utility-value.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Participation in the short INSIGHT training session is associated with a significant pre-post increase in teachers’ perceived usefulness of AI-based technologies](insight-training-increases-perceived-usefulness-ai.md) — related

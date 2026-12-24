@@ -43,6 +43,7 @@ Subgroup analysis of the same A/B test on the Korbi platform, restricted to stud
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Personalized sequencing gains are larger for beginners and for students in lower-tier schools](sequencing-gains-larger-for-beginners-and-lower-tier-schools.md) — the general claim this finding bears on, with the studies behind it
 - [Advanced students showed reduced attempts with all hint types, while novices did not clearly benefit and made slightly more submissions with Single-Issue Feedback](advanced-students-attempt-reduction-novices-not.md) — related

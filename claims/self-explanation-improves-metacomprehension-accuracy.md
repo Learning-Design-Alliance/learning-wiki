@@ -61,10 +61,23 @@ In Experiment 2's stepwise regression, the rereading-vs-once dummy variable was 
 
 > "The greater accuracy for rereading (M  .39, SEM  .07) over read- ing once (M  .21, SEM  .09) was not significant."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does self-explaining help learners judge how well they understand?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Griffin 2008](https://doi.org/10.3758/mc.36.1.93) | q3 · causal · r2 | i? | this claim |
+| [Tamara van Gog & Vincent Hoogerheide & Milou van Harsel 2020](https://doi.org/10.1007/s10648-020-09544-y) | q2 / q3 · review · r3 | i? | [Effortful generative learning activities during problem-solving example study provide cues](generative-activities-improve-problem-solving-monitoring.md) (supports); [Self-explaining does not improve retrospective monitoring accuracy, while problem complexi](self-explanation-null-complexity-hurts-monitoring.md) (counts against) |
+| [Liu et al. 2026](https://doi.org/10.1186/s41239-026-00645-2) | q3 · causal · r2 | i? | [In Study 2, scaffolded prompts before error-based self-explanation improved explanation qu](scaffolded-prompts-error-based-self-explanation-study2.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Interventions to improve monitoring accuracy in problem-solving tasks have a small positive overall effect (g = 0.25)](monitoring-accuracy-interventions-small-positive-effect-problem-solving.md) — the general claim this finding bears on, with the studies behind it
 - [Neither rereading nor self-explanation changed comprehension test performance itself; effects were specific to monitoring accuracy](monitoring-effects-without-test-performance-gains.md) — related
 - [Rereading significantly improves metacomprehension monitoring accuracy relative to reading once (Experiment 1)](rereading-improves-metacomprehension-accuracy.md) — related
 - [Rereading Is A Low Utility Study Strategy](rereading-is-a-low-utility-study-strategy.md) — related

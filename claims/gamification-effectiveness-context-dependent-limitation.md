@@ -44,8 +44,9 @@ The review's stated limitation section, an author interpretation rather than a t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Model accuracy of vision-based proctoring systems can vary across demographics, lighting conditions, and hardware setups, potentially disadvantaging some students](proctoring-accuracy-demographic-bias.md) — related
 - [Children's explicit preferences for collaboration varied markedly across populations and ages: German children preferred collaboration, Hai||om children preferred individual activity, and Ovambo children shifted toward individual preference with age](collaboration-preferences-vary-culture-age.md) — a narrower finding that bears on this claim
 - [Student perceptions of AI use in academic work are neutral and range from viewing AI as valid learning assistance to viewing it as cheating, depending on task type, transparency, and assessment design](student-ai-perceptions-neutral-task-dependent.md) — related

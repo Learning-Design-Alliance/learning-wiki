@@ -82,8 +82,9 @@ Study 1 bottom-out hint requests: Control 70% of hint sequences vs. Help 48%, t(
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Preliminary evidence suggests effective AI help-seeking is itself a skill whose benefits may be unevenly distributed among students, so access to an assistant is not equivalent to effective help-seeking](ai-help-seeking-is-a-skill.md) — the general claim this finding bears on, with the studies behind it
 - [Metacognitive help-seeking feedback did not improve domain-level learning gains in either study](help-seeking-feedback-no-domain-gain.md) — related
 - [The help-seeking model's real-time assessment of help-seeking behavior correlates with independent measures of help seeking](help-seeking-model-construct-validity.md) — related
 - [Metacognitive feedback did not reduce help avoidance or improve performance on paper-based help-seeking measures in Study 1](help-tutor-no-effect-avoidance-paper-measures.md) — related

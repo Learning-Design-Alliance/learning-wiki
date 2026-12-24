@@ -47,4 +47,4 @@ Descriptive analysis of Registration Department records for 2,292 students (Tabl
 
 ## Related Claims
 - [Pre-admission data (2018–2022) contain sufficient information to identify early patterns of dropout or course failure in first-year engineering mathematics subjects](pre-admission-data-identify-early-dropout-failure-patterns.md) — related
-- [AI-powered predictive analytics improves academic performance by enabling early identification of at-risk students and timely intervention](ai-predictive-analytics-improves-academic-performance.md) — a broader claim this one bears on
+- [AI models can flag at-risk students early, according to a narrative review that does not show whether acting on the flags improves performance](ai-predictive-analytics-improves-academic-performance.md) — a broader claim this one bears on

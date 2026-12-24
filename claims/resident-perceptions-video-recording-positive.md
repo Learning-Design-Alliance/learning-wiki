@@ -41,6 +41,22 @@ The review reports four studies on perceptions of being recorded: Parker et al. 
 
 > "In the study of Isreb et al. [29], residents even favoured video review feedback over verbal feedback using a standardised assessment form."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners accept being recorded and reviewing the video, or does it make them uneasy?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **7 distinct studies** (2 quant-synthesis, 2 qualitative, 2 causal, 1 design), `q1`–`q3`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Robbrecht M 2025](https://doi.org/10.1186/s12909-024-06515-7) | q3 · quant-synthesis · r2 | i? | this claim |
+| [Anderson Steven Mark 2025](https://doi.org/10.1002/wjs.12494) | q3 · quant-synthesis · r3 | i? | [The overwhelming majority of VBC participants across the studies found VBC a useful traini](vbc-perceived-usefulness-positive.md) (supports) |
+| [Stefan A. Schreder 2025](https://doi.org/10.1007/s11251-025-09716-9) | q2 · qualitative · r3 | i? | [The largest share of simulation participants (20 of 42) preferred high-tech video-assisted](participants-prefer-high-tech-vad-debriefing.md) (supports); [High-tech VAD equipment made some participants feel under observation and stressed, and vi](vad-stress-psychological-safety-threat.md) (counts against) |
+| [Schmidt M 2014](https://doi.org/10.1186/1472-6920-14-103) | q1 · causal · r2 | i? | [Most medical students given video-based feedback wanted it extended to other wards, and mo](students-favour-vbf-perceptions.md) (supports) |
+| [Pless Anina 2021](https://doi.org/10.3205/zma001451) | q2 · design · r2 | i? | [Peer annotation of students' own recorded encounters is broadly acceptable to medical stud](peer-video-annotation-acceptable.md) (supports) |
+| [Safak 2016](https://doi.org/10.12973/eu-jer.5.3.109) | q1 · causal · r1 | i? | [Student teachers viewed delayed video-based feedback favorably, citing reduced anxiety and](social-validity-delayed-video-feedback.md) (supports) |
+| [Dohms M. C. 2020](https://doi.org/10.1186/s12909-020-1955-6) | q2 · qualitative · r2 | i? | [Residents reported discomfort being videotaped and watched in groups, and facilitators str](vf-real-consultations-challenges-discomfort-theory-linkage.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

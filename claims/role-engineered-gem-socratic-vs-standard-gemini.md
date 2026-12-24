@@ -44,8 +44,9 @@ Authors' qualitative comparison of dialogues generated with Gemini 2.5 Pro: the 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A general-purpose LLM used as a tutor without pedagogical prompting overwhelmingly provides high assistance, with more than 95% of responses classified as Explaining or Solving](default-llm-tutoring-high-assistance-concentration.md) — the general claim this finding bears on, with the studies behind it
 - [In an author-generated dialogue, a role-engineered Gem guided conceptual and spatial reasoning in electromagnetic induction without instructor-provided Knowledge files](gem-socratic-electromagnetic-induction-reasoning.md) — related
 - [A NotebookLM-based tutor configured with a Training Manual and teacher-curated sources can facilitate Socratic dialogue for conceptual physics problems](notebooklm-socratic-tutor-facilitates-dialogue.md) — related
 - [A role-engineered Gem provides multimodal feedback on hand-drawn force diagrams and enforces course-specific notational rules from a Knowledge file](gem-multimodal-force-diagram-notation-feedback.md) — related

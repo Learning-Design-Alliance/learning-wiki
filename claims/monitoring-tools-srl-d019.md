@@ -50,5 +50,5 @@ Same meta-analysis of 32 intervention studies; the SRL outcome pooled 53 effect 
 ## Related Claims
 - [Monitoring tools produce a moderate effect on academic achievement (d = 0.42), supporting a reactivity effect](monitoring-tools-achievement-d042.md) — related
 - [Monitoring tools show low effects on learning motivation (d = 0.17)](monitoring-tools-motivation-d017.md) — related
-- [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) — related
+- [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](self-assessment-improves-self-regulated-learning.md) — related
 - [Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one non-randomised study comprehension-monitoring training raised low achievers' reading scores](self-monitoring-comprehension-improves-learning.md) — related

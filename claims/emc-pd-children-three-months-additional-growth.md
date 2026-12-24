@@ -43,8 +43,9 @@ Quasi-experimental evaluation with pre- and post-measures in Chicago Public Scho
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher coaching raises student achievement on standardized tests by a pooled 0.18 SD across 31 causal studies](coaching-pooled-achievement-effect-0-18-sd.md) — the general claim this finding bears on, with the studies behind it
 - [Math skills show the opposite two-stage pattern: no individual differences in early growth but significant individual differences in late elementary growth for two of three measures](math-growth-individual-differences-late-not-early-elementary.md) — related
 - [Prekindergarten classrooms given a few books and a single workshop had lower observed quality than classrooms in a professional development program with ongoing coaching](minimal-books-workshop-intervention-insufficient.md) — related
 - [Children with disabilities whose teachers received SEED-EI professional development show greater improvement in correct responding than children in business-as-usual classrooms, with the largest gains in the coaching condition](seed-ei-pd-improves-child-correct-responses.md) — related

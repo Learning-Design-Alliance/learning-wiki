@@ -43,11 +43,12 @@ Experiment 4 assigned 222 undergraduates to audio-visual clips at 1x or 2x speed
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interruptions during reading disrupt reading comprehension when questions require connecting and synthesizing information across the passage](interruptions-disrupt-reading-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Comprehension of audio-only podcast-style clips is not significantly impaired at playback speeds up to 2.5x, though performance numerically declines with speed](audio-only-comprehension-preserved-up-to-2-5x.md) — related
 - [Phone-use frequency and duration increase phone-use mental effort, which negatively affects learning performance, mediating the behavior–performance link](mental-effort-mediates-phone-use-learning-cost.md) — reports the opposite
 - [Interest and familiarity positively predict comprehension of speeded audio clips, but the benefit of familiarity decreases as playback speed increases](interest-familiarity-predict-speeded-comprehension.md) — related
 - [Textual slides yield a small comprehension advantage over pictorial slides in narrated lecture clips played at 1x or 2x speed, with no significant effect of speed](textual-beats-pictorial-slides-speeded-lectures.md) — related
-- [Audio-visual lecture clips produce better comprehension than audio-only clips, with no significant interaction between format and playback speed (1x or 2x)](audio-visual-outperforms-audio-only-at-speed.md) — related
+- [Undergraduates understand lecture clips with slides and the instructor's image better than audio-only clips](audio-visual-outperforms-audio-only-at-speed.md) — related
 - [Abrupt scene changes in video lectures may distract students and negate the benefits of embedded summaries](abrupt-scene-changes-negate-summary-benefits.md) — related

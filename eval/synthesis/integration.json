@@ -147,6 +147,38 @@
         [
           "usf-chemistry-mindset-utility-value-mixed-subgroup-effects",
           "~"
+        ],
+        [
+          "interesting-science-instruction-associated-emotional-engagement",
+          "+"
+        ],
+        [
+          "grade-moderates-interesting-instruction-engagement-link",
+          "~"
+        ],
+        [
+          "intrinsic-value-predicts-four-engagement-dimensions",
+          "~"
+        ],
+        [
+          "utility-value-cognitive-engagement-only",
+          "~"
+        ],
+        [
+          "high-task-value-effort-achievement",
+          "+"
+        ],
+        [
+          "positive-instrumentality-enhances-motivation-learning",
+          "+"
+        ],
+        [
+          "instrumentality-future-attitude-interaction",
+          "~"
+        ],
+        [
+          "value-interest-attributions-predict-attrition-intention",
+          "+"
         ]
       ]
     }

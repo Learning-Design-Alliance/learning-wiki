@@ -45,4 +45,4 @@ Pre-test and post-test experiment with 76 senior secondary students in a holiday
 
 
 ## Related Claims
-- [Building Empathy Improves Intergroup Attitudes](building-empathy-improves-intergroup-attitudes.md) — a broader claim this one bears on
+- [Inducing empathy or teaching perspective-taking improves self-reported attitudes toward outgroups in several experiments, though publication bias and mostly light-touch tests leave the usual size of the effect uncertain](building-empathy-improves-intergroup-attitudes.md) — a broader claim this one bears on

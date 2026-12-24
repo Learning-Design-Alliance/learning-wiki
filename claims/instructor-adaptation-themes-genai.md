@@ -62,8 +62,9 @@ Instructor-reported assessment redesign summarized in Table 7, contrasting tradi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teachers perceive their role shifting from knowledge transmitters to facilitators, co-investigators, and ethical supervisors of AI use](teacher-role-shift-facilitator-ethical-supervisor.md) — the general claim this finding bears on, with the studies behind it
 - [GenAI-enhanced instruction is associated with substantially greater legal reasoning gains than traditional instruction in property law, though the effect size warrants cautious interpretation](genai-instruction-greater-legal-reasoning-gains.md) — related
 - [Instructor roles shift from exclusive information source toward orchestrating and regulating AI-mediated learning activities](instructor-role-shift-orchestrating-genai.md) — related
 - [AI integration shifted staff roles from direct instruction to facilitation and increased workload](ai-integration-shifted-staff-roles-facilitation.md) — related

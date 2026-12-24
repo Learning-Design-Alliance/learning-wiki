@@ -64,6 +64,8 @@ Descriptive MSLQ intrinsic-motivation subscale means (1–5 scale) from the same
 Problems in the article itself, found on checking this page against it: Printed statistics do not agree: 185 ± 40 vs. 145 ± 30 minutes with 125 per group gives t of about 8.9, not 6.02; a rise from 62.3 (SD 7.1) to 84.5 (SD 6.5) is about three SDs, not d = 1.23; post-test means are given as 84.5/78.8 and later as 85.2/78.5.
 
 ## Related Claims
+
+- [In a review's highest-rated studies, all seven that addressed it found that gamification improves intrinsic motivation](gamification-improves-intrinsic-motivation-review.md) — the general claim this finding bears on, with the studies behind it
 - [Positive feedback produces higher self-efficacy for learning and performance than negative feedback.](positive-feedback-higher-self-efficacy.md) — related
 - [AR and non-AR groups showed no significant difference in motivation (intrinsic value, task anxiety, self-regulated learning) on the MSLQ-based survey](mslq-motivation-no-group-differences.md) — reports the opposite
 - [In one uncontrolled pre-post study, student motivation rose from pre-test to post-test after self-assessment implementation, while cognitive strategies, resource management and total MSLQ scores did not change significantly](self-assessment-increases-motivation-not-total-mslq.md) — related

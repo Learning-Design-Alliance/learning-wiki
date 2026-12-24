@@ -43,8 +43,9 @@ Survey at one medical school. The preference percentages are for the classes of 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [After experiencing exclusive e-learning, a majority of Croatian health sciences students preferred a future combination of classroom and e-learning over either alone](students-prefer-blended-future.md) — the general claim this finding bears on, with the studies behind it
 - [Chi-square analysis finds no significant difference between virtual and in-person ALG cohorts on education, participation, or teamwork](no-significant-difference-virtual-in-person-alg-cohorts.md) — related
 - [Students who experienced both formats mostly rated in-person ALG better for education, participation, camaraderie, teamwork, confidence, and faculty relationships](in-person-alg-majority-ratings-better.md) — related
 - [Virtual ALG was rated better for work-life balance: 71.1% did not indicate better work-life balance during in-person ALG](virtual-alg-better-work-life-balance.md) — related

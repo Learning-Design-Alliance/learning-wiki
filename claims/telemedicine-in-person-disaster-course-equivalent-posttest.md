@@ -45,6 +45,8 @@ Comparative quasi-experimental pre–post study (Dorigatti et al. 2018, Brazil) 
 Problems in the article itself, found on checking this page against it: The review prints telemedicine posttest 8.20 ± 1.34 (n = 44) and in-person 8.69 ± 1.22 (n = 914) with p = 1.0 for the difference; those figures give p of about .02, so the p value looks wrong.
 
 ## Related Claims
+
+- [Offline digital education produces postintervention knowledge scores similar to traditional learning in medical students (pooled SMD 0.11, low-quality evidence)](offline-digital-education-knowledge-equivalent-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [An 8-hour online educational program significantly improved emergency nurses' knowledge, skills, and personal preparedness, though scores remained moderate](online-program-improved-knowledge-skills-preparedness.md) — related
 - [A fully online interprofessional disaster simulation produced higher interprofessional collaborative skills than in-person cohorts](online-interprofessional-disaster-simulation-higher-collaborative-skills.md) — related
 - [Both modality groups increased Family Health knowledge from baseline to course end, though the differences were not statistically significant](knowledge-gains-both-modalities-not-significant.md) — related

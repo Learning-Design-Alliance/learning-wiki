@@ -44,8 +44,9 @@ ANCOVA on word explanation scores by group, time, and word type in the randomize
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Dialogic reading styles significantly increase children's word learning from shared storybook reading relative to non-dialogic styles](dialogic-reading-style-moderates-word-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Three repetitions of dictionary word meanings produced significant progress in word explanation, and three more repetitions (six total) brought further progress](six-word-meaning-exposures-beat-three-for-explanation.md) — related
 - [Kindergartners who independently read an e-book with a built-in dictionary improved in receptive word comprehension and word explanation more than controls in regular kindergarten; results for word production were inconsistent](e-book-dictionary-reading-improves-word-learning-kindergartners.md) — related
 - [Word production showed no posttest difference between dictionary and non-dictionary words, with an initial pretest gap favoring non-dictionary words](word-production-no-dictionary-advantage.md) — related

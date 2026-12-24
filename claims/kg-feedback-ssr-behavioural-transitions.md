@@ -62,8 +62,9 @@ The same lag sequential analysis applied to control groups' transcripts: "In con
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Sixth graders given formative self- or peer-assessment reported better self-regulation at posttest, and the gains persisted after the transition to secondary education](formative-assessment-self-regulation-gains-persist-transition.md) — the general claim this finding bears on, with the studies behind it
 - [College student groups given knowledge graph-based automated assessment and feedback scored higher on posttests and group artefacts than groups without it in online collaborative learning](kg-feedback-group-performance-posttest-artefacts.md) — related
 - [Groups given knowledge graph-based automated assessment and feedback showed greater knowledge elaboration in their online discussions than groups without it](kg-feedback-knowledge-elaboration.md) — related
 - [Transitions among higher-order collaborative behaviors were observed from pre-test to post-test after role design in human-GAI collaboration, among 58 students in 16 teams with no comparison group](role-design-facilitates-higher-order-behavior-transitions.md) — related

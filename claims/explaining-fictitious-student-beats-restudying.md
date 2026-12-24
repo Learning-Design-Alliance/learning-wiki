@@ -43,11 +43,12 @@ The review attributes to Hoogerheide et al. (2019b) that explainers "performed b
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — the general claim this finding bears on, with the studies behind it
 - [The modality of oral explaining (audio + video vs. audio only) does not substantially affect learning outcomes in learning by digital explaining](modality-of-oral-explaining-no-substantial-difference.md) — related
 - [Restudying lecture slides led to better surface-level knowledge on an immediate test than explaining the lecture in a digital message](restudy-fosters-surface-level-knowledge.md) — related
-- [Learning benefits of providing instructional explanations appear for oral but not written explanations, challenging the retrieval practice hypothesis](modality-challenge-oral-written-explanations.md) — related
+- [A review reports that giving instructional explanations benefits learning when they are oral but not when they are written, which it sees as a challenge to the retrieval practice hypothesis](modality-challenge-oral-written-explanations.md) — related
 - [Explaining a lecture in a digital message beat restudy on deep-level knowledge in one experiment but not in a larger second one, and the two combined showed no reliable benefit](digital-explaining-superior-or-equivalent-deep-knowledge.md) — related
 - [Rereading Is A Low Utility Study Strategy](rereading-is-a-low-utility-study-strategy.md) — related
 - [High levels of induced social presence during non-interactive teaching can impair learning relative to restudy (a double-edged sword)](social-presence-double-edged-sword-noninteractive-teaching.md) — related

@@ -43,8 +43,9 @@ Conceptual argument in the review's CLT section: prior knowledge substantially a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Perceived mental effort has a negative indirect association with learning outcomes, mediated by monitoring judgments (β = -0.05)](mental-effort-indirect-negative-effect-on-outcomes-via-monitoring.md) — the general claim this finding bears on, with the studies behind it
 - [Students' self-reports of task effortfulness may reflect their feelings and motivational beliefs as well as the task's cognitive requirements](effort-self-reports-not-valid-cognitive-requirements.md) — related
 - [Segmentation Benefits Shrink With Expertise](segmentation-benefits-shrink-with-expertise.md) — related
 - [Prior knowledge and intervention condition predict repeated cognitive load and interest measures: prior knowledge lowers effort and difficulty and raises interest and understanding, and prompting groups perceive tasks as more difficult](prior-knowledge-and-prompting-moderate-load-and-interest.md) — related

@@ -58,7 +58,7 @@ The article reports, citing Schneider et al. (2002), a vocabulary learning study
 - [Writing original sentences with new L2 words made no reliable difference to recall at three or 15 weeks compared with ordinary exercises](generation-no-detriment-l2-recall.md) — a narrower finding that bears on this claim
 - [Struggling to encode, retrieve, and reorganize information produces deeper comprehension and retention, and AI-supplied ready-made solutions short-circuit these processes](ai-removing-struggle-short-circuits-desirable-difficulties.md) — a narrower finding that bears on this claim
 - [Problem isomorphs with identical structure differ greatly in difficulty; Monster Change took 16 times as long to solve as the standard problem](isomorph-difficulty-rule-learning-working-memory.md) — related
-- [Spacing study opportunities impairs short-term performance but enhances long-term retention of verbal material, including complex materials](spacing-effect-learning-performance-dissociation.md) — related
+- [Spaced study of word pairs gives about the same immediate performance as massed study but better recall a week later](spacing-effect-learning-performance-dissociation.md) — related
 - [A difficulty is desirable only if the learner has the prior knowledge or skills to respond to it successfully; optimal difficulty varies with prior learning](desirable-difficulties-depend-on-prior-learning.md) — related
 - [Dividing attention during encoding impairs subsequent long-term memory compared with full attention](divided-attention-impairs-subsequent-memory.md) — related
 - [Difficulty during studying is a misleading sign that one is not learning](study-difficulty-misleading-sign-of-learning.md) — a broader claim this one bears on

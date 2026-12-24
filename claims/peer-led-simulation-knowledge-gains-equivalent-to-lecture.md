@@ -48,7 +48,7 @@ Randomized comparison of 38 simulation and 37 lecture PGY-I residents taught by 
 ## Related Claims
 - [Simulation-group residents value the program and PGY-II residents as teaching staff more than lecture-group residents](simulation-group-higher-program-and-teaching-staff-ratings.md) — related
 - [PGY-I residents in the simulation group rate their competence higher after each scenario than lecture-group residents](simulation-group-higher-self-evaluated-competence.md) — related
-- [Near-peer-led and instructor-led documentation workshops produced equivalent H&P and OSCE HPI scores](near-peer-vs-instructor-workshop-equivalent-outcomes.md) — related
+- [In one randomised trial reported in a review, students in documentation workshops led by residents and by faculty did not differ in written H&P or OSCE HPI scores](near-peer-vs-instructor-workshop-equivalent-outcomes.md) — related
 - [After the intervention, the peer-review group showed significantly greater post-lecture knowledge gains than the control group (83 vs 76, p = 0.003)](peer-review-greater-post-lecture-knowledge-gains.md) — related
 - [TBL and lecture-based instruction show no statistically significant difference in PA students' chest radiograph interpretation test scores](tbl-noninferior-lecture-chest-radiograph-interpretation.md) — related
 - [In an uncontrolled pre–post study, both lecture and simulation cohorts had statistically significantly higher self-reported knowledge, competence, and comfort with breaking bad news after training than before (p < 0.001)](bbn-both-modalities-significant-prepost-gains.md) — related

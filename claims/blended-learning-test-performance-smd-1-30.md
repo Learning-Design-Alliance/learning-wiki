@@ -45,6 +45,8 @@ Random-effects meta-analysis of 26 controlled studies (1 randomized trial, 25 no
 Problems in the article itself, found on checking this page against it: The restricted analysis prints SMD = 1.46, 95% CI 0.97 to 1.95 with p = 0.02; that interval implies p < 0.001. Satisfaction is OR = 4.88 (2.83 to 8.42) in the text and OR = 4.77 (2.75 to 8.26) in Table 3.
 
 ## Related Claims
+
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Blended learning is associated with higher student satisfaction than traditional face-to-face teaching in basic medical courses (OR = 4.88)](blended-learning-higher-satisfaction-basic-medical.md) — related
 - [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — related
 - [Flipped classrooms are associated with higher theoretical knowledge scores than lecture-based teaching in medical education (pooled SMD = 1.26), with very high heterogeneity](flipped-classroom-theoretical-knowledge-medical-education.md) — related

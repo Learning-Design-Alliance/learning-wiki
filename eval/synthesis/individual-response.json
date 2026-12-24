@@ -29,6 +29,22 @@
         [
           "hocs-clickers-improve-locs-exam-performance",
           "~"
+        ],
+        [
+          "cps-higher-lecture-exam-improvement",
+          "~"
+        ],
+        [
+          "evs-small-significant-retention-problem-solving",
+          "+"
+        ],
+        [
+          "no-mcq-difference-evs-vs-traditional-lectures",
+          "-"
+        ],
+        [
+          "clickers-raise-attendance-not-scores-astronomy",
+          "-"
         ]
       ]
     },
@@ -58,6 +74,34 @@
         ],
         [
           "clicker-participation-and-homework-completion-predict-exam-performance",
+          "~"
+        ],
+        [
+          "pi-peer-discussion-more-than-copying",
+          "+"
+        ],
+        [
+          "potential-learner-group-transfers-peer-learning",
+          "+"
+        ],
+        [
+          "pi-conceptest-ideas-retained-semester-end",
+          "+"
+        ],
+        [
+          "pi-outperforms-se-physiology-comprehension",
+          "+"
+        ],
+        [
+          "wilcoxon-significant-for-ti-not-pi",
+          "-"
+        ],
+        [
+          "peer-social-conflict-promotes-conservation",
+          "+"
+        ],
+        [
+          "ti-higher-normalized-gain-than-pi-similar-lenz-questions",
           "~"
         ]
       ]

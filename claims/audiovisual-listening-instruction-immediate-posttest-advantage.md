@@ -43,8 +43,9 @@ Pretest–treatment–posttest classroom quasi-experiment with 31 native English
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Undergraduates understand lecture clips with slides and the instructor's image better than audio-only clips](audio-visual-outperforms-audio-only-at-speed.md) — the general claim this finding bears on, with the studies behind it
 - [The experimental group's advantage persisted on a delayed posttest one week later, with scores 8.19% higher than the control group and a small-to-medium effect (d = −0.40) that was not statistically significant](audiovisual-listening-delayed-posttest-advantage.md) — related
 - [Learners taught French vocabulary with an audiovisual method (listening to video pronunciation while following the written script) achieved higher learning success rates in week one than learners taught with the conventional method](audiovisual-method-higher-vocabulary-learning-success.md) — related
 - [Learners taught with the audiovisual method showed higher vocabulary retention in week two than learners taught with the conventional method](audiovisual-method-higher-vocabulary-retention.md) — related

@@ -43,8 +43,9 @@ Crossover randomised controlled trial of 100 first-year clinical medical student
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Live and video lectures produce statistically indistinguishable exam performance across the complete clinical medical-exam content](video-live-lectures-equal-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [No significant difference in recall between video podcast and live lecture holds across topics, genders and prior academic performance subgroups](recall-equivalence-robust-across-subgroups.md) — a narrower finding that bears on this claim
 - [Most students judge live lectures better than video podcasts for learning and retaining new information](students-prefer-lecture-for-retention.md) — reports the opposite
 - [Students rate the presentation and content of live lectures higher than matched video podcasts](students-rate-lecture-presentation-above-podcast.md) — related

@@ -40,8 +40,9 @@ The review's synthesis of brain-game studies, including Gates et al.'s review of
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cognitive training produces no far-transfer effect once publication bias and control-group type are corrected for](cognitive-training-far-transfer-null.md) — the general claim this finding bears on, with the studies behind it
 - [Computerized cognitive training produces a small but statistically significant improvement in cognitive performance in healthy older adults](cct-small-significant-overall-effect-healthy-older-adults.md) — related
 - [Multitasking training transferred to untrained working memory and sustained attention tasks in older adults, unlike control training](multitasking-training-transfers-working-memory-sustained-attention.md) — reports the opposite
 - [Training benefits did not extend to processing speed tasks, indicating specificity to cognitive control processes](no-transfer-processing-speed-tasks.md) — related

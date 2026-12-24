@@ -51,5 +51,5 @@ Qualitative finding from the young person co-development workshop (n = 7) and te
 ## Related Claims
 - [Flexible thinking and problem-solving activities were perceived as feasible and beneficial through co-regulation, playfulness, characterisation and low-stakes whole-class design](flexible-thinking-low-stakes-design.md) — related
 - [Gratitude and strengths-reflection activities were rejected as public classroom disclosures but accepted as discrete short summary activities](gratitude-strengths-context-dependent.md) — related
-- [Self Talk Improves Learning And Performance](self-talk-improves-learning-and-performance.md) — related
+- [Self-talk interventions improve performance on tasks, mostly in sport, by a medium amount on average](self-talk-improves-learning-and-performance.md) — related
 - [Teachers perceived the embedded activities to have positive impacts on pupils' mental health, engagement, learning and enjoyment in class](teacher-perceived-positive-impact.md) — related

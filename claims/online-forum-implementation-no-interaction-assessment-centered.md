@@ -43,8 +43,9 @@ Coding of Implementation Two's online forum responses (30 students across 3 sect
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Authors of one case study argue that online learning communities need to be designed for and scaffolded through teaching and assessment activities](online-communities-must-be-designed-and-scaffolded.md) — the general claim this finding bears on, with the studies behind it
 - [In an in-class implementation, student-led discussion of a contrastive paper set was community-centered, with students importing ideas from literary analysis such as writing for an audience](implementation-one-community-centered-negotiated-understanding.md) — related
 - [Content analysis found comparable evidence of cognitive engagement across all three modalities, with forums having the most instances](comparable-cognitive-engagement-across-modalities.md) — related
 - [In one online unit, participation in an assessed student-led small-group discussion was generally sustained across the semester, and its interaction maps were denser than that of a teacher-led whole-class board](student-led-discussion-task-sustains-online-participation.md) — reports the opposite

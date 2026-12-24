@@ -47,7 +47,7 @@ Reflexive thematic analysis (Braun & Clarke) of open-response reflections collec
 ## Related Claims
 - [Students reported significantly lower anxiety during AIvaluate-mediated viva sessions than during equivalent face-to-face viva assessments](aivaluate-lower-anxiety-than-face-to-face-viva.md) — related
 - [In interviews, older adults said a digital falls-prevention programme's ease of use supported their engagement and confidence and asked for challenge matched to ability, while care staff asked for cultural adaptation](koku-qualitative-acceptability-themes.md) — related
-- [Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall](human-embodiment-video-presence-effects.md) — related
+- [Showing the instructor in a video made no reliable difference to learning in most studies, though one small study with very short lectures found higher scores, and learners preferred human to robot presenters](human-embodiment-video-presence-effects.md) — related
 - [Compatibility and relative advantage strongly enhance perceived innovation attributes of AI technologies](compatibility-relative-advantage-enhance-innovation-attributes.md) — related
 - [Students experience a perceived sense of support and connectedness through conversational ChatGPT interaction, though this is not genuine human relatedness](chatgpt-perceived-relatedness-support.md) — related
 - [Students and staff co-designed evaluation criteria, and resultant challenges were explored through dialogue, interview, and thematic analysis](co-designed-evaluation-criteria-challenges-thematic-analysis.md) — related

@@ -50,7 +50,7 @@ Growth curve analysis of eye-tracking data from native and non-native English sp
 
 ## Related Claims
 
-- [Vocabulary Knowledge Grows Incrementally With Repeated Encounters In Varied Contexts](vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts.md) — the general claim this finding bears on, with the studies behind it
+- [Learners pick up a small share of unknown words from reading, and words met more often tend to be learned more often](vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts.md) — the general claim this finding bears on, with the studies behind it
 - [Reading times for unknown words decrease significantly after three to four encounters, and by eight encounters unknown words are read like known words](reading-times-drop-three-four-encounters.md) — a narrower finding that bears on this claim
 - [Number of exposures was the strongest predictor of incidental vocabulary learning of both word form and meaning](exposure-frequency-strongest-predictor-vocabulary-learning.md) — related
 - [Time spent reading unfamiliar words predicted learning of their meaning, over and above the number of times readers met them](total-reading-time-predicts-word-meaning.md) — related

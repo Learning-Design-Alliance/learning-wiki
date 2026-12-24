@@ -43,8 +43,9 @@ Secondary endpoint analysis of participants' perceived usefulness of VBC across 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In four studies residents tolerated being recorded or found video review useful for learning, and in one of them initial discomfort disappeared](resident-perceptions-video-recording-positive.md) — the general claim this finding bears on, with the studies behind it
 - [Video-based coaching produces significantly higher final surgical technical performance scores than control feedback methods](vbc-higher-final-performance-scores.md) — related
 - [VBC advantage over controls is largest against no-specific-feedback controls and non-significant against controls receiving supplementary training material](vbc-advantage-varies-by-control-feedback-type.md) — related
 - [VBC outperforms controls whether delivered in single or multiple sessions and in simulated or live surgery](vbc-effective-across-session-count-and-setting.md) — related

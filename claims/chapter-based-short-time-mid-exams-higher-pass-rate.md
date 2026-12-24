@@ -43,8 +43,9 @@ Cross-semester comparison of mid-exam pass rates: in SP21, thirteen 30-minute cl
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one classroom comparison, classes with an exam every day got better grades and lost fewer students than classes with only a few exams](frequent-exams-better-outcomes-leeming.md) — the general claim this finding bears on, with the studies behind it
 - [The chapter-quiz semester (SP21) showed about a 20% drop in students finishing below 70% and a bell-shaped final grade distribution](chapter-quiz-semester-20-percent-lower-failure-rate.md) — related
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — related
 - [Participation in preparatory exercises predicted conceptual-understanding test performance in the first two iterations only, with no evidence in Years 3 and 4](participation-predicts-conceptual-understanding-first-two-years-only.md) — related

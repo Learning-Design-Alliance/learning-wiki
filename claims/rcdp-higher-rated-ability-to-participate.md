@@ -43,7 +43,8 @@ Secondary outcome: self-ratings on an unvalidated survey by all 55 first-year re
 
 ## Discussion
 
-
 ## Related Claims
+
+- [RCDP trainees report higher satisfaction with debriefing and reflection, driving a higher overall SSE score, while confidence in independent operation does not differ](rcdp-higher-debriefing-reflection-satisfaction.md) — the general claim this finding bears on, with the studies behind it
 - [Teams of residents trained by rapid cycle deliberate practice paused compressions for less time than teams trained by immersive simulation, with no reliable difference detected in eight other timed resuscitation actions](rcdp-other-timed-acls-metrics-null.md) — related
 - [RCDP pediatric resuscitation simulation significantly increases multidisciplinary staff self-reported confidence in providing high-quality CPR and managing airway, breathing, and circulation in the first 3 minutes of a code](rcdp-simulation-increases-first-responder-confidence.md) — related

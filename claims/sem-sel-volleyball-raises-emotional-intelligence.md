@@ -44,11 +44,12 @@ Two-way ANCOVA (Table 5) with pretest as covariate compared SEI-S posttest total
 
 ## Discussion
 
-
 ## Learner Variables
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control](ei-program-increases-adolescent-ei.md) — the general claim this finding bears on, with the studies behind it
 - [Descriptively, experimental-group students' emotional intelligence totals rose over the program while control-group totals fell, with divergent sub-dimension patterns](descriptive-ei-gains-experimental-declines-control.md) — related
 - [A 16-week TPSR-SEL program significantly raises students' emotional intelligence total scores relative to a control group](tpsr-sel-program-raises-emotional-intelligence.md) — related
 - [A 10-week emotional intelligence intervention significantly raised EFL learners' trait EI in online classes compared with ordinary online instruction](ei-intervention-raises-efl-trait-ei-online.md) — related

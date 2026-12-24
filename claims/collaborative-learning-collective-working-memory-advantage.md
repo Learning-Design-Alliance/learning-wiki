@@ -78,4 +78,4 @@ Narrative review of CLT collaboration research, citing Kirschner, Paas, & Kirsch
 - [Collaborating learners learn more effectively and efficiently than individual learners on cognitively challenging tasks, but group work becomes disadvantageous on cognitively unchallenging tasks](task-complexity-moderates-group-learning-advantage.md) — related
 - [Conceptual chunking recodes concepts into fewer dimensions, saving capacity at the cost of making some relations temporarily inaccessible](conceptual-chunking-reduces-dimensions-inaccessible-relations.md) — related
 - [Collaboration facilitates learning only under specific knowledge and experience conditions; with advanced learners it can be detrimental via the expertise reversal effect](collaboration-beneficial-conditions-expertise-reversal.md) — related
-- [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](collaborative-situations-often-fail-productive.md) — related
+- [One presentation asserts, without data, that collaborative situations often fail to be productive](collaborative-situations-often-fail-productive.md) — related

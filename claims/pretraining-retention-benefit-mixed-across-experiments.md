@@ -81,8 +81,9 @@ Experiment 3 assigned 45 college students (15 per group) to pre-training, no pre
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](pretraining-improves-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Pretraining Order Effect Pump Transfer](pretraining-order-effect-pump-transfer.md)
 - [All narration or animation treatments exceeded a no-instruction control on retention in the pump lesson, with only one difference among the treatments](mayer-anderson-1992-retention-pumps.md) — related
 - [Component-model pre-training improved problem-solving transfer from narrated animations in Experiments 1 and 2](pretraining-transfer-benefit-brakes-experiments-1-2.md) — related

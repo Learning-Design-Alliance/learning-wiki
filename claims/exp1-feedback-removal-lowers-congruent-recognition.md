@@ -43,8 +43,9 @@ GLMM on day-2 recognition of congruent items correctly answered on day 1, recogn
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback Enhances Retrieval Practice](feedback-enhances-retrieval-practice.md) — the general claim this finding bears on, with the studies behind it
 - [In a laboratory word-learning task, introducing feedback in the second half of learning improved immediate meaning-extraction performance, while withdrawing feedback produced no significant drop on day 1](exp1-adding-feedback-second-half-improves-immediate-extraction.md) — related
 - [In the laboratory experiment, feedback order effects on next-day recognition were specific to congruent trials, with a trend for feedback boosting incongruent-item memory regardless of timing](exp1-congruent-specific-feedback-memory-interaction.md) — related
 - [In the laboratory experiment, next-day recognition was higher for congruent new-word meanings than for incongruent items, while day-1 performance showed the opposite pattern](exp1-recognition-congruent-over-incongruent.md) — related

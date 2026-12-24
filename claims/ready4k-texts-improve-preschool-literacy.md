@@ -43,10 +43,24 @@ Randomized controlled trial with the San Francisco Unified School District durin
 
 > "Results from the RCT showed that children whose parents received READY4K! texts performed significantly better than the control group on the Phonological Awareness Literacy Screening (PALS) assessment (effect size = +0.11)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do text messages to parents raise children's attainment?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (4 causal), `q3`–`q4`, 3 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| ParentPowered READY4K! Evidence Summary 2016 | q3 · causal · r2 | i1 | this claim |
+| Miller 2016 | q4 · causal · r2 | i0 | [The Texting Parents programme, which texted parents about tests, missing homework and less](pep-texting-small-maths-attainment-gain.md) (qualifies) |
+| [Kim et al. 2019](https://doi.org/10.1177/2332858419872701) | q3 · causal · r2 | i1 | [Assigning K–2 nonresponders to gamification plus parent text messages, rather than gamific](gamification-plus-texting-beats-gamification-only.md) (qualifies) |
+| [O'Reilly 2026](https://doi.org/10.1037/edu0000973) | q3 · causal · r2 | i? | [The Tips by Text intervention did not produce significant improvements in children's early](tips-by-text-no-reading-improvement.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](parent-implemented-intervention-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Parent Involvement Improves Early Reading](parent-involvement-improves-early-reading.md) — a broader claim this one bears on
 - [Joint Book Reading Predicts Literacy Success](joint-book-reading-predicts-literacy-success.md) — related
 - [Parent Coaching Outperforms Information Only](parent-coaching-outperforms-information-only.md) — related

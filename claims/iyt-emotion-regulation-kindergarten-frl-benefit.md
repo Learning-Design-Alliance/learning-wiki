@@ -50,7 +50,7 @@ In 11 rural US schools, grade levels within schools were randomly assigned to th
 ## Related Claims
 - [Incredible Years teacher training improved teacher-rated prosocial behavior for first graders and for kindergarteners receiving free or reduced-price lunch, with no main effect across K-2 students](iyt-prosocial-behavior-moderated-benefit.md) — related
 - [Training and coaching K-3 teachers in Incredible Years classroom management slightly improved teacher-rated student emotional regulation compared with a wait-list](iytcm-improves-emotional-regulation.md) — related
-- [Training and coaching K-3 teachers in Incredible Years classroom management slightly improved teacher-rated student social competence and prosocial behavior compared with a wait-list](iytcm-improves-social-competence.md) — related
+- [Training and coaching K-3 teachers in Incredible Years classroom management slightly improved teacher-rated student social competence and prosocial behavior compared with a wait-list](iy-tcm-increased-prosocial-and-social-competence.md) — related
 - [The IY TCM program reduced teacher-reported student emotional dysregulation compared to control classrooms (d = −0.14)](iy-tcm-reduced-emotional-dysregulation.md) — related
 - [Incredible Years teacher training improved observed positive classroom climate in grades K-2, but not the other three observed measures of teacher practice](iyt-improved-classroom-positive-climate.md) — related
 - [Incredible Years teacher training improved first graders' growth on the STAR Reading test, with no reliable difference detected in second grade](iyt-improved-first-grade-reading-growth.md) — related

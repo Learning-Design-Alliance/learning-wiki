@@ -63,8 +63,9 @@ The mixed-factorial analysis of EDAT pre-post scores found a significant time-by
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CUREs develop students' critical thinking, experimental design, and quantitative analysis skills and provide a more inclusive research environment](cures-develop-skills-inclusive-environment.md) — the general claim this finding bears on, with the studies behind it
 - [Students in ec-CUREs rate course benefits higher than students in CUREs or no-CURE courses, especially in communication and independent-scientist skills](ec-cure-course-benefits-higher.md) — related
 - [External collaboration in CUREs did not improve scientific literacy skills (TOSLS) relative to single-institution CUREs or no-CURE courses](ec-cure-tosls-no-difference.md) — related
 - [E-EDAT experimental design improvements were significantly greater for CURE students in Fall 2017 and the combined semesters but not in Spring 2018](cure-eedat-experimental-design-gains.md) — related

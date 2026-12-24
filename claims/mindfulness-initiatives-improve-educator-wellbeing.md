@@ -43,8 +43,9 @@ The review's synthesis of ten studies of mindfulness-based initiatives (includin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mindfulness interventions reduce teachers’ self-reported stress and anxiety, but are not clearly better than other interventions](teacher-mindfulness-interventions-stress-anxiety-synthesis.md) — the general claim this finding bears on, with the studies behind it
 - [Mindfulness and meditation interventions supported teacher well-being in 10 of 12 studies, with two studies showing non-significant changes](mindfulness-interventions-support-teacher-wellbeing.md) — possibly the same claim (merge candidate)
 - [Mindfulness and stress management skills may produce positive effects on educator sleep, self-regulation, self-compassion, and job satisfaction](mindfulness-positive-effects-educator-wellbeing.md) — related
 - [Studies of emotional training of aspiring and practicing teachers report positive outcomes for dealing with emotions and reducing stress and burnout](teacher-emotional-training-studies-positive-outcomes.md) — related

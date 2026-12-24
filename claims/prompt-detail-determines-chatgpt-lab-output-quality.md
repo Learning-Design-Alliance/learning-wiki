@@ -44,8 +44,9 @@ Authors' comparative analysis of three prompting Approaches on the same Spring C
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Higher-quality prompt engineering skills predict the quality of LLM output in goal-directed use of generative AI tools](prompt-engineering-skill-predicts-llm-output-quality.md) — the general claim this finding bears on, with the studies behind it
 - [In Approach 1 ChatGPT incorrectly calculated the uncertainty in the force as a constant 2% of gravitational field strength](approach1-force-uncertainty-error.md) — a narrower finding that bears on this claim
 - [ChatGPT Code Interpreter correctly plots, fits and analyses real experimental data when explicitly prompted to perform an ODR fit](chatgpt-code-interpreter-real-data-odr-analysis.md) — a narrower finding that bears on this claim
 - [ChatGPT's curve_fit line fitting in Approach 2 neglects x-errors even when the synthetic data includes uncertainties in both variables](curve-fit-neglects-x-errors.md) — a narrower finding that bears on this claim

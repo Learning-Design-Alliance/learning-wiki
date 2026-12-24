@@ -43,7 +43,8 @@ Self-administered perception and satisfaction questionnaire administered to both
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In four studies residents tolerated being recorded or found video review useful for learning, and in one of them initial discomfort disappeared](resident-perceptions-video-recording-positive.md) — the general claim this finding bears on, with the studies behind it
 - [Scenario-based simulation ward rounds combined with video feedback increase teaching satisfaction among gastroenterology residents](simulation-ward-rounds-video-feedback-increase-teaching-satisfaction.md) — related
 - [Video-based feedback of oral presentations produces a significantly greater reduction in state anxiety than usual practice without formal feedback in 4th-year medical students during a 3-month ICU/ED internship](vbf-greater-stai-reduction-than-usual-practice.md) — related

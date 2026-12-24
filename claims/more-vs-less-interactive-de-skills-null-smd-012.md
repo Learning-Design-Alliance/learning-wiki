@@ -43,8 +43,9 @@ Random-effects meta-analysis of four RCTs comparing more interactive forms (prob
 
 ## Discussion
 
-
 ## Related Claims
+
+- [More interactive digital education interventions mostly show no advantage over less interactive forms, with attrition and low usage challenging low-interactivity interventions](interactivity-digital-education-guidelines-mixed.md) — the general claim this finding bears on, with the studies behind it
 - [Student attitudes toward the intervention and satisfaction favored more interactive virtual patient education over less interactive digital forms](attitudes-satisfaction-favor-vp-more-interactive.md) — related
 - [Digital education showed no statistically significant difference from traditional learning in postintervention communication skills among medical students (pooled SMD=–0.19)](de-vs-traditional-skills-null-smd-019.md) — related
 - [More interactive VR interventions improve knowledge and skills more than less interactive VR](vr-interactivity-improves-knowledge-and-skills.md) — related

@@ -44,11 +44,14 @@ A nonequivalent, post-test only quasi-experiment with two intact classes of fema
 
 ## Discussion
 
-
 ## Learner Variables
 - [Syntax](../learner-variables/syntax.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Flipped language classrooms show a large overall positive effect on language learning outcomes in higher education compared with non-flipped instruction](flipped-language-classrooms-large-overall-effect.md) — the general claim this finding bears on, with the studies behind it
+
+- [K-12 flipped classrooms yield neutral or positive effects on student achievement compared with traditional classrooms, with no reported detrimental effect](k12-flipped-classroom-achievement-neutral-or-positive.md) — the general claim this finding bears on, with the studies behind it
 - [ESL/EFL students in flipped classes gained significantly on a grammar test while students in nonflipped classes with in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — reports the opposite
 - [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Female English majors' Advanced Writing achievement scores were significantly higher at post-test than pre-test after flipped learning, in one uncontrolled pre-post study](flipped-learning-significant-gain-advanced-writing.md) — related

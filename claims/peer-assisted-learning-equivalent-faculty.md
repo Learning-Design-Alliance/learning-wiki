@@ -62,8 +62,9 @@ The review attributes to an inventory study by Blohm et al. that PAL is used in 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, with exceptions for full-time faculty and expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — the general claim this finding bears on, with the studies behind it
 - [Undergraduates taught basic suturing with Peyton's four-step method by peer tutors or by faculty did not differ significantly in OSCE scores](pal-fal-equivalent-suturing-osce.md) — possibly the same claim (merge candidate)
 - [Peer-to-peer ultrasound teaching achieves learning outcomes comparable to faculty-led instruction when students have pre-existing anatomical knowledge](peer-tutors-comparable-outcomes-ultrasound.md) — a narrower finding that bears on this claim
 - [Overall skill lab experience was rated excellent by most students in both groups, with no significant difference](overall-experience-excellent-both-groups.md) — related

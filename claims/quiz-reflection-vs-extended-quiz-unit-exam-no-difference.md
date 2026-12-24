@@ -43,8 +43,9 @@ Quasi-experiment with 218 introductory psychology students in two courses, one c
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](reflective-practice-evidence-mixed-in-professional-education.md) — the general claim this finding bears on, with the studies behind it
 - [Prior studies comparing quizzes or reflections against passive or ineffective-strategy controls do not establish which active method is more effective](active-active-comparisons-missing-from-prior-literature.md) — related
 - [Quiz-and-reflection and extended-quiz conditions show no significant difference in final exam performance after controlling for prior exam scores](quiz-reflection-vs-extended-quiz-final-exam-no-difference.md) — related
 - [Quiz-and-reflection and extended-quiz conditions show no significant difference in self-reported metacognitive self-regulation](quiz-reflection-vs-extended-quiz-self-regulation-no-difference.md) — related

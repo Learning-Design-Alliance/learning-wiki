@@ -62,8 +62,9 @@ Single-centre two-arm RCT randomizing 13 participants to VR training or no addit
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of simulation-based laparoscopic training argues it has the potential to increase patient safety, citing fewer operating-room errors by trained residents](simulation-training-contributes-to-patient-safety.md) — the general claim this finding bears on, with the studies behind it
 - [Virtual reality training improves economy-of-movement and error global rating scores compared with no additional training in one RCT](vrt-improves-grantcharov-grs-domains.md) — related
 - [Virtual reality training improves OSATS scores compared with no additional training for junior trainees in laparoscopic cholecystectomy](vrt-improves-osats-versus-nat-laparoscopic-cholecystectomy.md) — related
 - [Virtual reality training shows no significant improvement in total GOALS scores or GOALS domains compared with no additional training](vrt-no-goals-improvement-versus-nat.md) — related

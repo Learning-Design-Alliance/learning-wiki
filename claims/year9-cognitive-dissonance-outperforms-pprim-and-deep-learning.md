@@ -63,7 +63,8 @@ High-discriminator analysis for year 9: the cognitive dissonance group gained 10
 
 ## Discussion
 
-
 ## Related Claims
-- [A year 8 class taught by inducing cognitive dissonance scored higher on the whole post-test than a class taught with the p-prim approach (effect size 0.92)](year8-cognitive-dissonance-outperforms-pprim-whole-test.md) — related
+
+- [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](cognitive-disequilibrium-motivates-conceptual-change.md) — the general claim this finding bears on, with the studies behind it
+- [A year 8 class taught by inducing cognitive dissonance scored higher on the whole post-test than a class taught with the p-prim approach (effect size 0.92), but it was the higher ability set and there was no pre-test](year8-cognitive-dissonance-outperforms-pprim-whole-test.md) — related
 - [In year 8, neither instruction method produced progress on deep-understanding (high-discriminator) questions](year8-high-discriminators-negligible-both-methods.md) — related

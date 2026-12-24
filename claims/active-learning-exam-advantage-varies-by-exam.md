@@ -45,5 +45,7 @@ Per-exam comparison from the same quasi-experiment (Figure 1A): treatment vs con
 Problems in the article itself, found on checking this page against it: The easy-question mean for the treatment group is printed as 6.79 ± 1.3 (SE); with that SE the difference from 6.19 ± 0.18 could not reach p < 0.05, so it is probably a misprint for 0.13. The abstract gives the pooled treatment mean as 76.93, the results as 76.8.
 
 ## Related Claims
+
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [In introductory A&P, a flipped section with active-learning activities had higher pooled exam scores than a flipped section with minimal discussion](flipped-active-learning-higher-pooled-exam-scores-ap.md) — a broader claim this one bears on
 - [The AI-vs-traditional score advantage held in each academic year's combined sessions but was not significant in one of the four individual sessions](ai-advantage-holds-per-year-mixed-per-session.md) — related

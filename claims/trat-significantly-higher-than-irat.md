@@ -52,4 +52,4 @@ Within-group comparison for the 23 students who completed TBL, reported in the R
 - [In both TBL formats, tRAT and iSAT scores significantly improve over preceding iRAT scores](tbl-trat-isat-improve-over-irat.md) — related
 - [Team-based readiness assurance test scores significantly exceeded individual readiness assurance test scores in an interdisciplinary TBL session](t-rat-exceeds-i-rat-interdisciplinary-tbl.md) — a narrower finding that bears on this claim
 - [In TBL ethics courses, teams scored higher on group readiness assurance tests than individuals did on individual readiness assurance tests](tbl-grat-outperforms-irat.md) — a broader claim this one bears on
-- [Team composition shows no relevant effect on iRAT or tRAT correctness or on iRAT-to-tRAT gain](team-composition-no-effect-irat-trat-correctness.md) — related
+- [Team composition shows no relevant effect on iRAT or tRAT correctness or on iRAT-to-tRAT gain](assembly-bonus-effect-in-unfamiliar-teams.md) — related

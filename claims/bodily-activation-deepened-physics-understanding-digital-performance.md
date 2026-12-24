@@ -63,8 +63,9 @@ In the transferability stage, directed by one student's proposal, the other stud
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that role-playing exercises significantly enhanced students' 21st-century skills including communication, collaboration, and critical thinking](role-play-enhances-21st-century-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Science students reported that embodying scientific concepts through choreography deepened their understanding of those concepts](embodied-choreography-deepened-science-concept-understanding.md) — a broader claim this one bears on
 - [Gestures and bodily actions lighten cognitive load and extend mathematical ideas across group members during collaboration](gestures-material-scaffolding-collaboration.md) — related
 - [Students rated their understanding of, and ability to explain, key neural communication concepts higher after a seminar of embodied Nerf-gun activities than before it (one group, no comparison)](embodied-nerf-activities-increase-self-reported-understanding-neural-communication.md) — related

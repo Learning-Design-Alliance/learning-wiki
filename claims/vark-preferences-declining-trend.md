@@ -51,4 +51,4 @@ Simple linear regression on VARK learning-preference survey responses stratified
 ## Related Claims
 - [Students' interest in the lesson content declined as the semester progressed regardless of condition](lesson-interest-declines-over-time.md) — related
 - [Student satisfaction with voiceovers declined significantly over the study period and across matriculation cohorts during and after the COVID-19 pandemic](voiceover-satisfaction-decline-pandemic.md) — related
-- [Aligning instructional modality with learner-stated VARK preference does not significantly improve short-term learning gains](preference-alignment-no-significant-learning-gains.md) — related
+- [In 37 graduate students taught in several modalities, knowledge did not change reliably from pre-test to post-test, and alignment with stated VARK preference did not reliably predict gains](preference-alignment-no-significant-learning-gains.md) — related

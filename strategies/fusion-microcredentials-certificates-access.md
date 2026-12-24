@@ -43,7 +43,7 @@ To improve accessibility to fusion education, the report proposes packaging core
 ## Claims
 
 - [Micro-credentials incorporate prominent features of effective professional development: they are content-focused, job-embedded, and incorporate active learning](../claims/micro-credentials-features-of-effective-professional-development.md) [+W]
-- [In Georgia, a two-month accelerated manufacturing program with micro-credentials led to recent high school graduates being hired, including employers making an exception to their under-21 hiring practice](../claims/tcsg-manufacturing-microcredentials-led-to-hiring.md) [+W]
+- [In a Georgia pilot, two of seven recent high school graduates in a two-month manufacturing program with micro-credentials were offered jobs, and employers made an exception to their practice of not hiring anyone under 21](../claims/tcsg-manufacturing-microcredentials-led-to-hiring.md) [+W]
 - [Most rural learner participants reported micro-credentials yielded increased opportunity for skill development, job promotion, salary increase, credential attainment, and/or enrollment in additional educational programming](../claims/rural-microcredential-learners-report-skill-and-employment-gains.md) [+W]
 - [Removing degree requirements and centering skills-based hiring widens employers' talent pools and Black job seekers' access to technology careers](../claims/skills-based-hiring-widens-talent-pool.md) [+W]
 

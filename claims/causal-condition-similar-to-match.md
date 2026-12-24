@@ -45,4 +45,4 @@ Authors' interpretation in the discussion section, not a tested result; they off
 
 
 ## Related Claims
-- [Neither timing nor learning activity produced significant transfer effects in either experiment](no-transfer-effects-explaining-timing.md) — related
+- [In two experiments, no planned contrast of when students did a learning activity (between or after study phases) and which one (explaining or retrieval practice) was significant for transfer](no-transfer-effects-explaining-timing.md) — related

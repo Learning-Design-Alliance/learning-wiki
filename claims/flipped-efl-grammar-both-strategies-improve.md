@@ -101,8 +101,11 @@ Mann–Whitney test comparing grammar improvement between the flipped and contro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped language classrooms show a large overall positive effect on language learning outcomes in higher education compared with non-flipped instruction](flipped-language-classrooms-large-overall-effect.md) — the general claim this finding bears on, with the studies behind it
+
+- [When both versions of a biology course use active learning, a flipped class gives no higher learning gains than a nonflipped one](active-learning-not-flipping-drives-gains.md) — the general claim this finding bears on, with the studies behind it
 - [EFL listening scores rose significantly in the flipped classroom group but not in the active-learning group, though the groups' adjusted means overlapped](flipped-efl-listening-significant-gain.md) — related
 - [ESL/EFL students in flipped classes gained significantly on a grammar test while students in nonflipped classes with in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — reports the opposite
 - [Flipped classroom grammar students scored higher on the post-test than traditional-class students, but the difference was not statistically significant](flipped-classroom-grammar-posttest-not-significant-saudi-secondary.md) — related

@@ -43,8 +43,9 @@ Linear regression of total midterm scores on Week 10 strategy use, demographics,
 
 ## Discussion
 
-
 ## Related Claims
+
+- [During remote teaching, overall collaboration degree centrality positively predicts high-school physics grades](collaboration-centrality-positive-remote-physics-grades.md) — the general claim this finding bears on, with the studies behind it
 - [Greater use of low-impact encoding strategies (summarizing, listening, flashcards, rewriting notes) is associated with slightly lower exam scores](encoding-strategies-lower-exam-scores.md) — related
 - [Studying with friends in high school predicts college study-group use, but demographic and academic predictors are weak overall](high-school-study-friends-predicts-college-use.md) — related
 - [Better metacognitive knowledge of study strategies at course entry is associated with higher exam scores in introductory biology](metacognitive-knowledge-predicts-biology-exam-scores.md) — related

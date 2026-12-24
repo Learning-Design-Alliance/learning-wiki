@@ -43,8 +43,9 @@ Scoring of each participant's six task selections against five instructional des
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Perceived control and choice benefit motivation and simple-fact learning, but most students do not manage their learning effectively when given choice](choice-benefits-motivation-but-learners-manage-poorly.md) — the general claim this finding bears on, with the studies behind it
 - [Students mostly start at the lowest complexity level and move to higher levels, but many still choose level 1 tasks in the second half of learning](lowest-level-first-then-increasing-complexity.md) — related
 - [Total adherence to instructional design principles does not correlate with learning outcomes, mental effort, or motivational variables](principle-adherence-no-correlation-with-outcomes.md) — related
 - [Individual instructional design principles show small correlations with self-efficacy, mental effort, and transfer performance](individual-principles-small-correlations-motivation-effort.md) — related

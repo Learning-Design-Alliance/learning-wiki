@@ -63,11 +63,12 @@ Simple-effects test for Year 10 novices on delayed high element interactivity ma
 
 ## Discussion
 
-
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Worked-example guidance becomes less effective as learner expertise increases.](worked-examples-less-effective-with-expertise.md) — the general claim this finding bears on, with the studies behind it
 - [On the delayed test, guidance interacted with element interactivity: generation was superior for low element interactivity material, with no significant difference for high element interactivity material](delayed-test-guidance-element-interactivity-interaction.md) — related
 - [For more knowledgeable learners on the delayed test, a generation effect was obtained for both low and high element interactivity materials](delayed-test-year11-generation-effect-both-materials.md) — related
 - [On the immediate test, novices showed a worked example effect (high guidance superior) while more knowledgeable learners showed a generation effect (low guidance superior)](immediate-test-guidance-expertise-interaction-worked-example-generation.md) — related

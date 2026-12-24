@@ -49,8 +49,8 @@ Self-regulation-structures component of the R-I-Z-A evaluation in the one-group 
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) — a broader claim this one bears on
-- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — a broader claim this one bears on
+- [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](self-assessment-improves-self-regulated-learning.md) — a broader claim this one bears on
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — a broader claim this one bears on
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — related
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — related
 - [Metacognitive strategies such as self-monitoring and reflective questioning have been shown to mitigate epistemic uncertainty](metacognitive-strategies-mitigate-epistemic-uncertainty.md) — related

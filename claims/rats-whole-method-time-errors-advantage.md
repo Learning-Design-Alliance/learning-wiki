@@ -43,8 +43,11 @@ Rat maze experiment, two trials per day, with learning data secured as in the hu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Part-task training produced an overall transfer cost relative to whole-task training](ptt-overall-transfer-cost.md) — the general claim this finding bears on, with the studies behind it
+
+- [Whole practice versus part practice shows no statistically significant difference on procedural performance tests](whole-vs-part-practice-no-significant-difference.md) — the general claim this finding bears on, with the studies behind it
 - [For short maze problems, massed learning effort is more economical than distributed effort in trials, time and errors, for both rats and human adults](short-problems-massed-effort-more-economical.md) — related
 - [Short maze units learned under massed conditions connect into a serial whole with great economy, whereas units learned under distributed conditions connect only with extreme difficulty](massed-unit-learning-eases-connection.md) — related
 - [The longer and more difficult the motor problem, the more advisable it is to break it into units and learn both the units and their connections under massed conditions](difficult-problems-part-method-massed.md) — related

@@ -43,8 +43,11 @@ Narrative review attribution: the authors cite prior work (their reference [10])
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Analogical reasoning aids initial quantum comprehension for young students and non-specialists, but over-applied classical intuition risks misconceptions](quantum-analogies-aid-comprehension-risk-misconceptions.md) — the general claim this finding bears on, with the studies behind it
+
+- [Detailed analogies produce significantly higher post-test success in learning computer hardware than traditional instruction](detailed-analogies-improve-computer-hardware-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Some students spontaneously hold a mixed wave-particle (pilot-wave-like) ontology without awareness of formal pilot-wave interpretations](spontaneous-pilot-wave-mixed-ontology-students.md) — related
 - [Students bridge between particle and wave descriptions of electrons, switching within and across contexts](students-bridge-particle-wave-descriptions.md) — related
 - [Students spontaneously engage in metacognition, explicitly tagging when their reasoning switches between quantum and classical explanations](spontaneous-metacognitive-tagging-classical-quantum.md) — related

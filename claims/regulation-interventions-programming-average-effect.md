@@ -46,5 +46,7 @@ Random-effects meta-analysis of studies from three systematic reviews of regulat
 Problems in the article itself, found on checking this page against it: Described as a randomised controlled trial of students, but the method says each whole course was one condition; the sample is given as 71 while Table 3's group sizes sum to 72.
 
 ## Related Claims
+
+- [Extended SRL training programs enhance university students' academic performance, self-reported SRL strategies, and motivation (overall g = .38)](srl-training-university-students-overall-g38.md) — the general claim this finding bears on, with the studies behind it
 - [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — related
 - [Publication bias is unlikely to explain the consistency of SRL intervention effect sizes](srl-meta-analysis-no-publication-bias.md) — related

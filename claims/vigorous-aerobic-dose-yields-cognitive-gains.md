@@ -43,8 +43,9 @@ The review's own moderator synthesis contrasting intervention types; it notes th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Chronic physical activity interventions have a significant small-to-medium pooled positive effect on cognitive function in children and adolescents (ES=0.46), with high heterogeneity](chronic-pa-interventions-positive-cognition-youth-pooled-es.md) — the general claim this finding bears on, with the studies behind it
 - [Executive functions in childhood benefit from moderate-to-vigorous intensity and aerobic physical activity interventions](mvpa-aerobic-pa-benefits-executive-functions.md) — related
 - [Moderate-to-vigorous physical activity improves cognitive function across the lifespan, with moderate-to-strong support](pa-improves-cognition-lifespan.md) — a broader claim this one bears on
 - [Exercise intensity differentially moderates acute exercise cognitive benefits, with moderate intensity favoring executive functions and high intensity favoring information processing](exercise-intensity-moderates-cognitive-benefits.md) — related

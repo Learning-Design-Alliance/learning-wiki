@@ -43,8 +43,9 @@ Descriptive comparison of percentage increases in self-rated confidence across t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Four longitudinal studies give no clear answer on whether less experienced users gain more from XR training](novices-benefit-more-from-xr-training.md) — the general claim this finding bears on, with the studies behind it
 - [Simulator-based TEE training significantly increases medical students' confidence across all measured categories](simulator-tee-training-increases-student-confidence.md) — related
 - [Junior and non-cardiothoracic residents show larger time improvements from coronary anastomosis simulation than senior residents](junior-residents-gain-more-time-from-simulation.md) — related
 - [Medical students' TEE knowledge scores rose from pre-test to post-test after simulator-based TEE training, in a single-group pre-post study](simulator-tee-training-improves-student-knowledge.md) — related

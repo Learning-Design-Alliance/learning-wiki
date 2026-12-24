@@ -45,6 +45,8 @@ In the 3x3 user study of 180 U.S. college students (60 per subject, 20 per condi
 Problems in the article itself, found on checking this page against it: Prints F(4,171)=2.27, p<0.01 for the style by subject interaction; that F gives p of about .06.
 
 ## Related Claims
+
+- [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](personalized-problem-contexts-boost-engagement-grades-4-8.md) — the general claim this finding bears on, with the studies behind it
 - [AI-generated podcasts, both personalized and generalized, received significantly higher Attractiveness ratings than textbook reading](ai-podcasts-more-attractive-than-textbook.md) — related
 - [The effect of content style on test scores interacted with textbook subject, with personalization helping in Philosophy and Psychology but not Government](content-style-subject-interaction-test-scores.md) — a broader claim this one bears on
 - [Content Acquisition Podcasts produced significantly higher posttest scores than textbook-based instruction for preservice teachers](caps-experiment-higher-posttest-preservice-teachers.md) — related

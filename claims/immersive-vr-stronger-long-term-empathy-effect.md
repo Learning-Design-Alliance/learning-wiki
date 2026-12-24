@@ -45,6 +45,8 @@ A 153-student laboratory experiment with data at two time points, immediately af
 Problems in the article itself, found on checking this page against it: The citation on every entry is broken: its title is the article's keyword list and its link is the Creative Commons licence page, not the article.
 
 ## Related Claims
+
+- [Simulation and immersive technology interventions show a moderate, statistically significant positive effect on self-reported empathy in healthcare learners (pooled SMD = 0.43)](simulation-immersive-tech-moderate-empathy-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Cause involvement positively moderates the relationship between empathy and intention to help](cause-involvement-moderates-empathy-helping.md) — related
 - [Empathy fully mediates the long-term relationship between immersive VR and intention to help](empathy-full-mediation-immersive-vr-helping.md) — related
 - [Interactive immersive VR teaching outperforms no-interaction VR and traditional video on students' sense of experience and emotion (immersion, empathy, presence)](interactive-vr-outperforms-video-on-experience-emotion.md) — related

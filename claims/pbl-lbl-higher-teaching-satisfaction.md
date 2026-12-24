@@ -65,6 +65,10 @@ Problems in the article itself, found on checking this page against it: The pool
 
 ## Related Claims
 
+- [Students in the SCL group report greater satisfaction than those in the LBL group](scl-greater-student-satisfaction.md) — the general claim this finding bears on, with the studies behind it
+
+- [PBL is superior to conventional instruction for skill development and for satisfaction of students and teachers](pbl-superior-skill-development-satisfaction.md) — the general claim this finding bears on, with the studies behind it
+
 - [Hybrid PBL+LBL pedagogy yields significantly better clinical skills assessment scores than LBL alone](pbl-lbl-hybrid-better-skills-scores.md)
 - [PBL+LBL raises satisfactory teaching effect but not general or poor teaching effect ratings](pbl-lbl-teaching-satisfaction-effects.md)
 - [Hybrid PBL+LBL pedagogy yields significantly higher comprehensive ability scores than LBL alone](pbl-lbl-hybrid-better-comprehensive-ability.md) — related

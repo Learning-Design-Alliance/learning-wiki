@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Across Kirkpatrick Levels 1 and 2, most studies found no statistically significant differences between observer and active participant roles in simulation-based education
-description: Across Kirkpatrick Levels 1 and 2, most studies found no statistically significant differences between observer and active participant roles in simulation-based education
+title: "A systematic review of 15 healthcare simulation studies compares what active participants and observers learn"
+description: "A systematic review of 15 healthcare simulation studies compares what active participants and observers learn"
 id: observer-vs-active-role-mostly-no-difference-kirkpatrick-1-2
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Across Kirkpatrick Levels 1 and 2, most studies found no statistically significant differences between observer and active participant roles in simulation-based education
+# A systematic review of 15 healthcare simulation studies compares what active participants and observers learn
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`
@@ -40,6 +40,22 @@ Amechghal A, Naciri A, Takhdat K, Loubbairi S, Mellouki A, Lahlou L, Nassik H. (
 Systematic review (PROSPERO CRD42024611988) searching five databases for January 2018-November 2024 studies comparing learner roles in healthcare simulation, synthesized narratively: "644 active participants and 709 observers" were reported across the 15 included studies.
 
 > "Of 648 records, 15 studies involving 1,799 participants met the inclusion criteria; role allocation was specifically reported for 644 active participants and 709 observers."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners who watch a simulated encounter learn as much as those who take part in it?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **7 distinct studies** (4 causal, 1 review, 1 theoretical, 1 associational), `q2`–`q3`, 1 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Amechghal A 2026](https://doi.org/10.3352/jeehp.2026.23.24) | q3 · review · r3 | i? | this claim |
+| [Inam Maha 2025](https://doi.org/10.1186/s12909-025-08490-z) | q3 · causal · r1 | i? | [Knowledge gains in bowel preparation counselling did not differ significantly between dire](observer-role-knowledge-gains-equivalent-rct.md) (supports); [Self-efficacy gains in bowel preparation counselling did not differ significantly between ](observer-role-self-efficacy-gains-equivalent-rct.md) (supports) |
+| [da Silva Gisele Cabral 2025](https://doi.org/10.1590/0034-7167-2024-0632) | q3 · causal · r2 | i? | [Observing a stroke-care simulation produces knowledge gains equal to acting in it, with no](observer-role-equal-knowledge-gains-simulation.md) (supports) |
+| [Heitzmann 2019](https://doi.org/10.14786/flr.v7i4.384) | q2 · theoretical · r2 | i? | [Observing a simulated doctor–patient interaction can be as effective for learning as activ](observer-role-as-effective-as-active-participation-simulation.md) (supports) |
+| [Levin 2025](https://doi.org/10.1371/journal.pone.0317255) | q2 · associational · r2 | i? | [Participant role (actor vs observer) shows no significant relationship with hindrances or ](actor-observer-role-no-significant-relationship-sbl.md) (supports) |
+| [Stroben Fabian 2016](https://doi.org/10.1186/s12909-016-0699-9) | q2 · causal · r1 | i? | [Students' self-reported confidence after simulation cases is independent of the role they ](simulation-confidence-independent-of-role.md) (supports) |
+| [Schneider Achim 2022](https://doi.org/10.1136/bmjopen-2021-050823) | q3 · causal · r2 | i2 | [In peer role plays, students who play the parent report a larger gain in self-rated Medica](parent-role-higher-medical-expert-gain.md) (qualifies) |
+<!-- synthesis:end -->
 
 ## Discussion
 

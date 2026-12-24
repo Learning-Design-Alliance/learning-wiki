@@ -62,8 +62,9 @@ Same analysis; the authors suggest that attitude develops more slowly than self-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Online or blended learning beat face-to-face instruction on average for undergraduates and for graduate and professional learners, but no reliable difference was detected for K–12 students](learner-type-moderator-nonsignificant-k12-null.md) — the general claim this finding bears on, with the studies behind it
 - [Blended instruction produced more positive attitudes toward music learning than face-to-face instruction](blended-music-course-more-positive-attitudes-than-ftf.md) — reports the opposite
 - [Replacing one of three weekly class hours with online study and practice for five weeks produced no reliable difference in vocational students' achievement test scores](blended-elearning-no-achievement-test-difference.md) — related
 - [Vocational students rated their self-regulated learning higher after a 20-session metacognitive and social cognitive strategy intervention than before it](integrated-cognitive-strategies-improved-vocational-srl.md) — related

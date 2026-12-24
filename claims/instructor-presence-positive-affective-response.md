@@ -47,6 +47,6 @@ Descriptive analysis of the adjective-selection question (adopted from Wang et a
 
 ## Related Claims
 - [Showing the instructor's face in a foreign-language vocabulary video produced no statistically significant difference in vocabulary retention](instructor-presence-no-retention-effect-vocabulary-video.md) — related
-- [Learners report more positive emotions, satisfaction, and enjoyment toward instructor-present videos than instructor-absent videos](instructor-presence-positive-affective-outcomes.md) — a broader claim this one bears on
-- [Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall](human-embodiment-video-presence-effects.md) — related
+- [Students in reviewed studies report positive feelings towards videos that show the instructor, though less positive than towards face-to-face instruction](instructor-presence-positive-affective-outcomes.md) — a broader claim this one bears on
+- [Showing the instructor in a video made no reliable difference to learning in most studies, though one small study with very short lectures found higher scores, and learners preferred human to robot presenters](human-embodiment-video-presence-effects.md) — related
 - [Positive instructor emotion produced significantly more favorable perceived learning experience ratings than neutral and negative emotion, with a linear decrease from positive to negative](instructor-emotion-learning-experience-linear.md) — related

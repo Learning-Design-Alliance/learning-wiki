@@ -47,5 +47,5 @@ Same quasi-experimental pretest-posttest study (N=91). Posttest self-directed le
 
 ## Related Claims
 - [Nursing students' self-reported problem-solving ability in high-risk pregnancy nursing rose more with TBL than with instructor-centered lectures](tbl-improves-problem-solving-high-risk-pregnancy.md) — related
-- [TBL improves some nursing core competencies (clinical competence, self-leadership, communication, self-directed learning) but effects on problem-solving and critical thinking are mixed across trials](tbl-competency-effects-mixed.md) — related
+- [In a review of six studies, TBL was favoured over lectures on some competencies in one trial, while results for problem-solving were mixed](tbl-competency-effects-mixed.md) — related
 - [Nursing students' self-reported communication ability did not rise significantly more after three TBL sessions than after lectures](tbl-no-communication-effect-three-sessions.md) — related

@@ -43,8 +43,9 @@ Subgroup analysis of 22 trainees with <24 months career (11 per group); the arti
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one randomised study, doing the simulation before or after instruction made no detectable difference to knowledge or near-transfer clinical reasoning scores](no-sequence-superior-post-intervention.md) — the general claim this finding bears on, with the studies behind it
 - [Final NRP test scores did not differ significantly between lecture-then-simulation and simulation-then-lecture training orders](nrp-final-scores-no-order-difference.md) — related
 - [Among 11 trainees with 24 or more months of experience, those taught simulation-first gained more in the second turn (the lecture) than those taught lecture-first, but final scores and total gains did not differ significantly](nrp-senior-trainees-simulation-first-gain.md) — related
 - [In high-fidelity simulation NRP training, lecture-then-simulation trainees showed significantly larger score gains after the first training turn than simulation-then-lecture trainees](nrp-lecture-first-larger-interim-gains.md) — related

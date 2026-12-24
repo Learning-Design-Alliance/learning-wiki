@@ -65,7 +65,7 @@ This meta-analysis synthesised 65 independent evaluations of school tutoring pro
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does preparing to teach a part, and then teaching it, improve the teaching learner's own understanding?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **7 distinct studies** (4 causal, 2 quant-synthesis, 1 associational), `q2`–`q3`, 4 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does preparing to teach a part, and then teaching it, improve the teaching learner's own understanding?* This table gathers the studies behind this claim and the 21 narrower claims that bear on it: **22 distinct studies** (13 causal, 3 quant-synthesis, 3 review, 2 associational, 1 qualitative), `q2`–`q4`, 10 of 22 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -76,6 +76,21 @@ This meta-analysis synthesised 65 independent evaluations of school tutoring pro
 | [Jin et al. 2025](https://doi.org/10.48550/arxiv.2504.00636) | q2 · causal · r1 | i3 · large effect, eta squared = 0.35 | [In one small programming study, students who taught a ChatGPT teachable agent achieved gre](chatgpt-teachable-agent-knowledge-gains.md) (supports) |
 | [Xinming Yang 2025](https://doi.org/10.48550/arxiv.2508.05979) | q2 · causal · r1 | i? | [An undergraduate CS cohort that taught an LLM in four added assignments scored higher on a](learning-by-teaching-llm-improves-assignments-projects.md) (qualifies) |
 | [Fathima Ameen 2026](https://doi.org/10.1007/s41237-026-00294-9) | q2 · associational · r1 | i? | [Tutors' proportion of knowledge-building responses to an agent's adaptive follow-up questi](kbr-predicts-tutor-posttest-conceptual-procedural.md) (qualifies) |
+| [Doris B. Chin 2013](https://doi.org/10.1109/tlt.2013.24) | q2 · causal · r2 | i3 | [Fourth-graders whose teachers chose to add a teachable agent to the standard science curri](ta-improves-basic-and-added-value-gains-fourth-grade.md) (supports) |
+| [Matsuda 2013](https://doi.org/10.1007/s40593-013-0009-1) | q3 · causal · r2 | i? | [Students improved procedural equation-solving skill after tutoring SimStudent, but concept](tutoring-simstudent-improves-procedural-not-conceptual.md) (qualifies) |
+| [Gautam Biswas 2016](https://doi.org/10.1007/s40593-015-0057-9) | q2 · review · r1 | i? | [Classroom use of Betty's Brain showed a performance dichotomy: one study found 18 of 40 st](betty-brain-classroom-performance-dichotomy.md) (qualifies) |
+| [Hyoungwook Jin 2024](https://doi.org/10.1145/3613904.3642349) | q2 · qualitative · r3 | i? | [Teaching a basic LLM tutee produced knowledge-telling rather than knowledge-building](basic-llm-tutee-yields-knowledge-telling.md) (qualifies) |
+| Williams 2014 | q2 · associational · r1 | i? | [Final year paramedic students who participated as peer teachers in a pilot PAL program obt](pal-peer-teachers-higher-clinical-exam-marks-paramedic.md) (supports) |
+| Sarı et al. 2017 | q2 · causal · r1 | i? | [Advanced university English learners who tutored weaker peers for 15 weeks scored no relia](assistant-role-no-achievement-effect.md) (counts against) |
+| Lloyd et al. 2015 | q4 · causal · r2 | i0 | [Paired Reading: no reliable difference in overall reading was detected for Year 7 tutees (](paired-reading-no-impact-overall-reading-ability.md) (counts against) |
+| [Lachner 2025](https://doi.org/10.1007/s10648-025-10060-0) | q3 · quant-synthesis · r1 | i? | [Non-interactive teaching yields higher immediate scientific knowledge than restudy in seco](non-interactive-teaching-immediate-knowledge-advantage.md) (supports) |
+| [Kobayashi 2022](https://doi.org/10.3389/fpsyg.2022.842668) | q2 · review · r2 | i? | [Explaining to a fictitious student outperformed restudying for conceptual knowledge acquis](explaining-fictitious-student-beats-restudying.md) (supports); [A review reports that giving instructional explanations benefits learning when they are or](modality-challenge-oral-written-explanations.md) (qualifies) |
+| [Waldeyer 2025](https://doi.org/10.1016/j.compedu.2025.105394) | q3 · causal · r2 | i2; i0 | [Restudying lecture slides led to better surface-level knowledge on an immediate test than ](restudy-fosters-surface-level-knowledge.md) (qualifies); [Explaining a lecture in a digital message beat restudy on deep-level knowledge in one expe](digital-explaining-superior-or-equivalent-deep-knowledge.md) (qualifies) |
+| [Floris M. van Blankenstein 2011](https://doi.org/10.1007/s11251-009-9124-7) | q3 · causal · r2 | i2; i0 | [Providing explanations during a small-group discussion yields better recall of subsequentl](explaining-during-discussion-improves-delayed-recall.md) (supports); [Immediately after the discussion, participants who explained did not recall more than part](no-immediate-advantage-of-explaining-over-listening.md) (counts against) |
+| [Sarah Shi Hui Wong 2026](https://doi.org/10.1007/s10648-025-10097-1) | q3 · causal · r2 | i2; i? | [Explaining and teaching both improve basic comprehension relative to notetaking, but do no](explaining-teaching-improve-comprehension-over-notetaking.md) (supports) |
+| [Peets AD 2009](https://doi.org/10.1186/1472-6920-9-55) | q3 · causal · r2 | i1 | [Serving as a peer educator improves medical students' exam performance on the clinical pre](peer-educator-role-improves-exam-performance.md) (supports) |
+| [Yu Tzu-Chieh 2011](https://doi.org/10.2147/amep.s14383) | q2 · review · r3 | i? | [Peer-teaching has beneficial effects on student-teacher learning outcomes](peer-teaching-benefits-student-teachers.md) (supports) |
+| Scott 2014 | q2 · causal · r1 | i? | [Physiotherapy students did not score significantly differently on content they had taught ](peer-teacher-slight-nonsignificant-score-advantage.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -127,7 +142,7 @@ This meta-analysis synthesised 65 independent evaluations of school tutoring pro
 ## Related Claims
 
 - [Active learning improves exam performance](active-learning-improves-exam-performance.md) — teaching is a paradigmatic generative activity; both claims rest on the advantage of producing over receiving.
-- [Case-based learning improves exam performance](case-based-learning-improves-exam-performance.md) — like teaching, case work requires learners to organize and apply knowledge in context.
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — like teaching, case work requires learners to organize and apply knowledge in context.
 - [Cognitive load management](cognitive-load-management.md) — explaining imposes generative load on the tutor; baseline knowledge determines whether that load is productive or overwhelming.
 - [Cognitive load reduction improves learning](cognitive-load-reduction-improves-learning.md) — scaffolds for tutors (reference sheets, scripted prompts) manage the generative load of explaining.
 - [Learner highlighting of text gives a small memory benefit but no reliable comprehension benefit, and evidence on other forms of annotation is not yet recorded here](annotating-improves-learning.md) — like teaching, annotating is a generative activity that forces learners to transform and restate material in their own words.
@@ -139,7 +154,7 @@ This meta-analysis synthesised 65 independent evaluations of school tutoring pro
 - [Tutoring benefits both tutors and tutees](peer-tutoring-improves-achievement.md) — related
 - [Peer-assisted learning interventions improve achievement for elementary students](peer-assisted-learning-improves-achievement.md) — related
 - [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](peer-assessment-benefits-assessor.md) — related
-- [Structured Peer Tutoring Outperforms Unstructured](structured-peer-tutoring-outperforms-unstructured.md) — related
+- [School tutoring programmes that are more structured tend to show larger achievement effects than less structured ones](structured-peer-tutoring-outperforms-unstructured.md) — related
 - [Activation improves learning](activation-improves-learning.md) — teaching requires activating and organizing prior knowledge
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — explaining to oneself is the intrapersonal analogue of explaining to others
 - [A descriptive report defines peer assisted learning and asserts, without a tested result, that it promotes knowledge construction, collaboration ability and interpersonal interaction](peer-assisted-learning-improves-learning-outcomes.md) — a broader claim this one bears on

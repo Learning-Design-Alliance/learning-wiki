@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: Table 2 
 - [Syntax](../learner-variables/syntax.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [The jigsaw classroom overall leads to positive effects, but findings vary depending on the academic subjects and psychosocial variables measured](jigsaw-overall-positive-effects-vary-by-subject-and-variable.md) — the general claim this finding bears on, with the studies behind it
 - [Self-regulated jigsaw IV did not significantly increase students' attitudes towards the English course; the significant gain-score difference reflected a control-group decline](jigsaw-iv-attitude-no-significant-increase.md) — related
 - [Sixth graders' science achievement scores rose significantly from pre-test to post-test in the experiment group taught with Jigsaw IV](jigsaw-iv-significant-pre-post-gain.md) — related
 - [Seventh graders taught the unit "Science within Time" with jigsaw scored higher on achievement tests than traditionally taught students](jigsaw-higher-achievement-science-within-time.md) — related

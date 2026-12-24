@@ -130,9 +130,9 @@ Participants studied words printed in different font sizes for a free-recall tes
 
 - [Students in active classrooms reported lower feeling of learning than students in passive lectures (0.56 SD lower, P < 0.001)](active-learning-lower-feeling-of-learning.md) — the general claim this finding bears on, with the studies behind it
 
-- [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) — the general claim this finding bears on, with the studies behind it
+- [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](self-assessment-accuracy-is-low-without-training.md) — the general claim this finding bears on, with the studies behind it
 
-- [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](self-assessment-improves-self-regulated-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Cognitive overload degrades learning](cognitive-overload-degrades-learning.md) — perceived difficulty and actual load can diverge, complicating learner self-report.
 - [Chunking reduces working memory load](chunking-reduces-working-memory-load.md) — well-chunked material raises fluency, which can inflate confidence independently of learning.

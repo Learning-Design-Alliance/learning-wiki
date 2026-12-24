@@ -41,6 +41,20 @@ Experiment in which 362 students (181 in an algebra-based and 181 in a calculus-
 
 > "The p-values presented in Table 4 show that all three intervention (Intv) groups in the algebra -based course and the intervention group 2 in the calculus -based course significantly outperformed the co mparison group"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does studying a solved analogous problem, with guidance, help students solve a new one?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **5 distinct studies** (5 causal), `q2`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Lin 2011](https://doi.org/10.1103/physrevstper.7.020104) | q3 · causal · r2 | i? | this claim |
+| [Shih-Yin Lin and Chandralekha Singh 2016](https://doi.org/10.48550/arxiv.1602.06390) | q2 / q3 · causal · r1 | i? | [Introductory physics students given a solved analogous problem with guiding questions used](analogical-scaffolding-improves-friction-problem-solving.md) (supports); [Scaffolding supports involving an analogical tension problem significantly improved introd](scaffolding-improves-friction-problem-performance.md) (supports) |
+| [Shih-Yin Lin and Chandralekha Singh 2012](https://doi.org/10.1103/physrevstper.9.020114) | q3 · causal · r2 | i? | [In algebra-based introductory physics, scaffolding with a solved isomorphic problem signif](scaffolding-algebra-significant-but-insufficient.md) (supports); [In calculus-based introductory physics, providing a solved isomorphic two-step problem wit](scaffolding-two-to-three-step-transfer-null-calculus.md) (counts against) |
+| [Lin 2016](https://doi.org/10.48550/arxiv.1602.06388) | q3 · causal · r1 | i? | [Students given a solved analogous problem scored higher on the quiz problem than unscaffol](analogical-scaffolding-raises-quiz-scores-most-groups.md) (qualifies) |
+| [Gick 1983](<https://doi.org/10.1016/0010-0285(83)90002-6>) | q3 · causal · r? | i? | [Reading an analogous story analog substantially increases production of the analogous solu](story-analog-facilitates-analogous-solution.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

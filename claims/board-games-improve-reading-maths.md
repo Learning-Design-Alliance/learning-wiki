@@ -45,12 +45,13 @@ Mixed-model analysis of the second-to-sixth-grade subsample of the cluster-rando
 
 ## Discussion
 
-
 ## Learner Variables
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: instruction changes it
 - [Reading Fluency](../learner-variables/reading-fluency.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Mathematics video games yield a small, marginally significant achievement advantage over traditional classroom instruction in PreK-12](gbl-math-small-positive-overall-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Playing modern board games in class produced greater gains in working-memory updating than regular classes in grades two to six; in first grade the gain appeared only on the hardest block of the task](board-games-improve-updating-primary.md) — related
 - [Classroom board-game play improved inhibition reaction time, but not errors or efficiency, in first grade; in grades two to six, inhibition reaction time and flexibility efficiency improved in both groups](board-games-inhibition-grade-dependent.md) — related
 - [Playing students showed significant learning gains in mathematical achievement compared to control classes in grades 2, 4 and 6](teachable-agent-game-significant-math-gains.md) — related

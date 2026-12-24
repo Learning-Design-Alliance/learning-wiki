@@ -43,11 +43,12 @@ In the randomized experiment (N = 450), robust regression found no significant m
 
 ## Discussion
 
-
 ## Learner Variables
 - [Achievement Goal Orientation](../learner-variables/achievement-goal-orientation.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Mastery-approach goals lead to better task performance than performance-approach goals, particularly without anticipated feedback and without time pressure](mastery-approach-beats-performance-approach-no-feedback-no-pressure.md) — the general claim this finding bears on, with the studies behind it
 - [Mastery-approach and performance-approach goal instructions do not interact on learning outcomes in game-based learning](goal-instructions-no-interaction-gbl.md) — related
 - [Achievement goal instructions show no main effects on achievement emotions in game-based learning](goal-instructions-no-emotion-effects-gbl.md) — related
 - [Performance-approach goal instructions increase mental effort but decrease posttest performance in game-based learning](performance-goal-instructions-effort-performance-gbl.md) — related

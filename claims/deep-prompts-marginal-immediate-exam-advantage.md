@@ -45,5 +45,5 @@ Quasi-experiment in a mandatory psychology course: 125 students studied a prompt
 
 ## Related Claims
 
-- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — the general claim this finding bears on, with the studies behind it
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [A marginal exam advantage for deep-processing over shallow-processing prompts was gone at a 5-month follow-up](deep-prompt-advantage-fades-at-follow-up.md) — related

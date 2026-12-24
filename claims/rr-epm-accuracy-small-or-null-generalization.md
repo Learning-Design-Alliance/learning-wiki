@@ -43,12 +43,13 @@ Accuracy outcome from the same single-case study. Table 4 B–G EPM values (0.19
 
 ## Discussion
 
-
 ## Learner Variables
 - [Reading Fluency](../learner-variables/reading-fluency.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Reading interventions produce a large effect on trained reading for students with disorders of intellectual development (g = 0.95)](reading-interventions-large-trained-reading-effect-id.md) — the general claim this finding bears on, with the studies behind it
 - [Automaticity gains from repeated reading generalize and are maintained on untrained texts with large effect sizes](rr-automaticity-gains-generalize-untrained-texts.md) — related
-- [Reading automaticity (CWPM) rose from pre-test to post-test on trained texts after an adapted repeated reading intervention in one group of adolescents with intellectual disability without a comparison group](rr-intervention-increases-cwpm-trained-texts-id.md) — related
+- [Three adolescents with mild intellectual disability read trained texts more automatically (more correct words per minute) during a repeated reading intervention than in baseline, in a multiple-baseline single-case study](rr-intervention-increases-cwpm-trained-texts-id.md) — related
 - [A multicomponent peer-mediated intervention (PALS: repeated reading with error correction, summarizing, and predicting) produced a large effect on comprehension questions for students with LD](pals-multicomponent-comprehension-gains.md) — related
 - [Reading mistakes fell for one of three students during a tablet-based reading package and stayed low and stable for the other two](tablet-intervention-reduced-reading-mistakes.md) — related

@@ -42,6 +42,21 @@ Registered trial that randomised 76 schools: 38 (2,492 Year 5 pupils) to 20 week
 
 > "Children in Dialogic Teaching schools made two additional months’ progress in English and science, and one additional month ’s progress in maths, compared to children in control schools, on average ."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does training teachers to run lessons through dialogue and discussion raise pupils' test scores?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (5 causal, 1 theoretical), `q2`–`q4`, 5 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Jay et al. 2017 | q4 · causal · r2 | i0 | this claim |
+| Pam Hanley 2015 | q4 · causal · r2 | i1 | [Year 5 pupils whose teachers were trained in Thinking, Doing, Talking Science scored highe](tdts-improves-primary-science-attainment-three-months.md) (supports) |
+| Portes 2016 | q3 · causal · r2 | i0 | [Students of teachers randomly assigned to Instructional Conversation scored 0.12 standard ](ic-treatment-ela-gain-full-sample.md) (qualifies) |
+| Gorard et al. 2015 | q3 · causal · r2 | i0 | [Philosophy for Children: pupils made slightly more Key Stage 2 progress in reading (0.12) ](p4c-improves-ks2-reading-and-maths.md) (qualifies); [Philosophy for Children: no reliable difference was detected in Key Stage 2 writing progre](p4c-no-ks2-writing-improvement.md) (supports) |
+| [Eda Pınar Tüccaroğlu 2018](https://doi.org/10.13189/ujer.2018.061037) | q2 · causal · r1 | i? | [No significant difference in achievement between ABSI and control groups on pre-test or po](absi-control-posttest-no-difference.md) (qualifies) |
+| [Mark Boylan 2018](https://doi.org/10.3390/educsci8040202) | q2 · theoretical · r3 | i2; i0 | [Dialogic teaching interventions show positive but variable effects on mathematics attainme](dialogic-teaching-variable-math-effects.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

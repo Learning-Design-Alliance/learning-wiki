@@ -65,7 +65,7 @@ Paired comparison of support-dimension scores after VS versus AV workshops; Wilc
 
 ## Related Claims
 
-- [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Across sequential authentic-video workshops, eight student groups' analysis scores rose from Workshop 2 to Workshop 3 and then levelled off, with no control group](analysis-leap-plateau-trajectory.md) — related
 - [Eight student groups scored higher overall on observation assignments after an authentic-video workshop than after the virtual-simulation workshop that preceded it, a difference confounded with order, topic and an added teacher session](av-outperforms-vs-total-observation-score.md) — related
 - [No significant difference between virtual simulation and authentic video on the basic observation dimension of assignments](vs-av-no-difference-observation-dimension.md) — related

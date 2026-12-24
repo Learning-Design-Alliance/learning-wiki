@@ -1,54 +1,152 @@
 {
- "principle": "principles/minimize-student-frustration-in-feedback",
- "note": "Wave 9 (2026-10-15). Groupings and directions by an agent from the claims' titles and evidence entries. The four Ecree/MI Write claims are Mathematica briefs on one organisation's 2021-22 studies, so the distinct-study count will be small.",
- "findings": [
-  {
-   "hub": "some-students-struggled-automated-feedback-use",
-   "question": "Does the amount of feedback a learner receives at once overwhelm some learners, and what reduces it?",
-   "members": [
-    [
-     "teachers-found-ecree-useful-but-some-students-overwhelmed",
-     "~"
-    ],
-    [
-     "students-need-guidance-ecree-feedback-advanced-writers",
-     "~"
-    ],
-    [
-     "synthesizer-expected-reduce-overload-support-affect",
-     "+"
-    ],
-    [
-     "llm-feedback-volume-vs-quality",
-     "~"
-    ]
-   ]
-  },
-  {
-   "hub": "ai-feedback-higher-perceived-quality-value",
-   "question": "Do learners rate clearer, more specific, more structured feedback as easier to understand and use?",
-   "members": [
-    [
-     "elaborate-feedback-raises-engagement-perceptions",
-     "+"
-    ],
-    [
-     "students-value-detailed-rubric-aligned-genai-feedback",
-     "+"
-    ],
-    [
-     "human-feedback-rated-superior-to-ai-feedback",
-     "~"
-    ],
-    [
-     "divergent-perceptions-genai-feedback-redundancy",
-     "~"
-    ],
-    [
-     "feedback-source-discrepancies-cause-confusion",
-     "~"
-    ]
-   ]
-  }
- ]
+  "principle": "principles/minimize-student-frustration-in-feedback",
+  "note": "Wave 9 (2026-10-15). Groupings and directions by an agent from the claims' titles and evidence entries. The four Ecree/MI Write claims are Mathematica briefs on one organisation's 2021-22 studies, so the distinct-study count will be small.",
+  "findings": [
+    {
+      "hub": "some-students-struggled-automated-feedback-use",
+      "question": "Does the amount of feedback a learner receives at once overwhelm some learners, and what reduces it?",
+      "members": [
+        [
+          "teachers-found-ecree-useful-but-some-students-overwhelmed",
+          "~"
+        ],
+        [
+          "students-need-guidance-ecree-feedback-advanced-writers",
+          "~"
+        ],
+        [
+          "synthesizer-expected-reduce-overload-support-affect",
+          "+"
+        ],
+        [
+          "llm-feedback-volume-vs-quality",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "ai-feedback-higher-perceived-quality-value",
+      "question": "Do learners rate clearer, more specific, more structured feedback as easier to understand and use?",
+      "members": [
+        [
+          "elaborate-feedback-raises-engagement-perceptions",
+          "+"
+        ],
+        [
+          "students-value-detailed-rubric-aligned-genai-feedback",
+          "+"
+        ],
+        [
+          "human-feedback-rated-superior-to-ai-feedback",
+          "~"
+        ],
+        [
+          "divergent-perceptions-genai-feedback-redundancy",
+          "~"
+        ],
+        [
+          "feedback-source-discrepancies-cause-confusion",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "focused-feedback-large-beneficial-long-term-effect",
+      "question": "Does written correction improve the accuracy of later writing, and does it matter whether it targets one kind of error or all of them?",
+      "members": [
+        [
+          "written-cf-facilitates-explicit-and-implicit-knowledge-articles",
+          "+"
+        ],
+        [
+          "cf-type-implicit-long-term-benefits",
+          "+"
+        ],
+        [
+          "wcf-gains-retained-delayed-posttest",
+          "+"
+        ],
+        [
+          "focused-feedback-positive-comprehensive-negative",
+          "~"
+        ],
+        [
+          "wcf-retention-grammar-lexical-split",
+          "~"
+        ],
+        [
+          "unfocused-wcf-gains-do-not-extend-to-delayed-posttest",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "coached-peer-review-improves-comment-quality-and-uptake",
+      "question": "Does training or guiding students make their comments on each other's work more specific and useful?",
+      "members": [
+        [
+          "feedback-guide-increases-spark-trait-presence",
+          "+"
+        ],
+        [
+          "unstructured-peer-feedback-vague-negative",
+          "~"
+        ],
+        [
+          "rubrics-improve-peer-feedback-quality",
+          "~"
+        ],
+        [
+          "modeling-example-more-judgments-not-elaborations-feedforward",
+          "~"
+        ],
+        [
+          "peer-modelling-discussion-positive-feedback",
+          "~"
+        ],
+        [
+          "training-control-group-more-correction-justification-feedback",
+          "-"
+        ],
+        [
+          "prompts-no-effect-feedback-focus-cycle1",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "feedback-valence-affects-self-efficacy-challenge-threat",
+      "question": "Does mostly negative feedback lower learners' confidence, mood and motivation?",
+      "members": [
+        [
+          "negative-feedback-indirect-lowered-performance-hope",
+          "+"
+        ],
+        [
+          "negative-feedback-emotional-responses-detrimental-consequences",
+          "+"
+        ],
+        [
+          "emotional-responses-critical-feedback-phd-candidates",
+          "+"
+        ],
+        [
+          "challenge-effect-absent-revised-measures",
+          "~"
+        ],
+        [
+          "positive-feedback-higher-self-efficacy",
+          "+"
+        ],
+        [
+          "negative-feedback-harms-performance-wellbeing",
+          "+"
+        ],
+        [
+          "feedback-willingness-indirect-challenge-threat",
+          "~"
+        ]
+      ]
+    }
+  ]
 }

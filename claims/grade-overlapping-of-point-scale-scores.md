@@ -42,6 +42,18 @@ Analysis of point-scale score distributions for pupils in the fourth (43), sixth
 
 > "It will be noted that there is considerable overlapping between the grades even though they are not consecutive."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do scores overlap so much between grades that a grade norm says little about one pupil?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (1 associational, 1 design, 1 theoretical), `q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Arthur S. Otis 1917](https://doi.org/10.1037/h0074753) | q2 · associational · r2 | i? | this claim |
+| [Childs 1915](https://doi.org/10.1037/h0075575) | q2 · design · r2 | i? | [Drawing scores rose unevenly from grade 1B to 8A, and the author could suggest typical sco](drawing-group-norms-not-per-grade-norms.md) (supports) |
+| Truman L. Kelley; Ernest C. Witham 1918 | q2 · theoretical · r? | i? | [Kelley's 1918 correction to published figures on how far school grades overlap raises the ](kelley-corrected-overlapping-classification-percentage.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

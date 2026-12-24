@@ -1,0 +1,882 @@
+# Marsh, Fazio & Goswick (2012): what a multiple-choice test does to second graders' later answers,
+# with and without immediate feedback. One laboratory experiment, 36 children, one session.
+#
+# Read from the NIH author manuscript (PMC3700528). Testing varied within children and feedback between
+# them, so the arms are the four testing-by-feedback cells. The article does not say that assignment to
+# feedback was random, and `family: other` keeps to that. Text means pooled over feedback (.59 vs .25)
+# and the Table 1 and 2 cell means are both printed and both recorded; nothing is computed.
+#
+# The feedback claim is `qualifies`: its title says lures were cut "roughly in half" and that immediate
+# and delayed feedback were equal. Here immediate feedback removed the rise altogether (5% vs 4%), and
+# delayed feedback was not tested.
+
+schema_version: 2
+study:
+  key: marsh-2012
+  citation: Marsh, E. J., Fazio, L. K., & Goswick, A. E. (2012). Memorial consequences of testing school-aged
+    children. Memory, 20(8), 899–906.
+  doi: 10.1080/09658211.2012.708757
+  design:
+    family: other
+    design_detail: 'Laboratory experiment, 2 (feedback: none vs immediate) x 2 (multiple-choice testing:
+      not tested vs tested) x 2 (question difficulty: easy vs hard) mixed design. Feedback varied between
+      children; testing and difficulty within children, with two versions of the multiple-choice test
+      to counterbalance which questions were tested. Children "were assigned" to the feedback conditions;
+      the article does not say the assignment was random.'
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+appears_in:
+- claim: feedback-after-multiple-choice-tests-halves-lure-intrusions
+  bearing: qualifies
+  anchor: marsh-et-al-2012
+- claim: multiple-choice-lures-can-be-learned-as-false-knowledge
+  bearing: supports
+  anchor: marsh-et-al-2012
+evidence_base:
+  unit: participants
+  size:
+    value: 36
+    unit: participants
+  additional_sizes:
+  - value: 14
+    unit: participants
+    note: no-feedback control condition
+  - value: 22
+    unit: participants
+    note: immediate feedback condition; extra children were tested here to allow finer analysis of error
+      correction
+  - value: 48
+    unit: items
+    note: general knowledge questions on the final test; 24 of them (12 easy, 12 hard) were on the multiple-choice
+      test
+  population:
+    description: Second graders recruited from the community, 64% female; parents were paid and children
+      received prizes.
+    age_or_stage: Second grade
+    age:
+      unit: years
+      min: 6.73
+      max: 8.74
+      mean: 7.71
+      sd: 0.55
+  context:
+    setting: Laboratory; children tested individually and aloud by an experimenter in one session of approximately
+      30 minutes
+  arms:
+  - id: untested-no-feedback
+    description: Questions not on the earlier multiple-choice test, children in the no-feedback condition.
+    size:
+      value: 14
+      unit: participants
+  - id: tested-no-feedback
+    description: Questions answered first as four-option multiple choice with a confidence rating, with
+      no feedback at any point.
+    size:
+      value: 14
+      unit: participants
+    elements:
+    - term: multiple-choice general knowledge test
+      anchors:
+      - elements/practice-testing
+    dose:
+      amount: 24
+      unit: multiple-choice questions
+      detail: 12 easy and 12 hard, once each
+  - id: untested-feedback
+    description: Questions not on the earlier multiple-choice test, children in the feedback condition.
+    size:
+      value: 22
+      unit: participants
+  - id: tested-feedback
+    description: The same multiple-choice questions, each followed by a statement of the correct answer
+      straight after the confidence rating, whether or not the answer was right.
+    size:
+      value: 22
+      unit: participants
+    elements:
+    - term: multiple-choice general knowledge test
+      anchors:
+      - elements/practice-testing
+    - term: immediate feedback (consisting of the correct answer)
+      anchors:
+      - elements/immediate-feedback
+    dose:
+      amount: 24
+      unit: multiple-choice questions
+      detail: 12 easy and 12 hard, once each
+    implementation_notes:
+    - 'Children were also told: "If you get an answer wrong, just try to learn the correct answer when
+      you hear it."'
+comparisons:
+- id: tested-vs-not-tested
+  kind: other
+  index_arm:
+  - tested-no-feedback
+  - tested-feedback
+  reference_arm:
+  - untested-no-feedback
+  - untested-feedback
+  description: 'Within children, counterbalanced: questions that had been on the multiple-choice test
+    against new questions, over both feedback conditions.'
+- id: tested-vs-not-tested-no-feedback
+  kind: other
+  index_arm: tested-no-feedback
+  reference_arm: untested-no-feedback
+  description: 'Within children: tested against new questions, no-feedback condition only.'
+- id: tested-vs-not-tested-feedback
+  kind: other
+  index_arm: tested-feedback
+  reference_arm: untested-feedback
+  description: 'Within children: tested against new questions, feedback condition only.'
+- id: feedback-by-testing
+  kind: other
+  index_arm:
+  - untested-feedback
+  - tested-feedback
+  reference_arm:
+  - untested-no-feedback
+  - tested-no-feedback
+  contrast:
+    method: interaction
+    note: tested minus not tested, compared between the feedback and no-feedback conditions
+  description: 'Interaction: whether the effect of earlier testing differs with feedback.'
+- id: feedback-vs-no-feedback
+  kind: between-groups
+  index_arm: tested-feedback
+  reference_arm: tested-no-feedback
+  description: Children given immediate feedback against children given none, on previously tested questions.
+observations:
+- id: testing-effect-correct
+  sample:
+    value: 36
+    unit: participants
+  comparison_ref: tested-vs-not-tested
+  outcome:
+    construct: Correct answers to general knowledge questions
+    source_language: correct answers
+    measure: 48-question oral short answer general knowledge test, children warned against guessing; responses
+      classified by two trained coders
+    scale: proportion of questions
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after a maze filler task of approximately 1.5 minutes
+    offset:
+      value: 1.5
+      unit: minutes
+      from: end of the multiple-choice test
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.82
+    statistic: F(1, 34) = 153.62, MSE = .02
+    descriptives: tested M = .59 (SD .21) vs not tested M = .25 (SD .13), over both feedback conditions
+    model: 2 (feedback) x 2 (testing) x 2 (difficulty) mixed ANOVA
+  moderators:
+    reported:
+    - variable: Question difficulty
+      relationship: No difference in the testing benefit between easy and hard questions (F < 1)
+      source_quote: The benefits of testing were similar for easy and hard questions, F<1
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: performing better on questions that had appeared on the prior multiple-choice test (M
+    = .59, SD = .21) than on questions being tested for the first time (M = .25, SD = .13), F(1, 34) =
+    153.62, MSE = .02, ηp2=.82.
+  source_location: Results, Performance on the final short answer test
+- id: testing-by-feedback-correct
+  sample:
+    value: 36
+    unit: participants
+  comparison_ref: feedback-by-testing
+  outcome:
+    construct: Correct answers to general knowledge questions
+    source_language: correct answers
+    measure: 48-question oral short answer general knowledge test, children warned against guessing; responses
+      classified by two trained coders
+    scale: proportion of questions
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after a maze filler task of approximately 1.5 minutes
+    offset:
+      value: 1.5
+      unit: minutes
+      from: end of the multiple-choice test
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.46
+    statistic: F(1, 34) = 29.41, MSE = .02
+    interpretation: The benefit of the earlier multiple-choice question was larger with feedback.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: were greater for the participants who received feedback during the multiple-choice test,
+    F(1, 34) = 29.41, MSE = .02, ηp2=.46.
+  source_location: Results, Performance on the final short answer test
+- id: testing-effect-lures
+  sample:
+    value: 36
+    unit: participants
+  comparison_ref: tested-vs-not-tested
+  outcome:
+    construct: Intrusion of multiple-choice lures on a later test (negative testing effect)
+    source_language: answered final short answer questions with multiple-choice lures
+    measure: 48-question oral short answer general knowledge test, children warned against guessing; responses
+      classified by two trained coders
+    scale: proportion of questions
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after a maze filler task of approximately 1.5 minutes
+    offset:
+      value: 1.5
+      unit: minutes
+      from: end of the multiple-choice test
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.42
+    statistic: F(1, 34) = 24.67, MSE = .01
+    descriptives: tested M = .10 (SD .12) vs not tested M = .03 (SD .04), over both feedback conditions
+    interpretation: Earlier testing raised lure answers.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: prior testing also increased the likelihood that children answered final short answer
+    questions with multiple-choice lures (M = .10, SD = .12), as compared to the baseline for items that
+    had not been tested previously (M = .03, SD = .04), F(1, 34) = 24.67, MSE = .01, ηp2=.42.
+  source_location: Results, Performance on the final short answer test
+- id: lures-no-feedback-d
+  sample:
+    value: 14
+    unit: participants
+  comparison_ref: tested-vs-not-tested-no-feedback
+  outcome:
+    construct: Intrusion of multiple-choice lures on a later test (negative testing effect)
+    source_language: answered final short answer questions with multiple-choice lures
+    measure: 48-question oral short answer general knowledge test, children warned against guessing; responses
+      classified by two trained coders
+    scale: proportion of questions
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after a maze filler task of approximately 1.5 minutes
+    offset:
+      value: 1.5
+      unit: minutes
+      from: end of the multiple-choice test
+  result:
+    measure_type: cohens_d
+    estimate: 1.59
+    statistic: t(13) = 4.47, SED = .04
+    descriptives: 18% of tested questions vs 3% of new questions
+    interpretation: More lure answers on tested questions.
+    note: The article does not say which SD forms the denominator of d.
+  moderators:
+    reported:
+    - variable: Question difficulty
+      relationship: Larger for hard items (.03 to .26, d = 1.66) than for easy items (.02 to .11, d =
+        1.01)
+      source_quote: control no-feedback participants showed an even larger negative testing effect for
+        hard items
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: participants answered 18% of previously tested items with multiple-choice lures, as compared
+    to only 3% of new questions, t(13) = 4.47, SED = .04, d = 1.59.
+  source_location: Results, Performance on the final short answer test
+- id: lures-no-feedback-hard-d
+  sample:
+    value: 14
+    unit: participants
+  comparison_ref: tested-vs-not-tested-no-feedback
+  outcome:
+    construct: Intrusion of multiple-choice lures on a later test (negative testing effect)
+    source_language: answered final short answer questions with multiple-choice lures
+    measure: 48-question oral short answer general knowledge test, children warned against guessing; responses
+      classified by two trained coders
+    scale: proportion of questions
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after a maze filler task of approximately 1.5 minutes
+    offset:
+      value: 1.5
+      unit: minutes
+      from: end of the multiple-choice test
+  result:
+    measure_type: cohens_d
+    estimate: 1.66
+    statistic: t(13) = 4.18, SED = .05
+    descriptives: 'hard items: .03 not tested to .26 tested'
+    note: The Discussion sets this rise in lures (+23%) against a rise in correct answers of +16% for
+      hard questions.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: larger negative testing effect for hard items (increasing from .03 to .26, t(13) = 4.18,
+    SED = .05, d = 1.66)
+  source_location: Results, Performance on the final short answer test
+- id: lures-no-feedback-easy-d
+  sample:
+    value: 14
+    unit: participants
+  comparison_ref: tested-vs-not-tested-no-feedback
+  outcome:
+    construct: Intrusion of multiple-choice lures on a later test (negative testing effect)
+    source_language: answered final short answer questions with multiple-choice lures
+    measure: 48-question oral short answer general knowledge test, children warned against guessing; responses
+      classified by two trained coders
+    scale: proportion of questions
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after a maze filler task of approximately 1.5 minutes
+    offset:
+      value: 1.5
+      unit: minutes
+      from: end of the multiple-choice test
+  result:
+    measure_type: cohens_d
+    estimate: 1.01
+    statistic: t(13) = 2.79, SED = .03
+    descriptives: 'easy items: .02 not tested to .11 tested'
+    note: The article says that for easy questions the benefits of prior testing outweighed the costs.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: than for easy items (increasing from .02 to .11, t(13) = 2.79, SED = .03, d = 1.01)
+  source_location: Results, Performance on the final short answer test
+- id: lures-with-feedback-null
+  sample:
+    value: 22
+    unit: participants
+  comparison_ref: tested-vs-not-tested-feedback
+  outcome:
+    construct: Intrusion of multiple-choice lures on a later test (negative testing effect)
+    source_language: answered final short answer questions with multiple-choice lures
+    measure: 48-question oral short answer general knowledge test, children warned against guessing; responses
+      classified by two trained coders
+    scale: proportion of questions
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after a maze filler task of approximately 1.5 minutes
+    offset:
+      value: 1.5
+      unit: minutes
+      from: end of the multiple-choice test
+  result:
+    measure_type: other
+    statistic: t < 1
+    descriptives: 5% of tested questions vs 4% of new questions
+    interpretation: No detectable rise in lure answers when the correct answer was given at once; the
+      authors say the negative testing effect was eliminated.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The negative testing effect was eliminated in the feedback condition, 5% vs 4%, t <1
+  source_location: Results, Performance on the final short answer test
+- id: feedback-by-testing-lures
+  sample:
+    value: 36
+    unit: participants
+  comparison_ref: feedback-by-testing
+  outcome:
+    construct: Intrusion of multiple-choice lures on a later test (negative testing effect)
+    source_language: answered final short answer questions with multiple-choice lures
+    measure: 48-question oral short answer general knowledge test, children warned against guessing; responses
+      classified by two trained coders
+    scale: proportion of questions
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after a maze filler task of approximately 1.5 minutes
+    offset:
+      value: 1.5
+      unit: minutes
+      from: end of the multiple-choice test
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.37
+    statistic: F(1, 34) = 20.35, MSE = .01
+    interpretation: The rise in lures after testing occurred without feedback and not with it.
+  moderators:
+    reported:
+    - variable: Question difficulty
+      relationship: 'Three-way interaction of feedback, testing and question ease: F(1, 34) = 7.19, partial
+        eta squared .18'
+      source_quote: leading to a significant three-way interaction between feedback condition, prior testing
+        and question ease, F(1, 34) = 7.19, MSE = .01, ηp2=.18.
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: resulting in a significant interaction between feedback condition and testing, F(1, 34)
+    = 20.35, MSE = .01, ηp2=.37.
+  source_location: Results, Performance on the final short answer test
+- id: error-correction-d
+  sample:
+    value: 36
+    unit: participants
+  comparison_ref: feedback-vs-no-feedback
+  outcome:
+    construct: Correction of errors made on the multiple-choice test
+    source_language: Error correction was defined as producing the correct answer on the final test, after
+      selecting an incorrect multiple-choice lure
+    measure: 48-question oral short answer general knowledge test, children warned against guessing; responses
+      classified by two trained coders
+    scale: proportion of initial multiple-choice errors
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after a maze filler task of approximately 1.5 minutes
+    offset:
+      value: 1.5
+      unit: minutes
+      from: end of the multiple-choice test
+  result:
+    measure_type: cohens_d
+    estimate: 3.28
+    statistic: t(34) = 9.43, SED = .06
+    descriptives: feedback 57% (SD = 21%) vs no feedback 2% (SD = 5%)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: 57% (SD = 21%) of multiple-choice errors were corrected following feedback, which was
+    significantly better than the error correction observed in the control condition, t(34) = 9.43, SED
+    = .06, d = 3.28.
+  source_location: Results, Connecting multiple-choice and short answer performance
+- id: low-confidence-retention-d
+  comparison_ref: feedback-vs-no-feedback
+  outcome:
+    construct: Retention of low-confidence correct multiple-choice answers
+    source_language: retained a greater proportion of low-confidence correct guesses
+    measure: 48-question oral short answer general knowledge test, children warned against guessing; responses
+      classified by two trained coders
+    scale: proportion of low-confidence correct multiple-choice selections
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after a maze filler task of approximately 1.5 minutes
+    offset:
+      value: 1.5
+      unit: minutes
+      from: end of the multiple-choice test
+  result:
+    measure_type: cohens_d
+    estimate: 2.79
+    statistic: t(17) = 6.04, SED = .10
+    descriptives: feedback M = .81 (SD .25) vs no feedback M = .19 (SD .19)
+    note: 'Feedback by confidence interaction: F(2, 32) = 14.65, MSE = .05, partial eta squared .48. The
+      number of children behind this t test is not stated; its df is 17, not 34.'
+  moderators:
+    reported:
+    - variable: Confidence in the multiple-choice answer
+      relationship: Medium- and high-confidence correct answers were retained equally often with and without
+        feedback
+      source_quote: Children in the two conditions were equally likely to retain medium-confidence
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: children who received feedback retained a greater proportion of low-confidence correct
+    guesses (M = .81, SD = .25) than did those in the no-feedback condition (M = .19, SD = .19), t(17)
+    = 6.04, SED = .10, d = 2.79.
+  source_location: Results, Connecting multiple-choice and short answer performance
+- id: lure-source-illusion-d
+  comparison_ref: feedback-vs-no-feedback
+  outcome:
+    construct: Attribution of learned lure answers to sources before the experiment
+    source_language: illusion of prior knowledge
+    measure: 'Source test: for each short answer response the child said where it was learned (home, school,
+      here, I do not know)'
+    scale: proportion of multiple-choice lure answers
+    direction: lower-is-better
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: same session, after the short answer test
+  result:
+    measure_type: cohens_d
+    estimate: 1.1
+    statistic: t(23) = 2.61, SED = .14
+    descriptives: no feedback M = .66 vs feedback M = .30
+    interpretation: Higher without feedback. d is printed without a sign.
+    note: 'Limited to children who gave at least one lure answer: 12 in the no-feedback and 13 in the
+      feedback condition.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: attributing a greater proportion of their multiple-choice lure answers to specific pre-experimental
+    sources (M = .66) as compared to the feedback condition (M = .30), t(23) = 2.61, SED = .14, d = 1.10.
+  source_location: Results, Source attributions
+- id: mean-correct-untested-no-feedback
+  sample:
+    value: 14
+    unit: participants
+  arm_ref: untested-no-feedback
+  outcome:
+    construct: Correct answers to general knowledge questions
+    source_language: correct answers
+    measure: 48-question oral short answer general knowledge test, children warned against guessing; responses
+      classified by two trained coders
+    scale: proportion of questions
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after a maze filler task of approximately 1.5 minutes
+    offset:
+      value: 1.5
+      unit: minutes
+      from: end of the multiple-choice test
+  result:
+    measure_type: mean
+    estimate: 0.24
+    sd: 0.1
+    unit: proportion of final short answer questions, easy and hard together
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: M .24 (.10) .42 (.13) .25 (.15) .70 (.18)
+  source_location: Table 1, row M (no feedback, not tested)
+- id: mean-correct-tested-no-feedback
+  sample:
+    value: 14
+    unit: participants
+  arm_ref: tested-no-feedback
+  outcome:
+    construct: Correct answers to general knowledge questions
+    source_language: correct answers
+    measure: 48-question oral short answer general knowledge test, children warned against guessing; responses
+      classified by two trained coders
+    scale: proportion of questions
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after a maze filler task of approximately 1.5 minutes
+    offset:
+      value: 1.5
+      unit: minutes
+      from: end of the multiple-choice test
+  result:
+    measure_type: mean
+    estimate: 0.42
+    sd: 0.13
+    unit: proportion of final short answer questions, easy and hard together
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: M .24 (.10) .42 (.13) .25 (.15) .70 (.18)
+  source_location: Table 1, row M (no feedback, tested)
+- id: mean-correct-untested-feedback
+  sample:
+    value: 22
+    unit: participants
+  arm_ref: untested-feedback
+  outcome:
+    construct: Correct answers to general knowledge questions
+    source_language: correct answers
+    measure: 48-question oral short answer general knowledge test, children warned against guessing; responses
+      classified by two trained coders
+    scale: proportion of questions
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after a maze filler task of approximately 1.5 minutes
+    offset:
+      value: 1.5
+      unit: minutes
+      from: end of the multiple-choice test
+  result:
+    measure_type: mean
+    estimate: 0.25
+    sd: 0.15
+    unit: proportion of final short answer questions, easy and hard together
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: M .24 (.10) .42 (.13) .25 (.15) .70 (.18)
+  source_location: Table 1, row M (feedback, not tested)
+- id: mean-correct-tested-feedback
+  sample:
+    value: 22
+    unit: participants
+  arm_ref: tested-feedback
+  outcome:
+    construct: Correct answers to general knowledge questions
+    source_language: correct answers
+    measure: 48-question oral short answer general knowledge test, children warned against guessing; responses
+      classified by two trained coders
+    scale: proportion of questions
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after a maze filler task of approximately 1.5 minutes
+    offset:
+      value: 1.5
+      unit: minutes
+      from: end of the multiple-choice test
+  result:
+    measure_type: mean
+    estimate: 0.7
+    sd: 0.18
+    unit: proportion of final short answer questions, easy and hard together
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: M .24 (.10) .42 (.13) .25 (.15) .70 (.18)
+  source_location: Table 1, row M (feedback, tested)
+- id: mean-lures-untested-no-feedback
+  sample:
+    value: 14
+    unit: participants
+  arm_ref: untested-no-feedback
+  outcome:
+    construct: Intrusion of multiple-choice lures on a later test (negative testing effect)
+    source_language: answered final short answer questions with multiple-choice lures
+    measure: 48-question oral short answer general knowledge test, children warned against guessing; responses
+      classified by two trained coders
+    scale: proportion of questions
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after a maze filler task of approximately 1.5 minutes
+    offset:
+      value: 1.5
+      unit: minutes
+      from: end of the multiple-choice test
+  result:
+    measure_type: mean
+    estimate: 0.03
+    sd: 0.03
+    unit: proportion of final short answer questions, easy and hard together
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: M .03 (.03) .18 (.13) .04 (.04) .05 (.06)
+  source_location: Table 2, row M (no feedback, not tested)
+- id: mean-lures-tested-no-feedback
+  sample:
+    value: 14
+    unit: participants
+  arm_ref: tested-no-feedback
+  outcome:
+    construct: Intrusion of multiple-choice lures on a later test (negative testing effect)
+    source_language: answered final short answer questions with multiple-choice lures
+    measure: 48-question oral short answer general knowledge test, children warned against guessing; responses
+      classified by two trained coders
+    scale: proportion of questions
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after a maze filler task of approximately 1.5 minutes
+    offset:
+      value: 1.5
+      unit: minutes
+      from: end of the multiple-choice test
+  result:
+    measure_type: mean
+    estimate: 0.18
+    sd: 0.13
+    unit: proportion of final short answer questions, easy and hard together
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: M .03 (.03) .18 (.13) .04 (.04) .05 (.06)
+  source_location: Table 2, row M (no feedback, tested)
+- id: mean-lures-untested-feedback
+  sample:
+    value: 22
+    unit: participants
+  arm_ref: untested-feedback
+  outcome:
+    construct: Intrusion of multiple-choice lures on a later test (negative testing effect)
+    source_language: answered final short answer questions with multiple-choice lures
+    measure: 48-question oral short answer general knowledge test, children warned against guessing; responses
+      classified by two trained coders
+    scale: proportion of questions
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after a maze filler task of approximately 1.5 minutes
+    offset:
+      value: 1.5
+      unit: minutes
+      from: end of the multiple-choice test
+  result:
+    measure_type: mean
+    estimate: 0.04
+    sd: 0.04
+    unit: proportion of final short answer questions, easy and hard together
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: M .03 (.03) .18 (.13) .04 (.04) .05 (.06)
+  source_location: Table 2, row M (feedback, not tested)
+- id: mean-lures-tested-feedback
+  sample:
+    value: 22
+    unit: participants
+  arm_ref: tested-feedback
+  outcome:
+    construct: Intrusion of multiple-choice lures on a later test (negative testing effect)
+    source_language: answered final short answer questions with multiple-choice lures
+    measure: 48-question oral short answer general knowledge test, children warned against guessing; responses
+      classified by two trained coders
+    scale: proportion of questions
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, after a maze filler task of approximately 1.5 minutes
+    offset:
+      value: 1.5
+      unit: minutes
+      from: end of the multiple-choice test
+  result:
+    measure_type: mean
+    estimate: 0.05
+    sd: 0.06
+    unit: proportion of final short answer questions, easy and hard together
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: M .03 (.03) .18 (.13) .04 (.04) .05 (.06)
+  source_location: Table 2, row M (feedback, tested)
+not_yet_extracted:
+- Easy and hard cell means of Tables 1 and 2
+- 'Multiple-choice test itself: 55% correct; easy M = .66 (SD .13) vs hard M = .45 (SD .15), F(1, 34)
+  = 51.95, partial eta squared .60'
+- Confidence resolution (gamma) .79 (SD .45) without and .61 (SD .61) with feedback
+- Hypercorrection pattern (.65, .54, .40 for high, medium, low confidence), not tested because few children
+  had errors at every level
+- 'Share of correct answers attributed to the experiment: 36% with vs 5% without feedback, t(34) = 5.55,
+  d = 1.95; the same for lure answers .32 vs .01, d = 1.12'
+- Coders agreed on 99% of short answer judgements

@@ -46,7 +46,7 @@ In a four-week summer statistics programme at the University of Tehran, 50 under
 
 ## Related Claims
 
-- [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](self-assessment-improves-self-regulated-learning.md) — the general claim this finding bears on, with the studies behind it
 - [No reliable difference was detected on a statistics exam two weeks after the course between undergraduates who had practised with guided LLM use, unrestricted LLM use or no LLM](delayed-final-exam-directional-nonconfirmatory.md) — related
 - [Undergraduates who used an LLM in a guided, reasoning-first way during statistics practice scored higher than those without an LLM on the last of three no-help quizzes, but not reliably on the first two](guided-llm-no-help-quiz-advantage-exploratory.md) — related
 - [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) — a broader claim this one bears on

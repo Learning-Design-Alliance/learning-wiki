@@ -69,5 +69,5 @@ The review reports, citing Binning et al. (2019)'s three-year follow-up, that co
 ## Related Claims
 - [The review reports that a brief values-affirmation writing assignment raised Black students' semester grades, narrowing the Black-White achievement gap](values-affirmation-grade-gains-reported.md) — related
 - [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — related
-- [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — related
+- [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](belonging-interventions-improve-outcomes.md) — related
 - [Brief social-belonging interventions improve academic outcomes and well-being, especially for students facing identity threat, but risk being used to fix students rather than structures](social-belonging-intervention-improves-outcomes-but-misuse-risk.md) — related

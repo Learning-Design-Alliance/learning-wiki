@@ -46,5 +46,7 @@ In the same RCT (n = 125 analyzed), post-test scores from 16 retained multiple-c
 Problems in the article itself, found on checking this page against it: For post-test scores the text gives M difference = 0.112 (p < .01) as AI over MOOC, but Table 2 labels the same 0.112 "MOOC-human" beside "AI-human" 0.128. Both cannot be right; if the table is right, AI and MOOC differ by about 0.016 and only the human-teacher contrast stands. The conclusion claims an advantage over the MOOC group only for perceived control.
 
 ## Related Claims
+
+- [Across 133 studies, mostly in higher education and with ChatGPT, learners who use a language model score higher on knowledge and skill outcomes than those who do not (g = 0.75), with widely varying results](qualification-moderators-role-duration.md) — the general claim this finding bears on, with the studies behind it
 - [In an RCT, students taught by an AI instructional agent reported significantly higher perceived learner control than students taught by a human teacher or a MOOC with chatbot](ai-agent-higher-perceived-learner-control-rct.md) — related
 - [AI agent students interacted more frequently with the system and completed the learning task in less time than the other groups](ai-agent-higher-interaction-shorter-duration.md) — related

@@ -44,8 +44,9 @@ Planned comparison between the problematizing and structuring conditions on the 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Problematizing scaffolds produced a medium significant positive effect on group performance compared to structuring scaffolds](problematizing-scaffolds-better-group-performance.md) — the general claim this finding bears on, with the studies behind it
 
 - [Both structuring and problematizing avatar scaffolds raise elementary students' metacognitive knowledge relative to no scaffolding](avatar-metacognitive-scaffolds-raise-metacognitive-knowledge.md)
 - [Metacognitive scaffolding produced a small significant positive effect on the individual metacognitive knowledge students acquired](scaffolding-small-effect-metacognitive-knowledge.md) — related

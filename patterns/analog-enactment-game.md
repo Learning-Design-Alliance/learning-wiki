@@ -14,7 +14,7 @@ grain_size: lesson
 # Analog Enactment Game
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 22 claims (13 for, 9 mixed) · 17 studies (10 design, 4 causal, 2 qualitative, 1 review), `q1`–`q2` · 0 of 17 report an effect size · 22 claims rest on one study
+> **Evidence** · 23 claims (15 for, 8 mixed) · 19 studies (10 design, 5 causal, 2 review, 2 qualitative), `q1`–`q3` · 1 of 19 report an effect size · 23 claims rest on one study
 
 ## Description and scope
 
@@ -85,6 +85,13 @@ Ask for three facts when the brief omits them: **what the target system's key be
 | Some learners rarely join in | Use tangible roles and rotate them, and ask for a written prediction before play. | [Tangible approach and weaker students](../claims/eqm-tangible-approach-weaker-students.md) [+W] |
 | The goal is `procedure` or recall of formulas, or the stakes are high | Use another configuration. If the pattern is used, grade an individual answer to a new question, not game performance. | untested proposal |
 
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do learners understand quantum ideas better after playing a quantum game?* [All scaffolding conditions show significant pre-to-post learning gains in quantum technology concepts in the serious game Qookies](../claims/qookies-significant-learning-gains-all-groups.md) [+W]
+- *Does acting out content (role-play, or embodying a concept with movement) improve understanding and skill more than describing or discussing it?* [The review reports that role-playing exercises significantly enhanced students' 21st-century skills including communication, collaboration, and critical thinking](../claims/role-play-enhances-21st-century-skills.md) [+W]
+
 ## Elements and limits
 
 Elements: [Concrete Modeling](../elements/concrete-modeling.md), [Simulation](../elements/simulation.md), [Data Analysis](../elements/data-analysis.md), [Prediction](../elements/prediction.md), [Act It Out](../elements/act-it-out.md), [Role-Playing](../elements/role-playing.md), [Analogies](../elements/analogies.md) and [Hands-on Learning](../elements/hands-on-learning.md). Principles it draws on: [Analogical Reasoning](../principles/analogical-reasoning.md), [Game-based Learning](../principles/game-based-learning.md), [Example-Rule Coordination](../principles/example-rule-coordination.md) and [Design tools so productive usage is guaranteed by affordances and constraints](../principles/productive-usage-guaranteed-by-design.md). The last applies when the game's rules, not instructions, keep play faithful to the system.
@@ -106,7 +113,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [The authors argue that a puzzle-game format is well suited to learning Feynman diagram rules because learning to draw diagrams is rule application and problem solving, the format in which players readily learn complicated rules through play](../claims/puzzle-game-format-for-feynman-diagram-rules.md) [~W]
 - [Particle Builder study (N=225) found students learned concepts directly related to the game's core mechanics](../claims/particle-builder-n225-learned-core-mechanic-concepts.md) [+M]
 - [Authors of a review of quantum education initiatives argue that games with visual clues can engage learners and build analytical skills, without testing it](../claims/games-quantum-literacy-engagement.md) [+W]
-- [Interviewed students nearly all saw that two adjacent same-orientation CNOT gates cancel (28 of 29), but only 16 of 29 answered correctly on whether an entangling circuit affects the control qubit](../claims/all-but-one-correct-three-cnot-cancellation.md) [~W]
 
 ## Related Patterns
 - [Peer Instruction](../patterns/peer-instruction.md): built around a conceptual question with a committed individual answer and peer discussion. Here the evidence for the concept comes from outcomes the students generate by playing, followed by an explicit mapping.

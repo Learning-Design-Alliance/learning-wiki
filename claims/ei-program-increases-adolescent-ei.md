@@ -83,6 +83,21 @@ Results of the same repeated-measures GLM analysis; the article reports a signif
 
 > "Confirmed through the TMMS for the three dimensions: attention, clarity, and repair."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does an emotional intelligence programme raise learners' emotional intelligence scores?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (6 causal), `q2`–`q3`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Garaigordobil M and Peña-Sarrionandia A 2015](https://doi.org/10.3389/fpsyg.2015.00743) | q3 · causal · r2 | i? | this claim |
+| [Vila Sara 2021](https://doi.org/10.3390/ijerph18105498) | q3 · causal · r1 | i? | this claim |
+| [Neslihan Arikan 2020](https://doi.org/10.5539/jel.v9n2p148) | q2 / q3 · causal · r2 | i3; i? | [A 16-week TPSR-SEL program significantly raises students' emotional intelligence total sco](tpsr-sel-program-raises-emotional-intelligence.md) (supports); [A 16-week SEM-SEL volleyball program produced significantly higher posttest emotional inte](sem-sel-volleyball-raises-emotional-intelligence.md) (supports) |
+| [Gilar-Corbí R 2018](https://doi.org/10.3389/fpsyg.2018.01039) | q3 · causal · r2 | i3 · partial η² .161–.727 for the time × group interaction | [The EITP significantly improves university students' emotional intelligence in all three d](eitp-improves-ei-three-modalities.md) (supports) |
+| [Gilar-Corbi 2018](https://doi.org/10.1186/s41155-018-0112-1) | q3 · causal · r2 | i3 | [Trainee teachers given an eight-session curriculum-integrated EI programme score higher on](ei-programme-improves-eq-i-posttest-trainee-teachers.md) (supports) |
+| [de la Barrera U 2021](https://doi.org/10.1371/journal.pone.0250384) | q3 · causal · r1 | i? | [The emoTIC programme did not significantly improve adolescents' emotional intelligence (at](emotic-no-significant-emotional-intelligence-change.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

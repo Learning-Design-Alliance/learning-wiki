@@ -64,11 +64,12 @@ Case-study and count-based qualitative analysis: five pupils expressed other-sid
 
 ## Discussion
 
-
 ## Learner Variables
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Dialogic argumentation practice increases overall counterargument usage in sixth graders on both the intervention topic and the nonintervention topic across domains](im-dialogue-raises-counterargument-usage-both-domains.md) — the general claim this finding bears on, with the studies behind it
 - [Students made more evaluative comments after the dialogic argumentation intervention, but their evaluations still favored their own position](more-evaluative-comments-post-intervention-still-biased.md) — related
 - [Elementary students expressed significantly more opinion statements supporting the other-side when reading the other-side historical account than when reading their own-side account](more-other-side-support-reading-other-side-text.md) — related
 - [When the controversy is presented as two videos, students more often defend the expert view, nearly doubling the commercial view](two-videos-boost-expert-view-adoption.md) — related

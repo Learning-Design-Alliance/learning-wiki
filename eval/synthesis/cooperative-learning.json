@@ -49,6 +49,94 @@
         [
           "collaborative-writing-improves-text-quality",
           "+"
+        ],
+        [
+          "cooperative-learning-cscl-and-digital-games-probably-improve-learning",
+          "+"
+        ],
+        [
+          "individualized-instruction-low-effects-versus-collaborative",
+          "+"
+        ],
+        [
+          "learning-together-higher-achievement-posttest",
+          "+"
+        ],
+        [
+          "cooperative-learning-improves-financial-accounting-achievement",
+          "+"
+        ],
+        [
+          "computer-assisted-stad-beats-ici-physics-achievement",
+          "+"
+        ],
+        [
+          "cl-posttest-higher-than-traditional-listening",
+          "+"
+        ],
+        [
+          "cl-raised-grade10-biology-achievement-bhutan",
+          "+"
+        ],
+        [
+          "cooperative-group-pretest-posttest-gain",
+          "+"
+        ],
+        [
+          "sgl-higher-final-exam-averages-biology",
+          "+"
+        ],
+        [
+          "cooperative-learning-asian-context-mixed-evidence",
+          "~"
+        ],
+        [
+          "no-posttest-difference-between-instructional-approaches",
+          "-"
+        ],
+        [
+          "cooperative-learning-no-language-effect",
+          "-"
+        ],
+        [
+          "stad-alone-equals-traditional-teaching-electrochemical-cells",
+          "-"
+        ],
+        [
+          "johnson-johnson-controversy-meta-analysis-076",
+          "+"
+        ],
+        [
+          "cooperative-learning-medium-positive-effect-math-achievement",
+          "+"
+        ],
+        [
+          "cooperative-learning-medium-positive-math-effect-turkey",
+          "+"
+        ],
+        [
+          "cl-achievement-review-evidence",
+          "+"
+        ],
+        [
+          "cooperative-groups-outperform-individual-on-essay-questions",
+          "~"
+        ],
+        [
+          "tgt-improves-mathematics-understanding",
+          "+"
+        ],
+        [
+          "cooperative-group-higher-final-exam-chemistry-lab",
+          "+"
+        ],
+        [
+          "cle-blind-students-significant-thai-language",
+          "~"
+        ],
+        [
+          "structured-cooperative-intervention-no-main-effect-posttest",
+          "-"
         ]
       ]
     },
@@ -71,6 +159,42 @@
         [
           "ccct-qualitative-strengths-challenges",
           "~"
+        ],
+        [
+          "educational-level-moderator-not-significant",
+          "+"
+        ],
+        [
+          "implementation-period-moderator-not-significant",
+          "+"
+        ],
+        [
+          "cooperative-learning-achievement-duration-moderator",
+          "+"
+        ],
+        [
+          "cooperative-learning-achievement-subfield-moderator",
+          "+"
+        ],
+        [
+          "cooperative-learning-grade-11-more-effective-than-grade-10",
+          "+"
+        ],
+        [
+          "cooperative-learning-small-class-size-more-effective",
+          "+"
+        ],
+        [
+          "cooperative-learning-achievement-grade-moderator",
+          "-"
+        ],
+        [
+          "learning-domain-moderator-significant-geometry",
+          "-"
+        ],
+        [
+          "cooperative-technique-moderator-significant-stad-mi",
+          "-"
         ]
       ]
     },
@@ -137,6 +261,10 @@
         [
           "role-design-facilitates-higher-order-behavior-transitions",
           "~"
+        ],
+        [
+          "mcscl-individual-rewards-significant",
+          "~"
         ]
       ]
     },
@@ -154,6 +282,194 @@
         ],
         [
           "cross-level-peer-tutoring-null-oral-proficiency",
+          "~"
+        ],
+        [
+          "peer-assisted-learning-improves-achievement",
+          "+"
+        ],
+        [
+          "pll-moderate-positive-effect-cognitive-achievement",
+          "+"
+        ],
+        [
+          "peer-tutoring-knowledge-level-achievement",
+          "+"
+        ],
+        [
+          "peer-tutoring-audio-prompting-vocabulary-gains",
+          "+"
+        ],
+        [
+          "near-peer-addition-improves-osce-total-score",
+          "+"
+        ],
+        [
+          "peer-tutoring-effective-ebd",
+          "+"
+        ],
+        [
+          "paired-reading-no-impact-overall-reading-ability",
+          "-"
+        ],
+        [
+          "peer-tutoring-final-grade-advantage",
+          "~"
+        ],
+        [
+          "cross-age-tutoring-positive-academic-effects-both-roles",
+          "+"
+        ],
+        [
+          "peer-tutoring-biology-posttest-achievement",
+          "+"
+        ],
+        [
+          "peer-teaching-improves-math-achievement-undergraduate-oman",
+          "+"
+        ],
+        [
+          "peer-tutoring-higher-nursing-research-knowledge-oman",
+          "+"
+        ],
+        [
+          "peer-support-raises-low-achievers-english-posttest",
+          "+"
+        ],
+        [
+          "peer-tutoring-disability-status-moderator",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "learning-together-greater-knowledge-retention",
+      "question": "Do the gains from cooperative learning still show on a delayed test?",
+      "members": [
+        [
+          "jigsaw-greater-retention-vietnam-mae",
+          "+"
+        ],
+        [
+          "caj2-retention-gains-over-ici",
+          "+"
+        ],
+        [
+          "retention-favors-experiment-groups-over-control2",
+          "~"
+        ],
+        [
+          "tgt-gains-not-sustained-after-withdrawal",
+          "-"
+        ],
+        [
+          "cl-interaction-not-persistent-follow-up",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "tps-roundtable-cooperative-learning-critical-thinking-gains",
+      "question": "Do Think-Pair-Share and similar cooperative routines raise critical thinking more than traditional teaching?",
+      "members": [
+        [
+          "tps-greater-ct-gain-nursing-students",
+          "+"
+        ],
+        [
+          "tps-posttest-subscale-significant",
+          "~"
+        ],
+        [
+          "cl-greater-cct-gains-than-lecture",
+          "+"
+        ],
+        [
+          "cooperative-methods-raise-cct-skills-over-lecture",
+          "+"
+        ],
+        [
+          "stad-elt-raises-critical-thinking-posttest",
+          "+"
+        ],
+        [
+          "collaborative-problem-solving-improves-critical-thinking-overall",
+          "+"
+        ],
+        [
+          "cooperative-learning-skill-specific-ct-gains",
+          "~"
+        ],
+        [
+          "jigsaw-improves-ct-dispositions-group-investigation-not",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "cooperative-learning-main-effects-emotional-problems-relatedness",
+      "question": "Does cooperative learning improve how learners get on with each other and how they feel?",
+      "members": [
+        [
+          "cooperative-learning-promotes-inclusion",
+          "+"
+        ],
+        [
+          "cooperative-games-increase-social-relatedness",
+          "+"
+        ],
+        [
+          "cooperative-learning-swimming-emotion-regulation",
+          "+"
+        ],
+        [
+          "cooperative-learning-reduces-perceived-stress-marginalized",
+          "~"
+        ],
+        [
+          "cooperative-learning-no-main-effect-bullying",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "group-formation-and-size-moderate-small-group-effects",
+      "question": "How large should a cooperative group be?",
+      "members": [
+        [
+          "large-group-size-limited-participation-confidence",
+          "~"
+        ],
+        [
+          "small-group-size-three-or-four-responsibility",
+          "+"
+        ],
+        [
+          "simulation-optimal-group-size-three-or-four",
+          "+"
+        ],
+        [
+          "off-task-more-common-in-larger-making-teams",
+          "~"
+        ],
+        [
+          "pairs-better-than-triads-in-stellar-inquiry",
+          "-"
+        ],
+        [
+          "mcscl-group-size-moderator",
+          "~"
+        ],
+        [
+          "four-member-outperformed-dyads-alone-not-triads",
+          "+"
+        ],
+        [
+          "group-size-no-effect-skills-transfer",
+          "-"
+        ],
+        [
+          "ringelmann-effect-group-size-contribution-declines",
           "~"
         ]
       ]

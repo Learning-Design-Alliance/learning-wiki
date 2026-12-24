@@ -62,8 +62,9 @@ Experiment 2 assigned 33 college students (16 pre-training, 17 no pre-training) 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](pretraining-improves-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Pre-training before the animation outperformed identical training after it on pump transfer in Experiment 3](pretraining-order-effect-pump-transfer.md) — related
 - [Pre-training improved retention in Experiments 1 and 2 but not in Experiment 3](pretraining-retention-benefit-mixed-across-experiments.md) — related
 - [Students learning from an animation with concurrent narration outperform students learning with concurrent on-screen text on retention, transfer, and matching (Experiment 1)](narration-beats-on-screen-text-exp1.md) — related

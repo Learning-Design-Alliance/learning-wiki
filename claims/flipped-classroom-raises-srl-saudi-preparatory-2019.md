@@ -62,8 +62,9 @@ One-way Welch's ANOVA on post-test self-regulation scores in the quasi-experimen
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classroom teaching raises nursing students' self-rated self-directed learning compared with traditional teaching](fc-improves-self-directed-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped classroom instruction produces higher post-test social connectedness scores than traditional lecturing among Saudi preparatory-year university students](flipped-classroom-raises-social-connectedness-preparatory-2019.md) — related
 - [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Undergraduates in a blended learning environment achieved significantly higher self-directed learning post-test scores than students in two traditionally taught control groups](blended-learning-higher-sdl-posttest-than-traditional.md) — related

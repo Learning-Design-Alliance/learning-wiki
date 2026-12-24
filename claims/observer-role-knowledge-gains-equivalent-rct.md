@@ -43,8 +43,9 @@ In a parallel randomized-controlled trial of 28 health professionals (13 observe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A systematic review of 15 healthcare simulation studies compares what active participants and observers learn](observer-vs-active-role-mostly-no-difference-kirkpatrick-1-2.md) — the general claim this finding bears on, with the studies behind it
 - [Self-efficacy gains in bowel preparation counselling did not differ significantly between directed observers and active participants in a small randomised simulation trial](observer-role-self-efficacy-gains-equivalent-rct.md) — related
 - [Participants and faculty responded positively to the observer-inclusive simulation activity for bowel preparation counselling](observer-role-positive-perceptions-bowel-prep.md) — related
 - [Observing a stroke-care simulation produces knowledge gains equal to acting in it, with no statistical difference between roles](observer-role-equal-knowledge-gains-simulation.md) — related

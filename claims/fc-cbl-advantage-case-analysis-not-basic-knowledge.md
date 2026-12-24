@@ -62,8 +62,9 @@ Same quiz analysis: basic theoretical knowledge (remember/understand items) show
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CBL improves medical students' case analysis ability more than LBL (pooled SMD 1.29, 3 RCTs)](cbl-improves-case-analysis-smd-1-29.md) — the general claim this finding bears on, with the studies behind it
 - [Students taught pulmonary imaging with CBL-FC scored higher than an LBL group on application of imaging principles and diagnostic reasoning, in a quasi-randomized comparison where CBL-FC also added peer interaction](cbl-fc-improves-application-and-diagnostic-reasoning.md) — related
 - [FC+CBL students scored higher on design questions than traditional-method students in Introduction to Environmental Health Science](fc-cbl-higher-design-question-scores-mph.md) — related
 - [PUC-FC students outperformed FC and LBL students on case analysis questions and total theoretical scores, with no difference on basic knowledge questions](puc-fc-case-analysis-advantage.md) — related

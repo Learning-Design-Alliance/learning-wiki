@@ -49,7 +49,7 @@ Meléndez conducted an embedded, interventionist ethnography of Chicago's Ward 4
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does giving an excluded group a body with decision standing and a process redesigned around it sustain its participation and change what is decided, where outreach and gathering its views do not?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (4 qualitative), `q1`–`q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does giving an excluded group a body with decision standing and a process redesigned around it sustain its participation and change what is decided, where outreach and gathering its views do not?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (5 qualitative, 1 theoretical, 1 design), `q1`–`q2`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -57,6 +57,9 @@ Meléndez conducted an embedded, interventionist ethnography of Chicago's Ward 4
 | Duchesneau 2023 | q1 · qualitative · r3 | i? | [In two districts that kept school security personnel despite calls to end policing in scho](leaders-filter-community-voices-security-retained.md) (supports) |
 | Ojetunde 2024 | q1 · qualitative · r2 | i? | [Youth advisors report students are inadequately involved in school decision-making and wan](youth-advisors-report-inadequate-involvement-in-decisions.md) (supports) |
 | [Babineau 2025](https://doi.org/10.51388/20.500.12265/254) | q2 · qualitative · r2 | i? | [Committee members hold that driving systems-level change requires actively and directly en](active-community-engagement-over-passive-feedback.md) (supports) |
+| [Fielding 2001](https://doi.org/10.1023/a:1017949213447) | q1 · theoretical · r? | i? | [Much student-consultation activity embeds unwitting manipulation of students rather than g](student-consultation-embeds-unwitting-manipulation.md) (supports) |
+| [Jacob 2026](https://doi.org/10.51388/20.500.12265/294) | q2 · qualitative · r2 | i? | [Governance structures that exclude faculty and support staff responsible for implementatio](exclusive-governance-produces-ignored-policies.md) (supports) |
+| [Pautz Stephenson 2023](https://doi.org/10.51388/20.500.12265/196) | q1 · design · r1 | i? | [Practitioner engagement initiatives reflected buy-in rather than ownership because leaders](seernet-initiatives-buy-in-not-ownership.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

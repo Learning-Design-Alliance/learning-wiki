@@ -67,4 +67,4 @@ The article's conclusion reports the headline figure: supplementary AI materials
 - [AI-generated inline images yield only a slight average improvement over baseline and add performance variability](genai-inline-images-slight-gain-high-variability.md) — related
 - [Eye-tracking AOI ratios reveal substantial individual differences in engagement with GenAI materials](aoi-ratio-individual-differences-genai.md) — related
 - [AI access raises immediate unaided test scores by 7.2 percentage points (0.28 SD) after a timed learning phase](genai-access-raises-immediate-test-scores.md) — related
-- [Learners perform best when supplementary material format matches their stated text or image preference](preference-congruent-supplements-raise-scores.md) — related
+- [In one small set of comparisons without statistical tests, readers who preferred text averaged highest with text summaries and readers who preferred images averaged highest with image summaries](preference-congruent-supplements-raise-scores.md) — related

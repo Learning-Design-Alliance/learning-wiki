@@ -82,6 +82,7 @@ A linear mixed model with a random intercept complemented the ANOVA to mitigate 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [In an eight-week PSAU pilot, the adaptive gamified group outperformed the control group on post-test scores](adaptive-gamified-posttest-gains-psau.md) — related

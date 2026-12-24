@@ -110,11 +110,13 @@ The 2017 review ties learning gains to two design features. The later evidence a
 
 ## Related Claims
 
+- [Timing of instructional input (before vs. after case comparison) did not significantly affect conceptual knowledge acquisition](input-timing-no-effect-knowledge-case-comparison.md) — the general claim this finding bears on, with the studies behind it
+
 - [PF design fidelity predicts larger PS-I effects, with four of seven fidelity criteria showing significant or marginally significant subgroup differences](pf-fidelity-predicts-psi-effect-size.md) — the general claim this finding bears on, with the studies behind it
 
-- [Erroneous examples improve conceptual understanding by forcing comparison with correct models.](erroneous-examples-build-conceptual-knowledge.md) — the general claim this finding bears on, with the studies behind it
+- [Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals](erroneous-examples-build-conceptual-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related
-- [Example-first conditions outperformed problem-first conditions on an immediate circuit test](worked-example-problem-sequences.md) — reports the opposite
+- [Example-first practice beat problem-first practice on an immediate test in one experiment, while another found no overall difference between the orders](worked-example-problem-sequences.md) — reports the opposite
 - [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](comparing-contrasting-cases-improves-learning.md) — related
 - [The proposed cognitive mechanisms explain both positive and negative effects of PS-I](mechanisms-explain-positive-and-negative-ps-i-effects.md) — related
 - [Students' generated solutions rarely matched the erroneous solutions included in the explicit instruction phase](mismatch-generated-instructed-solutions-bayesian.md) — a narrower finding that bears on this claim

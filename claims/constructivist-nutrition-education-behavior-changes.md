@@ -44,8 +44,9 @@ Self-reported dietary behaviors by food group from the quasi-experimental study,
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review concludes that experiential learning is a useful strategy for children's healthy-eating knowledge, attitudes, and behaviors, though results across its trials are mixed](experiential-learning-improves-children-healthy-eating-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [School healthy-eating programmes using experiential learning, such as gardening and cooking, had a mean effect of d = 0.68 on fruit and vegetable consumption or preference, though over half of the effect sizes were minimal](experiential-learning-fv-consumption-md-0-68.md) — a broader claim this one bears on
 - [Experiential learning approaches (school/community gardens, cooking, food preparation) produce the largest effects on reducing food consumption and energy intake in primary school children](experiential-learning-largest-effect-food-consumption-energy-intake.md) — a broader claim this one bears on
 - [School gardening showed large effects on knowledge, preferences, and consumption of fruits and vegetables in primary school children](gardening-large-effects-fruits-vegetables-primary-school.md) — related

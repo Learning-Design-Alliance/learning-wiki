@@ -33,6 +33,18 @@
         [
           "contextualized-teaching-facilitates-transfer",
           "+"
+        ],
+        [
+          "4cid-digital-environment-better-transfer-than-conventional",
+          "+"
+        ],
+        [
+          "cbl-4cid-improves-case1-performance-kazakhstan",
+          "+"
+        ],
+        [
+          "hdpe-whole-task-higher-intrinsic-load-better-diagnostic-reasoning",
+          "+"
         ]
       ]
     },
@@ -95,6 +107,202 @@
         [
           "expertise-reversal-writing-journal-prompts-fading",
           "+"
+        ],
+        [
+          "scaffolding-customization-fading-adding-highest",
+          "+"
+        ],
+        [
+          "adaptive-fading-lab-delayed-transfer-advantage",
+          "+"
+        ],
+        [
+          "fading-out-prompts-beat-permanent-prompts",
+          "+"
+        ],
+        [
+          "within-teacher-performance-trajectories-as-scaffolds-faded",
+          "~"
+        ],
+        [
+          "fading-pace-effect-depends-on-prior-knowledge",
+          "~"
+        ],
+        [
+          "fading-collaborative-argumentation-mixed-results",
+          "~"
+        ],
+        [
+          "fading-external-scripts-mixed-effects",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "teaching-each-trajectory-level-beats-skipping-to-target",
+      "question": "Should learners work up through easier versions of a task, or start at full complexity?",
+      "members": [
+        [
+          "trajectory-order-beats-reverse-order-length-kindergarten",
+          "+"
+        ],
+        [
+          "progressive-learning-improves-endoscopy-simulation-skills",
+          "+"
+        ],
+        [
+          "model-progression-complexity-boundary",
+          "~"
+        ],
+        [
+          "high-complexity-faster-immediate-performance",
+          "-"
+        ],
+        [
+          "constantly-high-complexity-improves-posttest-performance",
+          "-"
+        ],
+        [
+          "prerequisite-practice-helps-only-pc-order",
+          "~"
+        ],
+        [
+          "rigorous-sequence-studies-support-hierarchies",
+          "+"
+        ],
+        [
+          "prerequisite-before-criterion-order-advantage",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "encoding-variability-decontextualization-transfer",
+      "question": "Does learning across varied contexts or varied tasks of a type, rather than repeating one, produce transfer to new cases?",
+      "members": [
+        [
+          "comparing-contrasting-cases-improves-learning",
+          "+"
+        ],
+        [
+          "cognitive-flexibility-theory-multiple-cases",
+          "+"
+        ],
+        [
+          "task-variety-enables-transfer-same-task-type",
+          "+"
+        ],
+        [
+          "multiple-contexts-generalization-transfer",
+          "+"
+        ],
+        [
+          "task-repetition-fluency-complexity-same-task-only",
+          "+"
+        ],
+        [
+          "interleaving-transfer-benefit-meta-analysis",
+          "+"
+        ],
+        [
+          "example-variability-interaction-with-cognitive-load",
+          "~"
+        ],
+        [
+          "variability-effect-format-interaction",
+          "~"
+        ],
+        [
+          "environmental-context-variability-improves-recall",
+          "+"
+        ],
+        [
+          "variable-practice-higher-transfer-procedural-task",
+          "+"
+        ],
+        [
+          "variable-practice-learning-performance-dissociation",
+          "+"
+        ],
+        [
+          "high-variability-germane-load-post-hoc",
+          "+"
+        ],
+        [
+          "learning-conditions-that-promote-transfer",
+          "+"
+        ],
+        [
+          "variability-no-main-effect-on-generalization",
+          "-"
+        ],
+        [
+          "unique-questions-better-generalization-than-repeated",
+          "+"
+        ],
+        [
+          "structure-emphasizing-cover-stories-categorization",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "whole-vs-part-practice-no-significant-difference",
+      "question": "Does practising the parts of a skill first beat practising the whole skill from the start?",
+      "members": [
+        [
+          "part-task-practice-reduces-load-for-novices",
+          "~"
+        ],
+        [
+          "standalone-active-listening-mode-contributes-more",
+          "-"
+        ],
+        [
+          "difficult-problems-part-method-massed",
+          "-"
+        ],
+        [
+          "rats-whole-method-time-errors-advantage",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "jitt-videos-faster-learning-procedural-skills",
+      "question": "Does instruction or coaching given just before a procedure is performed improve the performance?",
+      "members": [
+        [
+          "just-in-time-coaching-improves-first-attempt-infant-intubation",
+          "+"
+        ],
+        [
+          "first-time-mobile-video-improves-case-presentations",
+          "+"
+        ],
+        [
+          "jit-video-reduced-lp-completion-time",
+          "+"
+        ],
+        [
+          "jit-elearning-booster-improves-intubation-knowledge-performance",
+          "~"
+        ],
+        [
+          "jit-coaching-technical-metrics-complications-null",
+          "~"
+        ],
+        [
+          "instructional-video-higher-first-assessment-puncture-performance",
+          "+"
+        ],
+        [
+          "pre-class-video-higher-bmv-performance",
+          "+"
+        ],
+        [
+          "pre-performance-video-no-significant-gain-uc",
+          "-"
         ]
       ]
     }

@@ -42,6 +42,20 @@ School-randomised waitlist trial, self-report scale at four time points: "the in
 
 > "For the teacher self-eﬃcacy model, the intervention condition had a signiﬁcant eﬀect on both the intercept and slope. Teachers in the intervention group started out with a signiﬁcantly lower score on the self-eﬃcacy measure than the teachers in the control group."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does coaching make teachers more confident in their own teaching?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (2 causal, 1 associational, 1 qualitative, 1 design), `q2`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Bulotsky-Shearer RJ 2025](https://doi.org/10.3389/feduc.2024.1488405) | q3 · causal · r2 | i? | this claim |
+| [Mahsa Bakhshaei 2020](https://doi.org/10.51388/20.500.12265/101) | q2 · associational · r1 | i? | [Dynamic Learning Project research found teachers who worked with edtech coaches used techn](dlp-coaching-technology-use-confidence.md) (supports) |
+| [Shikuku DN 2024](https://doi.org/10.1186/s12909-024-05872-7) | q2 · qualitative · r3 | i? | [Training and mentoring were valued as continuous professional development that boosted edu](educator-mentoring-cpd-confidence-emonc.md) (supports) |
+| Patrick Rich 2025 | q2 · design · r2 | i? | [Teacher confidence in teaching literacy and English learner students increased over the pi](wts-teacher-confidence-increased-over-year.md) (supports) |
+| [Bradshaw 2018](https://doi.org/10.17105/spr-2017-0119.v47-2) | q3 · causal · r2 | i? | [Coaching produced no additional experimental gains on teacher self-reported efficacy or st](no-coaching-effect-on-teacher-self-reports.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

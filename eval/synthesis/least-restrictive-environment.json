@@ -33,6 +33,74 @@
         [
           "inclusive-preschool-benefits-reduced-identification",
           "~"
+        ],
+        [
+          "capacity-opportunity-empowerment-predict-self-determination-not-inclusion",
+          "+"
+        ],
+        [
+          "cars-matched-pairs-inclusive-outperform-segregated",
+          "-"
+        ],
+        [
+          "ci-regression-predictors-of-outcomes",
+          "~"
+        ],
+        [
+          "nps-placements-costlier-lower-growth",
+          "-"
+        ],
+        [
+          "italy-complete-inclusion-social-abilities",
+          "+"
+        ],
+        [
+          "inclusion-peers-not-harmed-sen-outcomes-inconsistent",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "inclusion-peers-not-harmed-sen-outcomes-inconsistent",
+      "question": "Does including students with disabilities hold back their classmates?",
+      "members": [
+        [
+          "math-growth-no-difference-inclusive-general-classrooms",
+          "+"
+        ],
+        [
+          "language-growth-significant-all-classroom-types",
+          "+"
+        ],
+        [
+          "math-slope-significant-only-general-classrooms",
+          "~"
+        ],
+        [
+          "inclusive-preschool-benefits-reduced-identification",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "placement-stability-district-policy-driven",
+      "question": "Does where a student with disabilities is placed depend on district and state policy rather than on the student?",
+      "members": [
+        [
+          "single-district-selpas-lower-inclusion-restrictive-settings",
+          "+"
+        ],
+        [
+          "multidistrict-selpas-without-large-district-higher-funding-inclusion",
+          "+"
+        ],
+        [
+          "colorado-deinstitutionalization-incentives-declined-placements",
+          "+"
+        ],
+        [
+          "progressive-inclusion-limited-out-of-district-placements",
+          "+"
         ]
       ]
     }

@@ -41,10 +41,24 @@ Narrative review reporting a meta-analysis by Chernikova and colleagues: simulat
 
 > "Chernikova and colleagues have demonstrated in a meta-analysis that simulations of professional situations, such as interactions in a classroom for teachers, can be a beneficial tool during teacher training as they expose teachers to authentic problems in their fields"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does rehearsing with simulated pupils or parents improve trainee teachers' teaching skill?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 4 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Küchemann 2025](https://doi.org/10.1038/s41539-025-00301-w) | q2 · review · r? | i? | this claim |
+| [King 2025](https://doi.org/10.1007/s10055-025-01212-2) | q3 · causal · r2 | i3; i? | [Teacher candidates trained with lecture, modeling, and VR practice complete more correct F](vr-fct-training-outperforms-lecture-modeling.md) (supports); [VR-trained and control teacher candidates do not differ significantly on generalization pr](vr-fct-generalization-no-significant-difference.md) (qualifies) |
+| [Abukhanova A 2026](https://doi.org/10.3389/feduc.2026.1833547) | q3 · causal · r2 | i3; i? | [Pre-service primary teachers who chose eight chatbot simulation sessions gained more in ov](chatbot-sim-lesson-planning-large-effect.md) (supports) |
+| [Chih-Pu Dai · Fengfeng Ke 2026](https://doi.org/10.1007/s11423-026-10592-4) | q3 · causal · r2 | i3 | [Model-based support in an AI-enhanced VR teaching simulation improved teaching knowledge a](model-based-support-vr-teaching-knowledge-gains.md) (supports) |
+| [Gerich 2016](https://doi.org/10.5539/jel.v5n2p285) | q3 · causal · r1 | i3; i? | [Participation in the counseling talk simulations improved overall counseling competence, p](simulations-as-intervention-effects.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
 ## Related Claims
 - [Functional correspondence predicts simulation learning outcomes better than physical resemblance or appeals to authenticity](functional-correspondence-predicts-outcomes.md) — related
-- [High authenticity simulations show higher effects than low authenticity simulations](high-authenticity-simulations-higher-effects.md) — related
+- [High-authenticity simulations show larger average effects than low-authenticity ones across studies, but direct trials of realistic against simple manikins give mixed results](high-authenticity-simulations-higher-effects.md) — related
 - [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related

@@ -59,9 +59,9 @@ Descriptive moderator comparison of supplemental versus replacing computer use a
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [A narrative review reports that combining real and virtual experiments beats real experiments alone, with one study of 202 secondary students as its quoted example](combined-real-virtual-labs-outperform-single-modes.md) — the general claim this finding bears on, with the studies behind it
 
 - [Students overwhelmingly favored a hybrid approach combining VDTs with cadaveric dissection over full replacement](students-favor-hybrid-vdt-cadaver-approach.md) — related
 - [The advantage of simulation games shrinks or reverses when the comparison group learns via active instructional methods](active-comparison-instruction-reverses-simulation-game-advantage.md) — related

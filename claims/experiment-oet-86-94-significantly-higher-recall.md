@@ -43,8 +43,9 @@ Crowdsourced experiment (Experiment 2, Ns per condition 59, 53, 57, 50, 56, 16) 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Review scheduled by a model of each student's memory improved end-of-semester retention in a middle-school language course more than massed or uniformly spaced review of the same duration](personalized-spaced-review-improves-course-retention.md) — the general claim this finding bears on, with the studies behind it
 - [OET 94 scheduling yielded approximately 40% higher memory retention than conventional scheduling (S15), with a benefit of Cohen's d = 0.64](oet94-forty-percent-gain-over-conventional.md) — a narrower finding that bears on this claim
 - [In simulations, adaptive model-based scheduling at OETs of 0.8 or higher produced 39–55% better final-test memory than the next best conventional schedule](simulation-oet-above-08-beats-conventional.md) — related
 - [The relationship between OET and final-test recall followed a skewed inverted-U, with performance predicted to decrease as OET approaches 1](inverted-u-oet-recall.md) — related

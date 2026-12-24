@@ -108,7 +108,7 @@ Undergraduates in introductory psychology were randomly assigned to online cours
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*For whom: does it help weaker and stronger students, and at which ages and in which subjects?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **8 distinct studies** (5 causal, 3 quant-synthesis), `q2`–`q4`, 4 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*For whom: does it help weaker and stronger students, and at which ages and in which subjects?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **12 distinct studies** (9 causal, 3 quant-synthesis), `q2`–`q4`, 4 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -120,6 +120,10 @@ Undergraduates in introductory psychology were randomly assigned to online cours
 | [Jerrim & Vignoles 2016](https://doi.org/10.1016/j.econedurev.2015.11.003) | q3 · causal · r2 | i0 · negligible effects, 0.099 SD in primary and 0.055 SD in secondary schools | [Achievement effects of group-based mastery learning are larger for elementary students tha](mastery-effects-larger-elementary.md) (qualifies) |
 | [Slavin 1987](https://doi.org/10.3102/00346543057002175) | q3 · quant-synthesis · r2 | i? | [Achievement effects of group-based mastery learning are larger for elementary students tha](mastery-effects-larger-elementary.md) (qualifies) |
 | Guskey 1982 | q2 · causal · r1 | i? | [In an undergraduate education course, being female was related to higher final test scores](sex-advantage-diminishes-under-mastery-learning.md) (supports) |
+| [Adeniji 2018](https://doi.org/10.12973/iji.2018.11460a) | q2 · causal · r2 | i? | [No significant difference in achievement across high, medium and low scoring students taug](mastery-learning-levels-scoring-students-equally.md) (qualifies) |
+| Vignoles et al. 2015 | q4 · causal · r2 | i? | [No reliable sign was found that the effect of Mathematics Mastery in Year 1 depends on pup](mathematics-mastery-no-differential-effect-by-prior-achievement.md) (qualifies) |
+| Vignoles et al. 2015 | q3 · causal · r2 | i? | [Quantile regression estimates show little evidence of heterogeneous Mathematics Mastery tr](mathematics-mastery-quantile-regression-little-heterogeneity.md) (counts against) |
+| [Jerrim et al. 2015](https://doi.org/10.1186/isrctn70922140) | q3 · causal · r2 | i? | [No strong evidence that Mathematics Mastery had a greater impact on lower-attaining than h](maths-mastery-no-differential-effect-by-attainment.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

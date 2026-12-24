@@ -62,6 +62,9 @@ Descriptive results on the third lecture exam, which covered more chapters: two 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students taught with audience response systems (ARS) score slightly higher on examinations than control groups (pooled g = 0.29)](ars-positive-moderate-small-pooled-effect-exam-scores.md) — the general claim this finding bears on, with the studies behind it
+
+- [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — the general claim this finding bears on, with the studies behind it
 - [First-year engineering students taught integration through group work did better on integration relative to the rest of the exam than a traditionally taught class, but the difference was not statistically reliable](group-work-higher-integration-performance-ratio.md) — related

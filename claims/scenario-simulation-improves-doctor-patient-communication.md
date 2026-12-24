@@ -44,11 +44,12 @@ The review attributes this to Lin-na et al. (2023), a quasi-experimental study o
 
 ## Discussion
 
-
 ## Learner Variables
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Situational simulation with CBL produces higher hands-on CPR skill scores than traditional teaching in pediatric interns](simulation-cbl-higher-hands-on-cpr-scores-pediatric-interns.md) — the general claim this finding bears on, with the studies behind it
 - [OSCE use in orthodontic education improves diagnostic accuracy, procedural proficiency, and communication skills through simulated patient interactions](osce-improves-orthodontic-clinical-competence.md) — related
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — related

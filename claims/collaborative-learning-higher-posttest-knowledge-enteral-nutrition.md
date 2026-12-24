@@ -43,8 +43,9 @@ Open-label randomized controlled trial with 90 first-year nursing students rando
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Collaborative learning produces higher 4-week retention of enteral nutrition knowledge than individual practice](collaborative-learning-higher-retention-knowledge-enteral-nutrition.md) — related
 - [Collaborative learning produces a large improvement in total self-directed learning skills scores in nursing students](collaborative-learning-large-gain-self-directed-learning-total.md) — related
 - [Knowledge scores improved over time in both groups, with a stronger overall effect in the collaborative learning group](knowledge-gains-over-time-both-groups-collaborative-stronger.md) — related

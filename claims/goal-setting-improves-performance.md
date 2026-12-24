@@ -65,7 +65,7 @@ A systematic review and random-effects meta-analysis of randomized controlled tr
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does the forethought phase pay off: do specific goals and if-then plans improve performance, and which goals suit novices?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **11 distinct studies** (3 quant-synthesis, 3 causal, 2 review, 2 theoretical, 1 design), `q1`–`q4`, 3 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does the forethought phase pay off: do specific goals and if-then plans improve performance, and which goals suit novices?* This table gathers the studies behind this claim and the 17 narrower claims that bear on it: **22 distinct studies** (10 causal, 5 quant-synthesis, 3 review, 3 theoretical, 1 design), `q1`–`q4`, 9 of 22 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -80,6 +80,17 @@ A systematic review and random-effects meta-analysis of randomized controlled tr
 | [Palmer 2003](https://doi.org/10.1177/07419325030240020601) | q2 · design · r? | i? | [Young children ages 5-6 can set learning goals and use the Self-Determined Learning Model ](young-children-set-goals-sdlmi-achieve.md) (supports) |
 | Schunk 1996 | q2 · review · r2 | i? | [Proximal goals and ability attributional feedback for early learning raise self-efficacy m](proximal-goals-feedback-peer-models-build-learning-efficacy.md) (qualifies) |
 | Jain et al. 2007 | q3 · causal · r2 | i? | [Proximal goals and ability attributional feedback for early learning raise self-efficacy m](proximal-goals-feedback-peer-models-build-learning-efficacy.md) (qualifies) |
+| [van Houten‐Schat Maaike A 2018](https://doi.org/10.1111/medu.13615) | q2 · review · r3 | i? | [Learning plans helped students as a framework and focus for learning, but effects were lim](learning-plans-effects-limited-goal-setting.md) (qualifies) |
+| Dekker 2020 | q3 · causal · r3 | i? | [A reflective goal-setting intervention increased first-year students' course credits after](reflective-goal-setting-increases-course-credits.md) (supports) |
+| [Sides 2020](https://doi.org/10.29333/iji.2020.1341a) | q3 · causal · r2 | i3 | [Goal setting with progress monitoring increased multiplication fact fluency and accuracy i](goal-setting-increases-elementary-math-fact-fluency.md) (supports) |
+| [Mento 1987](<https://doi.org/10.1016/0749-5978(87)90045-8>) | q3 · quant-synthesis · r2 | i2 | [Specific hard goals produce higher task performance than general goals, with a corrected e](goal-specificity-difficulty-performance-d-0-4441.md) (supports) |
+| [Guirguis 2017](https://doi.org/10.11114/jets.v5i4.2263) | q2 · quant-synthesis · r1 | i2 | [Goal setting shows a moderate effect size of ES = 0.56 on student performance](goal-setting-moderate-effect-size.md) (supports) |
+| [Schippers 2020](https://doi.org/10.1016/j.cedpsych.2019.101823) | q2 · causal · r2 | i1 | [Participation in a personal goal-setting intervention is associated with higher first-year](goal-setting-intervention-boosts-ects-credits.md) (supports) |
+| [Shan Li 2026](https://doi.org/10.1007/s10648-025-10114-3) | q2 · theoretical · r2 | i? | [Participation in a personal goal-setting intervention is associated with higher first-year](goal-setting-intervention-boosts-ects-credits.md) (supports) |
+| [Abe 2014](https://doi.org/10.7821/naer.3.2.93-99) | q2 · causal · r2 | i? | [Goal-setting skills training improved English language performance among Senior Secondary ](goal-setting-training-improves-english-performance-enugu.md) (supports) |
+| [McLean 2018](https://doi.org/10.64152/10125/66739) | q2 · causal · r2 | i3 | [Only the class required to meet weekly word-targets read significantly more than at baseli](word-targets-increase-treatment-reading-amount.md) (supports) |
+| [Shokri 2025](https://doi.org/10.1038/s41598-025-31819-z) | q2 · causal · r1 | i3; i1 | [Novices who practised a soccer pass with performance, outcome or multiple SMART goals scor](smart-goal-setting-groups-differ-from-control-retention-soccer-pass-novices.md) (supports); [SMART goal setting did not significantly change how much novices improved at a soccer pass](smart-goal-setting-no-group-by-phase-effect-acquisition-soccer-pass-novices.md) (counts against) |
+| [Tsuda 2026](https://doi.org/10.1038/s41539-026-00444-4) | q3 · causal · r2 | i? | [Goal condition showed no credible effects on post-test performance, robot-specific self-ef](goal-condition-null-on-performance-and-other-outcomes.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

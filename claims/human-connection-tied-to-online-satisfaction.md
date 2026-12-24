@@ -43,8 +43,11 @@ Interviews with 37 students during fall 2020 COVID-19 online instruction. Studen
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Perceived faculty-student relationships show a small but statistically significant positive correlation with postsecondary students' academic outcomes (r = .18)](fsr-positive-correlation-academic-outcomes-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
+
+- [Teaching presence is moderately positively correlated with actual learning in online and blended courses (r = .353)](teaching-presence-moderate-correlation-actual-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Asynchronous video is reported to enhance social presence and to have helped keep isolated faculty and students connected during the COVID-19 shift online](asynchronous-video-enhances-social-presence-covid.md) — related
-- [Student engagement in online courses is associated with satisfaction, motivation, reduced isolation, and improved performance](engagement-benefits-satisfaction-motivation-isolation-performance.md) — a broader claim this one bears on
+- [An article on engagement strategies asserts, without giving data for it, that student engagement in online courses raises satisfaction, motivation and performance and reduces isolation](engagement-benefits-satisfaction-motivation-isolation-performance.md) — a broader claim this one bears on
 - [Instructors perceive that experiential learning cultivates enjoyment, satisfaction, and self-confidence through peer and community engagement (beauty)](instructors-enjoyment-peer-community-engagement.md) — related

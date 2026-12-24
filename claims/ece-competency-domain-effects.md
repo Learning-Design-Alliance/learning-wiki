@@ -42,6 +42,19 @@ Competency-domain subgroup analysis of the 27 included studies, assessed via exa
 
 > "ECE had significant positive effects on theoretical knowledge acquisition (SMD = 1.02, 95% CI = 0.58-1.46, I² = 93.9%, P < .001), clinical practice performance (SMD = 1.47, 95% CI = 0.98-1.96, I² = 96.7%, P < .001), and self-efficacy (SMD = 1.62, 95% CI = 0.92-2.32, I² = 96.1%, P < .001)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does meeting real patients or practice settings early make trainees more competent than classroom and laboratory training alone?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **4 distinct studies** (2 quant-synthesis, 1 review, 1 qualitative), `q2`–`q4`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Pang Xuefei 2026](https://doi.org/10.1016/j.identj.2026.109483) | q4 · quant-synthesis · r3 | i3 | this claim; [ECE effects are significant in Europe and Asia but did not reach statistical significance ](ece-geographic-subgroup-effects.md) (qualifies) |
+| [Gadbail AR 2026](https://doi.org/10.1186/s12909-026-08692-z) | q2 · quant-synthesis · r1 | i? | [Early clinical exposure in undergraduate dental education shows evidence of effectiveness ](ece-dental-effectiveness-cognitive-psychomotor-affective.md) (supports) |
+| [Shaban Eman E. 2025](https://doi.org/10.1186/s12909-025-08103-9) | q2 · review · r3 | i? | [Medical students given early clinical exposure scored higher on clinical skills tests than](ece-improves-clinical-skills.md) (supports); [Medical students' knowledge test scores were higher after early clinical exposure than bef](ece-improves-knowledge-motivation.md) (supports) |
+| [Widyandana Doni; Majoor Gerard; Scherpbier Albert 2012](https://doi.org/10.1186/1472-6920-12-35) | q2 · qualitative · r3 | i? | [Preclinical students who received part of their skills training as early clinical experien](ece-phc-better-prepared-first-clerkships.md) (supports); [In first clerkships, skills-laboratory-only students report far more difficulties applying](npt-more-clerkship-difficulties-than-pt.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

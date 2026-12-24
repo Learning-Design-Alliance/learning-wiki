@@ -43,8 +43,9 @@ Skills were assessed with a 13-item validated checklist during the simulated sce
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In neonatal resuscitation training, high-fidelity simulation gives moderately better skill and slightly better knowledge than low-fidelity simulation, with three trials behind each result](hf-vs-lf-small-moderate-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Both high- and medium-fidelity simulation groups showed a significant pretest-to-posttest increase in theoretical knowledge about pressure injuries](simulation-pre-post-knowledge-gain-both-fidelity-groups.md) — related
 - [At one-month follow-up the experimental group outperformed controls on six specific checklist tasks](modified-peyton-six-checklist-tasks-retention.md) — related
 - [No significant Group × Time interaction in theoretical knowledge: knowledge gains occurred similarly in high- and medium-fidelity groups](no-group-time-interaction-knowledge-fidelity.md) — related

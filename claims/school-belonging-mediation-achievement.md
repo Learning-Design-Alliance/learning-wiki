@@ -69,8 +69,9 @@ Bootstrapping test of the double-mediation indirect effect in the same 250-child
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Belongingness is among the factors that most strongly and reliably affect learners' academic motivation and achievement](belongingness-strongly-affects-motivation-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Parental involvement showed no direct relation with achievement, acting only indirectly through mediators](parental-involvement-no-direct-achievement-effect.md) — a broader claim this one bears on
 - [Positive parental involvement predicted children's conscientiousness and intrinsic motivation](parental-involvement-predicts-conscientiousness-motivation.md) — a narrower finding that bears on this claim
 - [Conscientiousness and intrinsic motivation jointly predicted achievement, with school belonging as partial mediator](individual-factors-predict-achievement-belonging-partial-mediation.md) — a narrower finding that bears on this claim

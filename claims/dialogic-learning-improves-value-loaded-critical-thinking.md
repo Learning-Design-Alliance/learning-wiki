@@ -51,6 +51,6 @@ A published experimental study in pre-vocational secondary education compared a 
 ## Related Claims
 - [Gains in critical-thinking competences from dialogic lessons did not come at the expense of Biology subject-matter knowledge](critical-thinking-gains-not-at-expense-of-subject-knowledge.md) — related
 - [GenAI-assisted education produces significantly higher higher-order thinking abilities than non-GenAI approaches (g = 0.72)](genai-higher-order-thinking-g072.md) — a broader claim this one bears on
-- [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — related
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — related
 - [The TEFA-T model improves students' critical thinking skills on all measured indicators compared with conventional instruction](tefa-t-improves-critical-thinking-skills.md) — related
 - [Cognitive offloading to generative AI is associated with reduced learner engagement, lower critical thinking, and lower-quality reasoning](cognitive-offloading-reduces-engagement-critical-thinking.md) — reports the opposite

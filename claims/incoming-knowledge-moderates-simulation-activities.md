@@ -87,5 +87,5 @@ Students were divided into high, medium, and low thirds by Concept Inventory sco
 - [No significant difference in incoming academic preparation between the treatment groups on the Chemical Concept Inventory (p = 0.606)](cci-baseline-no-group-difference.md) — related
 - [Math SAT/ACT percentile and concept inventory pre-score together predict roughly 20-30% of variance in physics 1 final exam scores across three institutions](prep-measures-explain-20-30-percent-exam-variance.md) — related
 - [Demographic gaps in physics 1 final exam scores become insignificant once math SAT/ACT and CI pre-scores are controlled for in multivariable regression](demographic-gaps-explained-by-incoming-preparation.md) — related
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — related
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — related
 - [No significant treatment-group difference remained on the phases and colligative properties assessments once a treatment*Concept Inventory interaction term was modeled](phases-colligative-no-treatment-effect-cci-interaction.md) — possibly the same claim (merge candidate)

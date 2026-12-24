@@ -39,6 +39,20 @@ Synthesis in the review's Non-word Reading results section of six comparisons (p
 
 > "were made on non-word reading and all showed significant results favoring phonological-based instruction. The effect size ranges from 0.32 to 1.20 with a median of 0.55 which is considered to be moderate."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching English letter-sound patterns help people learning English as a new language to read words?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 quant-synthesis), `q2`–`q3`, 3 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Huo S and Wang S 2017](https://doi.org/10.3389/feduc.2017.00015) | q2 · quant-synthesis · r2 | i2 | this claim |
+| Deepti Bora 2025 | q3 · causal · r2 | i? | [Phonics only and Phonics+GL groups improved more than a business-as-usual control group on](phonics-intervention-groups-outgain-control-grade1-esl.md) (qualifies) |
+| [Beth A. O'Brien 2022](https://doi.org/10.3390/educsci12110750) | q3 · causal · r2 | i?; i2; i1 | [A supplementary iPad phonics program with picture-embedded cues produced greater growth in](see-word-reading-rct-literacy-gains.md) (supports) |
+| [Atouf N and Issa E 2025](https://doi.org/10.3389/fpsyg.2025.1564043) | q2 · causal · r1 | i? | [Training in English sounds, spelling and word building is followed by larger gains in Engl](english-word-reading-training-accuracy-moroccan-university-efl.md) (supports) |
+| [Nahed Mohammed Mahmoud Ghoneim & Heba Elsayed Abdelsalam Elghotmy 2015](https://doi.org/10.5539/elt.v8n12p124) | q2 · causal · r1 | i3 | [After the multisensory phonics program, both reading accuracy subskills—decoding efficienc](multisensory-phonics-reading-accuracy-subskills-gains.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

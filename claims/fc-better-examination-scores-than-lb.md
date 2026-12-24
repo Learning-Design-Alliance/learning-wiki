@@ -43,8 +43,9 @@ Random-effects meta-analysis pooling standardised mean differences from 46 contr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped learning shows a small overall advantage over traditional instruction (g = 0.37) with very large heterogeneity across studies](flipped-learning-overall-effect-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 - [The flipped classroom advantage is not observed in randomised controlled trials, non-USA countries, nursing and other health disciplines, or 2013–2014 publication years](fc-advantage-absent-rct-nonusa-nursing.md) — related
 - [Flipped classrooms are associated with higher theoretical knowledge scores than lecture-based teaching in medical education (pooled SMD = 1.26), with very high heterogeneity](flipped-classroom-theoretical-knowledge-medical-education.md) — related
 - [Flipped classroom improves theoretical test scores over lecture-based learning in Chinese pharmacy education (SMD = 1.08)](fc-improves-theoretical-test-scores-chinese-pharmacy.md) — related

@@ -62,6 +62,7 @@ Comparison of OSPE station scores across the Gastrointestinal & Haematology and 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Multidisciplinary integration of basic science courses improved pharmacology understanding, retention and performance](multidisciplinary-integration-pharmacology-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [Most students expressed positive attitudes toward ILC tasks, integration, and laboratory procedures](ilc-positive-student-perceptions.md) — related

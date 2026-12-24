@@ -172,7 +172,7 @@ What published meta-analyses report for each teaching or learning approach, side
 <details markdown="1">
 <summary><strong>Behaviour or engagement</strong> <span style="font-weight:400">· 2 reviews, 2 estimates: 1 favour it, 1 without an interval</span></summary>
 
-- *g* = **0.50** (0.37 to 0.63; compared with no treatment or waiting list)<br>[Metacognitive prompts improve learning](claims/metacognitive-prompts-improve-learning.md), Guo 2022
+- *g* = **0.50** (0.37 to 0.63; compared with no treatment or waiting list)<br>[In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average,…](claims/metacognitive-prompts-improve-learning.md), Guo 2022
 - *d* = **0.50** (no interval; comparison not stated on the page; k = 41)<br>[Self-regulated learning (SRL) interventions have medium-sized positive effects on both SRL activity and achievement in higher education](claims/srl-interventions-improve-activity-achievement.md), Jansen 2019
 
 </details>
@@ -180,8 +180,8 @@ What published meta-analyses report for each teaching or learning approach, side
 <details markdown="1">
 <summary><strong>Learning outcomes combined</strong> <span style="font-weight:400">· 5 reviews, 5 estimates: 1 favour it, 4 without an interval</span></summary>
 
-- *g* = **0.40** (0.31 to 0.49; compared with no treatment or waiting list)<br>[Metacognitive prompts improve learning](claims/metacognitive-prompts-improve-learning.md), Guo 2022
-- ES = **0.69** (no interval; comparison not stated on the page; k = 357)<br>[Metacognitive Strategies Improve Learning](claims/metacognitive-strategies-improve-learning.md), Dignath 2008
+- *g* = **0.40** (0.31 to 0.49; compared with no treatment or waiting list)<br>[In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average,…](claims/metacognitive-prompts-improve-learning.md), Guo 2022
+- ES = **0.69** (no interval; comparison not stated on the page; k = 357)<br>[Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive…](claims/metacognitive-strategies-improve-learning.md), Dignath 2008
 - *g* = **0.56** (no interval; comparison not stated on the page; k = 23)<br>[Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the…](claims/reflective-practice-evidence-mixed-in-professional-education.md), Guo 2022
 - *g* = **0.38** (no interval; comparison not stated on the page)<br>[Extended SRL training programs enhance university students' academic performance, self-reported SRL strategies, and motivation (overall g = .38)](claims/srl-training-university-students-overall-g38.md), Theobald 2021
 - ES = **0.65** (no interval; comparison: see the claim page; k = 15)<br>[In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning…](claims/srl-interventions-moderate-effect-online-blended.md), Guntur 2024
@@ -286,7 +286,7 @@ What published meta-analyses report for each teaching or learning approach, side
 
 - *g* = **0.39** (0.02 to 0.80; compared with no treatment or waiting list; k = 21; also read as learning outcomes combined)<br>[Computer-based scaffolding improves cognitive outcomes in problem-based learning in STEM education with an overall effect of g = 0.385](claims/cbs-pbl-stem-overall-effect-g-0-385.md), Nam Ju Kim 2018
 - *d* = **0.20** (no interval; compared with another active method; k = 33)<br>[CSCL scripts have a small significant positive effect on domain learning compared to unstructured collaborative learning](claims/cscl-scripts-small-positive-domain-learning-effect.md), Freydis Vogel 2016
-- *g* = **0.46** (no interval; comparison not stated on the page; k = 144; also read as learning outcomes combined)<br>[Scaffolding improves learning](claims/scaffolding-improves-learning.md), Belland 2017
+- *g* = **0.46** (no interval; comparison not stated on the page; k = 144; also read as learning outcomes combined)<br>[Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher…](claims/scaffolding-improves-learning.md), Belland 2017
 - ES = **0.44** (no interval; comparison not stated on the page; k = 29)<br>[SRL scaffolds in computer-based learning environments produce a medium, significantly positive effect on academic performance (ES = 0.438)](claims/srl-scaffolds-positive-effect-academic-performance.md), Lanqin Zheng 2016
 - *g* = **0.50** (0.30 to 0.70; comparison: see the claim page; k = 34; also read as skills or performance)<br>[In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning…](claims/srl-interventions-moderate-effect-online-blended.md), Shao 2023
 
@@ -409,8 +409,8 @@ What published meta-analyses report for each teaching or learning approach, side
 <summary><strong>Skills or performance</strong> <span style="font-weight:400">· 2 reviews, 3 estimates: 2 favour it, 1 without an interval</span></summary>
 
 - SMD = **3.33** † (2.31 to 4.35; compared with usual or lecture-based teaching)<br>[DOPS shows a large positive effect on trainee performance (Kirkpatrick level 2b), pooled SMD = 3.33](claims/dops-large-positive-effect-trainee-performance-smd-333.md), Lörwald AC 2018
-- *d* = **0.43** (no interval; comparison not stated on the page; k = 3; also read as behaviour or engagement)<br>[Self Assessment Improves Self Regulated Learning](claims/self-assessment-improves-self-regulated-learning.md), Panadero 2017
-- *d* = **0.23** (0.08 to 0.39; comparison not stated on the page; k = 12)<br>[Self Assessment Improves Self Regulated Learning](claims/self-assessment-improves-self-regulated-learning.md), Panadero 2017
+- *d* = **0.43** (no interval; comparison not stated on the page; k = 3; also read as behaviour or engagement)<br>[Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](claims/self-assessment-improves-self-regulated-learning.md), Panadero 2017
+- *d* = **0.23** (0.08 to 0.39; comparison not stated on the page; k = 12)<br>[Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](claims/self-assessment-improves-self-regulated-learning.md), Panadero 2017
 
 </details>
 
@@ -424,7 +424,7 @@ What published meta-analyses report for each teaching or learning approach, side
 <details markdown="1">
 <summary><strong>Motivation, attitudes or satisfaction</strong> <span style="font-weight:400">· 3 reviews, 3 estimates: 1 favour it, 1 unclear, 1 without an interval</span></summary>
 
-- *d* = **0.73** (0.39 to 1.08; comparison not stated on the page; k = 27)<br>[Self Assessment Improves Self Regulated Learning](claims/self-assessment-improves-self-regulated-learning.md), Panadero 2017
+- *d* = **0.73** (0.39 to 1.08; comparison not stated on the page; k = 27)<br>[Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](claims/self-assessment-improves-self-regulated-learning.md), Panadero 2017
 - *g* = **0.18** (no interval; comparison not stated on the page)<br>[Rubric use has a small positive effect on students' self-efficacy (g = 0.18), based on only four studies](claims/rubrics-small-effect-self-efficacy.md), Panadero 2023
 - *g* = **0.13** (−0.28 to 0.54; comparison: see the claim page; k = 2)<br>[Combined SA+PA (mixed) interventions showed no statistically significant effect on affective outcomes (g = 0.130, p = .534), based on only two studies](claims/sa-pa-mixed-no-significant-affective-effect.md), Zi Yan 2026
 
@@ -433,7 +433,7 @@ What published meta-analyses report for each teaching or learning approach, side
 <details markdown="1">
 <summary><strong>Behaviour or engagement</strong> <span style="font-weight:400">· 1 review, 1 estimate: 1 without an interval</span></summary>
 
-- *d* = **−0.65** (no interval; comparison not stated on the page; k = 6; lower is better)<br>[Self Assessment Improves Self Regulated Learning](claims/self-assessment-improves-self-regulated-learning.md), Panadero 2017
+- *d* = **−0.65** (no interval; comparison not stated on the page; k = 6; lower is better)<br>[Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](claims/self-assessment-improves-self-regulated-learning.md), Panadero 2017
 
 </details>
 
@@ -454,7 +454,7 @@ What published meta-analyses report for each teaching or learning approach, side
 
 **Knowledge or achievement**
 
-- *d* = **0.40** (no interval; comparison not stated on the page; k = 52)<br>[Structured Peer Tutoring Outperforms Unstructured](claims/structured-peer-tutoring-outperforms-unstructured.md), Cohen 1982
+- *d* = **0.40** (no interval; comparison not stated on the page; k = 52)<br>[School tutoring programmes that are more structured tend to show larger achievement effects than less structured ones](claims/structured-peer-tutoring-outperforms-unstructured.md), Cohen 1982
 
 **Language or literacy**
 
@@ -624,7 +624,7 @@ What published meta-analyses report for each teaching or learning approach, side
 - SMD = **0.33** (0.18 to 0.48; compared with usual or lecture-based teaching)<br>[Simulation teaching improves medical students' multiple-choice question scores compared to traditional teaching](claims/simulation-teaching-improves-mcq-scores-medical-students.md), Zhang Z 2024
 - SMD = **0.11** (−0.17 to 0.39; compared with usual or lecture-based teaching)<br>[Virtual patients and traditional education show no significant difference in knowledge outcomes (pooled SMD=0.11, 95% CI −0.17 to 0.39)](claims/vp-traditional-knowledge-no-difference.md), Kononowicz AA 2019
 - *g* = **1.20** (1.04 to 1.35; compared with no treatment or waiting list; k = 118)<br>[Simulation Based Education Improves Outcomes](claims/simulation-based-education-improves-outcomes.md), Cook 2011
-- SMD = **0.39** (0.08 to 0.71; compared with another active method)<br>[High-fidelity simulation shows only small-to-moderate benefits over low-fidelity simulation in skill performance (SMD 0.64) and knowledge (SMD 0.39)](claims/hf-vs-lf-small-moderate-benefit.md), Huang Jichong 2019
+- SMD = **0.39** (0.08 to 0.71; compared with another active method)<br>[In neonatal resuscitation training, high-fidelity simulation gives moderately better skill and slightly better knowledge than low-fidelity…](claims/hf-vs-lf-small-moderate-benefit.md), Huang Jichong 2019
 - SMD = **0.39** (−0.09 to 0.86; compared with another active method)<br>[Simulation-based training shows no significant benefit over non-simulation based training for knowledge acquisition in airway management](claims/sbt-no-knowledge-benefit-airway.md), Sun Yanxia 2017
 - *g* = **0.77** (no interval; comparison not stated on the page)<br>[The effect of simulation on academic achievement does not differ significantly by application time (QB = 1.423, p = 0.922) or course/subject area…](claims/simulation-effect-no-time-or-subject-difference.md), Talan 2021
 - *g* = **0.76** (0.61 to 0.91; comparison not stated on the page; k = 91)<br>[Students taught with simulation score higher on academic achievement than control groups (g = 0.759, random-effects model, 91 experimental and…](claims/simulation-large-positive-effect-academic-achievement.md), Talan 2021
@@ -640,7 +640,7 @@ What published meta-analyses report for each teaching or learning approach, side
 
 - SMD = **1.63** (0.49 to 2.77; compared with usual or lecture-based teaching)<br>[High-fidelity simulation outperforms traditional training in skill performance (SMD 1.63) and knowledge (SMD 0.69) immediately after training](claims/hf-vs-traditional-skill-knowledge-benefit.md), Huang Jichong 2019
 - SMD = **1.56** (1.11 to 2.01; compared with usual or lecture-based teaching; k = 14)<br>[Simulation-based learning improves practical skill test scores in endocrinology education compared with non-simulation-based learning](claims/sbl-improves-endocrinology-practical-skills.md), Wu Zeyu 2024
-- SMD = **0.90** (0.49 to 1.32; compared with usual or lecture-based teaching; k = 14)<br>[Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)](claims/vp-traditional-skills-advantage.md), Kononowicz AA 2019
+- SMD = **0.90** (0.49 to 1.32; compared with usual or lecture-based teaching; k = 14)<br>[Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials…](claims/vp-traditional-skills-advantage.md), Kononowicz AA 2019
 - SMD = **0.72** (0.41 to 1.04; compared with usual or lecture-based teaching)<br>[High-fidelity simulation training improves professional skills among practising registered nurses (moderate pooled effect)](claims/hfs-professional-skills-practising-nurses.md), Zhou Jie 2026
 - SMD = **0.69** (no interval; compared with usual or lecture-based teaching)<br>[PBL is the highest-ranked strategy for improving medical students' experimental or practical test scores, significantly outperforming LBL](claims/pbl-highest-ranked-practical-test-scores-nma.md), Zhang Shuai-Long 2024
 - SMD = **0.60** (−0.07 to 1.27; compared with usual or lecture-based teaching; k = 7)<br>[Virtual patients blended with traditional education show moderate positive skills effects, but the pooled interval crosses zero](claims/vp-blended-skills-mixed.md), Kononowicz AA 2019
@@ -649,7 +649,7 @@ What published meta-analyses report for each teaching or learning approach, side
 - *g* = **1.09** (no interval; compared with no treatment or waiting list; k = 426)<br>[Simulation Based Education Improves Outcomes](claims/simulation-based-education-improves-outcomes.md), Cook 2011
 - SMD = **0.96** (0.63 to 1.30; compared with another active method; k = 21; also read as learning outcomes combined)<br>[Simulation-based education compared to patient-based clinical teaching alone shows a large pooled advantage in objectively assessed outcomes in…](claims/sbe-vs-clinical-pooled-smd-0-96.md), Prothero 2026
 - SMD = **0.67** (0.27 to 1.07; compared with another active method; k = 12)<br>[Competency-based simulation training outperforms noncompetency-based simulation for procedural skill outcomes in health professionals (moderate…](claims/competency-simulation-beats-noncompetency-procedural-skills.md), Vermylen JH 2026
-- SMD = **0.64** (0.06 to 1.21; compared with another active method)<br>[High-fidelity simulation shows only small-to-moderate benefits over low-fidelity simulation in skill performance (SMD 0.64) and knowledge (SMD 0.39)](claims/hf-vs-lf-small-moderate-benefit.md), Huang Jichong 2019
+- SMD = **0.64** (0.06 to 1.21; compared with another active method)<br>[In neonatal resuscitation training, high-fidelity simulation gives moderately better skill and slightly better knowledge than low-fidelity…](claims/hf-vs-lf-small-moderate-benefit.md), Huang Jichong 2019
 - SMD = **−0.12** (−0.47 to 0.23; compared with another active method; k = 10)<br>[Virtual simulations and mannequins or real persons show no significant difference in improving procedural skills, with a conclusive trial…](claims/vs-mannequin-rp-no-difference-procedural-skills.md), Jiang N 2024
 - SMD = **−0.13** (−0.82 to 0.57; compared with another active method; lower is better)<br>[Simulation-based training shows no significant benefit over non-simulation based training for time-skill in airway management](claims/sbt-no-time-skill-benefit-airway.md), Sun Yanxia 2017
 - SMD = **0.63** (0.21 to 1.04; compared with mixed controls; k = 21)<br>[HF simulation improves ALS skill performance at course conclusion versus LF simulation and traditional training (pooled SMD = 0.63) with high…](claims/hf-simulation-improves-als-skill-course-conclusion.md), Zeng Qin 2023
@@ -730,7 +730,7 @@ What published meta-analyses report for each teaching or learning approach, side
 - *d* = **0.91** (no interval; compared with another active method; k = 56)<br>[Cooperative Learning Improves Achievement](claims/cooperative-learning-improves-achievement.md), Johnson 2000
 - *d* = **0.70** (no interval; compared with another active method; k = 25)<br>[Cooperative Learning Improves Achievement](claims/cooperative-learning-improves-achievement.md), Johnson 2000
 - *g* = **0.77** (0.55 to 0.98; comparison not stated on the page; k = 43)<br>[In secondary-school research, cooperative learning beat frontal teaching in 68% of comparisons, with STAD most and Jigsaw least successful](claims/secondary-cooperative-learning-newmann-thompson.md), Cochon Drouet 2023
-- *d* = **0.51** (no interval; comparison: see the claim page; k = 49)<br>[Collaborative Learning Improves Outcomes](claims/collaborative-learning-improves-outcomes.md), Springer 1999
+- *d* = **0.51** (no interval; comparison: see the claim page; k = 49)<br>[Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and…](claims/collaborative-learning-improves-outcomes.md), Springer 1999
 - *d* = **0.45** (no interval; comparison: see the claim page; k = 26)<br>[Small-group learning methods produce a moderate positive overall effect on college students' achievement in undergraduate engineering and…](claims/small-group-learning-achievement-engineering-technology-meta-analysis.md), Kalaian 2018
 
 </details>
@@ -761,14 +761,14 @@ What published meta-analyses report for each teaching or learning approach, side
 <summary><strong>Motivation, attitudes or satisfaction</strong> <span style="font-weight:400">· 2 reviews, 2 estimates: 1 unclear, 1 without an interval</span></summary>
 
 - *g* = **0.13** (−0.01 to 0.27; compared with another active method; k = 33)<br>[The editorial reports that a meta-analysis of 53 primary studies found CSCL collaboration scripts had a non-significant positive effect on…](claims/cscl-scripts-motivation-non-significant-meta-analysis.md), Radkowitsch 2020
-- *d* = **0.55** (no interval; comparison: see the claim page)<br>[Collaborative Learning Improves Outcomes](claims/collaborative-learning-improves-outcomes.md), Springer 1999
+- *d* = **0.55** (no interval; comparison: see the claim page)<br>[Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and…](claims/collaborative-learning-improves-outcomes.md), Springer 1999
 
 </details>
 
 <details markdown="1">
 <summary><strong>Behaviour or engagement</strong> <span style="font-weight:400">· 1 review, 1 estimate: 1 without an interval</span></summary>
 
-- *d* = **0.46** (no interval; comparison: see the claim page)<br>[Collaborative Learning Improves Outcomes](claims/collaborative-learning-improves-outcomes.md), Springer 1999
+- *d* = **0.46** (no interval; comparison: see the claim page)<br>[Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and…](claims/collaborative-learning-improves-outcomes.md), Springer 1999
 
 </details>
 
@@ -931,7 +931,7 @@ What published meta-analyses report for each teaching or learning approach, side
 <summary><strong>Learning outcomes combined</strong> <span style="font-weight:400">· 2 reviews, 2 estimates: 1 favour it, 1 without an interval</span></summary>
 
 - *g* = **0.27** (no interval; comparison not stated on the page)<br>[ITS use has a significant positive effect on U.S. K-12 students' learning outcomes (g=0.271)](claims/its-positive-effect-us-k12-achievement.md), Walter L. Leite 2025
-- *g* = **0.75** (0.64 to 0.87; comparison: see the claim page; k = 123)<br>[Across 123 effect sizes, LLM use raised knowledge and skill outcomes more when the LLM acted as tutor (g = 0.902) or partner (g = 0.842) than as a…](claims/qualification-moderators-role-duration.md), Huang 2025
+- *g* = **0.75** (0.64 to 0.87; comparison: see the claim page; k = 123)<br>[Across 133 studies, mostly in higher education and with ChatGPT, learners who use a language model score higher on knowledge and skill outcomes…](claims/qualification-moderators-role-duration.md), Huang 2025
 
 </details>
 
@@ -957,7 +957,7 @@ What published meta-analyses report for each teaching or learning approach, side
 - SMD = **0.35** (0.16 to 0.55; compared with usual or lecture-based teaching; k = 9)<br>[Flipped classrooms show significantly better pre–post examination gains and course grades than lecture-based learning, but no significant OSCE…](claims/fc-prepost-grades-significant-osce-null.md), Chen Kuo‐Su 2018
 - SMD = **0.33** (0.21 to 0.46; compared with usual or lecture-based teaching; k = 28; also read as learning outcomes combined)<br>[Flipped classrooms produce a small significant improvement in student learning over traditional classrooms in health professions education (SMD =…](claims/flipped-classroom-small-significant-advantage-health-professions.md), HEW Khe Foon 2018
 - SMD = **0.45** (0.14 to 0.77; before and after, no control group; k = 7)<br>[Flipped classrooms show significantly better pre–post examination gains and course grades than lecture-based learning, but no significant OSCE…](claims/fc-prepost-grades-significant-osce-null.md), Chen Kuo‐Su 2018
-- *g* = **1.07** (0.81 to 1.32; comparison not stated on the page)<br>[Across 25 controlled studies in Turkey, students in flipped classes outscored comparison students on achievement, and correcting for publication…](claims/flipped-learning-publication-bias-turkey.md), Aydin 2021
+- *g* = **1.07** (0.81 to 1.32; comparison not stated on the page; k = 28)<br>[Across 25 controlled studies in Turkey, students in flipped classes outscored comparison students on achievement, and correcting for publication…](claims/flipped-learning-publication-bias-turkey.md), Aydin 2021
 - ES = **0.45** (no interval; comparison not stated on the page; also read as learning outcomes combined)<br>[A second-order meta-analysis of flipped classroom studies reports an effect size of .45 on student learning outcomes, remaining .37 after…](claims/hew-second-order-fc-es-45.md), Mayweg 2023
 
 </details>
@@ -1237,7 +1237,7 @@ What published meta-analyses report for each teaching or learning approach, side
 <summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 5 reviews, 5 estimates: 5 favour it</span></summary>
 
 - SMD = **0.81** (0.55 to 1.07; compared with usual or lecture-based teaching; k = 17)<br>[Gamified clinical skill learning produces a large positive effect on knowledge acquisition in undergraduate nursing students](claims/gamified-learning-large-knowledge-gains-nursing.md), Chen W.-L 2026
-- ES = **0.67** (0.52 to 0.81; compared with another active method; k = 33)<br>[Digital game-based STEM education showed a moderate overall positive effect on students' learning achievement compared with non-digital game…](claims/digital-games-moderate-overall-effect-stem-achievement.md), Wang 2022
+- ES = **0.67** (0.52 to 0.81; compared with another active method; k = 33)<br>[Digital game-based STEM education had a moderate positive effect on students' learning achievement compared with traditional or multimedia…](claims/digital-games-moderate-overall-effect-stem-achievement.md), Wang 2022
 - *g* = **0.30** (0.16 to 0.44; compared with another active method)<br>[Added game-design elements enhance STEM learning over base game versions with a small-to-medium pooled effect (g = 0.301)](claims/meta2-added-design-elements-enhancement-effect.md), Yang Gui 2023
 - ES = **0.99** (0.53 to 1.44; comparison not stated on the page)<br>[Game-thinking interventions improve nursing students' academic achievement (Pooled ES = 0.99)](claims/game-thinking-improves-nursing-academic-achievement.md), Nylén-Eriksen Mats 2025
 - *g* = **0.49** (0.30 to 0.69; comparison: see the claim page; k = 19; also read as memory, attention or executive function)<br>[Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](claims/gamification-has-small-positive-effects-on-learning-outcomes.md), Sailer 2020
@@ -1248,7 +1248,7 @@ What published meta-analyses report for each teaching or learning approach, side
 <summary><strong>Skills or performance</strong> <span style="font-weight:400">· 4 reviews, 5 estimates: 5 favour it</span></summary>
 
 - *g* = **0.30** (0.11 to 0.50; compared with another active method; also read as memory, attention or executive function)<br>[Action video game training causally improves cognitive skills relative to active control training (small effect, g = 0.30)](claims/avg-training-causal-improvement-g-030.md), Benoit Bediou 2023
-- SMD = **1.64** (0.96 to 2.32; comparison not stated on the page; k = 10)<br>[Gamified clinical skill learning produces the largest effects on skill performance, with very high between-study heterogeneity](claims/gamified-learning-skill-performance-largest-effect.md), Chen W.-L 2026
+- SMD = **1.64** (0.96 to 2.32; comparison not stated on the page; k = 10)<br>[In ten randomised trials with nursing students, serious games have a very large average effect on clinical skill that varies widely between trials](claims/gamified-learning-skill-performance-largest-effect.md), Chen W.-L 2026
 - SMD = **1.35** (0.60 to 2.11; comparison: see the claim page)<br>[In the under-18 primary network, Hybrid TGfU-SE, Nonlinear, and Functional games are the only nodes whose estimates versus Control exclude zero,…](claims/tgfu-se-nonlinear-functional-games-beat-control-under18.md), Tian Qi 2026
 - SMD = **1.05** (0.32 to 1.78; comparison: see the claim page)<br>[In the under-18 primary network, Hybrid TGfU-SE, Nonlinear, and Functional games are the only nodes whose estimates versus Control exclude zero,…](claims/tgfu-se-nonlinear-functional-games-beat-control-under18.md), Tian Qi 2026
 - *d* = **0.48** (0.35 to 0.60; comparison: see the claim page; k = 46; also read as memory, attention or executive function)<br>[True experiments with assigned video-game training show a small-to-medium positive effect on information-processing skills (d = 0.48)](claims/true-experiments-training-positive-d048.md), Powers 2013
@@ -1326,7 +1326,7 @@ What published meta-analyses report for each teaching or learning approach, side
 - *d* = **0.28** (−0.83 to 1.39; compared with another active method)<br>[Meta-analysis of three trials finds knowledge scores significantly improved following video demonstrations compared to live demonstrations…](claims/video-demonstration-knowledge-scores-dental-meta-analysis.md), Rawan N. AlKahtani 2025
 - *g* = **0.23** (no interval; compared with another active method; k = 140)<br>[Animation produces a small overall learning advantage over static graphics in multimedia instruction](claims/animation-small-overall-advantage-over-static-graphics.md), BERNEY 2016
 - *d* = **0.85** (0.68 to 1.02; comparison: see the claim page; k = 50; also read as learning outcomes combined)<br>[Cognitive Load Reduction Improves Learning](claims/cognitive-load-reduction-improves-learning.md), Ginns 2006
-- *g* = **0.43** (0.35 to 0.50; comparison: see the claim page; k = 209)<br>[Signaling Improves Learning](claims/signaling-improves-learning.md), Noetel 2022
+- *g* = **0.43** (0.35 to 0.50; comparison: see the claim page; k = 209)<br>[Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](claims/signaling-improves-learning.md), Noetel 2022
 
 </details>
 
@@ -1354,7 +1354,7 @@ What published meta-analyses report for each teaching or learning approach, side
 <details markdown="1">
 <summary><strong>Memory, attention or executive function</strong> <span style="font-weight:400">· 1 review, 1 estimate: 1 without an interval</span></summary>
 
-- *g* = **0.39** (no interval; comparison: see the claim page)<br>[Signaling Improves Learning](claims/signaling-improves-learning.md), Noetel 2022
+- *g* = **0.39** (no interval; comparison: see the claim page)<br>[Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](claims/signaling-improves-learning.md), Noetel 2022
 
 </details>
 
@@ -1362,8 +1362,8 @@ What published meta-analyses report for each teaching or learning approach, side
 <summary><strong>Language or literacy</strong> <span style="font-weight:400">· 3 reviews, 4 estimates: 4 favour it</span></summary>
 
 - *g* = **0.73** (0.54 to 0.91; compared with another active method; k = 22)<br>[Earlier meta-analyses, as reported second-hand, find that glosses improve L2 vocabulary learning and that text-and-picture glosses outperform…](claims/glossing-medium-large-effects-l2-vocabulary.md), Yang 2024
-- *g* = **0.99** (0.60 to 1.38; comparison not stated on the page; k = 15)<br>[Captioning second-language videos produces large benefits for comprehension and vocabulary acquisition](claims/captioning-second-language-videos-large-benefits.md), Noetel 2022
-- *g* = **0.87** (0.58 to 1.15; comparison not stated on the page; k = 10)<br>[Captioning second-language videos produces large benefits for comprehension and vocabulary acquisition](claims/captioning-second-language-videos-large-benefits.md), Noetel 2022
+- *g* = **0.99** (0.60 to 1.38; comparison not stated on the page; k = 15)<br>[Captions improve second-language learners' comprehension and vocabulary from video, by a large amount on average but with wide variation between…](claims/captioning-second-language-videos-large-benefits.md), Noetel 2022
+- *g* = **0.87** (0.58 to 1.15; comparison not stated on the page; k = 10)<br>[Captions improve second-language learners' comprehension and vocabulary from video, by a large amount on average but with wide variation between…](claims/captioning-second-language-videos-large-benefits.md), Noetel 2022
 - *g* = **0.39** (0.26 to 0.51; comparison: see the claim page; k = 39)<br>[Adding relevant pictures or graphics to text improves learning from it, with a small pooled effect on reading comprehension, though whether dual…](claims/dual-coding-improves-learning.md), Guo 2020
 
 </details>
@@ -1371,7 +1371,7 @@ What published meta-analyses report for each teaching or learning approach, side
 <details markdown="1">
 <summary><strong>Motivation, attitudes or satisfaction</strong> <span style="font-weight:400">· 1 review, 1 estimate: 1 without an interval</span></summary>
 
-- *g* = **0.13** (no interval; comparison: see the claim page)<br>[Signaling Improves Learning](claims/signaling-improves-learning.md), Noetel 2022
+- *g* = **0.13** (no interval; comparison: see the claim page)<br>[Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](claims/signaling-improves-learning.md), Noetel 2022
 
 </details>
 
@@ -1380,14 +1380,14 @@ What published meta-analyses report for each teaching or learning approach, side
 
 - *g* = **0.32** (0.16 to 0.48; compared with another active method; k = 132)<br>[Learning with more than two external representations in STEM has advantageous effects on students' cognitive load and performance compared to…](claims/more-than-two-representations-benefit-load-and-performance.md), Rexigel 2024
 - *g* = **0.22** (0.04 to 0.40; comparison not stated on the page; k = 68)<br>[Multimedia design interventions yield small average improvements in cognitive load management (g = 0.22), with personalisation and modality…](claims/design-principles-improve-cognitive-load-management.md), Noetel 2022
-- *g* = **0.25** (no interval; comparison: see the claim page; k = 27; lower is better)<br>[Signaling Improves Learning](claims/signaling-improves-learning.md), Noetel 2022
+- *g* = **0.25** (no interval; comparison: see the claim page; k = 27; lower is better)<br>[Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](claims/signaling-improves-learning.md), Noetel 2022
 
 </details>
 
 <details markdown="1">
 <summary><strong>Learning outcomes combined</strong> <span style="font-weight:400">· 5 reviews, 7 estimates: 5 favour it, 2 without an interval</span></summary>
 
-- *d* = **0.38** (no interval; compared with no treatment or waiting list)<br>[Clear Structure Improves Learning](claims/clear-structure-improves-learning.md), Alpizar 2020
+- *d* = **0.38** (no interval; compared with no treatment or waiting list)<br>[Signals that mark how a material is organised give a small average learning gain in multimedia lessons, while in text they mainly change what is…](claims/clear-structure-improves-learning.md), Alpizar 2020
 - *g* = **0.63** (no interval; compared with another active method; k = 58)<br>[Cognitive Load Reduction Improves Learning](claims/cognitive-load-reduction-improves-learning.md), Schroeder 2018
 - *g* = **0.63** (0.55 to 0.71; compared with another active method; k = 58)<br>[Presenting related material contiguously in space and time yields large learning benefits](claims/contiguity-spatial-temporal-large-learning-benefits.md), Noetel 2022
 - *d* = **0.38** (0.27 to 0.50; compared with another active method)<br>[Across 86 comparisons, spoken text with pictures has a small advantage over printed text with pictures, which falls further after correction for…](claims/spoken-over-printed-text-with-pictures-small-effect-86-comparisons.md), Reinwein 2011
@@ -1607,7 +1607,7 @@ What published meta-analyses report for each teaching or learning approach, side
 
 **Language or literacy**
 
-- ES = **0.34** (no interval; comparison not stated on the page; k = 29)<br>[Process Writing Improves Writing Quality](claims/process-writing-improves-writing-quality.md), Graham 2011
+- ES = **0.34** (no interval; comparison not stated on the page; k = 29)<br>[Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no…](claims/process-writing-improves-writing-quality.md), Graham 2011
 - ES = **0.38** (no interval; comparison: see the claim page)<br>[Teaching writing produced a positive and statistically detectable improvement in the writing of students in Grades 6 to 12 (ES = 0.38)](claims/best-evidence-writing-instruction-es-038.md), Steve Graham 2025
 - ES = **0.13** (no interval; comparison: see the claim page)<br>[Writing-focused approaches improve secondary reading outcomes](claims/writing-focused-approaches-secondary-reading.md), Ariane Baye 2019
 
@@ -1634,7 +1634,7 @@ What published meta-analyses report for each teaching or learning approach, side
 - *g* = **1.05** (no interval; before and after, no control group; k = 105)<br>[Meaning-focused exposure to spoken L2 input yields large vocabulary gains (g = 1.05) in incidental word learning](claims/spoken-input-incidental-l2-word-learning-large-gains.md), de Vos 2018
 - *d* = **0.98** (−0.50 to 2.56; comparison not stated on the page)<br>[Conventional forms of therapy show larger effects on key language and reading outcomes than Fast ForWord, per prior meta-analyses cited by the review](claims/conventional-therapy-larger-effects-than-fast-forword.md), Strong Gemma K 2011
 - *d* = **0.97** (no interval; comparison not stated on the page)<br>[Pairing Contextual Encounters With Explicit Instruction Produces Stronger Vocabulary Outcomes Than Either Alone](claims/pairing-contextual-encounters-with-explicit-instruction-produces-stronger-vocabulary-outcomes-than-either-alone.md), Stahl 1986
-- *d* = **0.50** (no interval; comparison not stated on the page; k = 37)<br>[Vocabulary Instruction Improves Comprehension](claims/vocabulary-instruction-improves-comprehension.md), Elleman 2009
+- *d* = **0.50** (no interval; comparison not stated on the page; k = 37)<br>[Teaching word meanings improves comprehension of texts that contain those words, with little effect on standardised comprehension tests](claims/vocabulary-instruction-improves-comprehension.md), Elleman 2009
 - *d* = **0.30** (no interval; comparison not stated on the page)<br>[Pairing Contextual Encounters With Explicit Instruction Produces Stronger Vocabulary Outcomes Than Either Alone](claims/pairing-contextual-encounters-with-explicit-instruction-produces-stronger-vocabulary-outcomes-than-either-alone.md), Stahl 1986
 - ES = **0.19** (no interval; comparison not stated on the page)<br>[Instruction in language, phonological awareness, and decoding improved performance in the taught domain, while interventions teaching print…](claims/taught-domain-instruction-improves-taught-domain.md), Sarah Herrera 2021
 - *g* = **0.16** (no interval; comparison not stated on the page; k = 43)<br>[Linguistic comprehension instruction shows a small immediate effect on generalized linguistic comprehension outcomes](claims/linguistic-comprehension-instruction-small-immediate-generalized-effect.md), Rogde K 2019
@@ -1924,7 +1924,7 @@ What published meta-analyses report for each teaching or learning approach, side
 <details markdown="1">
 <summary><strong>Language or literacy</strong> <span style="font-weight:400">· 4 reviews, 8 estimates: 4 favour it, 3 unclear, 1 without an interval</span></summary>
 
-- SMD = **2.13** † (0.21 to 4.05; comparison not stated on the page)<br>[In-classroom physical activity breaks significantly improve primary school children's spelling performance](claims/icpab-improve-spelling.md), Peiris D. L. I. H. K 2022
+- SMD = **2.13** † (0.21 to 4.05; comparison not stated on the page)<br>[In a review that found one spelling study, with two intervention arms and 188 primary school children, in-classroom physical activity breaks…](claims/icpab-improve-spelling.md), Peiris D. L. I. H. K 2022
 - SMD = **0.80** (0.21 to 1.39; comparison not stated on the page)<br>[In-classroom physical activity breaks significantly improve primary school children's foreign language learning](claims/icpab-improve-foreign-language.md), Peiris D. L. I. H. K 2022
 - *g* = **0.28** (0.09 to 0.47; comparison not stated on the page)<br>[Acute physical activity improves language performance overall (g = 0.28 multivariate), driven by reading, with no significant effect on spelling…](claims/acute-physical-activity-improves-language-performance.md), Muntaner-Mas A 2024
 - *g* = **0.21** (0.04 to 0.38; comparison not stated on the page)<br>[Acute physical activity improves language performance overall (g = 0.28 multivariate), driven by reading, with no significant effect on spelling…](claims/acute-physical-activity-improves-language-performance.md), Muntaner-Mas A 2024
@@ -2020,12 +2020,12 @@ What published meta-analyses report for each teaching or learning approach, side
 <details markdown="1">
 <summary><strong>Behaviour or engagement</strong> <span style="font-weight:400">· 6 reviews, 6 estimates: 4 favour it, 2 without an interval</span></summary>
 
-- ES = **0.80** (no interval; compared with usual or lecture-based teaching; k = 12)<br>[Teachers' universal classroom management practices significantly reduce problem classroom behavior (mean classroom ES = 0.80, ICC=.05)](claims/universal-classroom-management-reduces-problem-behavior.md), Oliver 2011
+- ES = **0.80** (no interval; compared with usual or lecture-based teaching; k = 12)<br>[Classroom management programmes reduce disruptive behaviour on average, but the size ranges from large in one review to small in randomised…](claims/universal-classroom-management-reduces-problem-behavior.md), Oliver 2011
 - *g* = **0.43** (0.08 to 0.78; compared with mixed controls)<br>[Psychosocial interventions for school refusal behavior produce moderate, statistically significant improvements in school attendance](claims/school-refusal-interventions-improve-attendance-moderate.md), Maynard 2015
 - *g* = **0.82** (0.63 to 1.01; comparison not stated on the page; k = 36)<br>[Psychosocial treatments collectively show a large pooled effect on early disruptive behavior problems in children under 8 (Hedges' g = 0.82)](claims/psychosocial-treatments-large-effect-early-disruptive-behavior.md), Comer Jonathan S 2013
 - ES = **0.76** (no interval; comparison not stated on the page)<br>[First Step to Success has positive effects on external behavior for children at risk for emotional disturbance (average improvement index +28)](claims/first-step-success-positive-external-behavior.md), First Step to Success: WWC Intervention  2012
 - *g* = **0.54** (0.22 to 0.86; comparison not stated on the page)<br>[Psychosocial interventions for school refusal behavior produce moderate, statistically significant improvements in school attendance](claims/school-refusal-interventions-improve-attendance-moderate.md), Maynard 2018
-- *d* = **−0.20** (−0.29 to −0.10; comparison not stated on the page; k = 17; lower is better)<br>[Teachers' universal classroom management practices significantly reduce problem classroom behavior (mean classroom ES = 0.80, ICC=.05)](claims/universal-classroom-management-reduces-problem-behavior.md), Veenman 2018
+- *d* = **−0.20** (−0.29 to −0.10; comparison not stated on the page; k = 17; lower is better)<br>[Classroom management programmes reduce disruptive behaviour on average, but the size ranges from large in one review to small in randomised…](claims/universal-classroom-management-reduces-problem-behavior.md), Veenman 2018
 
 </details>
 
@@ -2212,7 +2212,7 @@ What published meta-analyses report for each teaching or learning approach, side
 - SMD = **1.14** (0.84 to 1.43; compared with usual or lecture-based teaching; k = 15)<br>[BOPPPS teaching significantly improves final examination scores compared with traditional teaching in undergraduate clinical and health education](claims/boppps-improves-final-examination-scores.md), Zhu Jing 2025
 - ES = **1.08** (no interval; compared with usual or lecture-based teaching; k = 26)<br>[Constructivist learning approaches show a large random-effects effect size on academic achievement compared with traditional teaching (ES = 1.0753)](claims/constructivist-approach-achievement-es-1-0753.md), Çetin Semerci 2015
 - SMD = **0.98** (0.21 to 1.75; compared with usual or lecture-based teaching)<br>[Eight new teaching methods (PBL + CBL, PBL + CP, CBL + WeChat, PBL + WeChat, TBL, PBL, PBL + EBM, CBL) each significantly outperform LBL on…](claims/new-methods-outperform-lbl-theoretical-scores.md), Guan Cheng Ye 2025
-- *g* = **0.97** (0.79 to 1.15; compared with usual or lecture-based teaching; k = 54)<br>[Context-based learning has a statistically significant positive overall effect on academic achievement (g=0.970) compared to traditional…](claims/cbl-positive-overall-effect-academic-achievement.md), Tutal 2023
+- *g* = **0.97** (0.79 to 1.15; compared with usual or lecture-based teaching; k = 54)<br>[In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](claims/cbl-positive-overall-effect-academic-achievement.md), Tutal 2023
 - SMD = **0.93** (0.60 to 1.26; compared with usual or lecture-based teaching)<br>[CBL improves medical students' theoretical knowledge scores more than LBL (pooled SMD 0.93, 10 RCTs)](claims/cbl-improves-theoretical-knowledge-smd-0-93.md), Chen Qian 2026
 - ES = **0.84** (no interval; compared with usual or lecture-based teaching; k = 16)<br>[The learning stations technique has a large positive effect on academic achievement compared to traditional teaching](claims/learning-stations-large-effect-achievement.md), Mevlut AYDOGMUS 2019
 - *g* = **0.68** (0.49 to 0.88; compared with usual or lecture-based teaching; k = 15)<br>[Case-based learning yields significantly higher psychology exam scores than lecture-based teaching, with a pooled Hedges' g of 0.68 under a random…](claims/cbl-psychology-exam-scores-pooled-effect.md), Wu Fanghui 2023
@@ -2229,7 +2229,7 @@ What published meta-analyses report for each teaching or learning approach, side
 - ES = **1.34** (0.82 to 1.85; comparison not stated on the page)<br>[Creative thinking (CT) instruction shows a large positive effect on academic success (REM ES = 1.336)](claims/ct-large-effect-academic-success.md), Faysal Özdas 2017
 - *d* = **1.05** (no interval; comparison not stated on the page; k = 20)<br>[CRM training in acute care produces large effects on participants' knowledge (d=1.05)](claims/crm-training-large-knowledge-effect-acute-care.md), O'Dea 2014
 - *g* = **0.84** (0.69 to 0.98; comparison not stated on the page; also read as language or literacy)<br>[AI literacy interventions show a large, statistically significant overall positive effect on student AI literacy outcomes (g = 0.837)](claims/ai-literacy-interventions-large-overall-effect.md), Suya Liu 2026
-- *g* = **0.60** (no interval; comparison not stated on the page; k = 46)<br>[Argumentation Improves Reasoning](claims/argumentation-improves-reasoning.md), Zhou 2023
+- *g* = **0.60** (no interval; comparison not stated on the page; k = 46)<br>[Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](claims/argumentation-improves-reasoning.md), Zhou 2023
 - ES = **0.58** (no interval; comparison not stated on the page; also read as learning outcomes combined)<br>[Mastery learning has an effect of ES = 0.58 across nine meta-analyses in Hattie (2009); an earlier synthesis reported .94 in elementary school,…](claims/mastery-learning-effect-size-levels.md), Guirguis 2017
 - ES = **0.50** (no interval; comparison not stated on the page)<br>[Reconfigured teaching strategy subtopics yield a pooled effect size of ES = 0.497, a medium effect on student achievement](claims/reconfigured-teaching-strategies-pooled-medium-effect.md), Guirguis 2017
 - ES = **0.41** (no interval; comparison not stated on the page; also read as learning outcomes combined)<br>[Behavioral/advance organizers show an effect size of ES = 0.41 that increases with prolonged use](claims/advance-organizers-effect-increases-with-use.md), Guirguis 2017
@@ -2271,8 +2271,8 @@ What published meta-analyses report for each teaching or learning approach, side
 - *g* = **0.83** (0.58 to 1.08; comparison not stated on the page; also read as critical thinking, problem solving or creativity)<br>[Problem posing interventions show a large positive effect on problem-solving skill outcomes (mean Hedges' g = 0.83)](claims/problem-posing-positive-effect-skill-based.md), Roslinda Rosli 2014
 - *g* = **0.77** (0.57 to 0.98; comparison not stated on the page)<br>[Problem posing interventions show a large positive effect on students' levels and kinds of problems posed (mean Hedges' g = 0.77)](claims/problem-posing-positive-effect-ability-based.md), Roslinda Rosli 2014
 - ES = **0.61** (no interval; comparison not stated on the page)<br>[Problem-solving teaching shows a moderately high effect size of ES = 0.61, specifically linked to math skill performance](claims/problem-solving-teaching-moderate-high-effect.md), Guirguis 2017
-- *g* = **0.60** (no interval; comparison not stated on the page; k = 46)<br>[Argumentation Improves Reasoning](claims/argumentation-improves-reasoning.md), Zhou 2023
-- ES = **0.48** (no interval; comparison not stated on the page)<br>[Self Talk Improves Learning And Performance](claims/self-talk-improves-learning-and-performance.md), Hatzigeorgiadis 2011
+- *g* = **0.60** (no interval; comparison not stated on the page; k = 46)<br>[Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](claims/argumentation-improves-reasoning.md), Zhou 2023
+- ES = **0.48** (no interval; comparison not stated on the page)<br>[Self-talk interventions improve performance on tasks, mostly in sport, by a medium amount on average](claims/self-talk-improves-learning-and-performance.md), Hatzigeorgiadis 2011
 - ES = **0.47** (no interval; comparison not stated on the page; k = 17; also read as learning outcomes combined)<br>[Psychological skills training shows a significant overall positive effect on archery players' outcomes (ES = 0.469, characterized as a small effect)](claims/pst-archery-small-positive-overall-effect.md), Eui Jae Kim 2021
 - *g* = **0.23** (no interval; comparison not stated on the page)<br>[Montessori shows positive effects on executive function (g = 0.36) and creativity (g = 0.26) with moderate-quality evidence, and on inner…](claims/montessori-executive-function-creativity-effects.md), Randolph 2023
 - *d* = **0.16** (no interval; comparison not stated on the page; k = 15)<br>[Micro-breaks show no statistically significant effect on overall performance (d = .16)](claims/micro-breaks-no-significant-overall-performance-effect.md), Albulescu P 2022
@@ -2421,6 +2421,6 @@ What published meta-analyses report for each teaching or learning approach, side
 
 ## What is left out
 
-2654 printed estimates that both models labelled a subgroup, sensitivity or non-teaching result, and 412 they labelled differently; 43 are not labelled yet. They are on their claim pages. Other statistics (odds ratios, correlations) are not on this page.
+2652 printed estimates that both models labelled a subgroup, sensitivity or non-teaching result, and 412 they labelled differently; 47 are not labelled yet. They are on their claim pages. Other statistics (odds ratios, correlations) are not on this page.
 
 *Generated by `scripts/build_pooled_estimates.py`; do not edit by hand.*

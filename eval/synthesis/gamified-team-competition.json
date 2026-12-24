@@ -1,0 +1,92 @@
+{
+  "principle": "patterns/gamified-team-competition",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "single-noncompetitive-play-largest-media-effects",
+      "question": "Do learning games and quizzes teach more when players compete than when they do not?",
+      "members": [
+        [
+          "non-competitive-gbl-higher-test-scores-than-competitive",
+          "+"
+        ],
+        [
+          "leaderboard-introduction-24-percent-performance-decline",
+          "+"
+        ],
+        [
+          "competition-improves-post-test-serious-game",
+          "-"
+        ],
+        [
+          "competition-widgets-higher-post-followup-scores",
+          "-"
+        ],
+        [
+          "group-competition-higher-mb-scores-scoring-efficiency",
+          "-"
+        ],
+        [
+          "game-show-increases-tutoring-engagement",
+          "~"
+        ],
+        [
+          "dgbl-competition-higher-achievement",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "tgt-improves-mathematics-understanding",
+      "question": "Do team tournaments and competitive quiz games raise test scores compared with ordinary teaching or not taking part?",
+      "members": [
+        [
+          "tgt-improves-mathematics-communication",
+          "+"
+        ],
+        [
+          "tgt-higher-physics-outcomes-than-conventional",
+          "~"
+        ],
+        [
+          "pharmacotrophy-higher-pharmacology-marks",
+          "+"
+        ],
+        [
+          "mc-duell-no-e-test-learning-effect",
+          "-"
+        ],
+        [
+          "gamified-conventional-no-interaction-pocus",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "competition-increases-motivation-imms",
+      "question": "Does adding competition or a leaderboard raise learners' motivation?",
+      "members": [
+        [
+          "competition-widgets-higher-motivation-ratings",
+          "+"
+        ],
+        [
+          "leaderboards-mixed-motivation-effects",
+          "~"
+        ],
+        [
+          "gamification-mathematics-moderators-nonsignificant",
+          "~"
+        ],
+        [
+          "leaderboard-gamification-no-autonomous-motivation-self-efficacy-effect",
+          "-"
+        ],
+        [
+          "gamification-competition-social-comparison-negative",
+          "~"
+        ]
+      ]
+    }
+  ]
+}

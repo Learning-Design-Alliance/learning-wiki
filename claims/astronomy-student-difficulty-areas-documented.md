@@ -63,8 +63,9 @@ Instructor observations across course offerings on parallax (d = 1/p) and Kepler
 
 ## Discussion
 
-
 ## Related Claims
+
+- [One article, citing earlier literature, names frames of reference as a main cause of students' difficulty interpreting motions in astronomy](referential-change-difficulty-astronomy-students.md) — the general claim this finding bears on, with the studies behind it
 - [Astronomy educators argue that flat textbook diagrams of the lunar phases make the three-dimensional phenomenon harder to understand and obscure the difference between phases and eclipses](bidimensional-schemes-hinder-phase-learning.md) — related
 - [Students commonly misplace stars within the solar system and misinterpret parallax and stellar distances, including trainee science teachers](stars-placed-within-solar-system-misconception.md) — related
 - [Lack of prior knowledge about the astronomy topics worked in the course was the most-cited difficulty, reported by 44% of participants](lack-prior-astronomy-knowledge-main-difficulty.md) — related

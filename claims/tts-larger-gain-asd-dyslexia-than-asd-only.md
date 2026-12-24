@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: The arti
 - [Learning Disabilities and Developmental Differences](../learner-variables/learning-disabilities.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Text-to-speech and read-aloud tools have a significant positive average effect on reading comprehension for students with reading disabilities (d̄ = .35)](tts-read-aloud-positive-average-effect-reading-disabilities.md) — the general claim this finding bears on, with the studies behind it
 - [TTS gains are largest for literal recall and vocabulary questions and smallest for inferential questions, with no significant group × condition interaction for inference items](tts-gain-question-type-pattern.md) — related
 - [Reading-profile subgroups with decoding difficulty show approximately 20-point TTS gains while subgroups without decoding difficulty gain only 5-7 points](tts-gain-varies-reading-profile-subgroups.md) — related
 - [Baseline decoding ability is negatively correlated with TTS comprehension gain (r = −0.47), so children with the weakest decoding benefit most](decoding-negatively-correlates-tts-gain.md) — a broader claim this one bears on

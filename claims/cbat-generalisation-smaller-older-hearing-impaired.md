@@ -41,12 +41,13 @@ Review narrative synthesis comparing generalisation magnitude across participant
 
 ## Discussion
 
-
 ## Learner Variables
 - [Access](../learner-variables/access.md) — predictor: learners who differ on it differ in outcomes
 - [Decoding](../learner-variables/decoding.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Learning ability does not decline with age in healthy older adults](learning-ability-does-not-decline-with-age.md) — the general claim this finding bears on, with the studies behind it
 - [Published evidence for CBAT efficacy in adults with hearing loss is of very-low to moderate quality and is not robust enough to guide intervention](cbat-evidence-quality-not-robust.md) — related
 - [Training set size moderates on-task word recognition gains: larger trained sets (600 words) yielded smaller improvements (about 20%) than smaller sets (150 words; 40–55%)](cbat-set-size-moderates-word-gains.md) — related
 - [Generalisation of CBAT learning to untrained speech intelligibility measures was shown in 11/13 articles but was mixed and small](cbat-generalisation-speech-mixed-small.md) — a broader claim this one bears on

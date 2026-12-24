@@ -62,8 +62,9 @@ Two-way ANOVA with teacher-assigned achievement level of the highest-achieving m
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Scaffolding effectiveness depends on knowledge base: high-guidance scaffolding suits less advanced learners, high-self-regulation scaffolding suits advanced learners](scaffolding-guidance-self-regulation-moderated-by-knowledge-base.md) — the general claim this finding bears on, with the studies behind it
 - [Dyads given a regulation tool with preset goals, hints, prompts and a report template wrote better structured and more complete lab reports than dyads given an empty version of the tool](full-pc-better-lab-reports.md) — related
 - [Dyads given the full Process Coordinator used the regulative tool about three times as long and twice as often as dyads with the empty version](full-pc-more-frequent-prolonged-regulative-tool-use.md) — related
 - [Higher model quality was associated with less goal viewing and note taking, while lab report scores correlated positively with regulative tool use and negatively with helpfile viewing](tool-use-outcome-correlations-diverge.md) — related

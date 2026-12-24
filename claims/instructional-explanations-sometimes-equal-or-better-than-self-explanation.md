@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Self-explanation beats unguided studying for equal time, but instructional explanations, problem solving and retrieval practice can be equally or more effective
-description: Self-explanation beats unguided studying for equal time, but instructional explanations, problem solving and retrieval practice can be equally or more effective
+title: "Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing"
+description: "Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing"
 id: instructional-explanations-sometimes-equal-or-better-than-self-explanation
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-15
 evidence_strength: mixed
 newest_evidence: 2017
-source_checked: 2026-12-05
 sources:
   - id: bethany-rittle-johnson-abbey-m-loehr-2017
     resource: "https://doi.org/10.3758/s13423-016-1079-5"
@@ -37,11 +36,11 @@ sources:
     rigour: 2
 ---
 
-# Self-explanation beats unguided studying for equal time, but instructional explanations, problem solving and retrieval practice can be equally or more effective
+# Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r2` · `q2`–`q3`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` A meta-analysis of six studies comparing self-explanation prompts plus worked examples versus instructional explanations found no effect of condition, with mixed findings across studies. [→ Bethany Rittle-Johnson & Abbey M. Loehr 2017](#bethany-rittle-johnson-abbey-m-loehr-2017)
@@ -92,12 +91,22 @@ and transfer"
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*When is self-explaining worth its extra time, and what can it cost compared with being given an explanation or practising retrieval?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **2 distinct studies** (2 review), `q2`–`q3`, 0 of 2 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*When is self-explaining worth its extra time, and what can it cost compared with being given an explanation or practising retrieval?* This table gathers the studies behind this claim and the 14 narrower claims that bear on it: **12 distinct studies** (7 causal, 4 review, 1 theoretical), `q2`–`q3`, 3 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Bethany Rittle-Johnson & Abbey M. Loehr 2017](https://doi.org/10.3758/s13423-016-1079-5) | q2 / q3 · review · r2 | i? | this claim; [Self-explanation promotes transfer of general patterns but can reduce recall of details an](self-explanation-improves-transfer-reduces-detail-recall.md) (qualifies); [Explaining one's own potentially incorrect ideas can reduce learning, while explaining kno](explaining-own-incorrect-ideas-reduces-learning.md) (qualifies) |
 | [Dunlosky 2013](https://doi.org/10.1177/1529100612453266) | q2 · review · r3 | i? | [Self-explanation substantially increases time on task, raising questions about its efficie](self-explanation-time-on-task-cost.md) (supports) |
+| [DeCaro 2012](https://doi.org/10.1016/j.jecp.2012.06.009) | q3 · causal · r2 | i? | [Self-explanation prompts did not improve learning more than solving additional practice pr](self-explanation-no-benefit-over-extra-practice.md) (supports) |
+| [Garvin Brod 2021](https://doi.org/10.1007/s10648-020-09571-9) | q2 / q3 · review · r3 | i2; i? | [Self-explanation benefits learning across ages, but evidence is mixed for elementary-schoo](self-explanation-mixed-elementary.md) (supports) |
+| [Koedinger 2008](https://doi.org/10.4324/9780203876428-29) | q3 · review · r2 | i? | [Self-explanation support produced no significant difference in Answer-item post-test perfo](answer-items-no-difference-self-explanation-tutor.md) (supports) |
+| [Aleven and & Koedinger 2002](https://doi.org/10.1207/s15516709cog2602_1) | q3 · causal · r2 | i? | [Self-explanation support produced no significant difference in Answer-item post-test perfo](answer-items-no-difference-self-explanation-tutor.md) (supports); [In Experiment 2, with time on task controlled by a 7-hour limit, the Explanation condition](self-explanation-cognitive-tutor-experiment2-time-controlled.md) (qualifies) |
+| [Miller‐Cotto 2026](https://doi.org/10.1111/bjep.12781) | q3 · causal · r2 | i? | [Worked examples with self-explanation prompts did not significantly outperform business-as](we-self-explanation-no-advantage-over-bau.md) (supports) |
+| [Marjolein Versteeg 2019](https://doi.org/10.1007/s10459-018-9858-6) | q3 · causal · r2 | i1 | [Peer instruction outperforms self-explanation in improving comprehension of physiological ](pi-outperforms-se-physiology-comprehension.md) (supports) |
+| [Al Rumayyan Ahmed 2018](https://doi.org/10.1007/s40037-018-0409-x) | q3 · causal · r2 | i1 | [The hypothetico-deductive approach yields slightly better delayed diagnostic accuracy than](hypothetico-deduction-outperforms-small-group-self-explanation-diagnostic-accuracy.md) (supports) |
+| [Killingsworth 2015](https://doi.org/10.18404/ijemst.15600) | q3 · causal · r? | i? | [There were no overall differences between embedded self-explanation and explanatory feedba](no-overall-differences-self-explanation-vs-explanatory-feedback.md) (supports); [After controlling for highest level completed, students in the self-explanation condition ](self-explanation-advantage-near-transfer-controlling-levels.md) (qualifies) |
+| [Beege 2025](https://doi.org/10.1007/s11251-024-09693-5) | q3 · causal · r2 | i? | [Self-explanation prompts in an instructional video do not improve retention or comprehensi](self-explanation-prompts-no-learning-benefit-controlled-time.md) (counts against) |
+| [Koedinger 2012](https://doi.org/10.1111/j.1551-6709.2012.01245.x) | q2 · theoretical · r3 | i? | [Adding self-explanation prompts to tutored practice, without extra time, was reported to p](self-explanation-prompts-improve-transfer.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

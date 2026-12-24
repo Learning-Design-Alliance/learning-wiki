@@ -62,9 +62,10 @@ The review attributes to Fiorella and Kuhlmann (2020) that elaborative statement
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning gains from worked-out examples are substantially predicted by qualitative differences in self-explanation characteristics even when time-on-task is controlled](self-explanation-quality-predicts-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here](generative-processing-improves-learning.md) — related
 - [Whether prompting students to construct explanations during retrieval adds benefit beyond initial free recall is mixed across studies](adding-explanation-prompts-to-free-recall-retrieval-has-mixed-effects.md) — related
-- [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — related
+- [Asking learners why a stated fact is true helps memory in some studies but not others, and evidence from classrooms is limited](elaborative-interrogation-improves-learning.md) — related
 - [Constructive learning beats active and passive learning](constructive-learning-beats-active-passive.md) — a broader claim this one bears on

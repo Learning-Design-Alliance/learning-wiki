@@ -43,8 +43,9 @@ Table 2 panels on publication type and a nine-point risk-of-bias index. Studies 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Publication-bias adjustment via limit meta-analysis lowers the overall STEM benchmarks to 0.14, 0.32, and 0.59](stem-benchmarks-publication-bias-adjusted.md) — the general claim this finding bears on, with the studies behind it
 - [Published studies of simulation games report substantially larger effects than unpublished studies, indicating publication bias](publication-bias-in-simulation-games-research.md) — reports the opposite
 - [Moderators of teachers' growth mindset effects include publication year, world region, publication status, dimensionality, referent, content, and study quality](teacher-growth-mindset-moderators.md) — related
 - [Study quality (risk of bias) and publication year do not moderate the attitude–proficiency association](robustness-null-moderators-quality-year.md) — related

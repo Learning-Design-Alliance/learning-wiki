@@ -43,6 +43,7 @@ In two fourth-year entrepreneurship classes at a university in Taiwan, 128 stude
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](peer-assessment-benefits-assessor.md) — the general claim this finding bears on, with the studies behind it
 - [University students who only reviewed peers' business plans improved more from the second to the third draft than students who only received peer reviews, though no reliable difference was detected from the first to the second](reviewer-role-gains-exceed-author-role-late-rounds.md) — related

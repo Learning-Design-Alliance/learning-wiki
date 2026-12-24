@@ -44,8 +44,9 @@ The report's predictive-power analysis across the five instruments found that "T
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom structure interventions produce significant positive average effects on achievement and engagement and reduce disengagement, with a non-significant effect on competence beliefs](classroom-structure-intervention-average-effects.md) — the general claim this finding bears on, with the studies behind it
 - [All seven dimensions of instructional practice with quantitative data are modestly but significantly related to teachers' value-added scores](observation-dimensions-modestly-significantly-related-to-value-added.md) — related
 - [Eight of ten dimensions of instructional practice are common across all five examined teacher observation instruments](eight-of-ten-dimensions-common-across-five-observation-instruments.md) — related
 - [FFT scores correlated positively with value-added measures, with domain correlations ranging from 0.19 to 0.22 and generally statistically significant](fft-vam-correlations-positive-019-022.md) — related

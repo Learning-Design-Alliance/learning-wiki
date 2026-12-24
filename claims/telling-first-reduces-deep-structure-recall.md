@@ -62,8 +62,9 @@ Experiment 2 ANCOVA with science-achievement covariate replicated the deep-struc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Inventing students transition among contrasting cases far more often than told-then-practicing students, who apply the formula case by case](icc-pairs-transition-among-cases.md) — related
 - [Recalling the deep structure of the first contrasting-cases task predicts later transfer regardless of instructional condition](structural-recall-predicts-transfer.md) — related
 - [The advantage of inventing over telling first does not depend on prior achievement; low-achieving students benefit as much as high-achieving students](icc-benefits-low-and-high-achievers.md) — related

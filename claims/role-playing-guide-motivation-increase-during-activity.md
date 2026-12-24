@@ -43,7 +43,8 @@ Wilcoxon signed rank tests of motivation across stages for the control group (n 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Game-based learning in primary and early secondary STEM education shows moderate positive effects on cognition, motivation, and behaviour compared to traditional classrooms](games-stem-moderate-positive-effects-cognition-motivation-behaviour.md) — the general claim this finding bears on, with the studies behind it
 - [Both the online role-playing game-based guide and the traditional online guide produced significant pretest-to-posttest learning effectiveness gains, with no significant difference between the two groups](game-guide-and-traditional-guide-both-significant-learning-gains.md) — related
 - [The game-based group rated contextual analysis as significantly more helpful than the traditional guide group, whose collaboration focused on task correctness rather than historical context](contextual-analysis-significantly-higher-game-group.md) — related

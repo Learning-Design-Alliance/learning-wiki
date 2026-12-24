@@ -70,8 +70,7 @@ Study 1 distributional analysis shown in Fig. 3: poor (4 or less), average (5-7)
 
 ## Related Claims
 
-- [Students given an instructor-drawn diagram scored significantly worse on two physics problems involving initial and final conditions, with averages lower by roughly 20% than other groups](given-diagram-worse-initial-final-conditions-problems.md) — related
+- [Students given an instructor-drawn diagram scored significantly worse on two physics problems involving initial and final conditions, with averages lower by roughly 20% than other groups](provided-diagrams-worse-electrostatics-quizzes.md) — related
 - [All seven surveyed physics faculty incorrectly predicted that students given diagrams would perform best](faculty-mispredict-diagram-benefit.md) — related
 - [On problem 2, comparison-group students who did not draw a diagram outperformed students given a diagram (p = 0.004)](no-diagram-outperformed-given-diagram-problem2.md) — related
-- [Students provided with diagrams performed significantly worse than prompted and no-support students on two electrostatics quiz problems, with large effect sizes](provided-diagrams-worse-electrostatics-quizzes.md) — related
 - [Instructors nearly always predicted that providing diagrams would help, contrary to the measured outcomes](instructors-mispredict-diagram-provision-benefit.md) — related

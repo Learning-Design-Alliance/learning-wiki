@@ -62,11 +62,12 @@ Study 2 regression on immediate empathy: "The interaction between condition and 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Reading fiction gives at most a very small gain on theory-of-mind and social-cognition tasks, and the single-passage literary-fiction effect did not replicate](reading-literary-fiction-improves-theory-of-mind.md) — the general claim this finding bears on, with the studies behind it
 - [Fiction readers low in emotional transportation became less empathic over one week in both studies](low-transportation-fiction-readers-empathy-decrease.md) — related
 - [Emotionally transported fiction readers became more empathic over one week while control readers did not (Study 1)](transported-fiction-readers-empathy-increase-one-week.md) — related
 - [Fiction-transportation interaction on one-week empathy replicated in Study 2 with a different story, controlling for reading emotions](saramago-fiction-transportation-empathy-replication.md) — related

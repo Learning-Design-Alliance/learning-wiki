@@ -33,6 +33,26 @@
         [
           "minimal-technical-english-limits-training",
           "+"
+        ],
+        [
+          "explicit-vocabulary-instruction-higher-esp-reading-comprehension-than-implicit",
+          "+"
+        ],
+        [
+          "delayed-comprehension-emergence",
+          "~"
+        ],
+        [
+          "comprehension-moderate-effect-hfasd-pilot",
+          "~"
+        ],
+        [
+          "rave-no-text-recall-effect-year1",
+          "-"
+        ],
+        [
+          "top-down-training-no-comprehension-impact",
+          "-"
         ]
       ]
     },
@@ -50,6 +70,62 @@
         ],
         [
           "negotiation-benefit-limited-lower-ability-learners",
+          "~"
+        ],
+        [
+          "cohesion-no-effect-delayed-recall",
+          "-"
+        ],
+        [
+          "complex-task-wording-costs-low-language-proficiency-students-more-in-real-life-mathematics",
+          "+"
+        ],
+        [
+          "linguistic-complexity-increases-ell-math-item-difficulty",
+          "+"
+        ],
+        [
+          "complex-wording-slightly-lowers-success-on-real-life-linear-function-tasks",
+          "~"
+        ],
+        [
+          "simplified-english-accommodation-null-effect",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "linguistic-simplification-positive-learning-outcomes-prior-evidence",
+      "question": "Does easier wording in what learners read or hear improve what they understand?",
+      "members": [
+        [
+          "e2r-format-higher-comprehension-than-hard-to-read",
+          "+"
+        ],
+        [
+          "simplifying-proposal-c-improved-wording-understanding",
+          "+"
+        ],
+        [
+          "readability-revision-gains-nonexistent-insignificant",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "reverse-cohesion-effect-background-knowledge",
+      "question": "Does making the links in a text explicit help every reader, or mainly those who know little about the topic?",
+      "members": [
+        [
+          "prior-knowledge-coherence-interaction-keyword-sorting",
+          "+"
+        ],
+        [
+          "high-coherence-text-greater-multiple-choice-accuracy",
+          "~"
+        ],
+        [
+          "coherence-changes-improve-main-ideas",
           "~"
         ],
         [

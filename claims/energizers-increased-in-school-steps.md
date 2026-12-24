@@ -45,11 +45,12 @@ Quasi-experimental comparison of in-school physical activity among 243 students;
 
 ## Discussion
 
-
 ## Learner Variables
 - [Physical Well-Being](../learner-variables/physical-wellbeing.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Classroom-based physical activity interventions showed no statistically significant pooled effect on children's physical activity levels (SMD = 0.40, CI crossing zero)](classroom-physical-activity-no-effect-overall-pa.md) — the general claim this finding bears on, with the studies behind it
 - [Systematic implementation of Energizers improves on-task behavior during academic instruction in third- and fourth-grade students](energizers-improved-on-task-behavior.md) — related
 - [The least on-task students show the largest improvement after Energizers activities, improving on-task behavior by 20%](energizers-least-on-task-students-largest-gain.md) — related
 - [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related

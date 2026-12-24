@@ -65,5 +65,5 @@ Analysis of the teachers' meetings in cycle A shows method-dominated discussion,
 
 ## Related Claims
 - [Teachers reported using AI within planning-monitoring-evaluation-revision cycles interpreted as teacher-level self-regulation](teacher-self-regulated-reflection-with-ai.md) — related
-- [Studies of mathematics PLC describe participating teachers as changing their collaboration norms, their understanding of mathematics and its teaching, and their ability to design and carry out teaching](plc-participation-changes-teacher-norms-understanding-practice.md) — a broader claim this one bears on
+- [Reviewed studies describe teachers in mathematics learning communities giving students more of the talk and gaining insight into students' mathematical thinking](plc-participation-changes-teacher-norms-understanding-practice.md) — a broader claim this one bears on
 - [Teachers in one community's pre-K-to-kindergarten transition project reported that monthly cross-grade, cross-school meetings built a support network and gave them classroom strategies](pktp-plc-supported-implementation.md) — related

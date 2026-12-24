@@ -14,7 +14,7 @@ grain_size: lesson
 # Worked Examples
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 46 claims (20 for, 23 mixed, 3 against) · 46 studies (29 causal, 6 review, 4 design, 4 theoretical, 3 quant-synthesis), `q1`–`q3` · 11 of 46 report an effect size · 34 claims rest on one study
+> **Evidence** · 48 claims (22 for, 23 mixed, 3 against) · 45 studies (29 causal, 6 review, 4 design, 4 theoretical, 2 quant-synthesis), `q1`–`q3` · 11 of 45 report an effect size · 36 claims rest on one study
 
 ## Description and scope
 
@@ -75,9 +75,14 @@ Ask for three facts when the brief omits them: **what a learner does on a first 
 
 ## The evidence by question
 
-- *Do novices learn more from studying worked examples than from solving the same problems unaided?* [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [+M]
+- *Do novices learn more from studying worked examples than from solving the same problems unaided?* [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](../claims/worked-examples-with-practice-improve-transfer.md) [+M]
 - *For whom: how does the benefit change with prior knowledge?* [Worked-example guidance becomes less effective as learner expertise increases.](../claims/worked-examples-less-effective-with-expertise.md) [~M]
 - *How should learners move from studying examples to solving problems alone?* [Fading out worked solution steps is reported to ease the move from worked examples to problem solving better than example-problem pairs, but a later experiment detected no advantage on transfer](../claims/fading-worked-steps-facilitates-example-to-problem-transition.md) [+M]
+- *Should the steps of an example be set into its diagram or problem statement rather than printed apart from it?* [Split-attention worked examples lose their advantage over conventional practice, while integrated formats restore it](../claims/split-attention-effect-in-worked-examples.md) [~M]
+- *Do learners who study and correct erroneous examples learn more than learners who solve problems?* [Erroneous examples produce significantly higher delayed-test learning gains than problem solving for decimal learning](../claims/erroneous-examples-delayed-learning-gain-decimals.md) [+W]
+- *What should learners do while studying an example, and which examples should they see?* [Students who self-explain worked examples learn more effectively than those who do not, and the quality of self-explanations relates to explaining deep structure](../claims/self-explanation-effect-worked-examples.md) [+M]
+- *Do worked examples still help when learners who solve problems get hints and feedback from a tutor?* [Worked examples benefit learning even compared to tutored problem solving with on-demand guidance, indicating the effect is not an artefact of weak control conditions](../claims/worked-examples-beat-tutored-problem-solving.md) [+W]
+- *After learners have studied examples, does solving a problem beat studying another example?* [No testing effect was found for acquiring problem-solving skills through worked example study across eight experiments](../claims/testing-effect-absent-worked-example-study.md) [~W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -134,7 +139,6 @@ This pattern is scoped to selecting solution support for structured tasks. Open-
 - [Combining tracing with imagining (tracing with closed eyes) reduced problem-solving times compared to no tracing and imagining in worked-example mathematics learning](../claims/tracing-imagining-combination-reduces-solving-times.md) [~W]
 - [Restudy of worked examples invested much less mental effort than testing after four examples, but this difference was not replicated with vocational students](../claims/restudy-effort-lower-after-four-examples.md) [~W]
 - [Worked examples benefit learning even compared to tutored problem solving with on-demand guidance, indicating the effect is not an artefact of weak control conditions](../claims/worked-examples-beat-tutored-problem-solving.md) [+W]
-- [The link between visuospatial working memory and maths performance did not differ significantly between calculation and mathematical reasoning tasks, though only two studies tested reasoning alone](../claims/math-type-no-significant-influence.md) [~W]
 - [Problem solving after acquisition outperformed example study at a one-week delayed posttest but not immediately](../claims/problem-solving-beats-example-study-at-delay.md) [~W]
 - [Worked examples result in better performance than conventional problem solving with no guidance, per prior work cited in the thesis](../claims/worked-examples-better-than-problem-solving-cited.md) [+W]
 - [Students using a Haskell programming tutor rated seeing the complete solution as its most useful feature and the size of its steps lowest](../claims/ask-elle-student-satisfaction-3-4-of-5.md) [~W]

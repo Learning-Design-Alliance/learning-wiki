@@ -14,7 +14,7 @@ grain_size: lesson
 # Teaching with Analogies
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (12 for, 13 mixed, 6 against) · 25 studies (16 causal, 4 qualitative, 2 design, 1 quant-synthesis, 1 review, 1 theoretical), `q1`–`q3` · 5 of 25 report an effect size · 29 claims rest on one study
+> **Evidence** · 33 claims (13 for, 14 mixed, 6 against) · 31 studies (20 causal, 4 qualitative, 2 quant-synthesis, 2 review, 2 design, 1 theoretical), `q1`–`q4` · 8 of 31 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -88,6 +88,14 @@ Ask for three facts when the brief omits them: **which relations of the target t
 | The target has two easily confused quantities | Give each its own mapping row, example and time; do not introduce both in one pass | [Difficulty differentiating potential from voltage](../claims/parallel-mixed-circuits-no-improvement.md) [-W] |
 | Only 15 to 20 minutes are available | Keep one analog and one target relation; keep the mapping, one individual question and one named limit; drop the second analog and learner-built mappings | untested proposal |
 | `workplace` or small-group setting | Have pairs fill the mapping table and then explain the limit to another pair | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do students taught with analogies learn more than students taught in the usual way?* [Detailed analogies produce significantly higher post-test success in learning computer hardware than traditional instruction](../claims/detailed-analogies-improve-computer-hardware-learning.md) [+M]
+- *Does comparing two or more analogous cases improve understanding and transfer more than studying them one at a time?* [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](../claims/comparing-contrasting-cases-improves-learning.md) [+S]
+- *Do learners use an analogous solved problem on their own, or only when they are told or helped to?* [In Gick and Holyoak's radiation-problem studies, most trained participants did not transfer a solution without a hint, but virtually all solved the problem once told to use the earlier one](../claims/hinted-analogical-transfer-spontaneous-failure.md) [~M]
 
 ## Elements and limits
 

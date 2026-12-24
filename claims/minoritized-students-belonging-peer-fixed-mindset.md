@@ -44,7 +44,6 @@ Narrative review attributing this empirical finding to Lee et al. (2025); the re
 
 ## Discussion
 
-
 ## Learner Variables
 - [Belonging](../learner-variables/belonging.md) — outcome: instruction changes it
 - [Identity](../learner-variables/identity.md) — moderator: an instructional effect differs with it
@@ -52,6 +51,8 @@ Narrative review attributing this empirical finding to Lee et al. (2025); the re
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
+
+- [Perceived fixed-ability and stereotyping messages interacted to lower women's sense of belonging, an effect not found for men](entity-stereotyping-erode-women-belonging.md) — the general claim this finding bears on, with the studies behind it
 - [Fixed mindset peer cultures are theorized to suppress help-seeking and peer support, especially for struggling students](fixed-mindset-cultures-suppress-help-seeking.md) — related
 - [Fixed mindset peer cultures are theorized to erode belonging via identity threat, especially for minoritized students](fixed-mindset-peer-culture-identity-threat.md) — related
 - [Mindset-culture mismatch is proposed to lower belonging most for students who strongly endorse a growth mindset](mindset-culture-mismatch-growth-mindset-students.md) — related

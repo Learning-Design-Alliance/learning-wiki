@@ -45,11 +45,12 @@ Quasi-experimental pretest-posttest study with 98 7th graders in three intact cl
 
 ## Discussion
 
-
 ## Learner Variables
 - [Epistemic Beliefs](../learner-variables/epistemic-beliefs.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Quasi-experimental and experimental interventions can positively change epistemic cognition, but the theory-of-change remains unidentified](interventions-change-epistemic-cognition.md) — the general claim this finding bears on, with the studies behind it
 - [Post-test ANOVA on epistemological beliefs showed a statistically significant overall difference among the three groups (F(2,95)=3.593, p=.031)](anova-omnibus-ebs-posttest-significant.md) — related
 - [The authors interpret the six-week intervention length as insufficient for a significant TAM-versus-EETAM difference in epistemological beliefs](six-weeks-insufficient-tam-eetam-difference.md) — related
 - [Interviews found epistemological belief change themes only in the EETAM group (certain knowledge, omniscient authority, innate ability), with no epistemological findings in the TAM group](qualitative-eetam-belief-change-tam-none.md) — related

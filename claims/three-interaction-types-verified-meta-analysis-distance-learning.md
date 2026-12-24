@@ -44,9 +44,10 @@ The chapter reports, citing Bernard et al. (2009), a meta-analysis of distance a
 
 ## Discussion
 
-
 ## Related Claims
-- [Online students value learner-to-instructor engagement strategies most among the three interaction categories](learner-to-instructor-strategies-most-valued-online.md) — a narrower finding that bears on this claim
+
+- [Teaching presence is moderately positively correlated with actual learning in online and blended courses (r = .353)](teaching-presence-moderate-correlation-actual-learning.md) — the general claim this finding bears on, with the studies behind it
+- [In one survey of 155 online students, learner-to-instructor engagement strategies seemed to be the most valued of the three interaction types](learner-to-instructor-strategies-most-valued-online.md) — a narrower finding that bears on this claim
 - [In a survey of 236 blended-learning students, learners readily ranked teacher, student and content interaction, which the authors read as supporting both theses of the Interaction Equivalency Theorem](theorem-theses-confirmed-by-survey.md) — related
 - [Attending to students' experiences and three interaction types is proposed as a route to more equitable online courses](equitable-online-courses-through-interaction-design.md) — a narrower finding that bears on this claim
 - [University language students ranked the teacher as most important in traditional language courses but gave more weight to interaction with other students in the blended course they were taking](blended-experience-shifts-priority-to-student-interaction.md) — a narrower finding that bears on this claim

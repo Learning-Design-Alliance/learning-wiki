@@ -43,8 +43,9 @@ SEM analysis in the 1435-student survey found teaching presence predicted cognit
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching presence is moderately positively correlated with actual learning in online and blended courses (r = .353)](teaching-presence-moderate-correlation-actual-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Cognitive presence was positively related to learning engagement and mediated relationships of teaching presence (full) and self-regulation (partial) with engagement](cognitive-presence-direct-and-mediation-engagement.md) — a broader claim this one bears on
 - [In a cross-sectional survey analysed with SEM, self-efficacy's direct path to learning engagement was non-significant, and its association with engagement ran indirectly through self-regulation, teaching presence and cognitive presence (statistical mediation, which cannot show cause)](self-efficacy-engagement-fully-mediated.md) — related
 - [Self-efficacy for learning was positively related to teaching presence, self-regulation, and cognitive presence among Korean undergraduates during COVID-19](self-efficacy-positive-relationships-presences-self-regulation-covid.md) — related

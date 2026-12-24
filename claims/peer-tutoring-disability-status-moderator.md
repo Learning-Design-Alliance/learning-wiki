@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: The arti
 - [Learning Disabilities and Developmental Differences](../learner-variables/learning-disabilities.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Peer tutoring has a statistically significant immediate effect on both academic and social-behavioral outcomes for at-risk students and students with disabilities, with a larger effect on academic outcomes](peer-tutoring-significant-academic-social-effects-sced.md) — a broader claim this one bears on
 - [Peer tutoring effects vary substantially between students, and gender, age, study quality and disability did not explain a significant part of that variation](peer-tutoring-between-case-heterogeneity-moderators.md) — related
 - [Peer tutoring effects were estimated to be smaller for male than for female students, but the gender difference was not statistically significant](peer-tutoring-gender-moderator-males-less-effective.md) — related

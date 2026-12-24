@@ -45,6 +45,8 @@ Descriptive analysis of Engagement and Cognitive Clarity Questionnaire responses
 Problems in the article itself, found on checking this page against it: Abstract and results contradict each other: performance M 7.21 vs 5.83, d=.89 (abstract) against 18.35 vs 14.70, d=.96 (Table 4); interaction F=4.31 favouring high-proficiency students (abstract) against F=8.31 favouring low-proficiency students (Table 5). Error df of 71 and 74 in the regression and MANOVA do not fit n=160.
 
 ## Related Claims
+
+- [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Culturally familiar word problems predict higher self-reported engagement, lower self-reported anxiety and greater perceived relevance](cultural-familiarity-predicts-engagement-anxiety-relevance.md) — related
 - [Culturally familiar mathematics word problems produce significantly higher problem-solving accuracy than culturally unfamiliar problems in multilingual Ghanaian classrooms](culturally-familiar-word-problems-higher-math-performance.md) — related
 - [Students report higher test anxiety when tests seem difficult, are presented as consequential, or are of an unfamiliar kind](perceived-difficulty-evaluative-tests-higher-test-anxiety-meta.md) — related

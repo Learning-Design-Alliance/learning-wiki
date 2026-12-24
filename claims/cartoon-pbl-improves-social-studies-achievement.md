@@ -44,8 +44,11 @@ Two intact fourth-grade classes with similar pre-test scores were randomly assig
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL has a high positive effect on science academic achievement compared to traditional instruction (random-effects g = 1.009)](pbl-high-effect-science-achievement-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
+
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 - [After seven weeks of cartoon-supported problem-based learning, a fourth-grade class rated its own problem-solving skills higher than a comparison class did](cartoon-pbl-improves-problem-solving-perceptions.md) — related
 - [Concept-cartoon-based teaching significantly increased seventh graders' critical thinking scores within the experimental group](concept-cartoons-increase-cct-x-experimental-group.md) — related
 - [Students in a large biochemistry course using tutor-less PBL showed a statistically significant ~13% improvement in generic problem-solving test scores over one term, while control courses without PBL showed no significant change](tutor-less-pbl-large-classroom-improves-generic-problem-solving.md) — related

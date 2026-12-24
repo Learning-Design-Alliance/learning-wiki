@@ -31,6 +31,132 @@
           "~"
         ]
       ]
+    },
+    {
+      "hub": "online-tutorials-outperform-control-database-searching",
+      "question": "Does teaching people how to search a database or the web make their searches better?",
+      "members": [
+        [
+          "medline-searching-intervention-fewer-errors",
+          "+"
+        ],
+        [
+          "analytical-strategy-training-improves-online-reading-performance",
+          "+"
+        ],
+        [
+          "training-impact-higher-evaluation-than-search",
+          "~"
+        ],
+        [
+          "sourcing-intervention-improves-search-queries",
+          "+"
+        ],
+        [
+          "training-improves-search-engine-application",
+          "+"
+        ],
+        [
+          "information-skills-elective-task-gains",
+          "+"
+        ],
+        [
+          "online-ebm-course-domain-gains",
+          "+"
+        ],
+        [
+          "modest-search-appraisal-gains",
+          "~"
+        ],
+        [
+          "single-workshop-no-literature-searching-gain",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "single-workshop-no-literature-searching-gain",
+      "question": "Is one short workshop enough to teach people to find and appraise research evidence?",
+      "members": [
+        [
+          "ebm-workshop-no-test-score-effect",
+          "+"
+        ],
+        [
+          "ebd-education-improves-critical-appraisal-dental-students",
+          "~"
+        ],
+        [
+          "medline-searching-intervention-fewer-errors",
+          "-"
+        ],
+        [
+          "online-tutorials-outperform-control-database-searching",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "civic-online-reasoning-instruction-improves-evaluation",
+      "question": "When the objects are online sources, which criteria should learners be taught to judge them by?",
+      "members": [
+        [
+          "course-embedded-modules-improve-credibility-scores",
+          "+"
+        ],
+        [
+          "lateral-reading-increased-post-intervention",
+          "+"
+        ],
+        [
+          "surface-strategies-declined-after-modules",
+          "+"
+        ],
+        [
+          "gains-robust-to-test-form-order",
+          "+"
+        ],
+        [
+          "ai-media-literacy-program-large-posttest-gains",
+          "+"
+        ],
+        [
+          "checklist-evaluation-ineffective-online",
+          "~"
+        ],
+        [
+          "collaborative-evidence-critique-shifts-students-toward-procedural-objectivity",
+          "~"
+        ],
+        [
+          "sourcing-intervention-improves-credibility-judgments-written-products",
+          "+"
+        ],
+        [
+          "video-explicit-instruction-justifying-credibility",
+          "+"
+        ],
+        [
+          "video-explicit-instruction-questioning-credibility",
+          "+"
+        ],
+        [
+          "video-explicit-instruction-confirming-null",
+          "~"
+        ],
+        [
+          "training-impact-higher-evaluation-than-search",
+          "+"
+        ],
+        [
+          "info-literacy-curricula-mixed-results",
+          "~"
+        ],
+        [
+          "analytical-strategy-training-improves-online-reading-performance",
+          "+"
+        ]
+      ]
     }
   ]
 }

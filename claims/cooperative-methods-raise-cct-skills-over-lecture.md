@@ -66,6 +66,8 @@ Cohen d effect sizes printed in Table 1 for the CCT gains: "d = 0.91 d = 1.13 d 
 Problems in the article itself, found on checking this page against it: The Jigsaw versus Group Investigation test is printed as t(110), but the two groups hold 71 students (df 69).
 
 ## Related Claims
+
+- [Collaborative problem-solving significantly improves students' critical thinking overall (ES = 0.82)](collaborative-problem-solving-improves-critical-thinking-overall.md) — the general claim this finding bears on, with the studies behind it
 - [From pre-test to post-test, explanation and flexibility scores rose in a Jigsaw class, evaluation, synthesis and creativity scores rose in a Group Investigation class, and flexibility and originality scores fell in a lecture class](skill-specific-cct-gains-jigsaw-group-investigation.md) — a narrower finding that bears on this claim
 - [No significant overall difference in critical and creative thinking skills between the Jigsaw and Group Investigation methods](no-cct-difference-jigsaw-group-investigation.md) — related
 - [Cooperative learning, with or without concept maps, produced significantly greater critical and creative thinking gains than lecturing over one semester in higher education](cl-greater-cct-gains-than-lecture.md) — a broader claim this one bears on

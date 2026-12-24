@@ -43,8 +43,9 @@ Quasi-experimental pretest-posttest non-equivalent control group study; three SM
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](guidance-improves-inquiry-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [ILL-3 produced the highest normalized gain in process skills (0.62) compared with ILL-2 (0.58) and ILL-4 (0.35)](ill3-highest-gain-score-process-skills.md) — possibly the same claim (merge candidate)
 - [Inquiry learning Level 3 is more effective than Level 4 in improving process skills, with no significant difference between Levels 2 and 3](ill3-more-effective-than-ill4-process-skills.md) — a narrower finding that bears on this claim
 - [Students' science skills and experience being matched to the instruction level explains why ILL-3 was most effective](matching-inquiry-level-to-student-competence.md) — related

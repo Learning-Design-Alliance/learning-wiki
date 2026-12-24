@@ -44,8 +44,9 @@ Comparison of each group's multiple-choice results with its essay structural inf
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Grade 7 students' sorting of history terms, done one month after the unit exam, overlapped more with an expert's network when their earlier lesson and unit test scores were higher](sorting-overlap-correlates-classroom-test-scores.md) — the general claim this finding bears on, with the studies behind it
 - [Virtual simulation-based assessment performance correlates positively but weakly with final multiple-choice examination score (r = 0.31)](weak-correlation-virtual-sba-mce.md) — related
 - [At the individual level, VR learners' essay knowledge networks were the most similar to the expert ground-truth model, significantly more similar than PowerPoint learners' networks](vr-individual-essay-networks-closest-to-expert.md) — related
 - [SCT performance was not correlated with multiple-choice factual knowledge performance (r = 0.11)](sct-uncorrelated-with-mcq-performance.md) — related

@@ -81,11 +81,12 @@ Simple ANOVA follow-up on amotivation within each group; the article reports amo
 
 ## Discussion
 
-
 ## Learner Variables
 - [Motivation](../learner-variables/motivation.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [In a review's highest-rated studies, all seven that addressed it found that gamification improves intrinsic motivation](gamification-improves-intrinsic-motivation-review.md) — the general claim this finding bears on, with the studies behind it
 - [Teachers rated primary pupils' commitment to learning dance higher in grade levels taught with gamified exergaming than in those taught the traditional way](gamified-exergaming-better-commitment-behaviour-learning.md) — related
 - [Primary pupils in grade levels taught dance with gamified exergaming scored higher on a rhythmic motor skill exam than those taught it the traditional way](gamified-exergaming-better-rhythmic-motor-skill.md) — related
 - [A gamified exergaming intervention improves basic psychological needs in primary-school PE compared with a traditional didactic intervention](gamified-exergaming-improves-basic-psychological-needs-pe.md) — related

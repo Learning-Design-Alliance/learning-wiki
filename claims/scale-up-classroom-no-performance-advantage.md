@@ -61,9 +61,10 @@ Linear regression on postcourse knowledge from the same two-section study found 
 
 ## Discussion
 
-
 ## Related Claims
-- [Content knowledge increased significantly across the semester in both classroom types, with the Traditional section showing greater gains](content-knowledge-gains-both-sections.md) — possibly the same claim (merge candidate)
+
+- [In English primary schools, pupils' yearly progress is associated with the physical features of their classrooms](classroom-design-affects-learning-progress.md) — the general claim this finding bears on, with the studies behind it
+- [Content knowledge rose significantly across the semester in both a traditional and a SCALE-UP active-learning classroom, with no significant difference in gains between them](content-knowledge-gains-both-sections.md) — possibly the same claim (merge candidate)
 - [Individual and group effort did not differ between students in the SCALE-UP–type and Traditional classrooms](effort-comparable-across-classroom-types.md) — related
 - [Prior knowledge and individual effort, not classroom type, predict postcourse content knowledge](prior-knowledge-effort-predict-post-knowledge.md) — possibly the same claim (merge candidate)
 - [Pre-service teachers taught with flipped learning scored significantly higher than lecture-taught peers on the first, second and final exams, but not on final grade](flipped-learning-higher-exam-scores-preservice-teachers.md) — related

@@ -48,5 +48,5 @@ Theoretical argument in the Discussion, drawing on Cronbach (1951) and Schmitt (
 ## Related Claims
 - [Adding items to a knowledge test can increase reliability without requiring the added items to be redundant with existing items](adding-items-increases-reliability-without-redundancy.md) — related
 - [A high Cronbach's alpha across items measuring distinct knowledge aspects indicates the test is not working as intended](high-alpha-indicates-domain-knowledge-test-failure.md) — related
-- [Cronbach's alpha does not generally indicate the reliability of knowledge tests because knowledge is a heterogeneous construct](alpha-not-reliability-knowledge-tests.md) — related
+- [A commentary argues that a low Cronbach's alpha on a test of heterogeneous knowledge need not mean high measurement error](alpha-not-reliability-knowledge-tests.md) — related
 - [The seven-item AR usability questionnaire showed high internal consistency (α = 0.97) that may reflect item redundancy](ar-usability-questionnaire-high-alpha-redundancy.md) — a narrower finding that bears on this claim

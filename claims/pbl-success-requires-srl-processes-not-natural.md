@@ -52,6 +52,6 @@ The article's abstract states the premise of the paper: PBL success depends on s
 ## Related Claims
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — a broader claim this one bears on
 - [Deeper co-leadership emerges when staff support lets partners progressively take on responsibility, but recedes when staff carry the process](calibrated-support-co-leadership.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
-- [Project-based learning improves achievement](project-based-learning-improves-achievement.md) — related
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — related
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — related
 - [Engagement with continuous personal and professional development sustains teachers' motivation](continuous-personal-professional-development-sustains-teacher-motivation.md) — related

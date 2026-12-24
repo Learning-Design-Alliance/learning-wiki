@@ -99,11 +99,30 @@ Undergraduates in an academic writing course were randomised to feedback on an e
 
 > "The two feedback conditions were statistically equivalent within a prespecified equivalence margin of ±0.35 standard deviations."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does feedback from a teacher improve work and later test scores more than feedback from an AI model?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **6 distinct studies** (6 causal), `q2`–`q3`, 2 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Er 2024](https://doi.org/10.1111/bjet.13558) | q3 · causal · r1 | i? | this claim |
+| [Weidlich et al. 2025](https://doi.org/10.1016/j.caeo.2025.100300) | q3 · causal · r2 | i3 · large effect, d = 0.82, for argumentation quality | this claim |
+| [Deriba et al. 2026](https://doi.org/10.1007/s10209-025-01268-6) | q2 / q3 · causal · r1 | i? | this claim; [Students who received instructor feedback scored higher on a delayed accessibility exam th](instructor-feedback-beats-ai-feedback-delayed-accessibility-exam.md) (supports); [Revised accessibility-audit assignment scores did not differ significantly between student](ai-feedback-comparable-short-term-accessibility-assignment.md) (qualifies) |
+| [Liu & Shi 2026](https://doi.org/10.3389/fpsyg.2026.1918748) | q3 · causal · r2 | i0 · negligible difference between AI and teacher, d = 0.01 | this claim |
+| [Escalante 2023](https://doi.org/10.1186/s41239-023-00425-2) | q2 · causal · r1 | i? | [AI-generated (GPT-4) feedback produced no greater linguistic progress than human tutor fee](gpt4-feedback-no-superior-linguistic-progress-enl.md) (qualifies) |
+| [Pardos ZA 2024](https://doi.org/10.1371/journal.pone.0304013) | q3 · causal · r2 | i? | [Learning gains from ChatGPT-generated hints were not statistically significantly different](chatgpt-gains-equivalent-human-tutor-hints.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 Studies of teacher and AI feedback do not agree. Teacher feedback did better on lab scores in this small programming trial, on argumentation and form (not content) in a written assignment, and on an exam two months later in a web development course, where the revised assignment itself did not differ. In the largest trial, with feedback matched in length and criteria, essay revisions were equivalent. The differences may lie in how the AI feedback was produced, the task and the timing of the test; no study here separates these.
 
 ## Related Claims
+
+- [ITS substitution: meta-analyses find no significant cognitive learning differences between ITS and human tutoring or small-group instruction](its-substitution-equivalent-to-human-tutoring.md) — the general claim this finding bears on, with the studies behind it
+
+- [AI-generated feedback was statistically equivalent to teacher feedback on revised-essay quality within a prespecified ±0.35 SD margin](ai-feedback-equivalent-to-teacher-on-performance.md) — the general claim this finding bears on, with the studies behind it
 - [GPT-4 outperformed GPT-3.5 and human instructors in producing feedback containing effective feedback components such as feeding-up and process-level information](gpt4-outperforms-on-effective-feedback-components.md) — related
 - [Learners receiving ChatGPT-generated hints showed statistically significant learning gains compared to a no-hint control in an online mathematics tutoring experiment](chatgpt-hints-significant-gains-versus-control.md) — related
 - [Personalized ChatGPT-supported feedback in an augmented-reality quantum physics laboratory improved learning outcomes and directed visual attention](chatgpt-ar-lab-feedback-improves-outcomes.md) — related

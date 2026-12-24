@@ -43,8 +43,9 @@ Post-test performance comparison across the same three groups (N = 192): ANOVA g
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual simulations and mannequins or real persons show no significant difference in fostering clinical reasoning, but the evidence is inconclusive](vs-mannequin-rp-no-difference-clinical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Nursing student groups whose education included vSim showed larger knowledge gains than the HFS-only group in pediatric asthma care](vsim-groups-larger-knowledge-gains-than-hfs-only-asthma.md) — related
 - [Nursing student groups whose education included vSim showed larger confidence-in-practice gains than the HFS-only group](vsim-groups-larger-confidence-gains-than-hfs-only.md) — related
 - [In performance subcategories, the HFS-only group scored higher than both other groups in assessment and education, while implementation showed no significant difference](hfs-only-highest-assessment-education-performance-subcategories.md) — a narrower finding that bears on this claim

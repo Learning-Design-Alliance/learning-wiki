@@ -43,8 +43,9 @@ Preliminary evaluation in a junior-senior level quantum mechanics course: the co
 
 ## Discussion
 
-
 ## Related Claims
+
+- [All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations](tutorials-beat-traditional-recitations.md) — the general claim this finding bears on, with the studies behind it
 - [Junior-senior level QM classes using concept tests as peer instruction tools significantly outperform a traditionally taught comparison class on a conceptual quiz](qm-concept-tests-outperform-traditional-instruction.md) — related
 - [Students who used concept tests and QuILTs did not deteriorate on the QMS after a full second QM semester that did not cover the surveyed content](qms-performance-retained-after-semester.md) — related
 - [On quantum measurement questions, a traditionally taught comparison group averaged 26%, while students given concept tests averaged 68% and then 91% after the measurement QuILT](quilt-concept-tests-improve-quantum-measurement-scores.md) — possibly the same claim (merge candidate)

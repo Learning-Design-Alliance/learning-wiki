@@ -43,8 +43,11 @@ Moderation analysis (RQ2) found a timepoint × prompt condition × DRC score int
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students with lower cognitive abilities and prior knowledge are less capable of self-regulating their learning and require more instructional support, known as the expertise-reversal effect](expertise-reversal-effect-self-regulation-support.md) — the general claim this finding bears on, with the studies behind it
+
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Anticipatory self-explanation prompts led to larger gains in diagnostic strategy description scores than retrospective prompts for apprentices with higher prior knowledge](prior-knowledge-moderates-prompt-direction-strategy-description.md) — related
 - [Lower-prior-knowledge apprentices experienced higher germane cognitive load when learning with retrospective prompts than with anticipatory prompts](retrospective-prompts-higher-germane-load-low-prior-knowledge.md) — related
 - [Anticipatory self-explanation prompts induced lower extraneous cognitive load than retrospective prompts](anticipatory-prompts-lower-extraneous-load.md) — related

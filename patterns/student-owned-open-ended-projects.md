@@ -14,7 +14,7 @@ grain_size: course
 # Student-Owned Open-Ended Projects
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (19 for, 7 mixed, 3 against) · 22 studies (11 design, 9 qualitative, 2 associational), `q1`–`q2` · 0 of 22 report an effect size · 29 claims rest on one study
+> **Evidence** · 32 claims (22 for, 7 mixed, 3 against) · 24 studies (11 design, 9 qualitative, 2 associational, 1 causal, 1 review), `q1`–`q3` · 2 of 24 report an effect size · 32 claims rest on one study
 
 ## Description and scope
 
@@ -83,6 +83,14 @@ Ask for three facts when the brief omits them: **what the block is for** (experi
 | Students work in groups of several | Pair a division of labour with shared planning sessions, and ask each member for an individual account | [Division of labour with collective brainstorming](../claims/division-of-labor-collective-brainstorming-balance-ownership.md) [+W] |
 | Students already report heavy workloads | Rescope at a check-in and publish the time expected | [Concerns about time demands and scope](../claims/student-feedback-am-course-scope-concerns.md) [-W] |
 | The block is graded and high stakes | Grade the proposal, milestones and an individual explanation as well as the product | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do students in open-ended or inquiry labs end up thinking about experiments more as experts do than students in guided labs?* [Students in courses using open-ended lab activities score significantly higher on postinstruction E-CLASS than students in guided-lab-only courses](../claims/open-ended-labs-higher-post-eclass.md) [+W]
+- *Does giving learners a choice raise their interest and motivation?* [Providing meaningful choice during a lesson increases perceived autonomy and triggered situational interest in undergraduates learning statistics](../claims/choice-increases-autonomy-triggered-situational-interest.md) [+M]
+- *Does doing real research inside a course build scientific skills more than a traditional lab course?* [CUREs develop students' critical thinking, experimental design, and quantitative analysis skills and provide a more inclusive research environment](../claims/cures-develop-skills-inclusive-environment.md) [+M]
 
 ## Elements and limits
 

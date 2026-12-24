@@ -46,7 +46,7 @@ A narrative discussion article with no systematic review method. In its discussi
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How many people who enrol in an open online course finish it, and where do they stop?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 associational, 1 review, 1 theoretical), `q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How many people who enrol in an open online course finish it, and where do they stop?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **11 distinct studies** (4 review, 4 associational, 1 theoretical, 1 qualitative, 1 causal), `q1`–`q2`, 0 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -54,6 +54,13 @@ A narrative discussion article with no systematic review method. In its discussi
 | Karen Cator 2014 | q2 · theoretical · r2 | i? | [A University of Pennsylvania study found only about half of MOOC registrants viewed a lect](mooc-completion-four-percent.md) (supports) |
 | Jia Frydenberg 2007 | q2 · associational · r2 | i? | [Online attrition during Orientation Week is twice that of onground classes' first week](orientation-week-attrition-double-online.md) (qualifies) |
 | [Steven S. Christensen & Jonathan S. Spackman 2017](https://doi.org/10.9743/jeo.2017.14.2.7) | q2 · associational · r1 | i? | [A single Tipping Point explains dropout patterns in only about a quarter of online courses](tipping-point-hypothesis-insufficient-online-dropout.md) (qualifies) |
+| [Lim 2017](https://doi.org/10.48550/arxiv.1708.08743) | q2 · review · r2 | i? | [MOOC dropout rates are very high, with reported rates of 80-95% at Stanford, MIT and UC Be](mooc-dropout-rates-80-95-percent.md) (supports) |
+| [Alshehri 2021](https://doi.org/10.1007/s40593-021-00246-2) | q2 · associational · r2 | i? | [MOOC certificate purchasing is rare: under 1% of enrolled learners purchase, with completi](mooc-purchase-rate-under-one-percent.md) (supports) |
+| [Longhini Jessica 2021](https://doi.org/10.1016/j.nedt.2021.104812) | q2 · review · r2 | i? | [Healthcare MOOCs reach massive, multinational audiences but suffer very high dropout rates](mooc-healthcare-massive-audience-high-dropout.md) (supports) |
+| [Berman A.H. 2017](https://doi.org/10.1007/s40596-017-0706-4) | q2 · qualitative · r2 | i? | [Of 19,236 MOOC enrollees, 2317 completed the stress virtual patient and 1640 the sleep vir](vp-mooc-participation-rates.md) (supports) |
+| [Eccleston 2019](https://doi.org/10.1038/s41539-019-0042-4) | q2 · causal · r1 | i? | [The UDMOOC reaches a learner demographic unlike typical MOOC cohorts, with a 42% completio](udmooc-reaches-underserved-demographics-42-percent-completion.md) (counts against) |
+| [Gerhard Hellstern 2024](https://doi.org/10.1140/epjqt/s40507-024-00270-w) | q2 · associational · r1 | i? | [38% of course learners successfully completed their quantum MOOC, and over 80% of exam par](openhpi-quantum-mooc-completion-and-exam-pass-rates.md) (counts against) |
+| [Mohd Amiruddin Mohd Kassim 2025](https://doi.org/10.2196/64773) | q1 · review · r2 | i? | [In a large psychiatry MOOC on CBT, average weekly test scores rose slightly from the first](psychiatry-mooc-cbt-score-gains-low-completion.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -63,7 +70,7 @@ A narrative discussion article with no systematic review method. In its discussi
 - [A University of Pennsylvania study found only about half of MOOC registrants viewed a lecture and only about four percent finished a course entirely](mooc-completion-four-percent.md) — a narrower finding that bears on this claim
 - [Guo et al. found engagement depends on video production style: short videos, talking heads on slides, Khan-style drawing more engaging than slides or coding, classroom recording weak online](guo-video-style-engagement-findings.md) — related
 - [MOOC video engagement declines with video length, with median engagement under half the duration for videos longer than nine minutes](mooc-engagement-declines-with-video-length.md) — related
-- [Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall](human-embodiment-video-presence-effects.md) — related
+- [Showing the instructor in a video made no reliable difference to learning in most studies, though one small study with very short lectures found higher scores, and learners preferred human to robot presenters](human-embodiment-video-presence-effects.md) — related
 - [Median student engagement with MOOC videos falls sharply as video length increases beyond 6 minutes](video-length-mooc-engagement-declines.md) — related
 - [MOOCs failed to deliver on their proponents' promises of transforming higher education, a 2017 commentary argues](moocs-failed-to-deliver-on-promises.md) — a broader claim this one bears on
 - [Viewing of the personalized AI videos declined sharply across the quarter, with views of the first week-9 video set suggesting fewer than 10% of the course population was watching voluntarily by the end of the course](video-views-declined-across-quarter.md) — a narrower finding that bears on this claim

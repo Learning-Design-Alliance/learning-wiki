@@ -43,8 +43,9 @@ Descriptive normalized-gain comparison for the low initial-ability category in t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Grade-10 mathematics learning outcomes are higher under the concept attainment model than under direct instruction](concept-attainment-higher-math-outcomes-than-direct.md) — the general claim this finding bears on, with the studies behind it
 - [High-initial-ability students gained more in mathematical critical thinking under the concept attainment model than under conventional learning](cam-high-ability-gain-advantage.md) — related
 - [University students taught with the concept attainment model showed a better increase in mathematical critical thinking ability than students taught with conventional learning](cam-higher-critical-thinking-gain-than-conventional.md) — a broader claim this one bears on
 - [Intermediate-initial-ability students gained more in mathematical critical thinking under the concept attainment model than under conventional learning](cam-intermediate-ability-gain-advantage.md) — related

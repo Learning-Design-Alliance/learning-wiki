@@ -44,8 +44,9 @@ Synthesis of Wu and Guerra's (2017) and Wall's (2016) studies within the meta-sy
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Following school-wide Double Check professional development, all teachers reported improved culturally responsive teaching self-efficacy, multicultural efficacy, behavior management self-efficacy, and lower stress](double-check-pd-improves-teacher-efficacy-prepost.md) — the general claim this finding bears on, with the studies behind it
 - [A meta-synthesis names short placements and mentors unprepared for linguistically relevant teaching as limits on service-learning with ELLs](sl-duration-and-mentor-moderators.md) — related
 - [SL experiences enable PSTs to recognize ELLs' cultural capital as an educational resource](sl-recognition-of-cultural-capital.md) — related
 - [In 11 of 12 studies synthesised, preservice teachers showed greater awareness of diverse learners after service-learning placements with ELLs](sl-with-ells-heightens-pst-awareness.md) — related

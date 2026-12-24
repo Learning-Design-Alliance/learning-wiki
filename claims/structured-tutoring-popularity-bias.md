@@ -43,8 +43,9 @@ Systematic review vote-counting analysis comparing element frequency in effectiv
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Randomized trials of tutoring programs yield a pooled effect of 0.42 SD on student achievement across the full meta-analytic sample](tutoring-pooled-effect-042sd-full-sample.md) — the general claim this finding bears on, with the studies behind it
 
 - [Training parents to provide homework support was the most frequent common practice element in effective OSTA interventions for reading, and all 11 interventions using it were effective](homework-support-highest-fv-osta-reading.md)
 - [Training in parental school involvement at home, positive reinforcement, psychoeducation, and use of explicit goals showed positive frequency values across reading, math, and GPA outcomes](parental-involvement-positive-fv-all-outcomes.md)

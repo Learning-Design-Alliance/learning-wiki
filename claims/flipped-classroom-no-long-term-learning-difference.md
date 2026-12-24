@@ -43,8 +43,9 @@ Eight-month delayed retention test (ten questions, two per topic area) in the cl
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classroom shows increased short-term summative test scores compared to traditional classroom, but long-term effects are insignificant](flipped-classroom-short-term-score-gains-long-term-insignificant.md) — the general claim this finding bears on, with the studies behind it
 - [Six months after flipped seminars, students retained more topic knowledge than conventionally taught students](fc-six-month-long-term-retention.md) — related
 - [Learning cycle approach-based teaching produced higher retention test scores eight months after implementation](learning-cycle-higher-retention-8-months.md) — reports the opposite
 - [No statistically significant difference in retention of course content among flipped classroom, jigsaw, and lecture groups six weeks after the intervention](no-retention-difference-three-methods.md) — related

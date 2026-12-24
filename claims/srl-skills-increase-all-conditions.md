@@ -44,9 +44,10 @@ Randomised trial with 84 undergraduates at one Dutch university, in which all fo
 
 ## Discussion
 
-
 ## Related Claims
-- [Monitoring support delivered via a scripted conversational agent significantly improves goal attainment compared with reflection-only and control conditions](monitoring-improves-goal-attainment.md) — related
+
+- [Self-regulated learning (SRL) interventions have medium-sized positive effects on both SRL activity and achievement in higher education](srl-interventions-improve-activity-achievement.md) — the general claim this finding bears on, with the studies behind it
+- [Monitoring support delivered via a scripted conversational agent significantly improves goal attainment compared with reflection-only and control conditions](scripted-agent-delivers-srl-support.md) — related
 - [The monitoring and reflection intervention had no significant effect on post-intervention academic performance](no-academic-performance-effect.md) — related
 - [In a randomized trial of SRL interventions in an online mathematics preparation course, group and time interacted significantly on SRL knowledge, self-efficacy and the SRL overall score, with Group TDP (training + diary + peer feedback) showing the most prominent gains](srl-web-training-peer-feedback-group-by-time-interaction-online-math-prep.md) — reports the opposite
 - [SRL interventions in a four-week online mathematics preparation course did not significantly change the mathematics overall score (interaction marginal), while the mathematics focus score on self-chosen chapters showed a statistically significant group by time interaction](srl-interventions-math-overall-score-marginal-focus-score-significant-online-prep-course.md) — related

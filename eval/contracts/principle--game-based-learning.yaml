@@ -272,7 +272,7 @@ actions:
       anchor: Default design, while the relationship is untested
       quote: Spread play over several sessions and leave the game open between them.
     evidence:
-    - claim: multiple-sessions-benefit-single-session-null
+    - claim: multiple-sessions-moderator-games
       marker: +M
       anchor: Default design, while the relationship is untested
       contrast: causal
@@ -321,7 +321,7 @@ actions:
       anchor: Default design, while the relationship is untested
       quote: let them play individually by default
     evidence:
-    - claim: single-noncompetitive-play-largest-effects
+    - claim: single-noncompetitive-play-largest-media-effects
       marker: ~M
       anchor: Default design, while the relationship is untested
       contrast: descriptive

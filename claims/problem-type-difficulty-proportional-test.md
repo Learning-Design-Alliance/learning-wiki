@@ -41,7 +41,8 @@ In the discussion, the authors interpret performance on the proportional reasoni
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Many introductory students find symbolic problems more difficult than numerical ones and prefer plugging in numbers early rather than solving symbolically first](intro-students-symbolic-difficulty-early-numbers.md) — reports the opposite
 - [The presence of even a single symbolic variable presents a significant obstacle to engineering students' algebraic reasoning, and symbolizing of proportional verbal statements shows no improvement after one semester of mechanics](single-variable-symbolizing-obstacle-introductory-physics.md) — related

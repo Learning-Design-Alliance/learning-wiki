@@ -43,8 +43,11 @@ Between-subjects laboratory comparison of five adjustment methods using self-rep
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Included studies suggest engagement increases when adaptive platform activities are tailored to learners' personal needs and emotional state](adaptivity-emotional-tailoring-increases-engagement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Adaptive scaffolding shows descriptively higher effects than adaptable scaffolding in simulation-based learning, though the difference is not statistically significant](adaptive-scaffolding-descriptively-higher-than-adaptable.md) — the general claim this finding bears on, with the studies behind it
 - [Difficulty Adjustment Methods No Difference Open Ended Task](difficulty-adjustment-methods-no-difference-open-ended-task.md)
 - [Players report more enjoyment, and also more pressure, when automatic changes to an exercise game's ball speed match the changes they wanted](ball-speed-adjustment-accuracy-enjoyment-pressure-correlation.md) — related
 - [Adding physiological and personality data makes automatic difficulty adjustment agree more often with what players of an exercise game want than in-game score alone](physiological-data-difficulty-adjustment-agreement-with-player.md) — related

@@ -64,6 +64,8 @@ Same meta-regression; the writing dummy coefficient was B = 0.38. The authors no
 Problems in the article itself, found on checking this page against it: The untaught-structure transfer result is called non-significant in the text, but Table 8 prints p = .048 with a 95% CI of 0.007 to 1.23, and the abstract calls it effective. The text also gives 45 studies for a pooled estimate that Table 5 bases on 40.
 
 ## Related Claims
+
+- [Text structure instruction improves students' expository reading comprehension on proximal measures (average weighted g = 0.57)](tsi-improves-proximal-expository-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Effects of text structure instruction are significantly smaller when compared to competing comprehension instruction than to business-as-usual](tsi-effects-tempered-competing-treatments.md) — related
 - [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — related
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — related

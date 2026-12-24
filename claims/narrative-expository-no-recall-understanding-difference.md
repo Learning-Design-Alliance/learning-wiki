@@ -43,8 +43,9 @@ The same two-way ANOVA (N = 90) found no significant learning-material differenc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Narrative texts are better recalled and comprehended than expository texts, with an average advantage of just over half a standard deviation](narrative-advantage-over-expository-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 
 - [Tentative, mostly non-significant evidence suggests narrative materials raise engagement-related and cognitive load ratings more for non-STEM-background students, and expository materials for STEM-background students](learning-mechanisms-moderated-by-educational-background.md)
 - [Prior biology knowledge tentatively moderates material effectiveness: non-STEM students favor narratives, STEM students favor expository texts for recall and understanding](prior-knowledge-moderates-narrative-effectiveness.md) — related

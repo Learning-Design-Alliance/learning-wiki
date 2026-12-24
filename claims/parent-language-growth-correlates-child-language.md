@@ -62,8 +62,9 @@ Correlation between change in parental parentese use and observed child words at
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The number of conversational turns is more closely associated with children's language skills and language-related brain function than the raw number of words heard, regardless of family income or education.](conversational-turns-predict-language-development.md) — the general claim this finding bears on, with the studies behind it
 - [Coached children produce more words at 18 months on both observed and parent-reported measures](coached-children-more-words-18-months.md) — related
 - [Intervention effects on parentese, turn-taking, and child vocalizations are not related to family socioeconomic status](parent-coaching-effects-independent-of-ses.md) — related
 - [Parent coaching increases children's vocalization growth between 6 and 18 months](parent-coaching-increases-child-vocalizations.md) — related

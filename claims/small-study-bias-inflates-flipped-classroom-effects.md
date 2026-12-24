@@ -63,8 +63,9 @@ Publication bias assessment using funnel plots, Kendall's Tau, Egger's regressio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped learning shows a small overall advantage over traditional instruction (g = 0.37) with very large heterogeneity across studies](flipped-learning-overall-effect-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 
 - [Flipped classroom interventions produce a small positive effect on continuous learning outcomes, around one fifth of a standard deviation after correcting for small-study bias](flipped-classroom-small-positive-learning-effect.md) — related
 - [Funnel-plot asymmetry ran contrary to small-study effects because larger-sample studies reported larger effect sizes, likely reflecting longer training programs](funnel-asymmetry-contrary-to-small-study-effects.md) — reports the opposite

@@ -43,8 +43,9 @@ Qualitative content analysis of one-on-one interviews with 30 students (five per
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A theoretical review of earlier behavioural and brain-imaging work argues that learning science suppresses earlier intuitions rather than replacing them](alternative-conceptions-persist-coexist.md) — the general claim this finding bears on, with the studies behind it
 - [Middle school students in inquiry-based computer-based learning environments gain more conceptual understanding of force and energy than peers in regular inquiry-based classrooms](computer-based-ibl-greater-conceptual-understanding-gains.md) — related
 - [The computer-based implementation showed no significant difference from individual paper-based work with brief written answers](computer-based-no-better-than-individual-paper.md) — related
 - [First- and second-graders showed understanding of particle behavior in interviews with props and gestures that the two hardest multiple-choice items did not capture](step-interview-surfaces-micro-micro-understanding.md) — related

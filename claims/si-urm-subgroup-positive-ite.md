@@ -45,11 +45,12 @@ Subgroup analysis of the 32 underrepresented minority students in the STAT 119 c
 
 ## Discussion
 
-
 ## Learner Variables
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
+
+- [Offering Supplemental Instruction raises first-year students' course grades (d = 0.26) in a randomized field experiment](si-offer-raises-grades-rct.md) — the general claim this finding bears on, with the studies behind it
 - [Enrollment in the supplemental instruction section is associated with significantly positive average individualized treatment effects on final exam score and course grade](si-positive-average-ite-exam-grade.md) — a broader claim this one bears on
 - [Active learning in an entry-level biology course closed performance gaps between underrepresented and non-underrepresented minority students and increased all students' self-efficacy](active-learning-closed-gaps-increased-self-efficacy.md) — related
 - [The experiment 3 design closed the achievement gap affecting underrepresented minority students, whose failure chance fell from 73% to 34%](exp3-urm-achievement-gap-closed.md) — related

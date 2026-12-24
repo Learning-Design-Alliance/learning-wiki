@@ -43,8 +43,9 @@ The review's discussion section reports heterogeneous findings across included s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [VR-based training significantly improves procedural/technical performance compared with traditional teaching methods in health professions education (SMD = 0.90), with considerable heterogeneity](vr-procedural-outcomes-meta-analysis-smd-090.md) — the general claim this finding bears on, with the studies behind it
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](ir-dental-equivalence-mixed-findings.md) — related
 - [VR-enhanced basic robotic skills training sometimes required more training repetitions than conventional training to reach equivalent proficiency](vr-training-more-repetitions-to-proficiency.md) — related
 - [VR tools enhance acquisition and retention of clinical and procedural skills but face barriers including cybersickness, limited tactile feedback and variable long-term skill transfer](vr-enhances-practical-skill-acquisition-with-barriers.md) — a broader claim this one bears on

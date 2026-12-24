@@ -63,8 +63,11 @@ Mixed effect analysis with participant as random variable and condition, order a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Noise impairs children's performance in complex listening tasks beyond simple identification, with children affected more than adults](noise-impairs-children-listening-comprehension.md) — the general claim this finding bears on, with the studies behind it
+
+- [In English primary schools, pupils' yearly progress is associated with the physical features of their classrooms](classroom-design-affects-learning-progress.md) — the general claim this finding bears on, with the studies behind it
 - [64.4% of students showed a positive environment score, indicating faster reading development in enclosed-plan phases](environment-score-majority-favour-enclosed.md) — a narrower finding that bears on this claim
 - [Open-plan classroom configurations had significantly higher background noise levels than enclosed configurations, with no reverberation difference](open-plan-classrooms-higher-background-noise.md) — related
 - [Equated WCPM scores are more highly correlated across passages read by the same student than raw WCPM scores, suggesting greater reliability](equated-wcpm-higher-cross-passage-correlations.md) — related

@@ -81,6 +81,7 @@ Exploratory visual analysis of post-hoc effect sizes with confidence intervals i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In longitudinal studies, activity in gamified settings is high at first and drops once the novelty wears off](gamification-novelty-effect-short-term-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Gamified cohorts' lead over an earlier non-gamified cohort shrank after four weeks on all behavioral measures, for less time on attempts than on system access and IDE usage, which the authors read as a novelty effect](gamification-novelty-effect-decrease-after-four-weeks.md) — reports the opposite

@@ -38,7 +38,7 @@ The article recommends that teacher preparation policy could mandate courses on 
 
 ## Claims
 
-- [Complex problems promote learning and repeatedly trigger situational interest, unlike intriguing problems whose interest declines once solved](../claims/complex-problems-repeatedly-trigger-situational-interest.md) [+M]
+- [Complex problems promote learning more than well-structured ones, and in one 15-lesson climate unit rising complexity repeatedly triggered situational interest](../claims/complex-problems-repeatedly-trigger-situational-interest.md) [+M]
 - [Directly communicated utility value benefits students with well-developed interests, while self-generated utility value is more effective for students initially low in interest](../claims/direct-versus-self-generated-utility-value-moderation.md) [+M]
 - [Catchy situational interest triggers help students low in individual interest but backfire for students with more developed interest](../claims/interest-triggers-moderated-by-individual-interest.md) [+M]
 - [Personalized math problems increase effort and performance, with the largest benefits for struggling students and those low in individual interest](../claims/personalized-math-problems-improve-performance.md) [+M]

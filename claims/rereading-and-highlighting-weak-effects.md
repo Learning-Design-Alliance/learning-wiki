@@ -67,6 +67,6 @@ Compared with simply reading, "highlighting has been shown to have failed to hel
 - [Summarization, highlighting, the keyword mnemonic, imagery for text, and rereading receive low utility assessments](five-techniques-low-utility.md) — a broader claim this one bears on
 - [Highlighting shows low utility for improving learning outcomes](highlighting-low-utility.md) — a narrower finding that bears on this claim
 - [Practice testing and distributed practice are the learning techniques with strong effect sizes; learner-initiated summarization, highlighting, mnemonics, imagery, and rereading have not been shown to enhance learning](practice-testing-distributed-practice-strong-effects.md) — related
-- [Learners underuse effective learning strategies such as spacing and retrieval practice](learners-underuse-effective-learning-strategies.md) — related
+- [Most surveyed undergraduates say they test themselves, but many also reread and cram, about half do not space their study, and few quiz themselves in order to learn](learners-underuse-effective-learning-strategies.md) — related
 - [Rereading Is A Low Utility Study Strategy](rereading-is-a-low-utility-study-strategy.md) — a narrower finding that bears on this claim
 - [Using tests as learning events—retrieval practice rather than restudying—produces better long-term recall, yields metacognitive diagnostic benefits, and potentiates later study even when retrieval fails](testing-as-learning-event-enhances-retention.md) — related

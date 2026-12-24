@@ -46,6 +46,10 @@ A quasi-experiment with two intact classes of sophomores (experimental N = 23, c
 Problems in the article itself, found on checking this page against it: Table 11 prints a correlation of 3.44, which is impossible (probably .344), and its SRL correlation with second website performance is .416 where the text says 0.45.
 
 ## Related Claims
+
+- [SRL scaffolds in computer-based learning environments produce a medium, significantly positive effect on academic performance (ES = 0.438)](srl-scaffolds-positive-effect-academic-performance.md) — the general claim this finding bears on, with the studies behind it
+
+- [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — the general claim this finding bears on, with the studies behind it
 - [University students in a class using self-regulated learning with chatbot-guided feedback reported higher learning motivation than a class using conventional self-regulated learning](srl-cgf-improves-learning-motivation.md) — related
 - [University students in a class using self-regulated learning with chatbot-guided feedback rated their meta-cognition tendency and self-regulated learning higher than a class using conventional self-regulated learning](srl-cgf-improves-metacognition-and-srl.md) — related
 - [Chatbot-guided feedback SRL improved university students' reflection more than conventional SRL](srl-cgf-improves-reflection.md) — related

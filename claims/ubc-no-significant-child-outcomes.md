@@ -43,8 +43,9 @@ Cluster-randomized trial of 64 schools, with 1,078 to 1,436 children analyzed pe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Linguistic comprehension programs raise children's general vocabulary only slightly (g = 0.13), probably too little to close the vocabulary gap](vocabulary-programs-insufficient-to-close-vocabulary-gap.md) — the general claim this finding bears on, with the studies behind it
 - [Workshops plus in-class coaching for Chilean preschool teachers raised observed emotional support and classroom organization, but a gain in instructional support was not reliably detected](ubc-improved-prek-classroom-quality-year-one.md) — related
 - [The TRIAD Building Blocks pre-K program raised mathematics by the end of pre-K (ES = .72) and, with follow-through, in first grade, but no full-sample effect remained in fourth grade](triad-building-blocks-legacy-positive-effects.md) — related
 - [Initial preschool language skill did not moderate the LLLI intervention effect on kindergarten expressive vocabulary](no-moderation-expressive-vocabulary.md) — related

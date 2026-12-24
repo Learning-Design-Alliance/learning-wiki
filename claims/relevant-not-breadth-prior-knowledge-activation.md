@@ -44,8 +44,9 @@ The editorial reports, citing Brand et al. (2025), a vicarious problem-solving s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review citing one study reports that open-ended mobilization lets students activate loosely connected concepts freely, while perspective taking activates one particular schema](knowledge-relevance-and-level-moderate-activation-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Prior knowledge is not significantly related to test performance in this sample](prior-knowledge-not-related-to-performance.md) — related
 - [PS-I effects did not replicate in all domains: null sequence effects in Bayesian reasoning, javelin throwing, and inquiry-skill sequencing](ps-i-null-results-new-domains.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related

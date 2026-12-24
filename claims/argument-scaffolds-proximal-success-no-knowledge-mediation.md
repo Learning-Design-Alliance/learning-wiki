@@ -62,9 +62,10 @@ The same meta-analysis, as reported by the review, found that "argumentation doe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Prompts and scaffolds for paraphrasing, criticizing, questioning, and synthesizing arguments produce significantly more domain-specific and domain-general knowledge](argumentation-prompts-scaffolds-knowledge-gains.md) — related
-- [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — related
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — related
 - [In Experiment 1, the CSCL script condition significantly affected domain-specific MAS, with only the maximal script significantly outperforming the minimal script](maximal-cscl-script-outperformed-minimal-domain-specific-mas.md) — related
 - [Worked examples and argumentative feedback scripts improve argumentative essay quality and domain knowledge](worked-examples-scripting-improve-argumentative-essays.md) — related

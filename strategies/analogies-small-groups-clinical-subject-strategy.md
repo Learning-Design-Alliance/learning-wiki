@@ -17,7 +17,7 @@ sources:
 # Teaching clinical subjects using analogies in small groups of about 6 students as a student-centered alternative to traditional instruction.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 3 studies (3 causal), `q2` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 against) · 3 studies (3 causal), `q2` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 In an experimental cross-sectional study, the experimental group worked in small groups of 6 people each and was taught using analogies, while the control group was taught in the traditional way; both had four sessions of four hours each. Descriptive results favored the analogy group though the difference was not statistically significant. The strategy seeks to change from teacher-centered strategies to student-centered strategies.
@@ -44,8 +44,7 @@ In an experimental cross-sectional study, the experimental group worked in small
 
 ## Claims
 
-- [Analogies taught in small groups did not produce a statistically significant difference in clinical-case exam performance compared with traditional instruction in a wound-healing unit.](../claims/analogies-small-groups-no-significant-difference-surgery.md) [-W]
-- [Medical students taught wound healing with analogies in small groups did not score significantly differently from students taught in the traditional way](../claims/analogy-group-radically-different-curve-performance.md) [+W]
+- [Analogies taught in small groups did not produce a statistically significant difference in clinical-case exam performance compared with traditional instruction in a wound-healing unit.](../claims/analogies-small-groups-no-significant-difference-surgery.md) [-W] — (also cited [+W])
 - [An 11th-grade physics class taught with analogies scored higher on an electric concept test than a class taught traditionally](../claims/analogical-instruction-higher-electric-concept-achievement.md) [+M]
 - [Undergraduate students taught organic chemistry with an analogy instructional strategy achieved significantly higher post-test scores than students taught by traditional lecture methods](../claims/analogy-strategy-improves-organic-chemistry-achievement.md) [+M]
 

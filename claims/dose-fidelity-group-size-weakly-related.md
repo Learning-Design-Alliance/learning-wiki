@@ -63,6 +63,7 @@ Observational moderator analysis across both randomized groups: school-provided 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects](tier2-moderators-not-significant.md) — the general claim this finding bears on, with the studies behind it
 - [Program coverage rate was significantly related to six of seven primary reading outcomes (Mdn r = .23), while additional school-provided instruction was only weakly related (Mdn r = .07)](program-coverage-rate-correlates-outcomes.md) — related

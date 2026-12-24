@@ -44,8 +44,9 @@ Comparison of average in-unit action counts between successful and struggling st
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Math achievement is negatively related to avoidance of help seeking, suggesting students who need help most are least likely to ask for it](math-achievement-negatively-related-avoidance-help-seeking.md) — the general claim this finding bears on, with the studies behind it
 - [A wrong response preceding a help request is associated with a higher predicted probability of a correct end-of-unit response than the request alone](wrong-then-request-joint-effect-higher.md) — related
 - [In artificial action logs, \"answer requested\" yields the lowest average predicted probability of a correct end-of-unit response, below even \"wrong response\"](answer-requested-lowest-main-effect.md) — related
 - [Single instances of help-seeking actions (answer requested, explanation requested) carry more predictive information than single correct or open responses (ISA)](isa-help-seeking-more-informative-than-correct-response.md) — related

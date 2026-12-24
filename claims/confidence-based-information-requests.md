@@ -49,4 +49,4 @@ Within-subject experiment testing hypothesis 3a via point-biserial rank correlat
 
 ## Related Claims
 - [After learners adjust their confidence, the degree of socio-cognitive conflict is equivalent to zero as a predictor of information requests](conflict-regulation-dwindles-after-adjustment.md) — related
-- [Learners with lower own confidence are more inclined to change their assumption in the face of disagreement](low-own-confidence-drives-assumption-change.md) — related
+- [When others disagreed, learners were more likely to change the answers they were less confident in](low-own-confidence-drives-assumption-change.md) — related

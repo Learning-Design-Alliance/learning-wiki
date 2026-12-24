@@ -43,8 +43,9 @@ Meta-analysis pooling 15 RCTs (n=700) of VR versus traditional teaching; random-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [VR-based training significantly improves procedural/technical performance compared with traditional teaching methods in health professions education (SMD = 0.90), with considerable heterogeneity](vr-procedural-outcomes-meta-analysis-smd-090.md) — the general claim this finding bears on, with the studies behind it
 - [VR-based teaching improves clinical understanding and clinical thinking ability more than traditional teaching in orthopedic education](vr-clinical-understanding-thinking.md) — related
 - [VR teaching yields significantly higher knowledge scores than traditional teaching in orthopedic education](vr-higher-knowledge-scores-orthopedics.md) — related
 - [VR teaching raises teaching interest and teaching satisfaction relative to traditional approaches](vr-teaching-interest-satisfaction.md) — related

@@ -43,8 +43,9 @@ The thesis's literature chapter reports this second-hand, contrasting it with Br
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one class of about 15 students with no comparison group, inquiry physics with explicit reasoning activities was followed by a normalised gain of 0.68 on a scientific reasoning test](explicit-reasoning-instruction-preliminary-large-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — reports the opposite
 - [Controlled studies comparing exploration-based investigation with explicit instruction overwhelmingly favor explicit instruction for science content learning](controlled-studies-favor-explicit-instruction-over-inquiry.md) — reports the opposite
 - [Explicit teaching of the control-of-variables strategy shows no advantage over not explicitly teaching it, per the Schwichow et al. meta-analysis cited in the review](cvs-explicit-teaching-no-advantage.md) — related

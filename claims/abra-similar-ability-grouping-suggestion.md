@@ -43,8 +43,9 @@ Finding from the qualitative process evaluation of six intervention schools. Tea
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning](heterogeneous-teams-more-benefits-than-homogeneous.md) — the general claim this finding bears on, with the studies behind it
 - [Mixed-ability groups generated a broader range of RSMs than all-low and all-high ability groups, relating to better uptake of the canonical formula](mixed-ability-groups-broader-rsm-range.md) — reports the opposite
 - [Whether individual or peer practice works better with ASR-based pronunciation training is unsettled: one study found individual work best, a meta-analysis found peer practice gave larger effects](individual-work-best-asr-pronunciation-training.md) — related
 - [A third-grade reading intervention taught in groups of three to four raised reading scores for students near the cutoff, though group size itself was not tested](small-group-3-4-intervention-effective-third-grade.md) — related

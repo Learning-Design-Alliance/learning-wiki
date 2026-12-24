@@ -116,7 +116,6 @@ Fall 2013 MQI video analysis from the same RCT, measured after Intel Math but be
 - [Content-intensive math PD produced a statistically significant, sustained gain in grade 4 teachers' math content knowledge (21 percentile points in spring)](content-intensive-pd-teacher-knowledge-gain.md) — related
 - [The 93-hour PD was implemented with high fidelity, with 96 percent of Intel Math hours and 100 percent of the school-year components delivered](pd-implemented-with-high-fidelity.md) — related
 - [Teacher knowledge and most instructional-practice dimensions were not correlated with student achievement; only Errors and Imprecision was, at −0.20](teacher-knowledge-practice-not-correlated-student-achievement.md) — related
-- [Despite gains in teacher knowledge and practice, the PD did not improve student math achievement; treatment students scored 2 percentile points lower](pd-no-student-achievement-impact.md) — related
 - [The 93-hour PD was implemented with high fidelity, and treatment teachers received 95 more hours of math-related PD than controls](pd-implemented-with-high-fidelity-95-hour-contrast.md) — related
 - [Mathematics and science PD interventions causally improve in-service teachers' knowledge and classroom instruction, with a pooled average impact estimate of +0.52 SD across randomized studies](pd-teacher-outcomes-pooled-052-sd.md) — a broader claim this one bears on
 - [Teaching practice dimensions show at most one marginal relationship with students' math test scores](teaching-practices-unrelated-to-math-test-scores.md) — related

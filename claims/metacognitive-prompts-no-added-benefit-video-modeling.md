@@ -62,8 +62,13 @@ In the transfer task, VMP and VM again did not differ significantly on hypothesi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a meta-analysis, studies using multiple kinds of SRL scaffolds showed larger effects on academic performance than studies using a single scaffold](multiple-scaffolds-outperform-unique.md) — the general claim this finding bears on, with the studies behind it
+
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — the general claim this finding bears on, with the studies behind it
+
+- [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — the general claim this finding bears on, with the studies behind it
 - [Unguided inquiry students overestimate their hypothesis quality in the transfer task more than video modeling students](control-overestimates-hypothesis-quality-transfer.md) — related
 - [In one randomised experiment, university students who saw video modeling examples wrote better hypotheses and arguments in an inquiry training task than students in unguided inquiry; a small study of primary pupils detected no reliable gain in forming hypotheses](video-modeling-improves-inquiry-products-training.md) — related
 - [Video modeling examples improve hypothesis quality but not argumentation quality in a transfer task](video-modeling-transfer-hypothesis-not-argumentation.md) — related

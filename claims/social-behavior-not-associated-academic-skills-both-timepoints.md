@@ -43,11 +43,12 @@ Correlational screening in the longitudinal sample preceding mediation tests: no
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Social competence is positively and externalizing problems negatively prospectively related to academic achievement](social-competence-positive-externalizing-negative-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Kindergarten working memory, but not 5th-grade working memory, significantly mediates the early-later math relation in sensitivity analyses](working-memory-mediation-kindergarten-timepoint-sensitivity.md) — related
 - [Kindergarten self-regulation partially mediates the cross-domain relation between early reading and later math skills](self-regulation-mediate-cross-domain-reading-to-math.md) — related
 - [Behavioral self-regulation and working memory, but not short-term memory, partially mediate the relation between early and later math skills](self-regulation-working-memory-partially-mediate-early-later-math.md) — related

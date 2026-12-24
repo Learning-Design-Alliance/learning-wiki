@@ -43,8 +43,9 @@ Between-group comparison in the same quasi-experimental posttest study, using an
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback valence affects post-task self-efficacy, challenge, and threat: negative feedback lowers self-efficacy and challenge and raises threat (Experiments 1 and 2)](feedback-valence-affects-self-efficacy-challenge-threat.md) — the general claim this finding bears on, with the studies behind it
 - [Negative examiner feedback yields more accurate self-assessment of skill performance than positive feedback among nursing students.](negative-feedback-more-accurate-self-assessment.md) — related
 - [Attentive-group participants reported higher motivation than non-attentive participants on the MSLQ subscales of intrinsic goal orientation, self-efficacy, and task value](attentive-group-higher-motivation-mslq.md) — related
 - [Low- and high-proficiency EFL learners differ significantly in self-efficacy, intrinsic goal orientation, and test anxiety](proficiency-groups-differ-motivational-factors.md) — related

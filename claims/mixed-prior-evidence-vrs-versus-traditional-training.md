@@ -43,8 +43,9 @@ Narrative review attribution: the article reports, citing Scerbo et al. (2006), 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Dry lab training is associated with higher post-test technical performance than virtual reality robotic training in the pooled meta-analysis](dl-higher-posttest-technical-performance-pooled.md) — the general claim this finding bears on, with the studies behind it
 - [Several included studies found no significant difference between haptic VR and conventional dental training, rather than an advantage for VR](ir-dental-equivalence-mixed-findings.md) — related
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
 - [VRS for IV injection did not significantly improve performance confidence compared with IV arm simulator training](vrs-iv-injection-no-confidence-difference.md) — related

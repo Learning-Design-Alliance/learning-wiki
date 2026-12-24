@@ -1,7 +1,7 @@
 ---
 type: claim
-title: No readily accessible sources of rigorous evidence exist for most ed-tech products
-description: No readily accessible sources of rigorous evidence exist for most ed-tech products
+title: "School district staff report having no readily accessible source of rigorous evidence on ed-tech products and rely largely on peers' and their own educators' recommendations"
+description: "School district staff report having no readily accessible source of rigorous evidence on ed-tech products and rely largely on peers' and their own educators' recommendations"
 id: no-rigorous-evidence-ed-tech-products
 status: review
 generated:
@@ -22,7 +22,7 @@ sources:
     rigour: 1
 ---
 
-# No readily accessible sources of rigorous evidence exist for most ed-tech products
+# School district staff report having no readily accessible source of rigorous evidence on ed-tech products and rely largely on peers' and their own educators' recommendations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
@@ -48,7 +48,7 @@ Survey and interview findings from district participants. The report states ther
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*When a school or district chooses an ed-tech product, is there rigorous evidence to choose by, and do purchasers use it?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **4 distinct studies** (3 associational, 1 theoretical), `q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*When a school or district chooses an ed-tech product, is there rigorous evidence to choose by, and do purchasers use it?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **6 distinct studies** (3 associational, 1 theoretical, 1 review, 1 qualitative), `q2`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -56,6 +56,8 @@ Survey and interview findings from district participants. The report states ther
 | Improving Ed-Tech Purchasing: Identifying the key obstacles and potential solutions for the discovery and acquisition of K-12 personalized learning tools 2015 | q2 · associational · r1 | i? | [Districts rely more on peer recommendations and pilots than on rigorous evidence when choo](districts-rely-peer-recommendations-pilots-over-rigorous-evidence.md) (supports) |
 | Research and the Promise of Personalized Learning 2015 | q2 · theoretical · r2 | i? | [More than 70 percent of the 180 most popular literacy applications referenced no research ](literacy-apps-lack-research-reference.md) (supports) |
 | Simone 2017 | q2 · associational · r1 | i? | [More than 70 percent of the 180 most popular literacy applications referenced no research ](literacy-apps-lack-research-reference.md) (supports) |
+| [Ruiz 2025](https://doi.org/10.51388/20.500.12265/273) | q2 · review · r2 | i? | [Only 20% of the 100 most used edtech products have a research rationale](only-20-percent-top-edtech-research-rationale.md) (supports) |
+| [Hollands 2020](https://doi.org/10.1007/s11423-019-09678-z) | q2 · qualitative · r2 | i? | [Higher education educational technology decision-makers rarely use externally-produced, sc](edtech-decisions-rigorous-external-research-under-20-percent.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

@@ -45,19 +45,23 @@ Controlled between-subjects classroom study (N=113 undergraduates in a discrete 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does choosing practice or scaffolding by BKT's mastery estimate improve learning or reduce the practice needed, compared with fixed or random sequencing, and for whom?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does choosing practice or scaffolding by BKT's mastery estimate improve learning or reduce the practice needed, compared with fixed or random sequencing, and for whom?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 review), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Tithi 2026](https://doi.org/10.48550/arxiv.2602.07308) | q3 · causal · r2 | i? | this claim; [BKT scaffolding significantly benefits low prior knowledge students, who outperformed low ](bkt-benefits-low-prior-knowledge-students.md) (supports); [All training policies narrowed the prior-knowledge achievement gap from pretest to posttes](bkt-largest-achievement-gap-reduction.md) (supports); [BKT students completed posttest problems significantly faster than Control students, with ](bkt-faster-posttest-completion.md) (supports); [DRL scaffolding significantly benefits high prior knowledge students while BKT does not, a](drl-benefits-high-prior-knowledge-students.md) (qualifies) |
 | [Shuanghong Shen 2021](https://doi.org/10.48550/arxiv.2105.15106) | q2 · review · r2 | i? | [The survey reports, citing Lee and Brunskill, that individualized BKT in an intelligent tu](individualized-bkt-reduces-questions-needed-for-mastery.md) (supports); [The survey reports, citing Desmarais and Baker, that students using the BKT-sequence recom](bkt-sequence-recommendation-students-solved-harder-exercises.md) (supports) |
 | eff-1 | q2 · causal · r1 | i? | [BKT is the most efficient knowledge tracing approach overall in simulated online mastery l](bkt-most-efficient-online-mastery-learning.md) (supports); [In simulated online mastery learning, BKT gave the fewest problems, Streak the second fewe](problem-counts-by-knowledge-tracing-condition.md) (qualifies) |
+| [Yannier 2024](https://doi.org/10.1007/s40593-023-00388-5) | q3 · causal · r1 | i? | [Log analysis shows adaptive condition concentrates practice on unmastered concepts while r](bkt-adaptivity-log-practice-allocation.md) (supports); [Adaptive condition shows only a non-significant trend for transfer to engineering outcomes](bkt-adaptivity-tower-building-nonsignificant-trend.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students given personalized scaffolds showed more high cognition and monitoring than a control group, but learning outcomes did not differ between conditions](scaffolds-changed-srl-processes-not-outcomes.md) — the general claim this finding bears on, with the studies behind it
+
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [DRL scaffolding significantly benefits high prior knowledge students while BKT does not, and condition-by-prior-knowledge interactions are not significant](drl-benefits-high-prior-knowledge-students.md) — a narrower finding that bears on this claim
 - [BKT scaffolding significantly benefits low prior knowledge students, who outperformed low prior knowledge controls](bkt-benefits-low-prior-knowledge-students.md) — a narrower finding that bears on this claim
 - [No significant differences in posttest rule accuracy across scaffolding conditions](no-rule-accuracy-difference-across-conditions.md) — related

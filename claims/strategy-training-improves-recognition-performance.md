@@ -62,8 +62,9 @@ Separate ANOVAs by word-pair type in the same experiment. The strategy group rec
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Concreteness, imagery, and verbal associative processes play major roles across multiple educational domains](concreteness-imagery-associative-roles-educational-domains.md) — the general claim this finding bears on, with the studies behind it
 - [Instructed visual-imagery use was near-universal across age groups, whereas spontaneous imagery use occurred almost only in younger adults](spontaneous-imagery-use-younger-adults-only.md) — related
 - [Initial retrieval conditions that provide less cue support, such as free recall rather than recognition or fewer letter cues, tend to produce better retention despite lower initial success](less-initial-retrieval-support-produces-better-retention.md) — a broader claim this one bears on
 - [Mnemonic Instruction Improves Recall For Students With Disabilities](mnemonic-instruction-improves-recall-for-students-with-disabilities.md) — a broader claim this one bears on

@@ -66,7 +66,7 @@ The same review's summary of Nückles et al. (2009), a replication experiment (N
 
 ## Related Claims
 - [Strategy prompts strongly increase learners' use of the prompted strategies, and the effect on comprehension is mediated by strategy use](strategy-prompts-increase-strategy-use-mediated-outcomes.md) — related
-- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — related
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — related
 - [Reflective Practice Improves Outcomes When Structured](reflective-practice-improves-outcomes-when-structured.md) — related
 - [Cognitive and metacognitive prompts in learning journals helped early in a term but became detrimental by its end; adaptive fading-out mitigated this](expertise-reversal-writing-journal-prompts-fading.md) — related
 - [Prompting metacognitive strategies before cognitive strategies improves strategy quality and conceptual knowledge](metacognitive-first-prompt-sequence.md) — related

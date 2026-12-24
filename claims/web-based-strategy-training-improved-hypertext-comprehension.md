@@ -43,10 +43,11 @@ Paired-samples t test comparing pretest and posttest hypertext reading comprehen
 
 ## Discussion
 
-
 ## Learner Variables
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Paper-based reading comprehension scores also improved significantly after the Web-based strategy training](paper-based-reading-comprehension-improved.md) — related
 - [Participants' self-reported frequency of general reading strategy use increased significantly after Web-based training](strategy-use-frequency-increased-after-web-training.md) — related

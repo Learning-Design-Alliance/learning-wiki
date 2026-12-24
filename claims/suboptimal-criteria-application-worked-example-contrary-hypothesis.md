@@ -46,7 +46,7 @@ Inga Glogger-Frey, Anne-Katrin Treier, Alexander Renkl. (2022). How preparation-
 
 `q3 · i2` · `causal · r2`
 
-Think-aloud coding in the N = 45 experiment; Table 2 reports suboptimal-solution application of 16.35 (worked example) versus 10.10 (inventing), d = .68, and the exploratory inverse test showed "about 3.5 times more likely" support under the worked-example hypothesis.
+Think-aloud coding in the N = 45 experiment (five recordings could not be transcribed, and the number analysed is not printed); Table 2 reports suboptimal-solution application of 16.35 (worked example) versus 10.10 (inventing), d = .68, and the exploratory inverse test showed "about 3.5 times more likely" support under the worked-example hypothesis.
 
 > "It was about 3.5 times more likely that the data occur under the hypothesis that the worked example activity leads to more application of suboptimal solutions than the inventing."
 

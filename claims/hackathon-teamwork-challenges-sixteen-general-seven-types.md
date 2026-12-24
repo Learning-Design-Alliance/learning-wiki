@@ -42,6 +42,22 @@ Qualitative theory-driven coding of questionnaire (AIRE), interview and team-int
 
 > "Their analyses revealed 16 general challenges and seven types of challenges that hamper teamwork in a hackathon."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do teams in short, intensive projects run into difficulties that hamper their work together?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (5 qualitative, 2 design), `q1`–`q2`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Sanna Järvelä 2022](https://doi.org/10.1007/s11412-022-09373-x) | q1 · qualitative · r1 | i? | this claim |
+| [Contreras-Espinosa 2022](https://doi.org/10.3390/su14042246) | q2 · qualitative · r3 | i? | [Individual and teamwork challenges (language barriers, personality, competition, skill scr](game-jam-challenges-4c-affected.md) (supports) |
+| [Ankit A. Ravankar 2018](https://doi.org/10.1109/iiai-aai.2018.00088) | q2 · design · r2 | i? | [Students experienced difficulty starting fieldwork due to the ambiguous nature of ill-stru](pf-course-reported-difficulties-ambiguity-team-balance-duration.md) (supports) |
+| [Warr 2020](https://doi.org/10.14434/ijpbl.v14i1.28590) | q2 · qualitative · r3 | i? | [Interdisciplinary studio collaboration produced challenges including uneven workloads, voc](interdisciplinary-collab-challenges-workload-vocabulary-feedback.md) (supports) |
+| [Sahoo Soumendra; Mohammed Ciraj Ali 2018](https://doi.org/10.3946/kjme.2018.86) | q2 · qualitative · r2 | i? | [Time constraints and intra-group conflicts were the major hindering factors reported in th](time-conflicts-hindered-collaborative-protocol-writing.md) (supports) |
+| [Bei Cai 2019](https://doi.org/10.1119/perc.2018.pr.cai) | q2 · qualitative · r3 | i? | [Students in project-based lab teams most often described functional team dynamics, though ](project-team-dynamics-functional.md) (counts against) |
+| [Abasi-amefon O. Affia 2022](https://doi.org/10.1145/3510456.3514151) | q2 · design · r2 | i? | [Students' ratings of team goal clarity rose between the first and second hackathon events,](team-property-trends-across-hackathon-events.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

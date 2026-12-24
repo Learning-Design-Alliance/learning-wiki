@@ -40,7 +40,7 @@ The article's future-work agenda proposes testing "whether including more mid-qu
 
 ## Claims
 
-- [AI scoring shows a quality-conditioned pattern: strong agreement on fully correct and fully incorrect responses but substantial degradation on mid-range responses](../claims/ai-mid-range-scoring-degradation-u-shape.md) [+W]
+- [On two test items, AI graders agree well with the gold label on most of the best and worst answers and are usually more than two categories off on mid-range answers](../claims/ai-mid-range-scoring-degradation-u-shape.md) [+W]
 - [Mid-range degradation is conditioned on task-specific adaptation: it is most severe for few-shot LLMs with few examples, decreases with more task-specific data, and is mildest for the fine-tuned encoder](../claims/task-specific-adaptation-conditions-mid-range-degradation.md) [+W]
 
 ## Related Strategies

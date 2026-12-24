@@ -44,8 +44,9 @@ In-depth fairness analysis of the best-performing RoBERTa-SVM across all items, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Large language models scoring ten NAEP maths items showed no meaningful demographic bias relative to human scores](no-meaningful-demographic-bias-naep-scoring-models.md) — the general claim this finding bears on, with the studies behind it
 - [Demographic disparities in automatic scoring are concentrated at the item level, tied to class distributions and item difficulty](item-level-disparity-class-distribution-difficulty.md) — related
 - [Methods with higher scoring accuracy showed lower demographic disparity across the tested model combinations](higher-accuracy-lower-disparity.md) — a broader claim this one bears on
 - [Lower-performing groups gain relative advantage because the scorer detects incorrect responses better for them, producing more false positives](lower-performers-more-false-positives-advantage.md) — related

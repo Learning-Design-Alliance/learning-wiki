@@ -62,8 +62,9 @@ The review reports, citing Anderson and Biddle's (1975) review of adjunct-questi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Signals that mark how a material is organised give a small average learning gain in multimedia lessons, while in text they mainly change what is recalled and not how much](clear-structure-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Question prompts improve learning](question-prompts-improve-learning.md) — reports the opposite
 - [Underlining and adjunct questions may hinder rather than help recall in young readers, reflecting a comprehension rather than a metacomprehension deficit](underlining-adjunct-questions-hinder-young-readers-comprehension-deficit.md) — related
 - [Learner highlighting of text gives a small memory benefit but no reliable comprehension benefit, and evidence on other forms of annotation is not yet recorded here](annotating-improves-learning.md) — related

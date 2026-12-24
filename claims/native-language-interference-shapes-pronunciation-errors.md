@@ -42,6 +42,20 @@ Narrative review section on factors influencing pronunciation mastery. The diges
 
 > "Most researchers agree that the learner's first language influences the pronunciation of the target language and is a significant factor in accounting for foreign accents. So-called interference or negative transfer from the first language is likely to cause errors in aspiration, intonation, and rhythm in the target language."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners' errors follow their first language, so that it can guide which features to teach?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (2 causal, 1 review, 1 qualitative, 1 theoretical), `q1`–`q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Florez 1998 | q2 · review · r2 | i? | this claim |
+| [Moedjito 2017](https://doi.org/10.5539/elt.v11n1p10) | q1 · causal · r1 | i? | [Common serious mispronunciations of Indonesian learners were reported alongside absent L1 ](l1-absence-and-categorization-cause-mispronunciations.md) (supports) |
+| [Jingzhi Liu 2025](https://doi.org/10.3389/fpsyg.2025.1626414) | q1 · causal · r1 | i? | [English-speaking children learning pinyin make errors that follow English pronunciation ha](english-phonology-interferes-pinyin-pronunciation-english-speaking-children.md) (supports) |
+| [Yu Liming 1990](https://doi.org/10.18806/tesl.v8i1.575) | q1 · qualitative · r2 | i? | [In a diary self-study, an advanced Chinese-speaking learner of English traced most errors ](l1-interference-errors-fossilization-risk.md) (supports) |
+| XIE Fang 2007 | q1 · theoretical · r2 | i? | [Learner errors arise from interlingual transfer, intralingual overgeneralization, cultural](error-sources-interlingual-intralingual-cultural.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

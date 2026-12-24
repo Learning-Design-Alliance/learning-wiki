@@ -33,6 +33,62 @@
         [
           "learner-profiles-no-moderation-adaptive-its",
           "+"
+        ],
+        [
+          "matching-learning-styles-negligible-effect",
+          "+"
+        ],
+        [
+          "learning-style-matching-no-procedural-benefit",
+          "+"
+        ],
+        [
+          "style-instruction-match-no-comprehension-benefit",
+          "+"
+        ],
+        [
+          "massa-mayer-no-meshing-support",
+          "+"
+        ],
+        [
+          "learning-styles-studies-lack-style-method-interaction-test",
+          "~"
+        ],
+        [
+          "preference-congruent-supplements-raise-scores",
+          "-"
+        ],
+        [
+          "learning-styles-crossover-evidence-missing",
+          "+"
+        ],
+        [
+          "cook-medical-education-no-style-interaction",
+          "+"
+        ],
+        [
+          "learning-styles-tutoring-no-achievement-gain-efl",
+          "+"
+        ],
+        [
+          "learning-styles-no-effect-scores-or-pleasure",
+          "+"
+        ],
+        [
+          "no-learning-style-form-interaction-on-achievement",
+          "+"
+        ],
+        [
+          "vark-does-not-moderate-modality-effect",
+          "+"
+        ],
+        [
+          "learning-styles-instruction-large-pooled-achievement-effect",
+          "-"
+        ],
+        [
+          "learning-style-activities-improve-efl-reading-comprehension",
+          "-"
         ]
       ]
     }

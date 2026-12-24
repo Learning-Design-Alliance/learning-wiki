@@ -64,6 +64,8 @@ Unplanned multivariable analysis adjusting for gender, exam language (English vs
 Problems in the article itself, found on checking this page against it: The adjusted difference is printed as +0.6 (95% CI -0.2 to +2.4), which is not symmetric about the estimate; the lower limit is probably a misprint of -1.2.
 
 ## Related Claims
+
+- [Spaced online education yields a small advantage in knowledge retention over massed education at follow-up](spaced-online-education-knowledge-retention-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Completed cases in the intervention group increased on the weekly alert day and the following day, while control participants were most likely to complete cases on Sunday](case-completion-increased-on-alert-days-intervention-sunday-control.md) — related
 - [Per-protocol case completion correlated positively with exam scores in the intervention group but negatively in the control group, with a significant difference in slope](per-protocol-case-completion-exam-score-correlation-differs-by-group.md) — related
 - [Email-based spaced education reinforcement did not significantly improve quiz performance among internal medicine housestaff overall](spaced-education-no-overall-benefit-housestaff.md) — related

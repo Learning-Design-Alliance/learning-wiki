@@ -25,6 +25,70 @@
         [
           "example-variability-interaction-with-cognitive-load",
           "~"
+        ],
+        [
+          "comparison-beats-separate-case-study",
+          "+"
+        ],
+        [
+          "schema-induction-facilitates-remote-transfer",
+          "+"
+        ],
+        [
+          "schema-aids-beneficial-with-two-analogs",
+          "+"
+        ],
+        [
+          "comparison-support-dose-response-transfer",
+          "+"
+        ],
+        [
+          "two-models-comparison-far-across-domain-transfer",
+          "+"
+        ],
+        [
+          "self-explanation-analogy-conceptual-gains-classroom-physics",
+          "~"
+        ],
+        [
+          "joint-presentation-alone-partial-effect",
+          "~"
+        ],
+        [
+          "mixed-problem-solving-transfer-worked-example-conditions",
+          "~"
+        ],
+        [
+          "unguided-contrasting-cases-no-learning-effect",
+          "-"
+        ],
+        [
+          "case-comparisons-higher-learning-gain-low-prior-knowledge",
+          "~"
+        ],
+        [
+          "comparison-no-procedural-knowledge-gain-estimation",
+          "-"
+        ],
+        [
+          "simultaneous-improves-interleaved-low-similarity",
+          "~"
+        ],
+        [
+          "contrasting-cases-alone-no-fraction-division-benefit",
+          "-"
+        ],
+        [
+          "comparison-greater-flexibility-estimation",
+          "+"
+        ],
+        [
+          "general-rule-beats-case-by-case-magnitude-midtest",
+          "~"
+        ],
+        [
+          "gr-advantage-persists-after-direct-instruction",
+          "~"
         ]
       ]
     },
@@ -75,6 +139,42 @@
         [
           "interleaving-larger-in-university-student-samples",
           "~"
+        ],
+        [
+          "interleaving-effect-category-learning-paintings",
+          "+"
+        ],
+        [
+          "interleaved-practice-better-auscultation-than-blocked",
+          "+"
+        ],
+        [
+          "interleaving-memory-benefit-meta-analysis",
+          "+"
+        ],
+        [
+          "spacing-interleaving-subadditive-interaction",
+          "~"
+        ],
+        [
+          "interleaving-outcome-benefit-nonsignificant-exp2",
+          "~"
+        ],
+        [
+          "interleaving-fraction-operations-beats-blocked-order",
+          "+"
+        ],
+        [
+          "interleaved-representations-better-learning",
+          "~"
+        ],
+        [
+          "increasing-practice-no-advantage",
+          "~"
+        ],
+        [
+          "blocked-interleaved-representations-fractions-its",
+          "-"
         ]
       ]
     },
@@ -216,6 +316,78 @@
         ],
         [
           "agent-enacted-conflict-shifts-design-thinking",
+          "-"
+        ],
+        [
+          "diy-digital-learning-hits-wall",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "concept-attainment-higher-math-outcomes-than-direct",
+      "question": "Does teaching with the concept attainment model raise learning over the usual teaching?",
+      "members": [
+        [
+          "cam-superior-physics-concept-understanding",
+          "+"
+        ],
+        [
+          "cam-higher-critical-thinking-gain-than-conventional",
+          "+"
+        ],
+        [
+          "concept-attainment-high-sdl-outperform-direct",
+          "+"
+        ],
+        [
+          "concept-attainment-low-sdl-underperform-direct",
+          "~"
+        ],
+        [
+          "cam-low-ability-gain-advantage",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "iegi-outperforms-degi-oral-production",
+      "question": "Do learners learn a rule better by working it out from examples than by being told it first?",
+      "members": [
+        [
+          "iegi-outperforms-degi-rule-analysis",
+          "+"
+        ],
+        [
+          "iegi-degi-no-difference-predefined-context",
+          "-"
+        ],
+        [
+          "inductive-beats-deductive-grammar-university-jordan",
+          "+"
+        ],
+        [
+          "inductive-beats-deductive-grammar-elementary-jordan",
+          "+"
+        ],
+        [
+          "gcr-activities-significant-posttest-advantage-young-efl",
+          "+"
+        ],
+        [
+          "inductive-drill-superior-validity-decisions",
+          "+"
+        ],
+        [
+          "review-inductive-effective-most-cases",
+          "+"
+        ],
+        [
+          "task-type-moderates-induction-error-usefulness",
+          "~"
+        ],
+        [
+          "rule-example-sequence-efficient-rule-introduction",
           "-"
         ]
       ]

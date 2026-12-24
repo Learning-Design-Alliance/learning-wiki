@@ -43,7 +43,8 @@ The review reports, citing Chenkin et al., that "a one-hour web-based learning p
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Online training and taught lectures showed no significant difference in knowledge or practical skills among licensed health professionals, on very low quality evidence](online-vs-lecture-no-difference-hcp.md) — the general claim this finding bears on, with the studies behind it
 - [For ultrasound-guided venous access procedures, comparative studies show no agreement on whether distance or traditional teaching is more effective](venous-access-teaching-no-agreement.md) — related
 - [Mastery learning is feasible for USG-PVC training without extra time, and overtraining beyond mastery criteria does not improve performance](mastery-learning-feasible-usg-pvc-no-extra-time.md) — related

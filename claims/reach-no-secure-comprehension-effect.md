@@ -46,7 +46,7 @@ Pupils in Years 7 and 8 with weak reading were randomised within 27 schools (287
 
 ## Related Claims
 - [Morphological Instruction Improves Vocabulary](morphological-instruction-improves-vocabulary.md) — related
-- [Vocabulary Instruction Improves Comprehension](vocabulary-instruction-improves-comprehension.md) — related
+- [Teaching word meanings improves comprehension of texts that contain those words, with little effect on standardised comprehension tests](vocabulary-instruction-improves-comprehension.md) — related
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — related
 - [The REACH one-to-one reading programme with added language comprehension raised scores on a general reading test compared with usual provision (effect size 0.51)](reach-lc-six-months-reading-gain.md) — related
 - [The REACH one-to-one reading programme raised weak readers' scores on a general reading test compared with usual provision (effect size 0.33)](reach-ri-four-months-reading-gain.md) — related

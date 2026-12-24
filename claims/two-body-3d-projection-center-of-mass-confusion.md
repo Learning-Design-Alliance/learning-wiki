@@ -45,5 +45,5 @@ Author's classroom observation in the introduction: "many students are perplexed
 
 
 ## Related Claims
-- [Students remain confused when changes of referential are needed to understand astronomical phenomena such as moon phases, seasons, eclipses and orbital motion around a common centre of mass](referential-change-difficulty-astronomy-students.md) — a broader claim this one bears on
+- [One article, citing earlier literature, names frames of reference as a main cause of students' difficulty interpreting motions in astronomy](referential-change-difficulty-astronomy-students.md) — a broader claim this one bears on
 - [The article asserts, without a reported test of student understanding, that teaching eclipses in a planetarium dome helps students understand the three-dimensional geometry of the Earth and Moon orbits](dome-eclipse-3d-orbit-geometry.md) — related

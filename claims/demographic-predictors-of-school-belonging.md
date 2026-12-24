@@ -43,11 +43,12 @@ Exploratory multilevel model predicting belonging (Table 2): SES beta 0.12, Gend
 
 ## Discussion
 
-
 ## Learner Variables
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
+
+- [Belongingness is among the factors that most strongly and reliably affect learners' academic motivation and achievement](belongingness-strongly-affects-motivation-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [The belonging-NEET association does not vary by achievement, gender, SES, place, Indigenous/immigrant status, or cohort](belonging-neet-no-moderation.md) — related
 - [Health status predicts perceived school belonging beyond demographic controls](health-status-predicts-belonging.md) — related
 - [Latino girls reported higher belonging and achievement than boys, and Latino subgroup and parent-education differences emerged in the sixth grade](latino-gender-subgroup-covariate-differences.md) — related

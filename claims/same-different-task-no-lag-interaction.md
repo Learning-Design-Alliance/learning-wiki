@@ -70,5 +70,5 @@ Experiment 3 analysis of words repeated within List 3, presented and tested in t
 - [With incidental orienting tasks that focus processing on individual words and give no incentive to form associations, distributed presentations produce better free recall than massed presentations](contextual-spacing-effect-survives-orienting-tasks.md) — related
 - [Eliminating differential storage of structural components reduces the free-recall spacing effect at moderate to long lags](free-recall-lag-effect-structural-components.md) — related
 - [Selective attention reduces encoding of unattended information and induces learned inattention that makes future learning more difficult](selectivity-costs-learned-inattention.md) — related
-- [Distributed presentation yields better recall than both clustered and massed presentation, while clustered is no better than massed, for children and adults alike](distributed-beats-clustered-and-massed.md) — related
+- [In one laboratory word-recall experiment, presenting words in a few long clusters gave no detectable advantage over massing them](distributed-beats-clustered-and-massed.md) — related
 - [Difference affects memory without perceptual salience when sufficient item information is encoded to represent the differences among items](distinctive-trace-without-perceptual-salience.md) — related

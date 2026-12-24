@@ -58,8 +58,13 @@ Two-way ANOVA on knowledge gain in the same factorial study found no Medium × E
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Immersive virtual reality environments had a positive, medium effect (d = 0.526) on students' academic achievement](immersive-vr-medium-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Embodied learning has a moderately positive effect on students’ learning performance (g = 0.406)](embodied-learning-moderate-positive-effect.md) — the general claim this finding bears on, with the studies behind it
+
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Environmental-attitude gains were significant within both VR conditions after correction, but the between-condition Medium effect on attitude gain remained inconclusive](vr-attitude-gain-within-vr-only.md) — related
 - [Slideshow learning was slightly more effective than VR learning in enhancing physics knowledge in this study](slideshow-outperformed-vr-physics-knowledge.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on

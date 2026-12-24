@@ -63,8 +63,9 @@ For the irrelevant category the between-group comparison of test-retest change s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Sleep in the retention interval after learning reduces forgetting of declarative memories compared with wakefulness](sleep-after-learning-reduces-forgetting.md) — the general claim this finding bears on, with the studies behind it
 - [Confidence ratings and reaction times changed uniformly across groups and relevance categories, showing no selective modulation by relevance or sleep](confidence-rt-uniform-across-relevance-groups.md) — related
 - [In the SLEEP group, relevant associations were retained better than irrelevant associations across the 14-hour delay](sleep-selective-retention-relevant-associations.md) — a narrower finding that bears on this claim
 - [Retention of picture-location associations shows a significant three-way SESSION × GROUP × RELEVANCE interaction, robust to equating baseline performance between groups](sleep-relevance-3way-interaction-retention.md) — a broader claim this one bears on

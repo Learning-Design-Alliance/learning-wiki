@@ -62,6 +62,7 @@ Same reflective diaries, difficulties theme: a student wrote "At the beginning, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Perceived professional learning scores rose significantly from pre-test to post-test in four of six IMAPS-AFD-FI dimensions in the experimental group after service learning](sl-improves-professional-learning-pete.md) — the general claim this finding bears on, with the studies behind it
 - [Knowledge of musculoskeletal health rose from before to after a one-hour student-led school workshop among pupils and teachers in one group with no comparison group](self-rated-musculoskeletal-knowledge-rose-after-student-led-workshop.md) — related

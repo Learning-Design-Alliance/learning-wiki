@@ -65,7 +65,7 @@ Forty-three undergraduate teacher-education students completed a technology-appl
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does the learner doing the assessing learn from it, as well as the learner being assessed?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **4 distinct studies** (2 theoretical, 1 quant-synthesis, 1 associational), `q1`–`q4`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does the learner doing the assessing learn from it, as well as the learner being assessed?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **7 distinct studies** (2 associational, 2 theoretical, 2 causal, 1 quant-synthesis), `q1`–`q4`, 1 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -73,6 +73,9 @@ Forty-three undergraduate teacher-education students completed a technology-appl
 | [Li et al. 2010](https://doi.org/10.1111/j.1467-8535.2009.00968.x) | q2 · associational · r2 | i? | this claim |
 | [David Carless & David Boud 2018](https://doi.org/10.1080/02602938.2018.1463354) | q2 · theoretical · r2 | i? | [Providing peer feedback can be more beneficial than receiving it because it is more cognit](providing-peer-feedback-more-cognitively-engaging.md) (supports) |
 | [William J. Rothwell 2026](https://doi.org/10.46787/ijaipil.v2i1.8053) | q1 · theoretical · r2 | i? | [Proposition 2: mutual evaluation emphasizing reasons and responsive comparison will improv](proposition-2-mutual-evaluation-improves-judgment.md) (supports) |
+| [Jingyan Lu 2012](https://doi.org/10.1007/s11251-011-9177-2) | q2 · associational · r2 | i? | [Giving feedback that identifies problems in peers' work is a significant predictor of asse](giving-problem-identification-feedback-predicts-assessor-performance.md) (supports); [Giving cognitive feedback to peers was associated with assessors' own project scores, whil](cognitive-feedback-benefits-assessors-not-assessees.md) (supports) |
+| [Samian et al. 2016](https://doi.org/10.5539/elt.v9n2p66) | q2 · causal · r1 | i? | [The gloss-giver group outscored the control group on both fill-in-the-blank posttests, but](giver-group-best-fill-in-blank-posttests.md) (qualifies); [Overall post-hoc analyses found no significant difference between giver and receiver group](no-significant-giver-receiver-difference-overall.md) (qualifies) |
+| Chun-Yi Lee 2015 | q2 · causal · r2 | i? | [Doing both reviewing and receiving peer feedback gave the best business plans among studen](family-experience-by-mode-interaction.md) (qualifies); [University students who only reviewed peers' business plans improved more from the second ](reviewer-role-gains-exceed-author-role-late-rounds.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

@@ -43,8 +43,9 @@ Mediated regression analysis of the hybrid-class survey supported H3: an indirec
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Off-task laptop use during lecture is negatively correlated with university exam scores, accounting for 4.8% of variance beyond standardized test scores](off-task-laptop-use-negative-exam-correlation.md) — the general claim this finding bears on, with the studies behind it
 - [Joining hybrid classes online is associated with lower learning performance than attending on-site](online-lower-learning-performance-hybrid.md) — related
 - [Non-digital off-task activities do not mediate the effect of teaching mode on learning scores](nondigital-offtask-no-mediation.md) — related
 - [Online students in hybrid classes spend more time on digital off-task activities than on-site students](online-students-more-digital-offtask-time.md) — related

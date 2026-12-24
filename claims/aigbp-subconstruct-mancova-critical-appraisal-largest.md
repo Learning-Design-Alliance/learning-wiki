@@ -70,5 +70,5 @@ Follow-up univariate ANCOVAs in the same quasi-experiment, with Bonferroni contr
 ## Related Claims
 - [Chinese EFL teachers who completed the AI-GBP module rated their overall AI literacy significantly higher than a generic AI literacy control group after pre-test scores were controlled](aigbp-larger-overall-ai-literacy-gains-ancova.md) — related
 - [Largest professional development gains occur in practical application (+27%) and critical evaluation (+26%), with ethical awareness showing the smallest gain (+18%)](pd-gains-largest-application-evaluation-smallest-ethics.md) — related
-- [Searching and appraisal skills show only modest gains compared with calculation skills after the course](modest-search-appraisal-gains.md) — related
+- [After an evidence-based practice course, scores for searching, choosing sources and judging internal validity rise but stay low](modest-search-appraisal-gains.md) — related
 - [Use of AI-empowered educational applications significantly raises EFL learners' overall classroom engagement after controlling for pretest scores](ai-apps-multivariate-engagement-effect.md) — related

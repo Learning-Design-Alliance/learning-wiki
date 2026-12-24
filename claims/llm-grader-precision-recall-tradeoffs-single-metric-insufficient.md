@@ -52,6 +52,6 @@ Authors' interpretation of the Table 2 benchmark results: model-specific biases 
 - [Automated metrics and LLM judges can misalign with expert human preferences in non-verifiable educational evaluation](non-verifiability-crisis-llm-judges-misalign.md) — related
 - [Human-LLM agreement remains low across constructs (κ = 0.000 to 0.419), with self-efficacy showing the best alignment and Prior KSAs none](human-llm-agreement-low-construct-varying.md) — related
 - [LLM agreement with human examiners is limited in fast mode and improves in thinking mode for three of four models tested](llm-fast-mode-limited-thinking-mode-better-agreement.md) — related
-- [LLMs differ systematically in grading strictness, forming liberal, restrictive, and balanced grading styles on programming assignments](llms-differ-liberal-restrictive-balanced-grading-styles.md) — a broader claim this one bears on
+- [Eighteen LLMs differed in how strictly they graded programming submissions, and all gave lower average grades than the teachers](llms-differ-liberal-restrictive-balanced-grading-styles.md) — a broader claim this one bears on
 - [Unanimous-fail panels alone reduced benchmark activation by approximately 40% on average for three Critical evaluators, but were insufficient on their own](unanimous-panels-40-percent-activation-reduction.md) — related
 - [The method missed three errors and overdetected 11 errors (3.6%), with a trade-off between overdetection and oversight](missed-and-overdetected-errors-tradeoff.md) — a narrower finding that bears on this claim

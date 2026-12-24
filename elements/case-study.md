@@ -60,7 +60,7 @@ Case studies situate abstract concepts in a concrete, messy context, which suppo
 
 ## The evidence by question
 
-- *Does teaching through realistic cases, by itself, raise learning?* [Case-based learning improves exam performance](../claims/case-based-learning-improves-exam-performance.md) [+M]
+- *Does teaching through realistic cases, by itself, raise learning?* [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](../claims/case-based-learning-improves-exam-performance.md) [+M]
 - *Does comparing analogous cases improve transfer more than studying cases one at a time?* [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](../claims/comparing-contrasting-cases-improves-learning.md) [+S]
 
 ## Related Elements

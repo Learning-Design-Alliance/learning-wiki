@@ -63,8 +63,9 @@ In the same trial, "the control group did not show a significant difference in s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reading fiction gives at most a very small gain on theory-of-mind and social-cognition tasks, and the single-passage literary-fiction effect did not replicate](reading-literary-fiction-improves-theory-of-mind.md) — the general claim this finding bears on, with the studies behind it
 - [High school students who discuss and journal about emotionally intense fiction describe thinking more about their own emotions and how they cope](students-discussing-quignard-fiction-describe-reflecting-on-emotions.md) — related
 - [Emotionally transported fiction readers became more empathic over one week while control readers did not (Study 1)](transported-fiction-readers-empathy-increase-one-week.md) — related
 - [Expressively oriented literary programs improved ToM, emotion understanding, and self-reported insight in children and adolescents](expressive-literary-programs-improve-tom-empathy.md) — a broader claim this one bears on

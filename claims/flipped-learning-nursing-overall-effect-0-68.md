@@ -44,8 +44,9 @@ Random-effects meta-analysis using CMA 2.2 of 18 studies (2 RCTs, 16 NRCTs) comp
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped classrooms in higher education show a medium overall positive effect on student outcomes compared with traditional lecture-based classrooms](flipped-classroom-medium-overall-effect-higher-education.md) — a broader claim this one bears on
 - [Flipped learning improves learning satisfaction (g = 0.79) and clinical competence (g = 0.53) in nursing education](flipped-learning-satisfaction-clinical-competence-effects.md) — a narrower finding that bears on this claim
 - [Flipped learning effects are significantly larger in practical subjects than in theoretical subjects (Q = 13.59, p < 0.001)](subject-type-moderates-flipped-learning-effect.md) — related

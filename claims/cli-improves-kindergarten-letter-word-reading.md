@@ -62,7 +62,8 @@ First-year kindergarten impact analysis in the same trial (4334 cohort 1 student
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher coaching raises student achievement on standardized tests by a pooled 0.18 SD across 31 causal studies](coaching-pooled-achievement-effect-0-18-sd.md) — the general claim this finding bears on, with the studies behind it
 - [Literacy coaching and professional development for teachers raised kindergartners' early reading total score slightly in the program's second year, after no reliable difference in the first](cli-improves-kindergarten-early-reading-total.md) — related
 - [No reliable difference in first graders' reading achievement was detected after two years of literacy coaching and professional development for their schools' teachers](cli-no-first-grade-achievement-impact.md) — related

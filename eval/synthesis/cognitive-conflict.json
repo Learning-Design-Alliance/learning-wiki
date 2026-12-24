@@ -41,6 +41,38 @@
         [
           "conflict-seed-induces-deeper-reflection",
           "+"
+        ],
+        [
+          "cognitive-conflict-highest-effect-conceptual-understanding",
+          "+"
+        ],
+        [
+          "pdeode-teaching-reduces-condensation-alternative-conceptions",
+          "~"
+        ],
+        [
+          "distractor-analysis-hidden-conceptual-learning",
+          "~"
+        ],
+        [
+          "cognitive-conflict-interventions-weak-effects",
+          "-"
+        ],
+        [
+          "peer-social-conflict-promotes-conservation",
+          "+"
+        ],
+        [
+          "anomalous-data-instruction-single-session-theory-change",
+          "~"
+        ],
+        [
+          "year8-cognitive-dissonance-outperforms-pprim-whole-test",
+          "~"
+        ],
+        [
+          "year9-cognitive-dissonance-outperforms-pprim-and-deep-learning",
+          "~"
         ]
       ]
     },

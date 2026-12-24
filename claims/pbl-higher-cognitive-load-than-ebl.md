@@ -45,6 +45,8 @@ Cognitive load was gauged with the NASA-TLX rating scale (Cronbach's Alpha α = 
 Problems in the article itself, found on checking this page against it: Printed errors: PBL gain SD is 3.53 in the text but 3.43 in Table 2 (SE .81 fits 3.43); Table 5 prints a standard error of 1.158 for a difference of 2.244 with t=14.199, which needs about 0.158. The t statistics are labelled F in the text.
 
 ## Related Claims
+
+- [Studying worked examples is more effective and more efficient than problem solving for novice learners (the worked example effect)](worked-example-effect-novices-review.md) — the general claim this finding bears on, with the studies behind it
 - [Novice engineering students learning with example-based learning achieved significantly higher gain scores than those learning with problem-based learning](ebl-outperformed-pbl-gain-score-novice-engineering.md) — related
 - [Students who solved practice problems reported less mental effort than students who studied contrasting or erroneous examples, contrary to the worked-example effect](practice-problems-lower-mental-effort.md) — related
 - [Example–problem pairs lowered self-rated effort during learning but raised it on near transfer problems, compared with problem–example pairs](effort-reversal-learning-versus-transfer-phase.md) — related

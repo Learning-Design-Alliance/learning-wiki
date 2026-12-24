@@ -43,10 +43,11 @@ Within the comparison group on problem 2, self-selected diagram-drawers outscore
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A higher level of relevant detail in a student's diagram corresponds to better problem-solving performance, but the detail gradient differs between the one-dimensional and two-dimensional problems](relevant-diagram-detail-corresponds-to-better-performance.md) — the general claim this finding bears on, with the studies behind it
 - [On problem 2, comparison-group students who did not draw a diagram outperformed students given a diagram (p = 0.004)](no-diagram-outperformed-given-diagram-problem2.md) — related
-- [Students given an instructor-drawn diagram scored significantly worse on two physics problems involving initial and final conditions, with averages lower by roughly 20% than other groups](given-diagram-worse-initial-final-conditions-problems.md) — related
+- [Students given an instructor-drawn diagram scored significantly worse on two physics problems involving initial and final conditions, with averages lower by roughly 20% than other groups](provided-diagrams-worse-electrostatics-quizzes.md) — related
 - [Among students using a primarily mathematical approach, those who also drew a productive diagram scored better than those who did not, in both quiz and midterm](productive-diagram-helps-math-approach.md) — related
 - [A higher level of detail in a student's diagram corresponds to a better score on a two-dimensional electric force problem](diagram-detail-correlates-physics-problem-score.md) — related
 - [Across both groups, students who drew more diagrams or did more scratch work performed better on the final exam and improved more from midterm to final](diagram-scratch-work-correlates-with-exam-performance.md) — related

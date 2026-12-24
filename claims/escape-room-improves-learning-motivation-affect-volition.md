@@ -41,6 +41,22 @@ One-way ANCOVA on the 35-item Learning Motivation Scale in the quasi-experiment.
 
 > "There was a statistical difference in the two groups’ overall learning motivation, affect, and executive volition but not in value and expectation. A high effect size was found in overall learning motivation (η = 0.29) and affection (η = 0.20)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students find an escape room more motivating or enjoyable than ordinary teaching?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **7 distinct studies** (4 causal, 1 design, 1 qualitative, 1 review), `q1`–`q3`, 1 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Hsu-Chan Kuo 2022](https://doi.org/10.3390/educsci12090615) | q2 · causal · r2 | i3 | this claim |
+| [Dimeo SP 2022](https://doi.org/10.5811/westjem.2021.12.54010) | q2 · causal · r1 | i? | [Residents at Prisma reported higher enjoyment of the escape room than the lecture, while U](escape-room-motivation-program-difference.md) (qualifies); [Prisma residents rated the escape room as significantly more attention-holding than the le](escape-room-attention-holding-prisma-only.md) (qualifies) |
+| [Aldo Gordillo and Daniel López-Fernández 2024](https://doi.org/10.1109/te.2024.3403913) | q3 · causal · r2 | i? | [Software engineering students hold overwhelmingly positive perceptions of the educational ](positive-student-perceptions-escape-room.md) (supports) |
+| [Enrique Barra 2023](https://doi.org/10.1109/mic.2023.3333199) | q2 · design · r2 | i? | [Students liked the escape room more than computer lab sessions but only slightly agreed th](escape-room-vs-lab-sessions-preference.md) (supports) |
+| [Tekin Murat 2026](https://doi.org/10.1186/s12909-026-09005-0) | q2 · qualitative · r3 | i? | [Medical students found curriculum-aligned digital escape rooms exciting, engaging, and mot](escape-rooms-exciting-medical-students.md) (supports) |
+| [López-Belmonte 2020](https://doi.org/10.3390/ijerph17072224) | q1 · causal · r1 | i? | [Qualitative thematic analysis yielded three categories — motivation, group cohesion, and e](escape-room-qualitative-motivation-cohesion-engagement.md) (supports) |
+| [Rafi Alireza 2025](https://doi.org/10.1186/s12909-025-07367-5) | q2 · review · r2 | i? | [In one study cited by a review, nursing students in an escape room scored higher on declar](escape-room-mental-health-knowledge-anxiety-motivation-tradeoff.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

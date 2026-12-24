@@ -43,7 +43,10 @@ Randomized controlled trial (2016-2022) at Georgia State University with 1037 st
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AI models can flag at-risk students early, according to a narrative review that does not show whether acting on the flags improves performance](ai-predictive-analytics-improves-academic-performance.md) — the general claim this finding bears on, with the studies behind it
+
+- [Comprehensive, integrated advising interventions improve progression, academic achievement, and postsecondary degree attainment for postsecondary students](comprehensive-integrated-advising-improves-persistence-and-degree-attainment.md) — the general claim this finding bears on, with the studies behind it
 - [Advising styles in the MAAPS treatment arm were heterogeneous, with one style eliciting more holistic student information and associated with improved graduation rates](advising-style-heterogeneity-graduation-rates.md) — related
 - [Georgia State's GPS Advising paired prediction with advising capacity and retention grants, and its strongest reported outcome was narrowed equity gaps rather than prediction accuracy](gps-advising-equity-gap-narrowing.md) — related

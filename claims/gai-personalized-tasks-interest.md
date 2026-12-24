@@ -43,8 +43,9 @@ Osman Tasdelen, Daniel Bodemer. (2025). Generative AI in the Classroom: Effects 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](personalized-problem-contexts-boost-engagement-grades-4-8.md) — the general claim this finding bears on, with the studies behind it
 - [Context-personalized AI-generated learning material increases primary students' intrinsic motivation and interest compared with standard material](gai-personalized-material-motivation-interest.md) — a broader claim this one bears on
 - [Solving context-personalized AI-generated tasks raises intrinsic motivation more than solving standard tasks, with no task-type × group interaction](gai-personalized-tasks-intrinsic-motivation.md) — related
 - [Self-reported germane cognitive load correlates positively with interest (QCM) among college students solving algebra problems](germane-cognitive-load-correlates-positively-with-interest.md) — related

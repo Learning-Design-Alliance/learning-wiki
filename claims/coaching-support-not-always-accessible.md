@@ -63,8 +63,9 @@ The article reports that disappointment with lack of engagement and little perce
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An adult-education market report, citing a 2014 Department of Labor synthesis, states that cohort membership contributes to adult learners' skill development and persistence](cohort-support-improves-adult-persistence.md) — the general claim this finding bears on, with the studies behind it
 - [Coaching provided appraisal support to URM PhD students through constructive feedback, validation, and social comparison that normalized stressful experiences](coaching-appraisal-support-urm-phd-students.md) — related
 - [Career coaching provided emotional support to URM biomedical PhD students, with coaches offering a caring, listening presence and peers offering mutual encouragement](coaching-emotional-support-urm-phd-students.md) — related
 - [Coaching provided informational support to URM PhD students, including advice on fellowships, grant writing, and diversity issues unavailable at their home institutions](coaching-informational-support-urm-phd-students.md) — related

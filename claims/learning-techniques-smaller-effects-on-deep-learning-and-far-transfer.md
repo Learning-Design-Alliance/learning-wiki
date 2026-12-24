@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Learning techniques have much smaller effects on deep learning and far transfer than on surface learning and near transfer"
-description: "Effects were d = 0.60 on surface outcomes (1,473 effects) against 0.26 on deep outcomes (109 effects), and 0.61 on near transfer against 0.39 on far transfer; most studies measured surface or factual outcomes."
+title: "Learning techniques have smaller average effects on deep than on surface outcomes, and somewhat smaller effects on far than on near transfer"
+description: "Learning techniques have smaller average effects on deep than on surface outcomes, and somewhat smaller effects on far than on near transfer"
 id: learning-techniques-smaller-effects-on-deep-learning-and-far-transfer
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-13
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-05
 sources:
   - id: donoghue-hattie-2021
     resource: "https://doi.org/10.3389/feduc.2021.581216"
@@ -22,11 +21,11 @@ sources:
     rigour: "?"
 ---
 
-# Learning techniques have much smaller effects on deep learning and far transfer than on surface learning and near transfer
+# Learning techniques have smaller average effects on deep than on surface outcomes, and somewhat smaller effects on far than on near transfer
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q3` · `i1` small · n=242 studies
-> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 Whether the ten learning techniques Dunlosky et al. (2013) reviewed help with deep, relational learning and transfer, or mainly with surface recall.
 
@@ -49,7 +48,7 @@ The authors coded each outcome for depth (surface, content-specific, against dee
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does instruction that raises near transfer also raise far transfer to a different domain or form?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **9 distinct studies** (5 causal, 3 quant-synthesis, 1 review), `q1`–`q4`, 3 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does instruction that raises near transfer also raise far transfer to a different domain or form?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **11 distinct studies** (7 causal, 3 quant-synthesis, 1 review), `q1`–`q4`, 4 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -62,6 +61,8 @@ The authors coded each outcome for depth (surface, content-specific, against dee
 | [Rondon et al. 2013](https://doi.org/10.1186/1472-6920-13-30) | q3 · causal · r2 | i? | [The review reports that simulation games support near transfer of knowledge but evidence f](simulation-near-transfer-robust-far-transfer-weak.md) (supports) |
 | [Dunlosky 2013](https://doi.org/10.1177/1529100612453266) | q2 · causal · r? | i? | [Self-explanation effects hold on far-transfer but not near-transfer questions in a geometr](self-explanation-far-transfer-geometry-classroom.md) (counts against) |
 | [Steven C. Pan and Timothy C. Rickard 2018](https://doi.org/10.1037/bul0000151) | q4 · quant-synthesis · r3 | i? | [Transfer of test-enhanced learning is greatest across test formats, to application and inf](transfer-greatest-test-formats-application-inference-medical-mediator-cues.md) (qualifies) |
+| [Kristoffer Larsson · Klas Andersson 2025](https://doi.org/10.1007/s11251-025-09721-y) | q3 · causal · r2 | i2 | [Variation-theory-based teaching significantly improves students' alternation of points of ](variation-theory-transfer-novel-issues.md) (supports) |
+| [Foster 1910](https://doi.org/10.1037/h0075685) | q1 · causal · r1 | i? | [Three trained adults who practised drawing briefly seen images improved, but the author ju](practice-effects-specific-to-conditions.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

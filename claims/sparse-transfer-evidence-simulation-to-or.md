@@ -56,7 +56,7 @@ The review's Discussion states that "evidence supporting the transferability of 
 - [Three of four studies demonstrated transfer of surgical skills from robotic VR simulators to the operating room measured by time and technical surgical performance](vr-simulator-skill-transfer-three-of-four-studies.md) — related
 - [Three studies in a review of neurosurgical training reported better live-patient outcomes for residents trained on XR simulators than for residents not trained with XR](xr-training-transfers-to-live-patient-outcomes.md) — related
 - [No evidence currently supports transfer of simulator-based VRS training to the operating room](no-evidence-vrs-simulator-transfer-operating-room.md) — related
-- [Simulation-based training translates laparoscopic surgical skills to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — related
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — related
 - [Detail of high-risk step simulation is significantly correlated with understanding of complication management](cataract-vsim-highrisk-detail-complication-correlation.md) — related
 - [The authors report that VR surgical training may improve operator performance and reduce surgical complication rates relative to animal and cadaver model outcomes, while impact on clinical competency remains controversial](vr-training-performance-and-controversy.md) — related
 - [Simulation training is associated with reduced surgical errors and improved team performance, but translation to patient-level outcomes remains unproven](simulation-clinical-outcomes-intermediate-only.md) — related

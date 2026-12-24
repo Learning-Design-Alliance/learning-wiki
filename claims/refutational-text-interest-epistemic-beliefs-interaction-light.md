@@ -44,11 +44,12 @@ The repeated measures ANCOVA on explanation scores gave a "Topic Interest ⫻ Ep
 
 ## Discussion
 
-
 ## Learner Variables
 - [Epistemic Beliefs](../learner-variables/epistemic-beliefs.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Students who see scientific knowledge as evolving score higher on science knowledge tests in grades 5, 8 and 11](development-epistemic-beliefs-predict-science-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Refutational Text Light Conceptual Change Fifth Grade](refutational-text-light-conceptual-change-fifth-grade.md)
 - [High Topic Interest More Conceptual Change Light](high-topic-interest-more-conceptual-change-light.md)
 - [Fifth graders’ reading comprehension skill is related to both retention and conceptual change from a science text about light](reading-comprehension-related-conceptual-change-light-text.md) — related

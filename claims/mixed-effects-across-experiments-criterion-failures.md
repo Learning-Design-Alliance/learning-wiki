@@ -66,7 +66,7 @@ Problems in the article itself, found on checking this page against it: Experime
 
 ## Related Claims
 
-- [Learners underuse effective learning strategies such as spacing and retrieval practice](learners-underuse-effective-learning-strategies.md) — the general claim this finding bears on, with the studies behind it
+- [Most surveyed undergraduates say they test themselves, but many also reread and cram, about half do not space their study, and few quiz themselves in order to learn](learners-underuse-effective-learning-strategies.md) — the general claim this finding bears on, with the studies behind it
 - [Retrieval practice instructions led students to recall items to a criterion of about three correct retrievals before dropping them](instructions-promote-three-recall-criterion.md) — related
 - [Instructions increased self-testing and cumulative learning but not study choices or feedback seeking in Experiment 1](instructions-increase-self-testing-cumulative-learning.md) — related
 - [Instructed students allocated more total time to learning, and time was correlated with successful retrieval attempts](instructions-increase-learning-time-allocation.md) — related

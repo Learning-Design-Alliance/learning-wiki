@@ -14,7 +14,7 @@ grain_size: lesson
 # Educational Escape Room
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (17 for, 7 mixed, 1 against) · 12 studies (6 causal, 3 review, 2 qualitative, 1 design), `q1`–`q3` · 5 of 12 report an effect size · 25 claims rest on one study
+> **Evidence** · 26 claims (18 for, 7 mixed, 1 against) · 13 studies (7 causal, 3 review, 2 qualitative, 1 design), `q1`–`q3` · 6 of 13 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 
@@ -77,6 +77,17 @@ Ask for three facts when the brief omits them: **what the target learning is** (
 | Only a short slot is available | Cut puzzles, not the debrief and check; aim for a shorter chain rather than a rushed one | untested proposal |
 | Optional bonus puzzles are planned | Pilot them and set the score ceiling below the amount learners can realistically reach | untested proposal |
 
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do students learn more from an escape room than from a lecture or their usual lessons?* [Students reviewing software modeling through an educational escape room outperform students given a traditional review lecture on a knowledge test (ANCOVA-adjusted post-test, r = 0.25)](../claims/escape-room-outperforms-lecture-software-modeling.md) [+M]
+- *Do students know more after an escape room than before it, in studies without a comparison group?* [Reviewed studies, most of them single-group, report higher engagement, motivation, knowledge and confidence among medical students after educational escape rooms](../claims/er-engagement-motivation-knowledge-gains.md) [+W]
+- *Does what students learn in an escape room last for weeks or months?* [Pediatric nursing and medical residents' knowledge scores were higher after a sepsis-themed escape room than before it, and stayed higher three months later, in one group with no comparison group reported](../claims/sepsis-escape-room-resident-knowledge-retention.md) [+M]
+- *Do escape rooms improve teamwork, or how students rate it?* [Nursing students who played the escape room rated their cooperative learning higher than lecture-taught classes on every dimension except group processing, with small-to-medium effects](../claims/escape-room-cooperative-learning-gains.md) [+M]
+- *Do students find an escape room more motivating or enjoyable than ordinary teaching?* [The combined escape room significantly improved learning motivation overall and in the affect and executive volition dimensions, but not in value and expectation](../claims/escape-room-improves-learning-motivation-affect-volition.md) [+M]
+- *Do students find escape rooms too hard, too rushed or unclear?* [Some medical students experienced the digital escape rooms as overwhelming, with cognitive overload and a few quitting within 20–25 minutes](../claims/escape-rooms-overwhelming-cognitive-overload.md) [-M]
+
 ## Elements and limits
 
 [Problem Scenario](../elements/problem-scenario.md), [Mission-Based Learning](../elements/mission-based-learning.md), [Immediate Feedback](../elements/immediate-feedback.md), [Debrief](../elements/debrief.md), [Formative Assessment](../elements/formative-assessment.md), [Quizzes](../elements/quizzes.md), [Practice](../elements/practice.md) and [In-Class Activities](../elements/in-class-activities.md). The puzzle chain has no element page yet. Principles the pattern draws on: [Game-based Learning](../principles/game-based-learning.md), [Cooperative Learning](../principles/cooperative-learning.md), [Debriefing](../principles/debriefing.md), [Active Learning](../principles/active-learning.md) and [Formative Assessment](../principles/formative-assessment.md).
@@ -95,7 +106,7 @@ This pattern fits a bounded session for applying and integrating content that ha
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [After a physics escape room, on average about 0.44 ± 0.15 of the answers students had not known beforehand were correct at posttest (0.47 ± 0.13 without the heat-engine efficiency question)](../claims/eerp-normalized-knowledge-increase-means.md) [+M]
 - [Prisma residents rated the escape room as significantly more attention-holding than the lecture, while UCI ratings did not differ](../claims/escape-room-attention-holding-prisma-only.md) [~M]
-- [EM residents' knowledge rose after a virtual escape room but not significantly after a lecture on the same topics, and motivation favoured the escape room at only one of two sites](../claims/virtual-escape-room-versus-lecture-resident-knowledge.md) [+M]
+- [EM residents' knowledge rose after a virtual escape room but not significantly after a lecture on the same topics, and motivation favoured the escape room at only one of two sites](../claims/virtual-escape-room-knowledge-gains-over-lecture.md) [+M]
 - [Qualitative thematic analysis yielded three categories — motivation, group cohesion, and engagement — linked to the escape-room experience](../claims/escape-room-qualitative-motivation-cohesion-engagement.md) [+W]
 - [A high school class that learned the history of Earth and life through an escape room gained more on a knowledge test than a class taught by lecture](../claims/escape-room-vs-lecture-high-school-earth-history-knowledge-gains.md) [+M] — attached 2026-12-23 from Alicia Giner-Baixauli et al. (2025), which proposed "Era-by-era escape room for geological time"; tests this page's relationship.
 - [In an escape room on Earth history, students linked their recall to the themed rooms that represented geological eras](../claims/students-attribute-recall-to-era-themed-rooms-escape-room.md) [+W] — attached 2026-12-23 from Alicia Giner-Baixauli et al. (2025), which proposed "Era-by-era escape room for geological time".

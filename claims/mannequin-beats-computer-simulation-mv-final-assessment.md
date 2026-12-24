@@ -43,8 +43,9 @@ Randomized trial of 50 anesthesiology residents randomized after a common didact
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual simulations and mannequins or real persons show no significant difference in fostering clinical reasoning, but the evidence is inconclusive](vs-mannequin-rp-no-difference-clinical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Only the mannequin-trained group showed significant improvement in scores from training to final assessment](only-mannequin-group-improved-training-to-final.md) — related
 - [Residents reported significantly higher overall satisfaction with mannequin-based than computer-based training](higher-satisfaction-mannequin-training.md) — related
 - [No significant difference between mannequin and computer training groups at the training assessment immediately after simulation](no-group-difference-training-assessment-mv.md) — related

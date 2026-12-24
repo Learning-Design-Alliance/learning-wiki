@@ -43,7 +43,7 @@ The article recommends that in heterogeneous grouping of varied math ability, "i
 ## Claims
 
 - [Results may not generalize beyond college students, per the authors' stated limitation](../claims/differentiated-calculus-results-college-only-limitation.md) [~W]
-- [Differentiated instruction in a 16-week calculus program produced significantly higher final-exam scores than traditional teaching for Taiwanese college freshmen](../claims/differentiated-instruction-improves-calculus-achievement-college.md) [+W]
+- [Taiwanese college freshmen given 16 weeks of differentiated calculus instruction scored higher on the final exam than traditionally taught freshmen, but they had also scored much higher on the pre-test (51.70 against 31.03)](../claims/differentiated-instruction-improves-calculus-achievement-college.md) [+W]
 - [Students reported positive feedback on differentiated calculus instruction across content, methods, motivation, and learning experience](../claims/student-feedback-positive-differentiated-calculus.md) [+W]
 
 ## Related Strategies

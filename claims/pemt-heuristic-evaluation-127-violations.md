@@ -45,8 +45,9 @@ Expert inspection study: three usability experts independently reviewed the PEMT
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Heuristic evaluation was effective in the number and nature of problems identified in a web-based learning application by a complementary team of experienced experts](he-effective-wbl-problem-identification.md) — the general claim this finding bears on, with the studies behind it
 - [Heuristic Evaluation by one usability expert identified 28 interface problems in the VULMS e-learning system](heuristic-evaluation-28-interface-problems-vulms.md) — related
 - [Severity ratings were highest for help and documentation (median 4) and error recovery heuristics (median 3), with several heuristics showing majority-major violations](pemt-severity-help-documentation-highest.md) — related
 - [Interface changes based on the heuristic evaluation added user feedback, an exit option, and a help mechanism](pemt-revision-feedback-exit-help.md) — related

@@ -43,8 +43,9 @@ Intervention-type moderator analysis (Table 3) comparing phonics and phonemic aw
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Long-term effects of systematic phonics are short-lived, reducing from d = 0.29 immediately after training to d = 0.07 after about a year](suggate-phonics-long-term-effects-short-lived.md) — the general claim this finding bears on, with the studies behind it
 - [Comprehension and phonemic awareness interventions maintain effects best at follow-up and transfer to nontargeted skills, whereas fluency interventions show poor transfer to reading comprehension](comprehension-interventions-maintain-and-transfer-best.md) — related
 - [Reading intervention effects decline from a moderate dw = 0.37 at posttest to a small dw = 0.22 at follow-up (M = 11.17 months)](reading-intervention-effects-decline-posttest-to-followup.md) — a broader claim this one bears on
 - [Phonics effects in the Galuschka et al. (2014) meta-analysis were similar in size to several alternative interventions, with no evidence phonics was more effective](galuschka-phonics-effect-size-similar-to-alternatives.md) — related

@@ -43,8 +43,9 @@ Two-factor repeated-measures ANOVA on pre-test and post-test scores (eight singl
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interpersonal need supports are strongly positively related to subjective well-being and show small to moderate positive associations with performance](need-supports-wellbeing-and-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Seventh graders taught biology by an autonomy supportive teacher gained more conceptual knowledge than those taught by a controlling teacher](autonomy-support-boosts-conceptual-knowledge-biology.md) — reports the opposite
 - [Seventh graders taught biology in an autonomy supportive or a controlling style did not differ significantly in rote learning](teacher-style-no-effect-rote-learning.md) — related
 - [Teacher autonomy support, compared with a controlling style, increases students' autonomy need satisfaction, autonomous motivation and positive academic emotions and lowers negative emotions in a simulated one-to-one teaching session](autonomy-support-raises-motivation-and-positive-emotions.md) — related

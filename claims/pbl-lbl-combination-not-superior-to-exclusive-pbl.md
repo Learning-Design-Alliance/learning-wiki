@@ -82,6 +82,21 @@ Twenty clerkship groups at one Japanese hospital were randomly assigned to hybri
 
 > "In ANCOVA of the self-evaluation of competency in clinical reasoning after the educational intervention, there was no significant difference between the intervention and the control groups in all items (Table 5)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Is PBL mixed with lectures better than PBL on its own?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (2 quant-synthesis, 2 causal, 1 review, 1 qualitative), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Zhang Yanqi 2015](https://doi.org/10.1371/journal.pone.0120884) | q2 · quant-synthesis · r3 | i? | this claim; [Excellence rates exceeded lecture-based learning by more with PBL alone (RR = 2.02) than w](pbl-alone-higher-excellence-than-pbl-lbl-combination.md) (supports) |
+| [Salari et al. 2018](https://doi.org/10.1186/s12909-018-1305-0) | q3 · causal · r2 | i? | this claim; [At delayed posttest, PBL groups retained better overall and higher-order performance, and ](delayed-posttest-retention-advantage-pbl.md) (qualifies) |
+| [Ishizuka et al. 2023](https://doi.org/10.1371/journal.pone.0279554) | q3 · causal · r2 | i? | this claim |
+| [Jiménez-Saiz 2019](https://doi.org/10.1186/s12909-019-1673-0) | q2 · review · r2 | i? | [In the one three-group comparison, h-PBL students scored significantly higher than both pu](h-pbl-vs-pbl-yang-neurology.md) (qualifies) |
+| [Sayyah Mehdi 2017](https://doi.org/10.2147/amep.s143694) | q3 · quant-synthesis · r3 | i? | [PBL used alone is more favorable than a mixed PBL+LBL model compared with LBL](pbl-alone-more-favorable-than-mixed-model.md) (supports) |
+| [Janneke M. Frambach 2014](https://doi.org/10.1080/03075079.2012.754865) | q2 · qualitative · r3 | i? | [The scope of PBL implementation shaped discussion quality: hybrid lecture-based implementa](scope-of-pbl-implementation-shapes-discussion.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 Zhang et al. (2015) inferred this from separate subgroups, and the two later studies compared hybrid and pure PBL directly. Salari et al. (2018) found no significant difference in nursing test scores. Ishizuka et al. (2023) used self-ratings, and their hybrid added tutor help, not lectures, so they speak to the claim only in part. None of the studies was large enough to show that the two formats are equal.

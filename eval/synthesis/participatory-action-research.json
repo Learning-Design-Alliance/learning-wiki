@@ -1,0 +1,102 @@
+{
+  "principle": "patterns/participatory-action-research",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "streamline-teacher-agenda-setting-shift",
+      "question": "As a partnership goes on, do teachers and other partners take over leadership from the researchers?",
+      "members": [
+        [
+          "tardis-practitioner-role-progression",
+          "+"
+        ],
+        [
+          "cop-participation-peripheral-to-central-shift",
+          "~"
+        ],
+        [
+          "calibrated-support-co-leadership",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "resolving-participation-double-bind-requires-redesigned-activity-structures",
+      "question": "Does giving an excluded group a body with decision standing and a process redesigned around it sustain its participation and change what is decided, where outreach and gathering its views do not?",
+      "members": [
+        [
+          "leaders-filter-community-voices-security-retained",
+          "+"
+        ],
+        [
+          "youth-advisors-report-inadequate-involvement-in-decisions",
+          "+"
+        ],
+        [
+          "active-community-engagement-over-passive-feedback",
+          "+"
+        ],
+        [
+          "student-consultation-embeds-unwitting-manipulation",
+          "+"
+        ],
+        [
+          "exclusive-governance-produces-ignored-policies",
+          "+"
+        ],
+        [
+          "seernet-initiatives-buy-in-not-ownership",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "pd-teachers-reported-more-changes",
+      "question": "Does taking part in participatory or action research change how educators teach or see their problems?",
+      "members": [
+        [
+          "student-voice-tenet-sustained-educator-practice",
+          "+"
+        ],
+        [
+          "action-research-shifts-to-problem-posing",
+          "+"
+        ],
+        [
+          "action-research-epistemic-shift",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "prise-student-skills-development",
+      "question": "Do learners who carry out real research projects report or show better research skills afterwards?",
+      "members": [
+        [
+          "stars-undergrad-research-gains",
+          "+"
+        ],
+        [
+          "cure-prepost-experimental-design-gains",
+          "+"
+        ],
+        [
+          "igem-participation-skill-development",
+          "+"
+        ],
+        [
+          "spfa-connection-increases-pre-post",
+          "+"
+        ],
+        [
+          "interns-overrate-some-research-skills-versus-mentors",
+          "~"
+        ],
+        [
+          "ec-cure-tosls-no-difference",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

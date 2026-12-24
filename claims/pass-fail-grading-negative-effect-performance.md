@@ -41,7 +41,8 @@ Multiple regression in the 725-student randomized experiment with grading option
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Meta-analysis finds resident performance from tiered and pass/fail clerkship systems not statistically significantly different across overall performance, learning ability, work habits, personal evaluations and educational evaluation](meta-analysis-no-resident-performance-difference-tiered-pf.md) — the general claim this finding bears on, with the studies behind it
 - [High-performing statistics students disproportionately opted out of the final exam despite being able to earn a higher grade](high-interim-grade-students-opted-out-of-final.md) — related
 - [Without training, higher-ability students opt out of GenAI while training induces adoption most dramatically in the top grade-point quartile (descriptive)](training-induces-adoption-among-high-ability.md) — related

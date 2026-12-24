@@ -50,12 +50,12 @@ Randomized classroom experiment with 367 introductory biology students assigned 
 - [Order of worked examples and problem solving had no significant effect on application and transfer scores in experimental design or graphing](we-ps-sequence-no-effect-inquiry-competencies.md) — related
 - [No significant interaction between condition and pre-test knowledge on learning outcomes in either topic](no-condition-pretest-interaction-we-ps.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — a broader claim this one bears on
-- [Example-first conditions outperformed problem-first conditions on an immediate circuit test](worked-example-problem-sequences.md) — related
+- [Example-first practice beat problem-first practice on an immediate test in one experiment, while another found no overall difference between the orders](worked-example-problem-sequences.md) — related
 - [In Experiment 2, I-PS students outperformed PS-I students on problem-solving, idea generation, and embedded video quizzes](exp2-process-measures-problem-solving-and-quiz.md) — related
 - [Prior knowledge strongly predicts post-test application and transfer scores in both topics](pretest-predicts-inquiry-outcomes.md) — related
 - [In Experiment 1, I-PS students solved the initial problem better, but PS-I students scored higher on the quizzes embedded in the instructional video](exp1-process-measures-problem-solving-and-quiz.md) — related
 - [The relationship between learners' prior knowledge and the optimal instructional sequence may not be straightforward](prior-knowledge-sequence-relationship-not-straightforward.md) — related
-- [Case-based learning improves exam performance](case-based-learning-improves-exam-performance.md) — related
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — related
 - [Neither instructional sequence produced significant far-transfer effects in either experiment](no-significant-far-transfer-effect-either-sequence.md) — related
 - [A biology learning chatbot system had a positive impact on grade 7 students' biology learning achievement in a quasi-experiment](biology-chatbot-improves-learning-achievement.md) — related
 - [PF students scored significantly higher than DI students on near transfer (butterfly effect problem)](pf-beats-di-near-transfer-butterfly-effect.md) — related

@@ -9,6 +9,26 @@
         [
           "guided-note-taking-supported-remote-engagement",
           "+"
+        ],
+        [
+          "guided-notes-vs-note-type-moderator",
+          "~"
+        ],
+        [
+          "guided-notes-null-moderators-design-assessment",
+          "+"
+        ],
+        [
+          "guided-notes-higher-quiz-performance",
+          "+"
+        ],
+        [
+          "guided-notes-increase-achievement-participation",
+          "+"
+        ],
+        [
+          "guided-notes-moderate-overall-effect",
+          "+"
         ]
       ]
     },
@@ -19,6 +39,52 @@
         [
           "handwritten-notes-higher-achievement-than-typing",
           "+"
+        ],
+        [
+          "laptop-longhand-divergent-effects",
+          "+"
+        ],
+        [
+          "note-taking-medium-no-difference-individual-tests-online-module",
+          "+"
+        ],
+        [
+          "test-format-timing-moderate-note-taking-effects",
+          "~"
+        ],
+        [
+          "handwritten-notes-superior-laptop-notes",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "note-quality-quantity-verbatim-overlap-effects",
+      "question": "Do learners who write more notes, or notes in their own words, learn more than those who write few or copy the text?",
+      "members": [
+        [
+          "explicit-annotations-correlate-achievement",
+          "~"
+        ],
+        [
+          "copy-paste-notes-greater-one-week-free-response-forgetting",
+          "+"
+        ],
+        [
+          "paste-most-learning-efficient-note-tool",
+          "~"
+        ],
+        [
+          "laptop-notes-verbatim-shallower",
+          "~"
+        ],
+        [
+          "idea-in-notes-predicts-item-correctness",
+          "+"
+        ],
+        [
+          "note-structure-transcribe-organise-format-dependent",
+          "~"
         ]
       ]
     }

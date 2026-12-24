@@ -62,8 +62,11 @@ Review Discussion §4 statement on competitive elements: leaderboard position an
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one study, students who played an instructional game with competition reported somewhat higher motivation than students who played it without](competition-increases-motivation-imms.md) — the general claim this finding bears on, with the studies behind it
+
+- [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Prior gamification studies show mixed long-term effects, with some reporting declining motivation over time and competition potentially harming satisfaction](mixed-long-term-gamification-motivation-evidence.md) — possibly the same claim (merge candidate)
 - [The effectiveness of gamification in medical education is context-dependent, with design choices such as competition versus collaboration and personalization moderating outcomes](gamification-effectiveness-context-dependent.md) — a broader claim this one bears on
 - [Competitive gamification elements produced mixed motivation: badges and trophies demotivated some students and awards did not provide equal opportunities](leaderboard-badges-mixed-motivation-efl-gamification.md) — a narrower finding that bears on this claim

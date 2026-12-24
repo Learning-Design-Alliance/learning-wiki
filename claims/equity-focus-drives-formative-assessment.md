@@ -45,7 +45,7 @@ Observation-based finding from the four-school case study: teachers look at evid
 
 ## Related Claims
 
-- [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [ePortfolio outcomes were reported as stronger where faculty and staff had extended intensive professional development than where they had brief training or none](intensive-professional-development-stronger-epportfolio-outcomes.md) — related
 - [Strong personalized student supports tend to accompany strong freshman course performance but may not be essential](student-supports-tend-accompany-strong-performance.md) — related
 - [Ten interviewed teachers named high workload, habits, low-quality data and skills, and predisposition as the main constraints on data-informed analysis, and none regularly collected data about their teaching](teacher-data-use-obstacles-workload-habits-skills.md) — related

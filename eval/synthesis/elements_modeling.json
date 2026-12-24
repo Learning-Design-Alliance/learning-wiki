@@ -93,6 +93,42 @@
         [
           "split-attention-effect-in-worked-examples",
           "~"
+        ],
+        [
+          "worked-examples-classroom-exp1-main-effect",
+          "+"
+        ],
+        [
+          "worked-examples-improve-near-transfer-research-methods",
+          "+"
+        ],
+        [
+          "worked-example-textbook-improves-probability-learning",
+          "~"
+        ],
+        [
+          "worked-examples-no-improvement-knowledge-application",
+          "-"
+        ],
+        [
+          "practice-format-no-difference-near-transfer-probability",
+          "-"
+        ],
+        [
+          "we-self-explanation-no-advantage-over-bau",
+          "-"
+        ],
+        [
+          "example-based-assignments-high-minority-classrooms-procedural-gains",
+          "-"
+        ],
+        [
+          "low-prior-knowledge-worked-examples-best-conceptual-understanding",
+          "+"
+        ],
+        [
+          "no-condition-differences-ct-practice-formats",
+          "-"
         ]
       ]
     },
@@ -131,6 +167,46 @@
         [
           "worked-examples-reduce-novice-search",
           "+"
+        ],
+        [
+          "no-prior-knowledge-wmc-moderation-worked-examples",
+          "-"
+        ],
+        [
+          "problem-solving-trend-experts-not-significant",
+          "~"
+        ],
+        [
+          "we-intervention-effective-across-prior-knowledge-gender",
+          "-"
+        ],
+        [
+          "fading-pace-effect-depends-on-prior-knowledge",
+          "+"
+        ],
+        [
+          "redundancy-effect-problem-solving-superior-experienced-learners",
+          "+"
+        ],
+        [
+          "expertise-reversal-effect-worked-examples-redundant",
+          "+"
+        ],
+        [
+          "delayed-test-three-way-interaction-element-interactivity-guidance-expertise",
+          "~"
+        ],
+        [
+          "expertise-reversal-conceptual-understanding-statistics",
+          "+"
+        ],
+        [
+          "prior-knowledge-moderates-worked-example-benefit",
+          "+"
+        ],
+        [
+          "prior-knowledge-math-moderate-example-reflection-benefits",
+          "~"
         ]
       ]
     }

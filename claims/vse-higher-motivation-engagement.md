@@ -43,8 +43,9 @@ Self-report motivation was measured with a five-point Likert Learning Behavior E
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students report greater satisfaction with VR-based anatomy learning than with conventional or 2D methods](vr-anatomy-satisfaction-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students who used a virtual simulation system before hands-on experiments were rated higher on operational skills than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — related
 - [Students taught with the 5E+AI model reported significantly higher learning interest, self-perceived communication competence, and course satisfaction](5e-ai-model-improved-self-report-questionnaire-dimensions.md) — related
 - [VSE students retained more theoretical knowledge than traditionally taught students, both immediately and two weeks after the course](vse-knowledge-retention-advantage.md) — related

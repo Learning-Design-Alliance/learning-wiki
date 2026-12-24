@@ -50,10 +50,9 @@ Paired sample t-test on the full-captions group's PET listening pre- and post-te
 
 ## Related Claims
 - [Captioning mode significantly affected listening comprehension, with full captions outperforming keyword captions and both outperforming no captions](caption-mode-anova-full-beats-keyword-beats-none.md) — related
-- [Providing captions of any type improved general listening comprehension of EFL students compared with no captions](captions-any-type-effective-listening.md) — a broader claim this one bears on
 - [Keyword captions significantly improved EFL learners' general listening comprehension from pre-test to post-test](keyword-captions-improve-listening-comprehension.md) — related
 - [The no-captions control group also improved significantly in listening comprehension over the treatment period](control-group-listening-gains-without-captions.md) — related
-- [Captioning second-language videos produces large benefits for comprehension and vocabulary acquisition](captioning-second-language-videos-large-benefits.md) — a broader claim this one bears on
+- [Captions improve second-language learners' comprehension and vocabulary from video, by a large amount on average but with wide variation between studies](captioning-second-language-videos-large-benefits.md) — a broader claim this one bears on
 - [Viewing captioned instructional videos significantly improves EFL learners' overall language proficiency compared to viewing without captions.](captions-improve-language-proficiency-efl.md) — related
 - [EFL undergraduates in a class that watched captioned instructional videos scored higher on vocabulary tests than a class that watched the same videos without captions](captions-improve-vocabulary-acquisition-efl.md) — related
 - [Viewing captioned instructional videos does not significantly improve EFL learners' content comprehension compared to viewing without captions.](captions-no-effect-content-comprehension-efl.md) — related

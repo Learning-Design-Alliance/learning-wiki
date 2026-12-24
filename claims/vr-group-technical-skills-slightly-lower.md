@@ -43,8 +43,9 @@ Quasiexperimental comparison of 120 nurses; the article reports the control grou
 
 ## Discussion
 
-
 ## Related Claims
+
+- [VR-based training significantly improves procedural/technical performance compared with traditional teaching methods in health professions education (SMD = 0.90), with considerable heterogeneity](vr-procedural-outcomes-meta-analysis-smd-090.md) — the general claim this finding bears on, with the studies behind it
 - [VR simulation training improves orthopaedic trainees' technical proficiency and shortens operative times](vr-simulation-improves-ortho-technical-proficiency.md) — reports the opposite
 - [Students' self-ratings of operational understanding, technical skills and system usability did not differ significantly between VR-based and conventional training](no-difference-operational-skills-usability.md) — reports the opposite
 - [Virtual reality simulation training combined with skills training produces higher theoretical assessment scores than conventional emergency-response training in reserve nurses](vr-simulation-higher-theoretical-assessment-reserve-nurses.md) — related

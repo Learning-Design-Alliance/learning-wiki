@@ -45,6 +45,8 @@ Quasi-experimental pretest–posttest study (Aliakbari et al. 2022, Iran) of an 
 Problems in the article itself, found on checking this page against it: The review prints telemedicine posttest 8.20 ± 1.34 (n = 44) and in-person 8.69 ± 1.22 (n = 914) with p = 1.0 for the difference; those figures give p of about .02, so the p value looks wrong.
 
 ## Related Claims
+
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [A multimodality simulation disaster education program improved hospital nurses' disaster competencies across outcomes](multimodality-simulation-improved-disaster-competency.md) — related
 - [RAPID-PFA training improved nursing students' perceived competencies, disaster preparedness, helping capacity, and self-efficacy with effects maintained at follow-up](rapid-pfa-improved-student-competencies-maintained.md) — related
 - [Adding a tabletop exercise to lecturing produced consistently greater improvements in nurses' disaster preparedness than lecturing alone](tabletop-plus-lecture-beats-lecture-alone.md) — related

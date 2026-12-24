@@ -44,8 +44,9 @@ Authors' interpretation of the full set of regression analyses across the twelve
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Candidates from minority ethnic backgrounds, especially Black or Black British candidates, are significantly less likely to pass postgraduate medical examinations at first attempt](minority-ethnic-lower-first-attempt-pass-odds.md) — the general claim this finding bears on, with the studies behind it
 - [Anonymous marking produced only negligible reductions in ethnic group mean mark differences in written examinations and coursework](anonymous-marking-negligible-reduction-ethnic-differences.md) — a narrower finding that bears on this claim
 - [Gender differences in examination and coursework marks narrowed only slightly after anonymous marking, favoring female students](anonymous-marking-small-gender-difference-reduction.md) — a narrower finding that bears on this claim
 - [Within QR placement categories, White and Asian students earned significantly more first-year units than Black/African American and Hispanic/Latino students, with gaps most pronounced in Category IV](eo1110-units-earned-racial-gaps-within-placement.md) — related

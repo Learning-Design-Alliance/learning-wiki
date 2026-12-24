@@ -45,8 +45,8 @@ The review reports, citing Dignath et al. (2008)'s meta-analysis of 48 compariso
 
 
 ## Related Claims
-- [Strategy Instruction Improves Academic Performance](strategy-instruction-improves-academic-performance.md) — a broader claim this one bears on
-- [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — a broader claim this one bears on
+- [Training school students in self-regulated learning has a medium average effect across performance, strategy use and motivation combined](strategy-instruction-improves-academic-performance.md) — a broader claim this one bears on
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — a broader claim this one bears on
 - [SRL interventions produce large average effects on academic and motivational outcomes, per meta-analytic syntheses](srl-interventions-large-average-effects.md) — a broader claim this one bears on
 - [SRL intervention effects are moderated by delivery agent, duration, domain, and student age, with inconsistent duration findings](srl-intervention-moderators-agent-domain-age.md) — related
 - [SRL strategy interventions improve academic achievement, with meta-analytic effects that vary by domain](srl-interventions-improve-achievement-domain-effects.md) — a broader claim this one bears on

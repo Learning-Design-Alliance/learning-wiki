@@ -49,7 +49,7 @@ Within-group pre/post comparison: all 60 full-category participants took the sam
 - [Anaesthetists' scores on a ten-question multiple-choice test of neuromuscular monitoring knowledge rose from pre-course to post-course after completing the e-learning module, in one uncontrolled pre-post study](elearning-improved-nmba-knowledge-test-scores.md) — related
 - [Second-year international medical students in a peer-guided exam preparation course scored significantly higher on a repeated-question post-test than on weekly pre-tests](peerguided-course-prepost-mcq-gain-international-students.md) — related
 - [A supplementary TBL class produced no significant difference in multiple-choice examination scores of factual and conceptual knowledge](supplementary-tbl-no-mcq-knowledge-difference.md) — related
-- [Effects of TBL on clinical decision-making and clinical reasoning are mixed across studies and seminar topics](tbl-clinical-decision-making-mixed-effects.md) — related
+- [In one study, team-based learning improves neurological clinical reasoning more than interactive lectures in one seminar but not in another](tbl-clinical-decision-making-mixed-effects.md) — related
 - [Knowledge test performance rose significantly from pre- to post-VR training (46.7% to 86.7%) in one uncontrolled pre-post study](vr-chest-tube-knowledge-gains-significant.md) — related
 - [Medication knowledge and performance improved significantly from before to after the education program (P < 0.001)](pre-post-knowledge-performance-gains-both-groups.md) — related
 - [First-year medical students scored higher on a 10-item test of PRA methods after a day of PRA training than before it (3.47 to 8.80), in one group with no comparison](pratham-pretest-posttest-knowledge-gain.md) — related

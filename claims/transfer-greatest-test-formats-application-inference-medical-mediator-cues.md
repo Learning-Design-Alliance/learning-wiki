@@ -46,7 +46,7 @@ Synthesis across the review's six major transfer categories, comparing category-
 
 ## Related Claims
 
-- [Learning techniques have much smaller effects on deep learning and far transfer than on surface learning and near transfer](learning-techniques-smaller-effects-on-deep-learning-and-far-transfer.md) — the general claim this finding bears on, with the studies behind it
+- [Learning techniques have smaller average effects on deep than on surface outcomes, and somewhat smaller effects on far than on near transfer](learning-techniques-smaller-effects-on-deep-learning-and-far-transfer.md) — the general claim this finding bears on, with the studies behind it
 
 - [Existing theoretical accounts attributing the testing effect to enhanced semantic elaboration receive limited support](limited-support-semantic-elaboration-testing-accounts.md) — the general claim this finding bears on, with the studies behind it
 - [Retrieval Practice Improves Transfer](retrieval-practice-improves-transfer.md) — possibly the same claim (merge candidate)

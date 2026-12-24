@@ -65,7 +65,7 @@ The review reports Sheese et al.'s 12-week deployment with 52 students and more 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do learners ask for on-demand help when they need it, and can that be taught?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (2 associational, 2 causal, 1 review), `q1`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do learners ask for on-demand help when they need it, and can that be taught?* This table gathers the studies behind this claim and the 16 narrower claims that bear on it: **16 distinct studies** (5 associational, 5 causal, 3 review, 2 design, 1 qualitative), `q1`–`q3`, 4 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -74,6 +74,17 @@ The review reports Sheese et al.'s 12-week deployment with 52 students and more 
 | [Kai 2018](https://doi.org/10.5281/zenodo.3344810) | q2 · associational · r2 | i? | [Not requesting any hints in at least one problem is related to greater wheel-spinning, con](hint-avoidance-related-greater-wheel-spinning.md) (supports) |
 | [Azimi 2026](https://doi.org/10.48550/arxiv.2609.16784) | q2 · causal · r1 | i? | [The Coach's hint budget was managed poorly: students split into early-spenders and savers,](hint-budget-mismanaged-two-patterns.md) (supports) |
 | [Hyoungwook Jin 2026](https://doi.org/10.48550/arxiv.2609.28918) | q3 · causal · r2 | i3 | [HelpCoach led to greater knowledge retention one week later than pre-task help-seeking tra](helpcoach-greater-knowledge-retention-one-week.md) (qualifies) |
+| [Aleven 2016](https://doi.org/10.1007/s40593-015-0089-1) | q2 · review · r3 | i? | [Students frequently used on-demand help ineffectively, and raw help frequency correlated n](ineffective-help-seeking-log-data-findings.md) (supports) |
+| Mehak Maniktala 2020 | q3 · causal · r2 | i? | [Students rarely request on-demand hints in this tutor, with no significant differences bet](on-demand-hint-requests-rare-and-equivalent.md) (supports) |
+| [Rania Abdelghani 2026](https://doi.org/10.48550/arxiv.2606.08568) | q2 · associational · r1 | i2; i? | [Learning-oriented intentions did not significantly predict enacted in-chat behavior; only ](intent-enactment-gap-genai-help-seeking.md) (supports) |
+| [Hou 2025](https://doi.org/10.1007/s11409-025-09442-0) | q2 · associational · r1 | i1; i? | [Low-performing students access solutions more often than higher-performing students, while](solution-access-differs-hints-do-not.md) (supports) |
+| [Roll 2011](https://doi.org/10.1016/j.learninstruc.2010.07.004) | q3 · causal · r2 | i2; i3; i? | [Immediate metacognitive feedback on help-seeking errors improves students' help-seeking be](metacognitive-feedback-improves-help-seeking-behavior.md) (supports); [Metacognitive feedback did not reduce help avoidance or improve performance on paper-based](help-tutor-no-effect-avoidance-paper-measures.md) (qualifies); [After two units with bundled help-seeking support, students in the supported classes read ](help-seeking-transfer-after-extended-support.md) (qualifies) |
+| [Koedinger 2008](https://doi.org/10.4324/9780203876428-29) | q3 · review · r2 | i? | [Help Tutor metacognitive instruction produced no domain-level geometry learning gains and ](help-tutor-no-domain-learning-gains.md) (qualifies) |
+| [Aleven et al. 2006](<https://doi.org/10.3233/irg-2006-16(2)02>) | q2 · design · r3 | i? | [Students' help-seeking actions conformed to the model only 27% of the time, with Clicking ](help-seeking-error-rate-73-percent.md) (supports) |
+| Aleven 2006 | q2 · design · r3 | i? | [Students' help-seeking actions conformed to the model only 27% of the time, with Clicking ](help-seeking-error-rate-73-percent.md) (supports) |
+| [Abdelghani 2026](https://doi.org/10.48550/arxiv.2606.28472) | q2 · associational · r? | i? | [Students' stated pre-interaction intentions only weakly correspond to their enacted help-s](stated-intentions-weakly-match-enacted-help-seeking.md) (supports) |
+| Antoinette Stone 2026 | q2 · qualitative · r2 | i? | [Student-GPT-5 dialogue episodes shifted from predominantly procedural answer-making reques](dialogue-episodes-shift-answer-making-to-sensemaking.md) (qualifies) |
+| [Kim 2006](https://doi.org/10.1007/s11423-006-8805-z) | q2 · causal · r2 | i? | [In the responsive condition, learners requested less than half of the information the PAL ](responsive-pal-requests-underused.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

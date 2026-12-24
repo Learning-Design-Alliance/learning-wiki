@@ -41,8 +41,9 @@ The review reports a randomized controlled trial of school garden-based instruct
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Exposure to field trips to informal science institutions produces small positive effects on middle school students' standardized science test scores](field-trips-small-positive-science-score-effects.md) — the general claim this finding bears on, with the studies behind it
 
 - [Sustained aerobic exercise improves children's EFs, with dose-response benefits for the most EF-demanding task and math in the high-dose group only](aerobic-exercise-dose-response-ef.md)
 - [Children admitted by random lottery to high-fidelity Montessori schools performed better or the same as waitlisted controls on academic, executive function, and social measures, never worse](montessori-lottery-studies-better-or-same-outcomes.md) — related

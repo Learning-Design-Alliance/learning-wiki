@@ -43,8 +43,9 @@ Pearson correlation analysis (RQ1) of student SNA parameters versus final grades
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In asynchronous online courses, students who interacted more often had higher posttest scores or grades, though not in every case](interaction-quantity-correlates-posttest-online-groups.md) — the general claim this finding bears on, with the studies behind it
 - [Group cohesion and interactivity parameters (clustering coefficient, density, average degree) correlate positively with performance, while group size correlates negatively](group-cohesion-density-correlate-with-performance.md) — related
 - [Prior SNA studies of centrality-achievement links in CSCL show inconsistent, mostly small-sample results, with betweenness and closeness the most inconsistent measures](traditional-centralities-inconsistent-literature.md) — related
 - [SNA, particularly when combined with content analysis, can provide a detailed understanding of interactions between network members, supporting optimisation of course design, learner-group composition and dropout identification](sna-combined-content-analysis-understanding-interactions.md) — related

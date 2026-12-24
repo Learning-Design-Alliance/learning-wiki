@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Most CBL interventions report positive effects on knowledge, attitudes, and skills, but studies finding no positive effect were often randomized controlled trials
-description: Most CBL interventions report positive effects on knowledge, attitudes, and skills, but studies finding no positive effect were often randomized controlled trials
+title: "Most computer-based learning interventions in medical education report positive effects on knowledge and attitudes, but studies finding no positive effect were often randomized controlled trials"
+description: "Most computer-based learning interventions in medical education report positive effects on knowledge and attitudes, but studies finding no positive effect were often randomized controlled trials"
 id: cbl-outcomes-mostly-positive-rcts-often-null
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 3
 ---
 
-# Most CBL interventions report positive effects on knowledge, attitudes, and skills, but studies finding no positive effect were often randomized controlled trials
+# Most computer-based learning interventions in medical education report positive effects on knowledge and attitudes, but studies finding no positive effect were often randomized controlled trials
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r3` · `q2`
@@ -83,7 +83,7 @@ The review's discussion observes that studies generally report positive outcomes
 
 
 ## Related Claims
-- [Context-based learning has a statistically significant positive overall effect on academic achievement (g=0.970) compared to traditional lecture-based instruction](cbl-positive-overall-effect-academic-achievement.md) — a narrower finding that bears on this claim
+- [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](cbl-positive-overall-effect-academic-achievement.md) — a narrower finding that bears on this claim
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — related
 - [PBL teaching improves problem-solving, independent learning, teamwork, communication and clinical reasoning abilities more than traditional teaching in orthopaedics education](pbl-improves-process-abilities-orthopaedics.md) — related
 - [Too Good for Drugs shows no discernible effects on student knowledge, attitudes, and values across two randomized controlled trials](too-good-for-drugs-no-discernible-kav-effects.md) — related

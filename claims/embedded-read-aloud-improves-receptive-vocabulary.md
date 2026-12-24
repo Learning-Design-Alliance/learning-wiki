@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: The arti
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Dialogic reading styles significantly increase children's word learning from shared storybook reading relative to non-dialogic styles](dialogic-reading-style-moderates-word-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Repeated read-aloud combined with vocabulary teaching and embedded Q&A or EF activities improved preschoolers' oral comprehension more than repeated read-aloud alone](embedded-read-aloud-improves-oral-comprehension.md) — related
 - [Neither embedded Q&A teaching nor embedded EF activities significantly improves preschoolers' inferential comprehension relative to read-aloud alone](embedded-read-aloud-no-inferential-comprehension-gain.md) — related
 - [The two embedded interventions did not differ significantly from each other on any oral language outcome](qa-and-ef-embeddings-equally-effective.md) — related

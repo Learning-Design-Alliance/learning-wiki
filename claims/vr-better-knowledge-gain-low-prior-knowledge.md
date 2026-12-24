@@ -43,8 +43,9 @@ Controlled experiment with 41 participants randomly split into a VR test group a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Four longitudinal studies give no clear answer on whether less experienced users gain more from XR training](novices-benefit-more-from-xr-training.md) — the general claim this finding bears on, with the studies behind it
 - [No significant difference in knowledge gain between VR and 2D-drawing groups among participants with professional background](no-vr-gain-for-professionals.md) — related
 - [VR improves motivation and performance of civil engineering students in a concrete structures course compared with traditional 2D drawings](vr-improves-motivation-performance-concrete-structures.md) — related
 - [VR-based anatomy teaching moderately improves learners' examination scores compared with traditional or 2D digital methods](vr-anatomy-teaching-improves-test-scores.md) — related

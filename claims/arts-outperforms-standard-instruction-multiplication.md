@@ -44,12 +44,13 @@ The online learning company's researchers compared treatment students (n=41) wit
 
 ## Discussion
 
-
 ## Learner Variables
 - [Arithmetic Fact Retrieval](../learner-variables/arithmetic-fact-retrieval.md) — outcome: measured as an outcome of the instruction studied
 - [Processing Speed](../learner-variables/processing-speed.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Math fact retrieval (MFR) fluency training before Wayang tutoring improved math learning (Wayang vs. no-Wayang d = 0.39), with the Wayang-MFR combination scoring highest](mfr-fluency-training-improves-learning.md) — related
 - [Fourth graders with poor arithmetic-fact abilities (PoorAF) and matched controls did not differ on a perceptual shape-matching speed task](pooraf-no-perceptual-speed-deficit.md) — related
 - [Both numerical magnitude processing tasks correlate positively with arithmetic fact retrieval, more strongly for symbolic](nmp-correlates-fact-retrieval-symbolic-stronger.md) — related

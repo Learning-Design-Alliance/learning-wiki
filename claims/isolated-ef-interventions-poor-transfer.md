@@ -43,8 +43,9 @@ Review synthesis of EF intervention studies and meta-analyses (e.g. Melby-Lervå
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cognitive training produces no far-transfer effect once publication bias and control-group type are corrected for](cognitive-training-far-transfer-null.md) — the general claim this finding bears on, with the studies behind it
 - [Evidence for integrated EF–mathematics interventions is growing but mixed](integrated-ef-math-interventions-mixed-evidence.md) — related
 - [Transfer from computer-based working-memory and reasoning training in children is narrow: gains stay within the trained domain](narrow-transfer-computerized-ef-training.md) — a broader claim this one bears on
 - [CogMed computerized working-memory training improves practiced working-memory skills with narrow transfer, and controls playing the same games without increasing difficulty show no gains](cogmed-working-memory-training-narrow-transfer.md) — a broader claim this one bears on
@@ -53,7 +54,7 @@ Review synthesis of EF intervention studies and meta-analyses (e.g. Melby-Lervå
 - [Computer-based training reliably improves children's working memory and reasoning, but computerized training has not succeeded in improving 4- to 6-year-olds' inhibitory control](computerized-training-wm-reasoning-not-young-inhibition.md) — related
 - [Metacognitive scaffolding added to computer-based executive attention training produces larger intelligence gains in preschoolers than regular training or an untrained active control](metacognitive-scaffolding-larger-intelligence-gains-preschoolers.md) — related
 - [Tools of the Mind and Montessori curricula improve children's EFs, with Tools children outperforming controls especially on more EF-demanding conditions](tools-montessori-curricula-improve-efs.md) — related
-- [Mindfulness interventions show comparatively robust efficacy for preschool SR/EF, especially for outcomes requiring integrated mobilisation of EFs and SR](mindfulness-preschool-sr-ef-efficacy.md) — related
+- [Most studies of mindfulness activities with preschool children report some gain in self-regulation or executive function, though about a third of the outcomes tested show none](mindfulness-preschool-sr-ef-efficacy.md) — related
 - [An integrated EF and mathematics intervention improves overall early numeracy in four-year-olds more than practice as usual](integrated-ef-math-intervention-improves-numeracy.md) — a narrower finding that bears on this claim
 - [Integrated intervention changes the network structure of EF-mathematics relations, increasing interconnectedness relative to control](network-interconnectedness-ef-math-increases-post-intervention.md) — related
 - [Training executive function shows mixed effects: near transfer in children without far transfer, near and far transfer in adults, and no causal evidence that EF training improves academic achievement](ef-training-mixed-transfer-and-achievement.md) — related

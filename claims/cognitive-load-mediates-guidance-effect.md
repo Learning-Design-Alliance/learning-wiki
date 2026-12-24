@@ -43,8 +43,9 @@ Multi-categorical mediation (PROCESS, 5000 bootstrap samples) on the full sample
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Higher extraneous cognitive load predicted lower post-test scores after controlling for prior knowledge](extraneous-load-predicts-lower-post-test.md) — the general claim this finding bears on, with the studies behind it
 
 - [Case comparison shifts student teachers' beliefs about operant conditioning toward more positive, regardless of experimental condition](case-comparison-shifts-beliefs-operant-conditioning.md)
 - [Providing key features during case comparison improves student teachers' ability to explain teacher behavior with operant conditioning principles, but not lower levels of understanding](key-features-improve-explanation-in-case-comparison.md) — related

@@ -43,6 +43,8 @@ Secondary endpoints from the randomized pretest-posttest trial of 16 endoscopist
 
 ## Discussion
 ## Related Claims
+
+- [Feedback based on intraoperative surgical performance improves surgical performance across live and simulated procedures](intraoperative-feedback-improves-surgical-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Endo.Adm computed endoscopy quality indicators with high accuracy in an independent case test set](endo-adm-accuracy-case-validation.md) — related
 - [Endo.Adm feedback also improved advanced adenoma detection and polyp detection rate in the feedback group only](endo-adm-feedback-advanced-adr-pdr.md) — related
 - [Weekly automated Endo.Adm quality feedback doubled endoscopists' adenoma detection rate while control endoscopists' ADR stayed unchanged](endo-adm-feedback-doubled-adr.md) — related

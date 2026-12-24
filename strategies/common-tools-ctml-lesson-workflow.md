@@ -44,7 +44,7 @@ The article recommends a workflow using only commonly available tools: create co
 ## Claims
 
 - [Applying CTML to authentic online instruction exposes gaps concerning working memory duration, retrieval, organization, and affective outcomes](../claims/ctml-research-gaps-from-practice.md) [~W]
-- [Learner control over pace improves learning while control over pedagogical aspects undermines it, with prior-knowledge and outcome-type moderators](../claims/learner-control-pace-versus-pedagogical.md) [+W]
+- [Several meta-analyses broadly agree that whether learner control helps depends on what learners control and under which conditions](../claims/learner-control-pace-versus-pedagogical.md) [+W]
 - [Increasing narration speed by up to 1.8 times has no negative impact on learning and reduces instruction time](../claims/narration-speed-up-to-1-8x-no-learning-cost.md) [+W]
 - [Personalized, conversational narration shows moderate-to-large effects on friendliness, cognitive processing, retention, and transfer](../claims/personalization-effect-sizes-multimedia.md) [+W]
 - [Segmenting online multimedia lessons into short user-paced segments improves transfer and reduces cognitive load](../claims/segmenting-improves-transfer-and-reduces-load.md) [+W]

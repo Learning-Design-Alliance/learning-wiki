@@ -43,6 +43,7 @@ Session-wise between-group comparisons of teaching satisfaction (100-point teach
 
 ## Discussion
 
-
 ## Related Claims
+
+- [BOPPPS teaching yields significantly higher teaching satisfaction than LBL (OR 3.64)](boppps-higher-teaching-satisfaction-vs-lbl.md) — the general claim this finding bears on, with the studies behind it
 -

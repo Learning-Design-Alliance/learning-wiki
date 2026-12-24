@@ -46,5 +46,5 @@ In its limitations section the article reports, citing Kruger (1999), that stude
 
 ## Related Claims
 - [A systematic review of bias-mitigation training names considering the opposite as a previously validated way to reduce judgment biases, without testing it itself](considering-the-opposite-reduces-bias.md) — related
-- [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — related
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — related
 - [Self-protection and self-enhancement motives lead perceivers to sacrifice accuracy in person perception](self-enhancement-sacrifices-accuracy.md) — related

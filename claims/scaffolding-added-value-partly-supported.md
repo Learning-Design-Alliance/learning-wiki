@@ -63,15 +63,20 @@ Post hoc analysis of scaffolding combinations, with printed effect "g = 1.60, SE
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a meta-analysis, studies using multiple kinds of SRL scaffolds showed larger effects on academic performance than studies using a single scaffold](multiple-scaffolds-outperform-unique.md) — the general claim this finding bears on, with the studies behind it
+
+- [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](guidance-improves-inquiry-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
+
+- [The review reports that embedded analytics, timely feedback, and structured reflection strengthen conceptual consolidation and learning gains](analytics-feedback-reflection-strengthen-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Individually removing objectives, examples, or review from a well-designed computer-based lesson did not significantly reduce achievement](single-event-removal-no-achievement-effect.md) — related
 - [Individual treatment organization and delivery form significantly moderate scaffold effects; classroom settings and Web-based environments show the largest effects](delivery-organization-environment-moderators.md) — related
 - [Students notice the absence of practice and examples: attitude items about those events are rated lower when the events are missing](students-notice-missing-practice-and-examples.md) — related
 - [Individually processed reflection prompts alone were insufficient to foster knowledge acquisition in secondary vocational students](individual-reflection-prompts-insufficient-vocational-students.md) — related
 - [Instruction about collaboration rules alone has limited utility; explicit scaffolding via joint reflection tools during collaboration adds unique value](instruction-alone-limited-joint-reflection-tool-values.md) — related
 - [Instruction-only vocational students matched control on all univariate communication variables, showing no significant differences between the two conditions in this study](instruction-alone-no-effect-on-collaborative-behavior.md) — related
-- [Scaffolding's effect did not vary by customization (fading/adding), change logic, or scope, and motivation scaffolds alone showed no significant effect](scaffolding-design-features-no-moderation.md) — related
+- [In a meta-analysis of scaffolding, motivation scaffolds were the only type whose effect on learning was not significantly greater than zero](scaffolding-design-features-no-moderation.md) — related
 - [Example-based instructional activities yield larger effects when delivered jointly by ICT and teachers than by teachers alone](examples-joint-ict-teacher-delivery-larger-effects.md) — related
 - [Adding metacognitive prompts to video modeling examples yields no added benefit for inquiry products](metacognitive-prompts-no-added-benefit-video-modeling.md) — a narrower finding that bears on this claim
 - [Combining a video experiment with a virtual experiment does not foster conceptual understanding more than a virtual experiment alone during remote schooling](video-virtual-combination-no-advantage-over-virtual-only.md) — related

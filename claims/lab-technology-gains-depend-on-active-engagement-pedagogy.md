@@ -52,13 +52,13 @@ Problems in the article itself, found on checking this page against it: The prin
 
 - [The educational value of GAI is contingent on pedagogical integration, not on the technology itself](gai-value-contingent-on-pedagogical-integration.md) — the general claim this finding bears on, with the studies behind it
 
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — a broader claim this one bears on
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — a broader claim this one bears on
 - [In physics-based courses for non-science majors taught with active-engagement pedagogy, normalized gains were 0.38–0.42 on content tests but 0.06 on a scientific-reasoning test](reformed-pedagogy-content-gains-but-no-reasoning-gains.md) — related
 - [Media comparison studies produce uninterpretable "no significant difference" findings.](media-comparison-studies-produce-uninterpretable-results.md) — related
 - [Teachers reported that students needed dedicated time to learn and explore technologies before being expected to gain mathematics understanding from them](students-need-time-learn-technology-first.md) — related
 - [Effectiveness of AI-driven personalized learning is context-dependent, with CS and Mathematics students showing contrasting engagement and performance trajectories](context-sensitive-personalization-disciplinary-backgrounds.md) — a narrower finding that bears on this claim
 - [Students attributed improved understanding to the discussion process of the implementation model rather than the clicker technology itself](learning-attributed-to-process-not-technology.md) — a narrower finding that bears on this claim
-- [Learning Space Redesign Alone Insufficient](learning-space-redesign-alone-insufficient.md) — a broader claim this one bears on
+- [In one Australian secondary school, two of three mathematics classes taught in redesigned rooms outperformed matched classes and the third did not, a difference the authors link to how far teachers changed their teaching](learning-space-redesign-alone-insufficient.md) — a broader claim this one bears on
 - [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](clasp-fci-normalized-gain.md) — related
 - [Teachers in ALCs use more student-centred and collaborative pedagogies than in traditional classrooms](alc-student-centred-pedagogy.md) — related
 - [The article argues that traditional teacher-centered lecturing fails to provide interaction and that active engagement is measurably more effective for understanding](traditional-lecture-fails-interaction-active-engagement-more-effective.md) — a broader claim this one bears on

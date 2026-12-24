@@ -44,7 +44,8 @@ Program evaluation comparing retention at the first-to-second-semester physics t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mentoring relationships in undergraduate research are highly influential in students' campus connection, retention in their major, and persistence to graduation](ur-mentoring-retention-persistence.md) — the general claim this finding bears on, with the studies behind it
 - [Third-semester physics retention rose from an aggregate 50% (2008-09 through 2012-13) to 71% (2013-14 through 2014-15) under the program](third-semester-physics-retention-71-percent.md) — related
 - [Mathematically underprepared students who expressed physics or engineering interest at orientation were recaptured into Analytical Physics I and Calculus I in their sophomore year](advising-recaptured-underprepared-students-sophomore-year.md) — related

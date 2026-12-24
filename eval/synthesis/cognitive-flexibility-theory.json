@@ -21,6 +21,10 @@
         [
           "cft-hypertext-design-more-perfect-scores",
           "~"
+        ],
+        [
+          "variation-theory-transfer-novel-issues",
+          "+"
         ]
       ]
     },
@@ -59,6 +63,34 @@
         [
           "diverse-explanations-no-perceived-information-overload",
           "+"
+        ],
+        [
+          "multiple-representations-improve-conceptual-understanding",
+          "+"
+        ],
+        [
+          "mgr-condition-delayed-posttest-association",
+          "+"
+        ],
+        [
+          "competence-moderates-diverse-representation-benefit",
+          "~"
+        ],
+        [
+          "redundant-mer-no-posttest-accuracy-gain",
+          "-"
+        ],
+        [
+          "mer-benefits-depend-on-instructional-support",
+          "~"
+        ],
+        [
+          "more-than-two-representations-negative-effects-low-prior-knowledge",
+          "-"
+        ],
+        [
+          "cost-of-multiple-concrete-representations",
+          "-"
         ]
       ]
     }

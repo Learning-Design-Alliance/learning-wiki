@@ -47,7 +47,7 @@ In analyzing how home-school language switching affects reading development, the
 - [More frequent home literacy practices are associated with children's vocabulary skill but not with reading accuracy or speed](../claims/home-literacy-vocabulary-not-reading-fluency.md) [~W] — attached 2026-10-27 from Girard et al. (2021), which proposed "Vocabulary-mediation model of home literacy effects on the reading brain".
 - [Children's frequency of writing with touch screen tablets at home is positively associated with print awareness, print knowledge and sound knowledge](../claims/tablet-writing-frequency-positively-associated-emergent-literacy.md) [+W] — attached 2026-10-30 from Neumann (2016), which proposed "Emergent literacy framework linking home digital and print experiences to print awareness, print knowledge and sound knowledge".
 - [The most convincing wider benefit of FL learning is enhanced metalinguistic awareness, which underpins developing literacy skills](../claims/fl-learning-metalinguistic-awareness-benefit.md) [+W]
-- [Research comparing bilingual and monolingual people gives mixed evidence of a general cognitive advantage but more consistent evidence of greater metalinguistic awareness](../claims/bilingual-cognitive-advantage-mixed-evidence.md) [~W]
+- [Studies comparing bilingual and monolingual people mostly report associations rather than effects of bilingualism, and any benefit of learning a foreign language at school for other subjects is only tentative](../claims/bilingual-cognitive-advantage-mixed-evidence.md) [~W]
 
 ## Related Patterns
 - 

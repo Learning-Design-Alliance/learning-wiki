@@ -62,10 +62,11 @@ The same Experiment 3 regression tested the video type × interest interaction o
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Comprehension of audio-only podcast-style clips is not significantly impaired at playback speeds up to 2.5x, though performance numerically declines with speed](audio-only-comprehension-preserved-up-to-2-5x.md) — related
-- [Audio-visual lecture clips produce better comprehension than audio-only clips, with no significant interaction between format and playback speed (1x or 2x)](audio-visual-outperforms-audio-only-at-speed.md) — related
+- [Undergraduates understand lecture clips with slides and the instructor's image better than audio-only clips](audio-visual-outperforms-audio-only-at-speed.md) — related
 - [Computer-based distractions (phone calls, texts, emails, notifications) do not significantly impair comprehension of lecture videos at 1x or 2x speed](on-screen-distractions-no-comprehension-cost.md) — related
 - [Interest and familiarity positively predict comprehension of speeded audio clips, but the benefit of familiarity decreases as playback speed increases](interest-familiarity-predict-speeded-comprehension.md) — related
 - [Pictorial narratives are comprehended better than textual narratives across all education and age groups](pictorial-narratives-better-comprehended-than-textual.md) — reports the opposite

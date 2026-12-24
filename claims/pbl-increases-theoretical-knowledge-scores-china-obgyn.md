@@ -46,6 +46,8 @@ Meta-analysis of randomized controlled trials in Chinese obstetrics and gynecolo
 Problems in the article itself, found on checking this page against it: The abstract prints an impossible interval for clinical practice (3.63 to 2.71; the results section has 1.63 to 2.71). The results give the same participant counts (239 and 256) for the eight satisfaction studies and the five clinical-operation studies, and the clinical-operation interval (0.93 to 1.37) is too narrow for a random-effects estimate at I2 = 98%, so that estimate is doubtful.
 
 ## Related Claims
+
+- [Four meta-analyses, all carried out in China, found PBL more effective than lecture-based learning for knowledge and other skills](chinese-meta-analyses-favor-pbl.md) — the general claim this finding bears on, with the studies behind it
 - [PBL significantly increases student satisfaction compared with traditional teaching in Chinese gynecology and obstetrics education (RR 1.29)](pbl-increases-student-satisfaction-china-obgyn.md) — related
 - [PBL significantly increases clinical practice scores compared with traditional teaching in Chinese gynecology and obstetrics education (SMD 2.17)](pbl-increases-clinical-practice-scores-china-obgyn.md) — related
 - [PBL significantly increases clinical operation scores compared with traditional teaching in Chinese gynecology and obstetrics education (SMD 1.15)](pbl-increases-clinical-operation-scores-china-obgyn.md) — related

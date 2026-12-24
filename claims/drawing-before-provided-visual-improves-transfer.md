@@ -43,8 +43,9 @@ Narrative review attributing this to Zhang and Fiorella (2019): college students
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Instructional drawing support does not significantly improve students' comprehension or transfer compared with unsupported drawing overall](drawing-support-no-overall-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Visualizing support—provided diagrams or learner-generated drawings—facilitates higher-quality explanations and better comprehension than explaining text alone](visualizing-support-facilitates-explaining.md) — related
 - [Learner-constructed graphic organizers are not shown to outperform provided ones: the one direct test, with college readers, favoured provided organizers on transfer](learner-constructed-graphic-organizers-outperform-provided.md) — related
 - [Workshop facilitators judged drawing 2D circuit diagrams before crafting a crucial step, because it surfaced children's misconceptions and let them give early feedback](circuit-diagram-visualization-step.md) — related

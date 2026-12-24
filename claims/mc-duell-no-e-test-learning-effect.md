@@ -43,8 +43,9 @@ Paired t-test comparison of e-test scores across the three tests of a randomised
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one trial, Grade 11 students taught with Teams-Games-Tournament score higher in mathematics understanding after five weeks than a conventionally taught group](tgt-improves-mathematics-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [Students invested minimal weekly time in the competitive quiz game](mc-duell-minimal-time-investment.md) — related
 - [Smaller shares of students rated MC-Duell as activating or enjoyable after training than had expected it to be, but the authors attribute the changes to chance](mc-duell-motivation-expectations-declined.md) — related
 - [Before using a competitive quiz game, most surveyed students in one elective evidence-based-medicine course said they did not enjoy competing with fellow students (31 of 42)](students-rejected-competition-mc-duell.md) — related

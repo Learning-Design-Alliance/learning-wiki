@@ -44,8 +44,9 @@ Randomized pretest-posttest control group study of 79 ESL students comparing a c
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Concept mapping has a moderate overall positive effect on science achievement for elementary and secondary students (g = 0.776)](concept-maps-moderate-overall-science-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
 - [ESL students taught concept mapping show significantly greater gains in self-regulation strategies (self-monitoring and knowledge acquisition strategies) than the alternative strategy group](concept-mapping-greater-self-regulation-gains-esl.md) — related
 - [Teacher-student interactive semantic mapping produced higher EFL reading comprehension posttest scores than teacher-initiated and student-mediated semantic mapping](interactive-semantic-mapping-outperforms-teacher-initiated-and-student-mediated.md) — related
 - [Advanced L2 learners taught the core senses of to, for and at with diagrams show pre- to post-test gains in understanding when to use them, in one study reported second-hand](cl-core-sense-preposition-instruction-improves-use.md) — related

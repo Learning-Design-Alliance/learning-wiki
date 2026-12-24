@@ -155,6 +155,34 @@
         [
           "immediate-elaborated-feedback-improves-programming-learning",
           "+"
+        ],
+        [
+          "applied-studies-immediate-feedback-es-028",
+          "+"
+        ],
+        [
+          "immediate-feedback-better-than-delayed-children",
+          "+"
+        ],
+        [
+          "list-learning-delay-timing-moderator-after-item-vs-after-test",
+          "~"
+        ],
+        [
+          "test-content-experiments-delayed-feedback-superior-es-neg036",
+          "~"
+        ],
+        [
+          "feedback-enhances-testing-effect-delayed-better",
+          "~"
+        ],
+        [
+          "feedback-timing-mixed-evidence",
+          "~"
+        ],
+        [
+          "manyclasses-no-feedback-timing-incentive-effect",
+          "~"
         ]
       ]
     }

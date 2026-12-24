@@ -45,5 +45,5 @@ Wilcoxon signed-rank tests on IMI-adapted Likert scales (N = 217) after four wee
 
 
 ## Related Claims
-- [Learners report more positive emotions, satisfaction, and enjoyment toward instructor-present videos than instructor-absent videos](instructor-presence-positive-affective-outcomes.md) — related
+- [Students in reviewed studies report positive feelings towards videos that show the instructor, though less positive than towards face-to-face instruction](instructor-presence-positive-affective-outcomes.md) — related
 - [Lab-based cognitive science findings favoring instructor–tutee videos did not replicate when embedded in a real classroom](tutee-video-lab-finding-not-replicated-in-classroom.md) — related

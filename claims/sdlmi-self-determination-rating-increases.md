@@ -63,7 +63,8 @@ AIR Self-Determination Scale multi-informant ratings for Participant B showed in
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-determination skills instruction for students with disabilities increases self-determination on some measures but not others](self-determination-instruction-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Changes in perceived opportunities for self-determination were mixed: school-based opportunities increased for both participants, while Participant A's parent reported a decline in home-based opportunities](sdlmi-opportunity-ratings-mixed-school-home.md) — related
 - [During SDLMI implementation, Participant A's classroom engagement rose from a baseline mean of 41.8% to an intervention mean of 82.1% of intervals](sdlmi-participant-a-engagement-increase.md) — related

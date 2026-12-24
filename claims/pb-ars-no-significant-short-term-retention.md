@@ -44,8 +44,9 @@ Cross-over clustered RCT at PSAU; 29 control and 31 PB-ARS students completed pr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students taught with audience response systems (ARS) score slightly higher on examinations than control groups (pooled g = 0.29)](ars-positive-moderate-small-pooled-effect-exam-scores.md) — the general claim this finding bears on, with the studies behind it
 - [PB-ARS shows no statistically significant effect on long-term (10-week) retention of orthodontic knowledge](pb-ars-no-significant-long-term-retention.md) — related
 - [Majority of students prefer PB-ARS and report greater willingness to prepare for future lectures using it](pb-ars-preferred-adjunct-tool.md) — related
 - [Students report higher concentration during PB-ARS lectures, but overall satisfaction does not differ significantly between PB-ARS and control groups](pb-ars-perception-concentration-satisfaction.md) — related

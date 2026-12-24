@@ -43,8 +43,11 @@ Negative binomial regression on post-test Sourcing in search queries (a non-norm
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An analytical strategy training program embedded in a digital literacy course improved university students' performance on online search and evaluation tasks, though to varying extent.](analytical-strategy-training-improves-online-reading-performance.md) — the general claim this finding bears on, with the studies behind it
+
+- [In a randomised experiment with 90 undergraduates, post-test scores on library searching differed among a tutorial, a screencast and a no-instruction control group](online-tutorials-outperform-control-database-searching.md) — the general claim this finding bears on, with the studies behind it
 - [Individual sourcing gains during the intervention were uneven, with 4–25% of students improving depending on the skill](individual-sourcing-change-rci-percentages.md) — related
 - [Task topic order was associated with sourcing performance and with individual change during the intervention](topic-order-associated-with-sourcing-performance.md) — related
 - [The intervention improved students' sourcing in credibility judgments and in written products relative to controls](sourcing-intervention-improves-credibility-judgments-written-products.md) — related

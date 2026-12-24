@@ -1,0 +1,745 @@
+# Greving & Richter (2018): short-answer or multiple-choice practice questions
+# against reading summary statements at the end of seven sessions of a university
+# lecture, with unannounced tests 1, 12 and 23 weeks later.
+# 
+# Random assignment was repeated in every session, so review condition is within
+# subjects; the article calls it an experiment, never a randomised controlled
+# trial, and `family: other` with the detail carries that. The coefficients are
+# log-odds from a model with interactions: each "testing" coefficient is the
+# effect for high-retrievability items at the first test, not an average. The
+# article prints no standardised effect size.
+
+schema_version: 2
+study:
+  key: greving-2018
+  citation: 'Greving, S., & Richter, T. (2018). Examining the Testing Effect in University Teaching:
+    Retrievability and Question Format Matter. Frontiers in Psychology, 9, 2412.'
+  doi: 10.3389/fpsyg.2018.02412
+  design:
+    family: other
+    design_detail: 'Field experiment in a university lecture, described as a 3 × 3 within-subjects
+      design: review condition (multiple-choice test, short-answer test, restudy) by time of test
+      (1, 12, 23 weeks). In each of seven sessions the students present were randomly assigned to
+      one of the three review conditions, so one student could be in different conditions in different
+      sessions. Participation in each session and test was voluntary. Each testing format was modelled
+      separately against restudy; the two formats were not compared directly.'
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: classroom-quizzing-improves-exam-performance-across-grades-and-content
+  bearing: qualifies
+  anchor: greving-richter-2018
+- claim: less-initial-retrieval-support-produces-better-retention
+  bearing: qualifies
+  anchor: greving-richter-2018
+- claim: retrieval-failure-reduces-benefit
+  bearing: supports
+  anchor: greving-richter-2018
+- claim: testing-effect-persists-without-immediate-feedback
+  bearing: qualifies
+  anchor: greving-richter-2018
+evidence_base:
+  unit: participants
+  size:
+    value: 137
+    unit: participants
+  additional_sizes:
+  - value: 92
+    unit: participants
+    note: analysed in the short-answer model (and the N given in the abstract)
+  - value: 91
+    unit: participants
+    note: analysed in the multiple-choice model
+  - value: 77
+    unit: items
+    note: items in each of the two models
+  - value: 7
+    unit: sessions
+    note: lecture sessions (4 to 10) in which review condition was manipulated
+  population:
+    description: First-semester undergraduates in an introductory cognitive psychology lecture who
+      took part in at least one lecture session and one criterial test; 71% female, 92% psychology
+      students.
+    age_or_stage: University, first semester
+    age:
+      unit: years
+      min: 18
+      max: 74
+      mean: 23.15
+      sd: 7.74
+  context:
+    setting: A regular weekly university lecture in Germany; the review took the last 10 minutes
+      of a 90-minute session. Practice results did not affect grades and students did not know which
+      review type to expect.
+  arms:
+  - id: short-answer-testing
+    description: Eight short-answer questions on information units of that session's lecture, answered
+      once, without feedback.
+    elements:
+    - term: testing, short-answer questions
+      anchors:
+      - elements/retrieval-practice
+    dose:
+      amount: 8
+      unit: questions per session
+      detail: Two pages, 4 minutes per page, one occasion
+    delivery:
+      grouping: individual
+      role: add-on
+      basis: inferred
+  - id: multiple-choice-testing
+    description: Eight multiple-choice questions (four options, one correct) on the same information
+      units, answered once, without feedback.
+    elements:
+    - term: testing, multiple-choice questions
+      anchors:
+      - elements/retrieval-practice
+    dose:
+      amount: 8
+      unit: questions per session
+      detail: Two pages, 4 minutes per page, one occasion
+    delivery:
+      grouping: individual
+      role: add-on
+      basis: inferred
+  - id: restudy
+    description: Reading eight one-sentence statements summarising the same information units.
+    dose:
+      amount: 8
+      unit: statements per session
+      detail: Two pages, 4 minutes per page, one occasion
+    delivery:
+      grouping: individual
+      role: add-on
+      basis: inferred
+comparisons:
+- id: short-answer-vs-restudy
+  kind: other
+  index_arm: short-answer-testing
+  reference_arm: restudy
+  description: Short-answer testing against restudy, assigned at random within each session and analysed
+    as a within-subjects factor.
+- id: multiple-choice-vs-restudy
+  kind: other
+  index_arm: multiple-choice-testing
+  reference_arm: restudy
+  description: Multiple-choice testing against restudy, assigned at random within each session and
+    analysed as a within-subjects factor.
+observations:
+- id: short-answer-vs-restudy-high-retrievability-coefficient
+  sample:
+    value: 92
+    unit: participants
+  comparison_ref: short-answer-vs-restudy
+  outcome:
+    construct: Retention of lecture content
+    source_language: performance (percent correct) on the multiple-choice and short-answer questions
+      in the criterial tests
+    measure: Three unannounced criterial tests, half multiple-choice and half short-answer questions,
+      each scored 0 or 1
+    scale: log-odds of a correct response (GLMM, logit link)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Criterial Test 1 (the model's reference test)
+    offset:
+      value: 1
+      unit: weeks
+      from: last lecture session with learning content (Session 10)
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.44
+    unit: log-odds
+    standard_error: 0.24
+    p_value: 0.033 (one-tailed)
+    statistic: z = 1.84
+    model: Generalized linear mixed effect model (logit link) with random intercepts for participants
+      and items; testing, time of test, retrievability and their interactions with testing entered
+      together
+    note: 'Dummy coding with interactions in the model: this coefficient is testing vs restudy at
+      the reference levels (items of high retrievability, Criterial Test 1), not an average effect.
+      p is one-tailed for a predicted positive effect.'
+  moderators:
+    reported:
+    - variable: retrievability of the content in the practice test
+      relationship: The advantage of short-answer testing over restudy appeared only for items of
+        high retrievability (46 to 81% correct in practice), not medium (25 to 45%) or low (5 to
+        24%).
+      source_quote: A testing effect occurred only for questions with a high retrievability, that
+        is, mean retrievability rates between 46 and 81%.
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: This model revealed a positive effect for testing (β = 0.44, SE = 0.24, p = 0.033,
+    one-tailed).
+  source_location: Results; Table 2, left columns
+- id: short-answer-contrast-high-retrievability
+  sample:
+    value: 92
+    unit: participants
+  comparison_ref: short-answer-vs-restudy
+  outcome:
+    construct: Retention of lecture content
+    source_language: performance (percent correct) on the multiple-choice and short-answer questions
+      in the criterial tests
+    measure: Three unannounced criterial tests, half multiple-choice and half short-answer questions,
+      each scored 0 or 1
+    scale: log-odds of a correct response (GLMM, logit link)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 'All three criterial tests in one model: 1, 12 and 23 weeks after the last lecture session'
+  result:
+    measure_type: other
+    statistic: z = 1.85
+    p_value: 0.032 (one-tailed)
+    model: Generalized linear mixed effect model (logit link) with random intercepts for participants
+      and items; testing, time of test, retrievability and their interactions with testing entered
+      together
+    descriptives: Practice-test item difficulties 46 to 81%
+    interpretation: Planned contrast of testing against restudy for items of high retrievability
+    note: The article prints only z and p for this contrast; the back-transformed probabilities are
+      in Figure 2 and were not read off.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Planned contrasts revealed a testing effect only for items with high retrievability
+    (z = 1.85, p = 0.032, one-tailed) but not for items with medium (z = −0.74, p = 0.771, one-tailed)
+    or low retrievability (z = −0.66, p = 0.746, one-tailed)
+  source_location: Results, Effects of Testing With Short-Answer Questions
+- id: short-answer-contrast-medium-retrievability
+  sample:
+    value: 92
+    unit: participants
+  comparison_ref: short-answer-vs-restudy
+  outcome:
+    construct: Retention of lecture content
+    source_language: performance (percent correct) on the multiple-choice and short-answer questions
+      in the criterial tests
+    measure: Three unannounced criterial tests, half multiple-choice and half short-answer questions,
+      each scored 0 or 1
+    scale: log-odds of a correct response (GLMM, logit link)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 'All three criterial tests in one model: 1, 12 and 23 weeks after the last lecture session'
+  result:
+    measure_type: other
+    statistic: z = −0.74
+    p_value: 0.771 (one-tailed)
+    model: Generalized linear mixed effect model (logit link) with random intercepts for participants
+      and items; testing, time of test, retrievability and their interactions with testing entered
+      together
+    descriptives: Practice-test item difficulties 25 to 45%
+    interpretation: Planned contrast of testing against restudy for items of medium retrievability
+    note: The article prints only z and p for this contrast; the back-transformed probabilities are
+      in Figure 2 and were not read off.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Planned contrasts revealed a testing effect only for items with high retrievability
+    (z = 1.85, p = 0.032, one-tailed) but not for items with medium (z = −0.74, p = 0.771, one-tailed)
+    or low retrievability (z = −0.66, p = 0.746, one-tailed)
+  source_location: Results, Effects of Testing With Short-Answer Questions
+- id: short-answer-contrast-low-retrievability
+  sample:
+    value: 92
+    unit: participants
+  comparison_ref: short-answer-vs-restudy
+  outcome:
+    construct: Retention of lecture content
+    source_language: performance (percent correct) on the multiple-choice and short-answer questions
+      in the criterial tests
+    measure: Three unannounced criterial tests, half multiple-choice and half short-answer questions,
+      each scored 0 or 1
+    scale: log-odds of a correct response (GLMM, logit link)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 'All three criterial tests in one model: 1, 12 and 23 weeks after the last lecture session'
+  result:
+    measure_type: other
+    statistic: z = −0.66
+    p_value: 0.746 (one-tailed)
+    model: Generalized linear mixed effect model (logit link) with random intercepts for participants
+      and items; testing, time of test, retrievability and their interactions with testing entered
+      together
+    descriptives: Practice-test item difficulties 5 to 24%
+    interpretation: Planned contrast of testing against restudy for items of low retrievability
+    note: The article prints only z and p for this contrast; the back-transformed probabilities are
+      in Figure 2 and were not read off.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Planned contrasts revealed a testing effect only for items with high retrievability
+    (z = 1.85, p = 0.032, one-tailed) but not for items with medium (z = −0.74, p = 0.771, one-tailed)
+    or low retrievability (z = −0.66, p = 0.746, one-tailed)
+  source_location: Results, Effects of Testing With Short-Answer Questions
+- id: short-answer-by-low-retrievability-interaction
+  sample:
+    value: 92
+    unit: participants
+  comparison_ref: short-answer-vs-restudy
+  outcome:
+    construct: Retention of lecture content
+    source_language: performance (percent correct) on the multiple-choice and short-answer questions
+      in the criterial tests
+    measure: Three unannounced criterial tests, half multiple-choice and half short-answer questions,
+      each scored 0 or 1
+    scale: log-odds of a correct response (GLMM, logit link)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 'All three criterial tests in one model: 1, 12 and 23 weeks after the last lecture session'
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.6
+    unit: log-odds
+    standard_error: 0.28
+    p_value: 0.016 (one-tailed)
+    statistic: z = −2.14
+    model: Generalized linear mixed effect model (logit link) with random intercepts for participants
+      and items; testing, time of test, retrievability and their interactions with testing entered
+      together
+    note: Interaction of testing with low (against high) retrievability.
+  moderators:
+    reported:
+    - variable: retrievability of the content in the practice test
+      relationship: The advantage of short-answer testing over restudy appeared only for items of
+        high retrievability (46 to 81% correct in practice), not medium (25 to 45%) or low (5 to
+        24%).
+      source_quote: A testing effect occurred only for questions with a high retrievability, that
+        is, mean retrievability rates between 46 and 81%.
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the interaction of testing vs. restudying with the predictor comparing low to high
+    retrievability was significant (β = −0.60, SE = 0.28, p = 0.016, one-tailed)
+  source_location: Results; Table 2
+- id: short-answer-by-medium-retrievability-interaction
+  sample:
+    value: 92
+    unit: participants
+  comparison_ref: short-answer-vs-restudy
+  outcome:
+    construct: Retention of lecture content
+    source_language: performance (percent correct) on the multiple-choice and short-answer questions
+      in the criterial tests
+    measure: Three unannounced criterial tests, half multiple-choice and half short-answer questions,
+      each scored 0 or 1
+    scale: log-odds of a correct response (GLMM, logit link)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 'All three criterial tests in one model: 1, 12 and 23 weeks after the last lecture session'
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.66
+    unit: log-odds
+    standard_error: 0.35
+    p_value: 0.030 (one-tailed)
+    statistic: z = −1.88
+    model: Generalized linear mixed effect model (logit link) with random intercepts for participants
+      and items; testing, time of test, retrievability and their interactions with testing entered
+      together
+    note: Interaction of testing with medium (against high) retrievability.
+  moderators:
+    reported:
+    - variable: retrievability of the content in the practice test
+      relationship: The advantage of short-answer testing over restudy appeared only for items of
+        high retrievability (46 to 81% correct in practice), not medium (25 to 45%) or low (5 to
+        24%).
+      source_quote: A testing effect occurred only for questions with a high retrievability, that
+        is, mean retrievability rates between 46 and 81%.
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the interaction with the predictor comparing medium to high retrievability was significant
+    (β = −0.66, SE = 0.35, p = 0.030, one-tailed)
+  source_location: Results; Table 2
+- id: short-answer-by-12-week-test-interaction
+  sample:
+    value: 92
+    unit: participants
+  comparison_ref: short-answer-vs-restudy
+  outcome:
+    construct: Retention of lecture content
+    source_language: performance (percent correct) on the multiple-choice and short-answer questions
+      in the criterial tests
+    measure: Three unannounced criterial tests, half multiple-choice and half short-answer questions,
+      each scored 0 or 1
+    scale: log-odds of a correct response (GLMM, logit link)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Criterial Test 2 relative to Criterial Test 1
+    offset:
+      value: 12
+      unit: weeks
+      from: last lecture session with learning content (Session 10)
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.14
+    unit: log-odds
+    standard_error: 0.22
+    p_value: '0.531'
+    statistic: z = −0.63
+    model: Generalized linear mixed effect model (logit link) with random intercepts for participants
+      and items; testing, time of test, retrievability and their interactions with testing entered
+      together
+    note: Interaction of testing with Criterial Test 2 (against Criterial Test 1); not significant.
+      The article reads this and the 23-week term as a testing effect independent of the time of
+      test.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: "Testing × Criterial test 2\t−0.14\t0.22\t−0.63\t0.531"
+  source_location: Table 2, left columns
+- id: short-answer-by-23-week-test-interaction
+  sample:
+    value: 92
+    unit: participants
+  comparison_ref: short-answer-vs-restudy
+  outcome:
+    construct: Retention of lecture content
+    source_language: performance (percent correct) on the multiple-choice and short-answer questions
+      in the criterial tests
+    measure: Three unannounced criterial tests, half multiple-choice and half short-answer questions,
+      each scored 0 or 1
+    scale: log-odds of a correct response (GLMM, logit link)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Criterial Test 3 relative to Criterial Test 1
+    offset:
+      value: 23
+      unit: weeks
+      from: last lecture session with learning content (Session 10)
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.23
+    unit: log-odds
+    standard_error: 0.32
+    p_value: '0.468'
+    statistic: z = −0.73
+    model: Generalized linear mixed effect model (logit link) with random intercepts for participants
+      and items; testing, time of test, retrievability and their interactions with testing entered
+      together
+    note: Interaction of testing with Criterial Test 3 (against Criterial Test 1); not significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Criterial Test 3 had a different question composition from the other two because
+    of a sampling error.
+  source_quote: "Testing × Criterial test 3\t−0.23\t0.32\t−0.73\t0.468"
+  source_location: Table 2, left columns
+- id: multiple-choice-vs-restudy-coefficient
+  sample:
+    value: 91
+    unit: participants
+  comparison_ref: multiple-choice-vs-restudy
+  outcome:
+    construct: Retention of lecture content
+    source_language: performance (percent correct) on the multiple-choice and short-answer questions
+      in the criterial tests
+    measure: Three unannounced criterial tests, half multiple-choice and half short-answer questions,
+      each scored 0 or 1
+    scale: log-odds of a correct response (GLMM, logit link)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Criterial Test 1 (the model's reference test)
+    offset:
+      value: 1
+      unit: weeks
+      from: last lecture session with learning content (Session 10)
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.42
+    unit: log-odds
+    standard_error: 0.24
+    p_value: '0.078'
+    statistic: z = −1.76
+    model: Generalized linear mixed effect model (logit link) with random intercepts for participants
+      and items; testing, time of test, retrievability and their interactions with testing entered
+      together
+    note: 'Dummy coding with interactions in the model: this coefficient is testing vs restudy at
+      the reference levels (items of high retrievability, Criterial Test 1), not an average effect.
+      The article concludes there was no testing effect for multiple-choice questions.'
+  moderators:
+    reported: []
+    candidate:
+    - Multiple-choice items were relatively easy, so practice may have asked for little retrieval
+      effort (authors' suggestion)
+    - Distractors seen without corrective feedback may have interfered with later answers (authors'
+      suggestion)
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: "Testing\t0.44\t0.24\t1.84\t0.033a\t−0.42\t0.24\t−1.76\t0.078"
+  source_location: Table 2, right columns
+- id: multiple-choice-by-low-retrievability-interaction
+  sample:
+    value: 91
+    unit: participants
+  comparison_ref: multiple-choice-vs-restudy
+  outcome:
+    construct: Retention of lecture content
+    source_language: performance (percent correct) on the multiple-choice and short-answer questions
+      in the criterial tests
+    measure: Three unannounced criterial tests, half multiple-choice and half short-answer questions,
+      each scored 0 or 1
+    scale: log-odds of a correct response (GLMM, logit link)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 'All three criterial tests in one model: 1, 12 and 23 weeks after the last lecture session'
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.17
+    unit: log-odds
+    standard_error: 0.27
+    p_value: '0.534'
+    statistic: z = 0.62
+    model: Generalized linear mixed effect model (logit link) with random intercepts for participants
+      and items; testing, time of test, retrievability and their interactions with testing entered
+      together
+    note: Interaction of testing with low (0 to 53%) against high (78 to 100%) retrievability; not
+      significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: "−2.14\t0.016a\t0.17\t0.27\t0.62\t0.534"
+  source_location: Table 2, right columns
+- id: multiple-choice-by-medium-retrievability-interaction
+  sample:
+    value: 91
+    unit: participants
+  comparison_ref: multiple-choice-vs-restudy
+  outcome:
+    construct: Retention of lecture content
+    source_language: performance (percent correct) on the multiple-choice and short-answer questions
+      in the criterial tests
+    measure: Three unannounced criterial tests, half multiple-choice and half short-answer questions,
+      each scored 0 or 1
+    scale: log-odds of a correct response (GLMM, logit link)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: 'All three criterial tests in one model: 1, 12 and 23 weeks after the last lecture session'
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.06
+    unit: log-odds
+    standard_error: 0.37
+    p_value: '0.872'
+    statistic: z = 0.16
+    model: Generalized linear mixed effect model (logit link) with random intercepts for participants
+      and items; testing, time of test, retrievability and their interactions with testing entered
+      together
+    note: Interaction of testing with medium (53 to 77%) against high retrievability; not significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: "−1.88\t0.030a\t0.060\t0.37\t0.16\t0.872"
+  source_location: Table 2, right columns
+- id: multiple-choice-by-12-week-test-interaction
+  sample:
+    value: 91
+    unit: participants
+  comparison_ref: multiple-choice-vs-restudy
+  outcome:
+    construct: Retention of lecture content
+    source_language: performance (percent correct) on the multiple-choice and short-answer questions
+      in the criterial tests
+    measure: Three unannounced criterial tests, half multiple-choice and half short-answer questions,
+      each scored 0 or 1
+    scale: log-odds of a correct response (GLMM, logit link)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Criterial Test 2 relative to Criterial Test 1
+    offset:
+      value: 12
+      unit: weeks
+      from: last lecture session with learning content (Session 10)
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.12
+    unit: log-odds
+    standard_error: 0.22
+    p_value: '0.583'
+    statistic: z = 0.55
+    model: Generalized linear mixed effect model (logit link) with random intercepts for participants
+      and items; testing, time of test, retrievability and their interactions with testing entered
+      together
+    note: Interaction of testing with Criterial Test 2; not significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: "−0.63\t0.531\t0.12\t0.22\t0.55\t0.583"
+  source_location: Table 2, right columns
+- id: multiple-choice-by-23-week-test-interaction
+  sample:
+    value: 91
+    unit: participants
+  comparison_ref: multiple-choice-vs-restudy
+  outcome:
+    construct: Retention of lecture content
+    source_language: performance (percent correct) on the multiple-choice and short-answer questions
+      in the criterial tests
+    measure: Three unannounced criterial tests, half multiple-choice and half short-answer questions,
+      each scored 0 or 1
+    scale: log-odds of a correct response (GLMM, logit link)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Criterial Test 3 relative to Criterial Test 1
+    offset:
+      value: 23
+      unit: weeks
+      from: last lecture session with learning content (Session 10)
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.11
+    unit: log-odds
+    standard_error: 0.34
+    p_value: '0.739'
+    statistic: z = −0.33
+    model: Generalized linear mixed effect model (logit link) with random intercepts for participants
+      and items; testing, time of test, retrievability and their interactions with testing entered
+      together
+    note: Interaction of testing with Criterial Test 3; not significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: "−0.73\t0.468\t−0.11\t0.34\t−0.33\t0.739"
+  source_location: Table 2, right columns
+- id: short-answer-scoring-agreement
+  sample:
+    value: 6855
+    unit: other
+  arm_ref:
+  - short-answer-testing
+  - multiple-choice-testing
+  - restudy
+  outcome:
+    construct: Scoring consistency for short-answer responses
+    source_language: Inter-rater reliability
+    measure: Two independent raters scoring all short-answer responses
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Across all lectures and criterial tests
+  result:
+    measure_type: reliability
+    estimate: 0.87
+    reliability:
+      statistic: cohens_kappa
+      over: raters
+      form: Cohen's κ
+    note: Computed on 6855 observations; scores from one rater were then analysed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Inter-rater reliability was high across all lectures and criterial tests (6855 observations,
+    Cohen’s κ = 0.87)
+  source_location: Materials and Methods, Scoring
+not_yet_extracted:
+- Main effects of time of test and of retrievability in Table 2, and the model probabilities of a
+  correct response at Criterial Tests 1 and 2
+- Probabilities of correct responses by retrievability and review condition (Figure 2 only)

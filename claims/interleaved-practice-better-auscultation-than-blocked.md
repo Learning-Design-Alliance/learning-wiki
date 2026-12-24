@@ -43,8 +43,11 @@ Quasi-experimental field study comparing interleaved and blocked auscultation pr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interleaved practice outperformed blocked practice across eight STEM classrooms](interleaving-beats-blocking-across-stem-classes.md) — the general claim this finding bears on, with the studies behind it
+
+- [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](interleaving-improves-inductive-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Interleaved practice shows no statistically significant benefit for metacognitive monitoring accuracy compared with blocked practice](no-interleaving-benefit-metacognitive-accuracy.md) — related
 - [Many students are unaware of interleaved practice's learning benefits and perceive it as more effortful than blocking](students-unaware-interleaving-benefits-effortful.md) — related
 - [In an experimenter-controlled task, interleaved practice yields better classification performance than blocked practice (d = 1.05)](experimenter-controlled-interleaving-beats-blocked.md) — related

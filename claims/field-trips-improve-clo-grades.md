@@ -46,6 +46,8 @@ Quasi-experimental comparison of 120 field-trip students against 48 controls acr
 Problems in the article itself, found on checking this page against it: The first-year and zero-trip groups have identical means and SDs on every outcome (Tables 5 and 6), so seniority and field trips are fully confounded; group sizes conflict (48 controls, but 100 students in the only control semester); and "eta squared" is printed as negative (-0.643 to -1.333).
 
 ## Related Claims
+
+- [Exposure to field trips to informal science institutions produces small positive effects on middle school students' standardized science test scores](field-trips-small-positive-science-score-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Students' attitudes toward field trips, prior field trip experience, and enjoyment significantly and positively predicted Course Learning Outcome grades in both courses](attitude-experience-enjoyment-predict-clos.md) — related
 - [Course Learning Outcome grades differed significantly across seniority levels, with first-year students scoring lowest and seniors highest in both courses](clo-grades-vary-by-seniority.md) — related
 - [The share of students meeting each Course Learning Outcome was 4 to 22 percentage points higher in field-trip semesters than in the no-trip semester](coat-validated-clo-enhancement.md) — related

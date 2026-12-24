@@ -58,12 +58,13 @@ Quasi-experimental GLM analysis of the QDE-SEC total score in 903 students; Tabl
 
 ## Discussion
 
-
 ## Learner Variables
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — outcome: measured as an outcome of the instruction studied
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — the general claim this finding bears on, with the studies behind it
 - [The Happy 12–16 program significantly increased life's competences and autonomy in the experimental group](happy-12-16-autonomy-life-competences-gains.md) — related
 - [The Happy 12–16 gamified program significantly improved emotional awareness in experimental versus control students](happy-12-16-emotional-awareness-gains.md) — related
 - [The article claims constant use of the interactive tool enhances student motivation and the learning process](happy-12-16-motivation-learning-claim.md) — related

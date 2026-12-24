@@ -41,8 +41,9 @@ Structural equation modeling of 180 children assessed at T1 (kindergarten) and T
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Nearly half of US children who start kindergarten in the bottom fifth in reading or maths are still there in third grade, and more than half of those who start in the top fifth stay there](kindergarten-scores-predict-third-grade-trajectories.md) — the general claim this finding bears on, with the studies behind it
 
 - [Motivation's effect on later mathematical performance is indirect, mediated by executive functioning and early numeracy skills](motivation-indirect-effect-mediated-by-ef-and-numeracy.md)
 - [Initial motivation in kindergarten has no significant direct effect on mathematical performance two years later](no-direct-effect-of-kindergarten-motivation-on-math.md)

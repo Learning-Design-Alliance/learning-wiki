@@ -44,13 +44,14 @@ Among the motivational constructs examined in the Flemish seventh-grade sample, 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — predictor: learners who differ on it differ in outcomes
 - [Achievement Goal Orientation](../learner-variables/achievement-goal-orientation.md) — predictor: learners who differ on it differ in outcomes
 - [Motivation](../learner-variables/motivation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Reciprocal motivation–achievement effects are confined to self-belief constructs; non-self-belief motivation shows no motivation-to-achievement effect](self-belief-constructs-stronger-reciprocity.md) — the general claim this finding bears on, with the studies behind it
 - [Task value predicted cognitive and regulatory strategy use but not classroom grades, whereas self-efficacy predicted grades in all three subjects](task-value-predicts-strategy-use-not-grades.md) — related
 - [In 14 countries, a cubic effect of autonomous motivation best fit the motivation-achievement relation, explaining 10.7% of achievement variance (an 8.1% increase over the additive model)](group1-cubic-autonomy-effect-14-countries.md) — related
 - [Self-concept and value beliefs emerge as equally important predictors of teacher-rated behavioral engagement](self-concept-and-value-equal-predictors-teacher-engagement.md) — related

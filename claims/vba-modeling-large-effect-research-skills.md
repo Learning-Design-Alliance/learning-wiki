@@ -44,6 +44,8 @@ A quasi-experimental study in a Kazakhstani secondary school compared 22 student
 Problems in the article itself, found on checking this page against it: Table 6's mean checklist score of 6.07 is impossible for its own distribution: 3 students at 0-3, 11 at 4-5 and 8 at 6-7 points give at most 5.45. The radar chart also uses pre-intervention values for skills that were only measured afterwards.
 
 ## Related Claims
+
+- [In a meta-analysis of six Turkish studies, students taught with the 5E learning model scored much higher on science process skills than students taught traditionally](5e-model-large-effect-science-process-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Students' confidence in applying mathematical models rose from 2.45 to 4.05 of 5 over a unit using a VBA modeling environment in a single-group pre-post study](vba-modeling-confidence-gain.md) — related
 - [A Grade 10 biology class taught with guided-inquiry laboratory activities scored higher on a science process skills post-test than a class at another school taught with traditional laboratory instruction](giblei-higher-sps-posttest-than-traditional-labs.md) — related
 - [Prospective-teacher students learning with an open-ended VBA-for-Excel approach created more creative interactive learning media than students taught by an expository VBA-based method](open-ended-vba-excel-creativity-better-than-expository.md) — related

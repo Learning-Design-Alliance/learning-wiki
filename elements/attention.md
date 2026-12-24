@@ -82,7 +82,7 @@ Because working memory is severely limited and attention is selective, instructi
 - [Labeling increases time spent with the lesson, but color coding does not](../claims/labeling-increases-time-with-lesson.md) [~W]
 
 ## The evidence by question
-- *Do cues that highlight the essential material and its organisation improve learning, and by how much?* [Signaling Improves Learning](../claims/signaling-improves-learning.md) [+S]
+- *Do cues that highlight the essential material and its organisation improve learning, and by how much?* [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](../claims/signaling-improves-learning.md) [+S]
 - *Does making material more interesting with details that do not carry the target cost learning?* [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [+S]
 - *Does breaking a continuous presentation into segments improve learning over presenting it whole?* [Segmenting Improves Multimedia Learning](../claims/segmenting-improves-multimedia-learning.md) [+M]
 - *Does physical activity during the school day (movement breaks, active lessons, organised active recess) improve children's on-task behavior and readiness for class?* [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+S]

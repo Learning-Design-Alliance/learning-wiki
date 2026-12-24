@@ -43,8 +43,9 @@ In the eye-tracking study of native and non-native English speakers reading an a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learners pick up a small share of unknown words from reading, and words met more often tend to be learned more often](vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts.md) — the general claim this finding bears on, with the studies behind it
 - [Reading times on unfamiliar words decrease non-linearly, following an S-shaped curve, as exposures accumulate during natural reading](s-shaped-reading-time-decrease-repeated-exposure.md) — related
 - [Time spent reading unfamiliar words predicted learning of their meaning, over and above the number of times readers met them](total-reading-time-predicts-word-meaning.md) — related
 - [The more often learners meet a word while reading, the more likely they are to learn it incidentally; a meta-analysis of correlational studies finds a moderate correlation](exposure-frequency-predicts-incidental-gains.md) — a broader claim this one bears on

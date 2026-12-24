@@ -44,11 +44,12 @@ In the same randomized trial, 81% of participants (n=138) completed both tests, 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Virtual patients and traditional education show no significant difference in knowledge outcomes (pooled SMD=0.11, 95% CI −0.17 to 0.39)](vp-traditional-knowledge-no-difference.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students and residents show no significant difference in short-term knowledge retention (Test 1) between Virtual Patient training and a video-recorded lecture on a spinal trauma case](vp-vs-lecture-similar-short-term-retention.md) — related
 - [Knowledge scores decline significantly but slightly between the immediate test and the two-month retention test in both the Virtual Patient and lecture groups](knowledge-decline-over-time-both-formats.md) — related
 - [Knowledge retention at 1 month was higher after the interactive e-learning module than after the didactic video](elearning-nihss-retention-one-month.md) — related

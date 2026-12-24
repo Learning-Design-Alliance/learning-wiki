@@ -46,4 +46,4 @@ The editorial summarizes the review by Carpenter, Endres, and Hui (this issue) o
 
 ## Related Claims
 - [Learners misjudge which learning strategies are effective](learners-misjudge-effective-learning-strategies.md) — related
-- [Individual performance feedback leads to more long-term choices for retrieval practice than general instruction on its benefits](performance-feedback-retrieval-practice-choices.md) — related
+- [Individual performance feedback leads to more long-term choices for retrieval practice than general instruction on its benefits](individual-feedback-superior-to-general-instruction-long-term.md) — related

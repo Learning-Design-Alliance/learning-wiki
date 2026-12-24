@@ -73,7 +73,7 @@ GLM analysis of Experiment 1 far-transfer scores (118 university students; prior
 
 ## Related Claims
 
-- [Erroneous examples improve conceptual understanding by forcing comparison with correct models.](erroneous-examples-build-conceptual-knowledge.md) — related
+- [Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals](erroneous-examples-build-conceptual-knowledge.md) — related
 - [The delayed erroneous-examples benefit holds for both low and high prior knowledge students](erroneous-examples-benefit-both-prior-knowledge-levels.md) — reports the opposite
 - [Prior knowledge moderates the effectiveness of erroneous and contrasting erroneous examples, with low-prior-knowledge learners benefiting in several studies but findings contradictory](prior-knowledge-moderates-errex-effectiveness.md) — possibly the same claim (merge candidate)
 - [Highlighting the specific error enhanced near transfer for low-prior-knowledge learners but not for high-prior-knowledge learners, and did not foster far transfer](error-highlighting-helps-low-prior-knowledge-near-transfer.md) — related

@@ -61,6 +61,19 @@ The comment reports the forward testing effect, citing Yang, Potts & Shanks's re
 
 > "This so-called testing effect is not only operational within a given pool of learning items (“backward testing effect”) but more recently has also been shown to generalize to the acquisition of entirely new material (“forward testing effect”), suggesting a mechanism of “learning to learn”"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does testing learners on what they have just studied help them learn the new material that comes next?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **4 distinct studies** (2 causal, 1 theoretical, 1 review), `q2`–`q3`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [T. P. Reber and N. Rothen 2018](https://doi.org/10.1038/s41539-018-0039-4) | q3 · theoretical · r3 | i? | this claim |
+| [Chunliang Yang 2018](https://doi.org/10.1038/s41539-018-0024-y) | q2 · review · r3 | i? | [In complex materials, interim testing improves learning of new lecture-video segments and ](forward-testing-complex-materials.md) (supports); [In single item learning, interim testing of studied lists roughly doubles recall of new it](forward-testing-single-items-doubled-recall.md) (supports); [In inductive learning, interim testing of studied category exemplars enhances learning and](forward-testing-inductive-learning.md) (supports); [When tested and new complementary information is presented together, interim testing on th](borrowed-time-effect-impairs-new-learning.md) (qualifies) |
+| [Veit Kubik 2022](https://doi.org/10.1007/s11409-022-09307-w) | q3 · causal · r3 | i2; i? | [Overt retrieval practice enhances interim recall of new List-5 material compared to restud](retrieval-practice-forward-effect-list5-interim.md) (supports) |
+| [Ritter 2025](https://doi.org/10.1007/s10648-025-10094-4) | q3 · causal · r3 | i1; i? | [In Experiment 1, interim tasks with high retrieval probability (overt retrieval, cue-only ](high-retrieval-tasks-forward-effect-inductive-learning.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

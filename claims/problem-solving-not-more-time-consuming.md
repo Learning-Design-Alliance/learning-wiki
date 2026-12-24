@@ -45,5 +45,5 @@ Forty-eight 10th-class students at a girls' school in Rawalpindi were placed in 
 
 
 ## Related Claims
-- [Self-explanation beats unguided studying for equal time, but instructional explanations, problem solving and retrieval practice can be equally or more effective](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — related
+- [Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — related
 - [Tenth-grade girls taught mathematics for six weeks with explained content followed by Polya's problem-solving steps scored higher on an author-made post-test than girls taught by exposition alone](problem-solving-approach-beats-expository-secondary-math.md) — related

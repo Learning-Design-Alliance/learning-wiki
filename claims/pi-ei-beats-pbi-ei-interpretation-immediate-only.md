@@ -43,8 +43,9 @@ Bonferroni-adjusted pairwise comparisons on immediate-posttest aural interpretat
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Immediate task success does not establish learning that persists without AI support](immediate-performance-not-evidence-of-independent-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Explicit information mediated PI's superiority over PBI on interpretation: PI-EI and PBI-EI performed equally, so the PI+EI advantage was attributed to EI, not structured input alone](ei-mediates-pi-advantage-interpretation.md) — related
 - [Adding explicit information did not help either processing or production-based instruction, and the production-based group given it scored lower on immediate interpretation](ei-no-within-instruction-effect.md) — related
 - [All four instructional groups (PI and PBI, with and without EI) outperformed the control group on the aural interpretation task at immediate and delayed posttests](pi-pbi-interpretation-outperform-control.md) — related

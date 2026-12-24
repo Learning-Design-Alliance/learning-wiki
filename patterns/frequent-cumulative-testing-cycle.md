@@ -14,7 +14,7 @@ grain_size: course
 # Frequent Cumulative Testing Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (18 for, 9 mixed, 3 against) · 29 studies (13 causal, 5 review, 3 quant-synthesis, 3 qualitative, 3 design, 1 associational, 1 theoretical), `q1`–`q4` · 11 of 29 report an effect size · 27 claims rest on one study
+> **Evidence** · 35 claims (21 for, 11 mixed, 3 against) · 35 studies (17 causal, 5 review, 4 quant-synthesis, 3 qualitative, 3 design, 2 theoretical, 1 associational), `q1`–`q4` · 14 of 35 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -83,6 +83,19 @@ Ask for three facts when the brief omits them: **what the later comprehensive ou
 | A short intensive course (a few weeks) | Keep the cycle, quiz after each chunk and shorten the chunk; check retention at the end. One course showed similar retention for a four-week and a 15-week schedule | [Retention was similar for four-week and 15-week schedules](../claims/ttr-retention-similar-across-semester-lengths.md) [~W] |
 | `workplace` training with a task to perform | Quiz on the task knowledge that must persist and recycle it on later modules; confirm with a performance observation | untested proposal |
 | `advanced` learners with strong prior knowledge | Quiz less often and put more of each quiz on earlier units | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do quizzes and tests that bring back earlier material improve what students remember at the end of the course or later, over testing only the current material?* [Weekly spaced recall quizzes on fundamental concepts significantly improve 6-month retention of those concepts in a precalculus course](../claims/spaced-recall-quizzes-improve-long-term-retention-fundamental-math-concepts.md) [+M]
+- *Do students who are tested often do better in the course than students given only a few tests?* [In one classroom comparison, classes with an exam every day got better grades and lost fewer students than classes with only a few exams](../claims/frequent-exams-better-outcomes-leeming.md) [+W]
+- *In real courses, do quizzes raise achievement, and when, how often and with what questions should they be given?* [Classroom testing (quizzing) significantly boosts student academic achievement to a medium extent (g = 0.499).](../claims/classroom-quizzing-medium-effect-achievement.md) [+M]
+- *Does retrieving material (quizzes, practice tests, recall) improve later retention more than restudying it?* [Retrieval practice improves long-term retention](../claims/retrieval-practice-improves-retention.md) [+S]
+- *How does the benefit depend on the delay before the final test?* [Retention interval moderates the testing effect: effects are larger after a day or more than at shorter intervals, where individual studies vary from reliable to null or reversed](../claims/retention-interval-moderates-testing-effect.md) [~M]
+- *How much should retrieval succeed during practice, and how much support should it get?* [Retrieval Failure Reduces Benefit](../claims/retrieval-failure-reduces-benefit.md) [~M]
+- *How many practice tests, and how should they be scheduled?* [Spaced Retrieval Improves Retention](../claims/spaced-retrieval-improves-retention.md) [+M]
+- *Do cumulative or repeated tests get students to study more, or earlier?* [Cumulative assessment leads students to spend significantly more self-study time than end-of-course assessment in all course weeks except weeks 5, 9 and 10](../claims/cumulative-assessment-more-self-study-time.md) [+M]
 
 ## Elements and limits
 

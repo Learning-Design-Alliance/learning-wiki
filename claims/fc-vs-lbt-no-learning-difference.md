@@ -46,6 +46,8 @@ Bonferroni post hoc analysis of learning scores in the three-group quasi-experim
 Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: Levene F = 4.02 with p = 0.21 is not possible for three groups of this size, group sizes sum to 112 against a stated 111, and the flipped-lecture mean difference is printed as 0.63 where the means give 0.50. The conclusions do not turn on these.
 
 ## Related Claims
+
+- [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — the general claim this finding bears on, with the studies behind it
 - [ESL/EFL students in flipped classes gained significantly on a grammar test while students in nonflipped classes with in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — reports the opposite
 - [Flipped learning produced no statistically significant difference in post-test video-production skill and knowledge scores compared with traditional lectures](flipped-learning-no-posttest-advantage-video-production.md) — possibly the same claim (merge candidate)
 - [Blended learning (virtual flipped classroom plus demonstration) achieves higher laboratory OSPE scores than traditional lectures in practical immunohematology training](blended-learning-higher-laboratory-ospe-immunohematology.md) — reports the opposite

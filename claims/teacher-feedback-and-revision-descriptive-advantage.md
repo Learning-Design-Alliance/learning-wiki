@@ -82,6 +82,20 @@ Sixty Iranian learners of English were randomly assigned to keep a reflective jo
 
 > "In fact, the students in the TFC (M = 70.80) outperformed the students in the other groups on the posttest. However, the mean difference between the students in the TFC and PFC was not detected as significant"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*When learners keep a journal or reflect on their work, does feedback on what they write add anything?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 quant-synthesis), `q2`–`q3`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Dignath 2023](https://doi.org/10.1007/s10648-023-09718-4) | q3 · quant-synthesis · r? | i? | this claim |
+| [Seok et al. 2026](https://doi.org/10.1186/s40359-026-04575-6) | q3 · causal · r2 | i3 · large effect on self-reported self-regulation, d = 0.99 | this claim |
+| [Baleghizadeh & Mortazavi 2014](https://doi.org/10.15446/profile.v16n1.37184) | q3 · causal · r2 | i? | this claim; [Peer-feedback collaborative journaling significantly outperformed no-feedback and no-journ](peer-feedback-journaling-beats-no-feedback-control.md) (supports); [Teacher-feedback collaborative journaling produced the highest posttest self-efficacy, sig](teacher-feedback-journaling-highest-self-efficacy.md) (supports) |
+| [Zainab Maqsood 2025](https://doi.org/10.1186/s12909-025-06648-3) | q3 · causal · r2 | i? | [Feedback-integrated reflection produced significantly higher higher-order MCQ post-test sc](feedback-integrated-reflection-higher-posttest-mcq.md) (supports) |
+| [Yen-Fen Lee 2025](https://doi.org/10.1007/s11423-025-10478-x) | q2 · causal · r1 | i2 | [Chatbot-guided feedback SRL improved university students' reflection more than conventiona](srl-cgf-improves-reflection.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 The pattern in Dignath et al. (2023) compares different studies and was not significant as a moderator. Two randomised studies compared journals with and without feedback directly, and both favoured feedback. They measured self-reported self-regulation in athletes and self-efficacy in language learners, not achievement, so they support the feedback half of the pattern only for how learners see themselves. In one of them feedback from peers did about as well as feedback from the teacher. No study found here tests whether being allowed to revise adds anything. Another study on this question was found but could not be read in full, so it is not weighed here: Pieper et al. (2020).

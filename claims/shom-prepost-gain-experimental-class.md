@@ -63,7 +63,6 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [In the class taught by inquiry with socio-scientific issues, chemical literacy scores were significantly higher at post-test than at pre-test (printed d = 1.85)](chemical-literacy-prepost-gain-experimental-class.md) — related
 - [Science teacher candidates' scientific habits of mind did not improve significantly after online argumentation, and their curiosity scores fell](suspension-of-belief-enhanced.md) — related
-- [VA strategy does not enhance teacher candidates' SHOM; scores slightly and non-significantly decrease](va-strategy-fails-to-enhance-shom.md) — reports the opposite
 - [Four CTDI-CV dimensions (open-mindedness, inquisitiveness, cognitive maturity, systematicity) scores rose significantly from pre-test to post-test after mind mapping, in one uncontrolled pre-post study](mind-mapping-improved-four-ctdi-dimensions.md) — related
 - [Critical thinking subscales open-mindedness, analyticity, self-confidence, maturity and truth-seeking improved with CBL combined with the STEM education concept versus control, while systematicity and inquisitiveness did not develop significantly](cbl-stem-critical-thinking-subscale-gains-mixed.md) — related
 - [HOTS-oriented teaching improves disposition towards critical thinking subscales including truth-seeking, open-mindedness, self-confidence, and maturity](hots-teaching-improves-ct-dispositions.md) — related

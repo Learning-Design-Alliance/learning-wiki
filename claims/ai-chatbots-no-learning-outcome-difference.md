@@ -43,8 +43,9 @@ Quasi-experimental study of AI chatbots in higher education with 90 experimental
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across 133 studies, mostly in higher education and with ChatGPT, learners who use a language model score higher on knowledge and skill outcomes than those who do not (g = 0.75), with widely varying results](qualification-moderators-role-duration.md) — the general claim this finding bears on, with the studies behind it
 - [AI chatbot use produced no significant difference in student engagement compared with traditional instruction](ai-chatbots-no-engagement-difference.md) — related
 - [Critique scores did not differ significantly between the blended AI-integrated curriculum group and the traditional lecture group](critique-score-no-significant-difference-blended-ai-curriculum.md) — possibly the same claim (merge candidate)
 - [Differentiated teaching of English grammar via educational interaction with a generative-AI chatbot outperformed traditional instruction in a controlled experiment with technical-university students](chatbot-differentiated-grammar-teaching-effective.md) — reports the opposite

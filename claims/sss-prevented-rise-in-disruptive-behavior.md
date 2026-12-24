@@ -43,8 +43,9 @@ Sixty schools (4,321 fifth graders) were randomly assigned; counselors in progra
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SEL programs reduce conduct problems and emotional distress by small amounts](sel-programs-reduce-behavior-problems-distress.md) — the general claim this finding bears on, with the studies behind it
 - [Fifth graders in schools randomly assigned to Student Success Skills lessons grew faster in teacher-rated assertion than those in control schools, from a lower starting point](sss-increased-assertion-growth-fifth-grade.md) — related
 - [Fifth graders in schools randomly assigned to Student Success Skills lessons had slightly better growth in teacher-rated cooperation than those in control schools](sss-increased-cooperation-growth-fifth-grade.md) — related
 - [Fifth graders in schools randomly assigned to Student Success Skills lessons had slightly better growth in teacher-rated classroom engagement than those in control schools](sss-increased-engagement-growth-fifth-grade.md) — related
@@ -54,4 +55,4 @@ Sixty schools (4,321 fifth graders) were randomly assigned; counselors in progra
 - [Student Success Skills lessons produced no reliable difference in fifth graders' growth in self-efficacy, metacognitive activity, self-management, attention or self-control ratings compared with control schools](sss-no-effect-self-regulation-scales.md) — related
 - [In an exploratory analysis of a school social intervention for children with autism, those with fewer disruptive behaviours at the start gained more in recognising emotions](externalizing-moderates-cam-c-outcome.md) — related
 - [SWPBIS produces a very small reduction in teacher-rated aggressive and disruptive behavior among elementary school children over 4 years (ES = 0.12)](swpbis-reduces-disruptive-behavior.md) — related
-- [Teachers' universal classroom management practices significantly reduce problem classroom behavior (mean classroom ES = 0.80, ICC=.05)](universal-classroom-management-reduces-problem-behavior.md) — related
+- [Classroom management programmes reduce disruptive behaviour on average, but the size ranges from large in one review to small in randomised trials, and one large trial finds no reliable effect](universal-classroom-management-reduces-problem-behavior.md) — related

@@ -37,8 +37,8 @@ The study's organizing framework, following Sanrattana (2023), holds that up-to-
 - translating teacher professional learning into improved student outcomes
 
 ### Claims
-- [Teacher Learning Project Meets 90 90 Criteria](../claims/teacher-learning-project-meets-90-90-criteria.md) [+M]
-- [Student Positive Thinking Skills Significant Gain](../claims/student-positive-thinking-skills-significant-gain.md) [+M]
+- [Teacher Learning Project Meets 90 90 Criteria](../claims/teacher-learning-project-meets-90-90-criteria.md) [+W]
+- [Student Positive Thinking Skills Significant Gain](../claims/student-positive-thinking-skills-significant-gain.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

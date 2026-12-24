@@ -64,15 +64,15 @@ A repeated measures ANOVA on the same quasi-experimental data found a statistica
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that incentivizing students to self-diagnose and correct their mistakes before receiving solutions best helped them learn from mistakes](incentivized-self-diagnosis-mistakes-review.md) — the general claim this finding bears on, with the studies behind it
 - [Advanced physics students do not automatically learn from their mistakes even when provided correct solutions and their own graded exams](advanced-students-do-not-automatically-learn-from-mistakes.md) — related
 - [The incentive to correct mistakes had greater impact on final exam performance of students who had not performed well on the midterm exam](mistake-correction-incentives-benefit-low-performers-most.md) — a narrower finding that bears on this claim
 - [The incentivized group showed no statistically significant advantage on four other final exam problems whose midterm mistakes they had not diagnosed](no-transfer-to-undiagnosed-final-problems.md) — related
-- [The incentive to correct mistakes had the greatest impact on students who performed poorly on the midterm exam, shrinking the low-high performance gap](mistake-correction-incentive-greatest-benefit-low-performers.md) — a narrower finding that bears on this claim
 - [Initially high-performing students performed very well on the repeated final exam problems regardless of the intervention](high-performers-unaffected-by-correction-incentive.md) — related
 - [Medium-performing students in the incentivized group almost all improved on the posttest, whereas comparison-group medium performers were as likely to deteriorate as to improve](medium-performers-improve-with-incentive-not-without.md) — a narrower finding that bears on this claim
 - [Incentivized students' improvement is specific to problems they self-diagnosed and corrected, not a general improvement in self-monitoring skills](incentive-improvement-limited-to-diagnosed-problems.md) — related
 - [The incentivized group showed a large effect size (Cohen's d = 1.01) in pretest to posttest improvement](large-effect-size-incentivized-group-pre-post-improvement.md) — related
 - [Students using personalized automatic quiz generation corrected previous mistakes more frequently than students with traditional computer-aided question generation](personalized-quiz-generation-improves-mistake-correction.md) — related
-- [Students who corrected their mistakes under grade incentives outperformed non-correctors on a related final exam problem](ilm-correctors-outperform-non-correctors-final-exam.md) — related
+- [In one class of 19, students who chose to correct their posttest mistakes for grade credit averaged higher on a related exam problem than those who did not (85% against 71%), with no significance test](ilm-correctors-outperform-non-correctors-final-exam.md) — related

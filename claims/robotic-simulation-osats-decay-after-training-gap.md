@@ -43,8 +43,9 @@ Retrospective single-institution study of 30 residents in a skill decay group re
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](skill-decay-6-months-after-simulation.md) — the general claim this finding bears on, with the studies behind it
 - [Higher-order OSATS subdomains are most vulnerable to decay while fundamental psychomotor domains remain stable](higher-order-osats-subdomains-vulnerable-to-decay.md) — related
 - [Task completion time worsens after training gaps, with efficiency loss evident by six months](robotic-simulation-efficiency-loss-by-six-months.md) — related
 - [Higher baseline OSATS predicts subsequent measurable skill decline](higher-baseline-osats-predicts-decline.md) — related

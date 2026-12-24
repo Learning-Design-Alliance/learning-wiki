@@ -70,6 +70,8 @@ Confirmatory test of H2b on the six-item unaided final test in the same preregis
 
 ## Related Claims
 
+- [Metacognitive help-seeking feedback did not improve domain-level learning gains in either study](help-seeking-feedback-no-domain-gain.md) — the general claim this finding bears on, with the studies behind it
+
 - [Feedback interventions show phase-specific effects: advice feedback reduces reminder bias, but ranking feedback alters beliefs without increasing offloading](feedback-effects-on-offloading-mixed.md) — the general claim this finding bears on, with the studies behind it
 
 - [How genAI is used, not who uses it, predicts whether independent performance declines or improves](persistence-costs-concentrated-among-direct-solution-users.md) — the general claim this finding bears on, with the studies behind it

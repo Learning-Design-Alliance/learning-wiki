@@ -81,8 +81,9 @@ Sub-domain analysis of the same final examination found no significant differenc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Experiential PACS-based education increases student self-assessed familiarity with CT reading skills and self-confidence for clinical work](pacs-experiential-self-assessed-confidence.md) — related
 - [The study's evaluation system was limited: paper-and-pencil memory-focused tests could capture only a small part of the difference between groups](paper-pencil-assessment-limits-radiology-study.md) — related
 - [Blended learning interns scored significantly higher on the theoretical examination than traditional-group interns](blended-radiology-assistant-higher-theoretical-exam-score.md) — related

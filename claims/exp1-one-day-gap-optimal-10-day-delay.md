@@ -43,7 +43,8 @@ Experiment 1: 215 undergraduates began; 182 finished all three sessions, randoml
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The optimal interstudy interval increases as the retention interval increases](optimal-isi-increases-with-retention-interval.md) — the general claim this finding bears on, with the studies behind it
 - [In Experiment 2, a 28-day gap gave the best recall six months after the second session, 151% greater than with a 20-minute gap, though longer gaps were not reliably worse](exp2-28-day-gap-optimal-six-month-delay.md) — related
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — a broader claim this one bears on

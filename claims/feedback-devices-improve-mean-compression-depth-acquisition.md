@@ -43,8 +43,9 @@ Random-effects meta-analysis of 15 RCTs (4185 participants) comparing CPR traini
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback-based CPR training is associated with more accurate chest compression performance than standard instruction](feedback-based-cpr-training-improves-compression-performance.md) — the general claim this finding bears on, with the studies behind it
 - [CPR feedback devices during training improve compression depth compliance immediately after training (SMD 0.98)](feedback-devices-improve-depth-compliance-acquisition.md) — related
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — a broader claim this one bears on
 - [During CPR training, mean compression depth and chest recoil rose and compression rate fell from pre-test to post-test with real-time feedback devices, in one uncontrolled pre-post study](feedback-devices-improve-chest-compression-quality.md) — related

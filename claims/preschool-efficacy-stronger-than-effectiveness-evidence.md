@@ -45,6 +45,6 @@ This is the article's framing argument in the introduction, not a new data analy
 
 
 ## Related Claims
-- [Program and delivery characteristics moderate SEL effects: implementation quality, duration, skill practice, and delivery agent](sel-effects-moderators-implementation-delivery.md) — related
+- [In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects](sel-effects-moderators-implementation-delivery.md) — related
 - [PFS effects did not differ by implementation site or cohort](pfs-effects-no-site-or-cohort-moderation.md) — related
 - [Colorado uses a local-first, state-supported model in which districts and local providers initiate cross-sector work and state policy scales successful innovations](colorado-local-first-state-supported-model.md) — related

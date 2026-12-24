@@ -62,8 +62,9 @@ Second regression model with L3 Global scores as dependent variable, additionall
 
 ## Discussion
 
-
 ## Related Claims
+
+- [L1 orthographic, phonological, and morphological awareness each significantly predict the corresponding L2 skill (construct-level transfer facilitation), with PA showing the largest path coefficient](construct-level-transfer-metalinguistic-awareness.md) — the general claim this finding bears on, with the studies behind it
 - [L1 and L2 proficiency are significantly associated in L3 learners](l1-l2-proficiency-significantly-correlated.md) — related
 - [L2 and L3 proficiency are significantly associated despite different measures](l2-l3-proficiency-significantly-correlated.md) — related
 - [Machine-learning prediction of L3 proficiency is driven mainly by L2, not L1](svr-l3-prediction-driven-by-l2.md) — related

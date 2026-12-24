@@ -43,7 +43,8 @@ Independent-samples t-test on post-test amotivation between the two intact class
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review finds motivation and autonomy higher in Sport Education seasons than in traditional teaching, while discipline variables show no difference or fall after the season](se-higher-motivation-autonomy-no-discipline-differences.md) — the general claim this finding bears on, with the studies behind it
 - [The omnibus pretest–posttest MANCOVA across all study variables did not reveal statistically significant differences between the SEM and TM-DI conditions](posttest-mancova-omnibus-non-significant.md) — related
 - [The Sport Education Model group scored significantly higher than the control group on all three intrinsic motivation dimensions after the intervention](sem-intrinsic-motivation-posttest-advantage.md) — related

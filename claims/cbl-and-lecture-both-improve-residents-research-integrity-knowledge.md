@@ -44,8 +44,9 @@ Controlled before-and-after study with propensity score matching (n=149 per grou
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Case-based learning improves residents' perceived consequences of research misconduct in all measured aspects, while traditional lecture improves only four of seven aspects](cbl-improves-all-perceived-consequences-lecture-only-four.md) — related
 - [Residents' already low agreement with paper selling or ghost-writing, plagiarism and data falsification did not fall significantly after a traditional lecture, but did after case-based learning at another hospital](lecture-fails-on-most-severe-misconduct-attitudes.md) — related
 - [In a randomised trial of 80 first-year postgraduate oncology trainees, a CBL group that also had PowerPoint teaching reported significantly higher examination scores and satisfaction than lecture-based teaching, though confidence intervals crossed the null for examination results](bi-rct-cbl-higher-posttest-scores-satisfaction.md) — reports the opposite

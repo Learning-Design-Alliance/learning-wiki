@@ -43,8 +43,9 @@ Correlational results (Table 1) from the same 971-student survey; learning perfo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Social presence correlates with satisfaction and perceived learning in online environments, but its relationship with learning performance is weaker and causally untested](social-presence-learning-correlates.md) — the general claim this finding bears on, with the studies behind it
 - [Online presence significantly positively predicts positive online academic emotions and significantly negatively predicts negative online academic emotions in blended learning](online-predicts-academic-emotions-blended.md) — related
 - [In one online case-based course social presence had the strongest association with metacognition and teaching presence no reliable one, but two other surveys found teaching presence related to regulation](social-presence-strongest-metacognition-association-cbi.md) — related
 - [Co-regulation correlated more strongly than self-regulation with social and cognitive presence in an online case-based course; neither correlated significantly with teaching presence](co-regulation-stronger-presence-relationships-than-self-regulation.md) — related

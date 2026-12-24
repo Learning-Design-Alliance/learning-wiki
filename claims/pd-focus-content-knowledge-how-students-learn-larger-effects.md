@@ -41,6 +41,20 @@ Moderator analysis of professional development foci (Table 6) in the RVE meta-re
 
 > "when they focused on improving teachers' content and pedagogical content knowledge and/or how students learned the content (+0.09 SD, p<0.05). Both of these associations remained significant and similar in size when all predictors were included in the model."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does professional development on subject content and how students learn it raise student results more than other professional development?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (3 quant-synthesis, 1 review, 1 causal), `q2`–`q4`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Lynch 2019](https://doi.org/10.3102/0162373719849044) | q4 · quant-synthesis · r2 | i? | this claim |
+| [Anita V. Franklin and Mido Chang 2025](https://doi.org/10.3390/educsci15091156) | q3 · quant-synthesis · r2 | i0 | [PD combining content and pedagogy is associated with a higher student achievement effect s](content-and-pedagogy-pd-higher-effect-than-pedagogy-only.md) (supports) |
+| [Darling-Hammond 2017](https://doi.org/10.54300/122.311) | q2 · review · r2 | i? | [Content-focused, job-embedded PD linked to student gains: 31 of 35 reviewed studies featur](pd-content-focus-prevalence.md) (qualifies) |
+| Garet 2016 | q4 · causal · r2 | i? | [The PD did not improve fourth-grade student math achievement; treatment students scored 2 ](content-intensive-pd-no-student-achievement-impact.md) (counts against) |
+| Marta Pellegrini; Cynthia Lake; Neitzel Amanda J.; Slavin Robert E 2021 | q3 · quant-synthesis · r2 | i? | [Professional development focused on teachers' understanding of mathematics content and ped](pd-content-pedagogy-little-impact-elementary-math.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

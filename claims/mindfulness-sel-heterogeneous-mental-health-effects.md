@@ -62,8 +62,9 @@ Subgroup analysis comparing children with elevated baseline negative mental heal
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SEL program effects vary by student risk level, sometimes larger for those least at risk and sometimes larger for those most at risk](sel-effects-vary-by-risk-level.md) — the general claim this finding bears on, with the studies behind it
 - [The mindfulness-based SEL program showed no significant effect on preschoolers' positive self-management, positive relationships with teachers and peers, emotional processing, or executive functioning in the whole sample](mindfulness-sel-null-self-management-relationships-tasks.md) — related
 - [A 24-week teacher-delivered mindfulness-based SEL program reduces preschoolers' mental health difficulties and teacher-child conflict versus wait-list control](mindfulness-sel-reduces-preschool-mental-health-difficulties.md) — related
 - [Age significantly moderates MBI effects on executive functions across all RCTs (larger benefits with older age) and on negative behaviour in active-control RCTs (larger benefits with younger age)](age-moderates-mbi-outcomes.md) — related

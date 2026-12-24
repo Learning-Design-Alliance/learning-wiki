@@ -46,6 +46,10 @@ Safety errors (pedicle breaches, collisions) were auto-flagged by the IMR system
 Problems in the article itself, found on checking this page against it: Table 2 prints Fisher p values that do not fit its counts of participants with errors: instrument-use 0 vs 4 of 16 as p < 0.01 (exact two-sided p = 0.10), node-task 1 vs 11 as p = 0.037 and benchmark 0 vs 9 as p = 0.043 (both exact p < 0.001). The two retained results (median errors, transverse angle) do not depend on them.
 
 ## Related Claims
+
+- [VR-based training significantly improves procedural/technical performance compared with traditional teaching methods in health professions education (SMD = 0.90), with considerable heterogeneity](vr-procedural-outcomes-meta-analysis-smd-090.md) — the general claim this finding bears on, with the studies behind it
+
+- [A review of simulation-based laparoscopic training argues it has the potential to increase patient safety, citing fewer operating-room errors by trained residents](simulation-training-contributes-to-patient-safety.md) — the general claim this finding bears on, with the studies behind it
 - [IMR-SS trainees achieve significantly higher pedicle screw placement completion rates than digital-textbook trainees in an unassisted assessment session](imr-ss-higher-completion-rate-assessment.md) — related
 - [IMR-SS trainees report greater confidence, training satisfaction, and usability than digital-textbook trainees](imr-ss-greater-satisfaction-confidence.md) — related
 - [No control-group trainee experiences pedicle breach while breaches occur in a quarter of control trainees during exercise](imr-ss-no-pedicle-breaches.md) — a narrower finding that bears on this claim

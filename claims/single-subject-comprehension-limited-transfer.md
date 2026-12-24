@@ -48,4 +48,4 @@ Single-subject study (Bruce & Chan, 1991) with two fifth-grade struggling reader
 - [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) — related
 - [Contextualized heuristic instruction with metacognitive control yields dramatic problem-solving gains, and reciprocal teaching yields large reading gains with in-class transfer](contextualized-heuristic-instruction-yields-gains.md) — related
 - [Cognitive and metacognitive prompts did not increase self-reported online strategy use, the quality of strategies in learners' notes, or learning outcomes in hypermedia learning](prompts-no-effect-strategy-use-outcomes-hypermedia.md) — related
-- [Story Mapping Improves Comprehension](story-mapping-improves-comprehension.md) — related
+- [In two small studies, third- and fourth-graders answered comprehension questions or identified story elements more accurately after story-map instruction](story-mapping-improves-comprehension.md) — related

@@ -45,6 +45,8 @@ Randomized trial of 87 residents (43 control, 44 experimental) over a four-week 
 Problems in the article itself, found on checking this page against it: The methods say residents were assigned by a random number table, but the ethics statement says the teaching method was "voluntarily chosen by participating students". Table 2 also prints t = 0.07 for pre-training Mini-CEX means of 14.9 ± 0.5 and 15.9 ± 0.4 (SEM), which does not fit those figures.
 
 ## Related Claims
+
+- [Case-based scenario simulation teaching produced higher theoretical CPR exam scores than conventional lecture-based instruction in medical and nursing interns](case-scenario-simulation-higher-cpr-theoretical-scores.md) — the general claim this finding bears on, with the studies behind it
 - [Integrated clinical pathway and case-based teaching yields higher Mini-CEX clinical skills scores than traditional teaching](clinical-pathway-cbt-higher-mini-cex-scores.md) — related
 - [Integrated online-PBL-CBL teaching yields higher total theoretical examination scores than traditional lecture-based teaching in breast surgery education](online-pbl-cbl-higher-theoretical-exam-scores-breast-surgery.md) — related
 - [AI-assisted PBL-CBL combined teaching raises medical interns' theoretical examination scores in post-herpetic neuralgia compared with lecture-based teaching](ai-pbl-cbl-improves-theoretical-examination-scores.md) — related

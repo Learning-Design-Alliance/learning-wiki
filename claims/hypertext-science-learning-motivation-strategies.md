@@ -47,6 +47,6 @@ In its Discussion, the review reports this association from Kavčič et al.'s (2
 ## Related Claims
 - [A flexible hypertext course group averaged 76% on achievement tests against 59% for a direct-design group that studied different software, so the contrast confounds design with content](cft-hypertext-design-higher-achievement-scores.md) — related
 - [Participants' self-reported frequency of general reading strategy use increased significantly after Web-based training](strategy-use-frequency-increased-after-web-training.md) — related
-- [Strategy Instruction Improves Academic Performance](strategy-instruction-improves-academic-performance.md) — a broader claim this one bears on
+- [Training school students in self-regulated learning has a medium average effect across performance, strategy use and motivation combined](strategy-instruction-improves-academic-performance.md) — a broader claim this one bears on
 - [SRL training programs based on a metacognitive theoretical background show larger effects on academic achievement than programs based on cognitive theories](metacognitive-theory-background-larger-achievement-effects.md) — related
 - [Pre-actional metacognitive, motivational, and positive-emotional components are positively associated with regulatory behavior in the actional phase, while anger and anxiety are negatively associated](pre-actional-components-predict-actional-regulation.md) — related

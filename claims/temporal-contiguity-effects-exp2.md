@@ -81,8 +81,11 @@ Experiment 2 significant modality by temporal contiguity interaction on matching
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Presenting related material contiguously in space and time yields large learning benefits](contiguity-spatial-temporal-large-learning-benefits.md) — the general claim this finding bears on, with the studies behind it
+
+- [Split Attention Effect Degrades Learning](split-attention-effect-degrades-learning.md) — the general claim this finding bears on, with the studies behind it
 - [The narration advantage over on-screen text persists when verbal and visual materials are presented sequentially (Experiment 2)](modality-effect-persists-sequential-exp2.md) — related
 - [Presentation order of sequential verbal and visual materials does not affect learning (Experiment 2)](no-order-effect-sequential-exp2.md) — related
 - [Contiguity principles: near placement and simultaneous presentation of corresponding words and pictures improve transfer](contiguity-principles-mayer-2008.md) — reports the opposite

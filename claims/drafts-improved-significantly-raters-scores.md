@@ -45,6 +45,8 @@ Mixed design ANCOVA of two raters' averaged scores on pre- and postfeedback draf
 Problems in the article itself, found on checking this page against it: The "effect sizes" printed (.903, .524, .998) do not fit their F values with 70 students (partial eta squared would be about .14, .06 and .26); they match observed power, so they appear to be mislabelled.
 
 ## Related Claims
+
+- [Students' argumentative essay quality improves substantially from initial to revised drafts regardless of feedback source](essay-quality-improves-from-initial-to-revised.md) — the general claim this finding bears on, with the studies behind it
 - [Feedback source does not significantly affect revised essay quality once initial draft quality is controlled](feedback-source-no-effect-on-revision-outcomes.md) — related
 - [Developmental writing students' revised drafts were longer than their first drafts, and the added length differed by type of feedback](word-count-increased-significantly-revisions.md) — related
 - [Students did not show evidence of self-revising when asked to write short first drafts without a forced paired revision assignment](no-self-revision-without-forced-paired-assignment.md) — reports the opposite

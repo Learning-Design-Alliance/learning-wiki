@@ -43,8 +43,9 @@ One-way ANOVA comparing retention test scores across the four groups, followed b
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students taught with the Learning Together technique retained significantly more psychology knowledge on a delayed test than lecture-taught students](learning-together-greater-knowledge-retention.md) — the general claim this finding bears on, with the studies behind it
 - [No significant post-test achievement differences between cooperative learning, systematic teaching, and constructivist groups](no-posttest-difference-between-instructional-approaches.md) — related
 - [Achievement gains from educational games-based iPad applications were retained on a delayed test four to six weeks after the post-test, with significant delayed-test differences favoring the experimental group](ipad-games-learning-retention-delayed-test.md) — related
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related

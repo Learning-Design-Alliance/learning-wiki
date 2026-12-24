@@ -43,8 +43,9 @@ The article reports on the second empirical case, VR-mediated mentoring of newly
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Preservice teachers who used a video-based virtual learning environment gained more in multiperspective professional vision of classroom management and instructional support than a non-randomised, untreated control group](vle-improves-multiperspective-professional-vision.md) — the general claim this finding bears on, with the studies behind it
 - [A structured feedback-and-reflection cycle (pre-lesson plan review, immediate verbal comments, written feedback, take-up time, and open-ended questioning) supported the mentee's reflective development](structured-feedback-reflection-cycle-mentoring.md) — related
 - [Most attributes and practices of the five-factor mentoring model (30 of 34) provided input into a first-practicum mentee's classroom management, with no overt evidence on aims, curriculum, timetabling or assessment](five-factor-mentoring-30-of-34-practices-classroom-management.md) — related
 - [One reviewed mentoring study reported a medium effect on students' self-efficacy post-scores; many of the others reported no effect sizes](mentoring-medium-effect-self-efficacy-grogan-mcconnell.md) — related

@@ -50,6 +50,8 @@ In the study on text familiarity and cohesion, cohesion was defined as the degre
 
 ## Related Claims
 
+- [Organized texts are better remembered when readers are aware of their structure, and high-level information is more likely to be recalled than details](organized-text-high-structure-recall-advantage.md) — the general claim this finding bears on, with the studies behind it
+
 - [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Linguistic simplification of math word problems can improve performance, particularly among English language learners and students from low-socioeconomic backgrounds](linguistic-simplification-improves-math-performance.md) — the general claim this finding bears on, with the studies behind it

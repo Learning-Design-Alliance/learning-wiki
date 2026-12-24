@@ -33,6 +33,14 @@
         [
           "discourse-practices-correlate-reasoning-tests",
           "~"
+        ],
+        [
+          "cvs-explicit-teaching-no-advantage",
+          "-"
+        ],
+        [
+          "klahr-nigam-discovery-knowledge-quality-no-difference-cited",
+          "~"
         ]
       ]
     }

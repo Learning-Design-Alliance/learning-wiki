@@ -43,11 +43,12 @@ Forty-eight lower-achieving children were randomly assigned to the program (24) 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Caregiver-directed shared book-reading interventions have a small positive effect on child receptive language (d=0.26)](book-sharing-receptive-language-small-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Lower-achieving Grade 3 and 5 children mailed eight matched books, with parents trained to read with them, reported reading more books over the summer than control children sent none](intervention-children-read-more-books-summer.md) — related
 - [An eight-week summer program of matched books and parent-guided reading raised reading comprehension in lower-achieving Grade 3 and 5 children compared with no program](summer-parent-book-reading-improves-reading-comprehension.md) — related
 - [An eight-week summer program of matched books and parent-guided reading raised oral reading fluency in lower-achieving Grade 3 and 5 children compared with no program](summer-parent-book-reading-improves-reading-fluency.md) — related

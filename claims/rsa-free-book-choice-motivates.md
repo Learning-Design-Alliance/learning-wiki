@@ -43,8 +43,9 @@ Summary of open-ended questionnaire comments on the R (Read) stage from 24 grade
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Providing meaningful choice during a lesson increases perceived autonomy and triggered situational interest in undergraduates learning statistics](choice-increases-autonomy-triggered-situational-interest.md) — the general claim this finding bears on, with the studies behind it
 - [Reading enjoyment is strongly associated with better orthographic skills through books read per year](reading-enjoyment-linked-to-orthography.md) — related
 - [Autonomy, meaningful purpose, and interest improve intrinsic motivation and deeper processing](interest-autonomy-purpose-boost-motivation.md) — a broader claim this one bears on
 - [When choosing Layered Curriculum activities, students prioritized enjoyable activities and activities they believed they could do](students-choose-enjoyable-feasible-activities.md) — related

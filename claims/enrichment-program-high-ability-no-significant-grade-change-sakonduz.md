@@ -43,8 +43,9 @@ Two-group quasi-experiment with Wilcoxon tests within each group: no significant
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students in the Level 1 and 2 programs scored somewhat higher in academic performance than controls (d = 0.38), with negligible differences in autonomy and personal growth](gift-combined-experimental-vs-control.md) — the general claim this finding bears on, with the studies behind it
 - [Enrichment Program High Ability Self Reported Deep Strategy Fell](enrichment-program-high-ability-self-reported-deep-strategy-fell.md)
 - [Self Esteem Fell High Ability Comparison Not Enrichment Group](self-esteem-fell-high-ability-comparison-not-enrichment-group.md)
 - [Creativity test scores did not change significantly over a school year in high-ability students with or without an online enrichment program](enrichment-program-high-ability-no-significant-creativity-change.md) — related

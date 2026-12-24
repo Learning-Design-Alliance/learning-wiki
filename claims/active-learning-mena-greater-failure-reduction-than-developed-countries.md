@@ -47,5 +47,5 @@ Cross-study comparison between this implementation and the Freeman et al. (2014)
 ## Related Claims
 - [Active learning reduced the failure rate by 66% overall, with students on average 2.98 times more likely to fail under traditional teaching](active-learning-mena-failure-rate-reduction.md) — related
 - [The POGIL-specific findings confirm the Freeman et al. active-learning meta-analysis, with nearly identical failure rates and odds ratios](pogil-confirms-freeman-meta-analysis.md) — related
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — a broader claim this one bears on
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — a broader claim this one bears on
 - [Students in POGIL classrooms have roughly twice the odds of passing a course as students in standard lecture classrooms (OR = 2.02)](pogil-doubles-course-pass-odds.md) — related

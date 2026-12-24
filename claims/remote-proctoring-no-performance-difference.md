@@ -43,7 +43,8 @@ The commentary cites a comparative study of "14 097 US licensure exam candidates
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Proctored online exams show no effect on students' exam performance](proctoring-no-effect-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Proctoring effects on exam performance are mixed, and technical difficulties and cheating were reported in open-book online exams](proctoring-technical-cheating-mixed-findings.md) — related
 - [In-person proctored nursing cohorts achieved significantly higher HESI scores and NCLEX readiness than remotely proctored (ProctorU) cohorts](in-person-proctored-higher-hesi-than-remote.md) — reports the opposite

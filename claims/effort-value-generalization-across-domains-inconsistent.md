@@ -64,7 +64,7 @@ The review reports Chong et al. (2018), who compared elite rowers and matched no
 
 
 ## Related Claims
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — related
 - [Repeated measures of invested mental effort, perceived task difficulty, interest, and self-assessed understanding differ significantly across measurement points within complex learning tasks and are not adequately represented by their mean](repeated-load-interest-measures-vary-within-complex-tasks.md) — related
 - [Students high in academic self-efficacy engage more, exert more and better-quality effort, and persist longer at challenging tasks](high-efficacy-effort-persistence-engagement.md) — related
 - [Utility-value interventions enhance perceived utility value, engagement, performance, and persistence in introductory college science courses](uvi-improve-engagement-performance-persistence.md) — related

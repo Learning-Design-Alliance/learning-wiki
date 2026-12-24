@@ -39,7 +39,7 @@ Peer debriefers in the trial used a debriefing form "developed from the best pra
 ## Claims
 
 - [Peer debriefers' non-technical crisis-management skill scores rose from pre-test to post-test and retention test in within-group comparisons](../claims/peer-debriefer-own-skill-improvement.md) [+W]
-- [Medical students' non-technical skills in simulated crises rose after both peer-led and instructor-led debriefing, with no significant difference between them](../claims/peer-led-debriefing-as-effective-as-instructor-led.md) [+M]
+- [Medical students' performance in simulated crises does not differ significantly between peer-led and instructor-led debriefing](../claims/peer-led-debriefing-as-effective-as-instructor-led.md) [+M]
 
 ## Related Strategies
 

@@ -47,5 +47,5 @@ Authors' interpretation of the trend of changes in mean clinical competence over
 ## Related Claims
 - [Mini-CEX evaluation produced significantly higher post-intervention clinical competency scores than portfolio evaluation in nursing students](mini-cex-higher-clinical-competency-than-portfolio.md) — related
 - [Self-reported clinical competency scores increased significantly within both the Mini-CEX and portfolio groups over the course](within-group-competency-increase-both-groups.md) — related
-- [Portfolio evaluation did not affect the clinical competency of nursing students in this study, unlike in prior studies against conventional evaluation](portfolio-no-effect-this-study.md) — related
+- [The authors of one quasi-experiment conclude that portfolio evaluation did not affect nursing students' clinical competency, although self-reported scores in the portfolio group rose significantly over the course](portfolio-no-effect-this-study.md) — related
 - [Clinical skills scores improved significantly from pre-test to post-test in both the mini-CEX and conventional groups](prepost-clinical-skills-gain-both-groups.md) — related

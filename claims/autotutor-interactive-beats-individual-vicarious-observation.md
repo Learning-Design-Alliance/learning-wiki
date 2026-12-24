@@ -62,7 +62,8 @@ Experiment 2, a three-group comparison: "when learning gains in the interactive 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Vicarious learners hearing deep-level questions before every content sentence outperformed interactive AutoTutor learners and other vicarious conditions](full-questions-vicarious-outperforms-interactive-autotutor.md) — the general claim this finding bears on, with the studies behind it
 - [Paired Vicarious Observation Intermediate Gains Autotutor](paired-vicarious-observation-intermediate-gains-autotutor.md)
 - [Scores rose from pretest to posttest among students who only watched recorded tutoring sessions, by about two thirds of the gain of interactive students](observing-recorded-tutoring-pretest-posttest-gain-two-thirds-interactive.md) — related

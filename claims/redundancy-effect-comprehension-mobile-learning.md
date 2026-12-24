@@ -44,8 +44,9 @@ Planned contrasts in the randomized three-condition experiment (n=81) showed TP 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding on-screen text that repeats the narration of a visualization can impair learning, though results are mixed, while written text added to narration alone helped in most studies](redundancy-principle.md) — the general claim this finding bears on, with the studies behind it
 - [No significant between-condition difference in learning time in the mobile leaf-morphology experiment](no-learning-time-difference-mobile-media-conditions.md) — related
 - [No split-attention difference in comprehension or learning efficiency between text+picture on a mobile device and text on a mobile device plus real objects](no-split-attention-effect-mobile-text-picture-versus-text-real-objects.md) — related
 - [In one middle-school quasi-experiment, adding written text to spoken narration makes no significant difference to achievement with either abstract or concrete animation](redundancy-effect-not-significant-middle-school.md) — related

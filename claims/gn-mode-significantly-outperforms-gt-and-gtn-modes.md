@@ -43,7 +43,10 @@ Quasi-experimental study of 291 Secondary Two students in three Malaysian second
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding on-screen text that repeats the narration of a visualization can impair learning, though results are mixed, while written text added to narration alone helped in most studies](redundancy-principle.md) — the general claim this finding bears on, with the studies behind it
+
+- [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — the general claim this finding bears on, with the studies behind it
 - [Pupils using the audio-and-image (AI) mode significantly outperformed pupils using the audio-image-text (AIT) mode on the music theory post-test](ai-mode-outperformed-ait-mode-music-theory.md) — related
 - [In a multimedia history graphic novel, narration without on-screen text went with the highest post-test scores, and no reliable difference in this pattern was detected between surface-approach and deep-approach students](no-interaction-learning-approach-treatment-mode.md) — possibly the same claim (merge candidate)

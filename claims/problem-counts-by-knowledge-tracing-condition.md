@@ -43,6 +43,8 @@ Simulation results shown in Figure 1 report problems administered per condition 
 
 ## Related Claims
 
+- [With simulated learners in a fraction tutor, Bayesian Knowledge Tracing assigns the fewest problems but sometimes stops too early, while three correct in a row assigns somewhat more than needed](simulated-students-evaluate-online-knowledge-tracing.md) — the general claim this finding bears on, with the studies behind it
+
 - [Adaptive scaffolding policies (BKT and DRL) significantly improve posttest performance over a non-adaptive control in a logic ITS](adaptive-icap-scaffolding-improves-posttest-logic-tutor.md) — the general claim this finding bears on, with the studies behind it
 - [BKT is the most efficient knowledge tracing approach overall in simulated online mastery learning, though DKT is more efficient for AS and M problems](bkt-most-efficient-online-mastery-learning.md) — related
 - [KT4EQG remains competitive when evaluated with alternative knowledge tracers (BKT and DKT), though its advantage varies across modules](kt4eqg-competitive-under-alternative-tracers.md) — related

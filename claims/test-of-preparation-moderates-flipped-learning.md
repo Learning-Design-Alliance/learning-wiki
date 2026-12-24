@@ -62,8 +62,11 @@ Subgroup analysis of continuous-learning outcomes (k = 140 with preparation test
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Both preclass (g = 0.186) and postclass (g = 0.536) quizzes enhance learning, with postclass quizzes more effective; benefits increase with treatment duration.](postclass-quizzes-and-longer-duration-larger-gains.md) — the general claim this finding bears on, with the studies behind it
+
+- [Flipped classroom effects are larger when instructors use quizzes at the start of in-class sessions](in-class-quiz-moderator-flipped-classroom-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped classroom effects do not differ significantly between theoretical and practical knowledge, though practical knowledge shows a slightly larger effect](flipped-classroom-knowledge-type-no-significant-difference.md) — related
 - [Flipped classroom interventions produce a small positive effect on continuous learning outcomes, around one fifth of a standard deviation after correcting for small-study bias](flipped-classroom-small-positive-learning-effect.md) — related
 - [The social nature of learning activities shows no detectable moderating effect on flipped classroom learning gains](social-activity-no-moderating-effect-flipped.md) — related

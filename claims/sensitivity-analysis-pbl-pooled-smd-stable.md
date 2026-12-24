@@ -64,6 +64,8 @@ Leave-one-out sensitivity analysis sequentially removing each study; only the Li
 Problems in the article itself, found on checking this page against it: Table 1 prints identical means and spreads for Li 2007 and Yu 2006 (78.24, 8.36 against 69.42, 7.95) and the same lecture-group values for Tang 2014 and Lan 2018 (80.32, 4.14), so the pooled SMDs may rest on duplicated or miscopied data; the column headed SEM also holds values the size of SDs.
 
 ## Related Claims
+
+- [Four meta-analyses, all carried out in China, found PBL more effective than lecture-based learning for knowledge and other skills](chinese-meta-analyses-favor-pbl.md) — the general claim this finding bears on, with the studies behind it
 - [After removing four studies identified as heterogeneity sources via Galbraith plot, the pooled CBL effect remains significant (g = 0.65)](cbl-effect-robust-after-galbraith-removal.md) — related
 - [After removing five outlying studies identified by Galbraith plot, the PBL advantage persisted with low heterogeneity (Hedges' g = 0.592, I2 = 26.807%)](pbl-advantage-persists-after-galbraith-removal.md) — related
 - [Pooled PBL-CBL versus LBL estimates for theoretical and practical scores show high heterogeneity and publication bias but remain robust in sensitivity and trim-and-fill analyses](pbl-cbl-meta-heterogeneity-publication-bias.md) — related

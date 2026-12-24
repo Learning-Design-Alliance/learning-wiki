@@ -46,7 +46,7 @@ WWC synthesis of 1 study meeting standards with reservations (Greenleaf et al., 
 
 ## Related Claims
 - [Reading Apprenticeship® shows uncertain effects on reading comprehension across five studies](reading-apprenticeship-uncertain-reading-comprehension.md) — related
-- [Reading Apprenticeship® shows uncertain effects on literacy achievement across five studies](reading-apprenticeship-uncertain-literacy-achievement.md) — related
+- [Reading Apprenticeship® shows uncertain effects on literacy achievement across three studies that met What Works Clearinghouse standards](reading-apprenticeship-uncertain-literacy-achievement.md) — related
 - [Reading Apprenticeship® shows uncertain effects on mathematics achievement, with one significant negative finding](reading-apprenticeship-uncertain-mathematics-achievement.md) — related
 - [Reading Apprenticeship® shows uncertain effects on social studies achievement in one study](reading-apprenticeship-uncertain-social-studies.md) — related
 - [Dual language programs showed uncertain effects on science achievement](dual-language-programs-uncertain-science-effects.md) — related

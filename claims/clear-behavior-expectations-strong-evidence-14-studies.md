@@ -45,7 +45,8 @@ The panel's evidence characterization for Recommendation 1 in the 'Why do it?' s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom management programmes reduce disruptive behaviour on average, but the size ranges from large in one review to small in randomised trials, and one large trial finds no reliable effect](universal-classroom-management-reduces-problem-behavior.md) — the general claim this finding bears on, with the studies behind it
 - [A WWC expert panel distilled recent research into seven recommendations for preschool educators on preparing young children for school](wwc-seven-recommendations-preschool-school-readiness.md) — a broader claim this one bears on
 - [The recommendation to provide intentional, engaging social-emotional instruction carries strong evidence from five studies meeting WWC standards without reservations](strong-evidence-social-emotional-instruction-preschool.md) — related

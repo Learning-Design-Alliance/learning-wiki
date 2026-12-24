@@ -46,9 +46,9 @@ The article reports that "Coursera's AI-powered learning path personalization en
 
 ## Related Claims
 - [MOOC dropout rates are very high, with reported rates of 80-95% at Stanford, MIT and UC Berkeley and only 7% of 50,000 students completing a Coursera-UC Berkeley software engineering course](mooc-dropout-rates-80-95-percent.md) — related
-- [AI-powered predictive analytics improves academic performance by enabling early identification of at-risk students and timely intervention](ai-predictive-analytics-improves-academic-performance.md) — a broader claim this one bears on
+- [AI models can flag at-risk students early, according to a narrative review that does not show whether acting on the flags improves performance](ai-predictive-analytics-improves-academic-performance.md) — a broader claim this one bears on
 - [Undergraduate engineering students rated AI-generated help as comparable but not superior to human assistance in instructional quality, while finding it more convenient and more comfortable to use](ai-hub-quality-convenience-comfort-ratings.md) — related
 - [ALPN systems generate more diverse learning paths than KT-KDM, with ALPN-EPPO the most diverse (10.5% higher rate)](alpn-eppo-higher-learning-path-diversity.md) — related
-- [KSX participation is associated with substantially higher MOOC completion rates (64.9% vs 6.4%), persisting after propensity score matching](ksx-participation-higher-mooc-completion.md) — related
+- [In one management MOOC, students who chose to join the KSX completed far more often than others (64.9% against 6.4%), a gap that may reflect who joined](ksx-participation-higher-mooc-completion.md) — related
 - [AI-powered reading assistants enhanced student expression, personalized reading pathways and supported teacher feedback in literacy education](ai-reading-assistants-literacy-supportive-not-substitutive.md) — related
 - [In a small blinded human pilot, ToST receives the strongest learner self-ratings on helpfulness, clarity, willingness to continue, and manageability](tost-human-pilot-learner-ratings.md) — related

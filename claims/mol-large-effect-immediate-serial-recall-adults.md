@@ -79,6 +79,19 @@ Scope of the quantitative synthesis: effect sizes were calculable for 18 of 37 y
 
 > "Effect sizes were possible to calculate for 18 out of 37 experiments, but only 13 effect sizes assessing serial immediate recall compared with rehearsal were included in the meta‐analysis due to differing calculation formulas."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does training in the method of loci raise recall, does the gain last, and does it reach other memory tasks?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 quant-synthesis), `q2`–`q3`, 3 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Ondřej 2025](https://doi.org/10.1111/bjop.12799) | q2 / q3 · quant-synthesis · r2 | i3; i2; i? | this claim; [About 89.2% of experiments on MoL effectiveness in young adults have a high risk of bias, ](mol-young-adults-high-risk-of-bias.md) (qualifies); [Evidence for MoL effectiveness in older adults is rated very low certainty, with 55.6% of ](mol-older-adults-very-low-certainty.md) (qualifies) |
+| [Dresler Martin 2017](https://doi.org/10.1016/j.neuron.2017.02.003) | q3 · causal · r2 | i3 | [Six weeks of method-of-loci training improves 24-hour delayed free recall more than active](mnemonic-training-improves-24h-recall.md) (supports); [Memory gains from method-of-loci training persist at four-month follow-up](mnemonic-training-gains-persist-4-months.md) (supports) |
+| [Wagner 2021](https://doi.org/10.1126/sciadv.abc7606) | q3 · causal · r2 | i?; i2 | [Six weeks of method-of-loci training improves 24-hour delayed free recall more than active](mnemonic-training-improves-24h-recall.md) (supports); [Six weeks of method of loci training did not significantly improve recognition of word ord](method-of-loci-training-no-significant-order-recognition-gain.md) (counts against) |
+| [Yafeng Pan 2023](https://doi.org/10.1038/s41539-023-00177-8) | q3 · causal · r1 | i? | [Mnemonic training yields limited far-transfer: only the number-noun pairs measure improved](mnemonic-training-limited-transfer-number-noun-pairs.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

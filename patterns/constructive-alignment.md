@@ -117,6 +117,8 @@ Do not combine these into one strength or rank them: two are single lessons or c
 Each question below links a general claim that gathers the studies behind it into one table, one row per distinct study, with each study's design and effect as recorded and no averaged verdict.
 
 - *Should practice before the assessment match the assessed task's format and level?* [The classroom testing effect transfers to mismatched test formats, but consistent quiz–exam formats yield a significantly larger effect (g = 0.531 vs. g = 0.399).](../claims/format-consistency-moderates-classroom-testing-effect.md) [+M]
+- *At what cognitive level do end-point exam questions sit, and how do learners score across those levels?* [Examination questions at one Pakistani agricultural university concentrated at the lower cognitive levels of Bloom's Taxonomy, dominated by comprehension and knowledge](../claims/exam-questions-concentrate-lower-bloom-levels.md) [~W]
+- *When exams and stated aims differ, do teachers and students follow the exams?* [When high-stakes exams did not change along with a communicative English curriculum, teachers reported teaching towards the exams instead](../claims/macro-testing-policy-misalignment-hinders-adoption.md) [~W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->

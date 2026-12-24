@@ -1,0 +1,735 @@
+# Amadieu, Tricot & Marine (2009): learning about a virus from an electronic
+# document reached through a hierarchical or a network concept map, by learners with
+# low and high prior knowledge. One laboratory-style experiment, 54 trainee teachers.
+#
+# The abstract disagrees with the article's own results and is not followed: it says
+# forty-four participants (Method and Table 1: 54), and that high prior knowledge
+# learners performed better in the network structure (Results: no significant effect of
+# structure for them, F < 1).
+#
+# Four arms, structure by prior knowledge. Structure was assigned at random; prior
+# knowledge was a median split. Cohen's f is recorded as `measure_type: other` with its
+# name in `unit`; f and d are unsigned in the article, so the direction is stated.
+#
+# The factual statements bear on the claim about local tasks, but the comparison here
+# is a hierarchy with a network, not with a single-level account.
+
+schema_version: 2
+study:
+  key: amadieu-2009
+  citation: 'Amadieu, F., Tricot, A., & Mariné, C. (2009). Prior knowledge in learning from a non-linear electronic
+    document: Disorientation and coherence of the reading sequences. Computers in Human Behavior, 25(2), 381-388.'
+  doi: 10.1016/j.chb.2008.12.017
+  design:
+    family: randomized-controlled-trial
+    design_detail: Two by two between-subjects experiment. Type of structure (hierarchical or network map) was randomly
+      assigned within prior-knowledge groups; prior knowledge was measured and split at the median, not assigned.
+      The article calls it an experiment, not a randomized controlled trial.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: ability-moderates-hierarchical-organization-benefit
+  bearing: qualifies
+  anchor: amadieu-et-al-2009
+- claim: learner-characteristics-moderate-hypermedia-effectiveness
+  bearing: supports
+  anchor: amadieu-et-al-2009
+- claim: no-organization-effect-on-local-tasks
+  bearing: supports
+  anchor: amadieu-et-al-2009
+evidence_base:
+  unit: participants
+  size:
+    value: 54
+    unit: participants
+  additional_sizes:
+  - value: 28
+    unit: participants
+    note: low prior knowledge group, by median split
+  - value: 26
+    unit: participants
+    note: high prior knowledge group, by median split
+  population:
+    description: Future high school biology teachers in a teacher training college, all with an undergraduate qualification
+      in biology, volunteers; 14 males and 40 females. Pre-test scores on the coronavirus statements were very low.
+    age_or_stage: Teacher trainees after a first degree
+    age:
+      unit: years
+      mean: 25.3
+      sd: 2.83
+  context:
+    setting: Experimental session of roughly 50 minutes in groups of 1 to 8; an electronic document of 17 short
+      text sections (681 words) on the multiplication cycle of a coronavirus, opened from an interactive concept
+      map to which the reader always returned.
+  arms:
+  - id: lpk-network
+    size:
+      value: 14
+      unit: participants
+    description: 'Network map: the same concepts with no groupings, joined by causal, temporal and spatial relational
+      links. Learners with low prior knowledge of virus cycles (median split at 8 points).'
+    elements:
+    - term: interactive conceptual map, network structure
+      anchors:
+      - elements/concept-map
+    dose:
+      amount: 17
+      unit: minutes
+      detail: maximum study time
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: lpk-hierarchy
+    size:
+      value: 14
+      unit: participants
+    description: 'Hierarchical map: a short presentation, then four groupings of the content, then sub-elements
+      and sub-stages, joined by organisational links. Learners with low prior knowledge of virus cycles (median
+      split at 8 points).'
+    elements:
+    - term: interactive conceptual map, hierarchical structure
+      anchors:
+      - elements/concept-map
+    dose:
+      amount: 17
+      unit: minutes
+      detail: maximum study time
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: hpk-network
+    size:
+      value: 14
+      unit: participants
+    description: 'Network map: the same concepts with no groupings, joined by causal, temporal and spatial relational
+      links. Learners with high prior knowledge of virus cycles (median split at 8 points).'
+    elements:
+    - term: interactive conceptual map, network structure
+      anchors:
+      - elements/concept-map
+    dose:
+      amount: 17
+      unit: minutes
+      detail: maximum study time
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: hpk-hierarchy
+    size:
+      value: 12
+      unit: participants
+    description: 'Hierarchical map: a short presentation, then four groupings of the content, then sub-elements
+      and sub-stages, joined by organisational links. Learners with high prior knowledge of virus cycles (median
+      split at 8 points).'
+    elements:
+    - term: interactive conceptual map, hierarchical structure
+      anchors:
+      - elements/concept-map
+    dose:
+      amount: 17
+      unit: minutes
+      detail: maximum study time
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+comparisons:
+- id: hierarchy-vs-network
+  kind: between-groups
+  index_arm:
+  - lpk-hierarchy
+  - hpk-hierarchy
+  reference_arm:
+  - lpk-network
+  - hpk-network
+  description: Randomised contrast of the two maps over both prior-knowledge groups.
+- id: hierarchy-vs-network-lpk
+  kind: between-groups
+  index_arm: lpk-hierarchy
+  reference_arm: lpk-network
+  description: The same contrast among learners with low prior knowledge.
+- id: hierarchy-vs-network-hpk
+  kind: between-groups
+  index_arm: hpk-hierarchy
+  reference_arm: hpk-network
+  description: The same contrast among learners with high prior knowledge.
+- id: high-vs-low-pk
+  kind: between-groups
+  index_arm:
+  - hpk-network
+  - hpk-hierarchy
+  reference_arm:
+  - lpk-network
+  - lpk-hierarchy
+  description: 'Measured, not assigned: high against low prior knowledge over both maps.'
+- id: high-vs-low-pk-network
+  kind: between-groups
+  index_arm: hpk-network
+  reference_arm: lpk-network
+  description: 'Measured, not assigned: high against low prior knowledge among learners given the network map.'
+observations:
+- id: recall-interaction
+  sample:
+    value: 54
+    unit: participants
+  comparison_ref: hierarchy-vs-network
+  outcome:
+    construct: Free recall of a scientific text
+    source_language: number of recalled ideas during the free recall task
+    measure: Ten-minute free recall of the course, one point per correct idea
+    scale: ideas, maximum 71
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: right after up to 17 minutes of study
+  result:
+    measure_type: other
+    estimate: 0.32
+    unit: Cohen’s f
+    statistic: F(1, 50) = 5.11, MSE = 269.28
+    p_value: < .05
+    model: 2 x 2 ANOVA, type of structure by level of prior knowledge; interaction term
+  moderators:
+    reported:
+    - variable: prior domain knowledge
+      relationship: The hierarchical map gave higher recall for low prior knowledge learners; no significant difference
+        for high prior knowledge learners
+      source_quote: whereas there was no significant effect of the structure for the HPK group, F(1, 50) < 1, ns,
+        the LPK group had higher recall scores in the hierarchical structure than in the network structure, F(1,
+        50) = 5.62, MSE  = 295.75, p  < .05, Cohen’s d  = 0.67.
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: However, the ANOVA revealed a significant interaction, F(1, 50) = 5.11, MSE  = 269.28, p  < .05,
+    Cohen’s f  = 0.32.
+  source_location: Results 3.1
+- id: recall-structure-lpk
+  sample:
+    value: 28
+    unit: participants
+  comparison_ref: hierarchy-vs-network-lpk
+  outcome:
+    construct: Free recall of a scientific text
+    source_language: number of recalled ideas during the free recall task
+    measure: Ten-minute free recall of the course, one point per correct idea
+    scale: ideas, maximum 71
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: right after up to 17 minutes of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.67
+    statistic: F(1, 50) = 5.62, MSE = 295.75
+    p_value: < .05
+    descriptives: hierarchy 26.21 (SD 9.76, n = 14) vs network 19.71 (SD 6.12, n = 14)
+    model: Pairwise comparison within the 2 x 2 ANOVA
+    note: The article does not say which SD forms the denominator of d.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the LPK group had higher recall scores in the hierarchical structure than in the network structure,
+    F(1, 50) = 5.62, MSE  = 295.75, p  < .05, Cohen’s d  = 0.67.
+  source_location: Results 3.1
+- id: recall-structure-hpk
+  sample:
+    value: 26
+    unit: participants
+  comparison_ref: hierarchy-vs-network-hpk
+  outcome:
+    construct: Free recall of a scientific text
+    source_language: number of recalled ideas during the free recall task
+    measure: Ten-minute free recall of the course, one point per correct idea
+    scale: ideas, maximum 71
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: right after up to 17 minutes of study
+  result:
+    measure_type: other
+    statistic: F(1, 50) < 1
+    p_value: ns
+    descriptives: hierarchy 24.83 (SD 6.04, n = 12) vs network 27.29 (SD 6.24, n = 14)
+    model: Pairwise comparison within the 2 x 2 ANOVA
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: there was no significant effect of the structure for the HPK group, F(1, 50) < 1, ns
+  source_location: Results 3.1
+- id: recall-prior-knowledge-network
+  sample:
+    value: 28
+    unit: participants
+  comparison_ref: high-vs-low-pk-network
+  outcome:
+    construct: Free recall of a scientific text
+    source_language: number of recalled ideas during the free recall task
+    measure: Ten-minute free recall of the course, one point per correct idea
+    scale: ideas, maximum 71
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: right after up to 17 minutes of study
+  result:
+    measure_type: cohens_d
+    estimate: 0.78
+    statistic: F(1, 50) = 7.61, MSE = 401.29
+    p_value: < .01
+    descriptives: high prior knowledge 27.29 (SD 6.24) vs low 19.71 (SD 6.12)
+    model: Pairwise comparison within the 2 x 2 ANOVA
+    note: No difference between the prior-knowledge groups with the hierarchical map, F(1, 50) < 1.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the HPK group outperformed the LPK group in the network condition, F(1, 50) = 7.61, MSE  = 401.29,
+    p  < .01, Cohen’s d  = 0.78
+  source_location: Results 3.1
+- id: mean-recall-lpk-network
+  sample:
+    value: 14
+    unit: participants
+  arm_ref: lpk-network
+  outcome:
+    construct: Free recall of a scientific text
+    source_language: number of recalled ideas during the free recall task
+    measure: Ten-minute free recall of the course, one point per correct idea
+    scale: ideas, maximum 71
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: right after up to 17 minutes of study
+  result:
+    measure_type: mean
+    estimate: 19.71
+    sd: 6.12
+    unit: ideas recalled
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Number of recalled ideas 19.71 (6.12) 26.21 (9.76) 27.29 (6.24) 24.83 (6.04)
+  source_location: Table 1
+- id: mean-recall-lpk-hierarchy
+  sample:
+    value: 14
+    unit: participants
+  arm_ref: lpk-hierarchy
+  outcome:
+    construct: Free recall of a scientific text
+    source_language: number of recalled ideas during the free recall task
+    measure: Ten-minute free recall of the course, one point per correct idea
+    scale: ideas, maximum 71
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: right after up to 17 minutes of study
+  result:
+    measure_type: mean
+    estimate: 26.21
+    sd: 9.76
+    unit: ideas recalled
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Number of recalled ideas 19.71 (6.12) 26.21 (9.76) 27.29 (6.24) 24.83 (6.04)
+  source_location: Table 1
+- id: mean-recall-hpk-network
+  sample:
+    value: 14
+    unit: participants
+  arm_ref: hpk-network
+  outcome:
+    construct: Free recall of a scientific text
+    source_language: number of recalled ideas during the free recall task
+    measure: Ten-minute free recall of the course, one point per correct idea
+    scale: ideas, maximum 71
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: right after up to 17 minutes of study
+  result:
+    measure_type: mean
+    estimate: 27.29
+    sd: 6.24
+    unit: ideas recalled
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Number of recalled ideas 19.71 (6.12) 26.21 (9.76) 27.29 (6.24) 24.83 (6.04)
+  source_location: Table 1
+- id: mean-recall-hpk-hierarchy
+  sample:
+    value: 12
+    unit: participants
+  arm_ref: hpk-hierarchy
+  outcome:
+    construct: Free recall of a scientific text
+    source_language: number of recalled ideas during the free recall task
+    measure: Ten-minute free recall of the course, one point per correct idea
+    scale: ideas, maximum 71
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: right after up to 17 minutes of study
+  result:
+    measure_type: mean
+    estimate: 24.83
+    sd: 6.04
+    unit: ideas recalled
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Number of recalled ideas 19.71 (6.12) 26.21 (9.76) 27.29 (6.24) 24.83 (6.04)
+  source_location: Table 1
+- id: factual-gain-structure
+  sample:
+    value: 54
+    unit: participants
+  comparison_ref: hierarchy-vs-network
+  outcome:
+    construct: Factual knowledge gain
+    source_language: factual knowledge gain scores
+    measure: 11 statements each resting on one text section, judged right, wrong or I do not know; post-test minus
+      pre-test
+    scale: points, maximum 11
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: right after up to 17 minutes of study
+  result:
+    measure_type: other
+    p_value: all p > .10
+    descriptives: 'low prior knowledge: hierarchy 7.71 (SD 1.81), network 7.57 (SD 2.47); high prior knowledge:
+      hierarchy 7.75 (SD 1.81), network 8.64 (SD 1.33)'
+    model: 2 x 2 ANOVA, type of structure by level of prior knowledge
+    interpretation: No significant effect of structure or prior knowledge and no interaction; no F is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: yielded no significant effects (all p  > .10).
+  source_location: Results 3.1
+- id: conceptual-gain-structure
+  sample:
+    value: 54
+    unit: participants
+  comparison_ref: hierarchy-vs-network
+  outcome:
+    construct: Conceptual knowledge gain
+    source_language: conceptual knowledge gain scores
+    measure: 13 statements needing links between two or more text sections; post-test minus pre-test
+    scale: points, maximum 13
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: right after up to 17 minutes of study
+  result:
+    measure_type: other
+    statistic: F(1, 50) = 1.37
+    p_value: ns
+    descriptives: 'low prior knowledge: hierarchy 6.86 (SD 3.01), network 4.71 (SD 3.89); high prior knowledge:
+      hierarchy 7.75 (SD 2.90), network 8.00 (SD 1.61)'
+    model: 2 x 2 ANOVA, type of structure by level of prior knowledge
+    note: Interaction also not significant, F(1, 50) = 2.18.
+    interpretation: The authors say the lack of effect may be due to high standard errors and a short document.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: showed no significant effect of the structure, F(1, 50) = 1.37, ns, nor interaction, F(1, 50) =
+    2.18, ns.
+  source_location: Results 3.1
+- id: conceptual-gain-prior-knowledge
+  sample:
+    value: 54
+    unit: participants
+  comparison_ref: high-vs-low-pk
+  outcome:
+    construct: Conceptual knowledge gain
+    source_language: conceptual knowledge gain scores
+    measure: 13 statements needing links between two or more text sections; post-test minus pre-test
+    scale: points, maximum 13
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: right after up to 17 minutes of study
+  result:
+    measure_type: other
+    estimate: 0.35
+    unit: Cohen’s f
+    statistic: F(1, 50) = 6.65, MSE = 58.67
+    p_value: < .05
+    descriptives: high prior knowledge 7.88 (SD 2.25) vs low 5.79 (SD 3.58)
+    model: 2 x 2 ANOVA, type of structure by level of prior knowledge
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: gained more conceptual knowledge (M  = 7.88, SD  = 2.25) than the LPK group (M  = 5.79, SD  = 3.58),
+    F(1, 50) = 6.65, MSE  = 58.67, p  < .05, Cohen’s f  = 0.35.
+  source_location: Results 3.1
+- id: disorientation-structure
+  sample:
+    value: 54
+    unit: participants
+  comparison_ref: hierarchy-vs-network
+  outcome:
+    construct: Perceived conceptual disorientation
+    source_language: feelings of disorientation
+    measure: Mean of five rating scales adapted from Ahuja and Webster (2001), Cronbach’s alpha .90
+    scale: 1 to 9
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: right after up to 17 minutes of study
+  result:
+    measure_type: other
+    estimate: 0.58
+    unit: Cohen’s f
+    statistic: F(1, 50) = 17.23, MSE = 29.57
+    p_value: < .001
+    descriptives: hierarchy 3.13 (SD 1.27) vs network 4.60 (SD 1.32)
+    model: 2 x 2 ANOVA, type of structure by level of prior knowledge
+    interpretation: Less disorientation with the hierarchical map; f carries no sign.
+    note: No effect of prior knowledge and no interaction, both F(1, 50) < 1.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the network structure caused higher disorientation (M  = 4.60, SD  = 1.32) than the hierarchical
+    structure (M  = 3.13, SD  = 1.27), F(1, 50) = 17.23, MSE  = 29.57, p  < .001, Cohen’s f  = 0.58.
+  source_location: Results 3.2.1
+- id: mental-effort-structure
+  sample:
+    value: 54
+    unit: participants
+  comparison_ref: hierarchy-vs-network
+  outcome:
+    construct: Mental effort
+    source_language: mental effort
+    measure: Paas (1992) subjective rating scale, one item
+    scale: 1 to 9
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: right after up to 17 minutes of study
+  result:
+    measure_type: other
+    p_value: all p > .10
+    model: 2 x 2 ANOVA, type of structure by level of prior knowledge
+    interpretation: No effect of structure or prior knowledge and no interaction; no F is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: A 2 × 2 ANOVA performed on the mental effort rating did not indicate any effect (all p  > .10).
+  source_location: Results 3.2.1
+- id: coherence-structure
+  sample:
+    value: 54
+    unit: participants
+  comparison_ref: hierarchy-vs-network
+  outcome:
+    construct: Coherence of the reading sequence
+    source_language: coherence scores of the reading sequences
+    measure: Mean distance between the learner’s page order and the chronological order of the virus cycle, from
+      navigation logs
+    scale: 1 is most coherent; higher is less coherent
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during study
+  result:
+    measure_type: other
+    estimate: 1.35
+    unit: Cohen’s f
+    statistic: F(1, 50) = 101.98, MSE = 24.36
+    p_value: < .001
+    descriptives: hierarchy 1.57 (SD 0.37) vs network 2.93 (SD 0.60)
+    model: 2 x 2 ANOVA, type of structure by level of prior knowledge
+    interpretation: More coherent reading order with the hierarchical map; f carries no sign.
+  moderators:
+    reported:
+    - variable: prior domain knowledge
+      relationship: The advantage of the hierarchical map in reading coherence was larger for low prior knowledge
+        learners (interaction, Cohen’s f 0.16)
+      source_quote: a significant interaction was observed, F(1, 50) = 4.08, MSE  = 0.98, p  < .05, Cohen’s f  =
+        0.16.
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: F(1, 50) = 101.98, MSE  = 24.36, p  < .001, Cohen’s f  = 1.35.
+  source_location: Results 3.2.2
+- id: coherence-structure-lpk
+  sample:
+    value: 28
+    unit: participants
+  comparison_ref: hierarchy-vs-network-lpk
+  outcome:
+    construct: Coherence of the reading sequence
+    source_language: coherence scores of the reading sequences
+    measure: Mean distance between the learner’s page order and the chronological order of the virus cycle, from
+      navigation logs
+    scale: 1 is most coherent; higher is less coherent
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during study
+  result:
+    measure_type: cohens_d
+    estimate: 2.47
+    statistic: F(1, 50) = 76.48, MSE = 18.27
+    p_value: < .001
+    descriptives: hierarchy 1.47 (SD 0.37) vs network 3.10 (SD 0.58)
+    model: Pairwise comparison within the 2 x 2 ANOVA
+    interpretation: Favours the hierarchical map; printed without a sign.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: for the LPK group, F(1, 50) = 76.48, MSE  = 18.27, p  < .001, Cohen’s d  = 2.47
+  source_location: Results 3.2.2
+- id: coherence-structure-hpk
+  sample:
+    value: 26
+    unit: participants
+  comparison_ref: hierarchy-vs-network-hpk
+  outcome:
+    construct: Coherence of the reading sequence
+    source_language: coherence scores of the reading sequences
+    measure: Mean distance between the learner’s page order and the chronological order of the virus cycle, from
+      navigation logs
+    scale: 1 is most coherent; higher is less coherent
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during study
+  result:
+    measure_type: cohens_d
+    estimate: 1.58
+    statistic: F(1, 50) = 31.38, MSE = 7.50
+    p_value: < .001
+    descriptives: hierarchy 1.67 (SD 0.36) vs network 2.75 (SD 0.58)
+    model: Pairwise comparison within the 2 x 2 ANOVA
+    interpretation: Favours the hierarchical map; printed without a sign.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: for the HPK group, F(1, 50) = 31.38, MSE  = 7.50, p  < .001, Cohen’s d  = 1.58.
+  source_location: Results 3.2.2
+not_yet_extracted:
+- 'Main effects on recall, both not significant: structure F(1, 50) = 1.05, prior knowledge F(1, 50) = 2.44.'
+- 'High against low prior knowledge in reading coherence with the network map: F(1, 50) = 3.63, p = .062, Cohen’s
+  d = 0.54.'
+- 'Baseline prior knowledge by structure group: 8.27 (SD 6.29) and 9.82 (SD 7.78), p > .10.'
+- Mental effort and disorientation cell means in Table 1.

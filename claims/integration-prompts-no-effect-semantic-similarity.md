@@ -43,8 +43,11 @@ In the same 2x2 factorial laboratory experiment, the ANOVA on the semantic BSM m
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Relevance instructions and guiding questions both improve pre-service teachers' first-order knowledge integration in a reading- and writing-based learning setting with three domain-specific texts](prompts-improve-first-order-knowledge-integration.md) — the general claim this finding bears on, with the studies behind it
+
+- [Integrated presentation increases simultaneous application of PPK and PCK to classroom teaching problems](integrated-presentation-increases-simultaneous-application.md) — the general claim this finding bears on, with the studies behind it
 - [Argument writing tasks show no effect on structural or semantic integration of knowledge across professional domains](argument-writing-tasks-no-effect-integration.md) — related
 - [Integration prompts improve structural integration of knowledge across professional domains in pre-service teachers' mental models](integration-prompts-improve-structural-integration-teacher-knowledge.md) — related
 - [Prompts have a significant multivariate main effect on combined structural and semantic integration measures](prompts-significant-multivariate-main-effect.md) — related

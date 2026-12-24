@@ -46,6 +46,8 @@ Quasi-experimental "Non-randomized Control Group Pretest-Posttest Design" with 4
 Problems in the article itself, found on checking this page against it: Table 1 prints t = 3.27, p = 0.002 for the pre-test and calls it "Not Significant"; the control group in fact started higher. Table 2 is headed "mean gain scores" but appears to show post-test scores.
 
 ## Related Claims
+
+- [Replacing existing teaching with video produces small improvements in student learning in higher education (g = 0.28)](video-replacement-small-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related
 - [Undergraduates taught with tablets and mobile access to course materials scored higher on a course achievement test than those taught by lectures with computer access to the materials](mobile-learning-improves-achievement-quasi-experiment.md) — related
@@ -59,7 +61,6 @@ Problems in the article itself, found on checking this page against it: Table 1 
 - [Scenario based learning produced higher academic achievement than reflective learning in a 12-week Teaching Practice course](sbl-higher-achievement-than-reflective-learning.md) — related
 - [A science learning video integrated with a local MHP plant improves junior high students' concept mastery more than PowerPoint images-narration](mhp-video-improves-concept-mastery-gain.md) — related
 - [Multimedia-based biology instruction produces higher biology achievement than teacher-centred instruction](mbio-higher-achievement-than-tcbio.md) — related
-- [The multimedia group's adjusted post-test mean (21.01) exceeded the teacher-centred group's (15.07)](mbio-post-mean-21-vs-15.md) — a narrower finding that bears on this claim
 - [A course section using 3G mobile devices averaged higher total course scores (84 against 78) than a parallel section without them](mobile-3g-use-higher-achievement-scores.md) — a narrower finding that bears on this claim
 - [Content-Based Instruction was more effective than Problem-Based Learning for teaching EFL writing in a quasi-experimental comparison](cbi-more-effective-than-pbl-efl-writing.md) — related
 - [Course sections whose video lectures included lecturer-generated summaries scored higher on recall quizzes than sections without summaries](lecturer-generated-summaries-improve-video-recall.md) — related

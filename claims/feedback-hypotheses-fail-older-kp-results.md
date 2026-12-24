@@ -58,8 +58,9 @@ Authors' evaluation against the guidance hypothesis and the instability hypothes
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback timing and frequency do not significantly affect CPR skill retention: overall follow-up scores did not differ among concurrent-100%, concurrent-50%, terminal-100%, and terminal-50% groups](feedback-timing-frequency-no-effect-cpr-retention.md) — the general claim this finding bears on, with the studies behind it
 - [The 66% KP frequency also produced a qualitatively superior movement pattern in older learners, especially in the last four blocks](kp-66-superior-movement-pattern-qualitative.md) — related
 - [The 66% KP frequency group showed better retention and transfer performance than the 100% and 33% groups in older learners](kp-66-superior-retention-transfer-older.md) — related
 - [Movement-pattern quality correlated positively with free-throw scoring in all groups, with the weakest association in the 100% KP group](movement-pattern-score-correlation-older.md) — related

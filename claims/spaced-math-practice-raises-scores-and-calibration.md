@@ -49,6 +49,10 @@ Two classroom experiments in one large UK school, with 44 and 55 Year 7 students
 The overconfidence finding matters for design because learners who mass their practice may judge it to have worked and choose it again. The abstract does not say whether the topics, the timing of the last practice session relative to the test, or the total practice time were equated, so read the size of the benefit from the full article.
 
 ## Related Claims
+
+- [In one laboratory word-recall experiment, presenting words in a few long clusters gave no detectable advantage over massing them](distributed-beats-clustered-and-massed.md) — the general claim this finding bears on, with the studies behind it
+
+- [Research findings show that various types of learning benefit from spaced study, with demonstrations of these benefits in educational settings](spacing-benefits-diverse-learning-educational-settings.md) — the general claim this finding bears on, with the studies behind it
 - [Learners' predictions of recall miss the benefit of spacing: they rated massed items no lower than distributed items, although they recalled massed items worse](judgments-overconfidence-massed-items.md) — related
 - [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) — related
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — a broader claim this one bears on

@@ -81,6 +81,6 @@ Per-category follow-up effects in the same subset: SE skills, attitudes, positiv
 - [The REDI preschool SEL enrichment reduced high school behavior problems (d = 0.27) and emotional symptoms (d = 0.41) 14 years later in an RCT of Head Start classrooms.](redi-preschool-sel-reduced-high-school-symptoms.md) — related
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — related
 - [Universal school-based SEL programs show a small significant overall effect (ES = 0.26) at post-intervention among Japanese children](japanese-sel-small-overall-post-intervention-effect.md) — related
-- [SEL programs reduce disruptive behavior problems and emotional distress and foster prosocial behavior](sel-programs-reduce-behavior-problems-distress.md) — related
+- [SEL programs reduce conduct problems and emotional distress by small amounts](sel-programs-reduce-behavior-problems-distress.md) — related
 - [Whole school interventions yield small but statistically significant post-intervention improvements in social and emotional adjustment, behavioural adjustment, and internalising symptoms](whole-school-small-significant-sel-effects.md) — related
 - [A subset of students in an AI remote learning trial scored higher on academic performance, emotional regulation and learning motivation four weeks after the programme than at its end](four-week-follow-up-sustainability.md) — a narrower finding that bears on this claim

@@ -17,7 +17,7 @@ sources:
 # Design long videos' content carefully or shorten them, since completion of viewing declines with video length
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 5 studies (4 associational, 1 review), `q2` · 0 of 5 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 5 studies (4 associational, 1 review), `q2` · 0 of 5 report an effect size · 1 claim rests on one study
 
 ## Description
 Because both completion-rate measures negatively correlate with average video length, the article reasons that "A long video is hard to attract learner attentions from beginning to end", and concludes "a long video's content should be carefully designed if its length cannot be shortened". This gives MOOC designers an implementable rule for video production.
@@ -38,9 +38,8 @@ Because both completion-rate measures negatively correlate with average video le
 
 ## Claims
 
-- [Completion rates of viewing videos per learner negatively correlate with average video length across eight MOOCs](../claims/video-length-negative-correlation-completion-rate.md) [+W]
+- [Completion rates of viewing videos per learner negatively correlate with average video length across eight MOOCs](../claims/mooc-engagement-declines-with-video-length.md) [+W]
 - [Median student engagement with MOOC videos falls sharply as video length increases beyond 6 minutes](../claims/video-length-mooc-engagement-declines.md) [+W]
-- [MOOC video engagement declines with video length, with median engagement under half the duration for videos longer than nine minutes](../claims/mooc-engagement-declines-with-video-length.md) [+W]
 
 ## Related Patterns
 - [Interactive Video Lecture](../patterns/interactive-video-lecture.md): carries out Segmented presentation

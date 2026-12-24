@@ -43,11 +43,12 @@ Three separate multilevel models used classroom-aggregated student ratings of ea
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom structure interventions produce significant positive average effects on achievement and engagement and reduce disengagement, with a non-significant effect on competence beliefs](classroom-structure-intervention-average-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Cognitive activation and supportive climate positively moderate the effect of embedded formative assessment on science understanding](process-quality-moderates-efa-effectiveness.md) — related
 - [Effective classroom management is a necessary but insufficient condition for cognitive activation and instructional support](cm-necessary-insufficient-for-cognitive-activation.md) — related
 - [Student cognitive ability shows a significant cross-level interaction with supportive climate in predicting science understanding](cognitive-ability-supportive-climate-cross-level-interaction.md) — related
 - [Class-level instructional quality (classroom management, cognitive activation, supportive climate) is positively related to student self-efficacy](instructional-quality-related-student-self-efficacy.md) — related
 - [Class-level instructional quality is positively related to student intrinsic motivation, with all three dimensions similarly important](instructional-quality-related-intrinsic-motivation.md) — related
-- [Perceived instructional quality (classroom management, cognitive activation, student support) is positively associated with mathematics post-test achievement in everyday classrooms](instructional-quality-positive-achievement-everyday-classrooms.md) — related
+- [Students who rated classroom management, cognitive activation or student support higher scored higher in mathematics, but between classes the association was not significant for classroom management](instructional-quality-positive-achievement-everyday-classrooms.md) — related

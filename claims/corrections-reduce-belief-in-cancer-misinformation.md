@@ -48,7 +48,7 @@ Pre-registered within-subjects experiment in which participants received truth s
 ## Related Claims
 - [Participants high in complementary and alternative medicine beliefs showed no truth sandwich advantage](cam-endorsers-no-format-advantage.md) — a narrower finding that bears on this claim
 - [No belief difference between truth sandwich and bottom-loaded refutation immediately or after a two-week delay](no-format-difference-belief-after-delay.md) — related
-- [Truth sandwich and bottom-loaded refutation produced equivalent belief reduction immediately after correction](no-belief-difference-truth-sandwich-vs-refutation-immediate.md) — related
+- [Belief immediately after correction did not differ between truth sandwiches and bottom-loaded refutations, with Bayesian evidence supporting no difference](no-belief-difference-truth-sandwich-vs-refutation-immediate.md) — related
 - [Corrections reduced reliance on misinformation in inferential reasoning, with no difference between formats](corrections-reduce-misinformation-inference-reliance.md) — related
 - [Corrections were less effective after a two-week delay than immediately for both formats (belief regression)](belief-regression-two-week-delay-both-formats.md) — related
 - [In Experiment 2 the effect of correction condition on belief varied across immediate and two-week delay retention groups](correction-effect-varies-by-retention-group-exp2.md) — related

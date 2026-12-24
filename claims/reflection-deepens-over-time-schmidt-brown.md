@@ -41,6 +41,18 @@ The meta-synthesis reports on Schmidt and Brown's (2016) study of nursing studen
 
 > "For example, in the study by Schmidt and Brown (2016), students' reflections were seen to gain depth as time progressed. In their initial reflections, students wrote about what they had observed and their evaluation of their observations. In time, however, the distinction became less apparent as students intuitively evaluated notions or entities they encounter in their learning."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does learners' reflection get deeper with practice over weeks or months?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (1 review, 1 qualitative, 1 causal), `q1`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Loo 2019](https://doi.org/10.61508/refl.v26i1.199948) | q2 · review · r2 | i? | this claim |
+| Schoen 2005 | q1 · qualitative · r2 | i? | [Several of six student teachers reasoned in a more sophisticated way about classroom dilem](guided-reflection-increases-reflective-judgment-sophistication.md) (supports) |
+| [Hoda Ahmari Tehran 2026](https://doi.org/10.1186/s13104-026-08137-2) | q3 · causal · r1 | i3 | [Self-reported overall reflective thinking scores rose among medical residents and interns ](borton-morning-report-reflective-thinking-increase.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

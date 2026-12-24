@@ -43,8 +43,9 @@ Before-after study of 152 second-year family medicine residents in Catalonia Pri
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Some courses in evidence-based practice show large effects on total test scores that combine knowledge and skills](ebp-teaching-large-effects-total-test-scores-some-studies.md) — the general claim this finding bears on, with the studies behind it
 - [The Spanish Fresno test shows large responsiveness indices (ES 1.77, SRM 1.65) to EBP educational change](fresno-test-responsiveness-es-1-77.md) — related
 - [The EBP course significantly improved Fresno Test scores in the intervention group, with a 24.2% gain](ebp-course-improves-fresno-scores.md) — related
 - [Medical students' Berlin questionnaire and Fresno test scores rose significantly over two and three years of a longitudinal multifaceted EBM curriculum](west-longitudinal-ebm-curriculum-knowledge-gains.md) — related

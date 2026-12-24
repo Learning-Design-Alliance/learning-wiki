@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Online learning communities do not simply emerge; they must be designed for and scaffolded through teaching and assessment activities
-description: Online learning communities do not simply emerge; they must be designed for and scaffolded through teaching and assessment activities
+title: "Authors of one case study argue that online learning communities need to be designed for and scaffolded through teaching and assessment activities"
+description: "Authors of one case study argue that online learning communities need to be designed for and scaffolded through teaching and assessment activities"
 id: online-communities-must-be-designed-and-scaffolded
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2014
-source_checked: 2026-12-23
 sources:
   - id: pittaway-2014
     resource: "https://doi.org/10.14221/ajte.2014v39n7.10"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Online learning communities do not simply emerge; they must be designed for and scaffolded through teaching and assessment activities
+# Authors of one case study argue that online learning communities need to be designed for and scaffolded through teaching and assessment activities
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2014 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The authors' emerging understanding is that learning communities in fully-online units require deliberate design and scaffolding, with staff and students establishing intellectual, academic, social, personal, and professional presence. [→ Pittaway 2014](#pittaway-2014)
@@ -45,7 +44,7 @@ Authors' interpretive conclusion (type e) from the case study, in the Emerging U
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does community in an online course have to be designed for, and which moves are reported to build it?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (2 design, 2 qualitative, 1 review), `q1`–`q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does community in an online course have to be designed for, and which moves are reported to build it?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **8 distinct studies** (3 qualitative, 2 design, 2 review, 1 associational), `q1`–`q2`, 0 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -54,13 +53,16 @@ Authors' interpretive conclusion (type e) from the case study, in the Emerging U
 | [Darder 2015](https://doi.org/10.7821/naer.2015.4.110) | q2 · design · r2 | i? | [Relying on the student-tutor relationship alone is judged sufficient but not advisable in ](virtual-communities-counter-supervision-isolation.md) (supports) |
 | Technology and Family Literacy Case Study: SPICE 2012 | q1 · qualitative · r1 | i? | [SPICE learners report that the virtual Center reduced their rural isolation and made learn](spice-learners-report-reduced-isolation.md) (supports) |
 | [Jaeseok Yang 2013](https://doi.org/10.5539/elt.v6n7p19) | q2 · review · r2 | i? | [Studies summarised in a review report that microblogging and mobile blogging encouraged in](microblogging-promotes-interaction-community-language-learners.md) (supports) |
+| [Poquet 2024](https://doi.org/10.1007/s11423-023-10262-9) | q2 · associational · r1 | i? | [Courses without pre-defined forum tasks or assessment-driven activity had forums with low ](no-task-courses-low-posting-activity.md) (supports) |
+| [Gerry Stahl & Friedrich W. Hesse & Nancy Law 2011](https://doi.org/10.1007/s11412-011-9128-6) | q2 · review · r2 | i? | [Online discussion threads tended to be longer and deeper where students disclosed personal](identity-presence-deeper-discussion-threads.md) (qualifies) |
+| [Paul J. Camp 2012](https://doi.org/10.48550/arxiv.1306.4944) | q2 · qualitative · r2 | i? | [Moving the activity to an online forum with task-based prompts produced no student-to-stud](online-forum-implementation-no-interaction-assessment-centered.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
 
 ## Related Claims
 
-- [Productive collaboration norms in mathematics PLC fall into three categories, with trust norms acting as prerequisites for critical inquiry, and develop over time](plc-norms-three-categories-trust-prerequisite.md) — the general claim this finding bears on, with the studies behind it
+- [A review of teacher collaboration finds that productive norms take time to develop and that critical inquiry needs trust](plc-norms-three-categories-trust-prerequisite.md) — the general claim this finding bears on, with the studies behind it
 - [Community projects need conceptual framing to avoid narrowing the learning object](community-projects-need-conceptual-framing-to-avoid-narrowing-the-learning-object.md) — related
 - [Students in one redesigned online unit showed or reported engagement across all five elements of the Engagement Framework, including professional relevance rated 4.86 out of 5](redesigned-unit-engaged-all-framework-elements.md) — possibly the same claim (merge candidate)
 - [SPICE learners report that the virtual Center reduced their rural isolation and made learning enjoyable](spice-learners-report-reduced-isolation.md) — a narrower finding that bears on this claim

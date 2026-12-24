@@ -62,8 +62,9 @@ Same time-by-condition analyses for easyCBM and a mixed-model ANCOVA (ProFusion 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Meta-analytic evidence attributes a substantively important positive effect of explicit instruction on mathematics achievement for students with math disabilities](explicit-instruction-positive-effect-math-disabilities.md) — the general claim this finding bears on, with the studies behind it
 
 - [Fusion effects on distal measures were non-significant, positive on EN-CBM and SAT-10 procedures and negative on easyCBM and SAT-10 problem solving](fusion-distal-measures-non-significant-mixed-direction.md) — possibly the same claim (merge candidate)
 - [Fusion produced no statistically significant gains on proximal procedural fluency (EN-CBM) or distal (SAT-10) measures, though effect sizes were small and positive](fusion-no-significant-gains-en-cbm-sat10.md) — related

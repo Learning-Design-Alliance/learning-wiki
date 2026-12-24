@@ -43,8 +43,9 @@ Interpretive claim in the article's pedagogical-issues section, citing Hart (200
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Analogical reasoning aids initial quantum comprehension for young students and non-specialists, but over-applied classical intuition risks misconceptions](quantum-analogies-aid-comprehension-risk-misconceptions.md) — the general claim this finding bears on, with the studies behind it
 - [Students conceive electric current as a material substance rather than a process, which creates an ontological obstacle and blocks the voltage concept](current-as-substance-ontological-obstacle.md) — related
 - [Discriminating electric current from electrical energy is probably the most intractable problem in teaching electricity](current-versus-energy-most-intractable.md) — related
 - [Children in a UK study had poor understanding of water flow itself, and beginning physics students lack the water-flow understanding the analogy presupposes](poor-water-flow-understanding-limits-analogy.md) — a broader claim this one bears on

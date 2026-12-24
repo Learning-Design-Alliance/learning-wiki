@@ -46,6 +46,6 @@ Controlled study with 56 college students taking Introductory Physics, comparing
 
 
 ## Related Claims
-- [Scaffolding improves learning](scaffolding-improves-learning.md) — a broader claim this one bears on
-- [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — a broader claim this one bears on
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — a broader claim this one bears on
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md) — a broader claim this one bears on
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — a broader claim this one bears on

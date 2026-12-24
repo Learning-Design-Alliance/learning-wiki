@@ -41,8 +41,9 @@ Non-randomised pre–post comparative field study of 97 first-year business stud
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Recent synthesis work, as reported in an opinion article on engineering education, finds no universal winner between subject-based and integrated curricula](no-universal-winner-integrated-versus-subject-based-curricula-engineering-review.md) — the general claim this finding bears on, with the studies behind it
 - [The integrated-instruction advantage in overall APS development held in both academic years (+1.059 and +0.756), with a bootstrap 95% percentile interval of 0.759–1.053 for the pooled difference](aps-advantage-consistent-across-two-years.md) — possibly the same claim (merge candidate)
 - [All six APS dimensions favoured integrated instruction in pooled comparison, with the largest difference in problem identification (D1, +1.327) and the smallest in generating alternatives (D3, +0.328)](dimension-specific-aps-differences-d1-largest-d3-smallest.md) — related
 - [At final assessment, 85.6% of integrated students' dimensional classifications reached Level 3 or 4 versus 44.1% under separate-subject instruction](higher-final-developmental-levels-integrated.md) — related

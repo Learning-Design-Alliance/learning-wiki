@@ -45,9 +45,10 @@ Survey of 236 students across four universities using the Interaction Equivalenc
 
 ## Discussion
 
-
 ## Related Claims
-- [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — related
+
+- [In one survey of 155 online students, learner-to-instructor engagement strategies seemed to be the most valued of the three interaction types](learner-to-instructor-strategies-most-valued-online.md) — the general claim this finding bears on, with the studies behind it
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — related
 - [In a survey of 236 blended-learning students, learners readily ranked teacher, student and content interaction, which the authors read as supporting both theses of the Interaction Equivalency Theorem](theorem-theses-confirmed-by-survey.md) — a broader claim this one bears on
 - [Face-to-face components are used mainly for orientation while monitoring of learning progress is carried out online](f2f-orientation-online-monitoring-division.md) — related
 - [University philosophy teachers prioritize fostering students' intellectual growth over transmitting content](philosophy-teachers-prioritize-intellectual-growth-over-content.md) — related

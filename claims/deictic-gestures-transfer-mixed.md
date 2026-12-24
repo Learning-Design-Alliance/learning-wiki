@@ -62,8 +62,9 @@ Experiment 2 transfer analysis (N = 121, industrial-revolution video). A medium 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Gestures accompanying speech have a moderate, beneficial effect on comprehension of verbal information, whether produced or observed by a learner.](gesture-accompanying-speech-moderately-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Deictic gestures of a human lecturer in an educational video enhance retention performance compared with no gestures and with beat gestures](deictic-gestures-enhance-retention-educational-videos.md) — related
 - [Beat gestures of a human lecturer in an educational video do not significantly foster learning outcomes compared with a video without gestures](beat-gestures-do-not-foster-learning.md) — related
 - [Gesture type affects reported mental effort, with lower effort for beat gestures in Experiment 1 and for deictic gestures in Experiment 2, but no effect on mental load](gesture-type-mental-effort-effects.md) — related

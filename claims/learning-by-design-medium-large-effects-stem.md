@@ -41,6 +41,23 @@ The review reports, citing Delen and Sen (2023), meta-analytic evidence on learn
 
 > "Meta-analyses show medium- to large-sized positive effects on student achievement in K-12 STEM education (Delen & Sen, 2023)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does learning through a design process raise achievement over ordinary teaching?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (3 causal, 2 review, 1 quant-synthesis, 1 design, 1 theoretical), `q2`–`q3`, 2 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Bauer 2025](https://doi.org/10.1007/s10648-025-10020-8) | q2 · review · r2 | i? | this claim |
+| [Rhodes 2024](https://doi.org/10.20897/ejsteme/14570) | q3 · quant-synthesis · r? | i2; i? | [ILS&T instruction with inquiry- or design-based pedagogy yields higher student learning ac](ilst-instruction-mean-effect-0-43.md) (supports) |
+| [Junnan Liu 2026](https://doi.org/10.5430/wje.v16n2p45) | q2 · causal · r1 | i2 | [Second-year vocational students learning engineering drawing through design thinking and V](design-thinking-vr-outperforms-traditional-drawing-ability.md) (supports) |
+| [Guo Yan 2024](https://doi.org/10.1186/s12909-024-05373-7) | q2 · design · r3 | i? | [Test scores on flipped-taught chapters (respiratory and female reproductive systems) were ](dt-flipped-chapter-test-scores-significantly-improved.md) (supports); [Overall course grades showed no significant difference between the flipped-design 2021 coh](dt-flipped-overall-course-grades-no-significant-difference.md) (counts against) |
+| [Vivanco-Galván O 2024](https://doi.org/10.3389/feduc.2024.1364642) | q2 · causal · r2 | i? | [Design-thinking classes averaged higher on workshop and project marks but lower on the que](dt-tl-questionnaire-workshop-project-differences.md) (qualifies) |
+| [Zhang Hui 2025](https://doi.org/10.1186/s12909-025-07116-8) | q3 · causal · r2 | i? | [A large-class flipped classroom with design thinking produced no statistically significant](dt-flipped-classroom-no-quiz-score-difference.md) (counts against) |
+| [Loyens 2008](https://doi.org/10.1007/s11251-008-9059-4) | q2 · theoretical · r3 | i? | [Students in a collaborative, project-based engineering design course gained declarative kn](dinsmore-project-based-declarative-only.md) (qualifies) |
+| [Remy M. J. P. Rikers 2008](https://doi.org/10.1007/s11251-008-9067-4) | q2 · review · r2 | i? | [Students in a collaborative, project-based engineering design course gained declarative kn](dinsmore-project-based-declarative-only.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

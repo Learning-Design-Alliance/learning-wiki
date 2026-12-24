@@ -43,8 +43,9 @@ Fourth graders were randomly assigned to a refutation or an expository text (76 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](misconceptions-interfere-with-new-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Only the expository-text group shows a significant long-term learning gain on the total fraction test at six weeks](expository-only-long-term-total-test-gain.md) — related
 - [On incongruent items targeting the magnitude misconception, both text conditions show comparable short- and long-term gains](incongruent-items-comparable-gains-both-texts.md) — related
 - [Fourth and fifth graders gained conceptual knowledge about energy from pre-test to post-test and maintained it at delayed post-test regardless of whether they read a refutation or standard expository text](energy-knowledge-gains-maintained-regardless-of-text-type.md) — related

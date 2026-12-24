@@ -45,6 +45,8 @@ One-way between-group ANCOVA with pre-test scores as covariate, in the same rand
 Problems in the article itself, found on checking this page against it: Printed statistics do not fit each other: F(1, 24) = 83.841 is given with p = .007 and partial eta squared = .269, which imply F of about 8.8 (a likely misplaced decimal point); several chi-square values for a 2 x 2 table with n = 27 are about 29.6, above the maximum of 27, and phi = 1 is given where the text says "a few" video students also made causal inferences.
 
 ## Related Claims
+
+- [Agent-based computing enables learners to build multi-level explanations of complex phenomena by connecting agent-level intuitions to emergent aggregate behaviors](agent-based-computing-connects-agent-intuitions-to-emergent-phenomena.md) — the general claim this finding bears on, with the studies behind it
 - [Undergraduate students learning nanoscience with agent-based models show greater gains in explanatory knowledge than students learning with visualization videos](abm-greater-explanatory-knowledge-gains-nanoscience.md) — related
 - [ABM students engage more frequently in embodied reasoning strategies—first-to-third-person perspective shifts, causal inference making, and gestures—than video students, who rely more on third-person perspectives and information retrieval](abm-students-more-embodied-reasoning-strategies.md) — related
 - [First-to-third-person perspective shifting, causal inference making, and gesture use correlate positively with explanatory and transfer scores, while information retrieval and handwriting correlate negatively](embodied-strategies-correlate-explanatory-transfer-scores.md) — related

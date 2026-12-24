@@ -63,8 +63,9 @@ Same simple-effect analysis: for rural pre-service teachers, "no significant dif
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped language classrooms show a large overall positive effect on language learning outcomes in higher education compared with non-flipped instruction](flipped-language-classrooms-large-overall-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Teaching Approach Background Interaction English Proficiency](teaching-approach-background-interaction-english-proficiency.md)
 - [Urban pre-service teachers achieved significantly higher English proficiency than rural peers overall](educational-background-main-effect-english-proficiency.md) — related
 - [First-year Chinese pre-service teachers in a flipped classroom scored significantly higher on an English proficiency post-test than those in a traditional teacher-centered classroom](flipped-classroom-main-effect-english-proficiency.md) — related

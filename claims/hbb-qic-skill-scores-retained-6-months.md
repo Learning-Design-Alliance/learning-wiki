@@ -43,8 +43,9 @@ In the same 137-worker time-series evaluation, mean scores on checklists and two
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skill decay was found 4–6 months after training](hbb-simulation-reduced-mortality-skill-decay.md) — the general claim this finding bears on, with the studies behind it
 - [The proportion of health workers competent (≥80%) in bag-and-mask skills rises from none before training to 93% immediately after and 99% at 6 months](bag-mask-competence-proportion-zero-to-ninety-nine.md) — related
 - [Presence of trained providers and other early resuscitation steps at birth rose from pre-training to post-training after HBB training, except stimulation, in one uncontrolled pre-post study](hbb-training-increases-early-resuscitation-process-indicators.md) — related
 - [Community midwives' OSCE B (bag-mask ventilation and decision-making) pass rates rose from pre-test to post-test after each of three simulation-based high-frequency HBB training sessions, in one uncontrolled pre-post study](hbb-osce-b-improved-each-training.md) — related

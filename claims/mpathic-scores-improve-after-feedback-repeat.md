@@ -47,5 +47,5 @@ Within-intervention-arm analysis of MPathic scores on first versus repeat scenar
 ## Related Claims
 - [Second-year medical students scored better on their second run-through of each MPathic-VR communication scenario than on their first, after personalised feedback, with no comparison group repeating the scenarios](mpathic-vr-repeat-runthrough-improvement.md) — possibly the same claim (merge candidate)
 - [Learners who failed to improve their MPathic scores on the repeat run expressed lack of interest in the training, linking motivation to outcomes](nonimprovers-expressed-lack-of-interest.md) — related
-- [Medical students who trained with the MPathic-VR virtual human simulation scored significantly higher on an OSCE than control students](mpathic-vr-improves-osce-communication-scores.md) — related
+- [Medical students who trained with the MPathic-VR virtual human simulation scored significantly higher on an OSCE than control students](mpathic-vr-osce-composite-transfer.md) — related
 - [Students who practiced repeatedly with the VP conducted 17% more effective interviews than their first practice (mean score 89.2)](repeated-vp-practice-17-percent-gain.md) — related

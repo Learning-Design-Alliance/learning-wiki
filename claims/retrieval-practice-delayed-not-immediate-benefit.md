@@ -63,8 +63,11 @@ The commentary summarizes a study in which retrieval conditions had students "at
 
 ## Discussion
 
-
 ## Related Claims
+
+- [No testing effect was found for acquiring problem-solving skills through worked example study across eight experiments](testing-effect-absent-worked-example-study.md) — the general claim this finding bears on, with the studies behind it
+
+- [Retention interval moderates the testing effect: effects are larger after a day or more than at shorter intervals, where individual studies vary from reliable to null or reversed](retention-interval-moderates-testing-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Problem solving after acquisition outperformed example study at a one-week delayed posttest but not immediately](problem-solving-beats-example-study-at-delay.md) — related
 - [Retrieval practice and spaced retrieval improve achievement and retention by medium amounts, while interleaving helps category learning only for some materials and blocking beats it for words](desirable-difficulties-enhance-learning.md) — related
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — possibly the same claim (merge candidate)

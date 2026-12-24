@@ -43,8 +43,9 @@ Topic-prevalence analysis of Layers responses (N = 7,429 sentence rows) against 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teachers with more positive multicultural attitudes and higher perspective taking abilities report engaging more frequently in both culturally and socially sensitive teaching](teacher-attitudes-perspective-taking-linked-crt.md) — the general claim this finding bears on, with the studies behind it
 - [In Roster Justice, Avoidant-mindset participants described roster disparities in racially neutral terms while Aware-mindset participants named the racialized nature of the disparity](roster-justice-topics-track-avoidant-aware-mindsets.md) — related
 - [In the Jeremy's Journal simulation, Equality-mindset participants more often cited school policy while Equity-mindset participants prioritized the student's health](jeremy-journal-topics-track-equality-equity-mindsets.md) — related
 - [In Coach Wright, Asset-mindset participants noticed Jeremy's positive behaviors while Deficit-mindset participants framed behavior as rule compliance, and strength language sometimes appeared without referencing actual strengths](coach-wright-topics-track-asset-deficit-mindsets.md) — related

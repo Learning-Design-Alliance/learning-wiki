@@ -63,8 +63,9 @@ Binary logistic regression on open-question emotion categories coded by two grad
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Students' autonomy need satisfaction fully mediates the effect of teacher autonomy support on autonomous motivation and positive academic emotions, but does not mediate the effect on negative emotions](autonomy-need-satisfaction-full-mediation.md) — related
 - [Teacher autonomy support did not produce significantly higher post-test scores than the controlling style in a single simulated 20-minute teaching session](autonomy-support-no-posttest-score-effect.md) — related
 - [Time-cumulative teacher–student lPFC INS differentiates autonomy-supportive from controlling teaching from the 206th second and, from mid-session, tracks students' autonomy need satisfaction and positive emotions](time-cumulative-ins-tracks-process-outcomes.md) — related

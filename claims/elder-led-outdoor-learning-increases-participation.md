@@ -45,6 +45,6 @@ Researcher participant observation of one kindergarten 2 class (ages 6-8) at Boa
 
 
 ## Related Claims
-- [Positioning students as sources increases productive participation in science discourse](positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) — related
+- [In one lower-secondary genetics class, most of the everyday resources that students brought into talk came up in exchanges among several participants](positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) — related
 - [Outdoor learning in nature significantly increases students' physical activity in most studies, with some null results](outdoor-learning-increases-student-physical-activity.md) — a broader claim this one bears on
 - [In interviews after lessons in both Indigenous and school knowledge, some kindergarten children in Ghana kept both meanings, calling a stone non-living in class terms but a shrine stone living](children-manage-knowledge-conflict-collateral-learning.md) — related

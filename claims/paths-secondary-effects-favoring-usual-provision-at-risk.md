@@ -62,8 +62,9 @@ Subgroup analysis of teacher-rated SDQ Conduct Problems among at-risk children i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SEL program effects vary by student risk level, sometimes larger for those least at risk and sometimes larger for those most at risk](sel-effects-vary-by-risk-level.md) — the general claim this finding bears on, with the studies behind it
 - [Paths Primary Effects Favoring Usual Provision](paths-primary-effects-favoring-usual-provision.md)
 - [PATHS reduced teacher-rated emotional symptoms among children classified as at-risk at baseline](paths-secondary-emotional-symptoms-reduction-at-risk.md) — related
 - [PATHS produced secondary effects increasing pro-social behavior and engagement among children classified as at-risk at baseline](paths-secondary-sel-gains-at-risk-children.md) — related

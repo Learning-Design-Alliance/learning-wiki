@@ -59,6 +59,182 @@
           "~"
         ]
       ]
+    },
+    {
+      "hub": "teaching-presence-moderate-correlation-actual-learning",
+      "question": "Does an instructor who is present and responsive in an online course go with more learning and satisfaction?",
+      "members": [
+        [
+          "personal-messages-largest-satisfaction-effect",
+          "+"
+        ],
+        [
+          "three-interaction-types-verified-meta-analysis-distance-learning",
+          "+"
+        ],
+        [
+          "facilitating-feedback-higher-cognitive-engagement-original-postings",
+          "+"
+        ],
+        [
+          "presences-correlations-satisfaction",
+          "+"
+        ],
+        [
+          "prior-meta-analyses-social-teaching-presence-outcomes",
+          "+"
+        ],
+        [
+          "three-presences-predict-performance-blended",
+          "+"
+        ],
+        [
+          "tp-enhanced-listening-performance-gamified-efl",
+          "+"
+        ],
+        [
+          "teaching-presence-cognitive-mediation-engagement",
+          "~"
+        ],
+        [
+          "instructor-participation-no-significant-impact",
+          "-"
+        ],
+        [
+          "human-connection-tied-to-online-satisfaction",
+          "+"
+        ],
+        [
+          "instructor-characteristics-predict-satisfaction",
+          "+"
+        ],
+        [
+          "positive-factors-medical-students-elearning-satisfaction",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "social-presence-learning-correlates",
+      "question": "Does feeling that other people are present in an online course go with satisfaction and learning?",
+      "members": [
+        [
+          "social-presence-positive-e-learning-satisfaction",
+          "+"
+        ],
+        [
+          "presences-correlations-satisfaction",
+          "+"
+        ],
+        [
+          "cognitive-presence-strongest-perceived-learning",
+          "~"
+        ],
+        [
+          "three-presences-predict-performance-blended",
+          "+"
+        ],
+        [
+          "human-embodiment-video-presence-effects",
+          "~"
+        ],
+        [
+          "cognitive-social-presence-small-correlation-actual-learning",
+          "+"
+        ],
+        [
+          "prior-meta-analyses-social-teaching-presence-outcomes",
+          "+"
+        ],
+        [
+          "social-presence-learning-outcomes-mixed",
+          "~"
+        ],
+        [
+          "social-presence-mediation-fidelity-communication-satisfaction",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "cognitive-presence-strongest-perceived-learning",
+      "question": "Which of the three presences goes most closely with learning and engagement?",
+      "members": [
+        [
+          "cognitive-presence-direct-and-mediation-engagement",
+          "+"
+        ],
+        [
+          "three-presences-predict-performance-blended",
+          "~"
+        ],
+        [
+          "cognitive-social-presence-small-correlation-actual-learning",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "intervention-raises-phases-i-ii-not-iii-v",
+      "question": "Can prompts, labels or feedback move online discussion past sharing ideas to building and resolving them?",
+      "members": [
+        [
+          "pbl-group-sequence-derails-to-social",
+          "~"
+        ],
+        [
+          "phase-distribution-skew",
+          "~"
+        ],
+        [
+          "scf-raises-knowledge-construction-level",
+          "-"
+        ],
+        [
+          "facilitating-feedback-higher-cognitive-engagement-original-postings",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "synchronous-communication-social-presence-online",
+      "question": "Does live contact in an online course make learners feel more connected?",
+      "members": [
+        [
+          "synchronous-social-presence-asynchronous-higher-thinking",
+          "+"
+        ],
+        [
+          "web-conferences-support-online-community",
+          "+"
+        ],
+        [
+          "lecturer-presence-social-pressure-theme",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "instructor-presence-no-social-presence-effect",
+      "question": "Does showing the instructor in a teaching video make learners feel more social presence?",
+      "members": [
+        [
+          "instructor-presence-no-cognitive-load-or-social-presence-effect",
+          "+"
+        ],
+        [
+          "visible-instructor-social-presence-study1",
+          "~"
+        ],
+        [
+          "instructor-presence-social-outcomes-inconclusive",
+          "+"
+        ],
+        [
+          "pa-increases-social-presence-primary",
+          "-"
+        ]
+      ]
     }
   ]
 }

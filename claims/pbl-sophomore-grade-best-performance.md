@@ -43,8 +43,9 @@ Grade subgroup analysis in Table 2 across five strata: sophomore SMD=1.01 (0.65,
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL effect sizes do not differ significantly by grade, intervention duration, session length, or weekly frequency.](pbl-moderators-no-significant-differences.md) — the general claim this finding bears on, with the studies behind it
 - [Problem-solving benefits of modern methods hold across durations, designs, sample sizes, and sophomore/senior grades, but not third-year students](problem-solving-benefits-robust-across-moderators.md) — related
 - [CBL improves knowledge scores for senior and 5th-year students but not significantly for juniors](cbl-knowledge-scores-by-training-level.md) — related
 - [Communication-skill effects of modern teaching methods are significant only for short durations (≤5 weeks) and second-year students](communication-effects-limited-to-short-duration-sophomores.md) — related

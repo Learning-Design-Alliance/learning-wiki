@@ -43,8 +43,9 @@ Randomized field experiment (N = 209 fifth and sixth graders) comparing a 25-min
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [The wise deliberate practice intervention improved end-of-semester college grades, driven by lower-achievers](wise-intervention-improves-college-grades-study3.md) — related
 - [An expanded 50-minute intervention raised fourth-quarter GPA for sixth graders, driven by lower-achievers](expanded-intervention-raises-fourth-quarter-gpa-study4.md) — related
 - [Khan Academy use as supplemental mathematics instruction produced no statistically significant difference in post-assessment scores compared to a combined control group](khan-academy-no-significant-difference-vs-control.md) — related

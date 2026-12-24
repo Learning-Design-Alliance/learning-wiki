@@ -43,8 +43,9 @@ Analysis of teacher self-report outcomes (CHIME, WEMWBS, professional life satis
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mindfulness interventions reduce teachers’ self-reported stress and anxiety, but are not clearly better than other interventions](teacher-mindfulness-interventions-stress-anxiety-synthesis.md) — the general claim this finding bears on, with the studies behind it
 - [A 24-week teacher-delivered mindfulness-based SEL program reduces preschoolers' mental health difficulties and teacher-child conflict versus wait-list control](mindfulness-sel-reduces-preschool-mental-health-difficulties.md) — related
 - [A practice brief reviewing self-regulation interventions reports substantial benefits of mindfulness programs for cognitive and emotional regulation, stress and mental health in adolescents and young adults](mindfulness-programs-benefit-adolescent-regulation.md) — related
 - [The meditation app improves school employees' self-reported well-being skills (self-compassion, loneliness, cognitive defusion, perseverative thinking, well-being, meaning), persisting at follow-up except for mindful action](hmp-improves-well-being-skills-persisting.md) — related

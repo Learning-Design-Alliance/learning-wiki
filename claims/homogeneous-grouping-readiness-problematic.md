@@ -44,7 +44,8 @@ Narrative synthesis of the effectivity literature on homogeneous grouping, citin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A practice-framework article, quoting Johnston and Wildy (2016), reports that the literature generally finds attainment grouping (streaming) harms learning outcomes, while noting the research is contested](streaming-impacts-negatively-on-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — a broader claim this one bears on
 - [Labeling children as visual versus hands-on learners biases adults' and children's judgments of intelligence and subject expectations](learning-style-labeling-bias-judgments.md) — related

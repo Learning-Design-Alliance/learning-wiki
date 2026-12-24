@@ -43,7 +43,8 @@ Table 1 entries for Kopp et al. (2008) and Kopp et al. (2009a, b), ErrEx vs Corr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals](erroneous-examples-build-conceptual-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Erroneous examples outperformed correct examples in 9 of 21 comparisons and did not differ in 11, with advantages for outcomes such as negative knowledge](errexs-vs-correx-mixed-benefit.md) — related
 - [Erroneous examples generally imposed higher cognitive load than correct examples, while comparisons with problem-solving were contradictory](errex-higher-cognitive-load.md) — related

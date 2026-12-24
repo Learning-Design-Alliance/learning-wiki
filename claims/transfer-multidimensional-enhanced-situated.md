@@ -45,6 +45,6 @@ Narrative review synthesis: the author compared selected traditional and contemp
 
 
 ## Related Claims
-- [Scaffolding improves learning](scaffolding-improves-learning.md) — a narrower finding that bears on this claim
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — a narrower finding that bears on this claim
 - [The Most Improved profile showed an integrated AI-support pattern with strong ENA connections among coaching, modeling, and reflection and frequent model uptake in group discussion](most-improved-profile-integrated-ai-support-pattern.md) — a narrower finding that bears on this claim
 - [Students perceive that interacting with others in experiential learning fosters empathy and a sense of community by enhancing perspective-taking (beauty)](students-interaction-empathy-perspective-taking.md) — a narrower finding that bears on this claim

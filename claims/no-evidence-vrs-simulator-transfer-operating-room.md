@@ -63,14 +63,15 @@ Randomized trial (n = 14) by Jonas et al. as described in the review: simulator 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a review of image-guided procedure training, simulator or phantom practice carried over to procedures on real patients in the studies described, but most transfer studies were not randomised](ir-simulation-clinical-transfer-limited.md) — the general claim this finding bears on, with the studies behind it
 - [Three of four studies demonstrated transfer of surgical skills from robotic VR simulators to the operating room measured by time and technical surgical performance](vr-simulator-skill-transfer-three-of-four-studies.md) — reports the opposite
 - [No longitudinal studies or RCTs demonstrate that AI-acquired skills transfer to the operating room](no-longitudinal-evidence-ai-skill-transfer-or.md) — related
 - [Evidence for transfer of simulation training to operating-room outcomes was sparse in neuro-oncological simulation research](sparse-transfer-evidence-simulation-to-or.md) — related
 - [XR technologies improve surgical skills and procedural accuracy while reducing risks and operating room time (performance expectancy)](xr-improves-surgical-skills-accuracy-reduces-or-time.md) — related
 - [Simulation-based training should be incorporated into surgical curricula targeting novice learners](simulation-training-should-be-incorporated-into-curricula.md) — reports the opposite
-- [Simulation-based training translates laparoscopic surgical skills to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — reports the opposite
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — reports the opposite
 - [Economic, social and regulatory constraints on operating-room training foster demand for digital training environments](cl-or-constraints-digital-training-demand.md) — related
 - [No studies validated the use of cadavers for robotic surgical training, and no empirical evidence demonstrates transfer of cadaver training skills to live operating rooms](no-validated-cadaver-robotic-training-studies.md) — related
 - [Basic-skills pre-training in a VR vitreoretinal simulator showed no positive skill transfer to procedure-specific modules](vr-basic-skills-pretraining-no-transfer-vitreoretinal.md) — related

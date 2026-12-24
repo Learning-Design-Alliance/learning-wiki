@@ -47,5 +47,5 @@ Intraclass correlations with human graders for one, two and three averaged attem
 
 ## Related Claims
 - [GPT-4 agrees less with human graders on high-scoring exam answers than on the full set of answers](gpt-4-grading-agreement-weaker-for-high-scoring-answers.md) — related
-- [LLM grading performance relative to human graders is mixed: comparable in 12 reviewed cases, worse in 11, with the strongest alignment on short, straightforward tasks](llm-grading-mixed-against-human-raters.md) — related
+- [In a review of 42 studies, generative AI graded comparably to humans in 12 comparisons and worse in 11](llm-grading-mixed-against-human-raters.md) — related
 - [Newer LLM generations do not consistently agree better with human essay graders](no-consistent-generational-improvement-llm-grading.md) — related

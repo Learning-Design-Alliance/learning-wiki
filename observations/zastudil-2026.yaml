@@ -1,0 +1,662 @@
+# Zastudil et al. (2026): a small survey (24 neurodivergent, 20 neurotypical
+# computing students) and four interviews about comfort with collaborative
+# active learning.
+#
+# Purely descriptive: no test, interval or effect size is reported, and the
+# authors say the findings are not meant to be generalized. Each printed
+# percentage is one observation about one group (`measure_type: other`); the
+# orders of preference stated without figures are `qualitative`.
+#
+# The printed 57.17% (ND, in-person) is not a whole number of 24 respondents.
+# It is recorded as printed, with a note.
+
+schema_version: 2
+
+study:
+  key: zastudil-2026
+  citation: 'Zastudil, C., Muthusekaran, S., Nasimova, R., & MacNeil, S. (2026). “I can’t read your mind”:
+    A study of neurodivergent computing students’ experiences with collaborative active learning. In Proceedings
+    of the 31st ACM Conference on Innovation and Technology in Computer Science Education V. 1 (ITiCSE
+    2026).'
+  doi: 10.1145/3803400.3809386
+  design:
+    family: mixed-methods
+    design_detail: A one-time survey of neurodivergent and neurotypical computing students (convenience
+      sample), analysed by comparing response distributions, and semi-structured interviews with four
+      neurodivergent students analysed by reflexive thematic analysis. No statistical test is reported.
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-arxiv-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: nd-comfort-highest-fully-structured-assignments
+    bearing: supports
+    anchor: cynthia-zastudil-2026
+  - claim: nd-coping-failure-avoidance-public-presentations
+    bearing: supports
+    anchor: cynthia-zastudil-2026
+  - claim: nd-nt-prefer-some-instructor-involvement-in-person
+    bearing: supports
+    anchor: cynthia-zastudil-2026
+  - claim: nd-nt-prefer-some-instructor-involvement-in-person
+    bearing: supports
+    anchor: cynthia-zastudil-2026-2
+  - claim: nd-prefer-defined-team-roles
+    bearing: supports
+    anchor: cynthia-zastudil-2026
+  - claim: nd-prefer-teams-of-3-to-5-nt-prefer-pairs
+    bearing: supports
+    anchor: cynthia-zastudil-2026
+  - claim: nd-semester-long-team-discomfort
+    bearing: supports
+    anchor: cynthia-zastudil-2026
+
+evidence_base:
+  unit: participants
+  size:
+    value: 44
+    unit: participants
+  additional_sizes:
+    - value: 4
+      unit: participants
+      note: interviewees; survey participation was not required, so overlap with the survey is not stated
+    - value: 12
+      unit: sites
+      note: North American universities of the survey respondents
+  population:
+    description: 'Computing students at North American universities. Survey: 24 self-identified as autistic
+      (5), having ADHD (12) or both (7), and 20 as not neurodivergent; 27 men, 1 transgender man, 10 women,
+      1 transgender woman, 4 non-binary, 1 genderfluid. No diagnosis was required.'
+    age_or_stage: University students
+    age: unreported
+  context:
+    setting: Online recruitment through student Discord servers, Slack channels, instructors and student
+      organizations. Questions asked about collaborative active learning in computing courses in general,
+      not one course.
+  arms:
+    - id: nd-students
+      description: Survey respondents who identified as autistic, having ADHD, or both.
+      size:
+        value: 24
+        unit: participants
+    - id: nt-students
+      description: Survey respondents who did not identify as neurodivergent.
+      size:
+        value: 20
+        unit: participants
+    - id: nd-interviewees
+      description: 'Interviewed students: three autistic, one autistic and with ADHD, from three universities.'
+      size:
+        value: 4
+        unit: participants
+
+comparisons:
+
+  - id: nd-vs-nt
+    kind: between-groups
+    index_arm: nd-students
+    reference_arm: nt-students
+    description: Descriptive comparison of neurodivergent with neurotypical survey respondents; the article
+      compares distributions and reports no statistical test.
+
+observations:
+
+  - id: fully-structured-nd
+    sample:
+      value: 24
+      unit: participants
+    arm_ref: nd-students
+    outcome:
+      construct: Comfort with fully structured assignments
+      source_language: comfort in computing courses
+      measure: Self-rated comfort on a seven-point Likert scale, Very Uncomfortable to Very Comfortable
+      scale: percent
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: single online survey, August to December 2025
+    result:
+      measure_type: other
+      estimate: 87.5
+      unit: percent of respondents somewhat to very comfortable
+      descriptives: 'Assignments with outlines or guidelines provided: ND 66.67%, NT 60%'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The number answering this item is not printed; the group size is recorded. No
+      test, interval or effect size is reported.
+    source_quote: 'They felt most comfortable with fully structured assignments (ND: 87.5%; NT: 65%),
+      then assignments with outlines or guidelines provided (ND: 66.67%; NT: 60%)'
+    source_location: Section 5.2.1, Structure Provided for Assignments
+
+  - id: fully-structured-nt
+    sample:
+      value: 20
+      unit: participants
+    arm_ref: nt-students
+    outcome:
+      construct: Comfort with fully structured assignments
+      source_language: comfort in computing courses
+      measure: Self-rated comfort on a seven-point Likert scale, Very Uncomfortable to Very Comfortable
+      scale: percent
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: single online survey, August to December 2025
+    result:
+      measure_type: other
+      estimate: 65
+      unit: percent of respondents somewhat to very comfortable
+      descriptives: 'Assignments with outlines or guidelines provided: ND 66.67%, NT 60%'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The number answering this item is not printed; the group size is recorded. No
+      test, interval or effect size is reported.
+    source_quote: 'They felt most comfortable with fully structured assignments (ND: 87.5%; NT: 65%),
+      then assignments with outlines or guidelines provided (ND: 66.67%; NT: 60%)'
+    source_location: Section 5.2.1, Structure Provided for Assignments
+
+  - id: no-structure-nd
+    sample:
+      value: 24
+      unit: participants
+    arm_ref: nd-students
+    outcome:
+      construct: Comfort with assignments with no structure provided
+      source_language: comfort in computing courses
+      measure: Self-rated comfort on a seven-point Likert scale, Very Uncomfortable to Very Comfortable
+      scale: percent
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: single online survey, August to December 2025
+    result:
+      measure_type: other
+      estimate: 16.67
+      unit: percent of respondents somewhat to very comfortable
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The number answering this item is not printed; the group size is recorded. No
+      test, interval or effect size is reported.
+    source_quote: 'and lastly assignments with no structure provided (ND: 16.67%; NT: 35%)'
+    source_location: Section 5.2.1, Structure Provided for Assignments
+
+  - id: no-structure-nt
+    sample:
+      value: 20
+      unit: participants
+    arm_ref: nt-students
+    outcome:
+      construct: Comfort with assignments with no structure provided
+      source_language: comfort in computing courses
+      measure: Self-rated comfort on a seven-point Likert scale, Very Uncomfortable to Very Comfortable
+      scale: percent
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: single online survey, August to December 2025
+    result:
+      measure_type: other
+      estimate: 35
+      unit: percent of respondents somewhat to very comfortable
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The number answering this item is not printed; the group size is recorded. No
+      test, interval or effect size is reported.
+    source_quote: 'and lastly assignments with no structure provided (ND: 16.67%; NT: 35%)'
+    source_location: Section 5.2.1, Structure Provided for Assignments
+
+  - id: some-instructor-involvement-nd
+    sample:
+      value: 24
+      unit: participants
+    arm_ref: nd-students
+    outcome:
+      construct: Comfort with some instructor involvement
+      source_language: comfort in computing courses
+      measure: Self-rated comfort on a seven-point Likert scale, Very Uncomfortable to Very Comfortable
+      scale: percent
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: single online survey, August to December 2025
+    result:
+      measure_type: other
+      estimate: 62.5
+      unit: percent of respondents somewhat to very comfortable
+      descriptives: 'High instructor involvement: ND 58.33%, NT 57.89%. Fully student-directed: ND 25%,
+        NT 30%'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The number answering this item is not printed; the group size is recorded. No
+      test, interval or effect size is reported.
+    source_quote: 'They felt the most comfortable with some instructor involvement (ND: 62.5%; NT: 60%),
+      then high instructor involvement (ND: 58.33%; NT: 57.89%), and lastly fully student-directed (ND:
+      25%; NT: 30%).'
+    source_location: Section 5.2.2, Instructor Involvement
+
+  - id: some-instructor-involvement-nt
+    sample:
+      value: 20
+      unit: participants
+    arm_ref: nt-students
+    outcome:
+      construct: Comfort with some instructor involvement
+      source_language: comfort in computing courses
+      measure: Self-rated comfort on a seven-point Likert scale, Very Uncomfortable to Very Comfortable
+      scale: percent
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: single online survey, August to December 2025
+    result:
+      measure_type: other
+      estimate: 60
+      unit: percent of respondents somewhat to very comfortable
+      descriptives: 'High instructor involvement: ND 58.33%, NT 57.89%. Fully student-directed: ND 25%,
+        NT 30%'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The number answering this item is not printed; the group size is recorded. No
+      test, interval or effect size is reported.
+    source_quote: 'They felt the most comfortable with some instructor involvement (ND: 62.5%; NT: 60%),
+      then high instructor involvement (ND: 58.33%; NT: 57.89%), and lastly fully student-directed (ND:
+      25%; NT: 30%).'
+    source_location: Section 5.2.2, Instructor Involvement
+
+  - id: in-person-nd
+    sample:
+      value: 24
+      unit: participants
+    arm_ref: nd-students
+    outcome:
+      construct: Comfort with in-person collaboration
+      source_language: comfort in computing courses
+      measure: Self-rated comfort on a seven-point Likert scale, Very Uncomfortable to Very Comfortable
+      scale: percent
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: single online survey, August to December 2025
+    result:
+      measure_type: other
+      estimate: 57.17
+      unit: percent of respondents somewhat to very comfortable
+      note: As printed. 57.17% does not correspond to a whole number of 24 respondents, so it may be a
+        misprint.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The number answering this item is not printed; the group size is recorded. No
+      test, interval or effect size is reported.
+    source_quote: 'Both ND and NT students expressed that they were more comfortable with in-person collaboration
+      (ND: 57.17%; NT: 80%) over online collaboration (ND: 29.17%; NT: 45%).'
+    source_location: Section 5.2.3, Location
+
+  - id: in-person-nt
+    sample:
+      value: 20
+      unit: participants
+    arm_ref: nt-students
+    outcome:
+      construct: Comfort with in-person collaboration
+      source_language: comfort in computing courses
+      measure: Self-rated comfort on a seven-point Likert scale, Very Uncomfortable to Very Comfortable
+      scale: percent
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: single online survey, August to December 2025
+    result:
+      measure_type: other
+      estimate: 80
+      unit: percent of respondents somewhat to very comfortable
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The number answering this item is not printed; the group size is recorded. No
+      test, interval or effect size is reported.
+    source_quote: 'Both ND and NT students expressed that they were more comfortable with in-person collaboration
+      (ND: 57.17%; NT: 80%) over online collaboration (ND: 29.17%; NT: 45%).'
+    source_location: Section 5.2.3, Location
+
+  - id: online-nd
+    sample:
+      value: 24
+      unit: participants
+    arm_ref: nd-students
+    outcome:
+      construct: Comfort with online collaboration
+      source_language: comfort in computing courses
+      measure: Self-rated comfort on a seven-point Likert scale, Very Uncomfortable to Very Comfortable
+      scale: percent
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: single online survey, August to December 2025
+    result:
+      measure_type: other
+      estimate: 29.17
+      unit: percent of respondents somewhat to very comfortable
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The number answering this item is not printed; the group size is recorded. No
+      test, interval or effect size is reported.
+    source_quote: 'Both ND and NT students expressed that they were more comfortable with in-person collaboration
+      (ND: 57.17%; NT: 80%) over online collaboration (ND: 29.17%; NT: 45%).'
+    source_location: Section 5.2.3, Location
+
+  - id: online-nt
+    sample:
+      value: 20
+      unit: participants
+    arm_ref: nt-students
+    outcome:
+      construct: Comfort with online collaboration
+      source_language: comfort in computing courses
+      measure: Self-rated comfort on a seven-point Likert scale, Very Uncomfortable to Very Comfortable
+      scale: percent
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: single online survey, August to December 2025
+    result:
+      measure_type: other
+      estimate: 45
+      unit: percent of respondents somewhat to very comfortable
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The number answering this item is not printed; the group size is recorded. No
+      test, interval or effect size is reported.
+    source_quote: 'Both ND and NT students expressed that they were more comfortable with in-person collaboration
+      (ND: 57.17%; NT: 80%) over online collaboration (ND: 29.17%; NT: 45%).'
+    source_location: Section 5.2.3, Location
+
+  - id: semester-long-team-nd
+    sample:
+      value: 24
+      unit: participants
+    arm_ref: nd-students
+    outcome:
+      construct: Discomfort with semester-long teams
+      source_language: comfort in computing courses
+      measure: Self-rated comfort on a seven-point Likert scale, Very Uncomfortable to Very Comfortable
+      scale: percent
+      direction: lower-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: single online survey, August to December 2025
+    result:
+      measure_type: other
+      estimate: 50
+      unit: percent of respondents reporting some level of discomfort
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The number answering this item is not printed; the group size is recorded. No
+      test, interval or effect size is reported.
+    source_quote: 50% of ND students reported feeling some level of discomfort compared to 22% of NT students.
+    source_location: Section 5.1.3, Frequency of Collaboration
+
+  - id: semester-long-team-nt
+    sample:
+      value: 20
+      unit: participants
+    arm_ref: nt-students
+    outcome:
+      construct: Discomfort with semester-long teams
+      source_language: comfort in computing courses
+      measure: Self-rated comfort on a seven-point Likert scale, Very Uncomfortable to Very Comfortable
+      scale: percent
+      direction: lower-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: single online survey, August to December 2025
+    result:
+      measure_type: other
+      estimate: 22
+      unit: percent of respondents reporting some level of discomfort
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The number answering this item is not printed; the group size is recorded. No
+      test, interval or effect size is reported.
+    source_quote: 50% of ND students reported feeling some level of discomfort compared to 22% of NT students.
+    source_location: Section 5.1.3, Frequency of Collaboration
+
+  - id: team-size-order
+    sample:
+      value: 44
+      unit: participants
+    comparison_ref: nd-vs-nt
+    outcome:
+      construct: Comfort by team size
+      source_language: comfort in computing courses
+      measure: Self-rated comfort on a seven-point Likert scale, Very Uncomfortable to Very Comfortable
+      scale: order of preference or theme, no figures in the text
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: single online survey, August to December 2025
+    result:
+      measure_type: qualitative
+      finding: ND students were most comfortable with teams of 3–5, then teams of 2, and least with teams
+        of 6 or more; NT students were most comfortable in teams of 2.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: Order stated in the text; the distributions are only in Figure 1 and were not
+      read off.
+    source_quote: ND students felt the most comfortable with teams of 3–5 students, then teams of 2 students,
+      and lastly teams of 6 or more students. NT students felt the most comfortable in teams of 2 students.
+    source_location: Section 5.1.2, Team Size
+
+  - id: role-assignment-order
+    sample:
+      value: 44
+      unit: participants
+    comparison_ref: nd-vs-nt
+    outcome:
+      construct: Comfort by how team roles are assigned
+      source_language: comfort in computing courses
+      measure: Self-rated comfort on a seven-point Likert scale, Very Uncomfortable to Very Comfortable
+      scale: order of preference or theme, no figures in the text
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: single online survey, August to December 2025
+    result:
+      measure_type: qualitative
+      finding: ND students were least comfortable with no specific roles; NT students preferred independently
+        chosen roles and ranked having no specific roles above instructor-assigned roles.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: Order stated in the text; the distributions are only in Figure 1 and were not
+      read off.
+    source_quote: ND students felt the most comfortable when students had roles that had been chosen either
+      from a set of instructor-provided roles, independently chosen roles, or instructor-assigned roles
+      over having no specific roles.
+    source_location: Section 5.1.4, Student Roles
+
+  - id: team-formation-order
+    sample:
+      value: 44
+      unit: participants
+    comparison_ref: nd-vs-nt
+    outcome:
+      construct: Comfort by how teams are formed
+      source_language: comfort in computing courses
+      measure: Self-rated comfort on a seven-point Likert scale, Very Uncomfortable to Very Comfortable
+      scale: order of preference or theme, no figures in the text
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: single online survey, August to December 2025
+    result:
+      measure_type: qualitative
+      finding: Both groups were most comfortable with student-formed teams, then instructor-assigned,
+        then randomly assigned teams.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: Order stated in the text; the distributions are only in Figure 1 and were not
+      read off.
+    source_quote: ND students felt the most comfortable with student-formed teams , then instructor-assigned
+      teams, and lastly randomly-assigned teams. This order of preference was the same for our NT participants.
+    source_location: Section 5.1.1, Team Formation
+
+  - id: coping-failure-avoidance
+    sample:
+      value: 4
+      unit: participants
+    arm_ref: nd-interviewees
+    outcome:
+      construct: Responses when coping methods fail in collaborative active learning
+      source_language: When Coping Methods Fail
+      measure: Semi-structured interviews of 35-45 minutes by Zoom, reflexive thematic analysis
+      scale: order of preference or theme, no figures in the text
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: single interview, August to December 2025
+    result:
+      measure_type: qualitative
+      finding: Three of the four interviewees described coping strategies that did not work or did not
+        apply; in many cases this led to avoiding socialization and courses requiring many public presentations.
+      perspective: participant
+      collection_method: semi-structured interview
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: multiple participants (P1, P2, P3), described scenarios in which the strategies they
+      have used before did not work ... In many cases, the failure of their coping mechanisms resulted
+      in avoidance of socialization in their courses and CAL which requires a lot of public presentations.
+    source_location: Section 5.3.2, When Coping Methods Fail
+
+not_yet_extracted:
+  - 'Figure 1: response distributions for team formation, size, frequency and roles (figure only).'
+  - Interview themes on self-selected roles, self-disclosure and accessibility recommendations.

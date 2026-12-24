@@ -48,7 +48,7 @@ Meta-analytic synthesis pooling rigorous experimental studies in the classroom o
 - [Inquiry-oriented elementary science programs emphasizing professional development without science kits improve achievement (weighted ES=+0.36 in 10 studies)](inquiry-pd-without-kits-positive-effect.md) — related
 - [Technological approaches integrating video and computer resources with teaching and cooperative learning show positive outcomes (ES=+0.42 in 6 studies)](technology-approaches-positive-outcomes.md) — related
 - [Elementary mathematics tutoring programs produce particularly positive achievement outcomes (ES=+0.20 across 22 studies)](tutoring-programs-elementary-math-es-020.md) — related
-- [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — related
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — related
 - [Cooperative learning produces a medium, positive, significant effect on mathematics achievement compared with traditional methods (d++ = 0.59)](cooperative-learning-medium-positive-effect-math-achievement.md) — related
 - [Cooperative learning models have a moderate average effect on student learning outcomes across 23 first-order meta-analyses](cooperative-learning-moderate-overall-effect-second-order.md) — related
-- [Teachers' universal classroom management practices significantly reduce problem classroom behavior (mean classroom ES = 0.80, ICC=.05)](universal-classroom-management-reduces-problem-behavior.md) — related
+- [Classroom management programmes reduce disruptive behaviour on average, but the size ranges from large in one review to small in randomised trials, and one large trial finds no reliable effect](universal-classroom-management-reduces-problem-behavior.md) — related

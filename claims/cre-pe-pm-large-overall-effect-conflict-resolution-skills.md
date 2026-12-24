@@ -42,6 +42,18 @@ Meta-analysis of 23 Turkish studies with control groups (10 experimental, 13 sem
 
 > "The general effect size for the effect sizes of individual studies has been determined as 1,256. According to the effect size classification by Thalheimer and Cook (2002), this interval is an indication that the effect is quite large."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching students to resolve conflicts improve how they handle them?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (1 quant-synthesis, 1 review, 1 causal), `q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Fulya Turk 2017](https://doi.org/10.5539/ies.v11n1p25) | q3 · quant-synthesis · r2 | i3 | this claim |
+| [Mas-Expósito 2022](https://doi.org/10.3390/educsci12120880) | q3 · review · r3 | i? | [The Conflict Resolution and Peer Mediation (CRPM) program reduces student aggression level](crpm-peer-mediation-reduces-aggression-primary.md) (supports) |
+| [Garaigordobil M and Peña-Sarrionandia A 2015](https://doi.org/10.3389/fpsyg.2015.00743) | q3 · causal · r2 | i? | [The program significantly increased assertive social-conflict resolution strategies in ado](ei-program-increases-assertive-strategies.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

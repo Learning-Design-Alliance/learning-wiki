@@ -123,6 +123,10 @@
         [
           "peer-feedback-soft-evaluative-judgement-statistics",
           "~"
+        ],
+        [
+          "graduate-courses-higher-peer-teacher-agreement",
+          "~"
         ]
       ]
     },
@@ -156,6 +160,78 @@
         ],
         [
           "collaborative-evidence-critique-shifts-students-toward-procedural-objectivity",
+          "~"
+        ],
+        [
+          "sourcing-intervention-improves-credibility-judgments-written-products",
+          "+"
+        ],
+        [
+          "video-explicit-instruction-justifying-credibility",
+          "+"
+        ],
+        [
+          "video-explicit-instruction-questioning-credibility",
+          "+"
+        ],
+        [
+          "video-explicit-instruction-confirming-null",
+          "~"
+        ],
+        [
+          "training-impact-higher-evaluation-than-search",
+          "+"
+        ],
+        [
+          "info-literacy-curricula-mixed-results",
+          "~"
+        ],
+        [
+          "analytical-strategy-training-improves-online-reading-performance",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "trained-students-remediate-genai-deficiencies",
+      "question": "Does teaching learners to check AI output make them better at catching its mistakes?",
+      "members": [
+        [
+          "verification-routines-ethical-self-regulation",
+          "+"
+        ],
+        [
+          "contrasting-cases-gatekeeper-repositioning",
+          "~"
+        ],
+        [
+          "critical-evaluation-of-ai-outputs-increased-unevenly",
+          "~"
+        ],
+        [
+          "automation-bias-persists-despite-ai-literacy-training",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "group-settings-and-guidelines-promote-calibration",
+      "question": "Do people judge more accurately after working it out together than alone?",
+      "members": [
+        [
+          "peer-discussion-improves-metacognitive-resolution",
+          "+"
+        ],
+        [
+          "dyad-collaboration-higher-vp-diagnostic-accuracy",
+          "+"
+        ],
+        [
+          "ccc-group-discussion-identifies-problematic-excellent-performance",
+          "~"
+        ],
+        [
+          "group-progression-decision-biases-mixed-effects",
           "~"
         ]
       ]

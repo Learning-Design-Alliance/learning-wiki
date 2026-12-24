@@ -46,6 +46,10 @@ ANCOVA analysis of the N=92 between-subjects experiment (Outcome ~ Pre-test + Co
 Problems in the article itself, found on checking this page against it: the printed t=2.06 for the NEI explanation effect gives a two-tailed p of about .042, not the printed .030; still below .05, so the claim stands
 
 ## Related Claims
+
+- [The assisting self-explanation prompt effect: assisting prompts elicit high-quality self-explanations and deep understanding](assisting-self-explanation-prompt-effect.md) — the general claim this finding bears on, with the studies behind it
+
+- [Prompted self-explanation improves children's procedural transfer on mathematical equivalence problems regardless of instructional condition, and the benefit persists over a 2-week delay](self-explanation-promotes-transfer-regardless-of-condition.md) — the general claim this finding bears on, with the studies behind it
 - [Across all post-test open-ended transfer explanations combined, the open-ended condition shows a marginally significant advantage over control (β=+7.3%, p=.057, d=0.38).](combined-open-ended-transfer-explanation-marginal-advantage.md) — a broader claim this one bears on
 - [No significant condition differences appear on transfer multiple-choice answer selection, including NEI transfer MCQ, though the NEI MCQ estimate favored open-ended in the same direction (d=0.26).](no-significant-transfer-mcq-condition-differences.md) — related
 - [Open-ended LLM-feedback self-explanation shows no significant advantage over control or menu-based conditions on ordinary post-test problem-solving accuracy in calculus.](no-condition-difference-post-test-problem-solving-accuracy.md) — related

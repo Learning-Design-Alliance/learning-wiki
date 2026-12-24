@@ -29,6 +29,50 @@
         [
           "argumentation-quality-associated-with-reasoning-self-regulation-co-occurrence",
           "~"
+        ],
+        [
+          "debate-increased-dental-students-topic-knowledge",
+          "~"
+        ],
+        [
+          "dvz-improves-argumentation-writing",
+          "+"
+        ],
+        [
+          "debate-plus-srsd-no-significant-group-by-time-effect-on-writing",
+          "-"
+        ],
+        [
+          "academic-controversy-outperforms-lecture-tuce-macroeconomics",
+          "+"
+        ],
+        [
+          "claims-counterarguments-predict-delayed-dck",
+          "~"
+        ],
+        [
+          "socio-scientific-content-knowledge-gains-pre-post",
+          "~"
+        ],
+        [
+          "dialogic-practice-social-to-individual-gains",
+          "~"
+        ],
+        [
+          "im-dialogue-raises-counterargument-usage-both-domains",
+          "+"
+        ],
+        [
+          "delayed-dck-gains-argumentation-intervention",
+          "~"
+        ],
+        [
+          "cde-modules-increase-content-knowledge-and-argumentation-skill-regardless-of-infusion",
+          "-"
+        ],
+        [
+          "argumentation-infusion-lower-content-knowledge-achievement",
+          "-"
         ]
       ]
     },
@@ -59,6 +103,18 @@
         [
           "personal-connection-to-data-supports-critical-data-literacy-stance-taking",
           "~"
+        ],
+        [
+          "writing-scores-differ-by-audience",
+          "+"
+        ],
+        [
+          "blogging-improved-writing-skills-writer-identities",
+          "~"
+        ],
+        [
+          "blogging-pen-paper-no-posttest-overall-difference",
+          "-"
         ]
       ]
     },
@@ -117,6 +173,68 @@
         [
           "probing-feedback-revise-resubmit-evidence",
           "~"
+        ],
+        [
+          "digital-writing-workshop-improves-story-writing",
+          "+"
+        ],
+        [
+          "writers-workshop-improves-l2-writing-components",
+          "+"
+        ],
+        [
+          "writing-workshop-improves-basic-writing-skills-prospective-teachers",
+          "+"
+        ],
+        [
+          "writers-workshop-evidence-contradictory-struggling-writers",
+          "~"
+        ],
+        [
+          "process-approach-improves-efl-writing-vietnamese-secondary",
+          "+"
+        ],
+        [
+          "process-writing-improves-academic-writing-success",
+          "+"
+        ],
+        [
+          "process-writing-improves-preservice-teacher-achievement",
+          "+"
+        ],
+        [
+          "instagram-caption-process-approach-writing-effect",
+          "+"
+        ],
+        [
+          "process-writing-nonsignificant-us-ell-writing",
+          "~"
+        ],
+        [
+          "bw-closes-subgroup-gap-pw-does-not",
+          "~"
+        ],
+        [
+          "writing-workshop-improves-process-writing-component",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "concept-mapping-prewriting-improves-efl-argumentative-essays",
+      "question": "Does mapping or diagramming the argument before writing improve students' argumentative writing?",
+      "members": [
+        [
+          "knowledge-mapping-improves-argumentative-essay-quality",
+          "+"
+        ],
+        [
+          "diagramming-increases-opposing-evidence",
+          "+"
+        ],
+        [
+          "supporting-evidence-no-significant-difference",
+          "-"
         ]
       ]
     }

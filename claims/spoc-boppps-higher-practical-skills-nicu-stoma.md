@@ -46,6 +46,8 @@ Skills were tested on a neonatal stoma model within two weeks, scored by two sen
 Problems in the article itself, found on checking this page against it: The baseline age test is misprinted: 25.00 ± 1.18 (n = 16) vs 25.89 ± 1.23 (n = 28) gives t of about 2.4 and p of about 0.02, not t = 0.118, P = 0.907, so the groups probably differed in age.
 
 ## Related Claims
+
+- [BOPPPS teaching significantly improves skill scores compared with lecture-based learning in Chinese medical education (SMD 1.15)](boppps-improves-skill-scores-vs-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [NICU nurses trained in stoma care with SPOC + BOPPPS scored higher on a theoretical knowledge test than nurses taught by traditional lectures (F = 32.537, P < 0.001)](spoc-boppps-higher-theoretical-knowledge-nicu-stoma.md) — related
 - [NICU nurses trained in stoma care with SPOC + BOPPPS reported higher stoma-care self-efficacy than nurses taught by traditional lectures (F = 21.706, P < 0.001)](spoc-boppps-higher-stoma-care-self-efficacy-total.md) — related
 - [NICU nurses trained in stoma care with SPOC + BOPPPS reported higher self-efficacy in clinical assessment, relationships and education, and teamwork than lecture-taught nurses](spoc-boppps-self-efficacy-three-dimensions.md) — related

@@ -49,7 +49,7 @@ Observational analysis of 346 consenting students in two sections of an introduc
 
 - [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — the general claim this finding bears on, with the studies behind it
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [Overall, students with any clicker vote pattern scored higher on related exam questions than absent students, but by quartile only answering both votes correctly was significantly better, and only for the second and fourth quartiles](any-clicker-pattern-beats-absence-except-lowest-quartile.md) — a narrower finding that bears on this claim
 - [Homework explanations demonstrating understanding predict better isomorphic exam performance across all quartiles](homework-explanation-quality-predicts-exam-performance.md) — related
 - [Being present for a clicker question predicts a higher likelihood of providing a homework explanation demonstrating understanding, except in the lowest quartile](clicker-presence-predicts-homework-explanation-quality.md) — related

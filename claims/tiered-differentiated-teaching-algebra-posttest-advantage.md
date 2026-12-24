@@ -43,8 +43,11 @@ Semi-experimental pretest–posttest control-group study: one experiment class o
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Stratified teaching has a moderate positive effect on Chinese middle and high school students' academic performance (SMD = 0.53)](stratified-teaching-positive-moderate-effect-chinese-secondary.md) — the general claim this finding bears on, with the studies behind it
+
+- [Teacher PD on differentiated instruction produced a small significant positive effect on mathematics achievement growth in Year 1 (β = 0.15, p = .007)](pd-differentiation-year1-positive-growth-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Students taught with tiered differentiated algebra teaching report positive cognitive and affective experiences](student-opinions-differentiated-algebra-positive.md) — related
 - [The posttest advantage of differentiated algebra teaching persists four weeks later](tiered-differentiated-teaching-algebra-persistency-advantage.md) — related
 - [Differentiated instruction strategies produced a statistically significant post-test difference in overall English achievement favoring the experimental group over the one-size-fits-all control group](di-significant-posttest-difference-jordan-grade8.md) — related

@@ -62,8 +62,11 @@ Binary overall-satisfaction comparison (very satisfied or satisfied versus other
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learners hold significantly more positive attitudes toward blended learning than traditional learning with a medium pooled effect size (d = 0.63)](attitudes-more-positive-toward-blended-meta.md) — the general claim this finding bears on, with the studies behind it
+
+- [Across trials of community nurse training, hybrid programmes show a larger effect on nurses' skills than onsite programmes, each compared with its own control group](hybrid-training-larger-skill-effects-than-onsite.md) — the general claim this finding bears on, with the studies behind it
 - [Students taught with a blended MOOC-virtual simulation model scored higher on a Structured Clinical Skills Assessment than students taught traditionally, in a non-randomised comparison](mooc-virtual-simulation-higher-clinical-skills-assessment-scores.md) — reports the opposite
 - [Blended ALS training with e-learning and traditional face-to-face training led to knowledge post-test scores that did not differ significantly](blended-als-knowledge-posttest-equivalent.md) — related
 - [Blended learning (virtual flipped classroom plus demonstration) achieves higher laboratory OSPE scores than traditional lectures in practical immunohematology training](blended-learning-higher-laboratory-ospe-immunohematology.md) — reports the opposite

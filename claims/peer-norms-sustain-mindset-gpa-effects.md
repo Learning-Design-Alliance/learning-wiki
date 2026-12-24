@@ -43,16 +43,17 @@ Peer norms measured via the make-a-math-worksheet challenge-seeking task aggrega
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In two studies, a wise intervention had its main effect only when the context was also changed to support the proffered perspective](context-change-complements-wise-interventions.md) — the general claim this finding bears on, with the studies behind it
 - [Cross-school variability in the GPA treatment effect was significant while variability in the mindset treatment effect was not](heterogeneous-gpa-effects-homogeneous-mindset-effects.md) — related
 - [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](growth-mindset-improves-achievement.md) — a broader claim this one bears on
 - [GPA treatment effects among lower-achieving students were smaller in higher-achieving schools (moderation by school achievement level)](mindset-gpa-effects-smaller-high-achieving-schools.md) — related
 - [A short online growth mindset intervention improved ninth-grade core-course GPAs among lower-achieving students in a nationally representative US sample](growth-mindset-raises-lower-achiever-gpas-national-experiment.md) — a broader claim this one bears on
 - [Brief online growth-mindset interventions produce modest academic gains concentrated among students at risk of underperformance](online-growth-mindset-intervention-modest-effects.md) — related
-- [The growth mindset intervention reduced fixed-mindset beliefs among lower-achieving adolescents, with no significant variation in this effect detected across schools](growth-mindset-reduces-fixed-mindset-beliefs.md) — related
+- [A two-session growth mindset intervention reduced students' self-reported fixed-mindset beliefs in a national randomized experiment (0.33 SD)](growth-mindset-reduces-fixed-mindset-beliefs.md) — related
 - [Growth-mindset intervention gains varied by school context, being greatest where peer norms favored seeking challenge and in lower-achieving schools](mindset-gains-vary-school-context.md) — a broader claim this one bears on
-- [Short growth mindset interventions improved grades, challenge-seeking, and advanced math course-taking for U.S. and Norwegian high school students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — related
+- [Short growth mindset interventions raised core grades of lower-achieving U.S. ninth graders and raised challenge-seeking among U.S. and Norwegian students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — related
 - [An expanded 50-minute intervention raised fourth-quarter GPA for sixth graders, driven by lower-achievers](expanded-intervention-raises-fourth-quarter-gpa-study4.md) — related
 - [A growth mindset intervention sustained Hungarian high achievers' intelligence mindset beliefs at 3 weeks post-test while control-group scores declined, but the difference disappeared by semester's end](mindset-intervention-sustained-iq-mindset-short-term.md) — related
 - [Students who took the MOOC reported significantly higher growth mindset, perceptions of mathematics as creative, and lower fear of math than control students](mooc-improved-math-mindset-beliefs.md) — related

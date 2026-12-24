@@ -41,6 +41,20 @@ Pooled Δ pre-retention comparison in the multilevel meta-analysis (75 effect si
 
 > "However, this difference was not large enough (ES =  − 0.35) to produce an overall greater long-term gain following high (24.56 ± 4.4%), compared to low (21.9 ± 9.8%) CI (ES =  − 0.13, p = 0.18)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does practising movement skills in random order give more lasting skill than practising them in blocks?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **5 distinct studies** (2 quant-synthesis, 2 causal, 1 review), `q2`–`q4`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Achraf Ammar 2024](https://doi.org/10.1007/s10648-024-09892-z) | q4 · quant-synthesis · r3 | i0; i1 | this claim; [High CI practice shows a statistically significant but small advantage in Δ post-retention](ci-small-post-retention-advantage.md) (qualifies) |
+| [Sattelmayer Martin 2016](https://doi.org/10.1186/s12909-016-0538-z) | q2 · quant-synthesis · r2 | i? | [Random practice versus blocked practice shows no statistically significant difference on p](random-vs-blocked-practice-no-significant-difference.md) (supports) |
+| [Ammar 2025](https://doi.org/10.1007/s10648-025-10043-1) | q2 · review · r1 | i? | [In applied settings, the beneficial effect of random practice on retention is almost negli](random-practice-retention-negligible-applied.md) (qualifies) |
+| [Shea 1979](https://doi.org/10.1037/0278-7393.5.2.179) | q3 · causal · r2 | i? | [The random-acquisition group made significantly fewer retention errors than the blocked gr](ci-fewer-retention-errors-random-group.md) (counts against); [Random-acquisition groups transfer better than blocked-acquisition groups, with the advant](ci-random-acquisition-better-transfer.md) (counts against) |
+| [Qu L 2025](https://doi.org/10.3389/fpsyg.2025.1635207) | q3 · causal · r2 | i? | [Random (high-interference) practice produced the best volleyball serve performance in the ](random-practice-best-transfer-stage-volleyball-serve.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: The article is inconsistent: the abstract gives pre-retention gains of 24.56 ± 4.4% (high CI) and 21.9 ± 9.8% (low CI), the discussion 24.40 ± 93.91% and 23.09 ± 60.46%; pre-post means also differ slightly (28.9/27.9 against 28.32/28.08). The pooled effect sizes and p values agree.
 

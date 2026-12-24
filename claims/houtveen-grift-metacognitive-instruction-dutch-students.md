@@ -43,10 +43,11 @@ Narrative review attribution: the article reports, citing Houtveen and Grift (20
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Prior evidence: metacognitive strategy intervention improved Grade 3 comprehension and vocabulary (review-reported)](boulware-gooden-metacognitive-grade3-comprehension-vocabulary.md) — related
 - [Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one non-randomised study comprehension-monitoring training raised low achievers' reading scores](self-monitoring-comprehension-improves-learning.md) — a broader claim this one bears on
-- [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — a broader claim this one bears on
-- [Strategy Instruction Improves Academic Performance](strategy-instruction-improves-academic-performance.md) — a broader claim this one bears on
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — a broader claim this one bears on
+- [Training school students in self-regulated learning has a medium average effect across performance, strategy use and motivation combined](strategy-instruction-improves-academic-performance.md) — a broader claim this one bears on
 - [Self-questioning improves comprehension](self-questioning-improves-comprehension.md) — a broader claim this one bears on

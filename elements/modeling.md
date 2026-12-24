@@ -20,7 +20,7 @@ Modeling is the instructional element in which an instructor, expert, or advance
 
 ## Design Implications
 
-Modeling provides structured exposure to expert-level reasoning, reducing the unguided search novices would otherwise face when approaching a new task [Worked examples reduce unnecessary search for novices.](../claims/worked-examples-reduce-novice-search.md) [+M]. Its effectiveness depends on making cognition visible: models that verbalize decisions, monitoring, and revision ("I'm stuck here, so I'll try…") outperform silent demonstrations of correct output. Modeling must be paired with [Practice](practice.md) and [Coaching](coaching.md); observation alone produces familiarity without competence [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [+S].
+Modeling provides structured exposure to expert-level reasoning, reducing the unguided search novices would otherwise face when approaching a new task [Worked examples reduce unnecessary search for novices.](../claims/worked-examples-reduce-novice-search.md) [+M]. Its effectiveness depends on making cognition visible: models that verbalize decisions, monitoring, and revision ("I'm stuck here, so I'll try…") outperform silent demonstrations of correct output. Modeling must be paired with [Practice](practice.md) and [Coaching](coaching.md); observation alone produces familiarity without competence [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](../claims/worked-examples-with-practice-improve-transfer.md) [+S].
 
 ### Context
 #### Requirements
@@ -30,7 +30,7 @@ Modeling provides structured exposure to expert-level reasoning, reducing the un
 - A model whose skill level is attainable; observing far-out-of-reach experts can depress rather than raise confidence
 
 #### Constraints
-- Observation without application creates illusions of competence — learners judge modeled performance easier to reproduce than it is [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [-S]
+- Observation without application creates illusions of competence — learners judge modeled performance easier to reproduce than it is [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](../claims/worked-examples-with-practice-improve-transfer.md) [-S]
 - Flawless expert models can intimidate learners or seem unattainable; models that show coping and error-recovery better support self-efficacy [Self-efficacy predicts academic persistence.](../claims/self-efficacy-predicts-academic-persistence.md) [~M]
 - A single model can anchor learners to one solution path; contrasting multiple models or including [Non-Examples](non-examples.md) mitigates this
 - Less useful for learners with strong prior knowledge, for whom explicit modeling is redundant [Worked-example guidance becomes less effective as learner expertise increases.](../claims/worked-examples-less-effective-with-expertise.md) [~M]
@@ -65,7 +65,7 @@ Modeling provides structured exposure to expert-level reasoning, reducing the un
 - [Peer models raised self-efficacy and skill better than teacher models, but model-competence findings conflict across studies](../claims/peer-model-similarity-effects-mixed-evidence.md) [~W]
 - [Self-modeling raised self-efficacy for learning, motivation, and posttest skill among below-grade-level children](../claims/self-modeling-raises-efficacy-and-skill.md) [+W]
 - [Video modeling examples improve hypothesis quality but not argumentation quality in a transfer task](../claims/video-modeling-transfer-hypothesis-not-argumentation.md) [~W]
-- [First-person video modeling examples yield better task performance than third-person videos regardless of expected or task angle, supporting the Embodied Resonance Hypothesis](../claims/first-person-recording-angle-performance-advantage.md) [+W]
+- [In one experiment, undergraduates recreated circuits slightly better after first-person than third-person demonstration videos](../claims/first-person-recording-angle-performance-advantage.md) [+W]
 - [Congruent observation reduces error (overall d = -1.71) while incongruent observation increases error (overall d = 1.19)](../claims/congruent-versus-incongruent-observation-directional-effects.md) [~W]
 - [Aftereffects are largely absent after observational practice (overall d = -3.05 favouring physical practice), suggesting inverse but not forward models are updated](../claims/observational-practice-lacks-aftereffects-inverse-models.md) [~W]
 - [Adding reviews or a second demonstration did not significantly improve self-efficacy or learning over the control condition](../claims/no-condition-effect-reviews-second-demonstrations.md) [-W]
@@ -76,7 +76,7 @@ Modeling provides structured exposure to expert-level reasoning, reducing the un
 - [Peer modelling plus discussion increased positive peer feedback relative to a non-peer modelled example, but not relative to peer modelling without discussion](../claims/peer-modelling-discussion-positive-feedback.md) [~W] — attached 2026-12-10 from van Blankenstein et al. (2021), which proposed "Video peer-model feedback training with modelled feedback principles"; tests this page's relationship.
 
 ## The evidence by question
-- *Should modelling come before the learner's first attempts?* [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [+S]
+- *Should modelling come before the learner's first attempts?* [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](../claims/worked-examples-with-practice-improve-transfer.md) [+S]
 - *For whom: how does the benefit change with prior knowledge?* [Worked-example guidance becomes less effective as learner expertise increases.](../claims/worked-examples-less-effective-with-expertise.md) [~S]
 
 ## Related Elements

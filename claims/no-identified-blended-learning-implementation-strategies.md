@@ -45,7 +45,7 @@ The review's stated key finding on implementation: the reviewed research base do
 
 ## Related Claims
 
-- [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Implementation analysis identified student engagement as a challenge for technology-driven tutoring programs](saga-implementation-engagement-challenges.md) — related
 - [Saga blended tutoring improved student math grades across districts and tutoring models](saga-tutoring-improves-math-grades.md) — related
 - [Saga blended tutoring had a small negative impact on school attendance](saga-tutoring-small-negative-attendance-impact.md) — related

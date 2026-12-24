@@ -41,6 +41,50 @@
         [
           "design-principles-improve-cognitive-load-management",
           "+"
+        ],
+        [
+          "modality-effect-audiovisual-superiority",
+          "+"
+        ],
+        [
+          "modality-effect-larger-dynamic-than-static-pictures",
+          "~"
+        ],
+        [
+          "modality-effect-reversal-complex-spoken-text",
+          "~"
+        ],
+        [
+          "vr-reverse-modality-effect-recall",
+          "-"
+        ],
+        [
+          "narration-beats-on-screen-text-exp1",
+          "+"
+        ],
+        [
+          "modality-effect-persists-sequential-exp2",
+          "+"
+        ],
+        [
+          "ai-mode-outperformed-ti-mode-music-theory",
+          "+"
+        ],
+        [
+          "gn-mode-significantly-outperforms-gt-and-gtn-modes",
+          "+"
+        ],
+        [
+          "modality-redundancy-mixed-for-video",
+          "~"
+        ],
+        [
+          "vr-reverse-modality-effect-comprehension",
+          "-"
+        ],
+        [
+          "no-modality-redundancy-knowledge-gain-dyslexia",
+          "-"
         ]
       ]
     },
@@ -63,6 +107,26 @@
         [
           "learner-paced-beats-system-paced-complex-material",
           "~"
+        ],
+        [
+          "modality-boundary-conditions-pace-control",
+          "+"
+        ],
+        [
+          "transient-information-effect-reverse-modality-length",
+          "~"
+        ],
+        [
+          "modality-effect-reversal-complex-spoken-text",
+          "~"
+        ],
+        [
+          "modality-effect-smaller-with-written-picture-labels",
+          "~"
+        ],
+        [
+          "vr-reverse-modality-effect-recall",
+          "~"
         ]
       ]
     },
@@ -73,6 +137,102 @@
         [
           "design-principle-effects-moderated-by-pacing-and-complexity",
           "~"
+        ]
+      ]
+    },
+    {
+      "hub": "redundancy-principle",
+      "question": "When a picture or animation is narrated, does adding on-screen text that repeats the narration hurt learning?",
+      "members": [
+        [
+          "redundancy-principle-mayer-2008",
+          "+"
+        ],
+        [
+          "images-animation-eliminate-redundancy-benefit",
+          "~"
+        ],
+        [
+          "redundancy-effect-not-significant-middle-school",
+          "~"
+        ],
+        [
+          "redundant-text-no-effect-posterior-probability-lesson",
+          "~"
+        ],
+        [
+          "ai-mode-outperformed-ait-mode-music-theory",
+          "+"
+        ],
+        [
+          "gn-mode-significantly-outperforms-gt-and-gtn-modes",
+          "+"
+        ],
+        [
+          "modality-redundancy-mixed-for-video",
+          "~"
+        ],
+        [
+          "modal-codal-redundancy-opposing-effects-construction-learning",
+          "~"
+        ],
+        [
+          "no-modality-redundancy-knowledge-gain-dyslexia",
+          "-"
+        ],
+        [
+          "redundancy-spatial-contiguity-negative-effects",
+          "-"
+        ],
+        [
+          "redundancy-effect-comprehension-mobile-learning",
+          "+"
+        ],
+        [
+          "no-interaction-learning-approach-treatment-mode",
+          "+"
+        ],
+        [
+          "expertise-reversal-redundancy-retention",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "captioning-second-language-videos-large-benefits",
+      "question": "Do captions help language learners understand and learn from video?",
+      "members": [
+        [
+          "captions-improve-l2-listening-comprehension-across-genres",
+          "+"
+        ],
+        [
+          "judicious-technology-use-fl-learning",
+          "+"
+        ],
+        [
+          "caption-mode-anova-full-beats-keyword-beats-none",
+          "+"
+        ],
+        [
+          "captions-improve-vocabulary-acquisition-efl",
+          "+"
+        ],
+        [
+          "bimodal-subtitles-outperform-vocabulary-posttest",
+          "+"
+        ],
+        [
+          "captioned-film-clips-improve-incidental-collocation-learning",
+          "+"
+        ],
+        [
+          "bimodal-captioned-input-improves-segmentation",
+          "+"
+        ],
+        [
+          "captions-no-effect-content-comprehension-efl",
+          "-"
         ]
       ]
     }

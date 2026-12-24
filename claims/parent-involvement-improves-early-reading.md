@@ -83,7 +83,7 @@ This meta-analysis isolates the "added value" of dialogic (interactive) shared r
 - [Dialogic Reading Improves Language Outcomes](dialogic-reading-improves-language-outcomes.md) — related
 - [Joint Book Reading Predicts Literacy Success](joint-book-reading-predicts-literacy-success.md) — related
 - [Parent Coaching Outperforms Information Only](parent-coaching-outperforms-information-only.md) — related
-- [Parent Implemented Intervention Improves Outcomes](parent-implemented-intervention-improves-outcomes.md) — related
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](parent-implemented-intervention-improves-outcomes.md) — related
 - [Parent involvement is associated with higher academic achievement in meta-analyses of mostly correlational studies](parent-involvement-improves-achievement.md) — related
 - [Kindergartners using Little Books at home, at school or both scored higher than a comparison group on a readiness test, but none of the differences was statistically significant (effect sizes 0.30 to 0.32)](little-books-potentially-positive-general-reading-achievement.md) — a narrower finding that bears on this claim
 - [Parent-delivered READY4K! text messages improve preschool children's early literacy performance](ready4k-texts-improve-preschool-literacy.md) — a narrower finding that bears on this claim

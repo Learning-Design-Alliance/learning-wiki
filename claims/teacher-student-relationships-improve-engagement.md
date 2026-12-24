@@ -98,7 +98,7 @@ A narrative review reports this meta-analysis of more than 90 PreK–12 articles
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a warm, personal contact with the teacher go with, or raise, students' engagement?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **8 distinct studies** (4 causal, 2 quant-synthesis, 2 review), `q1`–`q4`, 1 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a warm, personal contact with the teacher go with, or raise, students' engagement?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **16 distinct studies** (7 associational, 5 causal, 2 quant-synthesis, 2 review), `q1`–`q4`, 1 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -110,6 +110,14 @@ A narrative review reports this meta-analysis of more than 90 PreK–12 articles
 | [Okonofua et al. 2016](https://doi.org/10.1073/pnas.1523698113) | q3 · causal · r? | i? | [A brief online empathic-discipline exercise for teachers halved suspensions in one randomi](brief-intervention-empathic-discipline-cuts-suspensions.md) (qualifies) |
 | [Okonofua et al. 2022](https://doi.org/10.1126/sciadv.abj0691) | q4 · causal · r3 | i? | [A brief online empathic-discipline exercise for teachers halved suspensions in one randomi](brief-intervention-empathic-discipline-cuts-suspensions.md) (qualifies) |
 | [Hernández 2022](https://doi.org/10.54300/165.102) | q3 · review · r2 | i? | [A brief online empathic-discipline exercise for teachers halved suspensions in one randomi](brief-intervention-empathic-discipline-cuts-suspensions.md) (qualifies) |
+| [Golle 2026](https://doi.org/10.1038/s41539-026-00439-1) | q3 · associational · r3 | i? | [Low teacher–student contact during pandemic closures was associated with negative effects ](low-teacher-contact-motivation-decline.md) (qualifies) |
+| Marisa de la Torre 2009 | q2 · causal · r? | i? | [Displaced students in receiving schools with high student-teacher trust and teacher person](teacher-relationships-moderate-displaced-student-gains.md) (supports) |
+| [Shao Y 2025](https://doi.org/10.1097/md.0000000000042751) | q3 · associational · r2 | i? | [Teacher caring behavior correlates positively with enjoyment and English performance, and ](tcb-emotion-performance-correlations.md) (supports) |
+| Kate Place 2023 | q2 · associational · r? | i? | [Strong student–tutor relationships and a sense of belonging characterized tutoring program](strong-student-tutor-relationships-key-to-tutoring-success.md) (supports) |
+| [Kiuru 2020](https://doi.org/10.1007/s10964-019-01184-y) | q3 · associational · r3 | i? | [Conflict with teachers after a school transition predicts lower later achievement, and low](teacher-conflict-undermines-achievement.md) (qualifies) |
+| [Portilla Ximena A. 2014](https://doi.org/10.1111/cdev.12259) | q3 · associational · r2 | i? | [Teacher-child closeness shows concurrent benefits but no prospective spillover to other do](closeness-benefits-concurrent-not-prospective.md) (qualifies) |
+| Andrew Gothro 2023 | q2 · associational · r2 | i? | [Exploratory analyses: students ending the year in larger tutoring groups showed the larges](blueprint-larger-groups-scores-up-relationships-weaker.md) (qualifies) |
+| [Wijaya Tommy Tanu 2022](https://doi.org/10.3390/ijerph192316247) | q3 · associational · r2 | i? | [Teachers' emotional support significantly reduces students' stress but shows no significan](teacher-emotional-support-stress-only.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

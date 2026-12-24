@@ -60,6 +60,19 @@ Same meta-analytic synthesis (43 studies, 2,147 children, random effects model).
 
 > "A small but significant additional benefit of technology was found for story comprehension (g+ = 0.17) and expressive vocabulary (g+ = 0.20), based on data from 2,147 children in 43 studies."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do digital or animated storybooks teach more than the same story in print?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 quant-synthesis), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Takacs 2015](https://doi.org/10.3102/0034654314566989) | q3 · quant-synthesis · r3 | i0; i1; i2; i? | this claim; [Multimedia-only stories benefit story comprehension, whereas stories that also include int](multimedia-only-benefits-interactive-features-detrimental.md) (qualifies); [Technology-enhanced stories show no significant additional effect on receptive vocabulary ](technology-stories-no-receptive-vocabulary-effect.md) (qualifies) |
+| [WANG Yibo 2024](https://doi.org/10.48550/arxiv.2405.13701) | q3 · causal · r1 | i? | [AR 3D books significantly improve children's memory retention of stories compared with pap](ar-3d-books-improve-story-retention.md) (supports) |
+| Broemmel et al. 2010 | q2 · causal · r1 | i? | [In a three-week pilot with 23 preschoolers, adding animated e-books to printed picture boo](ebook-vocabulary-growth-both-groups-no-treatment-difference.md) (counts against) |
+| [Yow 2019](https://doi.org/10.1177/2332858419878126) | q3 · causal · r1 | i? | [Multimedia features did not significantly change story comprehension: a marginal upward tr](comprehension-benefit-dual-language-only.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 ## Learner Variables

@@ -44,10 +44,13 @@ Random-effects meta-analysis of eight single-case and six experimental or quasi-
 
 ## Discussion
 
-
 ## Learner Variables
 - [Decoding](../learner-variables/decoding.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Reading interventions produce a large effect on trained reading for students with disorders of intellectual development (g = 0.95)](reading-interventions-large-trained-reading-effect-id.md) — the general claim this finding bears on, with the studies behind it
+
+- [Phonics instruction has a small but statistically confirmed effect for children with reading disabilities, while Orton-Gillingham structured-literacy programs show positive but non-significant effects](structured-literacy-interventions-help-struggling-readers.md) — the general claim this finding bears on, with the studies behind it
 - [Type of interventionist was not a significant moderator of phonics instruction effects on decoding for students with intellectual disability](interventionist-type-not-significant-moderator-phonics-id.md) — related
 - [Researcher-designed decoding tests yielded larger effect sizes than standardized tests in studies of phonics instruction for students with intellectual disability](researcher-designed-tests-larger-effects-than-standardized.md) — related

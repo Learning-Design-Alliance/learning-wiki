@@ -43,11 +43,12 @@ Quasi-experimental multilevel regression of posttest on pretest within teacher f
 
 ## Discussion
 
-
 ## Learner Variables
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Genre-based instruction produces significantly better post-test writing performance than traditional instruction for Iranian EFL learners](genre-based-instruction-improves-efl-writing-posttest.md) — the general claim this finding bears on, with the studies behind it
 - [Teachers implemented interactive instruction principles more faithfully than strategic or linguistic/metalinguistic principles in their first year of SIWI professional development](siwi-fidelity-interactive-first.md) — related
 - [SIWI improved written language accuracy and complexity outcomes, especially for personal narrative writing](siwi-written-language-gains-elementary-dhh.md) — related
 - [SIWI improves deaf students' genre writing traits relative to business-as-usual instruction, with effect sizes of d = 0.70 for information reports and d = 1.11 for recounts](siwi-improves-genre-writing-traits.md) — related

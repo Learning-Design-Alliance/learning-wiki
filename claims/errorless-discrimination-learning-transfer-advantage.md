@@ -45,8 +45,9 @@ The paper reports Terrace's errorless-learning demonstrations with pigeons on re
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The usefulness of induction and errorful learning varies with the type of terminal task being taught](task-type-moderates-induction-error-usefulness.md) — the general claim this finding bears on, with the studies behind it
 - [First-semester maintenance trainees showed no transfer from computer-aided to unaided simple fault diagnosis, unlike fourth-semester trainees in a separate experiment, but aided practice later sped their work on a more complex task](trainee-experience-moderates-aiding-transfer.md) — related
 - [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](pretraining-improves-transfer.md) — related
 - [Both errorful learning methods (self- and other-generated invalid designs) improve near transfer of experimental design principles more than errorless practice, and self-generated deliberate errors yield the best near transfer](deliberate-erring-improves-near-transfer-experimental-design.md) — related

@@ -45,10 +45,11 @@ Correlational analysis of survey and March 2012 diagnostic-assessment data from 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Belonging](../learner-variables/belonging.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Belongingness is among the factors that most strongly and reliably affect learners' academic motivation and achievement](belongingness-strongly-affects-motivation-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [School belonging and GPA were modestly positively correlated among Latino sixth graders (r = .20)](belonging-gpa-correlation-latino-sixth-graders.md) — related
 - [School belonging mediated the relations of parental involvement and individual factors with academic achievement](school-belonging-mediation-achievement.md) — a broader claim this one bears on

@@ -43,8 +43,9 @@ Subgroup meta-analysis of pass rates for the PBL+LBL vs LBL comparison (6 studie
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL+LBL significantly increases knowledge scores compared with LBL alone in Chinese medical education](pbl-lbl-increases-knowledge-scores-china.md) — the general claim this finding bears on, with the studies behind it
 - [Excellence rates exceeded lecture-based learning by more with PBL alone (RR = 2.02) than with PBL+LBL (RR = 1.57) in Chinese medical courses, but the difference was not significant](pbl-alone-higher-excellence-than-pbl-lbl-combination.md) — related
 - [PBL yields higher course examination pass rates than LBL in introductory Chinese undergraduate medical courses](pbl-higher-pass-rates-chinese-medical-courses.md) — related
 - [Hybrid PBL+LBL pedagogy yields significantly better clinical theoretical knowledge assessment scores than LBL alone in Chinese medical students](pbl-lbl-hybrid-better-theory-scores-china.md) — related

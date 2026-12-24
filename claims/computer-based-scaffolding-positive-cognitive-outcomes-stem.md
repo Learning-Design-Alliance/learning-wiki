@@ -46,8 +46,8 @@ Random-effects meta-analysis of 144 experimental studies (333 outcomes) of compu
 
 
 ## Related Claims
-- [Scaffolding's effect did not vary by customization (fading/adding), change logic, or scope, and motivation scaffolds alone showed no significant effect](scaffolding-design-features-no-moderation.md) — related
-- [Scaffolding improves learning](scaffolding-improves-learning.md) — possibly the same claim (merge candidate)
+- [In a meta-analysis of scaffolding, motivation scaffolds were the only type whose effect on learning was not significantly greater than zero](scaffolding-design-features-no-moderation.md) — related
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — possibly the same claim (merge candidate)
 - [Scaffolding effects varied by education population, with a significantly larger effect for traditional than for underperforming learners](education-population-moderates-scaffolding-effect.md) — related
 - [Scaffolding's influence was greater when measured at the principles assessment level than at the concept level](principles-level-assessment-highest-scaffolding-effect.md) — related
 - [Scaffolding's effect was highest in project-based learning contexts; design-based learning was the only context not significantly greater than zero](project-based-context-highest-scaffolding-effect.md) — related

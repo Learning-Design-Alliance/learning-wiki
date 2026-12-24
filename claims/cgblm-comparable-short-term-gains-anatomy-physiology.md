@@ -43,8 +43,9 @@ Randomized comparison of 25 analyzed students (13 game, 12 traditional) over nin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Individually played serious games with objective knowledge assessment outperform traditional learning for health professions knowledge, with moderate-to-large effect sizes](serious-gaming-knowledge-superior-traditional-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Serious-game simulation and traditional teaching produce no significant immediate difference in script concordance test scores for detecting patient deterioration in nursing students](sg-vs-tt-no-immediate-sct-difference.md) — related
 - [Anatomy and Physiology question scores changed significantly over the research period, but no group-by-point-of-assessment interaction favored either method](anatomy-physiology-scores-no-method-interaction.md) — related
 - [No statistically significant differences in anatomy and physiology knowledge between Jigsaw and traditional teaching at post-intervention or three-month follow-up](no-knowledge-difference-jigsaw-vs-tt.md) — related

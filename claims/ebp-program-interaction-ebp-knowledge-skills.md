@@ -43,8 +43,9 @@ Cluster randomized controlled trial of 148 undergraduate nursing students in six
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Some courses in evidence-based practice show large effects on total test scores that combine knowledge and skills](ebp-teaching-large-effects-total-test-scores-some-studies.md) — the general claim this finding bears on, with the studies behind it
 - [At post-intervention the intervention group scored significantly higher than the control group on EBP knowledge and skills](ebp-posttest-group-difference.md) — related
 - [Health students' self-reported evidence-based practice skills were higher after theory-based teaching, but the gains rose and fell over time](ebp-skills-gains-fluctuations.md) — related
 - [Nurses' total EBP knowledge scores rose from pre-test to post-test after a four-week web-based EBP training program, in one uncontrolled quasi-experimental pretest-posttest study](web-based-ebp-training-improved-nurse-knowledge.md) — related

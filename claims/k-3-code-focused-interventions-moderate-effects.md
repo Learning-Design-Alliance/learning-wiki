@@ -60,6 +60,19 @@ Meta-analysis of 33 studies in Grades 1-3 meeting WWC standards for moderate-to-
 
 > "Interventionists included certified teachers, paraprofessionals, and research staff. They reported an overall average ES for reading interventions on reading outcomes of 0.39."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does extra small-group teaching of letters and sounds help young children who are at risk?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 review), `q3`, 3 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Al Otaiba 2023](https://doi.org/10.1002/rrq.458) | q3 · review · r2 | i2; i1 | this claim |
+| [Gail Gillon · Brigid McNeill · Amy Scott · Alison Arrow · Megan Gath · Angus Macfarlane 2023](https://doi.org/10.1007/s11145-022-10303-4) | q3 · causal · r2 | i? | [Tier 2 small-group teaching after 10 weeks of Tier 1 produced additional gains in phonolog](bsla-tier2-additional-benefit.md) (supports) |
+| [Lonigan 2016](https://doi.org/10.1037/edu0000054) | q3 · causal · r2 | i1; i? | [In Study 2, narrower and more intensive Tier II instruction raised at-risk preschoolers' s](study2-intensified-tier2-significant-impacts.md) (qualifies); [In Study 1, code-focused Tier II instruction yielded only a marginal advantage on letter n](study1-code-tier2-marginal-only.md) (counts against) |
+| [Dunn 2025](https://doi.org/10.1177/00222194241297058) | q3 · causal · r3 | i2; i? | [Both small-group interventions produced large gains on all reading outcomes, sustained at ](large-reading-gains-both-phonic-interventions-cluster-rct.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

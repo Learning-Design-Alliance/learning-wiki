@@ -44,7 +44,7 @@ Quasi-experimental comparison across four university courses with pre–post mea
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does keeping a learning diary by itself improve learners' self-regulation, or only when it comes with self-regulation training or prompts?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **7 distinct studies** (6 causal, 1 review), `q1`–`q3`, 3 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does keeping a learning diary by itself improve learners' self-regulation, or only when it comes with self-regulation training or prompts?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **11 distinct studies** (9 causal, 1 review, 1 quant-synthesis), `q1`–`q3`, 4 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -55,6 +55,10 @@ Quasi-experimental comparison across four university courses with pre–post mea
 | [Athavale et al. 2026](https://doi.org/10.1007/s11409-026-09500-1) | q2 · causal · r2 | i2 · medium effect on self-reported metacognitive awareness, d = 0.50; learning outcomes not significant | [Web-based SRL training combined with a learning diary (Group TD) produced statistically si](web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math.md) (qualifies) |
 | [Broadbent 2020](https://doi.org/10.1007/s11423-020-09781-6) | q3 · causal · r2 | i? | [In a randomised control study, university students in the combined condition (online SRL t](combined-srl-training-with-app-diaries-improved-more.md) (qualifies) |
 | [Sven Scheu 2026](https://doi.org/10.1186/s41239-026-00589-7) | q1 · causal · r2 | i? | [Students who used a chatbot-based journaling app for three weeks reported more use of cogn](journaling-system-improves-srl-all-groups.md) (counts against) |
+| Arsal 2010 | q3 · causal · r2 | i? | [Pre-service science teachers who kept self-regulation diaries for a semester did not repor](diaries-no-effect-cognitive-strategies.md) (qualifies) |
+| [Dignath 2023](https://doi.org/10.1007/s10648-023-09718-4) | q3 · quant-synthesis · r? | i? | [In a meta-analysis (descriptively) and two small randomised studies of journals, feedback ](teacher-feedback-and-revision-descriptive-advantage.md) (qualifies) |
+| [Seok et al. 2026](https://doi.org/10.1186/s40359-026-04575-6) | q3 · causal · r2 | i3 · large effect on self-reported self-regulation, d = 0.99 | [In a meta-analysis (descriptively) and two small randomised studies of journals, feedback ](teacher-feedback-and-revision-descriptive-advantage.md) (qualifies) |
+| [Baleghizadeh & Mortazavi 2014](https://doi.org/10.15446/profile.v16n1.37184) | q3 · causal · r2 | i? | [In a meta-analysis (descriptively) and two small randomised studies of journals, feedback ](teacher-feedback-and-revision-descriptive-advantage.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -73,7 +77,7 @@ Quasi-experimental comparison across four university courses with pre–post mea
 - [Programming course groups given regulatory support had higher course grades than a no-support group, but showed no significant gain in self-reported SRL aptitude](regulatory-support-no-increase-srl-aptitude.md) — related
 - [In a randomised control study, university students in the combined condition (online SRL training with mobile-app diaries) improved more than participants in the other conditions](combined-srl-training-with-app-diaries-improved-more.md) — related
 - [A daily learning diary alone (Group D) did not produce statistically significant pre-post gains on any measured outcome in an online mathematics preparation course](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) — related
-- [Strategy Instruction Improves Academic Performance](strategy-instruction-improves-academic-performance.md) — related
+- [Training school students in self-regulated learning has a medium average effect across performance, strategy use and motivation combined](strategy-instruction-improves-academic-performance.md) — related
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — related
 - [Keeping a journal as a writing-to-learn activity showed no statistically significant achievement difference from conventional instruction](journal-keeping-no-achievement-effect.md) — related
 - [Seven lower-achieving students who wrote weekly reflective diaries during software design had overall course scores not significantly different from those of six higher-achieving students who wrote none](reflective-diary-comparable-overall-scores.md) — related

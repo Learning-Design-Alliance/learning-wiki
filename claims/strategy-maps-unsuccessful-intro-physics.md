@@ -44,7 +44,8 @@ Anecdotal and course-evaluation evidence from the fall 2018 intervention year, w
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching problem-solving strategies shows positive effects, with larger ranges for reflection on problem solving than for multiple-strategy instruction](problem-solving-strategies-positive-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Think-aloud interviews show students superficially map principles from the solved problem to the quiz problem without checking the governing conditions or planning a solution](superficial-mapping-without-applicability-conditions.md) — related
 - [In a small interview case study, introductory physics students who used interactive problem-solving tutorials scored approximately 85% on a paired transfer problem, outperforming students given a textbook-style solution (about 60%) or the relevant textbook section (less than 30%).](tutorial-group-outperforms-solution-and-textbook-aids-transfer.md) — related

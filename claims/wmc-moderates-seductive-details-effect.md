@@ -60,10 +60,23 @@ Experiment 1 inference verification task (25 true/false inferences): the same 2x
 
 > "As is evident in Figure 2, there was a significant interac- tion between WMC and illustration condition [F(1,66) /H11005 5.64, MSe /H11005 4.50, p /H11021 .01; η2 /H11005 .15]."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Are learners with weaker working memory or attention hurt more by irrelevant material?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (3 causal), `q3`, 2 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Sanchez 2006](https://doi.org/10.3758/bf03193412) | q3 · causal · r2 | i2; i3 | this claim |
+| [Britt Hadar 2023](https://doi.org/10.1038/s41539-023-00158-x) | q3 · causal · r2 | i? | [In the lab study, adding irrelevant information impaired performance only among low-workin](irrelevant-info-impairs-low-kmax-distal.md) (qualifies) |
+| [Eng 2020](https://doi.org/10.1038/s41539-020-00073-5) | q3 · causal · r2 | i3 | [Children most prone to looking away from text and fixating extraneous details gain the mos](greatest-comprehension-gains-for-attentionally-vulnerable-children.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) — the general claim this finding bears on, with the studies behind it
 - [High-WMC readers view fewer seductive illustrations and spend less time on them than low-WMC readers](eye-tracking-high-wmc-ignore-seductive-illustrations.md) — related
 - [High-WMC readers make more distant regressions within text, suggesting more cross-text integration](high-wmc-more-distant-regressions.md) — related
 - [High-WMC readers show no seductive details effect, with seductive illustrations tending to yield the best performance](high-wmc-no-seduction-effect.md) — related

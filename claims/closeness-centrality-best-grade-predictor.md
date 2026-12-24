@@ -43,8 +43,9 @@ Bootstrapped regression comparison across four centrality measures in the MI cla
 
 ## Discussion
 
-
 ## Related Claims
+
+- [During remote teaching, overall collaboration degree centrality positively predicts high-school physics grades](collaboration-centrality-positive-remote-physics-grades.md) — the general claim this finding bears on, with the studies behind it
 - [Outdegree centrality emerges earliest and is the best available predictor of final grade early in the semester](outdegree-earliest-predictor.md) — related
 - [In a correlation meta-analysis across 69 course offerings, diffusion-based centralities correlated with academic achievement with high combined coefficients and predictive intervals](diffusion-centralities-meta-analysis-achievement.md) — related
 - [Students' SNA centrality measures (participation, information exchange, connectedness, social capital) correlate moderately to strongly with grades in online PBL](sna-centrality-correlates-with-pbl-performance.md) — related

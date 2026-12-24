@@ -43,7 +43,8 @@ Multicenter prospective cohort study (Ost et al., n = 28) of pulmonology and int
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a review of image-guided procedure training, simulator or phantom practice carried over to procedures on real patients in the studies described, but most transfer studies were not randomised](ir-simulation-clinical-transfer-limited.md) — the general claim this finding bears on, with the studies behind it
 - [Training on a simple low-fidelity 'choose-the-hole' bench model transferred to real clinical fibreoptic intubation performance in an RCT](choose-the-hole-bench-model-predictive-validity-rct.md) — related
 - [AccuTouch VR simulator training improved live fibreoptic intubation performance in inexperienced paediatric residents, reducing time to intubation from 5.15 to 0.88 minutes](accutouch-training-improves-live-intubation-time.md) — related

@@ -41,6 +41,18 @@ Experiment with 70 developmental writing students at one community college, rand
 
 > "When scores for the three feedback groups derived from a scoring rubric designed to analyze drafts for content, structure, grammar, and style were compared they were not statistically significant at the .05 alpha level. This supports the null hypothesis."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does it matter for revision, or for how useful learners find it, whether feedback is written, spoken or recorded?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 theoretical), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Gulley 2012 | q3 · causal · r2 | i? | this claim |
+| [Portolese Dias 2013](https://doi.org/10.9743/jeo.2014.2.5) | q2 · causal · r1 | i? | [Audio versus written group feedback showed no statistically significant difference on perc](audio-group-feedback-usefulness-null.md) (supports) |
+| [Regina Kaplan-Rakowski 2021](https://doi.org/10.1007/s11423-020-09897-9) | q2 · theoretical · r2 | i? | [In Borup et al.'s (2015) blended-course study, students and instructors perceived text and](text-video-feedback-equal-value-efficiency-preferred.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

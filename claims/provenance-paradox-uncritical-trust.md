@@ -63,8 +63,9 @@ Exploratory RQ3 survey measures excluded from FDR correction. The authors attrib
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students' critical examination of AI-generated outputs increased across learning cycles, though unevenly, with some participants continuing to seek confirmation from AI](critical-evaluation-of-ai-outputs-increased-unevenly.md) — the general claim this finding bears on, with the studies behind it
 - [Surface validation can function while substantive validation fails: most participants detected flawed AI recommendations yet continued following them](surface-validation-works-substantive-validation-fails.md) — related
 - [Experimental-group students reported detecting AI errors, checking AI claims against other sources and setting ethical limits on their AI use](verification-routines-ethical-self-regulation.md) — related
 - [Student experiences with GenAI in design thinking fall into four themes: perceived benefits, ethical concerns, hesitance and acceptance, and critical validation](genai-design-thinking-four-themes.md) — related

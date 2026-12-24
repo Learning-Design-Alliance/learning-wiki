@@ -60,6 +60,18 @@ Exploratory meta-analytic regression comparing in-person and virtual coaching mo
 
 > "We do not find any significant difference in effect sizes for coaching programs that were delivered in person or virtually, though our standard errors are too large to rule out even moderately sized differences."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does coaching or mentoring at a distance work as well as in person?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 qualitative, 1 quant-synthesis), `q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Kraft 2018](https://doi.org/10.3102/0034654318759268) | q2 · quant-synthesis · r2 | i? | this claim |
+| [Schachner 2024](https://doi.org/10.54300/984.909) | q2 · qualitative · r2 | i? | [Coaching can be effective in all delivery modes: face-to-face, distance, and a combination](coaching-effective-all-delivery-modes.md) (supports) |
+| [Krishna L 2020](https://doi.org/10.1371/journal.pone.0234322) | q2 · qualitative · r3 | i? | [E-mentoring supplements but cannot replace face-to-face mentoring, while enhancing access ](e-mentoring-supplements-not-replaces-face-to-face.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

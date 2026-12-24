@@ -45,8 +45,9 @@ Upper-level students at four U.S. universities answered a multiple-choice survey
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students answered questions requiring coordination of two or more representations less accurately than questions answerable from a single representation](coordination-of-two-representations-correctless.md) — the general claim this finding bears on, with the studies behind it
 - [Students incorrectly assume inner products between position and momentum eigenstates are zero, invoking orthogonality or incompatibility](assuming-position-momentum-eigenstate-inner-products-zero.md) — related
 - [Students commonly confuse a state with an operator when translating between Dirac notation and position or momentum representations](confusing-state-with-operator-dirac-translation.md) — related
 - [Graduate students substantially outperform undergraduates on recall of eigenstate representations but nearly half cannot generate them, revealing a recall-generate dichotomy](graduate-recall-generate-dichotomy.md) — a narrower finding that bears on this claim

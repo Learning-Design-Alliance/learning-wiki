@@ -62,8 +62,9 @@ Paired-sample t-test comparing pre-test and post-test within each group; experim
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Only the designing-experiments inquiry skill improved significantly, and its gain correlates with the highest frequency of FACT use](designing-experiments-skill-significant-gain.md) — a narrower finding that bears on this claim
 - [Upper-secondary students show a low initial level of inquiry skills under prevalent teacher-centred teaching](low-initial-inquiry-skills-slovak-students.md) — related
 - [Upper secondary students taught a teacher-led sourcing unit used source features in search queries more often at post-test than a non-randomised comparison group](sourcing-intervention-improves-search-queries.md) — related

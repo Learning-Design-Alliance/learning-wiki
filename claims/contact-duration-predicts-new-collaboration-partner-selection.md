@@ -42,6 +42,19 @@ Meta-analysis across 12 workshops of RSiena stochastic actor-oriented models on 
 
 > "the duration of face-to-face contact during the workshop has a positive significant effect of 0.0002 (SE = 0.0001; p <.001, k = 12) on the initiation of new potential collaborations"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do new ties form when people spend repeated, structured time together?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 qualitative, 1 associational, 1 causal), `q1`–`q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Eberle 2021](https://doi.org/10.1007/s11412-021-09345-7) | q2 · associational · r2 | i? | this claim |
+| [Jeffrey 2022](https://doi.org/10.1038/s41598-022-15575-y) | q2 · causal · r2 | i? | [Shared classes and sections mediated the LC's friendship effects, supporting a foci mechan](foci-mediate-lc-friendship-effect.md) (supports) |
+| Bugler 2021 | q1 · qualitative · r2 | i? | [District teams reported that meeting the same peers across many convenings built trust and](repeated-convenings-trust-enables-critique.md) (supports) |
+| Bracco 2014 | q2 · qualitative · r2 | i? | [New network nodes were developed through field-based activities such as regional councils ](new-nodes-developed-through-field-based-activities.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

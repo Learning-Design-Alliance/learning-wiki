@@ -41,6 +41,20 @@ The paper's related-work synthesis attributes this conclusion to instructor-faci
 
 > "Together, prior works show that A) instructor verification and oversight of AI-generated content before delivery is both feasible and crucial for maintaining quality, and B) the interface for that oversight must be designed carefully to be usable by the instructor at scale."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do AI-drafted cases, lesson plans, answer keys and feedback need an expert's check before learners get them?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (3 design, 1 theoretical, 1 causal), `q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Seyed Parsa Neshaei 2026](https://doi.org/10.48550/arxiv.2606.15902) | q2 · theoretical · r2 | i? | this claim |
+| [Su 2026](https://doi.org/10.2196/103584) | q2 · causal · r2 | i? | [All AI-generated case drafts required expert correction, with a mean of 1.65 medical error](genai-cbl-hallucination-audit.md) (supports) |
+| [Karaismailoglu 2026](https://doi.org/10.1007/s10956-026-10342-4) | q2 · design · r2 | i? | [Most experts judged the AI-generated plans conditionally applicable, endorsing use only af](experts-judge-ai-plans-applicable-after-correction.md) (supports) |
+| [Stephenson E 2026](https://doi.org/10.1186/s12909-026-09300-w) | q2 · design · r2 | i? | [Sixty percent of AI-generated feedback files required no modification before release, but ](ai-feedback-sixty-percent-no-modification-four-major-errors.md) (supports) |
+| [Jin-Guo Liu 2026](https://doi.org/10.48550/arxiv.2606.23315) | q2 · design · r2 | i? | [A git-history audit found 96.3% of AI-generated answer-key question blocks needed no post-](ai-answer-keys-mostly-correct-git-audit.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -44,8 +44,9 @@ Experiment 3A, a pre-registered within-participant crossover with 110 sixth grad
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The jigsaw classroom overall leads to positive effects, but findings vary depending on the academic subjects and psychosocial variables measured](jigsaw-overall-positive-effects-vary-by-subject-and-variable.md) — the general claim this finding bears on, with the studies behind it
 - [In a two-hour randomized experiment, sixth graders in a jigsaw condition did not outperform those in an individualistic condition on a mathematics learning test](jigsaw-vs-individualistic-null-math-e1.md) — related
 - [When LLMs taught a simulated student (another LLM), its exam accuracy rose in mathematics, history and politics but fell in physics, chemistry, biology and geography](llm-teaching-effectiveness-varies-by-domain.md) — related
 - [Cooperative learning exercises were rated highly useful by >94% of students and were associated with roughly doubled class attendance](cooperative-learning-usefulness-attendance.md) — related

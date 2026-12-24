@@ -42,8 +42,9 @@ Within-teacher micro-randomized comparison in the two later waves: 154 of 427 le
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Automated feedback emails raise instructors' uptake of student contributions slightly, by about 7% of the control mean](automated-feedback-improves-teacher-uptake.md) — the general claim this finding bears on, with the studies behind it
 - [Post-preparation confidence rises with generative-layer offloading but carries no positive information about the lesson that follows](confidence-performance-dissociation-offloading.md) — related
 - [At the event level, higher generative-layer offloading is associated with lower odds of a substantive teacher response to unplanned student contributions, and response depends on contribution type](event-level-response-odds-and-contribution-type.md) — related
 - [Within teachers, generative-layer offloading is associated with weaker maintenance of cognitive demand and with lower recognition and substantive use of unplanned student contributions](generative-offloading-cognitive-demand-unplanned-contributions.md) — related

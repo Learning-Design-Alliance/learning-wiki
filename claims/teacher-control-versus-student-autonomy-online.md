@@ -43,8 +43,9 @@ The commentary's Limitations section, citing Weiner (2003), reports a tension be
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Not all students in connectivist courses could autonomously direct their own learning, and some felt disconnected and demotivated](connectivist-courses-student-agency-problems.md) — the general claim this finding bears on, with the studies behind it
 - [Lack of online-teaching training constrains teachers' ability to apply the framework, per cited literature](teacher-online-training-gap-constrains-framework.md) — related
 - [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — reports the opposite
 - [Nearly all reviewed serious games include game mechanics providing freedom of gameplay, most commonly choice options, interactive elements, and free exploration](freedom-of-gameplay-mechanics-common.md) — related

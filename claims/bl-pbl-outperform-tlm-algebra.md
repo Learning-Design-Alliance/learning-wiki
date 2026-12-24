@@ -109,6 +109,12 @@ Problems in the article itself, found on checking this page against it: Table 3'
 The Nigerian studies all favour the newer method, with large effects, but they are short, use few schools and rely on tests made by the researchers. The randomised trial in Kentucky was much larger, tested a year-long programme and used an outside test, and it found no reliable difference, with low use of the online part. Only Ojaleye and Awofala (2018) compare blended with problem-based learning directly, so the finding that the two did not differ has not been repeated here.
 
 ## Related Claims
+
+- [PBL has a high positive effect on science academic achievement compared to traditional instruction (random-effects g = 1.009)](pbl-high-effect-science-achievement-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
+
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
+
+- [Online or blended learning beat face-to-face instruction on average for undergraduates and for graduate and professional learners, but no reliable difference was detected for K–12 students](learner-type-moderator-nonsignificant-k12-null.md) — the general claim this finding bears on, with the studies behind it
 - [Sidak post hoc tests showed blended learning and e-learning each significantly outperformed traditional teaching, but did not differ significantly from each other](sidak-posthoc-blended-elearning-traditional.md) — related
 - [Senior secondary students taught Further Mathematics with problem-based learning scored significantly higher on a post-test researcher-designed higher-order test than students taught with the traditional method](pbl-beats-traditional-method-rdt-further-mathematics.md) — related
 - [Senior secondary students taught Further Mathematics with problem-based learning scored significantly higher on a post-test teacher-made test than students taught with the traditional method](pbl-beats-traditional-method-tmt-further-mathematics.md) — related

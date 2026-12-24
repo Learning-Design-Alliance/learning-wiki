@@ -43,6 +43,7 @@ The article reports, citing its Ref. 3, that adding interactive elements such as
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations need to engage students actively, for instance by having them predict the outcome](passive-observation-demonstrations-no-learning-gain.md) — the general claim this finding bears on, with the studies behind it
 - [Enhanced lecture demonstrations have been shown to improve student learning of physics content](enhanced-lecture-demonstrations-improve-learning.md) — related

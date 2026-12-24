@@ -43,7 +43,8 @@ Alissa and Eleanor (multi-age grades 1-3) studied student engagement across grou
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mixed courses show the largest effect among teaching types (ES = 1.34), and effects decline as group size increases beyond 2–3 members](mixed-courses-and-small-groups-strongest-cps-effects.md) — the general claim this finding bears on, with the studies behind it
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](cooperative-learning-group-rewards-and-individual-accountability.md) — a broader claim this one bears on
 - [During group discussion, students either relied primarily on their own synthesis artifacts or frequently drew on peers' syntheses, with use patterns related to artifact nature and emergent group roles](two-patterns-of-synthesis-artifact-use.md) — related

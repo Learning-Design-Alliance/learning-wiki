@@ -68,7 +68,7 @@ Attribution within a review: the paper describes itself as a systematic literatu
 - [Included studies suggest engagement increases when adaptive platform activities are tailored to learners' personal needs and emotional state](adaptivity-emotional-tailoring-increases-engagement.md) — related
 - [Intelligent tutoring systems have been shown to improve upon typical classroom instruction](its-improve-upon-typical-classroom-instruction.md) — related
 - [Reviewed studies indicate AI-enabled personalization benefits both academic performance and student motivation](ai-personalization-benefits-performance-motivation.md) — a broader claim this one bears on
-- [Intelligent tutoring systems show moderate learning benefits but are less effective than human tutoring](its-moderate-effect-less-than-human-tutoring.md) — related
+- [A review reports a 2014 meta-analysis in which intelligent tutoring systems had a moderate effect on learning, smaller than human tutoring but larger than other instruction](its-moderate-effect-less-than-human-tutoring.md) — related
 - [Studies of intelligent tutoring systems in vocational training report learning gains, but without comparison groups](its-vet-foster-declarative-procedural-knowledge.md) — related
 - [The article asserts that children learn faster and better with computers and that computers increase children's motivation and interest](computers-increase-children-motivation-learning.md) — related
 - [Adaptive educational hypermedia systems are reported effective at tailoring instruction for heterogeneous groups in higher education and K-12](aeh-effective-tailoring-heterogeneous-groups.md) — related

@@ -64,8 +64,9 @@ One-way ANOVA on post-test RDT scores reported in Table 7; between-groups sum of
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](pbl-null-basic-knowledge-positive-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Senior secondary students taught Further Mathematics with problem-based learning scored significantly higher on a post-test teacher-made test than students taught with the traditional method](pbl-beats-traditional-method-tmt-further-mathematics.md) — related
 - [Both blended learning and problem-based learning produced significantly higher algebra achievement than traditional lecture method, while BL and PBL did not differ significantly](bl-pbl-outperform-tlm-algebra.md) — related
 - [Interactive engagement students achieved higher mean quantum physics scores than traditional-lecture students among senior secondary students](interactive-engagement-higher-quantum-achievement.md) — related

@@ -14,7 +14,7 @@ grain_size: unit
 # Participatory Action Research
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (12 for, 13 mixed, 4 against) · 22 studies (13 qualitative, 5 design, 2 theoretical, 1 review, 1 associational), `q1`–`q2` · 1 of 22 report an effect size · 28 claims rest on one study
+> **Evidence** · 31 claims (13 for, 14 mixed, 4 against) · 24 studies (14 qualitative, 5 design, 2 theoretical, 1 causal, 1 review, 1 associational), `q1`–`q2` · 1 of 24 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -87,6 +87,15 @@ Ask for three facts when the brief omits them: **who will hear and can act on th
 | Decision-makers must act (`classroom` with school leaders) | Show them the data during analysis, not only in the final talk, and agree what can change | [District staff and partners said that sharing and analyzing data with students signalled responsiveness](../claims/students-as-partners-in-data-use.md) [+W] |
 | Adults are new to partnering with youth | Give adult allies shared preparation and relational time before the unit | [Attending to affect supported community formation among educators](../claims/attending-to-affect-in-co-design-supports-community-and-cross-scale-transfer.md) [~M] |
 | The class is large or the unit runs `online-instructor-led` | Use small teams under one shared issue, with shared documents and written logs; hold presentations live or recorded | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *As a partnership goes on, do teachers and other partners take over leadership from the researchers?* [Meeting agenda setting shifted from researchers providing all agenda items to teachers providing the majority](../claims/streamline-teacher-agenda-setting-shift.md) [~M]
+- *Does giving an excluded group a body with decision standing and a process redesigned around it sustain its participation and change what is decided, where outreach and gathering its views do not?* [In one participatory budgeting case, Latino immigrant participation lapsed under outreach with interpretation and was sustained only after the activity structure was redesigned](../claims/resolving-participation-double-bind-requires-redesigned-activity-structures.md) [~W]
+- *Does taking part in participatory or action research change how educators teach or see their problems?* [Teachers who held participatory design meetings reported changes in educational practice far more frequently than control teachers](../claims/pd-teachers-reported-more-changes.md) [+W]
+- *Do learners who carry out real research projects report or show better research skills afterwards?* [Students and teachers report that PRiSE research projects developed student skills, most often teamwork, research, data analysis, programming and presentation](../claims/prise-student-skills-development.md) [+W]
 
 ## Elements and limits
 

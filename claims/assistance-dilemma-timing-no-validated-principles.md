@@ -65,6 +65,6 @@ The article attributes this finding to prior work on productive failure; the rev
 
 ## Related Claims
 - [Immediate-feedback tutors allow learning from errors but deny learning from their downstream consequences](immediate-feedback-limits-downstream-error-learning.md) — related
-- [Scaffolding improves learning](scaffolding-improves-learning.md) — related
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — related
 - [The decisive empirical test of AI-augmented instruction frameworks is whether students retain representational competence when AI support is withdrawn](withdrawal-condition-ai-instruction-frameworks.md) — related
 - [A counting construction proves that synchronized global pacing can be insufficient when contexts need conflicting amounts of assisted practice](synchronized-global-pacing-insufficiency.md) — related

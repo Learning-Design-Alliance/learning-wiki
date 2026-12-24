@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Multiple representations improve learning
+title: "Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations"
 status: review
 generated:
   by: claude/unspecified
@@ -29,7 +29,7 @@ sources:
     rigour: "?"
 ---
 
-# Multiple representations improve learning
+# Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r1`, 1 review `r?` · `q2` · `i2` medium
@@ -64,7 +64,7 @@ This review addresses the "representation dilemma": students often must learn un
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does adding a second representation of the same idea help, and when?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **8 distinct studies** (4 causal, 2 review, 1 associational, 1 qualitative), `q2`–`q3`, 2 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does adding a second representation of the same idea help, and when?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **14 distinct studies** (7 causal, 3 review, 2 associational, 1 qualitative, 1 quant-synthesis), `q2`–`q4`, 3 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -76,6 +76,12 @@ This review addresses the "representation dilemma": students often must learn un
 | Douglas H. Clements 2013 | q2 · associational · r? | i? | [In 2nd grade, but not 1st, teachers demonstrating more representations of mathematical ide](more-representations-mathematical-ideas-higher-achievement.md) (supports) |
 | Higgin 2025 | q2 · qualitative · r2 | i? | [In a study of faculty and student perspectives on gateway math, multiple representations a](multiple-representations-aid-understanding-faculty-time.md) (supports) |
 | [Seth Bernstein 2026](https://doi.org/10.48550/arxiv.2606.28882) | q3 · causal · r2 | i? | [Diverse LLM explanations were associated with about 7.7% higher open-ended response accura](diverse-llm-explanations-higher-oe-accuracy-not-significant.md) (qualifies); [MCQ accuracy was high (above 87%) across all conditions with no significant difference bet](mcq-accuracy-no-significant-condition-difference.md) (qualifies); [Students reported similar perceived information quantity across conditions, indicating div](diverse-explanations-no-perceived-information-overload.md) (supports) |
+| [Zosia A. C. Krusberg 2007](https://doi.org/10.1007/s10956-007-9068-0) | q2 · review · r2 | i? | [Simultaneous multiple representations in educational technologies are associated with impr](multiple-representations-improve-conceptual-understanding.md) (supports) |
+| Carlson et al. 2012 | q3 · causal · r2 | i? | [Students in multiple graphical representation conditions show greater adjusted delayed pos](mgr-condition-delayed-posttest-association.md) (supports) |
+| [Revenga-Lozano 2026](https://doi.org/10.48550/arxiv.2601.09470) | q2 · associational · r2 | i? | [Among students with lower representational competence, using a diverse set of representati](competence-moderates-diverse-representation-benefit.md) (qualifies) |
+| [Rexigel 2026](https://doi.org/10.1103/b18l-zn9q) | q3 · causal · r2 | i? | [Adding an informationally redundant Dirac-notation equation or Bloch sphere to a multimedi](redundant-mer-no-posttest-accuracy-gain.md) (counts against) |
+| [Rexigel 2024](https://doi.org/10.1007/s10648-024-09958-y) | q2 / q4 · quant-synthesis · r? | i1; i? | [Learning with more than two representations raised performance over two representations wh](mer-benefits-depend-on-instructional-support.md) (qualifies); [Some studies found that presenting more than two representations negatively impacted learn](more-than-two-representations-negative-effects-low-prior-knowledge.md) (counts against) |
+| [Amy Bennett 2019](https://doi.org/10.1037/edu0000318) | q3 · causal · r2 | i? | [Learning number symbols from multiple concrete representations carries a cost compared wit](cost-of-multiple-concrete-representations.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -97,7 +103,7 @@ This review addresses the "representation dilemma": students often must learn un
 - [Expertise reversal effect](../theories/expertise-reversal-effect.md) — redundant representations can lose value as expertise grows
 - [Dual coding theory](../theories/dual-coding-theory.md) — the primary theoretical rationale for pairing verbal and visual formats
 - [In a qualitative case study of two student pairs, creating computational literature was associated with computational literacy development even when code modification was minor](creating-computational-literature-develops-computational-literacy.md) — related
-- [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — a broader claim this one bears on
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — a broader claim this one bears on
 - [Engineering physics undergraduates are more curious than they appear in lecture when given the chance to submit questions about interactive simulations](students-more-curious-than-lecture-appears.md) — related
 - [Instruction on scalar electric potential produces a pronounced dip in correct vector-based Newton's Third Law responses in E&M](scalar-instruction-interferes-with-vector-responses.md) — related
 - [The interference dip disappears once instruction returns to vector-based topics such as magnetic fields](interference-disappears-when-vector-instruction-resumes.md) — related

@@ -47,7 +47,9 @@ Multinomial logistic regression analysis of scoring deviations (AI score minus e
 
 ## Related Claims
 
-- [LLM grading performance relative to human graders is mixed: comparable in 12 reviewed cases, worse in 11, with the strongest alignment on short, straightforward tasks](llm-grading-mixed-against-human-raters.md) — the general claim this finding bears on, with the studies behind it
+- [Large language models scoring ten NAEP maths items showed no meaningful demographic bias relative to human scores](no-meaningful-demographic-bias-naep-scoring-models.md) — the general claim this finding bears on, with the studies behind it
+
+- [In a review of 42 studies, generative AI graded comparably to humans in 12 comparisons and worse in 11](llm-grading-mixed-against-human-raters.md) — the general claim this finding bears on, with the studies behind it
 - [Higher linguistic quality shows no consistent association with overestimation of conceptual understanding by AI-based scoring](no-consistent-linguistic-overestimation-ai-scoring.md) — related
 - [In one study of five LLMs scoring 60 undergraduate essays on IELTS rubric dimensions, systematic underestimation of human scores was the dominant bias trend, with some models also compressing scores into a narrow range](llm-essay-scoring-systematic-underestimation.md) — related
 - [On one physics explanation task, eleven AI scoring approaches matched the expert score 67% to 78% of the time; trained classifiers erred more often by scoring too high, and two GPT models by scoring too low](ml-overestimates-llm-underestimates-pattern.md) — related

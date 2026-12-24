@@ -63,8 +63,9 @@ Focus group evidence: a biweekly 20-minute single-tool session was reported to y
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Time constraints are among the most frequently cited barriers to CPD implementation](cpd-time-constraints-barrier.md) — the general claim this finding bears on, with the studies behind it
 - [Technology implementation in higher education depends on individual initiative rather than institutional systems, with governance structures rarely including those responsible for implementation](implementation-depends-on-individual-initiative-not-systems.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — possibly the same claim (merge candidate)
 - [Small school contexts may both enable and constrain professional communities: collegiality rises but heavy workloads make collective instructional focus difficult](small-school-contexts-enable-and-constrain-communities.md) — related

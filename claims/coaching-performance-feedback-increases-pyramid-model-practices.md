@@ -44,8 +44,9 @@ Single-case multiple probe design across three sets of Pyramid Model practices r
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher coaching programs improve teachers' instructional practice by a pooled 0.49 SD across 43 causal studies](coaching-pooled-instruction-effect-0-49-sd.md) — the general claim this finding bears on, with the studies behind it
 - [Coaching on specific practices improved teachers' global fidelity of Pyramid Model implementation as measured by the TPOT](tpot-global-scores-improve-with-targeted-coaching.md) — related
 - [Three preschool teachers kept using Pyramid Model practices after coaching on them ended, two of them with brief reminders](pyramid-practice-maintenance-after-coaching-ends.md) — related
 - [Generalization of coached Pyramid Model practices to untrained activities was mixed across the three teachers](mixed-generalization-of-coached-practices.md) — related

@@ -43,8 +43,9 @@ Classical test and item analysis of the posttest (Figure 5 shows missing percent
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Alpha of knowledge tests is substantially related to the number of items in the test](knowledge-test-alpha-test-length.md) — the general claim this finding bears on, with the studies behind it
 - [Scaffolding and feedback during the posttest produced slightly worse global understanding performance than no scaffolding, so learning potential could not be assessed](scaffolding-deteriorated-posttest-global-understanding.md) — related
 - [Adaptive testing yields better measurement precision than a fixed-form test of the same length](adaptive-testing-beats-fixed-form-precision-same-length.md) — related
 - [Adaptive testing yields more precise achievement-level estimates than conventional classroom tests while using fewer items](adaptive-testing-more-precise-achievement-measurement.md) — related

@@ -43,7 +43,8 @@ The commentary cites the Klauer and Phye (2008) review, reporting that "a review
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cognitive training produces no far-transfer effect once publication bias and control-group type are corrected for](cognitive-training-far-transfer-null.md) — the general claim this finding bears on, with the studies behind it
 - [Training effects varied by inductive reasoning process: all processes except Cross classification developed significantly, with the largest effects in Recognizing and Differentiating relationships](process-level-training-effects-cross-classification-exception.md) — related
 - [Across studies, high solution rates in the initial problem-solving phase co-occur with beneficial PS-I effects and low rates with no beneficial effects, a cross-study pattern not yet tested in a shared sample](solution-rate-moderates-ps-i-benefits.md) — related

@@ -63,8 +63,9 @@ Proportional similarity analysis of Survey 3 answer-choice distributions: averag
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A theoretical review of earlier behavioural and brain-imaging work argues that learning science suppresses earlier intuitions rather than replacing them](alternative-conceptions-persist-coexist.md) — the general claim this finding bears on, with the studies behind it
 - [Students misinterpret what spectra indicate, including temperature, composition, and distance information](spectra-interpretation-misconceptions.md) — related
 - [Students commonly attribute spiral galaxy structure to matter swirling into a central black hole](spiral-arms-black-hole-misconception.md) — related
 - [Students misinterpret color differences between elliptical and spiral galaxies, including as Doppler redshift and blueshift](galaxy-color-redshift-misconception.md) — related

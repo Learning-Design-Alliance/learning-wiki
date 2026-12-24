@@ -63,6 +63,18 @@ Summarizing all three excerpts, the authors write that events are described "in 
 
 > "The details are there, but the mideas are largely missing."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do textbooks leave out the links and main ideas that would show learners how the content fits together?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 theoretical, 1 qualitative), `q1`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Armbruster 1982 | q1 · theoretical · r2 | i? | this claim |
+| Armbruster 1984 | q1 · qualitative · r2 | i? | [Answering history explanation questions often requires causal inferences because causal re](causal-links-implicit-in-history-textbooks.md) (supports) |
+| [Alfred Ziegler 2007](https://doi.org/10.48550/arxiv.0708.0988) | q1 · theoretical · r3 | i? | [Textbook derivations of the Lorentz transformation often do not show which parts rest on w](textbooks-fail-postulate-attribution.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

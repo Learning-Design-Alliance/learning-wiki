@@ -43,11 +43,12 @@ Subgroup analysis of the same two-school quasi-experiment, reported in the resul
 
 ## Discussion
 
-
 ## Learner Variables
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](cbl-positive-overall-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Overall, students taught fractions with the PMRI approach show significantly better achievement and improvement of mathematics reasoning ability than students taught by conventional learning](pmri-fraction-reasoning-better-than-conventional.md) — related
 - [There is no interaction between learning approach (SSML vs CL) and mathematical prior knowledge (upper, middle, low) on enhancement of MPSA](no-interaction-approach-mpk-mpsa.md) — related
 - [Students' answers to a shaded-region fraction problem improved in quality after PMRI-based learning with concrete objects](pmri-qualitative-answer-improvement-shaded-region.md) — related

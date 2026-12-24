@@ -43,8 +43,9 @@ Secondary outcome in the three-group randomized trial: adherence to the correct 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Animation produces a small overall learning advantage over static graphics in multimedia instruction](animation-small-overall-advantage-over-static-graphics.md) — the general claim this finding bears on, with the studies behind it
 - [Animated-media instruction (video or animation-enriched VP) yields better adherence to temporal demands of PBLS than static-media VP in a randomized trial](animated-media-better-temporal-demands-pbls.md) — related
 - [Animation-enriched virtual patients produce more overall 'competent' PBLS ratings than video instruction, which outperforms static-media VP](animation-enriched-vp-more-competent-ratings-pbls.md) — related
 - [Animation-enriched VP yields superior procedural quality compared with static-media VP, while video instruction does not differ from either](animation-enriched-vp-procedural-quality-pbls.md) — related

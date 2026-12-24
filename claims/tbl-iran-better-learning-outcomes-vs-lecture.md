@@ -64,6 +64,8 @@ Quasi-experimental nursing study reported in the review: after a single 8-hour T
 Problems in the article itself, found on checking this page against it: For Faramarzi 2025 the review's text says TBL beat seminar-based learning (P = .04), but its Table 1 shows post-test means of 13.075 (TBL) and 16.60 (seminar).
 
 ## Related Claims
+
+- [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [TBL produces significantly higher academic knowledge or clinical performance scores than LBL in nursing students across all seven trials reporting these outcomes](tbl-higher-academic-knowledge-clinical-performance-nursing.md) — related
 - [TBL outperforms lecture-based learning on short-term cognitive outcomes such as theoretical exam performance](tbl-superior-lecture-short-term-cognitive.md) — a broader claim this one bears on
 - [In one medical ethics clerkship study, TBL groups outscored lecture groups at 1 and 2 years, although end-of-clerkship scores did not differ significantly](tbl-improves-ethics-knowledge-retention.md) — related

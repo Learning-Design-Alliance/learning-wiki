@@ -62,8 +62,9 @@ Cross-transfer contrasts in the Year 3 RCT: the multiplicative component transfe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Schema-based instruction significantly improves seventh-grade students' proportional problem solving at posttest compared with business-as-usual instruction](sbi-improves-proportional-problem-solving-posttest.md) — the general claim this finding bears on, with the studies behind it
 - [Schema-based multiplicative word-problem instruction transfers to additive word problems, but additive instruction does not transfer to multiplicative problems](multiplicative-word-problem-instruction-superior.md) — possibly the same claim (merge candidate)
 - [Schema-based word-problem intervention improves multiplicative fraction word-problem solving, with no advantage of the explaining component on that outcome](word-problem-intervention-improves-fraction-word-problems.md) — related
 - [One study reports that hierarchical top-down schema-based instruction improved novices' transfer more than single-level or conventional instruction](hierarchical-schema-instruction-transfer.md) — related

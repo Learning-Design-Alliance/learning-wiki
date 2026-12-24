@@ -61,8 +61,11 @@ The same within-class experiment reports that "these differences are statistical
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a self-regulated MOOC, spacing study across more sessions predicts higher unit quiz performance within participants](self-regulated-spacing-predicts-mooc-quiz-performance.md) — the general claim this finding bears on, with the studies behind it
+
+- [Research findings show that various types of learning benefit from spaced study, with demonstrations of these benefits in educational settings](spacing-benefits-diverse-learning-educational-settings.md) — the general claim this finding bears on, with the studies behind it
 - [The counting days treatment's benefit for exam scores is mediated almost entirely by the number of days practiced, not the number of questions](spacing-days-mediate-exam-benefit.md) — related
 - [The spacing incentive benefits lower-GPA students more, nearly equalizing exam performance across prior GPA levels](counting-days-benefits-lower-gpa-students.md) — related
 - [Counting days incentive strongly increases the number of days of practice in both a within-class and a between-instructor experiment](counting-days-increases-practice-days.md) — related

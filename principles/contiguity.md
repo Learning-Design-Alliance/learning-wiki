@@ -145,6 +145,7 @@ Taken together: for learners new to complex material, words placed with and time
 - Does placing words with the pictures they describe, in space and in time, improve learning, and by how much? [Presenting related material contiguously in space and time yields large learning benefits](../claims/contiguity-spatial-temporal-large-learning-benefits.md) [+M]
 - For which material, media and testing conditions is integration worth most? [The learning benefit of increasing integration is substantially larger for high element interactivity material](../claims/element-interactivity-moderates-contiguity-effect.md) [~M]
 - Does integration keep helping as learners gain expertise? [Multimedia principles benefit novices](../claims/expertise-reversal-effect.md) [~M]
+- *Do captions help language learners understand and learn from video?* [Captions improve second-language learners' comprehension and vocabulary from video, by a large amount on average but with wide variation between studies](../claims/captioning-second-language-videos-large-benefits.md) [+M]
 
 ## Further evidence, not yet read against this model
 

@@ -43,11 +43,12 @@ Meta-analytic moderator analysis of educational level across the included effect
 
 ## Discussion
 
-
 ## Learner Variables
 - [Age and Developmental Stage](../learner-variables/age-and-developmental-stage.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Animation produces a small overall learning advantage over static graphics in multimedia instruction](animation-small-overall-advantage-over-static-graphics.md) — the general claim this finding bears on, with the studies behind it
 - [Classroom retrieval practice effect sizes vary by education level, largest in middle school and smallest at undergraduate level](education-level-moderator-middle-school-largest.md) — a narrower finding that bears on this claim
 - [Dynamic visualizations show a small average benefit over static visualizations, with gender among the moderators](dynamic-vs-static-visualization-meta-analysis-small-benefit.md) — a broader claim this one bears on
 - [The effect of computer-based teaching on academic success differs significantly by grade level, with the largest effect in secondary schools (ES = 1.31) and the smallest in primary schools (ES = .66)](cbt-effect-differs-by-grade-level-secondary-largest.md) — related

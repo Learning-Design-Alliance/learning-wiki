@@ -43,8 +43,9 @@ Think-aloud study of 30 Greek-Cypriot 6th graders reading authentic own-side and
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prior belief significantly biased argument evaluations, with a mean standardized prior-belief beta weight of .151 significantly different from zero](prior-belief-bias-aet.md) — the general claim this finding bears on, with the studies behind it
 - [Reading the own-side account elicited more valid elaborative inferences, relevant associations, consequences-for-present statements and evaluative comments, while the other-side account elicited more invalid inferences](own-side-text-deeper-processing-other-side-invalid-inferences.md) — related
 - [After an argumentation programme, some pupils moved from one-sided to two-sided comments on a contested history, but the changes in comment counts were small and not significant](shift-to-two-sided-reasoning-after-intervention.md) — related
 - [Cognitive processing differs by text type: participants engaged in more epistemic processing, meta-comprehension, and coherence-based processing when reading the other-side text than the own-side text](differential-processing-own-other-side-texts.md) — related

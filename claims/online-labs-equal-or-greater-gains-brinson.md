@@ -43,8 +43,11 @@ The review reports Brinson's (2015) synthesis of empirical comparisons of online
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
+
+- [Fourth- and fifth-graders taught to design unconfounded experiments with physical or virtual materials did not differ reliably when the instruction was the same](physical-virtual-materials-equal-cvs-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Effect sizes for inquiry-based biology labs appear greatest in introductory courses and course-based research experiences, with the largest gains in disciplinary content knowledge](inquiry-lab-effect-sizes-greatest-introductory-research.md) — related
 - [Virtual laboratories match physical laboratories on conceptual mastery, with domain-specific advantages and disadvantages](virtual-matches-physical-conceptual-mastery.md) — possibly the same claim (merge candidate)
 - [Students using simulations achieve conceptual understanding similar to students in hands-on labs when both can manipulate variables](simulation-similar-conceptual-understanding-zacharia.md) — related

@@ -44,8 +44,9 @@ Quasi-experimental pretest posttest non-equivalent control group study with four
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Junior secondary students taught science with examples and analogies from home scored higher in basic science than students taught with school science activities only](home-related-science-activities-improve-basic-science-performance.md) — related
 - [In a 30-student pilot trial, junior secondary students taught Basic Science with laboratory-based pedagogy had higher adjusted posttest scores than those taught with conventional teacher-centred instruction](lbp-improves-basic-science-achievement.md) — related
 - [Junior secondary students taught Basic Science with a self-regulated learning approach scored higher than conventionally taught students in another school, with no reliable difference in the advantage between boys and girls](no-method-gender-interaction-basic-science.md) — possibly the same claim (merge candidate)

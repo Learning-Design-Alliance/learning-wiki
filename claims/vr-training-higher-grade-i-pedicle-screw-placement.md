@@ -49,7 +49,7 @@ Random-effects meta-analysis of six RCTs comparing VR simulator training with tr
 - [VR simulator training reduces minor cortical breaches (Grade II placements) in pedicle screw insertion](vr-training-reduces-grade-ii-pedicle-breaches.md) — related
 - [VR-trained trainees show shorter screw penetration distances and fewer displaced screws per resident](vr-training-shorter-penetration-fewer-displaced-screws.md) — related
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
-- [High authenticity simulations show higher effects than low authenticity simulations](high-authenticity-simulations-higher-effects.md) — related
+- [High-authenticity simulations show larger average effects than low-authenticity ones across studies, but direct trials of realistic against simple manikins give mixed results](high-authenticity-simulations-higher-effects.md) — related
 - [VR simulation training improves orthopaedic trainees' technical proficiency and shortens operative times](vr-simulation-improves-ortho-technical-proficiency.md) — a broader claim this one bears on
 - [In thyroid surgery training, virtual-reality simulation gave faster task completion and higher technical-skill scores than textbook learning in one small randomised trial, and simulators were rated as realistic](simulation-vr-improves-thyroid-surgery-technical-performance.md) — related
 - [IMR-SS trainees achieve significantly higher pedicle screw placement completion rates than digital-textbook trainees in an unassisted assessment session](imr-ss-higher-completion-rate-assessment.md) — a narrower finding that bears on this claim

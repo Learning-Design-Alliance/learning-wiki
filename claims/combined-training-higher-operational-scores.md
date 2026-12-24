@@ -44,8 +44,9 @@ Operational assessment of inlay preparation on extracted first premolars, scored
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A narrative review reports that combining real and virtual experiments beats real experiments alone, with one study of 202 secondary students as its quoted example](combined-real-virtual-labs-outperform-single-modes.md) — the general claim this finding bears on, with the studies behind it
 - [Combined virtual-simulation and jaw-model training yields higher second theoretical examination scores than either method alone, with Group V-J best](combined-training-higher-second-theoretical-scores.md) — related
 - [After operation training, second theoretical scores improved significantly over the first in the combined groups (V-J and J-V, P < 0.0001)](operation-training-improved-theoretical-scores-combined-groups.md) — related
 - [Combined virtual-jaw training produces higher supragingival scaling operation process scores than jaw-model or virtual-reality training alone](combined-training-higher-operation-process-scores.md) — related

@@ -108,7 +108,7 @@ Assessment is the structured collection of evidence about learner understanding,
 ## The evidence by question
 - *Does using assessment evidence during instruction raise achievement compared with the usual teaching?* [Assessment for learning improves achievement](../claims/assessment-for-learning-improves-achievement.md) [+S]
 - *Should learners assess each other's work, and does it need a rubric or script?* [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](../claims/peer-assessment-improves-performance.md) [+M]
-- *Should learners assess their own work, and can their self-ratings be trusted?* [Self Assessment Improves Self Regulated Learning](../claims/self-assessment-improves-self-regulated-learning.md) [+M]
+- *Should learners assess their own work, and can their self-ratings be trusted?* [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](../claims/self-assessment-improves-self-regulated-learning.md) [+M]
 
 ## Related Elements
 - [Formative Assessment](formative-assessment.md)

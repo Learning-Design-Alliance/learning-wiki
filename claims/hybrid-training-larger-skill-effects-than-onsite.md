@@ -41,6 +41,29 @@ Subgroup analysis of nine studies (15 comparisons; 1249 participants) examining 
 
 > "The effect sizes varied between the two subgroups (Chi2 = 11.32, p < 0.001; Figure 7), with the hybrid subgroup having a larger effect size (SMD = 0.90, 95% CI = 0.67, 1.14) than the onsite subgroup (SMD = 0.44, 95% CI = 0.29, 0.58)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can a blended course teach hands-on skills as well as, or better than, face-to-face training?* This table gathers the studies behind this claim and the 14 narrower claims that bear on it: **14 distinct studies** (13 causal, 1 quant-synthesis), `q2`–`q3`, 5 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Pumsopa 2025](https://doi.org/10.1111/ijn.70090) | q3 · quant-synthesis · r3 | i? | this claim |
+| [Wenhu Chen 2025](https://doi.org/10.1186/s12909-025-08327-9) | q3 · causal · r2 | i3 | [Blended laboratory instruction improves laboratory skills scores versus traditional teachi](blended-lab-instruction-improves-biochemistry-laboratory-skills.md) (supports) |
+| [He Zhicheng 2024](https://doi.org/10.1186/s12909-024-05730-6) | q2 / q3 · causal · r2 | i? | [Blended teaching produced higher total OSCE scores than traditional offline teaching in a ](blended-teaching-higher-osce-total-clinical-skills.md) (supports); [Blended teaching's advantage was smaller for practice-demanding skills (CPR, puncture oper](blended-teaming-advantage-smaller-practice-demanding-skills.md) (qualifies) |
+| [Saniee Nadia 2026](https://doi.org/10.1186/s12909-026-09985-z) | q3 · causal · r3 | i3 | [Blended learning (virtual flipped classroom plus demonstration) achieves higher laboratory](blended-learning-higher-laboratory-ospe-immunohematology.md) (supports) |
+| [Liu Weichu 2021](https://doi.org/10.1002/nop2.914) | q2 · causal · r2 | i2 | [CoI-based blended learning improved nursing students' total practical ability score for ma](coi-blended-learning-practical-ability-total.md) (supports) |
+| [Zhang Wang 2025](https://doi.org/10.1080/10872981.2025.2579396) | q2 · causal · r2 | i3 | [Students taught with a blended MOOC-virtual simulation model scored higher on a Structured](mooc-virtual-simulation-higher-clinical-skills-assessment-scores.md) (qualifies) |
+| [Koch R 2025](https://doi.org/10.2196/62666) | q3 · causal · r2 | i? | [First-year medical students who completed an integrated blended-learning course scored hig](integrated-blended-learning-improves-shoulder-exam-performance.md) (supports) |
+| [Bergmans E 2023](https://doi.org/10.1186/s13049-023-01127-4) | q3 · causal · r2 | i3 | [Two days after teaching, the blended approach produced significantly better skill retentio](blended-approach-better-two-day-retention-pelvic-binder.md) (supports) |
+| [Wang T 2024](https://doi.org/10.1097/md.0000000000037947) | q3 · causal · r1 | i? | [Blended BOPPPS–SPOC training produced significantly shorter operation time than traditiona](blended-boppps-spoc-shorter-operation-time.md) (supports) |
+| [Butennandt L 2026](https://doi.org/10.1186/s12909-026-08914-4) | q3 · causal · r2 | i? | [A blended-learning ultrasound curriculum with 4-hour face-to-face teaching is non-inferior](blended-ultrasound-non-inferior-osce.md) (counts against) |
+| [Bock Anna 2021](https://doi.org/10.1186/s12909-021-02569-z) | q3 · causal · r1 | i? | [Blended learning is as effective as face-to-face lecture and e-learning alone for acquirin](blended-equal-practical-skills-local-anaesthesia.md) (counts against) |
+| [Peng Shuang 2026](https://doi.org/10.1038/s41598-026-67817-y) | q3 · causal · r2 | i? | [Blended learning produced no significant difference in practical skills scores or teaching](blended-learning-no-difference-practical-skills-satisfaction.md) (counts against) |
+| [Siebert JN 2022](https://doi.org/10.1111/nicc.12713) | q3 · causal · r2 | i? | [Providers exposed to blended learning show a non-significant trend toward fewer median tot](blended-learning-fewer-total-defibrillator-errors-trend.md) (qualifies) |
+| [Kho Madeleine Huei Tze 2018](https://doi.org/10.1186/s12873-018-0152-y) | q3 · causal · r2 | i? | [Degree of pre-test to post-test score increment did not differ significantly between blend](bl-noninferior-score-increment-vs-f2fl-airway.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

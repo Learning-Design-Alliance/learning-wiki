@@ -63,11 +63,14 @@ In the same children, receptive means rose from 118.7 to 133.8 in the experiment
 
 ## Discussion
 
-
 ## Learner Variables
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Linguistic comprehension programs raise children's general vocabulary only slightly (g = 0.13), probably too little to close the vocabulary gap](vocabulary-programs-insufficient-to-close-vocabulary-gap.md) — the general claim this finding bears on, with the studies behind it
+
+- [Dialogic Reading Improves Language Outcomes](dialogic-reading-improves-language-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [In a three-week pilot with 23 preschoolers, adding animated e-books to printed picture books made no reliable difference to the vocabulary children used when retelling the stories](ebook-vocabulary-growth-both-groups-no-treatment-difference.md) — related
 - [Spanish-speaking preschoolers in classrooms using interactive read-alouds and vocabulary games gained more Spanish expressive vocabulary than children in comparison classrooms, with no reliable difference in English](link-prepost-vocabulary-gains-spanish-english.md) — related
 - [Spanish-speaking preschoolers whose mothers also read aloud interactively and played vocabulary games at home gained more Spanish expressive vocabulary than classmates who had the programme only at preschool, in a comparison with six self-selected families](home-plus-preschool-beats-preschool-only-spanish.md) — related

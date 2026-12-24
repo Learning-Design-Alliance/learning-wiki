@@ -43,8 +43,9 @@ Study 2 is a cross-sectional association: preservice teachers rated how much mic
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teachers with more positive multicultural attitudes and higher perspective taking abilities report engaging more frequently in both culturally and socially sensitive teaching](teacher-attitudes-perspective-taking-linked-crt.md) — the general claim this finding bears on, with the studies behind it
 - [Preservice teachers' ability to attend and interpret ethnic microaggressions replicates in a within-subject design (Study 2)](microaggression-noticing-replicates-study2-within-subject.md) — related
 - [Empathy is not related to preservice teachers' noticing of ethnic microaggressions](empathy-not-related-to-microaggression-noticing.md) — related
 - [Preservice teachers project stronger negative effects on students' school belonging as microaggressions become more blatant (Study 1)](projected-school-belonging-harm-increases-with-blatancy-study1.md) — related

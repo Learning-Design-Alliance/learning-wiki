@@ -43,8 +43,9 @@ Meta-analysis pooling continuous knowledge-score data from 22 of the 30 included
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [CBL significantly increases comprehensive ability scores compared with LBL (SMD=2.91)](cbl-increases-comprehensive-ability-scores.md) — related
 - [CBL significantly increases skill scores compared with LBL (SMD=1.22)](cbl-increases-skill-scores-chinese-dental.md) — related
 - [CBL produces significantly higher exam scores than LBL in pharmacy education (SMD = 0.58)](cbl-higher-exam-scores-than-lbl-pharmacy.md) — related

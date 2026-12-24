@@ -65,6 +65,110 @@
         [
           "generating-solutions-beats-studying-peer-failures",
           "~"
+        ],
+        [
+          "exp2-explicit-first-superior-similar-and-transfer",
+          "-"
+        ],
+        [
+          "no-posttest-differences-mvc-convergence",
+          "-"
+        ],
+        [
+          "di-ps-outperforms-ps-di-supplier-reasoning-criteria",
+          "-"
+        ],
+        [
+          "overall-problem-solving-performance-no-significant-difference",
+          "~"
+        ],
+        [
+          "pf-outperformed-di-variance-conceptual-transfer",
+          "+"
+        ],
+        [
+          "solution-rate-moderates-ps-i-benefits",
+          "~"
+        ],
+        [
+          "pf-effect-not-replicated-non-stem-research-methods",
+          "-"
+        ],
+        [
+          "micro-productive-failure-improves-isomorphic-procedural-problems",
+          "~"
+        ],
+        [
+          "input-timing-no-effect-knowledge-case-comparison",
+          "-"
+        ],
+        [
+          "pf-no-advantage-young-students-conceptual-knowledge",
+          "-"
+        ],
+        [
+          "exploration-first-versus-instruction-first-sequencing-mixed",
+          "~"
+        ],
+        [
+          "icc-greater-ratio-transfer",
+          "+"
+        ],
+        [
+          "telling-first-reduces-deep-structure-recall",
+          "+"
+        ],
+        [
+          "equal-word-problem-proficiency",
+          "~"
+        ],
+        [
+          "invention-vs-tell-and-practice-learning-performance",
+          "~"
+        ],
+        [
+          "procedural-knowledge-unaffected-by-order",
+          "~"
+        ],
+        [
+          "solve-before-instruct-better-conceptual-knowledge",
+          "+"
+        ],
+        [
+          "pf-beats-di-complex-systems-explanatory-knowledge",
+          "+"
+        ],
+        [
+          "ps-i-beats-i-ps-near-transfer-low-prior-knowledge",
+          "+"
+        ],
+        [
+          "exploration-first-transfer-mvc-reasoning",
+          "+"
+        ],
+        [
+          "instruction-order-no-effect-math-equivalence-second-grade",
+          "-"
+        ],
+        [
+          "ps-i-no-effect-conceptual-bayesian-replication",
+          "-"
+        ],
+        [
+          "i-ps-beats-ps-i-near-transfer-higher-prior-knowledge",
+          "-"
+        ],
+        [
+          "exp1-explicit-first-superior-similar-questions",
+          "-"
+        ],
+        [
+          "practice-problems-favor-ps-i-first-worksheets",
+          "~"
+        ],
+        [
+          "worked-example-preparation-higher-transfer-than-inventing",
+          "-"
         ]
       ]
     },
@@ -94,6 +198,128 @@
         ],
         [
           "failure-driven-scaffolding-higher-quality-constructive-reasoning",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "psi-procedural-knowledge-null-pooled-effect",
+      "question": "Does attempting a problem before instruction leave learners any better or worse at carrying out the procedure?",
+      "members": [
+        [
+          "procedural-knowledge-unaffected-by-order",
+          "+"
+        ],
+        [
+          "ps-i-no-effect-procedural-bayesian",
+          "+"
+        ],
+        [
+          "equal-word-problem-proficiency",
+          "+"
+        ],
+        [
+          "no-condition-effect-procedural-knowledge",
+          "+"
+        ],
+        [
+          "instruction-first-better-procedural-fluency",
+          "-"
+        ],
+        [
+          "micro-productive-failure-improves-isomorphic-procedural-problems",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "psi-effect-increases-with-grade-level",
+      "question": "Does attempting a problem first pay off less for children in the early grades than for older learners?",
+      "members": [
+        [
+          "instruction-order-no-effect-math-equivalence-second-grade",
+          "+"
+        ],
+        [
+          "pf-no-advantage-young-students-conceptual-knowledge",
+          "+"
+        ],
+        [
+          "exp1-explicit-first-superior-similar-questions",
+          "+"
+        ],
+        [
+          "solve-before-instruct-better-conceptual-knowledge",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "vf-high-as-effective-as-pf",
+      "question": "Before instruction, does looking at other people's failed attempts teach as much as failing at the problem yourself?",
+      "members": [
+        [
+          "cvs-error-type-no-posttest-differences",
+          "+"
+        ],
+        [
+          "vf-process-outperforms-pf-conceptual-knowledge",
+          "~"
+        ],
+        [
+          "prior-knowledge-moderates-vf-process-vs-pf",
+          "~"
+        ],
+        [
+          "generating-solutions-beats-studying-peer-failures",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "rsm-diversity-correlates-with-pf-learning",
+      "question": "Do learners who produce more, or better, attempts before instruction learn more from it?",
+      "members": [
+        [
+          "inventive-production-strongest-predictor-pf-learning",
+          "+"
+        ],
+        [
+          "quantity-relevance-solution-attempts-correlate-conceptual-knowledge",
+          "+"
+        ],
+        [
+          "canonical-components-correlate-conceptual-knowledge",
+          "~"
+        ],
+        [
+          "pf-solution-quality-correlation-individual-only",
+          "~"
+        ],
+        [
+          "solution-attempts-not-correlated-with-conceptual-knowledge",
+          "-"
+        ],
+        [
+          "inventing-failure-unproductive-no-transfer-correlation",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "prior-knowledge-sequence-relationship-not-straightforward",
+      "question": "Can a learner's prior knowledge or achievement tell you whether to let them attempt the problem first?",
+      "members": [
+        [
+          "prior-achievement-small-or-no-effect-pf-posttest",
+          "+"
+        ],
+        [
+          "giftedness-instruction-interaction-significant",
+          "~"
+        ],
+        [
+          "pf-largest-gain-low-achievers-midterm",
           "~"
         ]
       ]

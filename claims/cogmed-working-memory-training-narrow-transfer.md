@@ -62,11 +62,14 @@ The review reports that in three CogMed studies, "controls who played the same t
 
 ## Discussion
 
-
 ## Learner Variables
 - [Working Memory](../learner-variables/working-memory.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Cognitive training produces no far-transfer effect once publication bias and control-group type are corrected for](cognitive-training-far-transfer-null.md) — the general claim this finding bears on, with the studies behind it
+
+- [Increasing-difficulty training benefited transfer when difficulty increased adaptively but cost transfer when increased in fixed steps](id-adaptive-benefit-fixed-cost.md) — the general claim this finding bears on, with the studies behind it
 - [Computer-based training reliably improves children's working memory and reasoning, but computerized training has not succeeded in improving 4- to 6-year-olds' inhibitory control](computerized-training-wm-reasoning-not-young-inhibition.md) — reports the opposite
 - [Transfer from computer-based working-memory and reasoning training in children is narrow: gains stay within the trained domain](narrow-transfer-computerized-ef-training.md) — a broader claim this one bears on
 - [EF training demands must keep increasing as children improve, or few gains will be seen](progressive-challenge-ef-training.md) — a broader claim this one bears on

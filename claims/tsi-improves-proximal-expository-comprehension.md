@@ -41,6 +41,18 @@ Meta-analysis of 40 studies yielding 170 effect sizes, analyzed with robust vari
 
 > "The average weighted effect size across the 45 studies was 0.57, 95% CI [0.39, 0.76] in the RVE model."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching the structure of informational texts improve comprehension of them, and how far does the gain reach?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **3 distinct studies** (2 quant-synthesis, 1 causal), `q3`–`q4`, 3 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Hebert 2016](https://doi.org/10.1037/edu0000082) | q3 · quant-synthesis · r2 | i2; i1; i?; i0 | this claim; [Effects of text structure instruction are maintained over time (g = 0.57 at delayed postte](tsi-maintenance-temporal-transfer.md) (supports); [Effects of text structure instruction are significantly smaller when compared to competing](tsi-effects-tempered-competing-treatments.md) (qualifies); [Text structure instruction shows larger effects in studies that teach more text structures](tsi-moderators-structures-and-writing.md) (qualifies); [Near-transfer of text structure instruction to untaught text structures is uncertain (g = ](tsi-near-transfer-untaught-structure-nonsignificant.md) (qualifies); [Far-transfer to norm-referenced general reading comprehension is small and inconsistent (g](tsi-far-transfer-small-inconsistent.md) (qualifies) |
+| gsrt-45-1 | q3 · causal · r3 | i1; i2 | [In the grades 4-5 cluster RCT, ITSS produced statistically significant positive effects on](itss-grade45-rct-comprehension-gains.md) (supports); [In the grade 7 cluster RCT, ITSS produced statistically significant positive effects on al](itss-grade7-rct-comprehension-gains.md) (supports) |
+| [Peng Peng 2023](https://doi.org/10.3102/00346543231171345) | q4 · quant-synthesis · r? | i3 | [In a network meta-analysis, teaching main idea, text structure and retell together ranked ](mtr-combination-highest-ranked-strategy-combination.md) (qualifies); [No single reading comprehension strategy proved strongest for struggling readers; taught a](no-single-strongest-strategy.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: The untaught-structure transfer result is called non-significant in the text, but Table 8 prints p = .048 with a 95% CI of 0.007 to 1.23, and the abstract calls it effective. The text also gives 45 studies for a pooled estimate that Table 5 bases on 40.
 

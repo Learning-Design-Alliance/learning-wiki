@@ -72,7 +72,7 @@ Both findings come from one conference-paper synthesis (Guskey & Gates 1985). Th
 
 ## Related Claims
 
-- [Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group](mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) — the general claim this finding bears on, with the studies behind it
+- [Across studies, larger mastery learning effects go with group pacing, higher standards and locally made tests, but one trial found no effect of the standard](mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) — the general claim this finding bears on, with the studies behind it
 - [Group-based mastery learning programs yield positive achievement effects in every included study, but effect sizes vary so widely that an average was deemed inappropriate](group-mastery-positive-achievement-all-studies.md) — related
 - [At one of the City Colleges of Chicago, mastery learning sections had higher earned credit rates than non-mastery sections of the same course in eight of nine courses](mastery-learning-higher-earned-credit-rates.md) — related
 - [Group-based mastery learning improves retention of learned material, with an average effect size of .62 across four studies](mastery-improves-retention.md) — related

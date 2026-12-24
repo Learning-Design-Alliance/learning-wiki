@@ -64,7 +64,7 @@ Focus group vignette in which teachers described difficulty fitting OpenSciEd wo
 
 ## Related Claims
 
-- [Effective implementation of formative assessment is hindered by its complexity, summative-assessment pressure, and teachers' negative early experiences](formative-assessment-implementation-barriers.md) — the general claim this finding bears on, with the studies behind it
+- [Formative assessment is demanding to carry out, and adjusting later teaching from its information is very difficult, one article on secondary mathematics reports](formative-assessment-implementation-barriers.md) — the general claim this finding bears on, with the studies behind it
 - [Teachers find Ecree's feedback less useful when it does not align with their typical content sequence and grading standards](ecree-feedback-less-useful-when-misaligned.md) — related
 - [Feedback improves learning by a medium amount on average, but its effect varies widely with the information it carries, and a substantial share of feedback effects are negative](feedback-improves-learning.md) — related
 - [Sesame Street is presented as a model of research-based educational media whose curriculum-plus-formative-and-summative-research model drove measurable impact](sesame-street-research-model-example.md) — related

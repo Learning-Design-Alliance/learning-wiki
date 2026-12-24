@@ -62,11 +62,12 @@ Subgroup analysis of intervention duration: the shortest interventions had the l
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Meta-analysis attributes a medium effect of ICT use on learning that dissipates and vanishes in studies assessing intervals longer than a year](ict-learning-medium-effect-vanishes-beyond-one-year.md) — the general claim this finding bears on, with the studies behind it
 - [Board games showed the largest effect size among game types (ES = 1.455), significantly outperforming the other game types](board-games-highest-effect-size.md) — related
 - [Computer-based and mobile digital games both significantly enhanced STEM learning, with no significant difference between the two platforms](gaming-platform-computer-mobile-no-difference.md) — related
-- [Digital game-based learning benefited primary education most, with a large effect (ES = 0.835) significantly exceeding secondary and higher education](primary-education-largest-dgbl-effect.md) — related
+- [In a meta-analysis of digital game-based STEM learning, the effect was largest in primary education (ES = 0.835, against 0.487 and 0.492 in secondary and higher education), but the overall test of differences between levels was not significant](primary-education-largest-dgbl-effect.md) — related
 - [Creative drama's effect on achievement does not significantly differ by implementation period (QB = 7.63, df = 4, p > .05), though the 9–18-week group showed the largest descriptive ES (2.55)](creative-drama-effect-no-implementation-period-difference.md) — related
 - [Interventions lasting one to two months show the largest effect, and effects do not increase consistently with longer duration](ai-effect-duration-one-to-two-months-peak.md) — related
 - [Effect size of creative drama on skills varies significantly with duration of experimental application, with longer applications showing larger effects](creative-drama-duration-moderator.md) — related

@@ -44,9 +44,10 @@ Systematic review of 20 studies (narrative synthesis) of simulation-based patien
 
 ## Discussion
 
-
 ## Related Claims
-- [Competency-based progression simulation combined with e-learning yields higher communication competence than e-learning alone or standard simulation](competency-based-progression-simulation-communication.md) — related
+
+- [A review of 42 nursing studies judged simulation as good as or better than its comparison in every study, although some individual measures favoured less simulation](no-study-worse-for-simulation.md) — the general claim this finding bears on, with the studies behind it
+- [Competency-based progression simulation combined with e-learning yields higher communication competence than e-learning alone or standard simulation](pbp-simulation-higher-isbar-proficiency-than-e-learning-or-standard-simulation.md) — related
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
 - [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — a broader claim this one bears on
 - [Adding simulation to online patient-safety training improved nursing students' patient safety competency, but adding classroom teaching to clinical simulation did not further improve teamwork attitudes](blended-simulation-versus-simulation-alone-mixed.md) — related

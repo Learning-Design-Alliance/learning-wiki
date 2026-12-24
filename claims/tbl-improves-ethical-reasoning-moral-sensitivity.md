@@ -43,8 +43,9 @@ In Alp (2025), "students successfully identified ethical violations in case scen
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review cites a meta-analysis of 55 studies finding that dilemma discussion has a moderate effect on moral education](dilemma-discussion-meta-analysis-moderate-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Student-centered innovative strategies (PBL, EBL, simulation, TBL, blended and online learning) showed positive effects in pharmaceutical care learning](innovative-strategies-positive-effects-pharmaceutical-care.md) — a broader claim this one bears on
 - [CBL, PBL, and TBL each significantly improve nursing students' problem-solving abilities](cbl-pbl-tbl-problem-solving-subgroups.md) — related
 - [In one medical ethics clerkship study, TBL groups outscored lecture groups at 1 and 2 years, although end-of-clerkship scores did not differ significantly](tbl-improves-ethics-knowledge-retention.md) — related

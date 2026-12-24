@@ -43,8 +43,9 @@ Meta-analysis of three articles evaluating self-directed learning, using a fixed
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A scoping review reports that PBL and active learning support self-directed learning while lectures and tests do not, though evidence is inconsistent](pbl-promotes-sdl-lectures-deter.md) — the general claim this finding bears on, with the studies behind it
 - [In first-year medical students, PBL showed no significant difference from non-PBL teaching in critical thinking, problem-solving, or self-directed learning](pbl-null-first-year-medical-students.md) — a broader claim this one bears on
 - [PBL shows no statistically significant advantage over conventional learning for critical thinking/knowledge in first-year medical students (p = 0.29)](pbl-no-significant-critical-thinking-first-year.md) — related
 - [PBL is not statistically superior to conventional teaching for problem-solving in first-year students (p = 0.47), with the pooled effect tending toward conventional teaching](pbl-not-superior-problem-solving.md) — related

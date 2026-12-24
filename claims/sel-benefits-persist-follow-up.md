@@ -83,6 +83,25 @@ The report's section on longer-term effects describes the Taylor et al. extensio
 
 > "The analysis by Taylor and colleagues found sustained positive impacts (effect sizes ranging from 0.13 to 0.33 at follow-up) on a number of behavioral, academic, and mental health and life outcomes."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do the gains from an SEL programme last after it ends?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **10 distinct studies** (6 causal, 2 quant-synthesis, 2 review), `q2`–`q4`, 4 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Taylor et al. 2017](https://doi.org/10.1111/cdev.12864) | q4 · quant-synthesis · r? | i? | this claim |
+| [Bierman et al. 2026](https://doi.org/10.1037/amp0001765) | q3 · causal · r2 | i1 · small-to-moderate effect, d=.21 to .33 | this claim |
+| [Greenberg 2023](https://doi.org/10.54300/928.269) | q3 · review · r2 | i1 | this claim |
+| [Takizawa Y 2023](https://doi.org/10.3389/feduc.2023.1228269) | q3 · quant-synthesis · r2 | i?; i1 | [SEL program effects persist at follow-up (ES = 0.27), but conduct problems show no signifi](japanese-sel-follow-up-effects.md) (qualifies) |
+| [Bierman Karen L. 2025](https://doi.org/10.1111/cdev.14235) | q3 · causal · r2 | i1; i2 | [The REDI preschool SEL enrichment reduced high school behavior problems (d = 0.27) and emo](redi-preschool-sel-reduced-high-school-symptoms.md) (supports) |
+| [Lamboy 2022](https://doi.org/10.3390/ijerph192416641) | q3 · review · r1 | i? | [Effects of adolescent SEL programs on self-regulation and interpersonal skills appear grea](sel-self-regulation-effects-greater-at-later-evaluation.md) (supports) |
+| [Madeline B. Harms and Sherona D. Garrett-Ruffin 2023](https://doi.org/10.1038/s41539-023-00199-2) | q2 · causal · r? | i? | [SEL (PATHS) behavior improvements in low-income kindergartners persisted a year post-progr](paths-sustained-benefits-low-hrv.md) (qualifies) |
+| [Jiameng Li 2025](https://doi.org/10.3390/bs15101352) | q2 · causal · r1 | i? | [A 16-week school SEL programme in rural China is followed by a larger rise in self-reporte](rural-china-sel-program-short-term-self-esteem-gain-fades.md) (counts against) |
+| [Van De Sande MC 2022](https://doi.org/10.3389/feduc.2021.744388) | q3 · causal · r1 | i? | [At follow-up the intervention group showed significant negative effects on self-management](s4l-negative-effects-t2-three-outcomes.md) (counts against) |
+| [Watts 2023](https://doi.org/10.1037/dev0001561) | q3 · causal · r2 | i? | [The CSRP preschool intervention showed little evidence of lasting impacts on late-adolesce](csrp-null-late-adolescent-impacts.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 Persistence is the key question for SEL program evaluation: immediate post-test gains can reflect novelty, demand characteristics, or recent practice, while durable effects require skills to be consolidated, generalized to new settings, and maintained without program support. Follow-up designs (typically 6 months to several years post-intervention) are the appropriate test, and they are much rarer than immediate post-tests, so the evidence base for persistence is thinner than for immediate effects. Two follow-up studies are recorded: a meta-analysis of 82 universal school-based programs with follow-ups from 6 months to 18 years (Taylor et al. 2017, read at abstract level, so its pooled effect sizes are not recorded here) and one preschool RCT followed to age 21–22 (Bierman et al. 2026; 7 of 11 well-being measures favoured the intervention, d = .21 to .33). Both find gains that persist; what is missing is the size of the persisting effect across programs. <!-- deprecated (2026-10-05, stale: entries had been added): Until follow-up studies are added to the Evidence section, this claim should be treated as a hypothesis awaiting synthesis rather than an established finding. -->
@@ -114,13 +133,13 @@ Open questions: how large effects remain beyond the typical 1–2 year follow-up
 - [Individual teachers described using online forms for social-emotional support, through a daily well-being question and a survey that showed which students no classmate chose to work with](forms-sel-checkins-anonymity.md) — a narrower finding that bears on this claim
 - [Students reported statistically significant pre-post improvements in attitudes about learning after the summer ed-tech programs](summer-edtech-attitude-gains-significant.md) — a narrower finding that bears on this claim
 - [Social and emotional competence can be enhanced through explicit instruction, teaching practices, and curriculum integration](sel-classroom-approaches-three-types.md) — related
-- [The evidence base for school mindfulness interventions is promising but too variable for definitive practice recommendations](mbi-evidence-base-variability-limitation.md) — related
+- [School mindfulness programmes share common practices but vary a lot in how they are carried out, for example in length](mbi-evidence-base-variability-limitation.md) — related
 - [NBA Math Hoops students scored significantly lower than controls on a composite SEL measure (−0.21 SD), though remaining at moderately high levels](nba-math-hoops-lower-composite-sel.md) — related
 - [Schoolwide SEL programs are associated with long-term achievement gains, with multiple meta-analyses estimating an 11-percentile-point gain on average for participating students](schoolwide-sel-meta-analytic-11-percentile-achievement-gain.md) — related
-- [Program and delivery characteristics moderate SEL effects: implementation quality, duration, skill practice, and delivery agent](sel-effects-moderators-implementation-delivery.md) — related
+- [In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects](sel-effects-moderators-implementation-delivery.md) — related
 - [A 2017 meta-analysis found SEL program participation associated with a 6% increase in high school and an 11% increase in college graduation rates](sel-meta-analysis-graduation-increases.md) — related
 - [Social and emotional learning programs promote competencies, reduce behavior problems, and improve engagement and achievement, with sustained longer-term benefits](sel-programs-improve-behavior-engagement-achievement.md) — a broader claim this one bears on
-- [SEL programs reduce disruptive behavior problems and emotional distress and foster prosocial behavior](sel-programs-reduce-behavior-problems-distress.md) — related
+- [SEL programs reduce conduct problems and emotional distress by small amounts](sel-programs-reduce-behavior-problems-distress.md) — related
 - [A review of meta-analyses links socio-emotional learning interventions with better attitudes, behaviour and academic performance, with effects from near zero to large](sel-interventions-improve-school-outcomes.md) — related
 - [School belonging has powerful long- and short-term implications for students' positive psychological and academic outcomes](school-belonging-implications-psychological-academic-outcomes.md) — related
 - [Social and personal skills interventions were highly effective, with only 2 of 6 studies (33%) reporting a small and statistically insignificant change.](social-personal-skills-interventions-highly-effective-4-of-6.md) — related
@@ -129,7 +148,7 @@ Open questions: how large effects remain beyond the typical 1–2 year follow-up
 - [SEL programs improve students' engagement and academic performance, with an 11-percentile-point achievement gain in the Durlak meta-analysis](sel-programs-improve-academic-performance.md) — related
 - [Brief social-belonging interventions improve academic outcomes and well-being, especially for students facing identity threat, but risk being used to fix students rather than structures](social-belonging-intervention-improves-outcomes-but-misuse-risk.md) — a narrower finding that bears on this claim
 - [Personality changes achieved through digital VPC interventions persist, remaining sustained or amplified at three-month and one-year follow-ups](vpc-change-persistence-follow-ups.md) — related
-- [SEL programs with explicit skill teaching and regular practice can promote preschool EF, possibly including inhibitory control](sel-programs-preschool-ef-efficacy.md) — a narrower finding that bears on this claim
+- [Six of eight studies of teacher-led SEL programmes find at least one gain in executive function, with about half of all effects significant](sel-programs-preschool-ef-efficacy.md) — a narrower finding that bears on this claim
 - [A cluster randomized trial tests the impact of a skill-targeted social and emotional learning curriculum with Syrian refugee children in Lebanon](cluster-rct-skill-targeted-sel-syrian-refugee-children-lebanon.md) — a narrower finding that bears on this claim
 - [Grade 2 intervention effects persist in the medium term while grade 8 effects fade out and become non-significant](grade2-effects-persist-grade8-fade-out.md) — related
 - [An SEL program with mindfulness training (MindUP) improved diurnal cortisol slopes and social-emotional, self-concept, and math outcomes versus an active control](mindup-cortisol-randomized-trial.md) — a narrower finding that bears on this claim

@@ -64,4 +64,4 @@ From written evaluations and focus group discussions following the two-stage tra
 
 
 ## Related Claims
-- [Trainees feel more ready to cascade MECC training when delivery fulfils their role and goals they helped set, and many attendees are not prepared to become trainers](preparedness-role-goals-mecc-cascade.md) — related
+- [People trained to pass on MECC training feel readier to deliver it when it fits their role and strategic goals, and are less motivated by goals imposed on them](preparedness-role-goals-mecc-cascade.md) — related

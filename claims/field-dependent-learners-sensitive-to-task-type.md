@@ -43,8 +43,9 @@ Tukey HSD post-hoc comparisons of the four subgroups in the randomized controlle
 
 ## Discussion
 
-
 ## Related Claims
+
+- [No interaction between learning strategy (PBL vs Direct Instruction) and cognitive style on problem-solving ability](no-interaction-learning-strategy-cognitive-style-problem-solving.md) — the general claim this finding bears on, with the studies behind it
 - [Under dynamic task-type instruction, field-dependent learners significantly outperform field-independent learners, while within the static group FI learners significantly outperform FD learners](fd-outperforms-fi-under-dynamic-instruction.md) — related
 - [Field-independent learners show no significant vocabulary difference between static and dynamic task-type instruction, with only a marginal trend favouring static](field-independent-learners-insensitive-to-task-type.md) — related
 - [Dynamic task-type vocabulary instruction produces significantly better vocabulary gains than static task-type instruction among intermediate EFL learners](dynamic-task-type-better-vocabulary-gains.md) — a broader claim this one bears on

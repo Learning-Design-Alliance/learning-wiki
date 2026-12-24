@@ -64,6 +64,6 @@ Descriptive program-characteristic averages across the review's studies; the aut
 
 
 ## Related Claims
-- [Program and delivery characteristics moderate SEL effects: implementation quality, duration, skill practice, and delivery agent](sel-effects-moderators-implementation-delivery.md) — related
+- [In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects](sel-effects-moderators-implementation-delivery.md) — related
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — related
 - [Newer studies of flipped learning show larger effect sizes, and primary-secondary and high school studies show larger effect size averages](newer-flipped-learning-studies-larger-effects.md) — related

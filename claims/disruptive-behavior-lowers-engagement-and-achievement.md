@@ -47,7 +47,7 @@ Problems in the article itself, found on checking this page against it: The conc
 
 ## Related Claims
 - [Positive Greetings At The Door Improve Engagement](positive-greetings-at-the-door-improve-engagement.md) — related
-- [Self Monitoring Improves On Task Behavior](self-monitoring-improves-on-task-behavior.md) — related
+- [In small single-case studies, self-monitoring prompted by an app or vibrating device improves the on-task behaviour of school students, many of them with or at risk for disabilities](self-monitoring-improves-on-task-behavior.md) — related
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — related
 - [Parent Coaching Outperforms Information Only](parent-coaching-outperforms-information-only.md) — related
 - [Classroom behavior problems are linked to worse novice-teacher outcomes, while a welcoming staff and strong school leadership are linked to more positive outcomes](classroom-behavior-problems-school-climate-novice-outcomes.md) — related

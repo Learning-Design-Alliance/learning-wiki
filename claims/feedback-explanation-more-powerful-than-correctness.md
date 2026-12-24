@@ -41,8 +41,9 @@ This finding comes from the Bangert-Drowns et al. (1991) meta-analysis, describe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [When provided directly after reading, elaborate and knowledge-of-correct-response feedback outperform knowledge-of-response feedback](feedback-type-after-reading-ef-kcr-beat-kor.md) — the general claim this finding bears on, with the studies behind it
 - [Explanatory feedback alone raises both perceived fairness and decision acceptance, and the indirect effect of agent on acceptance is significant only when explanations are provided](explanatory-feedback-main-effects-and-conditional-indirect-effect.md) — related
 - [Providing elaborate explanations and summary interactives instead of just scores increases students' perceptions of engagement and understanding and reduces mind wandering](elaborate-feedback-raises-engagement-perceptions.md) — related
 - [Most students judge written corrective feedback alone insufficient and want accompanying metalinguistic explanation](wcf-alone-insufficient-need-metalinguistic-explanation.md) — related

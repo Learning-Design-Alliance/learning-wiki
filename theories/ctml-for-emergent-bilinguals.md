@@ -46,7 +46,7 @@ CTML (Mayer, 2014) holds that learners process multimedia messages through two c
 - [Multimedia Principle Words And Pictures Outcomes](../claims/multimedia-principle-words-and-pictures-outcomes.md) [+M]
 - [Temporal Contiguity Lower Cognitive Load](../claims/temporal-contiguity-lower-cognitive-load.md) [+M]
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](../claims/modality-effect-narration-over-text.md) [+W]
-- [Multimedia Principle Improves Learning](../claims/multimedia-principle-improves-learning.md) [+M]
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](../claims/multimedia-principle-improves-learning.md) [+M]
 
 ## Related Theories
 

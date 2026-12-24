@@ -116,11 +116,12 @@ Read from the abstract only. A meta-analysis of feedback interventions on task p
 
 **Two discrepancies in the sources.** Hattie and Timperley summarise Kluger and DeNisi as 131 studies, 470 effect sizes, an average of 0.38 and 32% negative, while the 1996 abstract reports 607 effect sizes, d = .41 and over a third negative. Their text attributes the praise figure to "Kluger and DeNisi (1998)" while Table 3 credits the 1996 paper. The figures above are given as Hattie and Timperley print them.
 
-
 ## Learner Variables
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Content-specific feedback shows the strongest effect (g = .91); praise is moderate (g = .42); objective feedback is weak and non-significant (g = .13)](content-specific-feedback-strongest-effect-type.md) — the general claim this finding bears on, with the studies behind it
 - [Praise for intelligence, rather than for effort, after success undermines children's motivation and performance after a later failure](feedback-praise-reduces-learning.md) — related
 - [Feedback valence affects post-task self-efficacy, challenge, and threat](feedback-valence-affects-self-efficacy-challenge-threat.md) — related
 - [The variability of feedback-intervention effects, including negative effects, exceeds sampling error and is robust to exclusion of a single prolific lab](fi-negative-effects-robust-not-sampling-error.md) — related
@@ -128,7 +129,7 @@ Read from the abstract only. A meta-analysis of feedback interventions on task p
 - [Feedback Answers Three Questions](feedback-answers-three-questions-improves-learning.md) — related
 - [Feedback improves learning by a medium amount on average, but its effect varies widely with the information it carries, and a substantial share of feedback effects are negative](feedback-improves-learning.md) — related
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — related
-- [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) — related
+- [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](self-assessment-improves-self-regulated-learning.md) — related
 - [Established feedback frameworks do not address the epistemic status of feedback tasks relevant to automation decisions](existing-feedback-frameworks-silent-on-epistemic-status.md) — related
 - [Grounding LAI feedback in constructive alignment and the Hattie–Timperley feedback model structures personalised interventions](ca-and-feedback-model-structure-lai-interventions.md) — a narrower finding that bears on this claim
 - [When self-efficacy is low, repeated negative or diminishing peer-comparison feedback may worsen self-efficacy and lead toward goal abandonment](negative-feedback-may-worsen-low-self-efficacy.md) — related

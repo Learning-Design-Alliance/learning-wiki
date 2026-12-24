@@ -43,8 +43,9 @@ Blinded post-training competency assessment in the same 24-resident RCT found "t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Neither RCDP nor TRD is meaningfully better than the other for improving teamwork knowledge or team performance in interprofessional pediatric emergency department simulation training](rcdp-vs-trd-no-meaningful-difference.md) — the general claim this finding bears on, with the studies behind it
 - [RCDP training produces higher post-training theoretical and practical air enema scores than traditional teaching methods in radiology residents when both use an ex vivo porcine intussusception model](rcdp-exvivo-model-higher-air-enema-scores.md) — related
 - [RCDP training yields larger pre-to-post improvement effect sizes than TTM for theoretical and practical air enema scores](rcdp-larger-prepost-effect-sizes.md) — related
 - [RCDP training involved more feedback cycles than TTM, with no difference in number of repeated operations](rcdp-more-feedback-cycles-same-repetitions.md) — related

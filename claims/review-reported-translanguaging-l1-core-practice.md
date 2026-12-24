@@ -43,5 +43,6 @@ Within the review's teaching-practices theme, it reports that Barahona (2020), "
 
 ## Discussion
 
-
 ## Related Claims
+
+- [L1 serves academic functions such as explaining target-language aspects, facilitating comprehension, and scaffolding](l1-academic-functions-facilitate-comprehension.md) — the general claim this finding bears on, with the studies behind it

@@ -41,8 +41,9 @@ Simple-effects and descriptive contrasts in the local analysis of the eye-tracki
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Full-width spacing shortened regressive duration, gaze duration, and total fixation duration and reduced fixation counts in local word analysis](full-width-spacing-eases-local-lexical-processing-tibetan.md) — related
 - [Full-width interword spacing gave Tibetan readers shorter fixations and longer saccades, but did not shorten total sentence reading time](spacing-facilitates-tibetan-reading-increasing-with-size.md) — related
 - [High-proficiency Tibetan readers showed larger saccade amplitudes, fewer fixations, and shorter total reading time than low-proficiency readers](tibetan-proficiency-main-effect-eye-movements.md) — related

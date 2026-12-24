@@ -43,11 +43,12 @@ Cluster-randomized pilot trial with 94 ninth-grade teachers and 412 students in 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Belonging](../learner-variables/belonging.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Students of treatment teachers perceived more positive relationships with their teachers (Cohen's d = 0.82)](spt-induction-raises-student-tsr-positivity.md) — the general claim this finding bears on, with the studies behind it
 - [E-EMR effects were moderated by baseline scores, with significant benefits for students who started with worse scores on STR, conduct problems, and total problems](e-emr-baseline-moderation-low-scorers-benefit.md) — related
 - [E-EMR effects differed by race/ethnicity: seven significant race × condition interactions relative to White students, for Asian, Latinx, Black and Multiracial students, mostly favouring them](e-emr-race-ethnicity-moderated-benefits.md) — related
 - [Some unexpected E-EMR effects disadvantaged high-performing or advantaged groups, including increased conduct problems among students with low baseline conduct problems](e-emr-unexpected-adverse-effects-advantaged-groups.md) — related

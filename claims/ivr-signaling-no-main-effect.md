@@ -41,7 +41,8 @@ ANOVA in the 40-participant IVR experiment found no significant main effect of s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [The signaling × prior knowledge interaction is not significant for intrinsic motivation or learning performance in an IVR laboratory](ivr-signaling-interaction-null-motivation-performance.md) — related
 - [In an IVR laboratory, signaling and prior knowledge interact on self-rated cognitive load: with signals, low-prior-knowledge learners rated their load lower and high-prior-knowledge learners rated it higher](ivr-signaling-prior-knowledge-cognitive-load-interaction.md) — related

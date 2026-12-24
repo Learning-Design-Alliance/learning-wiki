@@ -470,6 +470,12 @@ def check_hypotheses(pages: dict[str, Path]) -> list[dict]:
     return issues
 
 
+def check_questions(pages: dict[str, Path]) -> list[dict]:
+    """The plain-language question pages (questions/*.md) keep their form, their plain words and their links."""
+    import check_questions as cq
+    return [{"file": p.split(": ", 1)[0], "type": "question", "detail": p.split(": ", 1)[1]} for p in cq.problems()]
+
+
 def check_simulator_lines(pages: dict[str, Path]) -> list[dict]:
     """The one labelled line in which a page may say what LearnerSim predicts must be in its exact
     form, on its own, outside every section that holds evidence, and at most one a page; no other
@@ -1045,6 +1051,7 @@ CHECKS = {
     "misfiled_kind": check_misfiled_kind,
     "hypotheses":    check_hypotheses,
     "simulator_lines": check_simulator_lines,
+    "questions":     check_questions,
 }
 
 

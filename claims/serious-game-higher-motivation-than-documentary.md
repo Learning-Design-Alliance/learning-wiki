@@ -42,8 +42,9 @@ Motivation scale scores in the quasi-experiment (Table 3): the game group mean w
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Game-based learning in primary and early secondary STEM education shows moderate positive effects on cognition, motivation, and behaviour compared to traditional classrooms](games-stem-moderate-positive-effects-cognition-motivation-behaviour.md) — the general claim this finding bears on, with the studies behind it
 - [Higher gaming experience correlated with faster adaptation to the serious game, and medium-to-high cultural interest went with higher motivation in both groups](gaming-experience-faster-serious-game-adaptation.md) — related
 - [The game group reported higher perceived cognitive load (NASA-TLX 59 vs 50), with no significance test reported](serious-game-higher-cognitive-load-untested.md) — related
 - [Adding a serious game to standard burn training produces a large improvement in Mini-CEX total clinical competence scores relative to standard training alone](serious-game-burn-mini-cex-total-score.md) — related

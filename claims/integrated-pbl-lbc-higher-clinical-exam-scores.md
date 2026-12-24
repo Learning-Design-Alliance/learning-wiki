@@ -46,6 +46,8 @@ Randomized comparison of 118 undergraduates (experimental n = 60, control n = 58
 Problems in the article itself, found on checking this page against it: The article calls itself an 'observational study' yet says students were 'randomly allocated', with no method given; the experimental group also had the PBL courses on top of the lectures the controls took.
 
 ## Related Claims
+
+- [PBL+LBL significantly increases knowledge scores compared with LBL alone in Chinese medical education](pbl-lbl-increases-knowledge-scores-china.md) — the general claim this finding bears on, with the studies behind it
 - [Baseline characteristics of the integrated PBL + LBC and LBC groups did not differ significantly in gender, nationality, or age](baseline-equivalence-integrated-pbl-groups.md) — related
 - [Integrated online-PBL-CBL teaching yields higher total theoretical examination scores than traditional lecture-based teaching in breast surgery education](online-pbl-cbl-higher-theoretical-exam-scores-breast-surgery.md) — related
 - [AI-assisted PBL-CBL combined teaching raises medical interns' theoretical examination scores in post-herpetic neuralgia compared with lecture-based teaching](ai-pbl-cbl-improves-theoretical-examination-scores.md) — related

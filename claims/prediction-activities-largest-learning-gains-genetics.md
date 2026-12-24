@@ -83,8 +83,9 @@ Same ANOVA's activity-type main effect (partial η² = 0.059). "students scored 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Generating predictions is effective from lower elementary grades onward, with children benefiting more from predicting than from generating examples](predicting-effective-young-children.md) — the general claim this finding bears on, with the studies behind it
 - [Students rate faded worked examples as more helpful than prediction and tell-then-practice activities for mastering the material in a large genetics course](worked-examples-rated-most-helpful-mastery-genetics.md) — related
 - [Students rate faded worked examples as more helpful than prediction and tell-then-practice activities for exam performance](worked-examples-rated-most-helpful-performance-genetics.md) — related
 - [Students rate prediction and tell-then-practice activities as more helpful for mastery than for exam performance, while worked examples are rated similarly for both](prediction-tell-then-practice-rated-more-mastery-than-performance.md) — related

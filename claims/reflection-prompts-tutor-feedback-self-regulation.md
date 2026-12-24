@@ -43,8 +43,9 @@ The review reports Van den Boom et al.'s (2004) study as an indication of the pr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-regulated learning (SRL) interventions have medium-sized positive effects on both SRL activity and achievement in higher education](srl-interventions-improve-activity-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Qualitatively, Socratic prompts supported reflective monitoring while directive feedback was associated with overload and resistance](socratic-prompts-reflection-directive-overload-qualitative.md) — related
 - [A survey of agentic AI in education reports an unidentified randomized trial (86 K-12 students) finding a significant SRL-strategy gain from agentic coaching](agentic-srl-coaching-rct-86-significant-strategy-gain.md) — related
 - [Web-based SRL training combined with a learning diary (Group TD) produced statistically significant pre-post gains in SRL knowledge, the SRL overall score and self-efficacy, but not in mathematics scores, among prospective university students in an online preparation course](web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math.md) — related

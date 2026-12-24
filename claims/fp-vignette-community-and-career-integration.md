@@ -48,7 +48,7 @@ First-person reflective vignette by Dr. Weronika Walkosz, who participated in FP
 ## Related Claims
 - [Mentoring FP projects helped a new faculty member integrate into the department and expand her research network](fp-faculty-integration-moses-vignette.md) — related
 - [Freshman Projects projects frequently develop into ongoing research with presentations and student-coauthored publications](fp-projects-blossom-into-publications.md) — related
-- [Authentic, challenging projects in the Learning Studio developed students' self-efficacy for future careers](authentic-projects-build-career-self-efficacy.md) — related
+- [Authors of a project report say that one student's podcasting project in the Learning Studio helped develop her self-efficacy and her belief that she could succeed as a podcaster](authentic-projects-build-career-self-efficacy.md) — related
 - [Participants described developing a clinical teacher identity, growing confidence, and taking on new educational roles after the program.](pedagogical-internship-track-clinical-teacher-identity.md) — related
 - [Individuals involved in technology exposure and exploration programs are more likely to pursue or enroll in technology-related education and training](exposure-programs-increase-tech-pursuit.md) — a broader claim this one bears on
 - [A woman physics major described a female faculty mentor and a female TA as sources of support, and said a friend as lab partner would have kept her in a lab course she dropped](female-mentorship-supports-persistence-women-physics.md) — related
@@ -61,5 +61,5 @@ First-person reflective vignette by Dr. Weronika Walkosz, who participated in FP
 - [Peers and mentors played crucial roles in students' learning journeys in the Pathways program](peer-mentor-relationships-quantum-program.md) — related
 - [A graduate astronomy course can reverse brain drain into brain gain by attracting professionals to posts in the host region and preparing students for diverse career paths](astronomy-graduate-course-brain-gain.md) — related
 - [Students in Hawai'i report little exposure to STEM career pathways in public schools and often learn of local astronomy research only late, reflecting a disconnect between communities and research institutions](community-institution-disconnect-hawaii-astronomy.md) — related
-- [Summer research internships and mentoring experiences inspired Native Hawaiian students to persist toward PhDs in astronomy](internships-inspire-native-hawaiian-astronomy-persistence.md) — possibly the same claim (merge candidate)
+- [In a first-person account, a Native Hawaiian author says a summer research internship inspired pursuing a PhD in astronomy](internships-inspire-native-hawaiian-astronomy-persistence.md) — possibly the same claim (merge candidate)
 - [A pre-conference buddy system pairing African-affiliated and non-African-affiliated early-career researchers helped participants feel prepared and confident to integrate and participate in discussions](buddy-system-preconference-confidence.md) — related

@@ -22,7 +22,7 @@ A researcher-developed written English-grammar assessment by Jakub Bielak compri
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [CG-based form-focused instruction is at least moderately effective in fostering mostly explicit grammatical knowledge of the English present tense/progressive](../claims/cg-instruction-effective-explicit-grammar-knowledge.md) [+M]
+- [Cognitive-grammar-based instruction raised Polish senior high school students' mostly explicit knowledge of the English present simple and progressive, but the traditionally taught group gained more by the first posttest](../claims/cg-instruction-effective-explicit-grammar-knowledge.md) [+M]
 - [The three groups did not differ significantly on the pretest, supporting attribution of later differences to treatment](../claims/pretest-no-group-difference-anova.md) [+M]
 
 ## Related Products and Programmes

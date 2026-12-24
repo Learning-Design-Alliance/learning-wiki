@@ -63,8 +63,9 @@ Same quasi-experiment, small-group task sheets: "all intervention classes outper
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher-supported learning scaffolds show the largest effect (ES = 0.92), and longer intervention durations yield larger effects](teacher-scaffolds-and-longer-duration-stronger-cps-effects.md) — the general claim this finding bears on, with the studies behind it
 - [One teacher's paired-work interventions that centred on cognitive activity, instructing and little diagnosing coincided with lower task scores than in the low-intervention class](cognitive-focused-teacher-interventions-little-diagnosing-lower-pair-scores.md) — a narrower finding that bears on this claim
 - [Both a milder and a stricter teacher intervention style coincided with higher collaborative mathematics scores than in low-intervention classes](mild-and-strict-teacher-intervention-styles-collaborative-mathematics.md) — a narrower finding that bears on this claim
 - [Two mathematics teachers noticed pairs that were not collaborating but did not intervene when a single student in a small group stayed silent](teachers-notice-silent-pairs-overlook-silent-student-small-group.md) — related

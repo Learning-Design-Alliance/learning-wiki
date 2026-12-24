@@ -60,9 +60,9 @@ Sixty intermediate learners aged 15 to 25 at one language institute in Iran were
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Captions improve second-language learners' comprehension and vocabulary from video, by a large amount on average but with wide variation between studies](captioning-second-language-videos-large-benefits.md) — the general claim this finding bears on, with the studies behind it
 
 - [EFL students who watched YouTube clips during reading activities scored significantly higher on a vocabulary post-test than students not exposed to the videos](youtube-vocabulary-posttest-outperformed.md) — related
 - [Post-test ANOVA showed a significant difference among the three instruction groups after ten sessions](anova-posttest-significant-group-differences.md) — related

@@ -43,12 +43,13 @@ The review reports a randomized writing-exercise intervention comparing connecti
 
 ## Discussion
 
-
 ## Learner Variables
 - [Interest](../learner-variables/interest.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+
+- [A classroom-delivered relevance intervention raised ninth-graders' utility value at 3-month follow-up in both delivery conditions, despite an average decline in self-reported utility value](moma-utility-value-effectiveness-scale.md) — the general claim this finding bears on, with the studies behind it
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Utility-value interventions enhance perceived utility value, engagement, performance, and persistence in introductory college science courses](uvi-improve-engagement-performance-persistence.md) — a broader claim this one bears on
 - [A utility-value writing intervention increases course grades in introductory biology relative to a summarizing control](uv-intervention-increases-biology-grades.md) — related
 - [Brief written utility-value reflections tended to improve situational interest in introductory animal science students](uvr-tended-improve-situational-interest.md) — related

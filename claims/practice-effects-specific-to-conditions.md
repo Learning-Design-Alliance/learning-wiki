@@ -43,8 +43,9 @@ Theoretical conclusion drawn from the experiment's results and introspections. T
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning techniques have smaller average effects on deep than on surface outcomes, and somewhat smaller effects on far than on near transfer](learning-techniques-smaller-effects-on-deep-learning-and-far-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Practice increases observers' ability to reproduce briefly exposed visual material, with final-over-initial gains ranging from 6% to 44% (average 22%).](practice-improves-visual-reproduction-6-44-percent.md) — related
 - [Practice gains are greater for nonsense material (average final gain 28%) than for sense-material (average final gain 10%).](nonsense-material-gains-exceed-sense-material.md) — related
 - [Retention and reproduction depend to a very great degree on the intensity of attention and interest attached to the mental states at first presentation.](retention-depends-attention-interest-first-presentation.md) — related

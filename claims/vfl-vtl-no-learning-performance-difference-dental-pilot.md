@@ -44,8 +44,9 @@ Crossover clustered randomized pilot trial of 32 fourth-year dental students; Ma
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — the general claim this finding bears on, with the studies behind it
 - [Students' short-term recall knowledge scores rose from pre-test to post-test in both virtual flipped and virtual traditional formats, based on within-group pre-test/post-test comparisons](both-vfl-and-vtl-improve-short-term-recall.md) — related
 - [Students preferred the virtual flipped learning format over the virtual traditional format on all survey items except opportunity to ask questions](students-prefer-vfl-over-vtl-perception.md) — related
 - [All three teaching methods (live, flipped video, interactive flipped) produced statistically significant pre-to-post knowledge gains in a single dental lecture](three-methods-significant-pre-post-gains-dental-lecture.md) — related

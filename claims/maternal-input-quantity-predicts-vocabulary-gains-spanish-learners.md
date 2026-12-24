@@ -43,8 +43,9 @@ Longitudinal observational analysis of 27 mother–child dyads from primarily lo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The number of conversational turns is more closely associated with children's language skills and language-related brain function than the raw number of words heard, regardless of family income or education.](conversational-turns-predict-language-development.md) — the general claim this finding bears on, with the studies behind it
 - [Infants' preference for and learning benefit from child-directed speech change over development, with CDS advantages diminishing by the third year](cds-benefits-vary-developmental-window.md) — related
 - [Faster word recognition at 24 months is associated with larger vocabularies and greater vocabulary gains in Spanish-learning children](faster-word-recognition-linked-larger-vocabulary.md) — related
 - [Input quantity at 18 months predicts child vocabulary at 30 months over and above SES and prior vocabulary skill](input-quantity-18-months-predicts-vocabulary-30-months.md) — related

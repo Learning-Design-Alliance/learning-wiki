@@ -43,6 +43,20 @@ MANCOVA of posttest critical thinking scores in a quasi-experimental pretest-pos
 
 > "The student CT who learn in the PjBeL model (M = 45.83; SD = 6.54) is higher than the learn in the DeL model (M = 38.88; SD = 6.37)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do projects build critical or creative thinking more than the usual teaching?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (5 causal), `q2`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Santyasa 2021](https://doi.org/10.29333/iji.2021.14353a) | q3 · causal · r2 | i? | this claim |
+| [Wahyudi 2025](https://doi.org/10.33394/ijete.v2i1.14106) | q2 · causal · r1 | i? | [Science teacher candidates taught with hybrid ethnoscience project-based learning and virt](hybrid-epjbl-enhanced-stc-critical-thinking.md) (supports) |
+| [Sudarmika 2024](https://doi.org/10.29333/iji.2024.17229a) | q2 · causal · r1 | i? | [Nurses practicing with PjBFL media achieved higher critical thinking ability than those pr](pjbf-media-higher-cta-than-conventional.md) (supports) |
+| [Rahardjanto 2019](https://doi.org/10.29333/iji.2019.12212a) | q2 · causal · r2 | i? | [Hybrid-PjBL produces significantly higher creative thinking skills than conventional instr](hybrid-pjbl-higher-creative-thinking.md) (supports) |
+| [Duhong Peng 2026](https://doi.org/10.3389/fpsyg.2026.1831871) | q2 · causal · r1 | i? | [After controlling for pre-test scores, a project-based STEAM kindergarten and a theme-base](ancova-adjusted-posttest-moderate-effects.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

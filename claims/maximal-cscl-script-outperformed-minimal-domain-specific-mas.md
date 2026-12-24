@@ -45,6 +45,8 @@ Experiment 1 ANCOVA comparing CSCL script conditions on domain-specific MAS with
 Problems in the article itself, found on checking this page against it: Table 10's maximal and adaptable rows (coefficients and R2) are identical to Table 9's although the outcome differs, so one of the two tables is misprinted.
 
 ## Related Claims
+
+- [CSCL scripts have a small significant positive effect on domain learning compared to unstructured collaborative learning](cscl-scripts-small-positive-domain-learning-effect.md) — the general claim this finding bears on, with the studies behind it
 - [In Experiment 1, learners who more often chose maximum CSCL scaffolding had lower post-test socio-discursive MAS](more-maximal-script-choices-correlated-lower-socio-discursive-mas.md) — related
 - [In Experiment 1, self-regulation skills significantly predicted socio-discursive MAS only in the adaptable CSCL script condition](self-regulation-predicts-socio-discursive-mas-adaptable-script.md) — related
 - [Self-regulation skills are particularly needed when learning with minimally structured or adaptable collaboration scripts in CSCL](self-regulation-needed-minimally-structured-adaptable-scripts.md) — related

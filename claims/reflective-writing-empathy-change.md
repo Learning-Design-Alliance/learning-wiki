@@ -43,8 +43,9 @@ Systematic review by Chen and Forbes of reflective writing interventions' emotio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Narrative medicine education improves residents' empathy ability compared with lecture-based learning, though with publication bias detected](narrative-medicine-improves-empathy.md) — the general claim this finding bears on, with the studies behind it
 - [Innovative andragogical strategies — simulation, narrative medicine, reflective writing — enhance empathy, compassion, and communication skills in medical students](innovative-teaching-practices-soft-skills-medical-students.md) — a broader claim this one bears on
 - [Empathy and communication interventions show short-term gains but evidence on persistence over time is inconsistent](soft-skills-intervention-gains-not-sustained.md) — related
 - [Well-described qualitative evaluations of NM programmes reported positive impacts most frequently on relationship-building (15 programmes), empathy (10) and perspective-taking/reflection (10)](nm-qualitative-evaluations-competency-impacts.md) — related

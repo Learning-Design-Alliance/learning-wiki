@@ -80,6 +80,19 @@ Frisina, P. G., Borod, J. C., & Lepore, S. J. (2004). A meta-analysis of the eff
 
 A meta-analysis of nine studies applying the written emotional disclosure paradigm to people with physical or psychiatric disorders. Expressive writing significantly improved health overall (d = .19), and a planned contrast showed it was more effective on physical (d = .21) than psychological (d = .07) outcomes. The authors attribute the small effects partly to small, heterogeneous samples and call for randomized controlled trials.
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does writing about emotional experiences improve health and well-being?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **4 distinct studies** (3 quant-synthesis, 1 causal), `q2`–`q4`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Frattaroli 2006](https://doi.org/10.1037/0033-2909.132.6.823) | q4 · quant-synthesis · r? | i0 · negligible average effect, r=.075 | this claim |
+| [Smyth 1998](https://doi.org/10.1037/0022-006x.66.1.174) | q3 · quant-synthesis · r? | i? | this claim |
+| [Frisina et al. 2004](https://doi.org/10.1097/01.nmd.0000138317.30764.63) | q3 · quant-synthesis · r? | i0 · negligible overall effect, d=.19 | this claim |
+| [Dennis Relojo & Angelo Emil Gagani 2016](https://doi.org/10.26634/jelt.6.3.8177) | q2 · causal · r2 | i? | [A single-session expressive writing task produced no significant change in body satisfacti](ew-no-effect-body-satisfaction.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 The canonical paradigm (Pennebaker's expressive writing paradigm) asks participants to write about their deepest thoughts and feelings regarding a stressful or traumatic experience for 15–20 minutes across several sessions, compared against control writing about neutral topics. Reported benefits span self-reported health, physician visits, immune function, and psychological adjustment, but effect sizes vary widely across meta-analyses, and moderators remain contested. Three meta-analyses are recorded above: across them the average benefit is very small (r = .075 across 146 randomized studies; d = .19 in clinical populations), and one earlier synthesis reports no effect size in the abstract read. <!-- deprecated 2026-10-05 (stale; three entries exist): Until studies are added to the Evidence section, the strength of this claim cannot be rated. -->

@@ -44,11 +44,12 @@ Same mixed model analysis; the article reports child sophisticated tokens "incre
 
 ## Discussion
 
-
 ## Learner Variables
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [The number of conversational turns is more closely associated with children's language skills and language-related brain function than the raw number of words heard, regardless of family income or education.](conversational-turns-predict-language-development.md) — the general claim this finding bears on, with the studies behind it
 - [Teacher use of sophisticated vocabulary tokens during EMT sessions was not significantly related to child sophisticated vocabulary use within the session](teacher-sophisticated-tokens-not-related-child-session.md) — reports the opposite
 - [Teacher use of target vocabulary words during EMT play sessions is significantly related to child target vocabulary use within the same session](teacher-target-tokens-related-child-target-tokens-session.md) — related
 - [Teacher vocabulary input and supports were not significantly related to end-of-intervention child vocabulary outcomes on language samples or standardized measures](teacher-input-null-distal-outcomes.md) — related

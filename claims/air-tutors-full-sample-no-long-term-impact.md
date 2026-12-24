@@ -43,8 +43,11 @@ Quasi-experimental matched comparison (Mahalanobis distance matching) of 926 tre
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Randomized trials of tutoring programs yield a pooled effect of 0.42 SD on student achievement across the full meta-analytic sample](tutoring-pooled-effect-042sd-full-sample.md) — the general claim this finding bears on, with the studies behind it
+
+- [Pooled tutoring effects are smaller in larger programs, from 0.55 SD for programs under 100 students to 0.25 SD at 400-999 and a non-significant 0.14 SD at 1,000 or more](tutoring-effects-decline-with-program-scale.md) — the general claim this finding bears on, with the studies behind it
 - [Among students receiving at least 24 hours of Air Tutors tutoring, no statistically significant long-term effect on statewide math assessments was detected](air-tutors-24-hour-dosage-no-long-term-impact.md) — related
 - [In the full-sample analysis, Air Tutors students performed worse than matched peers on the statewide summative assessment (significant overall and in District B) but showed more benchmark growth in District A and no significant benchmark difference in District B](air-tutors-full-sample-mixed-impacts.md) — reports the opposite
 - [In the prior 2025 evaluation, Air Tutors showed positive short-term benchmark gains at sufficient dosage but negative short-term statewide effects in the full sample](air-tutors-short-term-effects-varied-by-measure.md) — related

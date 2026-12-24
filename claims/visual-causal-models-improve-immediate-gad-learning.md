@@ -51,5 +51,5 @@ Randomized experiment with 190 analyzed participants (86 mood-disorder patients,
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — related
 - [Dual-mode (auditory plus visual) presentation of worked examples enhances subsequent problem-solving efficiency, except under high visual-search conditions without attention cues](dual-mode-worked-example-presentation.md) — related
 - [Synced auditory and visual information in narrated presentations produces better learning than single-channel or out-of-sync presentation](synced-audio-visual-presentation-better-learning.md) — a broader claim this one bears on
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — related
 - [Knowledge persists 4 weeks after a single presentation, but the visual causal model advantage does not and memory drops substantially](retention-decays-visual-advantage-does-not-persist.md) — related

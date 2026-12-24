@@ -75,8 +75,9 @@ Meta-analysis of chronic exercise studies on cognitive flexibility, showing "a s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Chronic physical activity interventions have a significant small-to-medium pooled positive effect on cognitive function in children and adolescents (ES=0.46), with high heterogeneity](chronic-pa-interventions-positive-cognition-youth-pooled-es.md) — the general claim this finding bears on, with the studies behind it
 - [Aerobic exercise improves executive functioning, most notably inhibitory control, in typically developing children, though evidence is tentative and one week-long study found no main effect](aerobic-exercise-improves-executive-function-children.md) — a narrower finding that bears on this claim
 - [Acute exercise significantly improves working memory in children and adolescents with a moderate effect size (SMD = −0.72)](acute-exercise-improves-working-memory-children.md) — related
 - [Acute exercise significantly improves cognitive flexibility in children and adolescents with a small effect size (SMD = −0.34)](acute-exercise-improves-cognitive-flexibility-children.md) — related

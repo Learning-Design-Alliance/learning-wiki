@@ -43,7 +43,7 @@ The review recommends that future studies of BLS training among health science s
 ## Claims
 
 - [Theoretical BLS knowledge outcomes do not differ between instructor-led sessions and self-directed computer CD/DVD learning](../claims/bls-theory-instructor-vs-self-directed-no-difference.md) [~W]
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](../claims/cpr-skills-decay-3-6-months.md) [~W]
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](../claims/cpr-skills-decay-3-6-months.md) [~W]
 - [High-fidelity simulation training produced knowledge and skill gains in nursing students that persisted at three months](../claims/high-fidelity-simulation-cpr-gains-retained-3-months.md) [~W]
 - [Compression depth and ventilated volume declined over twelve months in nursing students without monthly VAM practice, and differed from those who practised monthly](../claims/monthly-practice-depth-volume-decline.md) [~W]
 - [Pre-training practical evaluation with instructor feedback improved CPR skill performance except hand placement](../claims/pre-training-evaluation-feedback-improves-skills.md) [~W]

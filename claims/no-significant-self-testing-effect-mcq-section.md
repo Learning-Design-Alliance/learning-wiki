@@ -43,8 +43,9 @@ Marginal structural model for the molecular biology MCQ section (Table 1): the s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Answering PeerWise questions significantly predicts Stage 4 exam performance in fourth-year medical students after controlling for Stage 3 performance](peerwise-answering-predicts-stage4-exam.md) — the general claim this finding bears on, with the studies behind it
 - [Question-authoring quality also predicts short-answer exam performance testing deeper conceptual understanding, with a small self-testing effect](authoring-quality-predicts-saq-deeper-understanding.md) — related
 - [Deeper engagement in cooperative question authoring with peer feedback predicts metabolism exam performance on both multiple-choice and short-answer sections](cooperative-question-authoring-predicts-metabolism-exam.md) — related
 - [Question-authoring quality predicts molecular biology multiple-choice exam performance after controlling for prior grades and self-testing, in a 634-student biochemistry cohort](question-authoring-quality-predicts-mcq-exam.md) — related

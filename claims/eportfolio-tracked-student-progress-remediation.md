@@ -45,7 +45,7 @@ Individual interviews with six medical leads, analysed thematically, identified 
 
 
 ## Related Claims
-- [AI-powered predictive analytics improves academic performance by enabling early identification of at-risk students and timely intervention](ai-predictive-analytics-improves-academic-performance.md) — related
+- [AI models can flag at-risk students early, according to a narrative review that does not show whether acting on the flags improves performance](ai-predictive-analytics-improves-academic-performance.md) — related
 - [Interview data show students valued progress tracking and freedom, while a minority missed grades and found the procedures demanding](afl-interview-qualitative-responses.md) — related
 - [A structured feedback format enabled peer observers to observe systematically and helped presenters identify areas to improve](structured-peer-feedback-format-improves-presentations.md) — related
 - [Strong early-warning monitoring systems paired with strong norms and routines help students recover emotionally and engage academically](early-warning-systems-norms-routines-support-recovery.md) — related

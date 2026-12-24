@@ -43,8 +43,9 @@ Quasi-experiment with groups balanced on course marks and instructors unaware of
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a review of image-guided procedure training, simulator or phantom practice carried over to procedures on real patients in the studies described, but most transfer studies were not randomised](ir-simulation-clinical-transfer-limited.md) — the general claim this finding bears on, with the studies behind it
 - [Instructors and student pilots report that the absence of physical motion feedback limits VR flight practice, notably in critical moments](no-motion-feedback-limits-vr-flight-practice.md) — related
 - [Theory questionnaire scores rise significantly after a classroom session but not after a VR flight session among student pilots](theory-scores-rise-after-classroom-not-vr-flight-session.md) — related
 - [Novice surgeons who performed a mental imagery rehearsal before physical practice achieved a significantly higher overall hand-sewn intestinal anastomosis score than controls](mental-imagery-rehearsal-higher-anastomosis-overall-score.md) — a broader claim this one bears on

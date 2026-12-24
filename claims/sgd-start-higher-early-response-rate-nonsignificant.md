@@ -47,6 +47,6 @@ Week-12 response-status analysis in the SMART trial found early response in 62.2
 ## Related Claims
 - [Adding an SGD only after slow response to JASP+EMT did not significantly outperform intensifying JASP+EMT for slow responders](late-sgd-augmentation-not-superior-intensification.md) — related
 - [Treatment effects favoring the SGD-start intervention peaked at week 12 for novel words and comments and at week 24 for utterances, with only comments maintained at week 36](sgd-effects-time-course-outcomes.md) — related
-- [Beginning treatment with a speech-generating device within blended JASP+EMT produced more spontaneous communicative utterances than beginning with spoken intervention alone](sgd-first-greater-tscu-week-24.md) — related
+- [The week-24 advantage in spontaneous communicative utterances from beginning blended JASP+EMT with a speech-generating device shrank but remained significant when only spoken utterances were counted for that group (effect size 0.51)](sgd-first-greater-tscu-week-24.md) — related
 - [The adaptive intervention beginning with JASP+EMT+SGD and intensifying it for slow responders led to the greatest TSCU at week 24](adaptive-intervention-sgd-start-intensify-best.md) — related
 - [Beginning with the speech-generating device also increased novel word roots and comments at week 24](sgd-first-greater-novel-words-comments.md) — related

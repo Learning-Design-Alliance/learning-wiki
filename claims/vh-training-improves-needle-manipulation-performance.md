@@ -43,8 +43,9 @@ Controlled experiment with 60 medical students in 30 dyads randomly assigned to 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Haptic simulator trials more frequently show superior accuracy outcomes when force-feedback and structured guidance are included](haptic-simulator-force-feedback-accuracy-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Haptic communication training shifts partners' verbal communication toward haptic content and away from spatial directions](haptic-training-shifts-verbal-communication.md) — related
 - [Paper-instruction training outperforms visual and visual-haptic training on the planning phase of the collaborative biopsy task](pi-training-better-planning-performance.md) — related
 - [Visual-haptic training reduces the frequency of missed targets in collaborative needle insertion](vh-training-reduces-missed-targets.md) — a narrower finding that bears on this claim

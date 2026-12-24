@@ -48,5 +48,5 @@ Video-analysis study by Silvis, Taylor and Stevens of sibling or caregiver-child
 
 - [Collaborative location-based games design was implemented within a formal classroom aligned to the Norwegian national competency framework](location-based-games-design-formal-classroom.md)
 - [Spatial Training Improves Math Performance](spatial-training-improves-math-performance.md) — related
-- [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — a broader claim this one bears on
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — a broader claim this one bears on
 - [Academics reconstructed teacher identities by integrating accessible digital tools such as WhatsApp and Google Earth into teaching](accessible-digital-tools-identity-reconstruction.md) — related

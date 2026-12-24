@@ -46,7 +46,7 @@ The review reports, citing Hammerly (1987), Swain (1985), and Spada and Lightbow
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Is exposure to meaningful input enough for learners to acquire L2 grammar, or do some forms need explicit instruction and practice?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **13 distinct studies** (3 review, 3 theoretical, 3 causal, 3 quant-synthesis, 1 qualitative), `q1`–`q3`, 0 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Is exposure to meaningful input enough for learners to acquire L2 grammar, or do some forms need explicit instruction and practice?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **15 distinct studies** (4 review, 4 theoretical, 3 causal, 3 quant-synthesis, 1 qualitative), `q1`–`q3`, 0 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -61,8 +61,10 @@ The review reports, citing Hammerly (1987), Swain (1985), and Spada and Lightbow
 | [Spada & Tomita 2010](https://doi.org/10.1111/j.1467-9922.2010.00562.x) | q3 · quant-synthesis · r? | i? | [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction](explicit-l2-grammar-instruction-superior-to-implicit.md) (supports) |
 | [Ansari 2016](https://doi.org/10.7575/aiac.alls.v.7n.1p.185) | q1 · causal · r1 | i? | [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction](explicit-l2-grammar-instruction-superior-to-implicit.md) (supports) |
 | Calderon 1982 | q2 · theoretical · r1 | i? | [A 1982 bilingual-education teacher-training packet asserts, citing Krashen, that repetitiv](drill-and-grammar-focus-ineffective-for-l2-acquisition.md) (counts against) |
-| Young-Scholten 1999 | q2 · review · r1 | i? | [A 1999 conference paper argues that gains from form-focused manipulation of input in adult](form-focused-input-manipulation-illusory-for-competence.md) (counts against) |
+| Young-Scholten 1999 | q2 · review · r1 | i? | [A 1999 conference paper argues that gains from form-focused manipulation of input in adult](form-focused-input-manipulation-illusory-for-competence.md) (counts against); [A 1999 conference paper reports, citing Ellis and LaPorte (1997), that instruction has lit](instruction-little-effect-on-route-of-acquisition.md) (counts against) |
 | Adamson 1983 | q1 · causal · r1 | i? | [One Korean ESL student was significantly more accurate on subject-verb agreement and regul](monitoring-improves-learnable-rule-accuracy.md) (qualifies); [One Korean ESL student used prepositions significantly less accurately when editing his wr](monitoring-lowers-preposition-accuracy.md) (qualifies) |
+| Kotapish 1993 | q1 · review · r1 | i? | [Informal evidence that adults do not automatically process input to develop competence reo](input-processing-insufficient-for-adult-competence-terrell.md) (supports) |
+| [Bill VanPatten 2010](https://doi.org/10.6018/ijes/2010/1/113951) | q2 · theoretical · r3 | i? | [A 2010 narrative review reports that processing-instruction studies show structured input ](structured-input-alone-sufficient-for-acquisition.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -101,7 +103,7 @@ The review reports, citing Hammerly (1987), Swain (1985), and Spada and Lightbow
 - [Low-frequency or low-salience L2 elements are hard or impossible to learn through mere exposure and require extensive practice to proceduralize form-meaning mappings](low-salience-elements-need-extensive-practice.md) — possibly the same claim (merge candidate)
 - [Form-focused instruction can contribute to the acquisition of second language implicit knowledge, as shown in studies measuring learners' free production](ffi-contributes-to-implicit-l2-knowledge.md) — related
 - [Learners who retold stories without corrective feedback were less accurate in the simple past by the sixth session than classes given feedback](meaning-focused-only-no-accuracy-gain.md) — a narrower finding that bears on this claim
-- [CG-based form-focused instruction is at least moderately effective in fostering mostly explicit grammatical knowledge of the English present tense/progressive](cg-instruction-effective-explicit-grammar-knowledge.md) — a narrower finding that bears on this claim
+- [Cognitive-grammar-based instruction raised Polish senior high school students' mostly explicit knowledge of the English present simple and progressive, but the traditionally taught group gained more by the first posttest](cg-instruction-effective-explicit-grammar-knowledge.md) — a narrower finding that bears on this claim
 - [Earlier writing-instruction theories (frequency, grammatical, error correction, building blocks) failed to establish improvement in students' writing](earlier-writing-theories-failed-improvement.md) — related
 - [The authors interpret that adult linguistic gains through EMI require some focus on form and language guidance, making ICLHE more effective than content-only EMI](focus-on-form-needed-adult-emi-gains.md) — a narrower finding that bears on this claim
 - [Full-immersion EMI students show no statistically significant gains in any measured language domain over one year, despite descriptive improvement trends](full-immersion-emi-no-significant-gains.md) — related

@@ -43,7 +43,8 @@ The review attributes this experimental result to Zhang and Huang (2024), a stud
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Increasing-difficulty training benefited transfer when difficulty increased adaptively but cost transfer when increased in fixed steps](id-adaptive-benefit-fixed-cost.md) — the general claim this finding bears on, with the studies behind it
 - [An autonomy-supportive teaching intervention decreased students' autonomy dissatisfaction and frustration and increased autonomy satisfaction, while control-group dissatisfaction rose over the semester](asip-changed-three-need-states.md) — related
 - [Three education experts rate PsyScore feedback significantly higher than all LLM baselines on every dimension (p < .001), with the No-IRT ablation declining in Adaptivity and Accuracy (p < .05)](psyscore-expert-evaluation-outperforms-baselines.md) — related

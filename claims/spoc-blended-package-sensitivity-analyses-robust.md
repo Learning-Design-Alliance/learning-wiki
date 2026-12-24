@@ -43,8 +43,9 @@ Sensitivity analyses performed to evaluate the robustness of the unadjusted betw
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Author-reported statistically significant program effects did not remain significant after WWC corrections for clustering and multiple comparisons](wwc-corrections-eliminate-author-reported-significance.md) — the general claim this finding bears on, with the studies behind it
 - [Medical imaging interns receiving the SPOC-based blended package achieve higher department-specific end-of-rotation examination scores than controls, with a more modest absolute difference](spoc-blended-package-higher-end-of-rotation-exam.md) — related
 - [Medical imaging interns receiving an integrated SPOC-based blended teaching package report higher perceived job competency than interns receiving conventional teaching at immediate post-intervention](spoc-blended-package-higher-perceived-job-competency.md) — related
 - [Medical imaging interns receiving the SPOC-based blended package report higher self-directed learning ability than controls, with the experimental mean near the scale ceiling](spoc-blended-package-higher-self-directed-learning.md) — related

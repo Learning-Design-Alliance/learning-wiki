@@ -44,8 +44,9 @@ Narrative review attributing this to Parker y Heywood (1998): of 41 prospective 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Astronomy misconceptions are numerous and persistent, yet student preconceptions can serve as resources for cognitive growth](astronomy-misconceptions-persistent-yet-productive.md) — the general claim this finding bears on, with the studies behind it
 - [Argentine primary and secondary minimum-content curricula include the astronomy topics most associated with alternative conceptions](argentine-curricula-include-conflictive-astronomy-topics.md) — related
 - [En una prueba piloto con 16 futuras docentes, el modelo más frecuente para explicar el ciclo día-noche coincidió con el científico, aunque algunas apelaron a un modelo geocéntrico](ciclo-dia-noche-modelo-cientifico-frecuente.md) — related
 - [The review reports that formal astronomy instruction sharply reduces preservice teachers' alternative conceptions of Moon phases](instruction-reduces-moon-phase-alternative-conceptions.md) — related

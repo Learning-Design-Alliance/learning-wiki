@@ -43,8 +43,9 @@ Review's account of Yoon et al.'s (2021) study facilitating SRL in a three-week 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — the general claim this finding bears on, with the studies behind it
 - [In a flipped calculus course, students with better online learning outcomes tended to be better prepared in class and to do better after class and on exams](spencer-2022-accumulative-fc-achievements.md) — related
 - [In one three-class study, the class using a digital learning system with multiple scaffolds scored higher on achievement and self-regulated learning, and its high achievers outscored those taught traditionally but not those in a flipped classroom](multiple-scaffolds-dls-achievement-srl.md) — related
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — a broader claim this one bears on

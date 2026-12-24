@@ -43,8 +43,9 @@ Randomized trial in which 170 volunteers, stratified for student/resident and ge
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual patients and traditional education show no significant difference in knowledge outcomes (pooled SMD=0.11, 95% CI −0.17 to 0.39)](vp-traditional-knowledge-no-difference.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students and residents show no significant difference in long-term knowledge retention (Test 2, after at least two months) between Virtual Patient training and a video-recorded lecture](vp-vs-lecture-similar-long-term-retention.md) — related
 - [Knowledge scores decline significantly but slightly between the immediate test and the two-month retention test in both the Virtual Patient and lecture groups](knowledge-decline-over-time-both-formats.md) — related
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related

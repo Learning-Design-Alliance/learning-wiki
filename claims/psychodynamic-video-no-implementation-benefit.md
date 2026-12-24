@@ -43,8 +43,9 @@ Independent-samples t-test in the same randomised-controlled simulation study wi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Pre-class videos, whether filmed from a first-person or side view, raise pre-training checklist scores in ultrasound-guided CVC compared with no video](pre-class-video-higher-pre-training-checklist-cvc.md) — the general claim this finding bears on, with the studies behind it
 - [Undergraduate psychology students who watched a systemic-techniques demonstration video implemented systemic techniques better in a standardised simulation than students who re-read the instructional text](systemic-video-improves-systemic-technique-implementation.md) — reports the opposite
 - [The systemic video advantage remained significant after adjusting for theoretical knowledge, practical experience, interest in psychotherapy, empathy subscales, and psychological mindedness](systemic-video-advantage-survives-covariate-adjustment.md) — related
 - [Nursing students who watched a refresher video performed better on a technique assessment than students who received written information](video-refresher-beats-written-refresher-nursing-technique.md) — reports the opposite

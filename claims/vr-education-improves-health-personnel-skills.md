@@ -43,9 +43,10 @@ Meta-analysis of 10 RCT studies of VR skills training (total subjects 297; 11 an
 
 ## Discussion
 
-
 ## Related Claims
-- [Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)](vp-traditional-skills-advantage.md) — related
+
+- [VR-based training significantly improves procedural/technical performance compared with traditional teaching methods in health professions education (SMD = 0.90), with considerable heterogeneity](vr-procedural-outcomes-meta-analysis-smd-090.md) — the general claim this finding bears on, with the studies behind it
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — related
 - [No significant differences found between virtual reality training and simulation training in GOALS scores or time to completion](vrt-versus-st-no-significant-difference.md) — related
 - [VR medical education significantly improves learner satisfaction (g = 1.16)](vr-education-improves-satisfaction.md) — related
 - [VR medical education does not significantly improve knowledge overall (g = 0.29, ns)](vr-education-knowledge-not-significant.md) — related

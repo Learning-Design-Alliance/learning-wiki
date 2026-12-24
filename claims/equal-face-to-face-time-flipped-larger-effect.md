@@ -46,6 +46,6 @@ Face-to-face time moderator analysis across 6 studies with reduced time, 17 with
 
 ## Related Claims
 - [Reducing the face-to-face lecture proportion from 1/2 to 1/3 of class time did not affect student achievement in flipped physics classes](lecture-proportion-no-achievement-effect.md) — reports the opposite
-- [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — related
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — related
 - [Flipped classroom models offer advantages for critical thinking, problem solving, and team-based learning, but face implementation challenges](flipped-classroom-advantages-and-challenges.md) — related
 - [Shelf exam scores did not differ significantly between students testing after a 2-week flipped-classroom virtual neurology clerkship and those testing after a traditional 4-week rotation](virtual-flipped-neurology-clerkship-shelf-scores-comparable.md) — related

@@ -43,8 +43,9 @@ Two randomized online experiments with elementary students (study 1: 258 RL vs 6
 
 ## Discussion
 
-
 ## Related Claims
+
+- [ITS augmentation: meta-analyses find medium to large learning benefits of ITS over unsupported learning and small to medium gains over less adaptive computer-assisted learning](its-augmentation-benefits-over-unsupported-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Normalized learning gains showed no significant RL-versus-control difference in either study, though low pretest students again showed larger NLG in the RL condition](nlg-no-significant-difference.md) — possibly the same claim (merge candidate)
 - [Students with the lowest pretest scores (0-2) showed larger improvement in the RL narrative condition than control in both studies, significant in study 2 only before multiple-hypothesis correction](rl-tutor-benefits-low-pretest-students.md) — a narrower finding that bears on this claim
 - [Low-pretest students trended to much higher engagement with the RL AI guide than control, while medium and high pretest groups were similar across conditions](rl-tutor-higher-engagement-low-pretest.md) — related

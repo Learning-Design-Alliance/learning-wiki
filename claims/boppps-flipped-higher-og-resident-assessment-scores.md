@@ -82,8 +82,9 @@ Table 1 row printing Cohen's d for the three between-group comparisons: "Effect 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [BOPPPS teaching significantly improves skill scores compared with lecture-based learning in Chinese medical education (SMD 1.15)](boppps-improves-skill-scores-vs-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [Residents taught with BOPPPS combined with flipped classroom achieve significantly higher PTA clinical thinking ability scores than traditionally taught residents across all eight PTA dimensions](boppps-flipped-higher-pta-clinical-thinking.md) — related
 - [Residents taught with BOPPPS combined with flipped classroom show significantly higher self-directed learning readiness (SDLRS) than traditionally taught residents](boppps-flipped-higher-sdlrs-self-directed-learning.md) — related
 - [Experimental-group residents report significantly higher satisfaction than control-group residents across the seven measured teaching dimensions](boppps-flipped-higher-teaching-satisfaction.md) — related

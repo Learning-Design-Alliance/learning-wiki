@@ -44,11 +44,12 @@ Pre-registered ANCOVA on post-test scores with pre-test and condition as predict
 
 ## Discussion
 
-
 ## Learner Variables
 - [Alphabet Knowledge and Print Awareness](../learner-variables/alphabet-knowledge-and-print-awareness.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Mathematics video games yield a small, marginally significant achievement advantage over traditional classroom instruction in PreK-12](gbl-math-small-positive-overall-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Children preferred playing a number game over a letter game at pre-test, and this preference did not vary by condition](number-game-preference-no-condition-difference.md) — related
 - [Children improved their numerical and letter-sound knowledge between pre-test and post-test regardless of condition](numeracy-letter-sound-gains-all-conditions.md) — related
 - [Number instruction outperformed both alphabet instruction conditions on number identification gains](number-condition-outgained-alphabet-conditions.md) — reports the opposite

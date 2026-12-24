@@ -40,7 +40,7 @@ Observing that participants generated more diverse representations when acting a
 
 - [Pre-service teachers generate a more diverse set of AI-produced representations when acting as teachers than as students](../claims/teacher-role-more-diverse-ai-representations.md) [+W]
 - [Pre-service teachers' AI prompts are more prescriptive (pre-determined representations) in the teacher role and more exploratory in the student role](../claims/prescriptive-vs-exploratory-prompting-by-role.md) [+W]
-- [Multiple representations improve learning](../claims/multiple-representations-improve-learning.md) [+M]
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](../claims/multiple-representations-improve-learning.md) [+M]
 
 ## Related Strategies
 

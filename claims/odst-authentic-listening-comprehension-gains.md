@@ -68,6 +68,8 @@ Problems in the article itself, found on checking this page against it: The list
 - [Oral Language](../learner-variables/oral-language.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Students taught with digital stories scored higher on achievement measures than students taught with other methods, by an average of 0.75 standard deviations across 45 studies](digital-story-high-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Grade 7 EFL learners in an online digital storytelling class reported higher behavioral, emotional and cognitive engagement than a class given conventional instruction](odst-engagement-dimensions-gains.md) — related
 - [Interviewed ODST students attributed improved comprehension and persistence to multimodal scaffolds and narrative features, while control students described audio-only tasks as fast, monotonous, and discouraging](odst-interview-perception-themes.md) — related
 - [Within the ODST group, gains in listening comprehension were positively associated with increases in overall engagement (r = .47)](odst-listening-engagement-gain-correlation.md) — related

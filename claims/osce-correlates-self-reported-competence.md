@@ -43,8 +43,9 @@ Pearson correlation analysis among 97 Tehran Emergency Center personnel; the art
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student self-assessments correlate moderately with expert ratings, with correlations varying widely across educational contexts](self-assessment-accuracy-correlations-vary-context.md) — the general claim this finding bears on, with the studies behind it
 - [Oral exam scores correlate only modestly with written exams and OSCEs (r = 0.10–0.74), suggesting oral exams assess distinct skills](oral-exam-distinct-validity-correlations.md) — related
 - [OSCE validity correlations with other measures range from very weak to strong, suggesting OSCEs resemble narrow course examinations more than broad clinical practice](pt-osce-validity-correlations-mixed.md) — related
 - [Correlations between different OSCE station scores are weak, with a pooled Pearson correlation of 0.27](pt-osce-station-station-correlation-weak.md) — related

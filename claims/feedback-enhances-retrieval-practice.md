@@ -79,7 +79,7 @@ Pashler, H., Cepeda, N. J., Wixted, J. T., & Rohrer, D. (2005). When does feedba
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does feedback after retrieval add to the benefit?* This table gathers the studies behind this claim and the 14 narrower claims that bear on it: **15 distinct studies** (8 causal, 3 quant-synthesis, 3 review, 1 theoretical), `q1`–`q4`, 6 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does feedback after retrieval add to the benefit?* This table gathers the studies behind this claim and the 23 narrower claims that bear on it: **24 distinct studies** (15 causal, 4 review, 3 quant-synthesis, 1 theoretical, 1 design), `q1`–`q4`, 10 of 24 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -98,6 +98,15 @@ Pashler, H., Cepeda, N. J., Wixted, J. T., & Rohrer, D. (2005). When does feedba
 | [Andrew C. Butler and Henry L. Roediger III 2008](https://doi.org/10.3758/mc.36.3.604) | q3 · causal · r2 | i3; i2; i? | [Feedback on a multiple-choice test sharply reduces lure intrusions on a later cued recall ](feedback-reduces-lure-intrusions.md) (supports); [Feedback on a multiple-choice test removes the effect of prior study on later lure intrusi](feedback-neutralizes-prior-study-effects.md) (supports); [Taking a multiple-choice test produces a testing effect on later cued recall, but testing ](mc-testing-effect-and-net-harm-boundary.md) (supports) |
 | [Kenneth R. Koedinger 2007](https://doi.org/10.1007/s10648-007-9049-0) | q1 · review · r? | i? | [Immediate-feedback tutors allow learning from errors but deny learning from their downstre](immediate-feedback-limits-downstream-error-learning.md) (qualifies) |
 | [Slezak 2011](https://doi.org/10.48550/arxiv.1110.0050) | q2 · causal · r2 | i1 | [Detailed written answer keys at checkpoints significantly improved momentum post-test scor](detailed-answer-keys-improve-momentum-only.md) (qualifies) |
+| [Marsh 2007](https://doi.org/10.3758/bf03194051) | q2 · review · r2 | i? | [Immediate feedback reduces multiple-choice lure production on later tests, and the overall](feedback-reduces-lure-production.md) (supports) |
+| [Metcalfe 2012](https://doi.org/10.1016/j.learninstruc.2011.10.004) | q3 · causal · r2 | i? | [Telling children the correct answer after an error leads to better recall on the next test](corrective-feedback-beats-second-guess-children-errors.md) (supports) |
+| [Jing Zhang 2025](https://doi.org/10.1038/s41539-025-00349-8) | q2 · causal · r1 | i3 | [Retrieval practice with feedback yields higher recall than restudy, which yields higher re](feedback-retrieval-outperforms-restudy-and-nrp.md) (supports) |
+| [Halliday N 2015](https://doi.org/10.1002/ase.1476) | q2 · design · r2 | i3 | [Adding corrective feedback to weekend quizzes improved student performance on identical su](quiz-feedback-improved-exam-item-performance.md) (supports) |
+| [Vavra 2023](https://doi.org/10.1038/s41539-022-00150-x) | q3 · causal · r2 | i? | [In the laboratory experiment, withdrawing feedback in the second half of learning signific](exp1-feedback-removal-lowers-congruent-recognition.md) (qualifies) |
+| [Kang and Kathleen B.; Roediger 2007](https://doi.org/10.1080/09541440601056620) | q3 · causal · r2 | i2 | [Corrective feedback during intervening tests improved final retention for short-answer tes](feedback-benefits-sa-tests-not-mc-tests.md) (qualifies) |
+| [Matthew Jensen Hays 2010](https://doi.org/10.3758/pbr.17.6.797) | q3 · causal · r2 | i? | [When total learning time is fixed, allowing feedback after retrieval to be skipped, by the](skipping-feedback-fixed-time-improves-recall.md) (qualifies) |
+| [Hildenbrand Lena; Wiley Jennifer 2025](https://doi.org/10.3758/s13421-025-01726-9) | q3 · causal · r2 | i1; i? | [Adding feedback to closed-ended practice tests yields no added comprehension benefit, whil](feedback-no-added-benefit-mc-advantage-persists.md) (counts against) |
+| McDaniel 2007 | q3 · causal · r? | i? | [In a simulated classroom with art history lectures, prior short-answer tests produced the ](lecture-testing-effect-30-day-retention.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

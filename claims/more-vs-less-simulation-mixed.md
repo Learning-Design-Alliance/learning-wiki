@@ -65,6 +65,10 @@ p = 0.001"
 Problems in the article itself, found on checking this page against it: The abstract's statement that all 42 studies had as good or better results for simulation conflicts with the article's own Table 2 (Guerrero 2021 written exam, Terzioglu 2016, some Hayden 2014 ratings).
 
 ## Related Claims
+
+- [A review of 42 nursing studies judged simulation as good as or better than its comparison in every study, although some individual measures favoured less simulation](no-study-worse-for-simulation.md) — the general claim this finding bears on, with the studies behind it
+
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
 - [In an RCT of ICU nurses summarised by a scoping review, the simulation-based education group improved within-group in knowledge, confidence and competence but did not differ from the video-only control at 6 weeks](sbe-icu-within-group-gains-no-between-group.md) — related
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
 - [In the few trials comparing them, virtual patients showed no significant knowledge differences versus other digital education, and skills differences in only one of three studies](vp-vs-other-digital-no-difference.md) — related

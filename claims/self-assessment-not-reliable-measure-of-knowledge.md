@@ -43,8 +43,9 @@ Spearman rank correlation analysis of self-assessment ratings against TDI-KNOW I
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student self-assessments correlate moderately with expert ratings, with correlations varying widely across educational contexts](self-assessment-accuracy-correlations-vary-context.md) — the general claim this finding bears on, with the studies behind it
 - [Students' self-assessed knowledge of dental injury first aid is low and does not increase across years of study despite rising objective knowledge](self-assessment-low-and-flat-across-years.md) — related
 - [Objective knowledge and self-perceived clinical confidence show a weak negative correlation (r = -0.201) among dental interns](negative-knowledge-confidence-correlation-veneers.md) — related
 - [Self-assessed knowledge does not significantly predict correct decision-making in fracture scenarios](self-assessed-knowledge-not-predictive-fracture-decisions.md) — related

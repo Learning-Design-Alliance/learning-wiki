@@ -23,7 +23,7 @@ sources:
 # Use computer tools that let students explore hypotheses and solutions faster so they can test many ideas without frustration
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 24 claims (14 for, 10 mixed) · 28 studies (11 causal, 6 design, 5 quant-synthesis, 3 review, 2 qualitative, 1 associational), `q1`–`q4` · 11 of 28 report an effect size · 18 claims rest on one study
+> **Evidence** · 27 claims (16 for, 11 mixed) · 32 studies (15 causal, 6 design, 5 quant-synthesis, 3 review, 2 qualitative, 1 associational), `q1`–`q4` · 13 of 32 report an effect size · 20 claims rest on one study
 
 ## Conditional relationship
 
@@ -136,6 +136,9 @@ Learners, tools and outcomes differ across these claims (undergraduate physics c
 ## The evidence by question
 
 - *Does adding guidance (prompts, questions, structure, a person who responds) to learners' exploration with an inquiry tool or simulation improve what they learn, and does the kind of guidance matter?* [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](../claims/guidance-improves-inquiry-learning-outcomes.md) [+M]
+- *Do students learn less when they experiment with a simulation instead of physical equipment?* [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](../claims/physical-experience-enhances-science-learning.md) [~M]
+- *Do science lessons with computer simulations raise test scores more than usual teaching?* [Eighth graders taught conductivity and electrolysis with simulations and physical models scored higher than traditionally taught classes (d = 0.45)](../claims/simulations-boost-achievement-conductivity-electrolysis.md) [+M]
+- *Does teaching mathematics with dynamic software that students can drag and explore raise achievement over usual teaching?* [Students whose teachers were trained to teach geometry with dynamic geometry software scored higher on a geometry test than students of teachers given equal training without technology, with a larger effect in regular-level classes](../claims/dg-approach-raises-student-geometry-achievement.md) [+M]
 
 ## Further evidence, not yet read against this model
 

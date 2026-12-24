@@ -101,6 +101,29 @@ Eighty-one first grade children were randomly assigned to an adaptive or a non-a
 
 > "The higher learning efficiency in the adaptive NSG, however, did not lead to higher estimated abilities at the last response of the last session."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does adding an intelligent or AI tutor raise what learners can do, compared with studying without one?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **14 distinct studies** (8 causal, 3 review, 3 quant-synthesis), `q2`–`q4`, 4 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Bauer 2025](https://doi.org/10.1007/s10648-025-10020-8) | q2 · review · r2 | i? | this claim |
+| [Engebretsen & Steif 2015](https://doi.org/10.18260/p.23723) | q2 · causal · r2 | i? | this claim |
+| [Iterbeke et al. 2021](https://doi.org/10.1016/j.chb.2020.106666) | q3 · causal · r2 | i0 · adaptive path 0.18 standard deviations lower, not significant | this claim |
+| [Debeer et al. 2021](https://doi.org/10.1111/bjet.13103) | q3 · causal · r2 | i? | this claim |
+| [Ma et al. 2014](https://doi.org/10.1037/a0037123) | q4 · quant-synthesis · r2 | i2 · medium effect, g=0.42 vs teacher-led large-group instruction | [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) (supports) |
+| [Kulik & Fletcher 2016](https://doi.org/10.3102/0034654315581420) | q4 · quant-synthesis · r? | i2 · medium effect, median 0.66 SD | [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) (supports) |
+| [Benedict du Boulay 2015](https://doi.org/10.1007/s40593-015-0060-1) | q2 · review · r2 | i? | [VanLehn (2011) found step-based intelligent tutoring systems nearly as effective as averag](vanlehn-2011-step-based-its-nearly-average-human-tutors.md) (supports) |
+| [Shihao Yang 2026](https://doi.org/10.48550/arxiv.2609.23958) | q3 · causal · r2 | i? | [Access to a structured conversational AI tutor increased post-test content scores over a n](structured-ai-tutor-raises-post-test-scores-field-experiment.md) (supports) |
+| [Kirk Vanacore 2026](https://doi.org/10.48550/arxiv.2602.19303) | q3 · review · r2 | i? | [In one RCT, a content-rich prompt-engineered generative AI chat tutor improved performance](genai-chat-tutor-rct-physics-improved-performance.md) (supports) |
+| [María de los Ángeles Sánchez-Trujillo 2026](https://doi.org/10.3390/educsci16111780) | q3 · causal · r2 | i1 | [Assignment to a six-week teacher-guided generative tutoring package raised overall assessm](generative-tutoring-package-overall-assessment-gain-nigeria.md) (supports) |
+| [Curtis Northcutt 2026](https://doi.org/10.48550/arxiv.2609.28470) | q2 · causal · r2 | i? | [Both AI and human tutoring produce larger GRE learning gains than a no-tutoring control](ai-human-tutoring-beat-control-gre-gains.md) (supports) |
+| Barbara Means and Julie Neisler 2004 | q2 · quant-synthesis · r? | i? | [Courseware impact varied by context: positive on average in 4-year institutions but insign](ngcc-impact-moderators-context.md) (qualifies) |
+| [Sherry Ruan 2024](https://doi.org/10.1007/s10994-023-06423-9) | q3 · causal · r2 | i? | [An RL narrative AI tutor produced no statistically significant overall improvement over a ](rl-narrative-tutor-no-overall-gain.md) (counts against) |
+| Peizhe Zhao 2026 | q2 · causal · r2 | i? | [In high-school mathematics, standard and guarded GPT access raised assisted practice score](gpt-practice-gains-not-unaided-exam-advantage.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 Three single studies show that the average benefit in the meta-analyses is not guaranteed. A statics tutor did no better than paper homework with solutions, adaptive course paths did no better than a single path in a school trial, and an adaptive number game sped up progress without a higher end point. Two of the three tested simpler adaptation than a full intelligent tutoring system, and three studies cannot overturn a pooled result; they show where it may not hold.

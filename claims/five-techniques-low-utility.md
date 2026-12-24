@@ -46,6 +46,8 @@ The monograph's overall assessment section lists the five low-utility techniques
 
 ## Related Claims
 
+- [Keyword instruction improved final test performance across testing conditions (Experiments 2 and 3)](keyword-instruction-main-effect-final-test.md) — the general claim this finding bears on, with the studies behind it
+
 - [Concreteness, imagery, and verbal associative processes play major roles across multiple educational domains](concreteness-imagery-associative-roles-educational-domains.md) — the general claim this finding bears on, with the studies behind it
 
 - [Mnemonic Instruction Improves Recall For Students With Disabilities](mnemonic-instruction-improves-recall-for-students-with-disabilities.md) — the general claim this finding bears on, with the studies behind it

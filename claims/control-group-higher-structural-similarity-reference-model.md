@@ -43,8 +43,9 @@ Tukey HSD post-hoc follow-up to a significant MANOVA (Wilks' λ = 0.79, F[14,200
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Relevance instructions and guiding questions both improve pre-service teachers' first-order knowledge integration in a reading- and writing-based learning setting with three domain-specific texts](prompts-improve-first-order-knowledge-integration.md) — the general claim this finding bears on, with the studies behind it
 - [Unprompted pre-service teachers' texts show higher propositional similarity to the source reference model than combined-prompts texts](control-group-higher-propositional-similarity.md) — related
 - [Integration prompts improve structural integration of knowledge across professional domains in pre-service teachers' mental models](integration-prompts-improve-structural-integration-teacher-knowledge.md) — reports the opposite
 - [Integration prompts do not affect semantic similarity of pre-service teachers' mental models to a reference model](integration-prompts-no-effect-semantic-similarity.md) — related

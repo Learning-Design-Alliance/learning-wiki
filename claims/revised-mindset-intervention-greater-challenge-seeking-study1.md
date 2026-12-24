@@ -44,11 +44,12 @@ Randomized comparison of revised vs. original mindset interventions among 7,501 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Motivation](../learner-variables/motivation.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Short growth mindset interventions raised core grades of lower-achieving U.S. ninth graders and raised challenge-seeking among U.S. and Norwegian students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — the general claim this finding bears on, with the studies behind it
 - [In Study 1, measured fixed mindset correlated with fixed-trait attributions (r=.28), performance avoidance goals (r=.23), and hypothetical easy-problem choice (r=.12)](fixed-mindset-correlates-study1-replication.md) — related
 - [In Study 1, students rated the revised intervention as more interesting and more informative than the original intervention](revised-intervention-rated-more-interesting-study1.md) — related
 - [In Study 1, the revised intervention reduced fixed-trait attributions and performance-avoidance goals relative to the original, with small effects](revised-mindset-intervention-attributions-goals-study1.md) — related

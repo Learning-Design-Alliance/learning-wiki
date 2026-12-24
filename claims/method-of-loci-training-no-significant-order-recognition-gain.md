@@ -43,8 +43,9 @@ The training study compared change in d-prime across groups: "main effect of gro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A meta-analysis found a large pooled effect of the method of loci on immediate serial recall compared with rehearsal in adults (d = 0.88), but with strong publication bias and small-study effects](mol-large-effect-immediate-serial-recall-adults.md) — the general claim this finding bears on, with the studies behind it
 - [Method Of Loci Training Increases Durable Word Recall 24H](mnemonic-training-improves-24h-recall.md)
 - [Larger training-period drops in brain activation during order recognition are associated with better word recall four months later](lower-order-recognition-activation-associated-four-month-recall.md) — related
 - [Memory athletes who use the method of loci recall more words and recognise word order better than controls matched on age, sex and intelligence](memory-athletes-outperform-matched-controls-recall-order-recognition.md) — related

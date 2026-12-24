@@ -43,8 +43,9 @@ Summative OSCE scores (five stations, checklist-scored 0–10, faculty examiners
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Face-to-face peer-led learning is associated with higher achievement in college courses than comparison conditions without it, with an average effect of g = 0.36 across 28 studies](pll-moderate-positive-effect-cognitive-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Within the intervention group, students who acted as examiners scored significantly higher on the summative OSCE than controls, while examiners and examinees did not differ on anxiety](examiner-role-subgroup-performance-advantage.md) — related
 - [Station-level analysis showed intervention advantages on Station 1 (examiners) and Station 5 (intervention), with no differences on Stations 2–4](station-level-osce-differences.md) — related
 - [State anxiety showed no significant correlation with summative OSCE performance](no-correlation-state-anxiety-osce-performance.md) — related

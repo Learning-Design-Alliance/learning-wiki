@@ -45,5 +45,5 @@ Descriptive case study documenting one preschool teacher's master's project thro
 
 
 ## Related Claims
-- [Productive collaboration norms in mathematics PLC fall into three categories, with trust norms acting as prerequisites for critical inquiry, and develop over time](plc-norms-three-categories-trust-prerequisite.md) — related
+- [A review of teacher collaboration finds that productive norms take time to develop and that critical inquiry needs trust](plc-norms-three-categories-trust-prerequisite.md) — related
 - [The guide identifies intentional instruction, interaction and conversation, and sequentially built lessons as important factors in preschool instruction](preschool-instruction-key-factors-wwc.md) — related

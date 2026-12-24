@@ -61,8 +61,9 @@ Coded focus group transcripts (coding agreement α = .71) about violence escalat
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Inducing empathy or teaching perspective-taking improves self-reported attitudes toward outgroups in several experiments, though publication bias and mostly light-touch tests leave the usual size of the effect uncertain](building-empathy-improves-intergroup-attitudes.md) — the general claim this finding bears on, with the studies behind it
 - [The two radio programs produced no differences in attendance, session engagement, or amount of listener discussion](no-engagement-or-discussion-quantity-differences-between-programs.md) — related
 - [A yearlong reconciliation radio soap opera shifted Rwandan listeners' perceived social norms on intermarriage, open dissent, and trust](reconciliation-radio-shifted-perceived-social-norms.md) — related
 - [Reconciliation radio listeners showed more open dissent and cooperation talk in a group deliberation task](reconciliation-radio-increased-dissent-and-cooperation.md) — related

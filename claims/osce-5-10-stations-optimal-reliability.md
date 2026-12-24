@@ -45,6 +45,10 @@ Random-effects meta-analysis of 23 studies (26 alpha values) categorized by stat
 Problems in the article itself, found on checking this page against it: Table 5 prints a pooled alpha of 0.88 (95% CI 0.86-1.00) for three studies whose alphas are 0.65 (n=123), 0.69 (n=626) and 0.88 (n=69). That cannot be right: the article's own weighting formula gives about 0.73, and the same formula reproduces its other 5-10 station (0.83), under-5 station (0.75) and 10-minutes-or-more (0.64) figures. The article's headline recommendation of under 10 minutes per station rests on this figure.
 
 ## Related Claims
+
+- [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](many-tasks-needed-performance-assessment-generalizability.md) — the general claim this finding bears on, with the studies behind it
+
+- [In direct writing assessments, score reliability tends to be lower, often markedly lower, than rater reliability](claim-score-reliability-lower-than-rater-reliability.md) — the general claim this finding bears on, with the studies behind it
 - [Cronbach's alpha values for OSCE scores vary widely, from 0.43 to 0.93, with 15 of 26 reported values below the 0.8 threshold for good internal consistency](osce-cronbach-alpha-wide-variability.md) — related
 - [When station number varies widely, duration time per station is not a major factor affecting OSCE internal consistency](osce-duration-not-major-factor-when-station-number-varies.md) — related
 - [A six-station sport medicine OSCE showed high reliability and construct validity, with senior residents outscoring junior residents](dwyer-sem-osce-reliability-validity.md) — a narrower finding that bears on this claim

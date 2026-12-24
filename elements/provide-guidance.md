@@ -33,7 +33,7 @@ Guidance reduces the working-memory burden of early learning by narrowing the sp
 - Unguided or minimally guided discovery is less effective for novices than explicit guidance, particularly for complex content [~S] — inquiry works best *after* foundational guidance, not instead of it
 - Over-guidance for learners with prior knowledge wastes capacity and can depress performance [Worked-example guidance becomes less effective as learner expertise increases.](../claims/worked-examples-less-effective-with-expertise.md) [~M]
 - Static, one-size-fits-all guidance ignores the expertise-reversal effect; support calibrated for the middle of a group helps no one at the extremes
-- Guidance that does the cognitive work for the learner (e.g., fully completed solutions with no [Self-Explanation](self-explanation.md) prompts) yields shallow encoding [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [-S]
+- Guidance that does the cognitive work for the learner (e.g., fully completed solutions with no [Self-Explanation](self-explanation.md) prompts) yields shallow encoding [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](../claims/worked-examples-with-practice-improve-transfer.md) [-S]
 
 ### Target Learners
 - Novices acquiring complex concepts or procedural knowledge, who lack schemas to organize unguided search [Worked examples reduce unnecessary search for novices.](../claims/worked-examples-reduce-novice-search.md) [+M]
@@ -65,8 +65,8 @@ Guidance reduces the working-memory burden of early learning by narrowing the sp
 
 ## The evidence by question
 - *Does explaining and modelling a new method beat leaving learners to discover it with little support?* [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [+S]
-- *Must support be contingent on the learner's last response, rather than fixed?* [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+S]
-- *Should support be withdrawn, and in what order?* [Fading support promotes the transfer of responsibility from instructor to learner.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+S]
+- *Must support be contingent on the learner's last response, rather than fixed?* [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+S]
+- *Should support be withdrawn, and in what order?* [Fading worked steps improves near transfer over fixed example-problem pairs, while the idea that fading hands responsibility to the learner is a concept that studies have not isolated](../claims/fading-support-promotes-transfer-of-responsibility.md) [+S]
 - *For whom: does support that helps novices stop helping as task-specific expertise grows?* [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](../claims/expertise-reversal-effect.md) [~S]
 
 ## Related Elements

@@ -43,8 +43,9 @@ Pre/post survey administration by teachers across the five terms (217 responses 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Deeper engagement programmes over months to years measurably impact young people's STEM aspirations and related outcomes](deeper-programmes-measurable-aspiration-impacts.md) — the general claim this finding bears on, with the studies behind it
 - [Math circle participants reported positive mathematics attitudes, with most respondents indicating mathematics was important, interesting, liked, and that they felt confident solving problems](math-circle-positive-attitude-survey.md) — related
 - [Post-session survey responses indicated students found the session relevant and worthwhile, valuing database search skills and citation management software](post-session-survey-perceptions-positive.md) — related
 - [The scGY program affirmed or strengthened most participants' intent to pursue a healthcare career, while helping a few rule the path out](scgy-career-affirmation-and-exploration.md) — related

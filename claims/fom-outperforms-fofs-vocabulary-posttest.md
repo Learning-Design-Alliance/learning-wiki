@@ -43,6 +43,7 @@ Scheffe post hoc multiple comparisons (Table 3) show a mean difference of 5.1620
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Intentional vocabulary learning can give higher early scores than incidental learning through reading, but findings on whether the words are better retained are mixed](intentional-beats-incidental-vocabulary-gains.md) — the general claim this finding bears on, with the studies behind it
 - [In an ESP context, Focus on Form instruction via dictogloss produced significantly higher productive vocabulary posttest scores than both Focus on Meaning and Focus on Forms instruction](fof-dictogloss-beats-fom-and-fofs-esp-vocabulary.md) — related

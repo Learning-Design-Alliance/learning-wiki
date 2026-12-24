@@ -62,8 +62,9 @@ Qualitative observation-session finding after revision: students engaged with th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning with more than two representations raised performance over two representations when instructional support was given, but not without it](mer-benefits-depend-on-instructional-support.md) — the general claim this finding bears on, with the studies behind it
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
 - [A WestEd research bulletin reports a curriculum revision that replaced a decorative photograph in a math problem with a problem-relevant sketch, on the developers' view that such photographs distract students](decorative-images-distract-from-math-problems.md) — related
 - [Simulation and activity optimization sessions with 17 student volunteers informed substantial revisions to the resources](quantum-curriculum-student-observation-evaluation.md) — a broader claim this one bears on

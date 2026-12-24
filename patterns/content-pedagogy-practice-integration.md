@@ -14,7 +14,7 @@ grain_size: course
 # Content-Pedagogy-Practice Integration
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (19 for, 8 mixed, 1 against) · 23 studies (10 causal, 7 qualitative, 4 design, 1 quant-synthesis, 1 review), `q1`–`q3` · 7 of 23 report an effect size · 27 claims rest on one study
+> **Evidence** · 27 claims (18 for, 8 mixed, 1 against) · 23 studies (10 causal, 7 qualitative, 4 design, 1 quant-synthesis, 1 review), `q1`–`q3` · 7 of 23 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 
@@ -94,6 +94,14 @@ Ask for three facts when the brief omits them: **what the students need to be ab
 | The course is graded and the stakes are high | Grade the debrief and an individual lesson plan, not only delivery, so reflection is not skipped. | untested proposal |
 | Only an end-of-course measure is planned | Add a delayed observation. One study of student teachers measured reflective content-related knowledge for teaching systems thinking and found a significant improvement emerging at follow-up; adding delayed observations of other content and teaching outcomes is an untested proposal. | [Improvement in reflective content-related knowledge emerged at follow-up](../claims/intervention-promotes-reflective-crk-systems-thinking-followup.md) [+M] |
 
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do learners use related kinds of knowledge together more when the material presents or prompts the connections?* [Integrated presentation increases simultaneous application of PPK and PCK to classroom teaching problems](../claims/integrated-presentation-increases-simultaneous-application.md) [+M]
+- *Does adding real teaching to a teacher-education course build more teaching knowledge than coursework alone?* [Pre-service biology teachers who taught in a school as part of the Plan–Teach–Reflect Cycle gained more pPCK than a self-selected group that gave oral presentations of lesson plans instead](../claims/teach-component-strengthens-ppck-effect.md) [+W]
+- *Do future teachers gain subject knowledge from a course that joins the subject with how to teach it?* [Pre-service primary teachers who took an interdisciplinary science-and-technology course showed significant short- and long-term content knowledge gains, while a non-randomised group that did not take it showed no significant change](../claims/interdisciplinary-course-significant-ck-gains.md) [+M]
+
 ## Elements and limits
 
 [Guided Practice](../elements/guided-practice.md), [Assigned Readings](../elements/assigned-readings.md) and [Self-Assessment](../elements/self-assessment.md) are the three elements the phases name. The teaching phase has no element in the wiki yet. Related elements: [Integration](../elements/integration.md), [Application of Knowledge](../elements/application-of-knowledge.md), [Case-Based Learning](../elements/case-based-learning.md), [Peer Teaching](../elements/peer-teaching.md) and [Knowledge Synthesis](../elements/knowledge-synthesis.md). Principles the pattern draws on: [Experiential Learning](../principles/experiential-learning.md), [Community-Based Learning](../principles/community-based-learning.md), [Active Learning](../principles/active-learning.md) and [Teacher as Mediator, Not Content Disseminator](../principles/teacher-as-mediator-not-content-disseminator.md).
@@ -109,7 +117,7 @@ This is a course-level architecture. It is not a lesson routine, and it needs pl
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [All 13 students in the Physics 180 course on teaching and learning physics scored higher on an electricity and magnetism test after ten weeks (mean 54% before, 74% after; one group, no comparison group)](../claims/physics180-prepost-conceptual-gains.md) [+W]
+- [All 13 students in the Physics 180 course on teaching and learning physics scored higher on an electricity and magnetism test after ten weeks (mean 54% before, 74% after; one group, no comparison group)](../claims/tlp-course-conceptual-gains-em.md) [+W]
 - [Pre-service primary teachers who took an interdisciplinary science-and-technology course showed significant short- and long-term content knowledge gains, while a non-randomised group that did not take it showed no significant change](../claims/interdisciplinary-course-significant-ck-gains.md) [+M]
 - [A practical, experiential course emphasis is the best predictor of effective research integrity training across learning outcomes](../claims/rcr-experiential-emphasis-best-predictor.md) [+M]
 - [Seven students in one course reported that the interactive elements, especially the computer exercises and the research proposal, increased their interest in lecture-related research questions and showed them how lecture content is applied in research](../claims/interactive-elements-raise-research-interest.md) [+M]

@@ -44,8 +44,9 @@ Single-blind RCT; a blinded researcher scored simulated ventrogluteal intramuscu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, with exceptions for full-time faculty and expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — the general claim this finding bears on, with the studies behind it
 - [No statistically significant difference in intramuscular injection knowledge between peer-educated and lecturer-taught nursing students at posttest](pe-no-posttest-knowledge-difference-imi.md) — related
 - [In the control group, practical-skill scores showed statistically significant pre/post differences only for subcutaneous and intramuscular injection, not for the two venous techniques](control-group-gains-limited-to-subcutaneous-intramuscular-injection.md) — related
 - [Peer education did not significantly change general self-efficacy compared with traditional lecturer-led education in nursing students](pe-no-self-efficacy-difference-nursing.md) — related

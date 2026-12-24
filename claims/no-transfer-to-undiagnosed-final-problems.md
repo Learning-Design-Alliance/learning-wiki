@@ -43,10 +43,11 @@ Secondary analysis comparing the two groups on four other final exam problems (o
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that incentivizing students to self-diagnose and correct their mistakes before receiving solutions best helped them learn from mistakes](incentivized-self-diagnosis-mistakes-review.md) — the general claim this finding bears on, with the studies behind it
 - [Without explicit incentives, many advanced students do not automatically learn from their midterm mistakes even when provided correct solutions and graded exams](advanced-students-do-not-automatically-learn-from-mistakes.md) — related
-- [The incentive to correct mistakes had the greatest impact on students who performed poorly on the midterm exam, shrinking the low-high performance gap](mistake-correction-incentive-greatest-benefit-low-performers.md) — related
+- [The incentive to correct mistakes had the greatest impact on students who performed poorly on the midterm exam, shrinking the low-high performance gap](mistake-correction-incentives-benefit-low-performers-most.md) — related
 - [Initially high-performing students performed very well on the repeated final exam problems regardless of the intervention](high-performers-unaffected-by-correction-incentive.md) — related
 - [Quantum mechanics classes given grade incentives to correct midterm exam mistakes scored higher than classes without the incentive on the same problems repeated on the final exam](grade-incentives-to-correct-mistakes-improve-final-exam-performance.md) — related
 - [Incentivized students' improvement is specific to problems they self-diagnosed and corrected, not a general improvement in self-monitoring skills](incentive-improvement-limited-to-diagnosed-problems.md) — possibly the same claim (merge candidate)

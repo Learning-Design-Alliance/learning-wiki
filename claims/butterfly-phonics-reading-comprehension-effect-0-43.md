@@ -62,8 +62,9 @@ Power analysis reported in the Methodology section: the original MDES of 0.22 ig
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Phonics instruction has a small but statistically confirmed effect for children with reading disabilities, while Orton-Gillingham structured-literacy programs show positive but non-significant effects](structured-literacy-interventions-help-struggling-readers.md) — the general claim this finding bears on, with the studies behind it
 - [No reliable difference from Butterfly Phonics was detected for pupils entitled to free school meals on reading comprehension, word reading or non-word reading](butterfly-phonics-fsm-subgroup-non-significant.md) — related
 - [No reliable difference between Butterfly Phonics and usual lessons was detected in single word reading (g = 0.38) or non-word reading (g = 0.23)](butterfly-phonics-secondary-outcomes-non-significant.md) — related
 - [No reliable difference in reading was detected between struggling Year 3 readers given Switch-on and similar pupils in schools carrying on as usual](switch-on-no-reading-effect-effectiveness-trial.md) — related

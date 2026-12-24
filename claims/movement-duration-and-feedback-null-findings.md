@@ -45,6 +45,8 @@ The review pooled four RCTs of mental practice on movement duration (181 partici
 Problems in the article itself, found on checking this page against it: The feedback post-acquisition result is printed as SMD 0.01 with 95% CI -0.46 to 0.33; the point estimate is not at the centre of its interval (about -0.07), so it is probably a misprint.
 
 ## Related Claims
+
+- [Feedback timing and frequency do not significantly affect CPR skill retention: overall follow-up scores did not differ among concurrent-100%, concurrent-50%, terminal-100%, and terminal-50% groups](feedback-timing-frequency-no-effect-cpr-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Mental practice significantly improves procedural skill performance on post-acquisition tests in medical education (SMD 0.43)](mental-practice-improves-post-acquisition-procedural-performance.md) — related
 - [Terminal feedback improves procedural skill performance on transfer tests more than concurrent feedback (SMD 0.94), but only one study supports this](terminal-feedback-transfer-test-advantage.md) — related
 - [Whole practice versus part practice shows no statistically significant difference on procedural performance tests](whole-vs-part-practice-no-significant-difference.md) — related

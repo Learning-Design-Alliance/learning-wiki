@@ -43,8 +43,9 @@ A prospective pre-post study of the Spanish InfoCritique course administered a 2
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Some courses in evidence-based practice show large effects on total test scores that combine knowledge and skills](ebp-teaching-large-effects-total-test-scores-some-studies.md) — the general claim this finding bears on, with the studies behind it
 - [A three-session EBM and critical appraisal course produced a highly statistically significant overall pre-post score difference (Z-score=-3.398, P=0.001) among medical students](three-session-course-significant-pre-post-difference.md) — related
 - [Medical students scored higher on question development, sources of evidence, and search strategies after an online EBM course run alongside clinical clerkships than before it](online-ebm-course-domain-gains.md) — related
 - [After reading a meta-analysis, only 2% of second-year medical students correctly identified its main purpose, though 96% identified the comparison group and 86% the funding source](ars-appraisal-question-performance-gaps.md) — related

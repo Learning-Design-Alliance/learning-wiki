@@ -43,9 +43,10 @@ The review reports Fägerstam and Blom's quasi-experiment measuring long-term bi
 
 ## Discussion
 
-
 ## Learner Variables
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Exposure to field trips to informal science institutions produces small positive effects on middle school students' standardized science test scores](field-trips-small-positive-science-score-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Nature-based instruction improves academic achievement over traditional instruction, with larger gains at larger doses](nbi-outperforms-traditional-instruction-dose-response.md) — related

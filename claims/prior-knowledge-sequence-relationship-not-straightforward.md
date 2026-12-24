@@ -42,6 +42,19 @@ Interpretation of the two randomized experiments (combined n = 505): Experiment 
 
 > "our findings suggest there may not be a straightforward relationship between students' level of prior knowledge and the optimal instructional sequence"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can a learner's prior knowledge or achievement tell you whether to let them attempt the problem first?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 associational), `q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Cheng-Wen He 2025](https://doi.org/10.1007/s10648-025-09993-3) | q3 · causal · r2 | i? | this claim |
+| [Manu Kapur 2023](https://doi.org/10.1038/s41539-023-00165-y) | q3 · associational · r2 | i? | [Prior math achievement has at most a small effect on learning from Productive Failure, and](prior-achievement-small-or-no-effect-pf-posttest.md) (supports) |
+| [Lim 2023](https://doi.org/10.1007/s11251-023-09616-w) | q3 · causal · r? | i2 | [Inventing before instruction led to better far transfer and calculation than studying an e](giftedness-instruction-interaction-significant.md) (qualifies) |
+| [Sunita G. Chowrira 2019](https://doi.org/10.1038/s41539-019-0040-6) | q3 · causal · r2 | i? | [The PF section's midterm advantage over active learning was largest among low-achieving st](pf-largest-gain-low-achievers-midterm.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -51,7 +64,7 @@ Interpretation of the two randomized experiments (combined n = 505): Experiment 
 ## Related Claims
 - [Neither instructional sequence produced significant far-transfer effects in either experiment](no-significant-far-transfer-effect-either-sequence.md) — a narrower finding that bears on this claim
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — reports the opposite
-- [Example-first conditions outperformed problem-first conditions on an immediate circuit test](worked-example-problem-sequences.md) — reports the opposite
+- [Example-first practice beat problem-first practice on an immediate test in one experiment, while another found no overall difference between the orders](worked-example-problem-sequences.md) — reports the opposite
 - [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — related
 - [Prior knowledge strongly predicts post-test application and transfer scores in both topics](pretest-predicts-inquiry-outcomes.md) — related
 - [For introductory biology students with low topic-specific prior knowledge, problem-solving-first (PS-I) outperformed instruction-first (I-PS) on a near-transfer test](ps-i-beats-i-ps-near-transfer-low-prior-knowledge.md) — related

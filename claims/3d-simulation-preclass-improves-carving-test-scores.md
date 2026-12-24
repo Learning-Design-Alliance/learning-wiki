@@ -43,8 +43,9 @@ Randomized controlled trial of 86 second-year dental technology students (n = 43
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A narrative review reports that combining real and virtual experiments beats real experiments alone, with one study of 202 secondary students as its quoted example](combined-real-virtual-labs-outperform-single-modes.md) — the general claim this finding bears on, with the studies behind it
 - [Semester grades correlate strongly with practical carving test scores (r = 0.775)](semester-grades-practical-test-correlation.md) — related
 - [3D visualisation training outperformed traditional teaching on exam outcomes and clinical practice assessment (Shao et al.)](shao-3d-imaging-outperformed-traditional.md) — related
 - [Experimental-group semester grades rose while control-group grades declined over the semester, with a significant between-group post-test difference](3d-simulation-semester-grade-gains.md) — related

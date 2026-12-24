@@ -45,6 +45,8 @@ Pretest-posttest comparison of 36 ninth-grade girls in two groups of 18 matched 
 Problems in the article itself, found on checking this page against it: The t value for the control group's gain is 4.8 in the text and 41.8 in Table 7.
 
 ## Related Claims
+
+- [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Experimental-group learners' vocabulary knowledge rose significantly from pretest to posttest after storytelling instruction, measured within the experimental group](storytelling-experimental-group-prepost-vocabulary-gain.md) — a broader claim this one bears on
 - [Experimental-group students' listening comprehension scores rose significantly from pre-test to post-test after interactive whiteboard instruction with visual materials](iwb-visual-within-group-gain.md) — a broader claim this one bears on
 - [Both the SMS and control groups improved significantly from pretest to posttest in the programming course](both-groups-pretest-posttest-gains.md) — a broader claim this one bears on

@@ -25,6 +25,14 @@
         [
           "high-intensity-active-learning-narrows-gaps",
           "~"
+        ],
+        [
+          "active-learning-closes-urm-performance-gap",
+          "+"
+        ],
+        [
+          "interactive-engagement-narrows-gender-gap",
+          "+"
         ]
       ]
     },

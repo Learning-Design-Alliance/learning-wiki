@@ -60,6 +60,22 @@ The article reports, citing Wittwer & Renkl (2010), that meta-analytic effects o
 
 > "In particular, a meta-analytic review found that these effects were not significantly different from zero on either near or far transfer (Wittwer & Renkl, 2010)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do worked examples help learners solve problems unlike the examples?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (7 causal), `q2`–`q3`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Loretan 2024](https://doi.org/10.48550/arxiv.2405.16480) | q2 · causal · r2 | i2 | this claim |
+| Sweller and & Cooper 1985 | q3 · causal · r1 | i? | [Worked examples speed subsequent solution of structurally similar test problems but not di](worked-example-test-speed-similar-only.md) (supports) |
+| Lovett 1992 | q3 · causal · r2 | i? | [Solving practice problems or studying worked examples, with explanations given or self-gen](practice-format-no-difference-near-transfer-probability.md) (qualifies) |
+| [Lara M. van Peppen 2021](https://doi.org/10.1007/s11251-021-09559-0) | q3 · causal · r2 | i? | [Contrasting examples, correct examples, erroneous examples, and practice problems produced](no-condition-differences-ct-practice-formats.md) (qualifies) |
+| [Paas 1992](https://doi.org/10.1037/0022-0663.84.4.429) | q3 · causal · r2 | i? | [Worked examples were superior for near transfer, while both worked and completion training](near-far-transfer-condition-effects-statistics.md) (qualifies) |
+| [Wagner et al. 2013](https://doi.org/10.5539/hes.v3n3p1) | q3 · causal · r2 | i3 | [An integrated worked-example learning environment improves near transfer of applicable kno](worked-examples-improve-near-transfer-research-methods.md) (qualifies) |
+| Shen 2006 | q3 · causal · r2 | i? | [Adult players who studied worked examples scored significantly higher on a game-based prob](worked-examples-improve-problem-solving-strategy-transfer-in-a-puzzle-game.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

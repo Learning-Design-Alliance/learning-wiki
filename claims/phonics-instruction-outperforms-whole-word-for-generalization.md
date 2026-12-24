@@ -99,7 +99,7 @@ This systematic review re-examines 12 meta-analyses and two government reports o
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does systematic phonics teaching improve reading more than unsystematic, no or other phonics-light teaching, and for which readers?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **7 distinct studies** (3 quant-synthesis, 3 causal, 1 review), `q2`–`q4`, 4 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does systematic phonics teaching improve reading more than unsystematic, no or other phonics-light teaching, and for which readers?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **11 distinct studies** (4 review, 3 quant-synthesis, 3 causal, 1 theoretical), `q2`–`q4`, 4 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -110,6 +110,10 @@ This systematic review re-examines 12 meta-analyses and two government reports o
 | What Works Clearinghouse 2007 | q3 · causal · r2 | i? | [A version of the Wilson Reading System limited to its word-level parts showed no reliable ](wilson-reading-system-no-discernible-comprehension-effects.md) (qualifies) |
 | [Galuschka et al. 2014](https://doi.org/10.1371/journal.pone.0089900) | q4 · quant-synthesis · r2 | i0 · publication-bias-adjusted g'=0.198 (95% CI 0.039–0.357), which the authors call small; unadjusted phonics effect on reading g'=0.322 | [Phonics instruction has a small but statistically confirmed effect for children with readi](structured-literacy-interventions-help-struggling-readers.md) (qualifies) |
 | [Stevens et al. 2021](https://doi.org/10.1177/0014402921993406) | q3 · quant-synthesis · r? | i1 · small, non-significant effects, ES=0.22 (foundational skills, 95% CI −0.33 to 0.77) and 0.14 (vocabulary/comprehension) | [Phonics instruction has a small but statistically confirmed effect for children with readi](structured-literacy-interventions-help-struggling-readers.md) (qualifies) |
+| [Treiman Rebecca 2013](https://doi.org/10.1080/15475441.2013.812016) | q2 · review · r3 | i? | [Instruction that includes systematic phonics leads to better spelling and reading outcomes](systematic-phonics-benefits-spelling-and-reading.md) (supports) |
+| [Petscher 2020](https://doi.org/10.1002/rrq.352) | q3 · review · r3 | i? | [Explicit and systematic instruction in phonological awareness, letter knowledge, and phoni](explicit-systematic-phonics-improves-decoding.md) (supports) |
+| [Ungerer 2026](https://doi.org/10.1177/17456916261438004) | q2 / q3 · review · r3 | i? | [Explicit GPC instruction boosts reading acquisition, but spelling-sound regularities can a](explicit-plus-implicit-gpc-learning.md) (supports) |
+| [Jeffrey S. Bowers 2021](https://doi.org/10.1007/s10648-021-09602-z) | q2 · theoretical · r3 | i? | [The Torgerson et al. (2006) meta-analysis of randomized trials of systematic phonics concl](torgerson-rct-meta-analysis-weak-evidence-phonics.md) (qualifies); [There is little or no support for the claim that systematic phonics is effective by itself](little-no-evidence-systematic-phonics-effective.md) (counts against); [A review author finds little or no evidence that over a decade of legally mandated synthet](england-mandated-phonics-no-standardized-outcome-gains.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

@@ -44,8 +44,9 @@ Subscale analyses in the same 92-student cross-sectional VSP study repeated the 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An automated LLM assessor rates 3E clinical communication skills with agreement comparable to individual human raters](llm-assessor-agrees-with-human-raters-3e.md) — the general claim this finding bears on, with the studies behind it
 - [LLM-generated total scores showed moderate agreement with faculty ratings of VSP history-taking performance (ICC(2,1)=0.51)](llm-vsp-scoring-moderate-agreement-faculty.md) — related
 - [Rater variability accounted for 37% of residual variance in faculty total scores and 52% in communication scores](rater-variability-37-percent-residual-variance.md) — related
 - [A sensitivity analysis in the lowest performance quartile showed attenuated but consistent AI-faculty agreement](lowest-quartile-attenuated-agreement.md) — related

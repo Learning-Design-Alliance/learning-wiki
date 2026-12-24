@@ -48,7 +48,7 @@ Synthesis of six music intervention studies (average sample 77.17; average durat
 - [Executive Function](../learner-variables/executive-function.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Mindfulness interventions show comparatively robust efficacy for preschool SR/EF, especially for outcomes requiring integrated mobilisation of EFs and SR](mindfulness-preschool-sr-ef-efficacy.md) — related
+- [Most studies of mindfulness activities with preschool children report some gain in self-regulation or executive function, though about a third of the outcomes tested show none](mindfulness-preschool-sr-ef-efficacy.md) — related
 - [Aerobic exercise improves executive functioning, most notably inhibitory control, in typically developing children, though evidence is tentative and one week-long study found no main effect](aerobic-exercise-improves-executive-function-children.md) — related
 - [Traditional Tae-Kwon-Do training produces greater gains than standard physical education on all studied dimensions of EFs, with gains greatest for older children and boys](taekwondo-greater-ef-gains-than-pe.md) — related
 - [Open-skill exercises yield larger executive function benefits than closed-skill exercises for inhibitory control and working memory](open-skill-exercise-larger-ef-benefits.md) — related

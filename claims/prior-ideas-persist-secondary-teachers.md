@@ -47,8 +47,9 @@ actividad (Camino, 1995; Gangui e Iglesias, 2015)."
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Astronomy misconceptions are numerous and persistent, yet student preconceptions can serve as resources for cognitive growth](astronomy-misconceptions-persistent-yet-productive.md) — the general claim this finding bears on, with the studies behind it
 - [Los estudiantes de secundaria tienen dificultades persistentes para reconocer los cambios observables en el movimiento aparente del Sol y los momentos singulares del año](students-difficulties-solar-movement-observable-changes.md) — a narrower finding that bears on this claim
 - [Respuestas muy variadas sobre definiciones astronómicas corrientes y terminología cotidiana](terminologia-cotidiana-respuestas-variadas.md) — related
 - [En la prueba piloto, ninguna encuestada se animó a explicar los temas lunares y muchas sorprendidas de que la Luna muestre siempre la misma cara](piloto-16-alumnas-preguntas-luna-sin-respuesta.md) — related

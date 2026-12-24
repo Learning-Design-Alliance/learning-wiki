@@ -42,7 +42,7 @@ The content domain is the aggregate material used to build lessons. "Problem-bas
 ## Claims
 
 - [Coherence Principle Irrelevant Material Hurts Learning](../claims/coherence-principle-irrelevant-material-hurts-learning.md) [+S]
-- [Clear Structure Improves Learning](../claims/clear-structure-improves-learning.md) [+M]
+- [Signals that mark how a material is organised give a small average learning gain in multimedia lessons, while in text they mainly change what is recalled and not how much](../claims/clear-structure-improves-learning.md) [+M]
 
 ## Related Strategies
 - 

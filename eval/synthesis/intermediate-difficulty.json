@@ -1,0 +1,116 @@
+{
+  "principle": "principles/intermediate-difficulty",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "id-adaptive-benefit-fixed-cost",
+      "question": "Does fitting task difficulty to the learner teach more than giving everyone the same difficulty?",
+      "members": [
+        [
+          "adaptive-raft-higher-posttest-scores-ror",
+          "+"
+        ],
+        [
+          "dda-adaptation-direction-determines-outcomes",
+          "+"
+        ],
+        [
+          "cogmed-working-memory-training-narrow-transfer",
+          "+"
+        ],
+        [
+          "adaptive-difficulty-calibration-zhang-huang",
+          "+"
+        ],
+        [
+          "cognitive-load-adaptation-beats-confidence-adaptation",
+          "~"
+        ],
+        [
+          "adaptive-task-difficulty-benefits-nonacademic-track",
+          "~"
+        ],
+        [
+          "adaptive-task-difficulty-benefits-unfavorable-profile",
+          "~"
+        ],
+        [
+          "adaptive-task-difficulty-compensates-low-interest-vs-students",
+          "~"
+        ],
+        [
+          "adaptable-task-progression-higher-effects",
+          "~"
+        ],
+        [
+          "task-difficulty-adaptation-no-learning-benefit-second-grade",
+          "-"
+        ],
+        [
+          "difficulty-adjustment-methods-no-difference-open-ended-task",
+          "-"
+        ],
+        [
+          "system-control-not-superior-transfer",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "difficult-math-tasks-impair-motivation-engagement",
+      "question": "Do harder tasks lower learners' interest and willingness to take them on?",
+      "members": [
+        [
+          "difficulty-adaptation-strength-direction-situational-interest",
+          "+"
+        ],
+        [
+          "hma-avoid-high-difficulty-math-acceptance",
+          "~"
+        ],
+        [
+          "optimal-challenge-sustains-gaming-engagement",
+          "~"
+        ],
+        [
+          "challenge-accomplishment-fun-primary",
+          "~"
+        ],
+        [
+          "complexity-and-difficulty-no-effect-self-task-perception",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "desirable-difficulties-enhance-learning",
+      "question": "When the outcome is retention at a delay, should effortful practice be reintroduced once the material is understood, and for which material?",
+      "members": [
+        [
+          "interleaving-limited-for-math-texts-and-words",
+          "~"
+        ],
+        [
+          "desirable-difficulty-enhances-long-term-retention",
+          "+"
+        ],
+        [
+          "learning-rate-retention-tradeoff",
+          "+"
+        ],
+        [
+          "desirable-difficulties-depend-on-prior-learning",
+          "~"
+        ],
+        [
+          "material-appropriate-processing-difficulty-fit",
+          "~"
+        ],
+        [
+          "generation-no-detriment-l2-recall",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

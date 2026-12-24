@@ -1,0 +1,1082 @@
+# Alegre-Ansuategui, Moliner, Lorenzo & Maroto: meta-analysis of 50 studies of peer
+# tutoring in mathematics. Cited on the wiki as 2017; the article's own header gives
+# 2018, 14(1), 337-354 (accepted October 2017).
+#
+# Subgroup rows are the FIXED effects estimates of Table 3, because the moderator tests the
+# article reports rest on that model; the mixed effects estimate of each is in
+# `descriptives`. No moderator was significant in the mixed effects model.
+#
+# Table 3 contains apparent misprints, kept as printed and noted on the observation: the
+# number of studies in the two design rows looks interchanged (40 and 10), a training row
+# is labelled "2 times a week", and the fixed-effect intervals for tutor achievement nearly
+# repeat the mixed-effect ones. The text and table also differ on the between-groups Q for
+# sample size (14.59 against 15.25). Figure 1 uses decimal commas; its bottom row is the
+# only place the overall interval is printed to three decimals.
+
+schema_version: 2
+study:
+  key: alegre-ansuategui-2017
+  citation: 'Alegre-Ansuategui, F. J., Moliner, L., Lorenzo, G., & Maroto, A. (2017). Peer tutoring and
+    academic achievement in mathematics: A meta-analysis. EURASIA Journal of Mathematics, Science and
+    Technology Education, 14(1), 337–354.'
+  doi: 10.12973/ejmste/79805
+  design:
+    family: meta-analysis
+    design_detail: Meta-analysis of studies of one-to-one peer tutoring in mathematics, one effect size
+      per study, mixing pretest-posttest control group, posttest-only control and pretest-posttest single-group
+      designs. Sixteen moderators tested one at a time.
+    preregistration:
+      status: unreported
+  synthesis:
+    model: Fixed effects model, and a mixed effects model (random effects within groups, fixed effects
+      over groups)
+    heterogeneity_statistic: Q and I2
+    heterogeneity_thresholds: I2 of 25%, 50% and 75% as low, medium and high
+    search:
+      databases:
+      - ERIC
+      - Google Scholar
+      - APA PsycNet
+      date_range: No restriction by publication date
+      records_screened: 1145
+      records_included: 50
+    inclusion:
+    - Direct human-to-human tutoring in dyads
+    - Mathematics performance measured quantitatively, with a pretest and posttest, a control group, or
+      both
+    - Enough data to calculate an effect size
+    - Published or unpublished work, in English or Spanish
+    exclusion:
+    - Tutoring by parents or post-university personnel
+    - Studies with fewer than 3 students
+    - Studies with an effect size above 1.2, considered unrealistic
+    data_handling:
+    - Gains standardised by the pretest standard deviation where a study had both a pretest and a control
+      group
+    - Several tests in one study averaged with a fixed effects model; only the first posttest used
+    - Missing standard deviations requested from authors or estimated
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: peer-tutoring-improves-achievement
+  bearing: supports
+  anchor: alegre-ansuategui-et-al-2017
+evidence_base:
+  unit: studies
+  size:
+    value: 50
+    unit: studies
+  additional_sizes:
+  - value: 1145
+    unit: reports
+    note: references found in the search, including repeats
+  - value: 124
+    unit: reports
+    note: left after removing off-topic and non-empirical references, before the five selection criteria
+  population:
+    description: Students in preschool or kindergarten, primary, secondary and university mathematics;
+      28 studies with students with a disability or at academic risk, 21 without. Study samples in Table
+      2 run from 4 to 1370 students. The total number of students is not printed.
+    age: unreported
+  context:
+    setting: School and university mathematics; 39 studies tutored during school time and 11 outside it.
+  variation:
+  - dimension: Educational stage (studies)
+    distribution: Kindergarten 2, elementary 26, secondary 18, university 4
+  - dimension: Tutor roles (studies)
+    distribution: Fixed 28, reciprocal 21
+  - dimension: Ages (studies)
+    distribution: Same-age 26, cross-age 23
+  - dimension: Publication (studies)
+    distribution: Not indexed 29, indexed 21
+  arms:
+  - id: peer-tutoring
+    description: One-to-one peer tutoring in mathematics, fixed or reciprocal, same-age or cross-age.
+    size:
+      value: 50
+      unit: studies
+    elements:
+    - term: peer tutoring
+      anchors:
+      - strategies/peer-tutoring
+  - id: control-group
+    description: Students of the same study who were not in the peer tutoring programme; what they did
+      instead is not described.
+  - id: own-pretest
+    description: In single-group studies, the same students before the programme.
+comparisons:
+- id: peer-tutoring-vs-control
+  kind: other
+  index_arm: peer-tutoring
+  reference_arm:
+  - control-group
+  - own-pretest
+  description: Pooled over studies with a control group and a minority that compare students with their
+    own pretest; the article reports one estimate over both.
+observations:
+- id: overall
+  sample:
+    value: 50
+    unit: studies
+  comparison_ref: peer-tutoring-vs-control
+  outcome:
+    construct: Mathematics achievement
+    source_language: academic performance in mathematics
+    measure: Quantitative mathematics outcome of each study; the first posttest where several were taken,
+      several tests in one study averaged first
+    scale: Hedges’ g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first posttest of each study
+  result:
+    measure_type: hedges_g
+    estimate: 0.333
+    standard_error: 0.028
+    ci_lower: 0.278
+    ci_upper: 0.388
+    interval_type: confidence
+    p_value: <.001 (Z = 11.887, p printed as 0.000)
+    k:
+      value: 50
+      unit: studies
+    heterogeneity:
+      statistic: I2
+      value: 61.439
+      unit: '%'
+      interpretation: Q = 127.07, p < 0.001
+    model: Fixed effects model (Comprehensive Meta-Analysis 3.0). The table’s Total rows give 0.38 to
+      0.39 in the mixed effects model.
+    descriptives: 88% of the programmes had a positive effect
+  moderators:
+    reported:
+    - variable: All sixteen moderators, mixed effects model
+      relationship: None significant
+      source_quote: although for the mixed effects model, none of the studied variables provided significant
+        results.
+    - variable: Educational stage
+      relationship: Significant in the fixed effects model; much smaller at university
+      source_quote: with a very low effect size for the interventions carried out at university (g = 0.06)
+    - variable: Study design
+      relationship: Significant in the fixed effects model; larger in pretest-posttest control group studies
+      source_quote: (g= 0.074 and g=0.38) with a high heterogeneity that was highly significant (QB =
+        14.50 and p<0.001).
+    - variable: Programme duration
+      relationship: Significant in the fixed effects model; smaller for programmes over 15 weeks
+      source_quote: The duration of the programs was a significant moderator, with effect sizes that were
+        much lower (g = 0.22 and g = 0.43) for long-duration programs
+    - variable: Tutor knowledge level
+      relationship: Significant in the fixed effects model; average-level tutors lowest, high and low
+        not different from each other
+      source_quote: The level of knowledge of the tutors was a significant moderator, showing large differences
+        between the effect sizes of tutors with a medium knowledge level (g= 0.21) and those with a high
+        or low level of knowledge (g = 0.39 and g = 0.48)
+    - variable: Time of day
+      relationship: Significant in the fixed effects model; smaller outside school hours
+      source_quote: much lower effect sizes in the programs that took place outside school hours (g =
+        0.18) than in those that took place during the school day (g = 0.39)
+    - variable: Sample size
+      relationship: Significant in the fixed effects model; smaller with more than 60 students
+      source_quote: with lower effect sizes for studies with more than 60 students (g = 0.26) than for
+        studies with 60 or fewer students (g = 0.49)
+    - variable: Tutor or participant training
+      relationship: Significant in the fixed effects model; larger with more than two hours or sessions
+      source_quote: Training was a significant moderator, showing how studies in which the participants
+        had received more than two hours or two sessions of training obtained greater effect sizes
+    - variable: Cross-age or same-age tutoring
+      relationship: Not significant
+      source_quote: we obtained effect sizes that were very similar for cross-age and same-age tutoring
+        (g = 0.34 and g=0.37)
+    - variable: Fixed or reciprocal roles
+      relationship: Not significant
+      source_quote: practically identical effect sizes for fixed and reciprocal tutoring (g= 0.36 and
+        0.35)
+    - variable: Disability or academic risk
+      relationship: Not significant (QB = 3.17, p = 0.075)
+      source_quote: The disability or academic risk of the students did not turn out to be a significant
+        moderator
+    - variable: Session length
+      relationship: Not significant
+      source_quote: Session length did not turn out to be a significant moderator
+    - variable: Session frequency
+      relationship: Not significant
+      source_quote: The frequency with which the sessions were held was also not a significant moderator
+    - variable: Structured pairing
+      relationship: Not significant
+      source_quote: The structuring of the students in the program did not turn out to be a significant
+        moderator
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  observability_notes: No assessment of publication bias is reported. Studies with g above 1.2 were removed
+    as unrealistic (the Discussion counts 8).
+  source_quote: 0,333 0,028 0,001 0,278 0,388
+  source_location: Figure 1, last row (decimal commas); the abstract and Results print g = 0.333 and 0.33
+    with standard error 0.03
+- id: stage-kindergarten
+  sample:
+    value: 2
+    unit: studies
+  comparison_ref: peer-tutoring-vs-control
+  outcome:
+    construct: Mathematics achievement
+    source_language: academic performance in mathematics
+    measure: Quantitative mathematics outcome of each study; the first posttest where several were taken,
+      several tests in one study averaged first
+    scale: Hedges’ g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first posttest of each study
+  result:
+    measure_type: hedges_g
+    estimate: 0.35
+    ci_lower: 0.05
+    ci_upper: 0.65
+    interval_type: confidence
+    k:
+      value: 2
+      unit: studies
+    heterogeneity:
+      statistic: Q
+      value: 0.0
+      interpretation: QW within the subgroup, not marked significant
+    model: 'Fixed effects model (Comprehensive Meta-Analysis 3.0), subgroup: preschool and kindergarten'
+    descriptives: 'Mixed-effects estimate for the same subgroup: 0.35 [0.05, 0.65]'
+    note: The authors call this moderator significant in the fixed effects model only; no moderator was
+      significant in the mixed effects model.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: Kindergarten 2  0.00 0.35 [0.05, 0.65]
+  source_location: Table 3
+- id: stage-elementary
+  sample:
+    value: 26
+    unit: studies
+  comparison_ref: peer-tutoring-vs-control
+  outcome:
+    construct: Mathematics achievement
+    source_language: academic performance in mathematics
+    measure: Quantitative mathematics outcome of each study; the first posttest where several were taken,
+      several tests in one study averaged first
+    scale: Hedges’ g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first posttest of each study
+  result:
+    measure_type: hedges_g
+    estimate: 0.42
+    ci_lower: 0.34
+    ci_upper: 0.5
+    interval_type: confidence
+    k:
+      value: 26
+      unit: studies
+    heterogeneity:
+      statistic: Q
+      value: 64.63
+      interpretation: QW within the subgroup, p ≤ 0.001
+    model: 'Fixed effects model (Comprehensive Meta-Analysis 3.0), subgroup: primary school'
+    descriptives: 'Mixed-effects estimate for the same subgroup: 0.45 [0.31, 0.60]'
+    note: The authors call this moderator significant in the fixed effects model only; no moderator was
+      significant in the mixed effects model.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: Elementary 26  64.63*** 0.42 [0.34, 0.50]
+  source_location: Table 3
+- id: stage-secondary
+  sample:
+    value: 18
+    unit: studies
+  comparison_ref: peer-tutoring-vs-control
+  outcome:
+    construct: Mathematics achievement
+    source_language: academic performance in mathematics
+    measure: Quantitative mathematics outcome of each study; the first posttest where several were taken,
+      several tests in one study averaged first
+    scale: Hedges’ g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first posttest of each study
+  result:
+    measure_type: hedges_g
+    estimate: 0.3
+    ci_lower: 0.21
+    ci_upper: 0.39
+    interval_type: confidence
+    k:
+      value: 18
+      unit: studies
+    heterogeneity:
+      statistic: Q
+      value: 30.2
+      interpretation: QW within the subgroup, p ≤ 0.05
+    model: 'Fixed effects model (Comprehensive Meta-Analysis 3.0), subgroup: secondary school'
+    descriptives: 'Mixed-effects estimate for the same subgroup: 0.32 [0.19, 0.45]'
+    note: The authors call this moderator significant in the fixed effects model only; no moderator was
+      significant in the mixed effects model.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: Secondary 18  30.20* 0.30 [0.21, 0.39]
+  source_location: Table 3
+- id: stage-university
+  sample:
+    value: 4
+    unit: studies
+  comparison_ref: peer-tutoring-vs-control
+  outcome:
+    construct: Mathematics achievement
+    source_language: academic performance in mathematics
+    measure: Quantitative mathematics outcome of each study; the first posttest where several were taken,
+      several tests in one study averaged first
+    scale: Hedges’ g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first posttest of each study
+  result:
+    measure_type: hedges_g
+    estimate: 0.06
+    ci_lower: -0.11
+    ci_upper: 0.22
+    interval_type: confidence
+    k:
+      value: 4
+      unit: studies
+    heterogeneity:
+      statistic: Q
+      value: 16.08
+      interpretation: QW within the subgroup, p ≤ 0.001
+    model: 'Fixed effects model (Comprehensive Meta-Analysis 3.0), subgroup: university'
+    descriptives: 'Mixed-effects estimate for the same subgroup: 0.30 [-0.15, 0.75]'
+    note: The authors call this moderator significant in the fixed effects model only; no moderator was
+      significant in the mixed effects model. Four studies.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: University 4  16.08*** 0.06 [-0.11, 0.22]
+  source_location: Table 3
+- id: design-without-pretest-control
+  sample:
+    value: 40
+    unit: studies
+  comparison_ref: peer-tutoring-vs-control
+  outcome:
+    construct: Mathematics achievement
+    source_language: academic performance in mathematics
+    measure: Quantitative mathematics outcome of each study; the first posttest where several were taken,
+      several tests in one study averaged first
+    scale: Hedges’ g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first posttest of each study
+  result:
+    measure_type: hedges_g
+    estimate: 0.07
+    ci_lower: -0.07
+    ci_upper: 0.21
+    interval_type: confidence
+    k:
+      value: 40
+      unit: studies
+    heterogeneity:
+      statistic: Q
+      value: 24.32
+      interpretation: QW within the subgroup, p ≤ 0.001
+    model: 'Fixed effects model (Comprehensive Meta-Analysis 3.0), subgroup: pretest-posttest single group,
+      or posttest only with control'
+    descriptives: 'Mixed-effects estimate for the same subgroup: 0.25 [0.01, 0.49]'
+    note: The authors call this moderator significant in the fixed effects model only; no moderator was
+      significant in the mixed effects model. The k of the two design rows is printed as 40 here and 10
+      for pretest-posttest control group studies; Table 2 and the text (about 25% of studies are not of
+      that type) show the two counts are interchanged. Kept as printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: PPSG or POWC 40  24.32*** 0.07 [-0.07, 0.21]
+  source_location: Table 3
+- id: design-pretest-posttest-control
+  sample:
+    value: 10
+    unit: studies
+  comparison_ref: peer-tutoring-vs-control
+  outcome:
+    construct: Mathematics achievement
+    source_language: academic performance in mathematics
+    measure: Quantitative mathematics outcome of each study; the first posttest where several were taken,
+      several tests in one study averaged first
+    scale: Hedges’ g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first posttest of each study
+  result:
+    measure_type: hedges_g
+    estimate: 0.38
+    ci_lower: 0.32
+    ci_upper: 0.44
+    interval_type: confidence
+    k:
+      value: 10
+      unit: studies
+    heterogeneity:
+      statistic: Q
+      value: 88.24
+      interpretation: QW within the subgroup, p ≤ 0.001
+    model: 'Fixed effects model (Comprehensive Meta-Analysis 3.0), subgroup: pretest-posttest control
+      group'
+    descriptives: 'Mixed-effects estimate for the same subgroup: 0.41 [0.31, 0.51]'
+    note: The authors call this moderator significant in the fixed effects model only; no moderator was
+      significant in the mixed effects model. The k is printed as 10; Table 2 shows most studies are of
+      this type, so the two design counts appear to be interchanged. Kept as printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: PPCG 10  88.24*** 0.38 [0.32, 0.44]
+  source_location: Table 3
+- id: duration-over-15-weeks
+  sample:
+    value: 21
+    unit: studies
+  comparison_ref: peer-tutoring-vs-control
+  outcome:
+    construct: Mathematics achievement
+    source_language: academic performance in mathematics
+    measure: Quantitative mathematics outcome of each study; the first posttest where several were taken,
+      several tests in one study averaged first
+    scale: Hedges’ g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first posttest of each study
+  result:
+    measure_type: hedges_g
+    estimate: 0.22
+    ci_lower: 0.14
+    ci_upper: 0.3
+    interval_type: confidence
+    k:
+      value: 21
+      unit: studies
+    heterogeneity:
+      statistic: Q
+      value: 47.57
+      interpretation: QW within the subgroup, p ≤ 0.001
+    model: 'Fixed effects model (Comprehensive Meta-Analysis 3.0), subgroup: programmes longer than 15
+      weeks'
+    descriptives: 'Mixed-effects estimate for the same subgroup: 0.30 [0.16, 0.44]'
+    note: The authors call this moderator significant in the fixed effects model only; no moderator was
+      significant in the mixed effects model.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: '> 15 weeks 21  47.57*** 0.22 [0.14, 0.30]'
+  source_location: Table 3
+- id: duration-15-weeks-or-less
+  sample:
+    value: 29
+    unit: studies
+  comparison_ref: peer-tutoring-vs-control
+  outcome:
+    construct: Mathematics achievement
+    source_language: academic performance in mathematics
+    measure: Quantitative mathematics outcome of each study; the first posttest where several were taken,
+      several tests in one study averaged first
+    scale: Hedges’ g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first posttest of each study
+  result:
+    measure_type: hedges_g
+    estimate: 0.43
+    ci_lower: 0.36
+    ci_upper: 0.51
+    interval_type: confidence
+    k:
+      value: 29
+      unit: studies
+    heterogeneity:
+      statistic: Q
+      value: 64.91
+      interpretation: QW within the subgroup, p ≤ 0.001
+    model: 'Fixed effects model (Comprehensive Meta-Analysis 3.0), subgroup: programmes of 15 weeks or
+      less'
+    descriptives: 'Mixed-effects estimate for the same subgroup: 0.45 [0.32, 0.60]'
+    note: The authors call this moderator significant in the fixed effects model only; no moderator was
+      significant in the mixed effects model.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: ≤ 15 weeks 29  64.91*** 0.43 [0.36, 0.51]
+  source_location: Table 3
+- id: out-of-school-time
+  sample:
+    value: 11
+    unit: studies
+  comparison_ref: peer-tutoring-vs-control
+  outcome:
+    construct: Mathematics achievement
+    source_language: academic performance in mathematics
+    measure: Quantitative mathematics outcome of each study; the first posttest where several were taken,
+      several tests in one study averaged first
+    scale: Hedges’ g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first posttest of each study
+  result:
+    measure_type: hedges_g
+    estimate: 0.18
+    ci_lower: 0.08
+    ci_upper: 0.29
+    interval_type: confidence
+    k:
+      value: 11
+      unit: studies
+    heterogeneity:
+      statistic: Q
+      value: 34.66
+      interpretation: QW within the subgroup, p ≤ 0.001
+    model: 'Fixed effects model (Comprehensive Meta-Analysis 3.0), subgroup: tutoring outside school time'
+    descriptives: 'Mixed-effects estimate for the same subgroup: 0.26 [0.08, 0.45]'
+    note: The authors call this moderator significant in the fixed effects model only; no moderator was
+      significant in the mixed effects model.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: Out of school time 11  34.66*** 0.18 [0.08, 0.29]
+  source_location: Table 3
+- id: during-school-time
+  sample:
+    value: 39
+    unit: studies
+  comparison_ref: peer-tutoring-vs-control
+  outcome:
+    construct: Mathematics achievement
+    source_language: academic performance in mathematics
+    measure: Quantitative mathematics outcome of each study; the first posttest where several were taken,
+      several tests in one study averaged first
+    scale: Hedges’ g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first posttest of each study
+  result:
+    measure_type: hedges_g
+    estimate: 0.39
+    ci_lower: 0.33
+    ci_upper: 0.46
+    interval_type: confidence
+    k:
+      value: 39
+      unit: studies
+    heterogeneity:
+      statistic: Q
+      value: 81.12
+      interpretation: QW within the subgroup, p ≤ 0.001
+    model: 'Fixed effects model (Comprehensive Meta-Analysis 3.0), subgroup: tutoring during school time'
+    descriptives: 'Mixed-effects estimate for the same subgroup: 0.42 [0.31, 0.53]'
+    note: The authors call this moderator significant in the fixed effects model only; no moderator was
+      significant in the mixed effects model.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: During school time 39  81.12*** 0.39 [0.33, 0.46]
+  source_location: Table 3
+- id: tutors-average-level
+  sample:
+    value: 15
+    unit: studies
+  comparison_ref: peer-tutoring-vs-control
+  outcome:
+    construct: Mathematics achievement
+    source_language: academic performance in mathematics
+    measure: Quantitative mathematics outcome of each study; the first posttest where several were taken,
+      several tests in one study averaged first
+    scale: Hedges’ g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first posttest of each study
+  result:
+    measure_type: hedges_g
+    estimate: 0.21
+    ci_lower: 0.12
+    ci_upper: 0.46
+    interval_type: confidence
+    k:
+      value: 15
+      unit: studies
+    heterogeneity:
+      statistic: Q
+      value: 57.22
+      interpretation: QW within the subgroup, p ≤ 0.01
+    model: 'Fixed effects model (Comprehensive Meta-Analysis 3.0), subgroup: tutors with average knowledge'
+    descriptives: 'Mixed-effects estimate for the same subgroup: 0.28 [0.12, 0.45]'
+    note: The authors call this moderator significant in the fixed effects model only; no moderator was
+      significant in the mixed effects model. The printed interval is lopsided around the estimate and
+      nearly repeats the mixed-effects one; possibly a misprint.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: Average 15  57.22** 0.21 [0.12, 0.46]
+  source_location: Table 3
+- id: tutors-high-level
+  sample:
+    value: 19
+    unit: studies
+  comparison_ref: peer-tutoring-vs-control
+  outcome:
+    construct: Mathematics achievement
+    source_language: academic performance in mathematics
+    measure: Quantitative mathematics outcome of each study; the first posttest where several were taken,
+      several tests in one study averaged first
+    scale: Hedges’ g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first posttest of each study
+  result:
+    measure_type: hedges_g
+    estimate: 0.39
+    ci_lower: 0.25
+    ci_upper: 0.55
+    interval_type: confidence
+    k:
+      value: 19
+      unit: studies
+    heterogeneity:
+      statistic: Q
+      value: 41.33
+      interpretation: QW within the subgroup, p ≤ 0.01
+    model: 'Fixed effects model (Comprehensive Meta-Analysis 3.0), subgroup: tutors with high knowledge'
+    descriptives: 'Mixed-effects estimate for the same subgroup: 0.40 [0.25, 0.55]'
+    note: The authors call this moderator significant in the fixed effects model only; no moderator was
+      significant in the mixed effects model. The printed interval is the same as the mixed-effects one;
+      possibly a misprint.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: High 19  41.33** 0.39 [0.25, 0.55]
+  source_location: Table 3
+- id: tutors-low-level
+  sample:
+    value: 16
+    unit: studies
+  comparison_ref: peer-tutoring-vs-control
+  outcome:
+    construct: Mathematics achievement
+    source_language: academic performance in mathematics
+    measure: Quantitative mathematics outcome of each study; the first posttest where several were taken,
+      several tests in one study averaged first
+    scale: Hedges’ g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first posttest of each study
+  result:
+    measure_type: hedges_g
+    estimate: 0.48
+    ci_lower: 0.31
+    ci_upper: 0.68
+    interval_type: confidence
+    k:
+      value: 16
+      unit: studies
+    heterogeneity:
+      statistic: Q
+      value: 14.51
+      interpretation: QW within the subgroup, not marked significant
+    model: 'Fixed effects model (Comprehensive Meta-Analysis 3.0), subgroup: tutors with low knowledge'
+    descriptives: 'Mixed-effects estimate for the same subgroup: 0.49 [0.31, 0.68]'
+    note: The authors call this moderator significant in the fixed effects model only; no moderator was
+      significant in the mixed effects model. The printed interval is the same as the mixed-effects one;
+      possibly a misprint.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: Low 16  14.51 0.48 [0.31, 0.68]
+  source_location: Table 3
+- id: sample-over-60
+  sample:
+    value: 22
+    unit: studies
+  comparison_ref: peer-tutoring-vs-control
+  outcome:
+    construct: Mathematics achievement
+    source_language: academic performance in mathematics
+    measure: Quantitative mathematics outcome of each study; the first posttest where several were taken,
+      several tests in one study averaged first
+    scale: Hedges’ g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first posttest of each study
+  result:
+    measure_type: hedges_g
+    estimate: 0.26
+    ci_lower: 0.19
+    ci_upper: 0.32
+    interval_type: confidence
+    k:
+      value: 22
+      unit: studies
+    heterogeneity:
+      statistic: Q
+      value: 72.2
+      interpretation: QW within the subgroup, p ≤ 0.001
+    model: 'Fixed effects model (Comprehensive Meta-Analysis 3.0), subgroup: studies with more than 60
+      students'
+    descriptives: 'Mixed-effects estimate for the same subgroup: 0.31 [0.19, 0.43]'
+    note: The authors call this moderator significant in the fixed effects model only; no moderator was
+      significant in the mixed effects model.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: '> 60 students 22  72.20*** 0.26 [0.19, 0.32]'
+  source_location: Table 3
+- id: sample-60-or-fewer
+  sample:
+    value: 28
+    unit: studies
+  comparison_ref: peer-tutoring-vs-control
+  outcome:
+    construct: Mathematics achievement
+    source_language: academic performance in mathematics
+    measure: Quantitative mathematics outcome of each study; the first posttest where several were taken,
+      several tests in one study averaged first
+    scale: Hedges’ g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first posttest of each study
+  result:
+    measure_type: hedges_g
+    estimate: 0.49
+    ci_lower: 0.39
+    ci_upper: 0.58
+    interval_type: confidence
+    k:
+      value: 28
+      unit: studies
+    heterogeneity:
+      statistic: Q
+      value: 28.53
+      interpretation: QW within the subgroup, not marked significant
+    model: 'Fixed effects model (Comprehensive Meta-Analysis 3.0), subgroup: studies with 60 or fewer
+      students'
+    descriptives: 'Mixed-effects estimate for the same subgroup: 0.48 [0.33, 0.62]'
+    note: The authors call this moderator significant in the fixed effects model only; no moderator was
+      significant in the mixed effects model.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: ≤ 60 students 28  28.53 0.49 [0.39, 0.58]
+  source_location: Table 3
+- id: training-over-2-hours
+  sample:
+    value: 14
+    unit: studies
+  comparison_ref: peer-tutoring-vs-control
+  outcome:
+    construct: Mathematics achievement
+    source_language: academic performance in mathematics
+    measure: Quantitative mathematics outcome of each study; the first posttest where several were taken,
+      several tests in one study averaged first
+    scale: Hedges’ g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first posttest of each study
+  result:
+    measure_type: hedges_g
+    estimate: 0.43
+    ci_lower: 0.33
+    ci_upper: 0.53
+    interval_type: confidence
+    k:
+      value: 14
+      unit: studies
+    heterogeneity:
+      statistic: Q
+      value: 26.25
+      interpretation: QW within the subgroup, p ≤ 0.05
+    model: 'Fixed effects model (Comprehensive Meta-Analysis 3.0), subgroup: participants trained for
+      more than two hours or sessions'
+    descriptives: 'Mixed-effects estimate for the same subgroup: 0.43 [0.26, 0.60]'
+    note: The authors call this moderator significant in the fixed effects model only; no moderator was
+      significant in the mixed effects model.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: '> 2 hours or sessions 14  26.25* 0.43 [0.33, 0.53]'
+  source_location: Table 3
+- id: training-2-hours-or-less
+  sample:
+    value: 34
+    unit: studies
+  comparison_ref: peer-tutoring-vs-control
+  outcome:
+    construct: Mathematics achievement
+    source_language: academic performance in mathematics
+    measure: Quantitative mathematics outcome of each study; the first posttest where several were taken,
+      several tests in one study averaged first
+    scale: Hedges’ g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first posttest of each study
+  result:
+    measure_type: hedges_g
+    estimate: 0.27
+    ci_lower: 0.21
+    ci_upper: 0.34
+    interval_type: confidence
+    k:
+      value: 34
+      unit: studies
+    heterogeneity:
+      statistic: Q
+      value: 79.11
+      interpretation: QW within the subgroup, p ≤ 0.05
+    model: 'Fixed effects model (Comprehensive Meta-Analysis 3.0), subgroup: participants trained for
+      two hours or sessions or less'
+    descriptives: 'Mixed-effects estimate for the same subgroup: 0.36 [0.24, 0.47]'
+    note: The authors call this moderator significant in the fixed effects model only; no moderator was
+      significant in the mixed effects model. The row is labelled “≤ 2 times a week” under the heading
+      Training, a label carried over from the frequency rows; the text for Q16 gives the same g = 0.27
+      for participants without this training.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: ≤ 2 times a week 34  79.11* 0.27 [0.21, 0.34]
+  source_location: Table 3
+- id: disabled-or-at-risk
+  sample:
+    value: 28
+    unit: studies
+  comparison_ref: peer-tutoring-vs-control
+  outcome:
+    construct: Mathematics achievement
+    source_language: academic performance in mathematics
+    measure: Quantitative mathematics outcome of each study; the first posttest where several were taken,
+      several tests in one study averaged first
+    scale: Hedges’ g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first posttest of each study
+  result:
+    measure_type: hedges_g
+    estimate: 0.4
+    ci_lower: 0.32
+    ci_upper: 0.48
+    interval_type: confidence
+    k:
+      value: 28
+      unit: studies
+    heterogeneity:
+      statistic: Q
+      value: 43.02
+      interpretation: QW within the subgroup, p ≤ 0.05
+    model: 'Fixed effects model (Comprehensive Meta-Analysis 3.0), subgroup: students with a disability
+      or at academic risk'
+    descriptives: 'Mixed-effects estimate for the same subgroup: 0.40 [0.26, 0.54]'
+    note: Not a significant moderator in either model (QB = 3.17, p = 0.075).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: Yes 28  43.02* 0.40 [0.32, 0.48]
+  source_location: Table 3
+- id: not-disabled-or-at-risk
+  sample:
+    value: 21
+    unit: studies
+  comparison_ref: peer-tutoring-vs-control
+  outcome:
+    construct: Mathematics achievement
+    source_language: academic performance in mathematics
+    measure: Quantitative mathematics outcome of each study; the first posttest where several were taken,
+      several tests in one study averaged first
+    scale: Hedges’ g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: first posttest of each study
+  result:
+    measure_type: hedges_g
+    estimate: 0.3
+    ci_lower: 0.21
+    ci_upper: 0.37
+    interval_type: confidence
+    k:
+      value: 21
+      unit: studies
+    heterogeneity:
+      statistic: Q
+      value: 78.27
+      interpretation: QW within the subgroup, p ≤ 0.001
+    model: 'Fixed effects model (Comprehensive Meta-Analysis 3.0), subgroup: students without a disability
+      or academic risk'
+    descriptives: 'Mixed-effects estimate for the same subgroup: 0.36 [0.24, 0.53]'
+    note: Not a significant moderator in either model. The text prints g = 0.29 where the table prints
+      0.30, and lists the pair in an order that would give it to the at-risk students.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: No 21  78.27*** 0.30 [0.21, 0.37]
+  source_location: Table 3
+not_yet_extracted:
+- 'Subgroup estimates for the other non-significant moderators: publication year, publication type, fixed
+  or reciprocal, same-age or cross-age, session length, session frequency, pair structuring'
+- Between-groups Q for every moderator (Table 3)
+- The effect size and coding of each of the 50 studies (Table 2 and Figure 1)

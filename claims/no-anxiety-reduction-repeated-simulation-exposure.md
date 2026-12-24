@@ -43,8 +43,9 @@ Longitudinal comparison of first versus last responses among 21 students who sub
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Perceived stress decreases from the first to the second simulation in both groups, while presence remains stable and group-equal](perceived-stress-decreases-across-simulations.md) — the general claim this finding bears on, with the studies behind it
 - [First-year medical students show elevated baseline social anxiety before any simulated patient exposure (mean LSAS 56.66 ± 26.71)](elevated-baseline-social-anxiety-first-year-medical-students.md) — related
 - [LSAS scores on simulation days did not differ significantly from baseline (p = 0.30)](lsas-simulation-days-not-different-baseline.md) — related
 - [State anxiety on simulation days was moderate for most students (mean 48.93 ± 10.75; 63.6% in the moderate range)](moderate-state-anxiety-simulation-days.md) — related

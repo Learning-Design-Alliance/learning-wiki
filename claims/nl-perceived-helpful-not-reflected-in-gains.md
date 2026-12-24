@@ -43,6 +43,8 @@ User study with 46 adult participants teaching two virtual agents, one per modal
 
 ## Discussion
 ## Related Claims
+
+- [Positive LLM tutor perceptions do not necessarily translate to learning gains, creating an over-reliance risk](llm-scaffolding-over-reliance-paradox.md) — the general claim this finding bears on, with the studies behind it
 - [A higher proportion of taught features is learned when teaching via natural language compared to sentence-selection](nl-higher-proportion-taught-features-learned.md) — reports the opposite
 - [Teaching a teachable agent via paraphrased natural language produces no significantly different learning gains compared to teaching via sentence-selection over a fixed interaction](nl-teaching-no-gain-advantage-over-sentence-selection.md) — possibly the same claim (merge candidate)
 - [Natural language teaching takes significantly longer per input and yields significantly fewer teaching attempts and fewer features taught than sentence-selection](nl-teaching-slower-fewer-attempts.md) — related

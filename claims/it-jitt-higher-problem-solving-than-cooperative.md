@@ -44,11 +44,12 @@ Quasi-experiment with two-group pretest-posttest design; experimental class used
 
 ## Discussion
 
-
 ## Learner Variables
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Studies cited in a medical physics teaching report link just-in-time teaching to larger cognitive gains than traditional teaching, and to lower failure and attrition rates](jitt-improves-gains-decreases-failure-attrition.md) — the general claim this finding bears on, with the studies behind it
 - [Nigerian SS II physics students taught with computer-assisted STAD cooperative learning achieved significantly higher post-test scores than students taught with Individualized Computer Instruction](computer-assisted-stad-beats-ici-physics-achievement.md) — related
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related
 - [10th-grade students taught with a problem solving strategy scored higher in mathematical problem solving than students taught with the scientific approach in a quasi-experiment](problem-solving-strategy-more-effective-problem-solving.md) — related

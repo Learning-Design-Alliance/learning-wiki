@@ -43,8 +43,9 @@ The review reports, citing Wei et al. (2010), that "more extended professional d
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CPD programs extending beyond short-term interventions, with follow-up sessions and embedded support, are more likely to impact teaching practices](cpd-long-term-engagement-impact.md) — the general claim this finding bears on, with the studies behind it
 - [Roughly 50 hours of professional development in a specific area is often recommended, but the studies read here do not show that 50 hours is a threshold](fifty-hours-content-specific-pd.md) — possibly the same claim (merge candidate)
 - [In one survey, coached teachers more often report sustained, followed-up professional development than non-coached peers, and more than 81% received at least 30 minutes of one-on-one coaching a week](sustained-coaching-contact-hours.md) — related
 - [In professional development for inclusive education, more active learning went with larger gains in teachers' skills, and alternating input and practice beat blocked sessions](active-learning-moderates-skill-gains.md) — related

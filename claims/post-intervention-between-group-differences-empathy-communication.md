@@ -62,8 +62,9 @@ Between-group post-intervention comparison (n = 40 per group): communication mea
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Narrative medicine education improves residents' empathy ability compared with lecture-based learning, though with publication bias detected](narrative-medicine-improves-empathy.md) — the general claim this finding bears on, with the studies behind it
 - [Narrative writing based on Gibbs’ reflective model significantly increased nursing students’ communication skill scores over eight weeks, while control-group scores changed minimally and non-significantly](gibbs-narrative-writing-communication-increase.md) — related
 - [Narrative writing based on Gibbs’ reflective model significantly increased nursing students’ empathy scores over eight weeks, while control-group empathy did not change significantly](gibbs-narrative-writing-empathy-increase.md) — related
 - [Second-year nursing students who received empathy mapping with mini-simulation showed significantly higher post-test communication self-confidence than controls](empathy-mapping-mini-simulation-higher-communication-confidence.md) — related

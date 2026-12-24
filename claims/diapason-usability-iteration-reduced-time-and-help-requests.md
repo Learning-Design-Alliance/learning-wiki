@@ -44,8 +44,9 @@ Behavioral video analysis (The Observer XT) of two usability tests with healthy 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students rated a user-centred redesign prototype of a university information system about 6 points more usable than the current system, though still below the acceptable level](ucd-redesign-significant-sus-improvement-ais.md) — the general claim this finding bears on, with the studies behind it
 - [Total errors in the five-step usability task remained similar between website versions v1.1 and v1.2 despite other improvements](diapason-errors-remained-similar-across-versions.md) — related
 - [Iterative usability testing showed a 77.78% decrease in unacceptable task performance and a 150% increase in subjective ease from release 1 to release 2 of Shake Hand](shake-hand-release1-to-2-usability-improvement.md) — related
 - [Expert review of a library website before user testing led to clearer menu labels, a home link placed first and the same menu on every page](ucd-lis-site-iterative-redesign.md) — a broader claim this one bears on

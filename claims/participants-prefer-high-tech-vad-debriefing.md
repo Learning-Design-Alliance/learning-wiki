@@ -43,8 +43,9 @@ Qualitative focus group interviews after three one-day simulation trainings in t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In four studies residents tolerated being recorded or found video review useful for learning, and in one of them initial discomfort disappeared](resident-perceptions-video-recording-positive.md) — the general claim this finding bears on, with the studies behind it
 - [Facilitators reported that video-assisted debriefing added cognitive demand and drew attention from their explanations, and participants noticed longer debriefings, especially while segments were located in lower-tech VAD](vad-implementation-costs-facilitator-cognitive-load.md) — related
 - [High-tech VAD equipment made some participants feel under observation and stressed, and viewing recorded mistakes before teammates was seen as critical in both VAD forms, a potential threat to psychological safety](vad-stress-psychological-safety-threat.md) — related
 - [The outside perspective of video-assisted debriefing helped participants observe teammates and see how individual actions related to team performance, though most participants focused mainly on themselves](vad-outside-view-observational-learning.md) — related

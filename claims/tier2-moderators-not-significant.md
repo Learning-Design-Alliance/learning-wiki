@@ -41,6 +41,22 @@ Mixed-effects moderator analyses across the four meta-analyses of 72 studies, te
 
 > "No statistically significant differences were found between groups based on any moderator variable, meaning there was no evidence that intervention effectiveness differed by intervention type, size of instructional group, grade level, implementer, or the number of hours of intervention."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do more hours, a different schedule or a smaller group make supplementary tuition work better?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (3 quant-synthesis, 3 causal, 1 review), `q2`–`q4`, 1 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Wanzek 2016](https://doi.org/10.1007/s10648-015-9321-7) | q3 · quant-synthesis · r2 | i? | this claim |
+| [Denton 2011](https://doi.org/10.1080/19345747.2010.530127) | q3 · causal · r2 | i? | [First-grade at-risk readers showed no significant reading outcome differences across exten](tier2-schedule-no-reading-outcome-differences.md) (supports) |
+| Vaughn 2010 | q2 · causal · r2 | i? | [Within the Tier 2 group, fidelity, intervention time, and group size were weakly related t](dose-fidelity-group-size-weakly-related.md) (supports) |
+| [Clarke 2017](https://doi.org/10.1177/2332858417706899) | q3 · causal · r2 | i0 | [Student outcomes did not differ significantly between two-student and five-student ROOTS g](no-group-size-effect-on-student-outcomes.md) (supports) |
+| [Denton Carolyn A 2012](https://doi.org/10.1177/0022219412442155) | q2 · review · r3 | i? | [Tier 2 dosage and scheduling findings are mixed: more frequent kindergarten sessions helpe](tier2-dosage-scheduling-mixed-findings.md) (qualifies) |
+| [Hall 2023](https://doi.org/10.1002/rrq.477) | q4 · quant-synthesis · r3 | i? | [Higher intervention dosage is associated with larger effects: each additional intervention](dosage-moderator-reading-intervention.md) (counts against) |
+| [Wanzek 2018](https://doi.org/10.1177/0022219418775110) | q3 · quant-synthesis · r3 | i? | [One-on-one intensive early reading intervention shows a larger mean effect (ES = 0.59) tha](one-on-one-larger-effect-than-group-intensive-reading.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

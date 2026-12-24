@@ -44,8 +44,9 @@ Post-review of all 144 MCQs in the multi-centre pilot progress test, evaluating 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [75% of student-authored physics questions met combined high-quality criteria (clear, correct, plausible distractors, above recall, adequate explanation)](peerwise-student-questions-75-percent-high-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Trained students generated 207 reviewed MCQs covering 118 of 144 blueprint items, with shortfalls in Scientific Skills and partly Communication Skills competency areas](students-cover-118-of-144-blueprint-items.md) — related
 - [Medical students can write cognitively challenging MCQs: 74% of the expert-rated student pathology MCQs, drawn from those peers rated better, required application or analysis](student-mcqs-majority-application-analysis.md) — a broader claim this one bears on
 - [In the one human-versus-LLM comparison a review found, human-written MCQs scored higher overall than ChatGPT-generated ones (30 versus 20 of 50), while the AI was far faster](humans-outperform-chatgpt-mcq-quality.md) — related

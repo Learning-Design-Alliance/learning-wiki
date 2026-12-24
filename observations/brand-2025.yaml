@@ -1,0 +1,720 @@
+# Brand, Loibl & Rummel (2025): does covering more of a concept's components while
+# activating prior knowledge improve learning from later instruction? One
+# randomised experiment with 165 secondary students.
+#
+# The study compares two AMOUNTS of activation; it has no group without
+# activation, so its null result says nothing on whether activation helps.
+#
+# Two samples are reported: the full 165 and a "cleaned" 141 whose think-aloud
+# data showed the intended activation. Both are recorded. The four original
+# groups (coverage by intermediate test) were collapsed to two by the authors;
+# the two levels of each factor are recorded as arms, so they overlap.
+#
+# Table 6 gives the cleaned group sizes as LoCov 66 and HiCov 75, as the text
+# does; the title of appendix Table 8 prints them the other way round. The
+# former are used. Partial eta squared is printed "ηp 2" in the text layer.
+
+schema_version: 2
+study:
+  key: brand-2025
+  citation: 'Brand, C., Loibl, K., & Rummel, N. (2025). Prior knowledge activation as preparation prior
+    to instruction: does the coverage of relevant prior knowledge affect learning? Instructional Science,
+    53(6), 1633–1661.'
+  doi: 10.1007/s11251-025-09727-6
+  design:
+    family: randomized-controlled-trial
+    design_detail: 'The article calls it a 2 x 2 experimental design: coverage of conceptual components
+      in the solution attempts studied (high or low) by presence of an intermediate knowledge test. Students
+      were randomly assigned to one of four conditions, within each class for coverage. The four groups
+      were then collapsed into two coverage conditions. There is no condition without prior knowledge
+      activation.'
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: activation-improves-learning
+  bearing: qualifies
+  anchor: brand-et-al-2025
+evidence_base:
+  unit: participants
+  size:
+    value: 165
+    unit: participants
+  additional_sizes:
+  - value: 176
+    unit: participants
+    note: students included before 11 were excluded for lack of participation or indications of system
+      manipulation
+  - value: 141
+    unit: participants
+    note: 'cleaned sample: students who activated the number of components intended for their condition'
+  - value: 156
+    unit: participants
+    note: students whose written and verbal data could be coded for the manipulation check
+  population:
+    description: Secondary school students visiting an out-of-school lab at a German university with their
+      classes; 62.4% identified as female and 37.6% as male.
+    age_or_stage: Secondary school; mean age 16.53
+    age:
+      unit: years
+      mean: 16.53
+  context:
+    setting: Classroom setting with entire classes in an out-of-school lab for secondary schools at a
+      German university; the topic was mean absolute deviation (consistency of three soccer players).
+    procedure: 'Vicarious-failure design: about 40 minutes studying five erroneous or incomplete solution
+      attempts on video, a 10-minute intermediate test or filler task, 45 minutes of explicit instruction,
+      then a 30-minute test.'
+  arms:
+  - id: high-coverage
+    description: 'HiCov: five solution attempts that together addressed all four conceptual components
+      of mean absolute deviation, followed by explicit instruction.'
+    size:
+      value: 83
+      unit: participants
+    elements:
+    - term: studying erroneous or incomplete solution attempts before instruction (vicarious failure)
+      anchors:
+      - principles/productive-failure
+    - term: activation of relevant prior knowledge
+      anchors:
+      - elements/prior-knowledge-activation
+    dose:
+      amount: 40
+      unit: minutes of preparatory activity (approximately)
+      detail: Then 45 minutes of explicit instruction, the same for both conditions
+  - id: low-coverage
+    description: 'LoCov: five solution attempts that together addressed only two of the four conceptual
+      components, followed by the same explicit instruction.'
+    size:
+      value: 82
+      unit: participants
+    elements:
+    - term: studying erroneous or incomplete solution attempts before instruction (vicarious failure)
+      anchors:
+      - principles/productive-failure
+    dose:
+      amount: 40
+      unit: minutes of preparatory activity (approximately)
+      detail: Then 45 minutes of explicit instruction, the same for both conditions
+  - id: intermediate-test
+    description: Students in either coverage condition who took the intermediate knowledge test before
+      instruction (HiCov+ n = 42, LoCov+ n = 41).
+  - id: no-intermediate-test
+    description: Students in either coverage condition who did a filler task instead (HiCov n = 41, LoCov
+      n = 41).
+comparisons:
+- id: high-vs-low-coverage
+  kind: between-groups
+  index_arm: high-coverage
+  reference_arm: low-coverage
+  description: Solution attempts covering all four conceptual components against attempts covering two;
+    both groups activated some relevant prior knowledge.
+- id: test-vs-no-test
+  kind: between-groups
+  index_arm: intermediate-test
+  reference_arm: no-intermediate-test
+  description: Taking the intermediate knowledge test against a filler task, over both coverage conditions.
+- id: coverage-by-test
+  kind: other
+  index_arm:
+  - high-coverage
+  - low-coverage
+  reference_arm:
+  - intermediate-test
+  - no-intermediate-test
+  description: 'Interaction of the two factors: whether the coverage effect depends on taking the intermediate
+    test. The two sides are the two factors, not two groups.'
+- id: within-sample-associations
+  kind: none
+  description: Correlations across students who took the intermediate test; no contrast between configurations.
+- id: test-scoring
+  kind: none
+  description: A property of the conceptual knowledge test; no contrast.
+observations:
+- id: coverage-conceptual-knowledge-cleaned
+  sample:
+    value: 141
+    unit: participants
+  comparison_ref: high-vs-low-coverage
+  outcome:
+    construct: Conceptual knowledge of mean absolute deviation
+    source_language: conceptual knowledge after instruction
+    measure: Conceptual knowledge test, revised from earlier studies, 30 minutes
+    scale: points, 0-11.5
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the 45-minute instruction, same session
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.014
+    p_value: '0.17'
+    statistic: F(1, 133) = 1.886; BF01 = 2.36
+    model: One-way ANCOVA with prior knowledge, mathematical ability and mathematical self-concept as
+      covariates
+    interpretation: Not significant. The Bayes factor favours the null, not with substantial evidence.
+  moderators:
+    reported:
+    - variable: Prior knowledge
+      relationship: Did not moderate the effect of coverage on conceptual knowledge
+      source_quote: However, no significant interaction effect emerged, b3 = 0.056, p = 0.77, 95% CI [−
+        0.32, 0.44].
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 'Cleaned sample: students whose process data showed the number of components intended
+    for their condition (LoCov 66, HiCov 75). Mathematical ability is missing for three of them. The two
+    conditions differ in amount of activation; no arm went without activation.'
+  source_quote: No sig- nificant difference in conceptual knowledge emerged between the LoCov and HiCov
+    condi- tions for the cleaned sample, F(1, 133) = 1.886, p = 0.17, ηp 2 = 0.014, or for the original
+    full sample, F(1, 157) = 0.694, p = 0.41, ηp 2 = 0.004.
+  source_location: Results, Main analyses, p. 1646
+- id: coverage-conceptual-knowledge-full
+  sample:
+    value: 165
+    unit: participants
+  comparison_ref: high-vs-low-coverage
+  outcome:
+    construct: Conceptual knowledge of mean absolute deviation
+    source_language: conceptual knowledge after instruction
+    measure: Conceptual knowledge test, revised from earlier studies, 30 minutes
+    scale: points, 0-11.5
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the 45-minute instruction, same session
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.004
+    p_value: '0.41'
+    statistic: F(1, 157) = 0.694; BF01 = 4.26
+    model: One-way ANCOVA with prior knowledge, mathematical ability and mathematical self-concept as
+      covariates
+    interpretation: Not significant; the Bayes factor favours the null.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Mathematical ability is missing for three of the 165 students.
+  source_quote: No sig- nificant difference in conceptual knowledge emerged between the LoCov and HiCov
+    condi- tions for the cleaned sample, F(1, 133) = 1.886, p = 0.17, ηp 2 = 0.014, or for the original
+    full sample, F(1, 157) = 0.694, p = 0.41, ηp 2 = 0.004.
+  source_location: Results, Main analyses, p. 1646
+- id: mean-low-coverage-cleaned
+  sample:
+    value: 66
+    unit: participants
+  arm_ref: low-coverage
+  outcome:
+    construct: Conceptual knowledge of mean absolute deviation
+    source_language: conceptual knowledge after instruction
+    measure: Conceptual knowledge test, revised from earlier studies, 30 minutes
+    scale: points, 0-11.5
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the 45-minute instruction, same session
+  result:
+    measure_type: mean
+    estimate: 3.7
+    sd: 2.54
+    unit: points on the 0-11.5 test
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: '(LoCov: M = 3.70; SD = 2.54; HiCov: M = 4.18, SD = 2.49)'
+  source_location: Results, Manipulation check, p. 1646
+- id: mean-high-coverage-cleaned
+  sample:
+    value: 75
+    unit: participants
+  arm_ref: high-coverage
+  outcome:
+    construct: Conceptual knowledge of mean absolute deviation
+    source_language: conceptual knowledge after instruction
+    measure: Conceptual knowledge test, revised from earlier studies, 30 minutes
+    scale: points, 0-11.5
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the 45-minute instruction, same session
+  result:
+    measure_type: mean
+    estimate: 4.18
+    sd: 2.49
+    unit: points on the 0-11.5 test
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: '(LoCov: M = 3.70; SD = 2.54; HiCov: M = 4.18, SD = 2.49)'
+  source_location: Results, Manipulation check, p. 1646
+- id: mean-low-coverage-full
+  sample:
+    value: 82
+    unit: participants
+  arm_ref: low-coverage
+  outcome:
+    construct: Conceptual knowledge of mean absolute deviation
+    source_language: conceptual knowledge after instruction
+    measure: Conceptual knowledge test, revised from earlier studies, 30 minutes
+    scale: points, 0-11.5
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the 45-minute instruction, same session
+  result:
+    measure_type: mean
+    estimate: 3.72
+    sd: 2.6
+    unit: points on the 0-11.5 test
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: knowledge (Post-instruction) 0–11.5 3.72 (2.60) 4.06 (2.44) 3.89 (2.52)
+  source_location: Table 3, p. 1645
+- id: mean-high-coverage-full
+  sample:
+    value: 83
+    unit: participants
+  arm_ref: high-coverage
+  outcome:
+    construct: Conceptual knowledge of mean absolute deviation
+    source_language: conceptual knowledge after instruction
+    measure: Conceptual knowledge test, revised from earlier studies, 30 minutes
+    scale: points, 0-11.5
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the 45-minute instruction, same session
+  result:
+    measure_type: mean
+    estimate: 4.06
+    sd: 2.44
+    unit: points on the 0-11.5 test
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: knowledge (Post-instruction) 0–11.5 3.72 (2.60) 4.06 (2.44) 3.89 (2.52)
+  source_location: Table 3, p. 1645
+- id: intermediate-test-conceptual-knowledge
+  sample:
+    value: 141
+    unit: participants
+  comparison_ref: test-vs-no-test
+  outcome:
+    construct: Conceptual knowledge of mean absolute deviation
+    source_language: conceptual knowledge after instruction
+    measure: Conceptual knowledge test, revised from earlier studies, 30 minutes
+    scale: points, 0-11.5
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the 45-minute instruction, same session
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.025
+    p_value: '0.068'
+    statistic: F(1, 131) = 3.383
+    model: 2 x 2 ANCOVA (coverage by presence of the intermediate test) with the same three covariates
+    interpretation: Not significant
+    note: 'Full sample: F(1, 155) = 0.987, p = 0.32, partial eta squared 0.006.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: or presence of the intermediate test, F(1, 131) = 3.383, p = 0.068, ηp 2 = 0.025, and
+    no interaction effect for the cleaned sample
+  source_location: Results, Main analyses, p. 1646
+- id: coverage-by-test-interaction
+  sample:
+    value: 141
+    unit: participants
+  comparison_ref: coverage-by-test
+  outcome:
+    construct: Conceptual knowledge of mean absolute deviation
+    source_language: conceptual knowledge after instruction
+    measure: Conceptual knowledge test, revised from earlier studies, 30 minutes
+    scale: points, 0-11.5
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the 45-minute instruction, same session
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.002
+    p_value: '0.603'
+    statistic: F(1, 131) = 0.272
+    model: 2 x 2 ANCOVA (coverage by presence of the intermediate test) with the same three covariates
+    interpretation: Not significant
+    note: 'Full sample: F(1, 155) = 0.384, p = 0.54, partial eta squared 0.002.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: no interaction effect for the cleaned sample, F(1, 131) = 0.272, p = 0.603, ηp 2 = 0.002
+  source_location: Results, Main analyses, p. 1646
+- id: coverage-intermediate-knowledge
+  sample:
+    value: 73
+    unit: participants
+  comparison_ref: high-vs-low-coverage
+  outcome:
+    construct: Prior knowledge still activated before instruction
+    source_language: still-activated prior knowledge
+    measure: 'Intermediate knowledge test: written and verbal answers coded for conceptual components
+      mentioned'
+    scale: components, 0-4
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the preparatory phase, before instruction
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.048
+    p_value: '0.07'
+    statistic: F(1, 66) = 3.351; BF01 = 1.17
+    model: ANCOVA
+    interpretation: Not significant; exploratory
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Sample as given in Table 4 (students of the cleaned sample who took the intermediate
+    test).
+  source_quote: An ANCOVA did not reveal a significant differ- ence, F(1, 66) = 3.351, p = 0.07, ηp 2
+    = 0.048; BF01 = 1.17.
+  source_location: Results, Exploratory analyses, p. 1647
+- id: mean-intermediate-low-coverage
+  sample:
+    value: 31
+    unit: participants
+  arm_ref: low-coverage
+  outcome:
+    construct: Prior knowledge still activated before instruction
+    source_language: still-activated prior knowledge
+    measure: 'Intermediate knowledge test: written and verbal answers coded for conceptual components
+      mentioned'
+    scale: components, 0-4
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the preparatory phase, before instruction
+  result:
+    measure_type: mean
+    estimate: 1.29
+    sd: 0.9
+    unit: conceptual components mentioned, 0-4
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: (Intermediate state) 0–4 1.29 (0.90) 1.79 (0.95) 1.56 (0.96)
+  source_location: Table 4, p. 1647
+- id: mean-intermediate-high-coverage
+  sample:
+    value: 42
+    unit: participants
+  arm_ref: high-coverage
+  outcome:
+    construct: Prior knowledge still activated before instruction
+    source_language: still-activated prior knowledge
+    measure: 'Intermediate knowledge test: written and verbal answers coded for conceptual components
+      mentioned'
+    scale: components, 0-4
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the preparatory phase, before instruction
+  result:
+    measure_type: mean
+    estimate: 1.79
+    sd: 0.95
+    unit: conceptual components mentioned, 0-4
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: (Intermediate state) 0–4 1.29 (0.90) 1.79 (0.95) 1.56 (0.96)
+  source_location: Table 4, p. 1647
+- id: activation-intermediate-correlation
+  comparison_ref: within-sample-associations
+  outcome:
+    construct: Prior knowledge still activated before instruction
+    source_language: still-activated prior knowledge
+    measure: 'Intermediate knowledge test: written and verbal answers coded for conceptual components
+      mentioned'
+    scale: components, 0-4
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the preparatory phase, before instruction
+  result:
+    measure_type: correlation
+    estimate: 0.23
+    p_value: '0.04'
+    statistic: r(81) = 0.23; BF10 = 1.07
+    model: Pearson correlation
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Number of components in the think-aloud data of the preparatory phase against the
+    number in the intermediate test. The article prints the degrees of freedom, not the n.
+  source_quote: was significantly associated with their still-activated prior knowledge in the intermediate
+    knowledge test, r(81) = 0.23, p = 0.04; BF10 = 1.07.
+  source_location: Results, Exploratory analyses, p. 1647
+- id: intermediate-posttest-correlation
+  comparison_ref: within-sample-associations
+  outcome:
+    construct: Conceptual knowledge of mean absolute deviation
+    source_language: conceptual knowledge after instruction
+    measure: Conceptual knowledge test, revised from earlier studies, 30 minutes
+    scale: points, 0-11.5
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the 45-minute instruction, same session
+  result:
+    measure_type: correlation
+    estimate: 0.23
+    p_value: '0.035'
+    statistic: r(81) = 0.23; BF10 = 1.21
+    model: Pearson correlation
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Number of components in the intermediate test against the conceptual knowledge
+    score. The article prints the degrees of freedom, not the n.
+  source_quote: correlated significantly with students’ conceptual knowledge at post-test, r(81) = 0.23,
+    p = 0.035; BF10 = 1.21.
+  source_location: Results, Exploratory analyses, p. 1647
+- id: prior-knowledge-correlation-high-coverage
+  sample:
+    value: 75
+    unit: participants
+  arm_ref: high-coverage
+  outcome:
+    construct: Conceptual knowledge of mean absolute deviation
+    source_language: conceptual knowledge after instruction
+    measure: Conceptual knowledge test, revised from earlier studies, 30 minutes
+    scale: points, 0-11.5
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the 45-minute instruction, same session
+  result:
+    measure_type: correlation
+    estimate: 0.3
+    p_value: '.01'
+    statistic: BF10 = 3.99
+    model: Pearson correlation of the prior knowledge test with conceptual knowledge, within the high-coverage
+      condition
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Prior knowledge .14, p = .26, n.s (BF01 = 3.45) .30, p = .01 (BF10 = 3.99)
+  source_location: Table 6, p. 1649
+- id: prior-knowledge-correlation-low-coverage
+  sample:
+    value: 66
+    unit: participants
+  arm_ref: low-coverage
+  outcome:
+    construct: Conceptual knowledge of mean absolute deviation
+    source_language: conceptual knowledge after instruction
+    measure: Conceptual knowledge test, revised from earlier studies, 30 minutes
+    scale: points, 0-11.5
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the 45-minute instruction, same session
+  result:
+    measure_type: correlation
+    estimate: 0.14
+    p_value: '.26'
+    statistic: BF01 = 3.45
+    model: Pearson correlation of the prior knowledge test with conceptual knowledge, within the low-coverage
+      condition
+    interpretation: Not significant
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Prior knowledge .14, p = .26, n.s (BF01 = 3.45) .30, p = .01 (BF10 = 3.99)
+  source_location: Table 6, p. 1649
+- id: prior-knowledge-by-coverage-moderation
+  sample:
+    value: 141
+    unit: participants
+  comparison_ref: high-vs-low-coverage
+  outcome:
+    construct: Conceptual knowledge of mean absolute deviation
+    source_language: conceptual knowledge after instruction
+    measure: Conceptual knowledge test, revised from earlier studies, 30 minutes
+    scale: points, 0-11.5
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the 45-minute instruction, same session
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.056
+    ci_lower: -0.32
+    ci_upper: 0.44
+    interval_type: confidence
+    p_value: '0.77'
+    statistic: b3 = 0.056
+    model: 'Moderation analysis: prior knowledge by coverage condition'
+    interpretation: No significant interaction
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The covariate analyses of this section use the cleaned sample (N = 141); the article
+    does not repeat the n beside this coefficient.
+  source_quote: no significant interaction effect emerged, b3 = 0.056, p = 0.77, 95% CI [− 0.32, 0.44].
+  source_location: Results, Exploratory analyses, Analysis of students' characteristics, p. 1649
+- id: posttest-alpha
+  comparison_ref: test-scoring
+  outcome:
+    construct: Internal consistency of the conceptual knowledge test
+    source_language: Internal consistency
+    measure: Conceptual knowledge test
+    scale: Cronbach's alpha
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the 45-minute instruction, same session
+  result:
+    measure_type: reliability
+    estimate: 0.67
+    reliability:
+      statistic: cronbach_alpha
+      over: items
+    interpretation: Called 'almost satisfactory' by the authors
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: consistency was almost satisfactory (Cronbach’s alpha = 0.67).
+  source_location: Method, Dependent and control variables, pp. 1642-1643
+not_yet_extracted:
+- Correlations of mathematical ability and self-concept with conceptual knowledge, total and per condition
+  (Tables 6 and 8)
+- 'Table 5: conceptual knowledge of students who activated fewer or more components than intended (groups
+  of 4 to 6 students)'
+- 'Table 7: descriptive statistics for the four original conditions'
+- Interrater agreement (ICC 0.91 for the conceptual knowledge test; kappas for coded process data)
+- Bayes factors for the 2 x 2 model

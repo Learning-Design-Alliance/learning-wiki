@@ -62,8 +62,9 @@ The authors' summary of the questionnaire findings in the Discussion: the BOPPPS
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes](blended-boppps-favorable-subjective-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [In the same RCT, the experimental group reported higher scores than the control group across all five dimensions of teaching satisfaction (all P < 0.05)](pbl-virtual-simulation-satisfaction-all-dimensions-trauma-orthopedics.md) — related
 - [Experimental-group students rated satisfaction, learning enthusiasm, comprehension, interaction, and interest in nephrology more favorably than control students](boppps-rain-classroom-favorable-student-evaluations.md) — related
 - [Clinical medicine interns taught with the BOPPPS model scored significantly higher on a written theoretical examination in thoracic surgery than interns taught with the traditional instructional approach](boppps-higher-theoretical-exam-scores-thoracic-surgery.md) — related

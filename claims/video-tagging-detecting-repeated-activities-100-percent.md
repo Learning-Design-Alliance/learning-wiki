@@ -64,3 +64,5 @@ Descriptive survey results for the feedback-report intervention (Section 6.1, Fi
 Problems in the article itself, found on checking this page against it: The survey percentages are all multiples of 10, which 12 respondents cannot produce; they may be rounded or rest on 10 answers.
 
 ## Related Claims
+
+- [Video-based self-reflection helped some medical students identify mistakes in communication and technical skills of which they were previously unaware](video-self-reflection-reveals-unnoticed-mistakes.md) — the general claim this finding bears on, with the studies behind it

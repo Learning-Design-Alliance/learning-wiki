@@ -65,7 +65,7 @@ Classroom observation at School A during implementation; one student's rubric "C
 
 ## Related Claims
 
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 - [In one quasi-experiment with intact EFL classes, students given AI-peer integrated feedback scored higher on all four writing dimensions than students given peer feedback alone, with larger gains in task achievement and lexical resource than in coherence and cohesion](ai-peer-feedback-writing-gains-differential.md) — related
 - [K-12 students across five schools valued CyberScholar's detailed, specific, rubric-aligned feedback as helpful for identifying areas to revise](students-value-detailed-rubric-aligned-genai-feedback.md) — related
 - [Teachers reported that rubric-aligned AI feedback saved time on repetitive comments, enabling focus on higher-order instruction](teachers-report-time-savings-higher-order-instruction.md) — related

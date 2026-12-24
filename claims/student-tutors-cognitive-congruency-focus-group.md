@@ -44,8 +44,9 @@ Semi-structured focus group interview with first-year students randomly selected
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Near-peer teaching is experienced as relatable and lowers the barrier to asking questions compared with faculty-led sessions](near-peer-relatability-comfort-asking-questions.md) — the general claim this finding bears on, with the studies behind it
 - [Focus group data indicate student tutors show more social congruence, being more involved with the group and more open to student opinions](student-tutors-social-congruence-focus-group.md) — related
 - [Student tutors show greater role congruence, being more interested in students' daily lives and study experiences](student-tutors-greater-role-congruence.md) — related
 - [First-year students do not attach great importance to the tutor's domain specific expertise, which may explain why staff tutors' extra expertise does not yield achievement advantages](domain-expertise-less-important-first-year-pbl.md) — related

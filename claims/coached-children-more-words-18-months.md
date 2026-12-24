@@ -61,8 +61,9 @@ Convergent-validity check at 18 months: the two outcome measures were correlated
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Caregiver-directed shared book-reading interventions have a small positive effect on child receptive language (d=0.26)](book-sharing-receptive-language-small-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Growth in parentese and conversational turns correlates with children's vocalization growth and 18-month language outcomes](parent-language-growth-correlates-child-language.md) — related
 - [Parent coaching increases children's vocalization growth between 6 and 18 months](parent-coaching-increases-child-vocalizations.md) — related
 - [Parent coaching between 6 and 18 months increases parents' use of parentese but not standard speech or overall adult word count](parent-coaching-increases-parentese-not-quantity.md) — related

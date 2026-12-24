@@ -66,7 +66,7 @@ Pairwise comparison within the high prior knowledge group on conceptual understa
 ## Related Claims
 - [Low prior knowledge students learned most conceptual understanding from worked-out examples, and least from questions plus arguments](low-prior-knowledge-worked-examples-best-conceptual-understanding.md) — related
 - [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
 - [Constructive learning beats active and passive learning](constructive-learning-beats-active-passive.md) — a broader claim this one bears on
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — related
 - [The number of arguments during interaction was not a significant factor, though children who never argued fared worst](argument-count-not-significant.md) — related

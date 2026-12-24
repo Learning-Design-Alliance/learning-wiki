@@ -45,11 +45,12 @@ Multilevel moderation analysis (N = 592) revealed "a significant interaction at 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Writing Skills](../learner-variables/writing-skills.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [For writing quality, SRSD outperformed transcription instruction (β = 1.32) and effects were larger for weak writers (β = 0.92), both significant](srsd-vs-transcription-moderation-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 - [SRSD for POW + TREE instruction increases the total number of persuasive elements written by Grade 5–6 rural students compared with business-as-usual control](srsd-pow-tree-increases-persuasive-elements-rural.md) — related
 - [SRSD intervention effects on elements and words decrease from posttest to maintenance but remain statistically significant](srsd-effects-decay-but-maintain.md) — related
 - [The largest SRSD effects in rural Grade 5–6 classrooms are for writing reasons and explanations, with smaller effects for topic and ending sentences](srsd-largest-effects-reasons-explanations.md) — related

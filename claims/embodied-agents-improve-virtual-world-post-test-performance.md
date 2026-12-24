@@ -44,8 +44,9 @@ Experimental/control pretest-posttest study: 144 undergraduates randomly split i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning with multimedia pedagogical agents is more effective than learning without these agents, with a small overall effect (g+ = 0.20)](pedagogical-agents-small-overall-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Embodied pedagogical agents enhance students' engagement, interest and motivation in virtual-world learning activities](embodied-agents-enhance-engagement-virtual-world.md) — related
 - [Agent-accompanied students spent more study time and scored better on self-evaluation exercises in the virtual world](embodied-agents-increase-study-time-and-exercise-scores.md) — related
 - [Learners using both VR-based and computer-based pedagogical agents achieve statistically significant learning gains](pa-vr-significant-learning-gains-both-modalities.md) — related

@@ -45,5 +45,5 @@ Practitioner observation reported in the pedagogical architecture section of the
 
 
 ## Related Claims
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
 - [Peer Instruction networks showed string-like seating structures with many isolates and only slightly larger connectivity by term's end](calep-peer-instruction-string-networks-isolates.md) — related

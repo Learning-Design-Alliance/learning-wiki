@@ -44,8 +44,9 @@ Meta-analytic publication-status moderator analysis from Table 2: 44 effect size
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Publication-bias adjustment via limit meta-analysis lowers the overall STEM benchmarks to 0.14, 0.32, and 0.59](stem-benchmarks-publication-bias-adjusted.md) — the general claim this finding bears on, with the studies behind it
 - [Publication-bias assessments substantially reduce the intercept prediction, often indicating no positive transfer when the identified moderators are absent](publication-bias-reduces-intercept-no-transfer-without-moderators.md) — related
 - [P-curve analysis shows no evidential value among published studies of far transfer using treated controls, indicating publication bias](p-curve-no-evidential-value-treated-controls.md) — related
 - [Study quality and publication status do not drive the pooled tutoring estimate; unpublished studies show slightly larger effects](no-publication-bias-in-tutoring-meta-analysis.md) — reports the opposite

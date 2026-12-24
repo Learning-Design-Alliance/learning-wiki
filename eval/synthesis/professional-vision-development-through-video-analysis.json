@@ -1,0 +1,116 @@
+{
+  "principle": "patterns/professional-vision-development-through-video-analysis",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "vle-improves-multiperspective-professional-vision",
+      "question": "Do teachers learn to notice and interpret classroom events better by analysing video?",
+      "members": [
+        [
+          "analysis-leap-plateau-trajectory",
+          "~"
+        ],
+        [
+          "blair2024-noticing-time-subject-focus-interaction",
+          "~"
+        ],
+        [
+          "support-growth-observation-stable-longitudinal",
+          "~"
+        ],
+        [
+          "stage3-process-video-gains-control-null-trend-interaction",
+          "~"
+        ],
+        [
+          "stage2-synthesis-annotation-and-writing-gains-video-only-null",
+          "-"
+        ],
+        [
+          "video-cases-increase-design-pattern-dealing-with-disorder",
+          "~"
+        ],
+        [
+          "video-cases-meaningful-difference-oral-observation-report",
+          "~"
+        ],
+        [
+          "ceble-structured-reflection-more-specific-solutions",
+          "+"
+        ],
+        [
+          "abc-vr-mentoring-supports-teacher-noticing-self-efficacy",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "expert-teachers-interpret-classroom-phenomena-better",
+      "question": "Do experienced teachers see more in a classroom than beginners do?",
+      "members": [
+        [
+          "experts-monitor-interaction-areas-novices-salient-areas",
+          "+"
+        ],
+        [
+          "expertise-associated-event-cognition-word-usage",
+          "+"
+        ],
+        [
+          "seidel-experienced-teachers-diagnose-student-profiles",
+          "~"
+        ],
+        [
+          "expert-gaze-attends-to-support-needed-profiles",
+          "~"
+        ],
+        [
+          "experts-notice-monitoring-student-thinking",
+          "+"
+        ],
+        [
+          "prospective-teachers-lower-professional-vision-pretest",
+          "+"
+        ],
+        [
+          "knowledge-driven-vs-image-driven-classroom-perception",
+          "+"
+        ],
+        [
+          "expert-novice-no-difference-noticed-events-met",
+          "-"
+        ],
+        [
+          "pouta-scaffolding-reasoning-dissociation",
+          "~"
+        ],
+        [
+          "expert-novice-noticing-mixed-findings",
+          "~"
+        ],
+        [
+          "experts-notice-topic-specific-difficulties",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "modeling-videos-prompts-no-additional-vision-gains",
+      "question": "Does adding models, prompts, worked examples or annotation to video analysis improve what teachers learn from it?",
+      "members": [
+        [
+          "double-content-examples-hindered-noticing-reasoning",
+          "+"
+        ],
+        [
+          "stage2-synthesis-annotation-and-writing-gains-video-only-null",
+          "+"
+        ],
+        [
+          "key-features-improve-explanation-in-case-comparison",
+          "~"
+        ]
+      ]
+    }
+  ]
+}

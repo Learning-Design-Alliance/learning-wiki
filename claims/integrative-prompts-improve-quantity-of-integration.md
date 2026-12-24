@@ -43,8 +43,9 @@ Study 1 (N=102) randomly assigned participants to integrative or detailed prompt
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Relevance instructions and guiding questions both improve pre-service teachers' first-order knowledge integration in a reading- and writing-based learning setting with three domain-specific texts](prompts-improve-first-order-knowledge-integration.md) — the general claim this finding bears on, with the studies behind it
 - [Network-based writing feedback does not improve quantity or structural quality of integration](network-feedback-no-effect-quantity-structure.md) — related
 - [Pre-reading expert referent networks and post-reading network-based writing feedback do not improve semantic quality of integration](expert-networks-do-not-improve-semantic-quality.md) — related
 - [Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here](generative-processing-improves-learning.md) — a broader claim this one bears on

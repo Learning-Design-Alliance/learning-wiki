@@ -48,5 +48,5 @@ In the same randomized experiment, offline image reading (10 double-blind graded
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — a broader claim this one bears on
 - [VR group's total teaching quality score was significantly higher than the control group's](vr-group-higher-total-teaching-quality-score.md) — related
 - [VR-group students scored significantly higher than control students on physical examination, ultrasound manipulation, and diagnosis in virtual simulation case assessment](vr-group-higher-physical-exam-ultrasound-diagnosis-scores.md) — related
-- [Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)](vp-traditional-skills-advantage.md) — reports the opposite
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — reports the opposite
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on

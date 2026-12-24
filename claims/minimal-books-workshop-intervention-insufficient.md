@@ -43,8 +43,9 @@ In a cluster-randomized trial of 64 schools in Chile, UBC schools received works
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CPD programs extending beyond short-term interventions, with follow-up sessions and embedded support, are more likely to impact teaching practices](cpd-long-term-engagement-impact.md) — the general claim this finding bears on, with the studies behind it
 - [Coaching and expert support appeared in 30 of 35 studies, with coached classrooms showing larger gains in a randomized trial](pd-coaching-expert-support-gains.md) — a broader claim this one bears on
 - [Most partner professional development relied on traditional short-term workshops with little classroom-level intensive assistance](probation-support-relies-on-traditional-workshops.md) — related
 - [CARE for Teachers improved the emotional support domain of observed classroom interaction quality (CLASS)](care-teachers-improves-classroom-emotional-support.md) — related

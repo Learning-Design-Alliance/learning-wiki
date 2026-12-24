@@ -41,6 +41,19 @@ Independent t-tests with Cohen's d on the adapted VR-HAM (23 items, five subscal
 
 > "VRlow recipients reported significantly higher values for Perceived ease of use (d = 0.62, p = .002), Perceived enjoyment (d = 0.40, p = .037)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*In virtual reality, are hand-held controllers easier for learners than using their bare hands?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **4 distinct studies** (4 causal), `q2`–`q3`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Plotzky et al. 2023](https://doi.org/10.1186/s12912-023-01384-9) | q3 · causal · r2 | i1 | this claim |
+| [Michael Chan 2021](https://doi.org/10.3390/mti5110066) | q2 · causal · r1 | i?; i3 | [Physical VR controllers (HTC Vive, Valve Index) received higher usability scores than Micr](vr-controllers-higher-sus-than-hololens-gesticulation-do.md) (supports); [Physical VR controllers required lower task workload than Microsoft HoloLens 1 hand gestic](controllers-lower-rtlx-workload-than-gesticulation.md) (supports); [No statistically significant difference in usability ratings between the Oculus Quest cont](quest-controller-vs-hand-tracking-sus-null.md) (qualifies) |
+| [Janine Zöllner 2025](https://doi.org/10.1016/j.cag.2025.104258) | q2 · causal · r2 | i? | [Secondary students favour a wall-mounted chart operated by controller in VR and rate it mo](students-favour-wall-chart-with-controller-in-vr-nuclide-task.md) (supports) |
+| [Khundam 2021](https://doi.org/10.3390/informatics8030060) | q2 / q3 · causal · r1 | i? | [Participants report hand tracking promotes better understanding through actual handling, w](hand-tracking-realism-understanding-interviews.md) (qualifies); [SUS usability scores do not differ significantly between VR controller and hand-tracking i](sus-no-difference-controllers-hand-tracking-vr-intubation.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

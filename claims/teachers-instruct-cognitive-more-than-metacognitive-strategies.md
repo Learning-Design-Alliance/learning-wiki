@@ -49,7 +49,7 @@ Classroom observation study of 21 teachers' audio-recorded instructions during t
 
 - [Elementary teaching practices during a standardized lesson are more often teacher-directed than child-centered, with no grade differences in frequency](teaching-more-teacher-directed-than-child-centered.md)
 - [More frequent cognitive strategy instruction is negatively related to the effectiveness of children's restudy selections](cognitive-strategy-instruction-negative-restudy-effectiveness.md) — related
-- [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — related
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — related
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — related
-- [Strategy Instruction Improves Academic Performance](strategy-instruction-improves-academic-performance.md) — related
+- [Training school students in self-regulated learning has a medium average effect across performance, strategy use and motivation combined](strategy-instruction-improves-academic-performance.md) — related
 - [Self Regulated Learning Predicts Achievement](self-regulated-learning-predicts-achievement.md) — related

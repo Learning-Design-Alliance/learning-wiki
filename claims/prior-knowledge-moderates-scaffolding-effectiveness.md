@@ -86,6 +86,10 @@ Experiment with 124 eighth graders from six classes in Germany, who worked with 
 No independent study was found that compares reflection and examples in simulations across levels of education or prior knowledge, so the pattern still rests on one meta-analysis whose subgroup differences were not significant. One neighbouring result bears on it: prompts to reflect had no reliable overall effect for eighth graders working with a simulation (Eckhardt et al. 2012), a younger group than any in the meta-analysis.
 
 ## Related Claims
+
+- [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](guidance-improves-inquiry-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
+
+- [The review reports that embedded analytics, timely feedback, and structured reflection strengthen conceptual consolidation and learning gains](analytics-feedback-reflection-strengthen-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Advance organizers produce a small average learning benefit, larger for high-ability than for low-ability learners](advance-organizers-improve-learning.md) — related
 - [Segmentation Benefits Shrink With Expertise](segmentation-benefits-shrink-with-expertise.md) — related
 - [Cognitive Load Management](cognitive-load-management.md) — related

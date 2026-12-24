@@ -49,7 +49,7 @@ Intention-to-treat analysis of a quasi-randomized parallel-group trial (n = 56 a
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related
 - [Medical students and residents show no significant difference in long-term knowledge retention (Test 2, after at least two months) between Virtual Patient training and a video-recorded lecture](vp-vs-lecture-similar-long-term-retention.md) — related
 - [Medical students and residents show no significant difference in short-term knowledge retention (Test 1) between Virtual Patient training and a video-recorded lecture on a spinal trauma case](vp-vs-lecture-similar-short-term-retention.md) — related
-- [Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)](vp-traditional-skills-advantage.md) — reports the opposite
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — reports the opposite
 - [VR-trained students outperformed control students in all three assessed competency modules in both assessment modes](vr-cataract-three-module-subscore-advantage.md) — reports the opposite
 - [Trial arms were a priori homogeneous on the control topic of gastrointestinal hemorrhage](trial-arm-homogeneity-control-topic.md) — related
 - [Knowledge/retention outcomes favored AI-enhanced virtual patients in all studies measuring them (3/3), though based on few studies](ai-vp-knowledge-retention-favor-ai.md) — related

@@ -44,8 +44,9 @@ Qualitative analysis of the third Sound unit session shows labels invented by Ga
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one lower-secondary genetics class, most of the everyday resources that students brought into talk came up in exchanges among several participants](positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) — the general claim this finding bears on, with the studies behind it
 - [Third-grade ELLs recruit familiar everyday language, including onomatopoeic labels, to talk productively about the sounds produced by strings](ells-recruit-everyday-language-sound-discussion.md) — related
 - [Inquiry-based physics discussion supported peer co-construction of mechanistic explanations, distributing authority of knowledge and language among students](third-space-distributes-authority-among-students.md) — related
 - [The IRE classroom discourse structure constrains students' everyday mathematical register, conjectures, and participation of lower socioeconomic groups](ire-structure-constrains-math-participation.md) — related

@@ -45,4 +45,4 @@ Study protocol hypothesis for aim 1 of the planned cluster randomized trial, wit
 
 
 ## Related Claims
-- [Parent Implemented Intervention Improves Outcomes](parent-implemented-intervention-improves-outcomes.md) — related
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](parent-implemented-intervention-improves-outcomes.md) — related

@@ -44,8 +44,9 @@ Comparison of peer assessment results with evaluation by two experts in the eye-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer marks and grades show acceptably high reliability with teachers' marks in most comparison studies, but a substantial minority report low reliability](peer-assessment-adequate-reliability-most-studies.md) — the general claim this finding bears on, with the studies behind it
 - [Concise web page designs attract visual-style students' attention more, and students with more negative peer assessment attitudes show a significant negative correlation with design scores](concise-designs-attention-negative-attitude-correlation.md) — related
 - [Human Graders of Open-Ended Work Agree With Each Other Less Than Treating One Grade as Ground Truth Implies](human-graders-agree-less-than-single-grade-ground-truth-implies.md) — related
 - [Multiple peer reviews produced greater improvement between draft and final paper than a single expert reviewer in a SWoRD evaluation](multiple-peer-reviews-beat-single-expert-reviewer-sword.md) — related

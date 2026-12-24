@@ -43,8 +43,9 @@ Separate ANCOVA on immediate posttest performance in Experiment 1 (posttest limi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning-outcome effects of open- versus closed-book generative tasks are mixed](open-closed-book-outcome-effects-mixed.md) — the general claim this finding bears on, with the studies behind it
 - [Closed-book self-explanation prompts showed no reliable advantage over open-book prompts on a delayed posttest, even after active processing of instructional explanations, whereas closed-book practice questions in university seminars did improve later test scores](closed-book-no-delayed-posttest-added-value.md) — related
 - [Closed-book self-explanation prompts reduce the number of generated self-explanations when learners are not prompted to actively process the instructional explanations beforehand](closed-book-prompts-reduce-self-explanations-without-active-processing.md) — related
 - [Generated self-explanations mediate the immediate posttest advantage of open-book over closed-book prompts](self-explanations-mediate-open-book-immediate-advantage.md) — related

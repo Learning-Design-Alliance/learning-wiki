@@ -9,7 +9,6 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-22
 sources:
   - id: inga-glogger-frey-2022
     resource: "https://doi.org/10.1007/s11251-022-09577-6"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`–`q3` · `i2` medium
-> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` The worked example group applied the canonical assessment criteria to examples more often than the inventing group (BF+0 = 4.238, d = .71). [→ Inga Glogger-Frey 2022](#inga-glogger-frey-2022)
@@ -47,7 +46,7 @@ Inga Glogger-Frey, Anne-Katrin Treier, Alexander Renkl. (2022). How preparation-
 
 `q3 · i2` · `causal · r2`
 
-Think-aloud process coding in the N = 45 experiment; Table 2 reports means of 10.25 (worked example) versus 6.20 (inventing), d = .71, BF+0 = 4.238, moderate evidence that the "worked example group applied the canonical assessment criteria more often".
+Think-aloud process coding in the N = 45 experiment (five recordings could not be transcribed because of poor audio); Table 2 reports means of 10.25 (worked example) versus 6.20 (inventing), d = .71, BF+0 = 4.238, moderate evidence that the "worked example group applied the canonical assessment criteria more often".
 
 > "During working with the various examples of learning strategies in the learning environment, the worked example group applied the canonical assessment criteria more often."
 

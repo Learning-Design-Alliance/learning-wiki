@@ -45,5 +45,7 @@ Quasi-experimental comparison in an Ethiopian web development course (N = 81; th
 Problems in the article itself, found on checking this page against it: Group sizes conflict: the text gives AI n = 41 and instructor n = 40, while Tables 2 and 3 give AI n = 40 and instructor n = 41; the article also calls the women's before-after change both significant (p = 0.013) and not significant.
 
 ## Related Claims
+
+- [In one small programming course, instructor feedback improved lab scores more than AI feedback; trials in other subjects find a teacher advantage on some outcomes and equivalence on others](instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) — the general claim this finding bears on, with the studies behind it
 - [Revised accessibility-audit assignment scores did not differ significantly between students given AI-generated and instructor feedback](ai-feedback-comparable-short-term-accessibility-assignment.md) — related
 - [Immediate task success does not establish learning that persists without AI support](immediate-performance-not-evidence-of-independent-learning.md) — related

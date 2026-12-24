@@ -46,6 +46,8 @@ Quasi-experiment with 60 fifth-grade female students randomly assigned to contro
 Problems in the article itself, found on checking this page against it: The article reports 30 students per group, but its t-test has 38 degrees of freedom and t = 8.34, which fit 20 per group (30 per group would give 58 and about 10.3).
 
 ## Related Claims
+
+- [K-12 flipped classrooms yield neutral or positive effects on student achievement compared with traditional classrooms, with no reported detrimental effect](k12-flipped-classroom-achievement-neutral-or-positive.md) — the general claim this finding bears on, with the studies behind it
 - [Undergraduates in a blended learning environment achieved significantly higher self-directed learning post-test scores than students in two traditionally taught control groups](blended-learning-higher-sdl-posttest-than-traditional.md) — related
 - [Saudi EFL preparatory students taught through a blended e-learning approach for 8 weeks outperformed a traditionally taught control group on an achievement test](blended-elearning-outperforms-traditional-efl-preparatory.md) — related
 - [EFL students taught paragraph writing with Edmodo as a blended follow-up tool outperformed traditionally taught peers on post-test paragraph writing](edmodo-blended-improves-efl-paragraph-writing.md) — related

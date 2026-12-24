@@ -41,6 +41,19 @@ Meta-analytic moderator analysis of implementation period across five groups: th
 
 > "the lowest effect size of 1.23 was observed in the case of unspecified IP , whereas the highest effect size of 2.55 occurred in the 9–18-week-period group. However, a statistically significant difference in terms of the between- group effect ( QB = 7.63, df = 4, p > .05) was not found."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a longer run of drama lessons work better than a short one?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (4 quant-synthesis), `q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Veli Batdı & Hacer Batdı 2015](https://doi.org/10.12738/estp.2015.6.0156) | q3 · quant-synthesis · r2 | i? | this claim |
+| [Yildirim 2022](https://doi.org/10.46328/ijonses.301) | q3 · quant-synthesis · r2 | i? | [The effect of drama on social studies achievement does not differ significantly by duratio](drama-effect-no-duration-difference.md) (supports) |
+| [Batdi 2020](https://doi.org/10.46328/ijres.v6i3.962) | q3 · quant-synthesis · r2 | i? | [The effect of drama on social communication skills differs significantly by implementation](drama-effect-differs-implementation-period.md) (counts against) |
+| [Özgür Ulubey 2018](https://doi.org/10.11114/jets.v6i4.2968) | q3 · quant-synthesis · r2 | i? | [Effect size of creative drama on skills varies significantly with duration of experimental](creative-drama-duration-moderator.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

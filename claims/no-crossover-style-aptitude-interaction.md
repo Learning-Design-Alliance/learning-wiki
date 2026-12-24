@@ -51,7 +51,7 @@ A one-way MANOVA on the categorical Pashler-style analysis (auditory n = 37, vis
 - [Auditory learning style preference correlates negatively with listening comprehension aptitude](auditory-style-negative-listening-aptitude.md) — related
 - [Listening aptitude test scores were significantly higher than reading aptitude test scores overall](listening-aptitude-higher-than-reading.md) — related
 - [Participants with a visual word learning style preference scored higher on both listening and reading aptitude than auditory-preference participants](visual-word-group-higher-both-aptitudes.md) — related
-- [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — a broader claim this one bears on
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — a broader claim this one bears on
 - [Visual word learning style preference does not positively predict reading comprehension aptitude](visual-word-style-not-predict-reading-aptitude.md) — related
 - [Visualizer–Verbalizer Questionnaire scores did not predict modality-specific free recall; visual presentation aided recall overall](constantinidou-baker-vvq-no-recall-relation.md) — related
 - [Aptitude-by-treatment interactions for instructional structure show mixed support: crossovers in some studies, nulls in others](ati-structure-ability-interactions-mixed.md) — related

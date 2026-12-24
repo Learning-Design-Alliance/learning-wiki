@@ -41,6 +41,27 @@ Comparison of FMCE normalized gains across eight first-semester courses (Table 1
 
 > "we note that at CU, all courses with Tutorial experiences lead to learning gains higher than all classes that have traditional recitation experiences."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students who work through guided-inquiry tutorials understand physics better than students taught by lecture or ordinary recitation?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **12 distinct studies** (7 causal, 3 design, 2 associational), `q2`–`q3`, 1 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Steven J. Pollock and Noah D. Finkelstein 2008](https://doi.org/10.1103/physrevstper.4.010110) | q2 / q3 · associational · r1 | i? | this claim; [A semester using the textbook's workbook materials with similar group-work practices produ](workbook-gains-comparable-to-tutorials.md) (qualifies) |
+| [Lisabeth Marie Santana 2023](https://doi.org/10.3390/educsci13030242) | q3 · causal · r2 | i? | [Introductory students who engaged with a guided-inquiry tutorial on charging conductors an](tutorial-outperformed-lecture-post-test.md) (supports) |
+| [Joshua Bilak and Chandralekha Singh 2016](https://doi.org/10.48550/arxiv.1602.07390) | q2 · causal · r2 | i? | [In a controlled study, introductory students taught with tutorials performed significantly](tutorials-improve-conductor-insulator-posttest-performance.md) (supports) |
+| [Jing Li 2023](https://doi.org/10.48550/arxiv.2308.02003) | q2 · causal · r2 | i? | [Students who used a guided-inquiry tutorial on superposition with Gauss's law significantl](superposition-gauss-law-tutorial-improves-post-test.md) (supports) |
+| [Rachel E. Scherr 2002](https://doi.org/10.1119/1.1507792) | q3 · design · r3 | i? | [After the two tutorials, about 85% of introductory and advanced undergraduate students ans](tutorials-85-percent-seismologist-question-correct.md) (supports) |
+| [Guangtian Zhu and Chandralekha Singh 2016](https://doi.org/10.48550/arxiv.1602.06926) | q2 · design · r3 | i? | [Students using research-based learning tools (QuILT and concept tests) performed significa](quilt-concept-tests-improve-quantum-measurement-performance.md) (supports) |
+| Zhu 2011 | q2 · associational · r2 | i? | [Classes using concept tests and Quantum Interactive Learning Tutorials scored about 70% on](qilt-concept-tests-higher-qms-scores.md) (supports) |
+| [Chandralekha Singh 2016](https://doi.org/10.48550/arxiv.1602.06352) | q2 · causal · r1 | i? | [In a small interview case study, introductory physics students who used interactive proble](tutorial-group-outperforms-solution-and-textbook-aids-transfer.md) (supports) |
+| [Lilin Zhu and Gang Xiang 2021](https://doi.org/10.1088/1361-6552/ac342b) | q2 · causal · r1 | i? | [In a comparison of three thermal physics classes with different instructors, 52% of the cl](engineering-tutorial-reduces-engineering-errors.md) (supports) |
+| [Michael C. Wittmann 2002](https://doi.org/10.1119/1.1447542) | q2 · causal · r1 | i? | [Students in the revised tutorial class (modified 2) substantially outperformed traditional](modified-tutorials-exam-performance.md) (qualifies) |
+| [Kashyap 2026](https://doi.org/10.3390/educsci16040594) | q2 · design · r3 | i2 | [After an inquiry-based tutorial on the method of images, upper-level physics students did ](pretest-posttest-gains-moi-tutorial.md) (qualifies) |
+| Sabella 1999 | q2 · causal · r1 | i? | [A class with conceptual tutorials did better than a recitation class on a quantitative opt](tutorials-improve-quantitative-problem-performance.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

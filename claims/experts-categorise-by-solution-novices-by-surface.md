@@ -105,6 +105,23 @@ Qualitative analysis of Study One, in which eight physics PhD students and eight
 
 > "It appears that the experts classify according to the major physics principle governing the solution of each problem."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do experts group problems by underlying principle while beginners group them by surface features?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (5 associational, 1 review, 1 causal, 1 theoretical), `q2`–`q3`, 0 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Marcus 1998 | q2 · associational · r1 | i? | this claim |
+| [Gerace 2007](https://doi.org/10.48550/arxiv.0708.2496) | q2 · associational · r? | i? | this claim |
+| [Chi et al. 1981](https://doi.org/10.1207/s15516709cog0502_2) | q3 · associational · r1 | i? | this claim; [When surface features are crossed with physics laws, experts still sort by principle and n](surface-deep-crossing-replication-sorting.md) (supports) |
+| [Alexandru Maries and Chandralekha Singh 2023](https://doi.org/10.3390/educsci13020156) | q2 · review · r? | i? | [The review reports that novices categorize physics problems by surface features while expe](expert-novice-problem-categorization-review.md) (supports) |
+| [Schmidt 1989](https://doi.org/10.1037/0022-0663.81.4.610) | q2 · causal · r2 | i? | [Novices and experts differ in problem representation: novices segment the problem and use ](novices-segment-experts-generalize-problem-representation.md) (supports) |
+| [Marshman 2015](https://doi.org/10.1103/physrevstper.11.020119) | q2 · theoretical · r3 | i? | [Upper-level quantum mechanics students often categorize problems by surface features rathe](qm-students-poor-problem-categorization.md) (supports) |
+| [Shih-Yin Lin and Chandralekha Singh 2016](https://doi.org/10.48550/arxiv.1603.02947) | q2 · associational · r1 | i? | [Physics faculty members' categorizations of quantum mechanics problems were rated higher o](faculty-qm-categorizations-rated-higher-than-students.md) (supports) |
+| [Andrew Mason and Chandralekha Singh 2013](https://doi.org/10.1088/0031-9120/51/2/025009) | q2 · associational · r1 | i? | [Large introductory classes reveal a significantly wider spectrum of student expertise in c](wider-expertise-spectrum-large-classes-categorization.md) (qualifies); [Substantial percentages of introductory students selected expert-like categories such as N](intro-students-select-expert-categories-contrary-to-chi.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

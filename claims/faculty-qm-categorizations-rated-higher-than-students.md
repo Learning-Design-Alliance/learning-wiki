@@ -43,8 +43,9 @@ Scoring study in which three faculty members evaluated all categorizations of 20
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experts categorise problems by solution principles while novices categorise by surface features](experts-categorise-by-solution-novices-by-surface.md) — the general claim this finding bears on, with the studies behind it
 - [Faculty categorizations of quantum mechanics problems were diverse, unlike their highly uniform categorizations of introductory physics problems](faculty-qm-categories-diverse-unlike-introductory.md) — related
 - [Faculty categorizations of quantum mechanics problems were rated higher overall than student categorizations by blind faculty evaluators](qm-faculty-categorizations-rated-higher-than-students.md) — possibly the same claim (merge candidate)
 - [Concrete categories naming canonical quantum systems (hydrogen atom, harmonic oscillator) scored higher than those naming infinite square well or free particle](canonical-quantum-system-categories-scored-higher.md) — related

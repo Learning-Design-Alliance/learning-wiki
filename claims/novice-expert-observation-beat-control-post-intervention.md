@@ -62,7 +62,10 @@ Bonferroni-Holm corrected post-hoc tests following the post-intervention one-way
 
 ## Discussion
 
-
 ## Related Claims
+
+- [On a fractions task at which they had had few successes, children benefit more from coping models than from mastery models](coping-versus-mastery-models-task-difficulty.md) — the general claim this finding bears on, with the studies behind it
+
+- [Observational learning is more effective than no observational learning for students' motor skill learning in physical education (strong evidence)](observational-learning-improves-pe-motor-skills.md) — the general claim this finding bears on, with the studies behind it
 - [No clear group differences in ring-carrying performance at one-week retention: novice and expert groups were Bayes-equivalent, and the mixed group did not differ from control](no-clear-retention-differences-one-week.md) — related
 - [Observation condition had no effect on either transfer task (knot tying and ball drop), with Bayes evidence of equivalence across groups](no-transfer-task-group-effects.md) — related

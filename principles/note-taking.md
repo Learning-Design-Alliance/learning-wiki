@@ -121,6 +121,7 @@ Learners, materials and outcomes differ across these claims (school-age and unde
 
 - *Does a teacher-supplied partial outline (guided notes) improve learners' notes and learning over their own or outline-only notes?* [Guided Notes Improve Note Accuracy](../claims/guided-notes-improve-note-accuracy.md) [+M]
 - *Does the medium of the notes (handwritten or typed) change what is learned?* [Laptop note-takers transcribed more verbatim and did worse on conceptual questions than longhand note-takers in one set of experiments, but a direct replication found no consistent difference in test performance](../claims/laptop-notes-verbatim-shallower.md) [~M]
+- *Do fuller notes in the learner's own words go with better memory than sparse or word-for-word notes?* [Better note quality and quantity relate to better memory, verbatim overlap relates negatively, and noted propositions are far more likely to be recalled](../claims/note-quality-quantity-verbatim-overlap-effects.md) [+W]
 
 ## Further evidence, not yet read against this model
 

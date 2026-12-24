@@ -43,8 +43,9 @@ Two-way ANOVA in a randomized controlled classroom experiment with 90 second-sem
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Narrative texts are better recalled and comprehended than expository texts, with an average advantage of just over half a standard deviation](narrative-advantage-over-expository-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 
 - [Tentative, mostly non-significant evidence suggests narrative materials raise engagement-related and cognitive load ratings more for non-STEM-background students, and expository materials for STEM-background students](learning-mechanisms-moderated-by-educational-background.md)
 - [Narrative and expository instruction produce no significant differences in recall or understanding of biological concepts](narrative-expository-no-recall-understanding-difference.md) — reports the opposite

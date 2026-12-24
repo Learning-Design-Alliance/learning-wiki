@@ -19,7 +19,7 @@ sources:
 # Knowledge Organization
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 35 claims (20 for, 15 mixed) · 60 studies (28 causal, 11 review, 7 quant-synthesis, 7 associational, 4 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 15 of 60 report an effect size · 20 claims rest on one study
+> **Evidence** · 36 claims (21 for, 15 mixed) · 63 studies (28 causal, 11 review, 10 associational, 7 quant-synthesis, 4 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 15 of 63 report an effect size · 20 claims rest on one study
 
 ## Conditional relationship
 
@@ -117,6 +117,13 @@ Do not rank these by effect label: physics students on hierarchies, pooled conce
 ## The evidence by question
 
 - *Does having learners build an organization of the content as a concept map help, and against what comparison?* [Concept mapping improves learning over most comparison conditions by a moderate average amount, but not over time-matched retrieval practice](../claims/concept-mapping-improves-learning.md) [~S]
+- *Do experts group problems by underlying principle while beginners group them by surface features?* [Experts categorise problems by solution principles while novices categorise by surface features](../claims/experts-categorise-by-solution-novices-by-surface.md) [+W]
+- *Do readers remember and understand more from a text whose structure is clear, and does that hold for readers who already know the topic?* [Organized texts are better remembered when readers are aware of their structure, and high-level information is more likely to be recalled than details](../claims/organized-text-high-structure-recall-advantage.md) [+W]
+- *Do learners who already have a framework for a topic remember more of new material about it?* [Subjects with a more developed schema for a body of knowledge show higher recall for materials related to that knowledge](../claims/developed-schema-higher-recall.md) [+W]
+- *Does giving learners the content as an organised whole, general ideas above details, improve performance over the same details without that organisation?* [In one physics experiment, learners trained on a hierarchical organization of the content did better on complex recall and problem-solving tasks than learners trained on a single-level organization](../claims/hierarchical-organization-improves-complex-task-performance.md) [+M]
+- *Do learners use related kinds of knowledge together more when the material presents or prompts the connections?* [Integrated presentation increases simultaneous application of PPK and PCK to classroom teaching problems](../claims/integrated-presentation-increases-simultaneous-application.md) [+W]
+- *Do learners whose knowledge is organised more like an expert's score higher on tests?* [Grade 7 students' sorting of history terms, done one month after the unit exam, overlapped more with an expert's network when their earlier lesson and unit test scores were higher](../claims/sorting-overlap-correlates-classroom-test-scores.md) [+W]
+- *Do textbooks leave out the links and main ideas that would show learners how the content fits together?* [Fifth-grade history textbook excerpts largely fail to answer the frame slot questions, presenting detailed action but missing main ideas](../claims/history-textbooks-lack-explanatory-structure.md) [+W]
 
 ## Further evidence, not yet read against this model
 
@@ -149,7 +156,7 @@ Assisted sorting, unaided rebuilding, integrative-task performance, detail recal
 
 - [The Timeline condition's advantage was concentrated in time-related test items and disappeared in the long run](../claims/timeline-advantage-driven-by-time-related-items.md) [~W]
 - [Cooperative concept mapping produces better meaningful learning than individualistic concept mapping](../claims/cooperative-concept-mapping-better-than-individual.md) [~W]
-- [Well-organized texts following rhetorical schemata are better remembered than disorganized texts, and high-structure information is more likely to be recalled](../claims/organized-text-high-structure-recall-advantage.md) [+W]
+- [Organized texts are better remembered when readers are aware of their structure, and high-level information is more likely to be recalled than details](../claims/organized-text-high-structure-recall-advantage.md) [+W]
 - [Structural signals show no consistent recall benefits but can aid deeper understanding measured by problem-solving tests](../claims/structural-signals-aid-problem-solving-not-recall.md) [~W]
 - [One study reports that hierarchical top-down schema-based instruction improved novices' transfer more than single-level or conventional instruction](../claims/hierarchical-schema-instruction-transfer.md) [~W]
 - [Technology type, collaboration level, and intervention duration show no significant differences in concept-mapping effects](../claims/concept-map-effects-null-technology-collaboration-duration.md) [~W]

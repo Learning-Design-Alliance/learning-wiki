@@ -1,0 +1,704 @@
+# Glogger-Frey, Treier & Renkl (2022): preparing for learning with a worked example or by inventing
+# criteria, before the same computer-based lesson. One lab experiment, 45 pre-service teachers.
+#
+# Both arms worked with the same contrasting cases for 15 minutes; the reference arm is inventing,
+# not ordinary instruction. Statistics are Bayes factors; Table 2 prints Cohen's d without intervals.
+# Think-aloud measures rest on fewer than 45 people (five recordings were not transcribed) and the
+# article prints no n for them, so those observations carry no sample.
+# Table 2's monitoring and regulation rows run together in the PDF text; the quote is as extracted.
+
+schema_version: 2
+study:
+  key: glogger-frey-2022
+  citation: Glogger-Frey, I., Treier, A.-K., & Renkl, A. (2022). How preparation-for-learning with a worked
+    versus an open inventing problem affect subsequent learning processes in pre-service teachers. Instructional
+    Science, 50, 451–473.
+  doi: 10.1007/s11251-022-09577-6
+  design:
+    family: randomized-controlled-trial
+    design_detail: 'Lab experiment: pre-service teachers randomly assigned to two conditions, inventing
+      or worked example, for a 15-minute preparation task before the same self-paced lesson; immediate
+      posttest. Conceived as a replication of the first experiment of Glogger-Frey et al. (2015a). The
+      article calls it an experiment. The mediation and inverse-hypothesis analyses are exploratory.'
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: canonical-criteria-application-mediates-transfer-advantage
+  bearing: supports
+  anchor: inga-glogger-frey-2022
+- claim: canonical-criteria-application-mediates-transfer-advantage
+  bearing: supports
+  anchor: inga-glogger-frey-2022-2
+- claim: initial-guidance-does-not-improve-learning-from-instruction
+  bearing: contradicts
+  anchor: glogger-frey-et-al-2022
+- claim: invention-tasks-prepare-future-learning
+  bearing: qualifies
+  anchor: glogger-frey-et-al-2022
+- claim: suboptimal-criteria-application-worked-example-contrary-hypothesis
+  bearing: supports
+  anchor: inga-glogger-frey-2022
+- claim: suboptimal-criteria-application-worked-example-contrary-hypothesis
+  bearing: supports
+  anchor: inga-glogger-frey-2022-2
+- claim: worked-example-preparation-higher-transfer-than-inventing
+  bearing: supports
+  anchor: inga-glogger-frey-2022
+- claim: worked-example-preparation-more-elaboration-future-learning
+  bearing: supports
+  anchor: inga-glogger-frey-2022
+evidence_base:
+  unit: participants
+  size:
+    value: 45
+    unit: participants
+  additional_sizes:
+  - value: 5
+    unit: other
+    note: think-aloud recordings that could not be transcribed because of weak audio
+  population:
+    description: Pre-service teachers in Germany (30 female, 15 male), mean 5.16 semesters of study (SD
+      2.57), who had not yet learned about learning strategies or learning journals; paid 15 euros. No
+      evidence of group differences in demographics or prior knowledge.
+    age_or_stage: University students in teacher education
+    age:
+      unit: years
+      mean: 22.53
+      sd: 2.17
+  context:
+    setting: 'University lab, individual sessions of about 109 minutes. Topic: assessing the quality of
+      elaboration strategies in high-school students'' learning journals. After preparation, all worked
+      alone in the same computer-based learning environment (mean 38.6 minutes) while thinking aloud.'
+  arms:
+  - id: worked-example
+    description: Studied the four contrasting journal extracts with the quality ratings, notes and two
+      canonical criteria already worked out by a fictitious experienced teacher.
+    size:
+      value: 23
+      unit: participants
+    elements:
+    - term: worked example of the invention problem with contrasting cases
+      anchors:
+      - elements/worked-examples
+      - strategies/contrasting-cases
+    dose:
+      amount: 15
+      unit: minutes
+      detail: equal in both groups
+    delivery:
+      grouping: individual
+      role: other
+      basis: stated
+  - id: inventing
+    description: Rated the same four contrasting extracts and invented their own criteria for judging
+      the quality of the learning strategy, without the solution.
+    size:
+      value: 22
+      unit: participants
+    elements:
+    - term: inventing with contrasting cases
+      anchors:
+      - elements/invention
+      - strategies/contrasting-cases
+    dose:
+      amount: 15
+      unit: minutes
+      detail: equal in both groups
+    delivery:
+      grouping: individual
+      role: other
+      basis: stated
+    implementation_notes:
+    - 90% invented at least one canonical criterion; all also invented suboptimal ones.
+comparisons:
+- id: worked-vs-inventing
+  kind: between-groups
+  index_arm: worked-example
+  reference_arm: inventing
+  description: Worked example against inventing as preparation for the same lesson.
+observations:
+- id: transfer-d
+  sample:
+    value: 45
+    unit: participants
+  comparison_ref: worked-vs-inventing
+  outcome:
+    construct: 'Transfer: assessing learning strategies in new learning-journal extracts'
+    source_language: transfer
+    measure: Five tasks on new extracts, giving or explaining evaluations of quality; answers rated by
+      SOLO level (alpha 0.69; ICC 0.93 on 25%)
+    scale: 6-point scale, 1 (no conceptual understanding) to 6 (very clear conceptual understanding)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the learning phase
+  result:
+    measure_type: cohens_d
+    estimate: 1.24
+    statistic: BF+0 = 313.490
+    model: Bayesian independent samples t-test (JASP, Cauchy prior scale 0.707)
+    descriptives: worked example 3.48 (SD 0.91) vs inventing 2.54 (SD 0.56)
+    interpretation: Described by the article as very strong evidence that the worked example led to higher
+      transfer.
+    note: Positive d favours the worked example. No interval or p-value is printed.
+  moderators:
+    reported: []
+    candidate:
+    - 'Learner expertise and complexity (element interactivity) of the content: the authors suggest the
+      effect may reverse with more expertise; not tested here.'
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Transfer 2.54 (0.56) 3.48 (0.91) 1.24 313.490  < 0.001
+  source_location: Table 2
+- id: transfer-mean-worked-example
+  sample:
+    value: 23
+    unit: participants
+  arm_ref: worked-example
+  outcome:
+    construct: 'Transfer: assessing learning strategies in new learning-journal extracts'
+    source_language: transfer
+    measure: Five tasks on new extracts, giving or explaining evaluations of quality; answers rated by
+      SOLO level (alpha 0.69; ICC 0.93 on 25%)
+    scale: 6-point scale, 1 (no conceptual understanding) to 6 (very clear conceptual understanding)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the learning phase
+  result:
+    measure_type: mean
+    estimate: 3.48
+    sd: 0.91
+    unit: points on a 1-6 scale
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Transfer 2.54 (0.56) 3.48 (0.91) 1.24 313.490  < 0.001
+  source_location: Table 2
+- id: transfer-mean-inventing
+  sample:
+    value: 22
+    unit: participants
+  arm_ref: inventing
+  outcome:
+    construct: 'Transfer: assessing learning strategies in new learning-journal extracts'
+    source_language: transfer
+    measure: Five tasks on new extracts, giving or explaining evaluations of quality; answers rated by
+      SOLO level (alpha 0.69; ICC 0.93 on 25%)
+    scale: 6-point scale, 1 (no conceptual understanding) to 6 (very clear conceptual understanding)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the learning phase
+  result:
+    measure_type: mean
+    estimate: 2.54
+    sd: 0.56
+    unit: points on a 1-6 scale
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Transfer 2.54 (0.56) 3.48 (0.91) 1.24 313.490  < 0.001
+  source_location: Table 2
+- id: elaboration-d
+  comparison_ref: worked-vs-inventing
+  outcome:
+    construct: Elaboration during learning
+    source_language: cognitive processes of elaboration
+    measure: Think-aloud segments coded during the quality-criteria unit of the learning environment;
+      25% double-coded (kappa 0.89)
+    scale: number of coded segments
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the learning phase that followed the preparation task
+  result:
+    measure_type: cohens_d
+    estimate: 0.68
+    statistic: BF+0 = 3.608
+    model: Bayesian independent samples t-test (JASP, Cauchy prior scale 0.707)
+    descriptives: worked example 11.25 (SD 6.44) vs inventing 7.50 (SD 4.35)
+    interpretation: Moderate evidence of more elaboration after the worked example.
+    note: Positive d favours the worked example. No interval or p-value is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Five of the 45 recordings could not be transcribed; the article does not print
+    the n analysed for the think-aloud measures, so none is given here.
+  source_quote: Elaboration 7.50 (4.35) 11.25 (6.44) .68 3.608  < 0.001
+  source_location: Table 2
+- id: canonical-criteria-d
+  comparison_ref: worked-vs-inventing
+  outcome:
+    construct: Application of canonical criteria during learning
+    source_language: applying canonical solutions
+    measure: Think-aloud segments coded during the quality-criteria unit of the learning environment;
+      25% double-coded (kappa 0.89)
+    scale: number of coded segments
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the learning phase that followed the preparation task
+  result:
+    measure_type: cohens_d
+    estimate: 0.71
+    statistic: BF+0 = 4.238
+    model: Bayesian independent samples t-test (JASP, Cauchy prior scale 0.707)
+    descriptives: worked example 10.25 (SD 6.35) vs inventing 6.20 (SD 4.93)
+    interpretation: Moderate evidence that the worked-example group applied the canonical criteria more
+      often.
+    note: Positive d favours the worked example. No interval or p-value is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Five of the 45 recordings could not be transcribed; the article does not print
+    the n analysed for the think-aloud measures, so none is given here.
+  source_quote: Applying canonical solutions 6.20 (4.93) 10.25 (6.35) .71 4.238  < 0.001
+  source_location: Table 2
+- id: suboptimal-criteria-d
+  comparison_ref: worked-vs-inventing
+  outcome:
+    construct: Application of suboptimal criteria during learning
+    source_language: applying suboptimal solutions
+    measure: Think-aloud segments coded during the quality-criteria unit of the learning environment;
+      25% double-coded (kappa 0.89)
+    scale: number of coded segments
+    direction: contextual
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the learning phase that followed the preparation task
+  result:
+    measure_type: cohens_d
+    estimate: 0.68
+    statistic: BF = 0.114 for the hypothesis as stated; BF+0 = 3.458 for worked example > inventing
+    model: Bayesian independent samples t-test (JASP, Cauchy prior scale 0.707)
+    descriptives: worked example 16.35 (SD 10.62) vs inventing 10.10 (SD 7.68)
+    interpretation: 'Contrary to the hypothesis: the worked-example group applied suboptimal criteria
+      more often.'
+    note: The hypothesis tested was the reverse; the inverse was tested exploratively. Positive d favours
+      the worked example. No interval or p-value is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Five of the 45 recordings could not be transcribed; the article does not print
+    the n analysed for the think-aloud measures, so none is given here.
+  source_quote: Applying suboptimal solutions 10.10 (7.68) 16.35 (10.62) .68 0.114c  < 0.001
+  source_location: Table 2
+- id: metacognitive-regulation-d
+  comparison_ref: worked-vs-inventing
+  outcome:
+    construct: Metacognitive regulation during learning
+    source_language: metacognitive regulation
+    measure: Think-aloud segments coded during the quality-criteria unit of the learning environment;
+      25% double-coded (kappa 0.89)
+    scale: number of coded segments
+    direction: contextual
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the learning phase that followed the preparation task
+  result:
+    measure_type: cohens_d
+    estimate: -0.7
+    statistic: BF+0 = 0.112 for the hypothesis as stated; BF-0 = 3.844 for inventing > worked example
+    model: Bayesian independent samples t-test (JASP, Cauchy prior scale 0.707)
+    descriptives: inventing 0.75 (SD .79) vs worked example 0.30 (SD .47)
+    interpretation: 'Contrary to the hypothesis: the inventing group showed more regulation, which did
+      not relate to higher transfer.'
+    note: The hypothesis tested was the reverse; the inverse was tested exploratively. Positive d favours
+      the worked example. No interval or p-value is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Five of the 45 recordings could not be transcribed; the article does not print
+    the n analysed for the think-aloud measures, so none is given here. The table prints the monitoring
+    and regulation rows interleaved in the extracted text; the article's prose confirms the direction.
+  source_quote: Regulation 4.50 (2.52) 0.75 (.79) 5.55 (5.13) 0.30 (.47) .26 − .70 0.618 0.112b
+  source_location: Table 2
+- id: interest-pre-d
+  sample:
+    value: 45
+    unit: participants
+  comparison_ref: worked-vs-inventing
+  outcome:
+    construct: Situational interest
+    source_language: situational interest
+    measure: Eight items plus two constructed items (alpha 0.75)
+    scale: 6-point scale
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+    anchors:
+    - learner-variables/interest
+  time:
+    label: directly after the preparation task, before the learning phase
+  result:
+    measure_type: cohens_d
+    estimate: -0.16
+    statistic: BF-0 = 0.426
+    model: Bayesian independent samples t-test (JASP, Cauchy prior scale 0.707)
+    descriptives: inventing 4.92 (SD 0.58) vs worked example 4.80 (SD 0.91)
+    interpretation: No evidence that inventing raised interest; the earlier finding was not replicated.
+    note: Positive d favours the worked example. No interval or p-value is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Interest  Prea 4.92 (0.58) 4.80 (0.91) − .16 0.426  ~ 0.003
+  source_location: Table 2
+- id: self-efficacy-pre-d
+  sample:
+    value: 45
+    unit: participants
+  comparison_ref: worked-vs-inventing
+  outcome:
+    construct: Self-efficacy for assessing learning strategies
+    source_language: self-efficacy
+    measure: Four items following Bandura (2006) (alpha 0.83)
+    scale: 0 to 100%
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+    anchors:
+    - learner-variables/self-efficacy
+  time:
+    label: directly after the preparation task, before the learning phase
+  result:
+    measure_type: cohens_d
+    estimate: 0.46
+    statistic: BF+0 = 1.374
+    model: Bayesian independent samples t-test (JASP, Cauchy prior scale 0.707)
+    descriptives: worked example 55.50 (SD 15.45) vs inventing 48.30 (SD 16.13)
+    interpretation: Only anecdotal evidence of higher self-efficacy after the worked example.
+    note: Positive d favours the worked example. No interval or p-value is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Self-efficacy  Prea 48.30 (16.13) 55.50 (15.45) .46 1.374  < 0.001
+  source_location: Table 2
+- id: self-efficacy-post-d
+  sample:
+    value: 45
+    unit: participants
+  comparison_ref: worked-vs-inventing
+  outcome:
+    construct: Self-efficacy for assessing learning strategies
+    source_language: self-efficacy
+    measure: Four items following Bandura (2006) (alpha 0.79)
+    scale: 0 to 100%
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+    anchors:
+    - learner-variables/self-efficacy
+  time:
+    label: after the learning phase
+  result:
+    measure_type: cohens_d
+    estimate: 0.04
+    statistic: BF+0 = 0.328
+    model: Bayesian independent samples t-test (JASP, Cauchy prior scale 0.707)
+    descriptives: worked example 69.24 (SD 12.73) vs inventing 68.58 (SD 17.43)
+    interpretation: No evidence of a difference.
+    note: Positive d favours the worked example. No interval or p-value is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Self-efficacy  Posta 68.58 (17.43) 69.24 (12.73) .04 0.328  ~ 0.011
+  source_location: Table 2
+- id: time-on-criteria-d
+  sample:
+    value: 45
+    unit: participants
+  comparison_ref: worked-vs-inventing
+  outcome:
+    construct: Learning time on the most relevant content
+    source_language: learning time on criteria
+    measure: Logged minutes in the quality-criteria unit
+    scale: minutes
+    direction: contextual
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the learning phase that followed the preparation task
+  result:
+    measure_type: cohens_d
+    estimate: 0.52
+    statistic: BF+0 = 1.860
+    model: Bayesian independent samples t-test (JASP, Cauchy prior scale 0.707)
+    descriptives: worked example 14.39 (SD 3.96) vs inventing 12.36 (SD 3.82)
+    interpretation: Only anecdotal evidence of more time on the quality-criteria unit.
+    note: Positive d favours the worked example. No interval or p-value is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Learning time on  criteriad 12.36 (3.82) 14.39 (3.96) .52 1.860  < 0.001
+  source_location: Table 2
+- id: time-total-d
+  sample:
+    value: 45
+    unit: participants
+  comparison_ref: worked-vs-inventing
+  outcome:
+    construct: Total learning time in the learning environment
+    source_language: learning time total
+    measure: Logged minutes in the computer-based learning environment, without time limit
+    scale: minutes
+    direction: contextual
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the learning phase that followed the preparation task
+  result:
+    measure_type: cohens_d
+    estimate: 0.29
+    statistic: BF = 0.699
+    model: Bayesian independent samples t-test (JASP, Cauchy prior scale 0.707)
+    descriptives: worked example 39.78 (SD 8.70) vs inventing 37.41 (SD 7.53)
+    interpretation: 'No difference: the null is reported as 2.308 times more likely than a difference.'
+    note: Positive d favours the worked example. No interval or p-value is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Learning time total 37.41 (7.53) 39.78 (8.70) .29 0.699  < 0.001
+  source_location: Table 2
+- id: mediation-canonical
+  comparison_ref: worked-vs-inventing
+  outcome:
+    construct: Indirect effect of preparation on transfer through canonical criteria
+    source_language: indirect (mediation) effects via the learning-process variables
+    measure: Posttest transfer score, through the frequency of the coded learning process
+    scale: partially standardized coefficient
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the learning phase
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.276
+    unit: partially standardized indirect effect (a*b)
+    ci_lower: -0.687
+    ci_upper: -0.012
+    interval_type: confidence
+    model: Four-mediator model (PROCESS macro model 4, 5000 bootstrap samples), exploratory; worked example
+      coded 0 and inventing 1, so a negative effect means an advantage of the worked example through this
+      path.
+    interpretation: 'Significant: the worked-example group applied canonical criteria more often, which
+      went with higher transfer.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Five of the 45 recordings could not be transcribed; the article does not print
+    the n analysed for the think-aloud measures, so none is given here.
+  source_quote: 'We found a significant indirect effect of the application of canonical criteria (a*b
+    path: b = -0.276, 95% CI [-0.687, -0.012])'
+  source_location: Results, exploratory mediation analyses
+- id: mediation-suboptimal
+  comparison_ref: worked-vs-inventing
+  outcome:
+    construct: Indirect effect of preparation on transfer through suboptimal criteria
+    source_language: indirect (mediation) effects via the learning-process variables
+    measure: Posttest transfer score, through the frequency of the coded learning process
+    scale: partially standardized coefficient
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the learning phase
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.292
+    unit: partially standardized indirect effect (a*b)
+    ci_lower: 0.029
+    ci_upper: 0.761
+    interval_type: confidence
+    model: Four-mediator model (PROCESS macro model 4, 5000 bootstrap samples), exploratory; worked example
+      coded 0 and inventing 1, so a negative effect means an advantage of the worked example through this
+      path.
+    interpretation: 'Significant, in the opposite direction: the inventing group applied suboptimal criteria
+      less often, which went with higher transfer.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Five of the 45 recordings could not be transcribed; the article does not print
+    the n analysed for the think-aloud measures, so none is given here.
+  source_quote: 'as well as of the application of suboptimal criteria (a*b path: b = 0.292, 95% CI [0.029,
+    0.761])'
+  source_location: Results, exploratory mediation analyses
+- id: mediation-elaboration
+  comparison_ref: worked-vs-inventing
+  outcome:
+    construct: Indirect effect of preparation on transfer through elaboration
+    source_language: indirect (mediation) effects via the learning-process variables
+    measure: Posttest transfer score, through the frequency of the coded learning process
+    scale: partially standardized coefficient
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the learning phase
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.152
+    unit: partially standardized indirect effect (a*b)
+    ci_lower: -0.435
+    ci_upper: 0.024
+    interval_type: confidence
+    model: Four-mediator model (PROCESS macro model 4, 5000 bootstrap samples), exploratory; worked example
+      coded 0 and inventing 1, so a negative effect means an advantage of the worked example through this
+      path.
+    interpretation: Not significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Five of the 45 recordings could not be transcribed; the article does not print
+    the n analysed for the think-aloud measures, so none is given here.
+  source_quote: 'Elaboration processes (a*b path: b = -0.152, 95% CI [-0.435, 0.024])'
+  source_location: Results, exploratory mediation analyses
+- id: suboptimal-solutions-transfer-r
+  sample:
+    value: 22
+    unit: participants
+  arm_ref: inventing
+  outcome:
+    construct: 'Transfer: assessing learning strategies in new learning-journal extracts'
+    source_language: transfer
+    measure: Five tasks on new extracts, giving or explaining evaluations of quality; answers rated by
+      SOLO level (alpha 0.69; ICC 0.93 on 25%)
+    scale: 6-point scale, 1 (no conceptual understanding) to 6 (very clear conceptual understanding)
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the learning phase
+  result:
+    measure_type: correlation
+    estimate: 0.03
+    model: Partial correlation controlling for prior knowledge, inventing group only, df = 19
+    p_value: '> 0.49 (stated for all inventing variables)'
+    interpretation: 'The number of suboptimal solutions invented was unrelated to transfer: no sign of
+      productive failure.'
+    note: 'Correlations of the other inventing variables with transfer: appropriateness -.16, total number
+      .001, canonical number -.04.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: None of the inventing variables correlated substantially with transfer ... rs between
+    -0.16 and 0.03, all ps > 0.49
+  source_location: Appendix A and Table 3
+not_yet_extracted:
+- 'Table 2 rows with no evidence of a difference: interest after learning (d = -.10), rehearsal (.37),
+  organisation (.09), monitoring (.26).'
+- 'Mediation through metacognitive regulation: b = -0.114, 95% CI [-0.103, 0.015], not significant; the
+  printed interval does not contain the printed estimate, so it is not recorded as a result.'
+- 'Table 3: suboptimal solutions invented against interest before learning (r = -.46) and total learning
+  time (r = -.46), inventing group.'
+- 'Table 4: intercorrelations of prior knowledge, process variables and transfer.'
+- 'Reliabilities: transfer posttest alpha 0.69, ICC 0.93; think-aloud coding kappa 0.89; pretest alpha
+  0.67, ICC 0.91.'

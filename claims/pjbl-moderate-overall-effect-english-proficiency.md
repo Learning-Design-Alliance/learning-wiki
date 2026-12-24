@@ -43,8 +43,9 @@ Meta-analysis pooling experimental studies of PjBL effects on English language p
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [The effect of project-based learning on English proficiency is moderated by developmental stage](pjbl-effect-moderated-by-developmental-stage.md) — a narrower finding that bears on this claim
 - [The effect of project-based learning on English proficiency was larger in secondary school studies (d = 1.29) than in college studies (d = 0.37)](pjbl-effect-moderated-by-education-level.md) — related
 - [The effect of project-based learning on English proficiency is moderated by geographic region](pjbl-effect-moderated-by-geographic-region.md) — related

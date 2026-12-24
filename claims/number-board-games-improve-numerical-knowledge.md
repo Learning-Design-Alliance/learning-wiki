@@ -57,6 +57,8 @@ Boundary conditions and open questions remain. Gains are expected to be largest 
 
 ## Related Claims
 
+- [Mathematics video games yield a small, marginally significant achievement advantage over traditional classroom instruction in PreK-12](gbl-math-small-positive-overall-effect.md) — the general claim this finding bears on, with the studies behind it
+
 - [Game design, not learner age or linguistic background, determines DGBL effectiveness; adventure games outperform non-adventure games](game-design-moderates-dgbl-effectiveness.md) — the general claim this finding bears on, with the studies behind it
 
 - [Block play predicts math achievement.](block-play-predicts-math-achievement.md) — another play-based, spatially grounded route to early number and spatial skills

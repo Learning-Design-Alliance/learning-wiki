@@ -43,8 +43,9 @@ Thematic synthesis in the review's results section; the review reports that "eve
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Staff and students in three California schools describe collaboration among leaders, teachers and students as improving buy-in and creating student leadership opportunities](collaboration-buy-in-student-leadership.md) — the general claim this finding bears on, with the studies behind it
 - [Deliberative policy proposals center on inclusive decision making governed by nonrepression and nondiscrimination principles](deliberative-policy-nonrepression-nondiscrimination.md) — related
 - [Dialogic leadership is associated with increased social cohesion, including social unity, lasting friendships and greater community involvement](dialogic-leadership-increases-social-cohesion.md) — related
 - [Families appreciated school engagement efforts, but some family and community members expressed dissatisfaction with their inclusion in school governance](family-engagement-appreciation-governance-dissatisfaction.md) — related

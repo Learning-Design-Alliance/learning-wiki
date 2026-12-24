@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learning with multiple representations imposes high demands and often fails to produce expected results because learners do not integrate the representations
-description: Learning with multiple representations imposes high demands and often fails to produce expected results because learners do not integrate the representations
+title: "The authors of a study of self-explanation prompts state, without citing data in the abstract, that learning with multiple representations often falls short because learners do not integrate the representations"
+description: "The authors of a study of self-explanation prompts state, without citing data in the abstract, that learning with multiple representations often falls short because learners do not integrate the representations"
 id: multi-representational-learning-integration-failure
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-15
 evidence_strength: weak
 newest_evidence: 2009
-source_checked: 2026-12-23
 sources:
   - id: berthold-2009
     resource: "https://doi.org/10.1007/s11251-008-9051-z"
@@ -21,11 +20,11 @@ sources:
     rigour: "?"
 ---
 
-# Learning with multiple representations imposes high demands and often fails to produce expected results because learners do not integrate the representations
+# The authors of a study of self-explanation prompts state, without citing data in the abstract, that learning with multiple representations often falls short because learners do not integrate the representations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q1`
-> **Currency** · newest study 2009 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Multiple representations impose high demands on learners and often do not lead to expected results because learners do not integrate the different representations. [→ Berthold 2009](#berthold-2009)

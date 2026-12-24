@@ -57,6 +57,54 @@
         [
           "massachusetts-threshold-adjacent-students-no-mcas-difference",
           "~"
+        ],
+        [
+          "universal-screening-high-false-positives",
+          "-"
+        ],
+        [
+          "multistage-screening-accurate-identification",
+          "~"
+        ],
+        [
+          "dibels-predict-first-grade-reading",
+          "+"
+        ],
+        [
+          "dibels-predict-terranova-first-grade",
+          "+"
+        ],
+        [
+          "lnf-lsf-significant-predictors-end-of-year-wrf",
+          "+"
+        ],
+        [
+          "nwf-no-unique-predictive-contribution",
+          "~"
+        ],
+        [
+          "mid-year-screening-accuracy-at-risk-readers",
+          "~"
+        ],
+        [
+          "risk-benchmarks-map-partially-meeting-mcas",
+          "~"
+        ],
+        [
+          "benchmark-cut-scores-shift-on-mcas-scale",
+          "~"
+        ],
+        [
+          "progress-monitoring-low-ppv-baseline-screening",
+          "~"
+        ],
+        [
+          "screening-sensitivity-specificity-vary-widely",
+          "~"
+        ],
+        [
+          "domain-moderates-screening-validity",
+          "~"
         ]
       ]
     },
@@ -111,6 +159,10 @@
         [
           "kansas-mtss-screening-gains-small-sample-inconclusive",
           "~"
+        ],
+        [
+          "kindergarten-scores-predict-third-grade-trajectories",
+          "+"
         ]
       ]
     },
@@ -157,6 +209,28 @@
         [
           "el-low-access-proficiency-not-always-below-benchmark",
           "~"
+        ],
+        [
+          "school-characteristics-affect-literacy-risk",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "cbm-progress-monitoring-improves-outcomes",
+      "question": "Does acting on screening and progress data raise students' achievement?",
+      "members": [
+        [
+          "kansas-mtss-screening-gains-small-sample-inconclusive",
+          "~"
+        ],
+        [
+          "rti-ngrt-headline-effect-019-insecure",
+          "~"
+        ],
+        [
+          "specially-designed-instruction-responsive-to-assessment-data-improves-outcomes",
+          "+"
         ]
       ]
     }

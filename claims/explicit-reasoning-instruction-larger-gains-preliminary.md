@@ -45,9 +45,9 @@ Preliminary informal observation from the authors' most recent conceptual physic
 
 
 ## Related Claims
-- [In one class of 14 non-science majors, preliminary explicit instruction in scientific reasoning patterns (e.g., IAT statement construction) was followed by a larger average normalized LCTSR gain (68%) than in earlier courses without it (11%, n=42)](explicit-reasoning-instruction-preliminary-large-gains.md) — possibly the same claim (merge candidate)
+- [In one class of about 15 students with no comparison group, inquiry physics with explicit reasoning activities was followed by a normalised gain of 0.68 on a scientific reasoning test](explicit-reasoning-instruction-preliminary-large-gains.md) — possibly the same claim (merge candidate)
 - [In physics-based courses for non-science majors taught with active-engagement pedagogy, normalized gains were 0.38–0.42 on content tests but 0.06 on a scientific-reasoning test](reformed-pedagogy-content-gains-but-no-reasoning-gains.md) — related
 - [Productive discourse practices correlate with improved performance on standardized tests of reasoning](discourse-practices-correlate-reasoning-tests.md) — related
-- [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — related
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — related
 - [Scientific reasoning gains (LCTSR) are equal between flipped and nonflipped active classrooms and significant within both](lctsr-reasoning-gains-equal-flipped-nonflipped.md) — related
 - [Students displayed scientific literacy indicators — hypothesis formulation, argumentation, explanation, organization and information sequencing — without explicit instruction](literacy-indicators-emerge-without-explicit-instruction.md) — related

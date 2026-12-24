@@ -44,10 +44,11 @@ Experiment 1 compared learning from a video about floral diagrams and floral for
 
 ## Discussion
 
-
 ## Learner Variables
 - [Domain Context](../learner-variables/domain-context.md) — moderator: an instructional effect differs with it
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [High-authenticity simulations show larger average effects than low-authenticity ones across studies, but direct trials of realistic against simple manikins give mixed results](high-authenticity-simulations-higher-effects.md) — the general claim this finding bears on, with the studies behind it
 - [In Experiment 2 the authentic-setting effect on retention did not replicate and reinstating the setting as a test background produced no context effects](exp2-setting-retention-nonreplication-no-context-effects.md) — related

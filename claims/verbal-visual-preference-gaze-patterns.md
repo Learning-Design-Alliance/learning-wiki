@@ -46,4 +46,4 @@ Heatmap analysis of a verbal preference learner (PID=9) vs a visual preference l
 
 ## Related Claims
 - [Massa and Mayer's three experiments found no support for matching instruction to visualizer–verbalizer preferences](massa-mayer-no-meshing-support.md) — reports the opposite
-- [Learners perform best when supplementary material format matches their stated text or image preference](preference-congruent-supplements-raise-scores.md) — related
+- [In one small set of comparisons without statistical tests, readers who preferred text averaged highest with text summaries and readers who preferred images averaged highest with image summaries](preference-congruent-supplements-raise-scores.md) — related

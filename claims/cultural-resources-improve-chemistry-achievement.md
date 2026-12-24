@@ -65,6 +65,8 @@ Analysis of covariance of post-test Chemistry Achievement Test scores in the sam
 Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: a ten-question test has group means of 13.71 and 10.81; in Table 7 the F values for self-concept (23.072) and the interaction (4.805) do not follow from their mean squares and the error mean square (118.865/6.443 = 18.4; 24.390/6.443 = 3.8), and model plus error sums of squares exceed the corrected total; self-concept rises from 23.37 to 66.37 on a 20-80 scale with n = 43 in a group of 42.
 
 ## Related Claims
+
+- [A 1993 case-study paper on culturally aware teachers asserts, without data of its own, that instruction incorporating students' life experiences, language and skills improves academic performance](incorporating-home-culture-improves-academic-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Treatment and academic self-concept interacted significantly in influencing chemistry achievement when taught with and without cultural resources](treatment-self-concept-interaction-achievement.md) — related
 - [Secondary students whose teacher demonstrated computer simulations scored higher in chemistry than students at another school taught by lecture](computer-simulation-beats-lecture-chemistry-achievement.md) — related
 - [Descriptive post-test means show the demonstration group (M = 58.57) scored higher than the control group (M = 48.13)](descriptive-posttest-means-demonstration-versus-control.md) — related

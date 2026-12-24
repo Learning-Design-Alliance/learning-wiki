@@ -41,8 +41,11 @@ Component-level paired t-tests (Table 5) in the same 66-student counterbalanced 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Implicit pedagogical approaches—inquiry, open-ended tasks, cross-disciplinary and student-centered learning—contribute significantly to creativity development](implicit-pedagogies-foster-creativity.md) — the general claim this finding bears on, with the studies behind it
+
+- [Hybrid-PjBL produces significantly higher creative thinking skills than conventional instruction in preservice teacher education](hybrid-pjbl-higher-creative-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [The sequence of the two curriculum stages (Lock Science first vs STEAM-based first) shows no significant difference in final scientific creativity](course-sequence-no-significant-difference-scientific-creativity.md) — related
 - [Scientific creativity scores did not rise after gear wheel science lessons taken first, but students who took STEAM lessons first scored higher after each of the two stages](gear-wheel-stage-no-gain-steam-first-persists.md) — related
 - [Junior high school students’ scientific creativity scores rose significantly from pre-test to post-test after the whole two-stage STEAM-based curriculum, in within-group pre-post comparisons regardless of stage sequence](steam-curriculum-improves-scientific-creativity.md) — related

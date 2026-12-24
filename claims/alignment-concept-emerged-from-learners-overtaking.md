@@ -43,8 +43,9 @@ Qualitative classroom observation of the 'When Planets Cross Each Other' activit
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that role-playing exercises significantly enhanced students' 21st-century skills including communication, collaboration, and critical thinking](role-play-enhances-21st-century-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Enacting overtaking led learners to connect overtaking with planetary speed: Mars never overtakes and Mercury overtakes all inner planets](mars-never-overtakes-speed-connection.md) — related
 - [Gamifying the overtaking task engaged almost all learners, including those initially uninterested](gamification-overtaking-engagement.md) — related
 - [Human Orrery activities with 10 to 16 year old children activate and link cognitive activities about kinematics and dynamics to sensori-motor activities](human-orrery-kinematics-sensorimotor-activation.md) — a broader claim this one bears on

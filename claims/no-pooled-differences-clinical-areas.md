@@ -43,8 +43,9 @@ Fixed-effects pooled analyses of the clinical content areas comparing 2019 and e
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Multidisciplinary integration of basic science courses improved pharmacology understanding, retention and performance](multidisciplinary-integration-pharmacology-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [First-year students exposed to a new curriculum outperformed old-curriculum counterparts in basic sciences on pooled pretested Progress Test items](new-curriculum-basic-sciences-pooled-superiority.md) — related
 - [First-year students under the new curriculum showed superior pooled performance in public health, driven by a large epidemiology-item difference](new-curriculum-public-health-pooled-superiority.md) — related
 - [Japan-trained residents scored higher in the Surgery (p = 0.007) and Obstetrics and Gynecology (p = 0.002) fields, an exploratory finding](gm-ite-surgery-obgyn-japan-higher.md) — reports the opposite

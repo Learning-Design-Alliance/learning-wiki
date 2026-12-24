@@ -62,8 +62,9 @@ Follow-up caregiver outcomes from the same RCT. The discussion notes matched-tur
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Behavioral parent training improves parenting behaviors, by more in parents' own ratings (SMD 0.70) than in observations (0.41)](behavioral-parent-training-parenting-behaviors-smd-070.md) — the general claim this finding bears on, with the studies behind it
 - [Preschoolers with autism given a multi-component communication intervention used more social communicative utterances with their caregivers than comparison children 4 months after it ended, a small difference that was not significant immediately after intervention](scu-ccx-maintained-at-follow-up.md) — related
 - [Most partner professional development relied on traditional short-term workshops with little classroom-level intensive assistance](probation-support-relies-on-traditional-workshops.md) — related
 - [Systematic caregiver instruction produced large improvements in caregivers' use of all six language facilitation strategies (effect sizes 0.43 to 3.19)](caregiver-instruction-improves-all-facilitation-strategies.md) — possibly the same claim (merge candidate)

@@ -43,8 +43,9 @@ Primary outcome in the adjusted multivariate regression of the 534-student trial
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a meta-analysis of 14 studies, medical students taught with self-directed learning had slightly higher mean exam scores than those taught didactically, with results varying widely between studies](sdl-outperforms-tdl-exam-scores-medical-education.md) — the general claim this finding bears on, with the studies behind it
 - [No significant interaction between examination consequences and teaching intensity for ECG performance or study time, but a stronger summative-examination effect on additional material use under peer teaching](no-interaction-examination-consequences-teaching-intensity.md) — related
 - [Sensitivity analysis on continuous exit-exam percentage scores shows a much larger effect of examination consequences (η2p = 0.328) than of teaching format (η2p = 0.012)](sensitivity-anova-examination-consequences-larger-effect.md) — related
 - [Students whose ECG examination was summative had about five times the odds of correctly identifying at least three of five diagnoses as students in other cohorts whose examination was formative](summative-assessment-increases-ecg-diagnosis-odds.md) — related

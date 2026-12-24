@@ -45,8 +45,9 @@ ANCOVAs on pre-post data from a 20-week three-group cluster-randomized classroom
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In-classroom physical activity breaks show no significant pooled gains in children's executive function or attention](icpab-no-effect-cognition.md) — the general claim this finding bears on, with the studies behind it
 - [Both cognitively engaging PA break programs (combo and cognition) improve children's mathematics performance more than an aerobic PA break program](cognitively-engaging-pa-breaks-improve-math.md) — related
 - [Children's updating and inhibition did not differ after 20 weeks of three types of classroom PA breaks varying in cognitive engagement and exertion](pa-breaks-no-updating-inhibition-gains.md) — related
 - [The three PA break conditions were successfully differentiated on physical exertion and perceived cognitive engagement, with equal pleasure across groups](pa-break-manipulation-check-validated.md) — related

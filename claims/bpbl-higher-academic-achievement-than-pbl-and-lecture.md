@@ -63,8 +63,9 @@ Post hoc Tukey HSD multiple comparisons at posttest showed "a significant differ
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 - [Both blended learning and problem-based learning produced significantly higher algebra achievement than traditional lecture method, while BL and PBL did not differ significantly](bl-pbl-outperform-tlm-algebra.md) — related
 - [AI-powered PBL/CBL outperforms traditional lectures for knowledge acquisition, but shows no significant advantage over AI-free PBL/CBL](ai-pbl-cbl-knowledge-subgroups.md) — related
 - [Students in a blended course built on critical-thinking activities scored higher on the final mark in a psychological diseases course than students taught traditionally](blended-teaching-higher-academic-achievement-medical-students.md) — related

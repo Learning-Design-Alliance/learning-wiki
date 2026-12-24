@@ -81,8 +81,9 @@ Post hoc Pearson correlation analysis across both study sessions. The article re
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Blended learning improved PPE doffing skill retention and contaminated-zone knowledge retention four to eight weeks after training](blended-peyton-better-doffing-skill-retention.md) — related
 - [No statistically significant between-group difference in PPE doffing time or knowledge at acquisition after gamified e-learning alone versus blended learning](no-acquisition-difference-doffing-elearning-vs-blended.md) — related
 - [Adding face-to-face Peyton's four-step teaching to a gamified e-learning module increased correct PPE doffing sequences in student paramedics](blended-peyton-higher-correct-doffing-paramedics.md) — related

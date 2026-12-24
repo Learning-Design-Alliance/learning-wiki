@@ -45,6 +45,6 @@ The article's assertion in its strategies section, tied to Nel Noddings' (1995) 
 
 
 ## Related Claims
-- [Positioning students as sources increases productive participation in science discourse](positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) — related
+- [In one lower-secondary genetics class, most of the everyday resources that students brought into talk came up in exchanges among several participants](positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) — related
 - [Teachers can guide students' conceptual understanding of life skills concepts by building on the everyday experiences students invoke in classroom conversations.](teachers-build-on-everyday-experiences-in-life-skills-conversations.md) — related
 - [Students whose teachers demonstrate high expectations learn better, as asserted in the article citing Burris and Welner (2005)](teacher-high-expectations-student-learning-becirovic-2018.md) — related

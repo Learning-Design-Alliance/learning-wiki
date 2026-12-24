@@ -63,8 +63,9 @@ Single-turn pedagogical quality analysis across all evaluated models and subject
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A general-purpose LLM used as a tutor without pedagogical prompting overwhelmingly provides high assistance, with more than 95% of responses classified as Explaining or Solving](default-llm-tutoring-high-assistance-concentration.md) — the general claim this finding bears on, with the studies behind it
 - [Model scale does not consistently improve pedagogical safety: within the Qwen2.5 family the 72B model beats the 7B on only 17 of 33 subject-dimension pairs](llm-scale-does-not-predict-tutor-safety.md) — related
 - [No evaluated LLM tutor is reliably safe: every model exceeds 60% harm rate on at least five risk categories in single-turn and six in multi-turn evaluation](no-llm-tutor-reliably-safe-60-percent-harm.md) — related
 - [With a simulated student, tutor turns that revealed the answer were followed by less independent student work on all three tutor models tested](leakage-reduces-next-turn-independence-all-bases.md) — related

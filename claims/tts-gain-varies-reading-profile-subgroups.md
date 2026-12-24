@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: The arti
 - [Decoding](../learner-variables/decoding.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Text-to-speech and read-aloud tools have a significant positive average effect on reading comprehension for students with reading disabilities (d̄ = .35)](tts-read-aloud-positive-average-effect-reading-disabilities.md) — the general claim this finding bears on, with the studies behind it
 - [Baseline decoding ability is negatively correlated with TTS comprehension gain (r = −0.47), so children with the weakest decoding benefit most](decoding-negatively-correlates-tts-gain.md) — related
 - [Latent profile analysis of word reading across three time points identified four response profiles rather than a binary response/no response among treated at-risk first-grade readers](four-response-profiles-latent-profile-analysis.md) — related
 - [TTS produces a significantly larger comprehension gain for autistic children with co-occurring dyslexia (+19.4 points) than for autistic children without dyslexia (+8.6 points)](tts-larger-gain-asd-dyslexia-than-asd-only.md) — related

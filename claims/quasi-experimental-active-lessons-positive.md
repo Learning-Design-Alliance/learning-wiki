@@ -62,7 +62,8 @@ Quasi-experimental study (Reed et al., 2010; n=155, USA, 3rd grade, moderate qua
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Physically active lessons produce a small, significant improvement in overall educational outcomes (academic achievement)](active-lessons-small-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Prior studies of physically active academic lessons on achievement show inconsistent effects, with some reporting math improvements and others no effect](active-lessons-achievement-literature-inconsistent.md) — related
 - [Adding physical activity to the school day did not lower academic performance in two cluster-randomised trials](pe-time-no-detriment-academic-performance.md) — a broader claim this one bears on

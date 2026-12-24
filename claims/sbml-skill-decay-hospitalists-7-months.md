@@ -62,8 +62,9 @@ Wilcoxon rank sum tests compared mean checklist scores at baseline and delayed r
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Skills decay over time: twelve level-3 studies fail to find lasting effects and reviewed studies show a predominant decrease in skills](procedural-skills-decay-after-cbe.md) — the general claim this finding bears on, with the studies behind it
 - [Hospitalists report very low annual procedural volumes, limiting opportunity to maintain procedural skill](hospitalists-low-annual-procedural-volume.md) — related
 - [Most credentialed hospitalists fail to meet minimum passing standards on LP and AP simulators at baseline](hospitalists-low-baseline-procedural-competence.md) — related
 - [Self-reported procedural confidence rises immediately after SBML then declines without returning fully to baseline](procedural-confidence-rise-then-decline.md) — related

@@ -43,8 +43,9 @@ Repeated-measures ANOVA (3 training-type x 2 time) on accuracy in a 36-subject w
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Interactive training (real-world and tablet) yields fewer errors than text study immediately, with all protocols equivalent at one-week delay](interactive-training-fewer-errors-immediate.md) — related
 - [Participants perceive real-world training as more effective than tablet or text study, with no perceived difference between tablet and text](perceived-effectiveness-real-world-highest.md) — related
 - [Real-world and tablet training produce faster instrument hand-off than text study, and the real-world speed advantage disappears after one week](response-time-advantage-vanishes-at-delay.md) — related

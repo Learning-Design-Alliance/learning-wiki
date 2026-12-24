@@ -75,8 +75,9 @@ Same post-training comparison for the grant-application construct. iGEM particip
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CUREs develop students' critical thinking, experimental design, and quantitative analysis skills and provide a more inclusive research environment](cures-develop-skills-inclusive-environment.md) — the general claim this finding bears on, with the studies behind it
 - [ACBL participants increased critical thinking test scores significantly more than controls over five-year follow-up](acbl-critical-thinking-gains.md) — related
 - [iGEM participants published more research papers, received more research grants, and enrolled in postgraduate education at higher rates than controls](igem-acbl-academic-achievement-outcomes.md) — related
 - [ACBL participants reported increased collaboration and communication skills](acbl-collaboration-communication-gains.md) — related

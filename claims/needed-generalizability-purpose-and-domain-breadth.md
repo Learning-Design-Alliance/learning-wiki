@@ -67,7 +67,6 @@ The authors' stated expectation that generalizability is higher for narrow subje
 - [For individual pass-fail decisions, the standard error matters through the minimum passing and maximum failing scores at a given confidence level](standard-error-focus-pass-fail-decisions.md) — a narrower finding that bears on this claim
 - [Reaching .80 school-level generalizability requires large student-by-task samples (e.g., about 50 students on 15 tasks for absolute decisions)](school-dstudy-student-task-tradeoffs.md) — a narrower finding that bears on this claim
 - [Task-sampling variability is the major source of measurement error, requiring large numbers of tasks for generalizable scores](task-sampling-major-error-source.md) — related
-- [Task-sampling variability is the major source of measurement error in performance assessments across subject matters and levels of analysis](task-sampling-major-source-of-error.md) — related
 - [Compound decision rules combining an average-score hurdle with a no-low-score rule make pass/fail decisions highly fallible under measurement error](compound-decision-rules-highly-fallible.md) — related
 - [Generalizability decision study: one occasion of ISF-VSAQ requires about 25 items for acceptable reliability (Phi = 0.72), while two occasions with ten items suffice (Phi = 0.71)](gtheory-vsaq-items-occasions-dstudy.md) — related
 - [Cohen's kappa can be low even when observed agreement is high, one reason it is not commonly used for pass/fail decision consistency](cohens-kappa-paradox-decision-consistency.md) — related

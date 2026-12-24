@@ -43,8 +43,9 @@ Randomised study of 37 dental students allocated to lecture (n = 12), e-learning
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Blended learning is as effective as face-to-face lecture and e-learning alone for acquiring practical local anaesthesia skills](blended-equal-practical-skills-local-anaesthesia.md) — related
 - [Students report high satisfaction with all three course formats, particularly the blended learning approach](high-satisfaction-blended-local-anaesthesia-course.md) — related
 - [Students view e-learning as a useful supplement to, not a replacement for, practical seminars and lectures in local anaesthesia teaching](elearning-supplement-not-replacement-practical-seminars.md) — related

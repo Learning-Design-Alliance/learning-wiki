@@ -67,7 +67,7 @@ Meta-analysis of 33 primary studies of corrective feedback in second language ac
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does corrective feedback on second-language errors improve accuracy, and which form of correction (recast, prompt, metalinguistic clue, explicit correction with or without a rule) works for which target and learner?* This table gathers the studies behind this claim and the 20 narrower claims that bear on it: **12 distinct studies** (7 causal, 3 review, 2 quant-synthesis), `q1`–`q3`, 4 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does corrective feedback on second-language errors improve accuracy, and which form of correction (recast, prompt, metalinguistic clue, explicit correction with or without a rule) works for which target and learner?* This table gathers the studies behind this claim and the 25 narrower claims that bear on it: **17 distinct studies** (11 causal, 3 quant-synthesis, 3 review), `q1`–`q3`, 5 of 17 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -83,6 +83,11 @@ Meta-analysis of 33 primary studies of corrective feedback in second language ac
 | [Jang 2020](https://doi.org/10.15858/engtea.75.4.202012.33) | q3 · causal · r2 | i3 | [All four written CF types, including metalinguistic code CF, outperformed the control grou](cf-type-explicit-long-term-benefits.md) (supports); [On the immediate posttest of explicit L2 knowledge, direct CF and metalinguistic CF with r](cf-type-explicit-short-term-differences.md) (qualifies) |
 | [Lihui Lv & Chunyan Liu 2022](https://doi.org/10.5539/elt.v15n9p95) | q1 / q2 · causal · r1 | i? | [Child EFL learners receiving recasts in task-based lessons improve their production of thi](recasts-facilitate-child-efl-third-person-s-development.md) (supports); [Higher task complexity is associated with lower written production of the target form amon](task-complexity-negatively-related-child-written-production.md) (qualifies) |
 | Raafat Gabriel 2009 | q2 · review · r2 | i? | [In three intact EFL classes, the class taught the copular be explicitly outperformed the i](explicit-teaching-effective-but-not-durable.md) (qualifies) |
+| [Farahman Farrokhi 2012](https://doi.org/10.5430/wje.v2n1p70) | q2 · causal · r1 | i? | [Learners who retold stories without corrective feedback were less accurate in the simple p](meaning-focused-only-no-accuracy-gain.md) (supports) |
+| Ebadi et al. 2013 | q3 · causal · r2 | i3 | [Adult ESL learners given metalinguistic corrective feedback on their errors scored higher ](metalinguistic-feedback-improves-implicit-knowledge-esl.md) (supports) |
+| [Masjedi 2019](https://doi.org/10.29333/iji.2019.12331a) | q2 · causal · r1 | i? | [Both feedback conditions outperformed the no-feedback control group on grammar posttest sc](feedback-groups-outperform-control-grammar-young-efl.md) (supports) |
+| [Susanne Carroll 1992](https://doi.org/10.1017/s0142716400005555) | q2 · causal · r? | i? | [Adult learners of French whose errors were explicitly corrected did better on the correcte](explicit-correction-improves-feedback-session-responses.md) (qualifies) |
+| Bibauw 2022 | q3 · quant-synthesis · r2 | i? | [Corrective feedback shows a non-significant trend toward higher learning gains in dialogue](corrective-feedback-nonsignificant-trend-dcall.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -131,7 +136,7 @@ Both syntheses find the effect of corrective feedback durable, and they overlap 
 - [Learners who retold stories without corrective feedback were less accurate in the simple past by the sixth session than classes given feedback](meaning-focused-only-no-accuracy-gain.md) — related
 - [Recasts on simple past tense errors outperform no feedback on oral accuracy in the final session (p = .040)](recasts-outperform-no-feedback-oral-accuracy.md) — a narrower finding that bears on this claim
 - [CG-based instruction's gains continued increasing between the immediate and delayed posttest while traditional-instruction gains were only maintained](cg-gains-kept-increasing-delayed-posttest.md) — related
-- [CG-based form-focused instruction is at least moderately effective in fostering mostly explicit grammatical knowledge of the English present tense/progressive](cg-instruction-effective-explicit-grammar-knowledge.md) — related
+- [Cognitive-grammar-based instruction raised Polish senior high school students' mostly explicit knowledge of the English present simple and progressive, but the traditionally taught group gained more by the first posttest](cg-instruction-effective-explicit-grammar-knowledge.md) — related
 - [Both structured input and structured output instruction produced durable gains in -ed knowledge maintained over a three-week delayed posttest](structured-input-output-durable-gains.md) — related
 - [Students given written corrective feedback with an oral grammar tutorial still used prepositions more accurately than a comparison group two weeks later](wcf-gains-retained-delayed-posttest.md) — a narrower finding that bears on this claim
 - [Written corrective feedback with an oral metalinguistic tutorial significantly improves Arabic EFL learners' preposition accuracy on an immediate post-test](wcf-improves-preposition-accuracy-immediate-posttest.md) — a narrower finding that bears on this claim

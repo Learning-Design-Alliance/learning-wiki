@@ -60,6 +60,26 @@ Standard setting for the phantom-model test using the contrasting-groups method.
 
 > "The pass/fail standard was set to 0.79 points/minute. One novice managed to pass the test"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a pass score set by comparing novices with experienced performers put few people on the wrong side?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **11 distinct studies** (8 design, 3 associational), `q2`–`q3`, 0 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Preisler Louise MD 2015](https://doi.org/10.1097/md.0000000000000440) | q2 · associational · r1 | i? | this claim |
+| [Jacobsen Mads Emil 2026](https://doi.org/10.1186/s12909-026-08983-5) | q3 · design · r2 | i? | [A Contrasting Groups' Method pass/fail standard of 34.0 points completely discriminated be](cgm-cut-score-34-complete-discrimination-drf.md) (supports) |
+| [Pietersen Pia Iben 2023](https://doi.org/10.1186/s12890-022-02285-4) | q2 · design · r2 | i? | [A contrasting-groups pass/fail score of 71 points on a thoracic ultrasound OSCE misclassif](osce-tus-pass-fail-71-no-false-classifications.md) (supports) |
+| [Nielsen Martine S. 2022](https://doi.org/10.5116/ijme.6321.8e5d) | q3 · design · r2 | i? | [A contrasting-groups pass/fail score of 48/50 points produced no false positives or false ](vr-tte-test-pass-fail-score-48.md) (supports) |
+| [Yu Jiongbiao 2025](https://doi.org/10.1007/s00464-025-12073-w) | q3 · design · r2 | i? | [A contrasting groups' method sets a 70% pass/fail score with one false positive and no fal](contrasting-groups-pass-fail-70-camera-navigation.md) (supports) |
+| [Thinggaard E. 2015](https://doi.org/10.1002/bjs.9857) | q3 · associational · r1 | i? | [A pass–fail standard of 358 points set by the contrasting groups method misclassifies two ](tablt-pass-fail-358-contrasting-groups.md) (supports) |
+| [Sønderup M 2024](https://doi.org/10.2340/17453674.2024.41345) | q2 · design · r2 | i? | [A contrasting-groups discriminatory standard of 6.15 points yields one false positive and ](contrasting-groups-standard-615-consequences.md) (supports) |
+| [Olsen RG 2024](https://doi.org/10.1007/s11701-024-02051-0) | q3 · associational · r1 | i? | [Pass/fail levels based on both automated performance metrics and surgical gestures fully d](apm-and-gestures-fully-distinguish-novices-experienced-simulated-rarp.md) (supports) |
+| [Sun Mingjuan 2026](https://doi.org/10.1186/s12871-026-03809-9) | q3 · design · r2 | i? | [A credible pass/fail standard of 34.4% was established using the contrasting groups' metho](foi-test-pass-fail-standard-34-4-percent.md) (supports) |
+| [Larsen Kasper Daugaard 2026](https://doi.org/10.1007/s00405-026-10502-7) | q3 · design · r2 | i? | [Contrasting-groups standard setting established a pass/fail cut-score of 18/21, with pass ](hnus-biopsy-mcq-cut-score-18-of-21.md) (qualifies) |
+| [Marie Høxbro Knudsen 2023](https://doi.org/10.2196/45210) | q3 · design · r2 | i? | [Contrasting groups' standard setting establishes a pass-or-fail score of 19 points, with 1](vr-contrasting-groups-pass-score-19.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -43,8 +43,9 @@ Forty-one students at one Israeli two-year college were randomly assigned to ani
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Animation produces a small overall learning advantage over static graphics in multimedia instruction](animation-small-overall-advantage-over-static-graphics.md) — the general claim this finding bears on, with the studies behind it
 - [Scaffolding targeting analysis-level skills yields much larger effects (g = 0.537) than scaffolding targeting synthesis or evaluation](analysis-level-scaffolding-outperforms-synthesis-evaluation.md) — related
 - [Drill-based, exam-oriented teaching environments are associated with negative thinking dispositions such as indifference, bias and negligence](drill-approach-negative-thinking-dispositions.md) — related
 - [Infusing higher-order thinking skills into Engineering Drawing instruction produced significantly higher critical thinking disposition than conventional drill-based teaching after 8 weeks](infusion-approach-engineering-drawing-critical-thinking-disposition.md) — related

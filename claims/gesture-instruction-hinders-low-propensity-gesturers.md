@@ -43,8 +43,9 @@ Face-to-face experiment with 98 participants who first retold a cartoon to measu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Gestures accompanying speech have a moderate, beneficial effect on comprehension of verbal information, whether produced or observed by a learner.](gesture-accompanying-speech-moderately-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Gesture instructions impaired narrative recall only for participants with average or above-average verbal memory, not those below average (Study 1)](gesture-instruction-harms-recall-high-verbal-memory.md) — related
 - [Propensity to gesture and verbal memory positively predicted free recall, and the two were uncorrelated (Study 2)](propensity-gesture-verbal-memory-predict-recall.md) — related
 - [In Study 2, spontaneous gesturing produced better specific recall than instructed gesturing, and negative narratives were recalled better than positive](study2-specific-recall-gesture-and-emotion.md) — related

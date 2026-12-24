@@ -43,8 +43,9 @@ Narrative review reporting the Fisher, Godwin, and Seltman (2014) study, in whic
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In English primary schools, pupils' yearly progress is associated with the physical features of their classrooms](classroom-design-affects-learning-progress.md) — the general claim this finding bears on, with the studies behind it
 - [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](seductive-details-effect.md) — a broader claim this one bears on
 - [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) — a broader claim this one bears on
 - [Cluttered classroom walls distract children and reduce learning, while intermediate-stimulation orderly classrooms support it](orderly-classroom-environments-support-learning.md) — related

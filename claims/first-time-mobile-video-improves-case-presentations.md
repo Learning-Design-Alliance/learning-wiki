@@ -43,8 +43,9 @@ Randomized pilot study of 22 fourth-year medical students completing 67 encounte
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A brief video just before splinting beats textbook reading in one study, while results of just-in-time training for infant intubation and lumbar puncture conflict](jitt-videos-faster-learning-procedural-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Watching a short video before seeing a patient did not significantly raise medical students' case presentation scores across all encounters in a rotation](no-rotation-long-benefit-of-mobile-videos.md) — related
 - [Early versus late rotation timing of encounters shows no significant difference in presentation scores](no-early-late-timing-effect-on-presentations.md) — related
 - [Students report high confidence, preference for video review, and positive perceptions of the iPod touch videos](student-perceptions-favor-just-in-time-videos.md) — related

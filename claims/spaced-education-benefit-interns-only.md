@@ -43,7 +43,8 @@ Stratified analysis from the same self-matched randomized trial, adjusted for cl
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Spaced online education yields a small advantage in knowledge retention over massed education at follow-up](spaced-online-education-knowledge-retention-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Email-based spaced education reinforcement did not significantly improve quiz performance among internal medicine housestaff overall](spaced-education-no-overall-benefit-housestaff.md) — related
 - [Adaptive fading with periodic reinforcement yields higher independence than fixed-high or linear-decay scaffolding in simulation](adaptive-fading-beats-fixed-and-linear-scaffolding.md) — related

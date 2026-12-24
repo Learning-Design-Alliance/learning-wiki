@@ -65,5 +65,5 @@ The review's synthesis of removing-TCSM comparisons (B-A1) in the ABAB studies, 
 
 ## Related Claims
 - [Tactile-cued self-monitoring interventions show moderate to strong effects, with calculated Phi effect sizes ranging from 0.18 to 0.89 across 34 phase comparisons](tcsm-moderate-strong-phi-effects.md) — a broader claim this one bears on
-- [Self Monitoring Improves On Task Behavior](self-monitoring-improves-on-task-behavior.md) — related
+- [In small single-case studies, self-monitoring prompted by an app or vibrating device improves the on-task behaviour of school students, many of them with or at risk for disabilities](self-monitoring-improves-on-task-behavior.md) — related
 - [Most TCSM studies targeted students with disabilities aged 10–15 (17 of 22 male), mainly in special education classrooms, using the MotivAider in seven of nine studies](tcsm-descriptive-participant-setting-profile.md) — related

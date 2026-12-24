@@ -45,6 +45,8 @@ Moderator analysis by class/sample size in the random-effects meta-analysis (Tab
 Problems in the article itself, found on checking this page against it: Table 1 and Table 3 do not agree: Islami and Yondri (2016) has a much higher control mean (86.00 against 71.07, about -2.5 SD), yet Table 3 gives it +0.89 and the article says every study was positive; the effects listed for the studies after it appear shifted by one row. Natalia and Leonard (2015) and Setiawan et al. (2020) have identical data in Table 1, and Q has 22 degrees of freedom for 22 studies. The pooled 0.89 may be overstated.
 
 ## Related Claims
+
+- [The effect of cooperative learning did not differ statistically by teaching style, outcome type, publication quality, bias status, or report type](cooperative-learning-nonsignificant-moderators.md) — the general claim this finding bears on, with the studies behind it
 - [Cooperative learning exercises were rated highly useful by >94% of students and were associated with roughly doubled class attendance](cooperative-learning-usefulness-attendance.md) — related
 - [Cooperative learning has a medium positive effect (0.89) on vocational high school students' mathematics learning outcomes compared with conventional learning](cooperative-learning-vhs-math-medium-effect.md) — related
 - [Test questions reinforced by Warm Up questions or Cooperative Learning activities showed higher average normalized gains (~52%, ~60%) than questions discussed in class only (~15%)](jitt-higher-normalized-gains-reinforced-questions.md) — related

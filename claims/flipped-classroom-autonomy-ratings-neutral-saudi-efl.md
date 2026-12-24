@@ -43,8 +43,9 @@ Descriptive questionnaire analysis of the 20 experimental students' Likert respo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classroom teaching raises nursing students' self-rated self-directed learning compared with traditional teaching](fc-improves-self-directed-learning.md) — the general claim this finding bears on, with the studies behind it
 - [In one Saudi secondary EFL class, students taught with a flipped classroom agreed that it increased communication with their teacher and classmates, but were neutral on whether it increased their autonomy](positive-attitudes-flipped-classroom-efl-communication.md) — reports the opposite
 - [Learners misjudge which learning strategies are effective](learners-misjudge-effective-learning-strategies.md) — related
 - [Nursing students experienced initial confusion followed by progressive exploration and problem-solving in the in-class flipped classroom](progressive-learning-experience-confusion-to-problem-solving.md) — related

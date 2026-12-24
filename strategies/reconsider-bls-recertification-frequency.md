@@ -43,7 +43,7 @@ Because knowledge scores at six months were close to baseline, the authors argue
 - [VR-based BLS training yields better short-term knowledge consolidation than role-playing training among primary healthcare professionals](../claims/vr-bls-short-term-knowledge-advantage.md) [+M]
 - [Among first-year MBBS students, mean DOPS skill scores were comparable at one month but worse at six months and one year than immediately after BLS training, in a single-group pre-post study](../claims/bls-skill-retention-one-month-decay-six-months-one-year.md) [+W]
 - [BLS knowledge and practical skills are not maintained 2 years after initial training in dental students](../claims/bls-skills-decay-two-years-without-retraining.md) [+M]
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](../claims/cpr-skills-decay-3-6-months.md) [+M]
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](../claims/cpr-skills-decay-3-6-months.md) [+M]
 
 ## Related Strategies
 

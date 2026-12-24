@@ -44,8 +44,9 @@ Comparison study of quantitative exam performance between a class using Tutorial
 
 ## Discussion
 
-
 ## Related Claims
+
+- [All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations](tutorials-beat-traditional-recitations.md) — the general claim this finding bears on, with the studies behind it
 - [Students in a peer-reflection recitation group drew diagrams on significantly more final-exam problems than students in a traditional recitation group](peer-reflection-group-more-diagrams-final-exam.md) — related
 - [Final-exam score correlates positively with the number of problems on which students drew diagrams or wrote scratchworks, in both recitation groups](diagram-scratchwork-count-correlates-with-exam-score.md) — related
 - [Across both groups, students who drew more diagrams or did more scratch work performed better on the final exam and improved more from midterm to final](diagram-scratch-work-correlates-with-exam-performance.md) — related

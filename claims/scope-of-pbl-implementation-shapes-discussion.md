@@ -62,8 +62,9 @@ Same study, results section: the hybrid implementation had a countervailing enha
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Combining PBL with lectures has not been shown to work better than PBL alone for medical and nursing students](pbl-lbl-combination-not-superior-to-exclusive-pbl.md) — the general claim this finding bears on, with the studies behind it
 
 - [Multiple factors besides learning issues may shape PBL students' self-study decisions](multiple-factors-shape-pbl-self-study-decisions.md) — related
 - [The assessment system determined whether an exam-directed focus inhibited or enhanced discussion behaviors](assessment-system-determines-discussion-focus.md)

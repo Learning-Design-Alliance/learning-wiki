@@ -43,8 +43,9 @@ Construct validity analysis comparing 10 novices and 2 experts using Mann-Whitne
 
 ## Discussion
 
-
 ## Related Claims
+
+- [HFPS assessment scores showed moderate-to-strong concurrent criteria validity distinguishing early trainees from faculty, but predictive validity was low and discrimination between training levels was inconsistent](hfps-concurrent-validity-predictive-low.md) — the general claim this finding bears on, with the studies behind it
 - [Dominant-to-nondominant hand peg transfer showed no significant expert-novice difference on the cadaver model](dominant-to-nondominant-peg-transfer-no-construct-validity.md) — a narrower finding that bears on this claim
 - [Novices reached expert-benchmark performance levels on the four construct-valid tasks between the eighth and tenth repetition](novices-reach-benchmark-eight-to-ten-repetitions.md) — related
 - [Novices reported higher temporal demand, performance, and frustration on NASA-TLX subscales than experts during peg transfer training](novices-higher-tlx-temporal-demand-performance-frustration.md) — related

@@ -44,6 +44,7 @@ The synthesis reports, citing Cabell et al., a study of 492 preschool children i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Nearly half of US children who start kindergarten in the bottom fifth in reading or maths are still there in third grade, and more than half of those who start in the top fifth stay there](kindergarten-scores-predict-third-grade-trajectories.md) — the general claim this finding bears on, with the studies behind it
 - [Early childhood education programs often yield larger benefits for children most in need, such as low-income children, children of color, and those with fewer educational resources](ece-larger-benefits-children-most-in-need.md) — a broader claim this one bears on

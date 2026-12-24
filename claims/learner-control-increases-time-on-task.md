@@ -60,4 +60,3 @@ Log-file analysis of the learner control group (n = 26) showed every participant
 - [All four original multimedia experiments showed a main effect favoring the dynamic visualization, especially for transfer tasks](four-experiments-dynamic-visualization-main-effect.md) — related
 - [Study time was not correlated with retention or transfer knowledge in either group](study-time-uncorrelated-knowledge-gain.md) — related
 - [Continuous presentation produced significantly higher Objective Knowledge than segmented presentation, contradicting the segmenting principle](continuous-beats-segmented-objective-knowledge.md) — related
-- [Participants in segmented conditions took significantly more time to complete the learning content than participants in continuous conditions](segmented-conditions-longer-completion-time.md) — related

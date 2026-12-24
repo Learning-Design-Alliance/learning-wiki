@@ -45,7 +45,7 @@ Week-8 survey preference question among 207 students in the crossover study; chi
 
 
 ## Related Claims
-- [Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall](human-embodiment-video-presence-effects.md) — related
+- [Showing the instructor in a video made no reliable difference to learning in most studies, though one small study with very short lectures found higher scores, and learners preferred human to robot presenters](human-embodiment-video-presence-effects.md) — related
 - [In a branching virtual patient for PBL, the majority of responding undergraduate medical students preferred text-based scenarios over video-based ones](vp-pbl-majority-prefer-text-over-video.md) — related
 - [Human embodiment findings: learners prefer human over robot presenters, and face presence shows no significant learning difference (as reported by the review)](human-embodiment-presence-findings.md) — related
 - [Lab-based cognitive science findings favoring instructor–tutee videos did not replicate when embedded in a real classroom](tutee-video-lab-finding-not-replicated-in-classroom.md) — related

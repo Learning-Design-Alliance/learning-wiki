@@ -43,10 +43,11 @@ Longitudinal DOPS re-assessment of 100 students at 1 month, 6 months and 1 year 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](substantial-skill-loss-with-nonuse.md) — the general claim this finding bears on, with the studies behind it
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — a broader claim this one bears on
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md) — a broader claim this one bears on
 - [Providers' hands-on resuscitation skills (OSCE B) scores declined significantly from immediately post-training to 4 and 9 months after training in one uncontrolled pre-post study](osce-b-skills-decline-after-training.md) — related
 - [First-year MBBS students' DOPS skill scores fell significantly from pre-training to immediately post-training after BLS training, in one uncontrolled pre-post study (p < 0.001)](bls-training-improves-dops-skill-scores.md) — related
 - [Safety-control skill declines significantly over the year after BLS training, and chest compression depth deteriorates and becomes too deep](safety-control-and-compression-depth-decline-over-time.md) — related
@@ -54,7 +55,7 @@ Longitudinal DOPS re-assessment of 100 students at 1 month, 6 months and 1 year 
 - [Total BLS skill retention scores remain stable across two weeks, two months and one year after training](total-bls-scores-stable-across-retention-intervals.md) — reports the opposite
 - [BLS training significantly improves first-year MBBS students' BLS knowledge scores (p < 0.001)](bls-training-improves-mbbs-knowledge-scores.md) — related
 - [Resuscitation skills were retained four months after training, with all residents passing the OSCE](osce-four-month-skill-retention.md) — related
-- [Skill retention 4–8 weeks after VAD training is superior after practice-based training: theory-trained participants deteriorated significantly while practice-trained participants remained stable](practice-based-vad-training-superior-retention.md) — related
+- [Maternity staff whose hands-on vacuum-delivery practice was instructed one-to-one kept their skills 4-8 weeks later, while those who practised on their own after the same presentation deteriorated significantly](practice-based-vad-training-superior-retention.md) — related
 - [BLS knowledge and practical skills are not maintained 2 years after initial training in dental students](bls-skills-decay-two-years-without-retraining.md) — a narrower finding that bears on this claim
 - [BLS/AED skills decay markedly over the first three months after training regardless of teaching technique](bls-aed-skill-decay-three-months.md) — related
 - [Total practical skills scores decreased in both groups between the post-test and the six-month retention test](bls-practical-skills-decay-six-months.md) — related

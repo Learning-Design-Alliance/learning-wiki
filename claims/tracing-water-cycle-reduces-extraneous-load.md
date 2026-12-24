@@ -43,8 +43,9 @@ Intervention study introducing embodied and grounded cognition to CLT research, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The authors of a narrative review conclude that tracing while studying benefits retention, comprehension and transfer, though cognitive-load hypotheses were not confirmed in all studies](tracing-review-consistent-benefits-mixed-load.md) — the general claim this finding bears on, with the studies behind it
 - [Biologically primary motor actions such as finger tracing can provide cognitive benefits without causing cognitive load](primary-motor-actions-benefits-without-load.md) — related
 - [Reducing extraneous load can also remove affordances for germane processes](extraneous-load-reduction-may-remove-germane-affordances.md) — related
 - [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) — a broader claim this one bears on

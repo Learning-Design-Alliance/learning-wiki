@@ -43,8 +43,11 @@ Perceived effectiveness measured with the DASH-SV questionnaire (1–7 scale) in
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Both self-debriefing and instructor debriefing significantly improved CRM performance, with similar effectiveness between the two formats](both-debriefing-types-effective-and-similar.md) — the general claim this finding bears on, with the studies behind it
+
+- [Medical students' performance in simulated crises does not differ significantly between peer-led and instructor-led debriefing](peer-led-debriefing-as-effective-as-instructor-led.md) — the general claim this finding bears on, with the studies behind it
 - [ABCDE adherence rose significantly from baseline to follow-up within both debriefing groups in pre-test–post-test comparisons following immersive VR paediatric emergency training](vr-training-improves-abcde-adherence.md) — related
 - [Immersive VR paediatric emergency training significantly improves interprofessional teamwork from baseline to 1-month follow-up in both debriefing groups](vr-training-improves-teamwork-both-debriefing-groups.md) — related
 - [Students in flipped college algebra rated 'Overall, the instructor effectively facilitated my learning' significantly lower despite higher exam achievement (p = .04)](flipped-lower-facilitation-rating-despite-higher-achievement.md) — related

@@ -50,7 +50,7 @@ sources:
 # Segmenting Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 26 claims (14 for, 12 mixed) · 40 studies (17 causal, 9 review, 7 quant-synthesis, 4 associational, 1 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 13 of 40 report an effect size · 14 claims rest on one study
+> **Evidence** · 28 claims (16 for, 12 mixed) · 43 studies (18 causal, 11 review, 7 quant-synthesis, 4 associational, 1 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 13 of 43 report an effect size · 15 claims rest on one study
 
 ## Conditional relationship
 
@@ -140,6 +140,8 @@ Each question links a general claim that gathers the studies behind it and the n
 - Who should set the pauses, and do pause controls do the same job as designed segments? [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](../claims/learner-paced-beats-system-paced-complex-material.md) [~M]
 - For which learners does segmenting help more or less (prior knowledge, attention)? [Learners with high prior knowledge benefit more from segmenting in retention performance](../claims/prior-knowledge-moderates-segmenting-retention.md) [~M]
 - What does segmenting cost, and where does it add little? [Segmentation increases learning time](../claims/segmenting-increases-learning-time.md) [~M]
+- *Should component knowledge come before the whole task?* [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](../claims/pretraining-improves-transfer.md) [+M]
+- *Should learners control the pace of an animation or video, or should it run at a set pace?* [Several meta-analyses broadly agree that whether learner control helps depends on what learners control and under which conditions](../claims/learner-control-pace-versus-pedagogical.md) [+W]
 
 ## Further evidence, not yet read against this model
 

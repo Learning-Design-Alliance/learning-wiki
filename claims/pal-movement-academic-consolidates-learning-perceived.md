@@ -44,7 +44,8 @@ Thematic analysis of semi-structured group interviews held after implementation 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Science students reported that embodying scientific concepts through choreography deepened their understanding of those concepts](embodied-choreography-deepened-science-concept-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
 - [Repetitive delivery of similar teaching sessions consolidated peer teachers' anatomical knowledge](anatomy-ems-repetition-consolidates-knowledge.md) — related

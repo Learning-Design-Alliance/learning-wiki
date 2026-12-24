@@ -45,6 +45,82 @@
         [
           "minimal-guidance-less-effective-for-novices",
           "~"
+        ],
+        [
+          "ibi-higher-agriscience-achievement-than-subject-matter",
+          "+"
+        ],
+        [
+          "eysink-four-methods-inquiry-far-transfer-advantage",
+          "~"
+        ],
+        [
+          "program-based-studies-mixed-results",
+          "~"
+        ],
+        [
+          "guided-inquiry-beats-conventional-science-achievement",
+          "~"
+        ],
+        [
+          "controlled-studies-favor-explicit-instruction-over-inquiry",
+          "-"
+        ],
+        [
+          "learning-cycle-higher-achievement-posttest",
+          "+"
+        ],
+        [
+          "multimedia-7e-posttest-advantage",
+          "+"
+        ],
+        [
+          "5e-model-lamp-brightness-posttest-achievement",
+          "+"
+        ],
+        [
+          "5e-model-improves-science-achievement",
+          "+"
+        ],
+        [
+          "5e-model-large-effect-academic-achievement",
+          "+"
+        ],
+        [
+          "5e-inquiry-higher-achievement-than-traditional",
+          "+"
+        ],
+        [
+          "gitm-beats-conventional-light-sound-waves",
+          "+"
+        ],
+        [
+          "guided-inquiry-higher-concept-understanding-gain-smk",
+          "+"
+        ],
+        [
+          "ipod-inquiry-improves-air-concept-comprehension",
+          "+"
+        ],
+        [
+          "guided-discovery-most-effective-physics-transfer",
+          "+"
+        ],
+        [
+          "guided-inquiry-positive-all-regions",
+          "+"
+        ],
+        [
+          "pisa-curvilinear-inquiry-achievement",
+          "~"
+        ],
+        [
+          "absi-control-posttest-no-difference",
+          "-"
+        ],
+        [
+          "pedagogical-subtypes-procedural-conceptual-highest",
+          "-"
         ]
       ]
     },
@@ -111,6 +187,78 @@
         [
           "students-criticize-inquiry-worksheets-low-thinking",
           "~"
+        ],
+        [
+          "minimal-guidance-less-effective-for-novices",
+          "+"
+        ],
+        [
+          "expertise-reversal-effect",
+          "~"
+        ],
+        [
+          "implicit-scaffolding-supports-immediate-exploration",
+          "~"
+        ],
+        [
+          "cscl-simulation-conceptual-change-cognitive-engagement",
+          "~"
+        ],
+        [
+          "inquiry-advance-organizer-improves-problem-solving",
+          "+"
+        ],
+        [
+          "stage-level-n-gain-inquiry-ao",
+          "+"
+        ],
+        [
+          "video-modeling-improves-inquiry-products-training",
+          "~"
+        ],
+        [
+          "significant-difference-among-inquiry-levels-2-3-4-process-skills",
+          "+"
+        ],
+        [
+          "guidance-moderates-digital-inquiry",
+          "~"
+        ],
+        [
+          "scaffolding-added-value-partly-supported",
+          "~"
+        ],
+        [
+          "prior-knowledge-moderates-scaffolding-effectiveness",
+          "~"
+        ],
+        [
+          "guided-inquiry-class-higher-physics-posttest-than-cubing",
+          "+"
+        ],
+        [
+          "student-led-inquiry-least-effective-instructional-element",
+          "+"
+        ],
+        [
+          "assimilators-gain-most-vr-guided-exploration",
+          "~"
+        ],
+        [
+          "inksurvey-sims-scaffolded-gains",
+          "+"
+        ],
+        [
+          "structuring-discovery-process-effects",
+          "~"
+        ],
+        [
+          "model-progression-complexity-boundary",
+          "~"
+        ],
+        [
+          "modelling-examples-no-effect-complex-diagnostic-strategy",
+          "-"
         ]
       ]
     },
@@ -253,6 +401,10 @@
         [
           "agent-enacted-conflict-shifts-design-thinking",
           "-"
+        ],
+        [
+          "diy-digital-learning-hits-wall",
+          "+"
         ]
       ]
     },
@@ -267,6 +419,108 @@
         [
           "dependent-measure-moderates-discovery-effects",
           "~"
+        ]
+      ]
+    },
+    {
+      "hub": "review-ibse-positive-impact-affective-dimensions",
+      "question": "Does inquiry teaching improve learners' interest, motivation and attitudes towards science?",
+      "members": [
+        [
+          "5e-model-improves-motivation",
+          "+"
+        ],
+        [
+          "inquiry-interventions-increase-school-science-interest",
+          "+"
+        ],
+        [
+          "inquiry-interventions-no-self-concept-difference",
+          "-"
+        ],
+        [
+          "giblei-overall-attitude-posttest-advantage",
+          "+"
+        ],
+        [
+          "hos-versus-lecture-opposite-attitude-change",
+          "+"
+        ],
+        [
+          "open-inquiry-attitudes-towards-science",
+          "+"
+        ],
+        [
+          "gender-moderation-inquiry-robotics-gains",
+          "~"
+        ],
+        [
+          "5e-attitude-scale-no-significant-differences",
+          "-"
+        ],
+        [
+          "5e-inquiry-no-affective-attitude-difference",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "5e-model-large-effect-science-process-skills",
+      "question": "Does teaching through inquiry stages raise science process and inquiry skills over the usual teaching?",
+      "members": [
+        [
+          "giblei-higher-sps-posttest-than-traditional-labs",
+          "+"
+        ],
+        [
+          "inquiry-group-higher-post-test-spst",
+          "+"
+        ],
+        [
+          "computer-based-ibl-inquiry-skills-gains",
+          "+"
+        ],
+        [
+          "giresimco-significant-effect-science-process-skills",
+          "+"
+        ],
+        [
+          "three-levels-inquiry-more-effective-than-conventional",
+          "+"
+        ],
+        [
+          "vba-modeling-large-effect-research-skills",
+          "+"
+        ],
+        [
+          "inquiry-programme-increases-informative-explorations-cvs",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "inquiry-labs-significantly-higher-learning-gains",
+      "question": "Do inquiry labs improve learning and views of experimenting over step-by-step traditional labs?",
+      "members": [
+        [
+          "adi-lab-instruction-improves-optics-achievement",
+          "+"
+        ],
+        [
+          "higher-inquiry-labs-improve-postlab-scores",
+          "~"
+        ],
+        [
+          "sqi-gains-across-plic-questions",
+          "+"
+        ],
+        [
+          "mixed-inquiry-cookbook-labs-no-gain-over-national-norms",
+          "-"
+        ],
+        [
+          "rtp-inquiry-lab-no-e-class-difference",
+          "-"
         ]
       ]
     }

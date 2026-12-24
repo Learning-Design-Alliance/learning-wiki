@@ -45,7 +45,7 @@ ANCOVA analyses in the randomized experiment adjusting for prior knowledge (7-it
 
 
 ## Related Claims
-- [Computer-based EBM teaching produces knowledge gains equivalent to lecture-based teaching in postgraduate doctors](computer-based-ebm-teaching-equivalent-knowledge-gains.md) — related
+- [A small trial found no significant difference in knowledge gains between computer-based and lecture-based teaching of evidence-based medicine for foundation year one doctors](computer-based-ebm-teaching-equivalent-knowledge-gains.md) — related
 - [University students learn equally well from a desktop virtual reality science simulation completed at home as from the same simulation completed in a supervised classroom](simulation-learning-equivalent-home-classroom.md) — a narrower finding that bears on this claim
 - [Intrinsic motivation does not differ between students completing a science simulation at home and in class](simulation-motivation-equivalent-home-classroom.md) — a narrower finding that bears on this claim
 - [Self-efficacy does not differ between students completing a science simulation at home and in class](simulation-self-efficacy-equivalent-home-classroom.md) — related

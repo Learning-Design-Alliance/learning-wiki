@@ -45,6 +45,8 @@ Stratified randomized pretest-posttest control group trial with 60 Grade 11 stud
 Problems in the article itself, found on checking this page against it: Table 5 prints percentages (75%, 85%, 55%, 35%, 45%) that are impossible for 30 students per group on single items; Table 6 gives 30 per group for an interview task when 12 students were interviewed, its chi-square (18.42) does not follow from its percentages (about 21.4) and equals an F value in Table 4; interview numbers are 6 per group in the methods and 12 in the experimental group in the results.
 
 ## Related Claims
+
+- [Students in intact classes taught with GeoGebra-supported instruction scored higher in geometry achievement than conventionally taught classes, with a small difference](geogebra-instruction-higher-geometry-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Students learning with theory-driven PowerPoint DMRs report significantly lower cognitive load than students receiving traditional instruction](ppt-dmr-lower-cognitive-load.md) — related
 - [Experimental students outperform control students by 35–40 percentage points on facet-based items probing comparison and operational manipulation of the sum](dmr-facet-item-itemlevel-advantage.md) — related
 - [Self-rated cognitive load statistically accounted for part of the difference in conceptual post-test scores between dynamic-representation and traditional instruction](cognitive-load-partial-mediation-dmr.md) — related

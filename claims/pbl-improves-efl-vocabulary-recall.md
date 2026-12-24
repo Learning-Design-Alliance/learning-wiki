@@ -44,11 +44,12 @@ Semi-experimental study with 40 EFL learners aged 16-18 in Rasht, Iran, randomly
 
 ## Discussion
 
-
 ## Learner Variables
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [On a delayed delayed-post-test covering all 30 items, the PBL group (mean 23.80) outperformed the control group (mean 17.15)](pbl-delayed-delayed-posttest-outperformance.md) — possibly the same claim (merge candidate)
 - [Intermediate Iranian EFL learners taught with authentic problem-based vocabulary tasks scored higher on an immediate vocabulary test than learners taught with conventional input-based tasks](pbl-tasks-improve-vocabulary-recall-efl.md) — possibly the same claim (merge candidate)
 - [The PBL advantage over the conventional method held for modules with more adjectives but not for the noun-heavy modules 3 and 5 on recall](pbl-recall-advantage-moderated-by-word-class.md) — a narrower finding that bears on this claim

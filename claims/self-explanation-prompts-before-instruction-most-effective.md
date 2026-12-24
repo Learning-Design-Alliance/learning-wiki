@@ -69,7 +69,7 @@ The two sources do not test the same thing. The review passes on a result from t
 ## Related Claims
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — related
 - [Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here](generative-processing-improves-learning.md) — related
-- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — related
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — related
 - [Question prompts improve learning](question-prompts-improve-learning.md) — related
 - [Students suggested improvements to place-based teaching including visiting more places, applying it in other courses, and increasing allocated time](student-suggestions-place-based-improvement.md) — related
 - [Anticipatory self-explanation prompts led to larger gains in diagnostic strategy description scores than retrospective prompts for apprentices with higher prior knowledge](prior-knowledge-moderates-prompt-direction-strategy-description.md) — the interaction with prior knowledge from Meier et al. 2024

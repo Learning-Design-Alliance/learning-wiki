@@ -63,11 +63,12 @@ Within-group paired comparison in the control arm (n = 40), which received no in
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Narrative medicine education improves residents' empathy ability compared with lecture-based learning, though with publication bias detected](narrative-medicine-improves-empathy.md) — the general claim this finding bears on, with the studies behind it
 - [Narrative writing based on Gibbs’ reflective model significantly increased nursing students’ communication skill scores over eight weeks, while control-group scores changed minimally and non-significantly](gibbs-narrative-writing-communication-increase.md) — related
 - [After the intervention, the intervention group scored significantly higher than the control group on both empathy and communication skills](post-intervention-between-group-differences-empathy-communication.md) — related
 - [Innovative andragogical strategies — simulation, narrative medicine, reflective writing — enhance empathy, compassion, and communication skills in medical students](innovative-teaching-practices-soft-skills-medical-students.md) — a broader claim this one bears on

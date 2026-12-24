@@ -43,8 +43,9 @@ Regression analysis including two baseline talk-ratio features for comparison wi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student talk time correlates positively with reading literacy achievement (r = 0.18)](talk-time-correlates-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [All classifier-predicted discourse features correlate significantly with classroom observation scores measuring instruction quality and classroom climate](discourse-features-correlate-observation-scores.md) — related
 - [Overall dialogue misrecognition by a teachable agent is not significantly correlated with students' learning gains](misrecognition-not-correlated-learning-gains.md) — related
 - [ASR word error rates are not correlated with rapport, learning, or overall dialogue misrecognition in this teachable-agent study](word-error-rate-no-correlation-teachable-agent.md) — related

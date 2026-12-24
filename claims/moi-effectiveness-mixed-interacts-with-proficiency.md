@@ -43,11 +43,14 @@ Synthesis of four seed reviews (Fitzpatrick et al 2018; Graham et al 2018; Lo & 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Oral Language](../learner-variables/oral-language.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Sixth-graders taught science in English learned the content, with no reliable difference detected from classes taught in their first language](content-knowledge-gains-both-groups.md) — the general claim this finding bears on, with the studies behind it
+
+- [Sixth-graders taught three science lessons in English scored higher on the lessons' English vocabulary than classes taught in their first language, though the difference was reliable in only one of two small experiments](clil-better-than-l1-for-l2-vocabulary.md) — the general claim this finding bears on, with the studies behind it
 - [A 2020 review of foreign language teaching studies found that programme characteristics and teachers' skill and proficiency mattered more for learning than which teaching method was used](fl-delivery-and-practitioner-skills-beat-method.md) — related
 - [Delivery of NELI deviated from the prescribed model in some schools, and teaching assistants reported difficulty devoting enough time to the programme](neli-delivery-deviations-and-time-burden.md) — related
 - [Drawing learners' attention to linguistic form can be effective within meaning-oriented foreign language teaching, depending on the teacher's skill and the learners' proficiency](fonf-within-meaning-oriented-teaching.md) — related

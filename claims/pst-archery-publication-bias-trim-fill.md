@@ -43,7 +43,8 @@ Publication bias assessment of the meta-analysis using trim and fill found "thre
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Publication-bias adjustment via limit meta-analysis lowers the overall STEM benchmarks to 0.14, 0.32, and 0.59](stem-benchmarks-publication-bias-adjusted.md) — the general claim this finding bears on, with the studies behind it
 - [Psychological skills training shows a significant overall positive effect on archery players' outcomes (ES = 0.469, characterized as a small effect)](pst-archery-small-positive-overall-effect.md) — related
 - [Evidence of small-study effects exists for cognition and motivation, but trim-and-fill adjustment leaves the moderate motivating effect essentially unchanged](publication-bias-small-study-effects-games-stem.md) — related

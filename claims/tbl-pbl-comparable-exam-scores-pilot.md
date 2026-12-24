@@ -43,8 +43,11 @@ Quasi-experimental pilot comparison of 48 first-year postgraduate medical studen
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In Iranian medical universities, team-based learning showed no consistent advantage over other active methods: no significant difference from standardized patients, and lower clinical evaluation scores than task-based learning](tbl-iran-mixed-vs-other-active-methods.md) — the general claim this finding bears on, with the studies behind it
+
+- [TBL produces significantly higher theoretical test scores than PBL in medical education (SMD = 0.37)](tbl-higher-theoretical-test-scores-than-pbl.md) — the general claim this finding bears on, with the studies behind it
 - [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — related
 - [Students in a problem-based learning class showed higher academic achievement in a postgraduate research methods course than students in a lecture-based learning class](pbl-higher-achievement-research-methods-quasiexperiment.md) — related
 - [Findings from other postgraduate specialties suggest PBL and CBL improve performance, knowledge and confidence, but overall RCT quality in this field is deemed unsatisfactory](other-postgraduate-specialty-reviews-pbl-cbl-quality-unsatisfactory.md) — related

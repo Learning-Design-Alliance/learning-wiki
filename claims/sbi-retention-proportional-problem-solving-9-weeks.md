@@ -43,11 +43,12 @@ The abstract reports that "the SBI group scored on average significantly higher 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Immediate task success does not establish learning that persists without AI support](immediate-performance-not-evidence-of-independent-learning.md) — the general claim this finding bears on, with the studies behind it
 - [SBI produces significantly more growth in proportional problem solving over time than business-as-usual instruction](sbi-greater-growth-proportional-problem-solving.md) — related
 - [Schema-based instruction significantly improves seventh-grade students' proportional problem solving at posttest compared with business-as-usual instruction](sbi-improves-proportional-problem-solving-posttest.md) — related
 - [SBI gains in proportional problem-solving are maintained 9 weeks after the intervention for students with MD-PS](sbi-pps-gains-maintained-9-weeks.md) — possibly the same claim (merge candidate)

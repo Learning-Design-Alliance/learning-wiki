@@ -43,8 +43,9 @@ Nineteen-item 1–5 Likert satisfaction questionnaire (α 0.93, ω 0.94) compare
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Undergraduate health professional students report more positive satisfaction with flipped class learning than with traditional class learning (SMD = 0.48), at low certainty](flipped-classroom-student-satisfaction-positive.md) — the general claim this finding bears on, with the studies behind it
 - [Across five aggregated pedagogical dimensions, flipped-cohort satisfaction rose markedly, with the largest gain in Instructional Implementation](five-dimension-satisfaction-gains-radar.md) — related
 - [Blended learning achieves higher student satisfaction than traditional lectures in practical immunohematology training](blended-learning-higher-satisfaction-immunohematology.md) — related
 - [Satisfaction did not differ significantly between pre-class and post-class groups, except a marginal advantage for the pre-class group on one item](pre-post-satisfaction-no-significant-differences.md) — related

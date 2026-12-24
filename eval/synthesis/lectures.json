@@ -65,6 +65,54 @@
         [
           "instructional-no-immediate-mkc-mrc-change",
           "+"
+        ],
+        [
+          "discussion-method-beats-lecture-chemistry-achievement",
+          "+"
+        ],
+        [
+          "active-learning-exam-advantage-varies-by-exam",
+          "~"
+        ],
+        [
+          "pogil-confirms-freeman-meta-analysis",
+          "+"
+        ],
+        [
+          "ie-courses-double-normalized-gain-of-traditional",
+          "+"
+        ],
+        [
+          "pi-larger-normalized-learning-gains-than-lecture",
+          "+"
+        ],
+        [
+          "active-learning-no-consistent-shelf-improvement",
+          "-"
+        ],
+        [
+          "reflective-learning-higher-conceptual-understanding-gains",
+          "+"
+        ],
+        [
+          "prescribed-active-learning-higher-exam-scores",
+          "+"
+        ],
+        [
+          "prescribed-active-learning-lower-failure-rate-biology",
+          "~"
+        ],
+        [
+          "active-gains-exceed-passive-short-term",
+          "+"
+        ],
+        [
+          "active-learning-humanities-kozamitis-moderators",
+          "+"
+        ],
+        [
+          "active-learning-higher-posttest-achievement-my-town-unit",
+          "+"
         ]
       ]
     },
@@ -217,6 +265,42 @@
         [
           "segmentation-improves-learning-dynamic-visualizations",
           "+"
+        ],
+        [
+          "shorter-segmented-videos-improve-learning",
+          "+"
+        ],
+        [
+          "signaling-segmenting-positive-effects",
+          "+"
+        ],
+        [
+          "segmented-interactive-video-technical-component-significant",
+          "+"
+        ],
+        [
+          "continuous-beats-segmented-objective-knowledge",
+          "-"
+        ],
+        [
+          "segmented-interactive-video-competence-level-descriptive-advantage",
+          "-"
+        ],
+        [
+          "exp2-part-part-transfer-advantage",
+          "+"
+        ],
+        [
+          "segmentation-effect-cause-unclear",
+          "~"
+        ],
+        [
+          "phased-listening-no-difference-activity1",
+          "-"
+        ],
+        [
+          "system-pacing-beats-self-pacing-with-narration",
+          "~"
         ]
       ]
     }

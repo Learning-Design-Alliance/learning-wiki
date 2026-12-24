@@ -43,8 +43,9 @@ Subgroup analysis by comparison method in Table 2: PBL vs LBL across 17 studies 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Combining PBL with lectures has not been shown to work better than PBL alone for medical and nursing students](pbl-lbl-combination-not-superior-to-exclusive-pbl.md) — the general claim this finding bears on, with the studies behind it
 - [TBL alone and TBL combined with other methods both outperform LBL, with no significant difference between the two TBL formats](tbl-alone-versus-blended-no-significant-difference.md) — related
 - [Students taught with PBL score higher on examinations than students taught by lecture in Iranian undergraduate medical courses (pooled SMD=0.80)](pbl-outperforms-lbl-iranian-undergraduate-smd-080.md) — related
 - [PBL significantly increases skill scores compared with LBL in Chinese pediatric medical education (SMD 1.56)](pbl-increases-skill-scores-pediatric-china.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Teachers' universal classroom management practices significantly reduce problem classroom behavior (mean classroom ES = 0.80, ICC=.05)"
-description: "Teachers' universal classroom management practices significantly reduce problem classroom behavior (mean classroom ES = 0.80, ICC=.05)"
+title: "Classroom management programmes reduce disruptive behaviour on average, but the size ranges from large in one review to small in randomised trials, and one large trial finds no reliable effect"
+description: "Classroom management programmes reduce disruptive behaviour on average, but the size ranges from large in one review to small in randomised trials, and one large trial finds no reliable effect"
 id: universal-classroom-management-reduces-problem-behavior
 aliases: [treatment-classrooms-less-disruptive-than-control]
 status: review
@@ -10,7 +10,6 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-24
 sources:
   - id: oliver-2011
     resource: "https://doi.org/10.4073/csr.2011.4"
@@ -49,11 +48,11 @@ sources:
     rigour: 3
 ---
 
-# Teachers' universal classroom management practices significantly reduce problem classroom behavior (mean classroom ES = 0.80, ICC=.05)
+# Classroom management programmes reduce disruptive behaviour on average, but the size ranges from large in one review to small in randomised trials, and one large trial finds no reliable effect
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r3`, 2 quant-synthesis `r2`–`r3` · `q3`–`q4` · `i0`–`i3`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
@@ -121,7 +120,7 @@ In England, 80 primary schools with 2,075 children were randomly assigned to hav
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a planned, whole-class management approach reduce disruptive behavior and raise engaged time compared with usual practice?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **6 distinct studies** (3 quant-synthesis, 2 causal, 1 review), `q2`–`q4`, 4 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a planned, whole-class management approach reduce disruptive behavior and raise engaged time compared with usual practice?* This table gathers the studies behind this claim and the 14 narrower claims that bear on it: **16 distinct studies** (11 causal, 4 quant-synthesis, 1 review), `q1`–`q4`, 7 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -131,6 +130,16 @@ In England, 80 primary schools with 2,075 children were randomly assigned to hav
 | [Ford et al. 2018](https://doi.org/10.1017/s0033291718001484) | q4 · causal · r3 | i? | this claim |
 | [Korpershoek 2016](https://doi.org/10.3102/0034654315626799) | q4 · quant-synthesis · r2 | i1 | [Classroom management interventions in primary education show small but significant average](classroom-management-small-significant-effects-g022.md) (qualifies) |
 | Walker 2000 | q2 · review · r1 | i? | [Teachers who effectively implement classroom management can engage students in learning ac](effective-classroom-management-engages-students-over-90-percent-of-time.md) (supports) |
+| Lane 2024 | q3 · quant-synthesis · r2 | i? | [A WWC practice-guide panel rates developing and using clear behavior expectations as suppo](clear-behavior-expectations-strong-evidence-14-studies.md) (supports) |
+| Fitzpatrick 1985 | q2 · causal · r2 | i? | [Student off-task behavior is lower in trained teachers' classrooms than in control classro](off-task-behavior-declines-after-training.md) (supports) |
+| wills-2018-ontask | q4 · causal · r3 | i2 | [In a multisite randomized replication trial, CW-FIT increased the percentage of time on-ta](cw-fit-increases-on-task-behavior-wills-2018.md) (supports); [In a cluster randomized trial, CW-FIT classes showed a lower percentage of time displaying](cw-fit-reduces-disruptive-behaviors-wills-2016.md) (supports); [CW-FIT has positive effects on student behavior, with strong WWC evidence across six studi](cw-fit-positive-effects-student-behavior.md) (supports) |
+| [Bradshaw 2018](https://doi.org/10.17105/spr-2017-0119.v47-2) | q3 · causal · r2 | i2 | [Students in classrooms of coached teachers showed more cooperation, less noncooperation, a](coaching-improves-observed-student-behavior.md) (supports) |
+| [Smith et al. 2017](https://doi.org/10.1177/1063426616661702) | q3 · causal · r2 | i2 | [I Control reduced teacher- and student-rated externalizing problems and student-rated inte](i-control-reduces-behavior-problems-high-baseline-risk.md) (qualifies) |
+| [Wiedermann 2025](https://doi.org/10.1016/j.jsp.2024.101399) | q3 · causal · r? | i? | [Distributional re-analysis of the IY TCM trial reveals a general decrease in average disru](distributional-reanalysis-at-risk-decrease.md) (qualifies) |
+| [Wendy M. Reinke & Keith C. Herman & Nianbo Dong 2018](https://doi.org/10.1007/s11121-018-0932-3) | q3 · causal · r2 | i? | [The IY TCM program showed no significant effects on disruptive behavior or concentration p](iy-tcm-no-effect-disruptive-concentration.md) (counts against) |
+| Reinke 2014 | q3 · causal · r2 | i? | [The IY TCM program showed no significant effects on disruptive behavior or concentration p](iy-tcm-no-effect-disruptive-concentration.md) (counts against) |
+| [Cook et al. 2018](https://doi.org/10.1177/1098300717753831) | q3 · causal · r2 | i? | [Positive Greetings At The Door Improve Engagement](positive-greetings-at-the-door-improve-engagement.md) (supports) |
+| [Allday And Pakurar 2007](https://doi.org/10.1901/jaba.2007.86-06) | q1 · causal · r1 | i? | [Positive Greetings At The Door Improve Engagement](positive-greetings-at-the-door-improve-engagement.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

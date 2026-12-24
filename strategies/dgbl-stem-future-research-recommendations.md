@@ -40,7 +40,7 @@ The article closes with three recommendations for future research and practice o
 ## Claims
 
 - [Board games showed the largest effect size among game types (ES = 1.455), significantly outperforming the other game types](../claims/board-games-highest-effect-size.md) [+M]
-- [Digital game-based learning benefited primary education most, with a large effect (ES = 0.835) significantly exceeding secondary and higher education](../claims/primary-education-largest-dgbl-effect.md) [+M]
+- [In a meta-analysis of digital game-based STEM learning, the effect was largest in primary education (ES = 0.835, against 0.487 and 0.492 in secondary and higher education), but the overall test of differences between levels was not significant](../claims/primary-education-largest-dgbl-effect.md) [+M]
 
 ## Related Strategies
 

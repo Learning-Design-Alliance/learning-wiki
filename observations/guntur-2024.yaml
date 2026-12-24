@@ -1,0 +1,408 @@
+# Guntur & Purnomo (2024): meta-analysis of self-regulated learning and
+# learning outcomes in online and blended environments (15 studies).
+#
+# Read with care; the article contradicts itself in several places.
+#   * Table 3 prints moderator p-values of 1.75, 7.90 and 6.55, which are
+#     impossible, beside Q-between values the text calls non-significant. The
+#     four moderator tests are recorded as printed under `measure_type: other`,
+#     each with a note.
+#   * The text counts five low, nine moderate and seven large effects, which is
+#     more than the 15 studies included.
+#   * The Discussion says both that there were no significant differences and
+#     that there is considerable variation across tactics and course types.
+# The pooled 0.65 has no printed interval or p-value.
+
+schema_version: 2
+
+study:
+  key: guntur-2024
+  citation: Guntur, M., & Purnomo, Y. W. (2024). A Meta-Analysis of Self-Regulated Learning Interventions
+    Studies on Learning Outcomes in Online and Blended Environments. Online Learning Journal, 28(3), 563-584.
+  doi: 10.24059/olj.v28i3.4025
+  design:
+    family: meta-analysis
+    design_detail: Random-effects meta-analysis of 15 quantitative studies published 2017 to 2022 that
+      examined the effect of self-regulated learning on learning outcomes or its association with them,
+      in online and blended environments. The designs of the included studies are not stated.
+  synthesis:
+    model: Random-effects model, JASP
+    heterogeneity_statistic: Q
+    reporting_guideline: PRISMA
+    search:
+      databases:
+      - Scopus
+      - IEEE Explore
+      - ERIC
+      date_range: Searched January to February 2023; studies published 2017 to 2022
+      records_included: 15
+    inclusion:
+    - Empirical article published between 2017 and 2022
+    - Investigates how self-regulated learning influences student performance
+    - Reports sample size, mean score and standard deviation
+    data_handling:
+    - Studies that reported solely the combined effect were disregarded
+    - Coding discrepancies resolved by discussion between authors and coders
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+- claim: srl-effect-no-significant-moderator-differences
+  bearing: supports
+  anchor: guntur-2024
+- claim: srl-interventions-moderate-effect-online-blended
+  bearing: supports
+  anchor: guntur-2024
+
+evidence_base:
+  unit: studies
+  size:
+    value: 15
+    unit: studies
+  additional_sizes:
+  - value: 5519
+    unit: participants
+    note: participants across the included studies; one study (Cai 2020) contributes 2536
+  population:
+    description: Learners from primary school to undergraduate level in online and blended courses.
+    age: unreported
+  context:
+    setting: Online (12 studies) and blended (3 studies) courses in language, social science and science
+  variation:
+  - dimension: School level (studies, Table 2)
+    distribution: Primary 3, secondary 2, high school 3, undergraduate 7
+  - dimension: Strategy type (studies, Table 2)
+    distribution: Cognitive 1, metacognitive 2, mixed 8, motivational 4
+  arms:
+  - id: self-regulated-learning
+    description: 'Self-regulated learning in online or blended environments: interventions, or self-regulated
+      learning related to outcomes, as each included study examined it.'
+    size:
+      value: 15
+      unit: studies
+  - id: language-courses
+    description: Studies in language courses (Lag).
+    size:
+      value: 5
+      unit: studies
+  - id: social-science-courses
+    description: Studies in social science courses (SoSc).
+    size:
+      value: 6
+      unit: studies
+  - id: science-courses
+    description: Studies in science courses (Sc).
+    size:
+      value: 4
+      unit: studies
+  - id: cognitive-strategies
+    description: Studies coded as cognitive self-regulated learning strategies (Co).
+    size:
+      value: 1
+      unit: studies
+  - id: metacognitive-strategies
+    description: Studies coded as metacognitive strategies (Me).
+    size:
+      value: 2
+      unit: studies
+  - id: mixed-strategies
+    description: Studies coded as mixed strategies (Mx).
+    size:
+      value: 8
+      unit: studies
+  - id: motivational-strategies
+    description: Studies coded as motivational strategies (Mo).
+    size:
+      value: 4
+      unit: studies
+  - id: primary-school
+    description: Primary school studies (Prm).
+    size:
+      value: 3
+      unit: studies
+  - id: secondary-school
+    description: Secondary school studies (Sec).
+    size:
+      value: 2
+      unit: studies
+  - id: high-school
+    description: High school studies (HS).
+    size:
+      value: 3
+      unit: studies
+  - id: undergraduate
+    description: Undergraduate studies (Und).
+    size:
+      value: 7
+      unit: studies
+  - id: online-learning
+    description: Studies in online learning (OL).
+    size:
+      value: 12
+      unit: studies
+  - id: blended-learning
+    description: Studies in blended learning (BL).
+    size:
+      value: 3
+      unit: studies
+
+comparisons:
+- id: srl-overall
+  kind: none
+  index_arm: self-regulated-learning
+  description: Pooled effect of self-regulated learning on learning outcomes. The article does not say
+    what the included studies compared against, and some examined an association rather than an effect.
+- id: by-course-type
+  kind: other
+  index_arm: language-courses
+  reference_arm:
+  - social-science-courses
+  - science-courses
+  description: Omnibus between-subgroup test by course type; the test has no direction, so the index side
+    is only the first subgroup listed.
+- id: by-srl-strategy
+  kind: other
+  index_arm: cognitive-strategies
+  reference_arm:
+  - metacognitive-strategies
+  - mixed-strategies
+  - motivational-strategies
+  description: Omnibus between-subgroup test by self-regulated learning strategy type; the test has no
+    direction, so the index side is only the first subgroup listed.
+- id: by-school-level
+  kind: other
+  index_arm: primary-school
+  reference_arm:
+  - secondary-school
+  - high-school
+  - undergraduate
+  description: Omnibus between-subgroup test by school level; the test has no direction, so the index
+    side is only the first subgroup listed.
+- id: by-learning-context
+  kind: other
+  index_arm: online-learning
+  reference_arm: blended-learning
+  description: Omnibus between-subgroup test by learning context (online or blended); the test has no
+    direction, so the index side is only the first subgroup listed.
+
+observations:
+- id: overall-srl-effect
+  sample:
+    value: 15
+    unit: studies
+  comparison_ref: srl-overall
+  outcome:
+    construct: Learning outcomes
+    source_language: learning outcomes
+    measure: Learning outcomes as measured by each included study; instruments not described
+    scale: Cohen's d
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: cohens_d
+    estimate: 0.65
+    k:
+      value: 15
+      unit: studies
+    publication_bias:
+      method: Egger's regression intercept test (intercept 0.691)
+      finding: The authors conclude that publication bias is unlikely; no p-value is printed, and they
+        say the funnel plot alone could not settle symmetry
+    descriptives:
+      mean_of_study_effect_sizes: '0.66'
+      mean_of_study_standard_errors: '0.098'
+      note: Averages of the ES and SE columns of Table 1, as the article states them
+    model: Random-effects model, JASP
+    interpretation: Classed by the authors as moderate (0.50 to 0.80)
+    note: The article also reads 0.65 as affecting learning results by 65%, which is not what a standardised
+      mean difference means, and labels it "Q = 0.65" in the abstract.
+  moderators:
+    reported:
+    - variable: Course type, strategy type, school level and learning context
+      relationship: Reported as no significant difference for any of the four; the printed Table 3 statistics
+        do not agree with this for three of them (see the moderator observations)
+      source_quote: Table 3 shows that no statistically significant variation exists in impact size across
+        groups defined by course type, self-regulated approach, school level, and learning setting
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: unreported
+    effect_size: observed
+  observability_notes: No interval, standard error or p-value of the pooled estimate is printed in the
+    text. Heterogeneity is said to be high (Q > chi-square, p < .05) without a value. Comparators of the
+    included studies are not described.
+  source_quote: Figure 3 shows that a random effects model (RE Model) with a value of 0.65 was found
+  source_location: Results, Figure 3, p. 574
+- id: moderator-course-type
+  sample:
+    value: 15
+    unit: studies
+  comparison_ref: by-course-type
+  outcome:
+    construct: Learning outcomes
+    source_language: learning outcomes
+    measure: Learning outcomes as measured by each included study; instruments not described
+    scale: Cohen's d
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: other
+    estimate: 173.87
+    unit: Q-between
+    p_value: 1.75 (as printed)
+    statistic: Qw = 257.12, Qb = 173.87, df = 2
+    k:
+      value: 15
+      unit: studies
+    model: Categorical moderator analysis, random-effects model
+    interpretation: Reported by the authors as not significant
+    note: A p-value cannot exceed 1, so the printed p is an error, and a Q-between this large on so few
+      degrees of freedom does not fit the reported null. Not to be read as evidence of no difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: unreported
+    effect_size: unreported
+  observability_notes: No effect size is printed for any subgroup.
+  source_quote: Course Type 257.12 173.87 2 1.75
+  source_location: Table 3, p. 573
+- id: moderator-srl-strategy
+  sample:
+    value: 15
+    unit: studies
+  comparison_ref: by-srl-strategy
+  outcome:
+    construct: Learning outcomes
+    source_language: learning outcomes
+    measure: Learning outcomes as measured by each included study; instruments not described
+    scale: Cohen's d
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: other
+    estimate: 3.098
+    unit: Q-between
+    p_value: 0.21 (as printed)
+    statistic: Qw = 427.9, Qb = 3.098, df = 3
+    k:
+      value: 15
+      unit: studies
+    model: Categorical moderator analysis, random-effects model
+    interpretation: Reported by the authors as not significant
+    note: The Discussion nevertheless calls strategies the most influential of the factors studied.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: unreported
+    effect_size: unreported
+  observability_notes: No effect size is printed for any subgroup.
+  source_quote: Self-regulated Learning Strategies 427.9 3.098 3 0.21
+  source_location: Table 3, p. 573
+- id: moderator-school-level
+  sample:
+    value: 15
+    unit: studies
+  comparison_ref: by-school-level
+  outcome:
+    construct: Learning outcomes
+    source_language: learning outcomes
+    measure: Learning outcomes as measured by each included study; instruments not described
+    scale: Cohen's d
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: other
+    estimate: 161.69
+    unit: Q-between
+    p_value: 7.90 (as printed)
+    statistic: Qw = 303.36, Qb = 161.69, df = 3
+    k:
+      value: 15
+      unit: studies
+    model: Categorical moderator analysis, random-effects model
+    interpretation: Reported by the authors as not significant
+    note: A p-value cannot exceed 1, so the printed p is an error, and a Q-between this large on so few
+      degrees of freedom does not fit the reported null. Not to be read as evidence of no difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: unreported
+    effect_size: unreported
+  observability_notes: No effect size is printed for any subgroup.
+  source_quote: School Level 303.36 161.69 3 7.90
+  source_location: Table 3, p. 573
+- id: moderator-learning-context
+  sample:
+    value: 15
+    unit: studies
+  comparison_ref: by-learning-context
+  outcome:
+    construct: Learning outcomes
+    source_language: learning outcomes
+    measure: Learning outcomes as measured by each included study; instruments not described
+    scale: Cohen's d
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not stated
+  result:
+    measure_type: other
+    estimate: 234.39
+    unit: Q-between
+    p_value: 6.55 (as printed)
+    statistic: Qw = 196.60, Qb = 234.39, df = 1
+    k:
+      value: 15
+      unit: studies
+    model: Categorical moderator analysis, random-effects model
+    interpretation: Reported by the authors as not significant
+    note: A p-value cannot exceed 1, so the printed p is an error, and a Q-between this large on so few
+      degrees of freedom does not fit the reported null. Not to be read as evidence of no difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: unreported
+    outcome_timing: unreported
+    effect_size: unreported
+  observability_notes: No effect size is printed for any subgroup.
+  source_quote: Learning Context 196.60 234.39 1 6.55
+  source_location: Table 3, p. 573
+
+not_yet_extracted:
+- 'Table 1: effect size and standard error of each of the 15 studies'
+- 'Figure 3: the interval of the pooled estimate, shown only in the forest plot'
+

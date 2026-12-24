@@ -17,7 +17,7 @@ sources:
 # Peer-scored deliberate practice against predefined metrics with benchmark-gated progression in simulation training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 3 studies (3 causal), `q3`–`q4` · 0 of 3 report an effect size · 7 claims rest on one study
+> **Evidence** · 7 claims (7 for) · 4 studies (3 causal, 1 review), `q3`–`q4` · 0 of 4 report an effect size · 6 claims rest on one study
 
 ## Description
 The E+PBP training recipe kept the same structure, duration (3.5 hours), content and facilitator:student ratio as standard simulation, but partners scored each other's phone calls against predefined metrics and shared the results as feedback at the end of each call. If proficiency was not achieved, the case was repeated before progressing, and participants were required to reach proficiency on all four cases with their partner before performing a case with the facilitator. The article attributes the benefit to practice being 'deliberate', focused on pre-defined metrics, and to benchmark-gated progression.

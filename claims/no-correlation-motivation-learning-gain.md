@@ -44,8 +44,11 @@ Correlational analysis within the classroom study linking questionnaire motivati
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Overall student engagement is positively correlated with academic achievement (r = .269)](overall-engagement-achievement-r269.md) — the general claim this finding bears on, with the studies behind it
+
+- [Positive LLM tutor perceptions do not necessarily translate to learning gains, creating an over-reliance risk](llm-scaffolding-over-reliance-paradox.md) — the general claim this finding bears on, with the studies behind it
 - [A competitive Game Show led students to answer their simulated tutee more often and more deeply, but they tutored fewer problems in less time and learned no more](game-show-increases-tutoring-engagement.md) — related
 - [Motivational SRL factors correlate with but do not directly predict Japanese EFL learners' proficiency](motivational-factors-correlate-not-predict-efl-proficiency.md) — related
 - [Low- and high-proficiency EFL learners differ significantly in self-efficacy, intrinsic goal orientation, and test anxiety](proficiency-groups-differ-motivational-factors.md) — related

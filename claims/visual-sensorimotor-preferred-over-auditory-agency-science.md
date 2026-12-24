@@ -48,7 +48,7 @@ One-way repeated measures ANOVA on the Learning Preferences Questionnaire respon
 - [Science achievements correlated significantly and positively with preferences for visual, auditory, and agency-support means, but not sensorimotor means, with low coefficients](achievement-correlates-visual-auditory-agency-preferences.md) — related
 - [Girls exhibited significantly higher learning preferences than boys for visual means and agency support, with no significant gender differences for auditory or sensorimotor modalities](girls-prefer-visual-and-agency-support.md) — related
 - [In hierarchical regression, gender and LD status contributed 6.4% to science achievements, and auditory learning preference contributed a further significant 3.1% beyond them](auditory-preference-predicts-achievement-beyond-gender-ld.md) — related
-- [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — related
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — related
 - [Science learning-preference levels did not differ significantly between students with and without learning disabilities](no-preference-differences-by-learning-disability.md) — related
 - [Visual feedback was the most preferred feedback modality and acoustic feedback the least preferred](visual-feedback-most-preferred-modality.md) — related
 - [Middle-school students prefer science texts rewritten by GPT-4 to align with their learning-preference profile over generic texts](gpt4-aligned-texts-preferred-over-generic.md) — related

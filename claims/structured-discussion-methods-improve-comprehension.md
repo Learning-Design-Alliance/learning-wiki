@@ -70,7 +70,7 @@ A year-long study of 35 fourth-graders across two classrooms implementing Qualit
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Which discussion structures and facilitation make open discussion produce learning, rather than just more talk?* This table gathers the studies behind this claim and the 21 narrower claims that bear on it: **21 distinct studies** (6 causal, 4 quant-synthesis, 4 review, 4 qualitative, 1 theoretical, 1 design, 1 associational), `q1`–`q4`, 5 of 21 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Which discussion structures and facilitation make open discussion produce learning, rather than just more talk?* This table gathers the studies behind this claim and the 25 narrower claims that bear on it: **23 distinct studies** (8 causal, 4 quant-synthesis, 4 review, 4 qualitative, 1 theoretical, 1 design, 1 associational), `q1`–`q4`, 6 of 23 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -78,14 +78,14 @@ A year-long study of 35 fourth-graders across two classrooms implementing Qualit
 | [Murphy et al. 2018](https://doi.org/10.3102/0002831218771303) | q1 · causal · r1 | i3 · large effect on basic comprehension, d=1.25; small-to-medium on high-level comprehension, d=0.35 | this claim |
 | [Michelene T. H. Chi & Ruth Wylie 2014](https://doi.org/10.1080/00461520.2014.965823) | q2 · theoretical · r3 | i? | [Interactive engagement requires both partners' utterances to be primarily constructive and](interactive-requires-constructive-turn-taking.md) (supports); [In individual dialogue patterns, the dominant speaker learns more than the listening partn](individual-dialogue-dominant-speaker-learns-more.md) (qualifies) |
 | Blosser 1993 | q2 / q3 · review · r3 | i? | [In one community college chemistry study, sections using conceptual change strategies in c](cooperative-conceptual-change-chemistry-misconceptions.md) (qualifies) |
-| [Zhou 2023](https://doi.org/10.1080/10494820.2023.2205904) | q3 · quant-synthesis · r? | i2 · medium effect, g=0.603 (learn to argue), g=0.596 (argue to learn) | [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) (supports) |
-| [Kuhn & Crowell 2011](https://doi.org/10.1177/0956797611402512) | q2 · causal · r? | i? | [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) (supports) |
+| [Zhou 2023](https://doi.org/10.1080/10494820.2023.2205904) | q3 · quant-synthesis · r? | i2 · medium effect, g=0.603 (learn to argue), g=0.596 (argue to learn) | [Practising argumentation with peers, online or in dialogue, is followed by moderately bett](argumentation-improves-reasoning.md) (supports) |
+| [Kuhn & Crowell 2011](https://doi.org/10.1177/0956797611402512) | q2 · causal · r? | i? | [Practising argumentation with peers, online or in dialogue, is followed by moderately bett](argumentation-improves-reasoning.md) (supports) |
 | [benefits-1](https://doi.org/10.51388/20.500.12265/251) | q1 / q2 · review · r2 | i? | [Collaborative argumentation benefits students' motivation, content learning, domain argume](collaborative-argumentation-benefits-summary.md) (supports); [Productive discourse practices correlate with improved performance on standardized tests o](discourse-practices-correlate-reasoning-tests.md) (supports); [Shifting away from traditional IRE recitation toward student participation in discussion i](ire-shift-toward-discussion-improves-learning.md) (supports) |
 | [Marques 2026](https://doi.org/10.48550/arxiv.2610.07205) | q1 · qualitative · r3 | i? | [Transition network analysis shows the chatbot's prompts and explanations structured the in](tna-chatbot-prompts-structure-user-interpretation.md) (qualifies) |
 | [Tobin 1987](https://doi.org/10.3102/00346543057001069) | q2 · review · r? | i? | [Reviews of classroom studies, read from their abstracts, associate longer teacher wait tim](increasing-wait-time-improves-response-quality.md) (supports) |
 | [Rowe 1986](https://doi.org/10.1177/002248718603700110) | q2 · review · r? | i? | [Reviews of classroom studies, read from their abstracts, associate longer teacher wait tim](increasing-wait-time-improves-response-quality.md) (supports) |
 | [Pittaway 2014](https://doi.org/10.14221/ajte.2014v39n7.10) | q2 · design · r2 | i? | [In one online unit, participation in an assessed student-led small-group discussion was ge](student-led-discussion-task-sustains-online-participation.md) (supports) |
-| [Furberg & Silseth 2022](https://doi.org/10.1080/10508406.2021.1954521) | q2 · qualitative · r3 | i? | [Positioning students as sources increases productive participation in science discourse](positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) (supports) |
+| [Furberg & Silseth 2022](https://doi.org/10.1080/10508406.2021.1954521) | q2 · qualitative · r3 | i? | [In one lower-secondary genetics class, most of the everyday resources that students brough](positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) (supports) |
 | [Irving 2013](https://doi.org/10.48550/arxiv.1312.1953) | q2 · qualitative · r3 | i? | [The quality of inter-group interactions shifted from brief, superficial exchanges to long,](adlab-interaction-quality-shifted-from-superficial-to-collaborative.md) (qualifies) |
 | [Jin 2026](https://doi.org/10.58459/rptel.2027.22029) | q2 · causal · r? | i? | [The AI-IVE-PBL model's learning-outcome advantages are attributed to fostering sustained i](sidd-mechanism-for-ai-ive-pbl-outcomes.md) (supports) |
 | [Syed Furqan Abbas Hashmi and N. Sanjay Rebello 2026](https://doi.org/10.48550/arxiv.2608.07373) | q2 · qualitative · r2 | i? | [The top of the student-discourse distribution contains essentially no categories of explic](conceptual-reasoning-absent-from-discourse-head.md) (qualifies) |
@@ -95,6 +95,8 @@ A year-long study of 35 fourth-graders across two classrooms implementing Qualit
 | [Pacaci et al. 2024](https://doi.org/10.1002/tea.21887) | q4 · quant-synthesis · r? | i3 · large effect, g=1.10 (adjusted g=0.93) | [Conflict-based instruction improves science conceptual learning, though staged contradicti](cognitive-disequilibrium-motivates-conceptual-change.md) (qualifies) |
 | [Guzzetti et al. 1993](https://doi.org/10.2307/747886) | q3 · quant-synthesis · r? | i? | [Conflict-based instruction improves science conceptual learning, though staged contradicti](cognitive-disequilibrium-motivates-conceptual-change.md) (qualifies) |
 | [Lehman et al. 2013](https://doi.org/10.3233/jai-130025) | q3 · causal · r1 | i? | [Conflict-based instruction improves science conceptual learning, though staged contradicti](cognitive-disequilibrium-motivates-conceptual-change.md) (qualifies) |
+| [Shen 2013](https://doi.org/10.5539/elt.v6n12p58) | q3 · causal · r2 | i? | [In one EFL study, students taught with discussion-based approaches scored higher than basa](discussion-based-instruction-improves-beyond-lesson-transfer-efl.md) (supports); [Discussion-based instruction improves interpretive comprehension over basal instruction in](discussion-based-instruction-improves-interpretive-comprehension-efl.md) (qualifies); [Discussion-based instruction does not improve factual comprehension relative to basal inst](discussion-based-instruction-no-factual-comprehension-advantage.md) (qualifies) |
+| Barth 2015 | q3 · causal · r2 | i2; i? | [About 17 hours of small-group text discussion improved struggling middle-school readers' m](study2-proximal-gains-no-standardized-transfer.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -130,6 +132,8 @@ A year-long study of 35 fourth-graders across two classrooms implementing Qualit
 
 ## Related Claims
 
+- [Student talk time correlates positively with reading literacy achievement (r = 0.18)](talk-time-correlates-achievement.md) — the general claim this finding bears on, with the studies behind it
+
 - [Reciprocal Teaching Improves Reading Comprehension](reciprocal-teaching-improves-reading-comprehension.md) — the general claim this finding bears on, with the studies behind it
 
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — the general claim this finding bears on, with the studies behind it
@@ -152,7 +156,7 @@ A year-long study of 35 fourth-graders across two classrooms implementing Qualit
 - [Clear structure improves learning.](clear-structure-improves-learning.md) — discussion quality depends on explicitly established norms and structure
 - [Active and collaborative approaches promote higher-order thinking and complex reasoning (attributed to earlier studies in a framework paper)](active-collaborative-approaches-higher-order-thinking.md) — related
 - [A scholar identifies children's acquisition of appropriate critical thinking skills as the determining element of MLE quality in elementary schools](critical-thinking-quality-mle.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
 - [A 1970 teacher self-analysis programme asserts, without data, that teacher responses including verbal rewards can close off pupil thinking](teacher-responses-can-close-off-pupil-thinking.md) — related
 - [Promoting higher-order thinking through questions requiring analysis, explanation, and idea development is among the practices most consistently related to student growth](higher-order-thinking-questions-related-to-growth.md) — related
 - [Smaller classes related to more interactions; task-directed and praising interactions linked to more time on task and higher achievement, but organisational and personal interactions rose contrary to expectations](annevelink-personalised-instruction-path-test.md) — related
@@ -192,8 +196,7 @@ A year-long study of 35 fourth-graders across two classrooms implementing Qualit
 - [Argumentation-based teaching produces more frequent clear conceptual comprehension and fewer misconceptions about Functions than traditional teaching](argumentation-improves-conceptual-comprehension-functions.md) — related
 - [Prior research indicates argumentative scripts improve argumentation skill development but not participation and interactivity](argumentative-scripts-improve-skills-not-participation.md) — related
 - [Formative reflection led to dropping the group reciprocal-teaching stage from the EDI structure](edi-group-reciprocal-teaching-dropped.md) — related
-- [In ABSI-taught lessons, student turn-taking frequency is high (71%) while in conventionally taught lessons it is low (14%), with the teacher dominant in the control group](absi-raises-student-dialogue-share.md) — a narrower finding that bears on this claim
-- [In classes taught with argument-based inquiry students took 71% of the talk turns, against 14% in the class taught as usual, though post-test achievement did not differ](absi-conclusion-success-practice.md) — related
+- [In ABSI-taught lessons, student turn-taking frequency is high (71%) while in conventionally taught lessons it is low (14%), with the teacher dominant in the control group](absi-conclusion-success-practice.md) — a narrower finding that bears on this claim
 - [The authors attribute the null effect to off-topic group talk and inadequate participation, citing discussion-practice conditions](null-effect-attributed-off-topic-talk-participation.md) — related
 - [The article concludes Relevance Theory-based reading teaching has advantages over traditional teaching but leaves evaluation questions open](relevance-theory-reading-conclusion-advantages.md) — related
 - [Students reported that analysing authentic TED talks was motivating and that self/peer evaluation of their video-recorded speaking tasks helped them overcome anxiety and track their progress](task-cycle-activities-reported-benefits.md) — related

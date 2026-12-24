@@ -42,8 +42,9 @@ Quasi-experimental comparison of two cohorts of 100 third-year medical examinati
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A narrative review reports that combining real and virtual experiments beats real experiments alone, with one study of 202 secondary students as its quoted example](combined-real-virtual-labs-outperform-single-modes.md) — the general claim this finding bears on, with the studies behind it
 - [The experimental group scored significantly higher than the control group on the practical course operation examination](flipped-virtual-simulation-higher-operation-exam-scores.md) — related
 - [Medical students who used a virtual simulation system before hands-on experiments were rated higher on operational skills than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — related
 - [Students taught with the combined virtual-real model scored higher on the theoretical knowledge test than the traditionally taught control group](virtual-real-combination-higher-theoretical-test-scores.md) — related

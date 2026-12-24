@@ -44,8 +44,9 @@ The article's literature review (summarized in its Fig. 3) of SNA studies of cen
 
 ## Discussion
 
-
 ## Related Claims
+
+- [During remote teaching, overall collaboration degree centrality positively predicts high-school physics grades](collaboration-centrality-positive-remote-physics-grades.md) — the general claim this finding bears on, with the studies behind it
 
 - [Prior CBLEs for programming education have mostly supported SRL individually while disregarding the social context's influence on regulation](programming-cbles-focus-srl-disregarding-social-context.md) — related
 - [Diffusion-based centralities show moderate-to-strong statistically significant positive correlations with the frequency of information sharing and argumentation utterances in CSCL](diffusion-centralities-capture-information-exchange-argumentation.md)

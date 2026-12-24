@@ -45,6 +45,6 @@ The review reports, citing Guo et al., a Chatbot-Assisted Classroom Debate (CaIc
 
 
 ## Related Claims
-- [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — a broader claim this one bears on
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — a broader claim this one bears on
 - [Effects of pedagogical debate on students' viewpoints differ between scientific and socio-scientific domains](debate-viewpoint-change-domain-differentiated.md) — related
 - [Participants envisioned switchable AI roles — strategic advisor, cross-domain translator, and perspective challenger — whose expansion destabilized perceived neutrality and raised authority and accountability concerns](switchable-ai-roles-neutrality-authority-tension.md) — related

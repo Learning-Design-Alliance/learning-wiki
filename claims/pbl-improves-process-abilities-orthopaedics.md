@@ -119,11 +119,12 @@ Meta-analysis of 8 RCTs (n=592), low heterogeneity (I2 =21%). Pooled odds ratio 
 
 ## Discussion
 
-
 ## Learner Variables
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [A scoping review reports that PBL and active learning support self-directed learning while lectures and tests do not, though evidence is inconsistent](pbl-promotes-sdl-lectures-deter.md) — the general claim this finding bears on, with the studies behind it
 - [After removing five outlying studies identified by Galbraith plot, the PBL advantage persisted with low heterogeneity (Hedges' g = 0.592, I2 = 26.807%)](pbl-advantage-persists-after-galbraith-removal.md) — related
 - [PBL teaching yields higher knowledge scores than traditional teaching in orthopaedics education](pbl-higher-knowledge-scores-orthopaedics.md) — related
 - [PBL teaching yields higher procedural skill and clinical skill scores than traditional teaching in orthopaedics education](pbl-higher-skill-scores-orthopaedics.md) — related
@@ -139,14 +140,14 @@ Meta-analysis of 8 RCTs (n=592), low heterogeneity (I2 =21%). Pooled odds ratio 
 - [PBL is not statistically superior to conventional teaching for problem-solving in first-year students (p = 0.47), with the pooled effect tending toward conventional teaching](pbl-not-superior-problem-solving.md) — reports the opposite
 - [PBL is not superior to traditional teaching for grasping knowledge points and memory ability, but is superior for literature retrieval, expression, learning motivation, thinking and imaging reading in orthopaedics education](pbl-other-outcomes-orthopaedics.md) — related
 - [Questionnaire surveys in most included studies indicate positive PBL effects on learning interest, scope of knowledge, team spirit, and oral expression](pbl-questionnaire-positive-outcomes-radiology.md) — related
-- [Most CBL interventions report positive effects on knowledge, attitudes, and skills, but studies finding no positive effect were often randomized controlled trials](cbl-outcomes-mostly-positive-rcts-often-null.md) — related
+- [Most computer-based learning interventions in medical education report positive effects on knowledge and attitudes, but studies finding no positive effect were often randomized controlled trials](cbl-outcomes-mostly-positive-rcts-often-null.md) — related
 - [In Chinese pharmacy trials, students' questionnaire answers favored PBL over conventional teaching for learning interest, independent analysis, scope of knowledge, self-study, team spirit, and oral expression](pbl-questionnaire-superiority-six-outcomes.md) — related
 - [Among newly recruited nurses, creativity scores rose from before to after a BOPPPS-PBL nursing innovation course in one uncontrolled pre-post study](boppps-pbl-course-creativity-increase.md) — a narrower finding that bears on this claim
 - [Both PBL formats improve knowledge versus conventional teaching](pbl-improves-knowledge-versus-conventional-teaching.md) — related
 - [Video-assisted PBL yields higher pediatric nursing knowledge than traditional PBL and conventional teaching](video-assisted-pbl-higher-pediatric-knowledge.md) — related
 - [A Kolb-based VR simulation program raises nursing students' self-rated problem-solving ability more than e-book-based case simulation](vr-experiential-simulation-improves-dka-problem-solving.md) — related
 - [Students in the WeChat-based PBL group reported more favorable perceptions of motivation, knowledge acquisition, communication, self-learning, clinical thinking, and problem-solving than traditional-teaching students](wechat-pbl-student-perceptions-favorable.md) — related
-- [PBL shows significant pooled advantages over LBL on learning attitude, problem-solving skill, self-directed learning skill and collaborative skill](pbl-attitude-skills-outcomes-china.md) — a broader claim this one bears on
+- [In a few questionnaire studies, students in problem-based learning rate their attitude, problem solving and self-directed learning higher than lecture students; the difference in collaborative skill is uncertain](pbl-attitude-skills-outcomes-china.md) — a broader claim this one bears on
 - [Students in a large biochemistry course using tutor-less PBL showed a statistically significant ~13% improvement in generic problem-solving test scores over one term, while control courses without PBL showed no significant change](tutor-less-pbl-large-classroom-improves-generic-problem-solving.md) — related
 - [PBL shows no statistically significant effect on nursing students' problem solving compared with traditional lectures (ES=0.39, p=.11).](pbl-no-significant-effect-problem-solving.md) — reports the opposite
 - [Prevailing opinion among SCRUM pilot-group respondents was that communication skills (82%), teamwork skills (77%) and presentation skills (73%) improved after completing the course.](scrum-pilot-perceived-soft-skill-improvements.md) — related

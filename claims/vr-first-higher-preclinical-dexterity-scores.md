@@ -43,8 +43,9 @@ Randomized comparison of 20 students per group (40 analyzed) in preclinical endo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students trained with simulated patients before bedside teaching scored significantly better on the final practical examination than students trained in reverse order](simulation-first-better-final-exam-pain-medicine.md) — the general claim this finding bears on, with the studies behind it
 - [Simulator-based performance metrics are comparable between students trained before versus after artificial-tooth practice](simulator-metrics-comparable-between-groups.md) — related
 - [Students who complete VR haptic simulator training before artificial-tooth practice report lower stress before and after access cavity preparation than students who start with artificial teeth](vr-first-lower-stress-artificial-teeth.md) — related
 - [Students who train on the VR haptic simulator first report higher self-confidence in performing access cavity preparation and managing procedural challenges](vr-first-higher-self-confidence.md) — related

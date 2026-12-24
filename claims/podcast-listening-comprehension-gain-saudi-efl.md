@@ -44,11 +44,12 @@ Independent-sample t-test comparing 25 experimental-group and 21 control-group f
 
 ## Discussion
 
-
 ## Learner Variables
 - [Oral Language](../learner-variables/oral-language.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Students taught with digital stories scored higher on achievement measures than students taught with other methods, by an average of 0.75 standard deviations across 45 studies](digital-story-high-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Mobile podcast-based listening practice reduces EFL learners' listening anxiety more than desktop computer-based practice](mobile-podcasts-reduce-listening-anxiety.md) — related
 - [Student-produced mobile podcasts showed good uptake among Saudi EFL learners, with most listening to most episodes](podcast-uptake-student-produced-channel.md) — related
 - [The podcast group significantly outperformed the control group on the listening comprehension post-test](podcast-group-outperformed-control-listening-posttest.md) — possibly the same claim (merge candidate)

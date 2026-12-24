@@ -65,6 +65,78 @@
         [
           "students-criticize-inquiry-worksheets-low-thinking",
           "~"
+        ],
+        [
+          "minimal-guidance-less-effective-for-novices",
+          "+"
+        ],
+        [
+          "expertise-reversal-effect",
+          "~"
+        ],
+        [
+          "implicit-scaffolding-supports-immediate-exploration",
+          "~"
+        ],
+        [
+          "cscl-simulation-conceptual-change-cognitive-engagement",
+          "~"
+        ],
+        [
+          "inquiry-advance-organizer-improves-problem-solving",
+          "+"
+        ],
+        [
+          "stage-level-n-gain-inquiry-ao",
+          "+"
+        ],
+        [
+          "video-modeling-improves-inquiry-products-training",
+          "~"
+        ],
+        [
+          "significant-difference-among-inquiry-levels-2-3-4-process-skills",
+          "+"
+        ],
+        [
+          "guidance-moderates-digital-inquiry",
+          "~"
+        ],
+        [
+          "scaffolding-added-value-partly-supported",
+          "~"
+        ],
+        [
+          "prior-knowledge-moderates-scaffolding-effectiveness",
+          "~"
+        ],
+        [
+          "guided-inquiry-class-higher-physics-posttest-than-cubing",
+          "+"
+        ],
+        [
+          "student-led-inquiry-least-effective-instructional-element",
+          "+"
+        ],
+        [
+          "assimilators-gain-most-vr-guided-exploration",
+          "~"
+        ],
+        [
+          "inksurvey-sims-scaffolded-gains",
+          "+"
+        ],
+        [
+          "structuring-discovery-process-effects",
+          "~"
+        ],
+        [
+          "model-progression-complexity-boundary",
+          "~"
+        ],
+        [
+          "modelling-examples-no-effect-complex-diagnostic-strategy",
+          "-"
         ]
       ]
     },
@@ -207,6 +279,10 @@
         [
           "agent-enacted-conflict-shifts-design-thinking",
           "-"
+        ],
+        [
+          "diy-digital-learning-hits-wall",
+          "+"
         ]
       ]
     },
@@ -269,6 +345,34 @@
         [
           "expertise-reversal-writing-journal-prompts-fading",
           "+"
+        ],
+        [
+          "scaffolding-customization-fading-adding-highest",
+          "+"
+        ],
+        [
+          "adaptive-fading-lab-delayed-transfer-advantage",
+          "+"
+        ],
+        [
+          "fading-out-prompts-beat-permanent-prompts",
+          "+"
+        ],
+        [
+          "within-teacher-performance-trajectories-as-scaffolds-faded",
+          "~"
+        ],
+        [
+          "fading-pace-effect-depends-on-prior-knowledge",
+          "~"
+        ],
+        [
+          "fading-collaborative-argumentation-mixed-results",
+          "~"
+        ],
+        [
+          "fading-external-scripts-mixed-effects",
+          "~"
         ]
       ]
     }

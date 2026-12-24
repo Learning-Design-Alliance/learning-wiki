@@ -29,6 +29,14 @@
         [
           "learning-disability-feedback-lowered-expectations",
           "~"
+        ],
+        [
+          "teacher-expectations-raise-junior-high-academic-achievement",
+          "+"
+        ],
+        [
+          "teacher-expectation-interventions-student-achievement-synthesis",
+          "~"
         ]
       ]
     },
@@ -43,6 +51,52 @@
         [
           "reading-failure-fixed-ability-attribution",
           "+"
+        ],
+        [
+          "person-praise-indirect-performance-via-motivation",
+          "~"
+        ],
+        [
+          "feedback-manner-main-effect-motivation-gap-closes-with-praise",
+          "~"
+        ],
+        [
+          "process-praise-toddlers-predicts-achievement-via-incremental-frameworks",
+          "+"
+        ],
+        [
+          "person-praise-induces-fixed-mindset",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "funds-of-knowledge-research-raises-teacher-expectations",
+      "question": "Does learning about learners' homes change how educators read their students, and does it reach the students?",
+      "members": [
+        [
+          "home-visits-shift-teacher-views-of-culture-to-dynamic-process",
+          "+"
+        ],
+        [
+          "teacher-researcher-difficulties-eased-by-reflective-labs",
+          "~"
+        ],
+        [
+          "pthv-home-visit-reduces-disciplinary-incidents",
+          "+"
+        ],
+        [
+          "pthv-home-visits-improve-attendance-slightly",
+          "~"
+        ],
+        [
+          "pthv-home-visit-math-gain-no-ela-difference",
+          "~"
+        ],
+        [
+          "home-visits-rare-and-lowest-rated",
+          "~"
         ]
       ]
     }

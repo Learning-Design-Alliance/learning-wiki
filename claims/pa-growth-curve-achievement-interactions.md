@@ -43,8 +43,9 @@ Random-intercept growth curve models fitted to all waves of school-level archiva
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Positive Action schools scored significantly higher on reading TerraNova and math and reading HCPS II at one-year post trial](pa-hawaii-school-achievement-one-year-post-trial.md) — a narrower finding that bears on this claim
 - [Positive Action schools showed significantly lower absenteeism than control schools at posttest and one-year post trial](pa-school-absenteeism-reduction.md) — related
 - [Growth models indicated significantly reduced retentions (IRR = 0.74) and marginally fewer suspensions in PA schools where matched paired t-tests did not](pa-suspension-retention-mixed-evidence.md) — related

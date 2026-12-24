@@ -63,8 +63,9 @@ Simulation of the three-prompt model under the same conditions yielded "Forty-si
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Higher-quality prompt engineering skills predict the quality of LLM output in goal-directed use of generative AI tools](prompt-engineering-skill-predicts-llm-output-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Distributing the three prompts among four AIs, each assigned the step it performed best, raised MCQ prototype acceptance further](distributing-prompts-among-ais-mcq.md) — related
 - [In the one-step model, learning objectives as input yielded a higher proportion of acceptable MCQs than textbook fragments, but input type made no essential difference in the multi-step model](input-type-learning-objectives-vs-textbook.md) — related
 - [The example-based one-step model produced about half acceptable MCQs in series, with minor correction raising example-based acceptance by 15%](mcq-series-example-based-acceptance.md) — related

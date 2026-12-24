@@ -45,8 +45,9 @@ A classroom experiment with the Fractions Tutor randomly assigned 230 analysed 4
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](interleaving-improves-inductive-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Interleaved practice outperformed blocked practice across eight STEM classrooms](interleaving-beats-blocking-across-stem-classes.md) — a broader claim this one bears on
 - [Interleaved practice yields better category learning than blocked practice, and students who chose to interleave new material also scored higher than those who chose to block it](interleaving-effect-category-learning-paintings.md) — a broader claim this one bears on
 - [Interleaving benefits transfer to novel items from a learned category, with effect sizes of up to 0.66](interleaving-transfer-benefit-meta-analysis.md) — a broader claim this one bears on
@@ -65,6 +66,6 @@ A classroom experiment with the Fractions Tutor randomly assigned 230 analysed 4
 - [Interleaving task types while blocking graphical representations promotes learning with multiple graphical representations more than interleaving representations while blocking task types](interleave-task-types-block-representations.md) — reports the opposite
 - [Interleaving graphical representations (while moderately interleaving task types) enhances students' benefit from multiple graphical representations](interleaving-graphical-representations-enhances-benefit.md) — related
 - [Students in multiple graphical representation conditions show greater adjusted delayed post-test gains than students in the single representation condition.](mgr-condition-delayed-posttest-association.md) — related
-- [Prior knowledge moderates the benefit of interleaved practice: learners with lower pretest scores gained more from interleaving](prior-knowledge-moderates-interleaving.md) — related
+- [In one experiment, an exploratory correlation suggests that learners with lower prior knowledge benefit more from interleaved practice](prior-knowledge-moderates-interleaving.md) — related
 - [Interleaving task types while blocking representations outperforms interleaving representations on representational knowledge effectiveness](int-types-beats-int-reps-representational-effectiveness.md) — related
 - [Interleaving task types yields more efficient representational knowledge than interleaving representations](int-types-representational-efficiency-advantage.md) — related

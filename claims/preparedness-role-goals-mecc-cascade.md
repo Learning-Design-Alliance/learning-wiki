@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Trainees feel more ready to cascade MECC training when delivery fulfils their role and goals they helped set, and many attendees are not prepared to become trainers
-description: Trainees feel more ready to cascade MECC training when delivery fulfils their role and goals they helped set, and many attendees are not prepared to become trainers
+title: "People trained to pass on MECC training feel readier to deliver it when it fits their role and strategic goals, and are less motivated by goals imposed on them"
+description: "People trained to pass on MECC training feel readier to deliver it when it fits their role and strategic goals, and are less motivated by goals imposed on them"
 id: preparedness-role-goals-mecc-cascade
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-22
 sources:
   - id: nichol-beth-2026
     resource: "https://doi.org/10.1111/bjhp.70076"
@@ -21,11 +20,11 @@ sources:
     rigour: 3
 ---
 
-# Trainees feel more ready to cascade MECC training when delivery fulfils their role and goals they helped set, and many attendees are not prepared to become trainers
+# People trained to pass on MECC training feel readier to deliver it when it fits their role and strategic goals, and are less motivated by goals imposed on them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Many MECC TtT attendees showed no intention of delivering training, and readiness to deliver was greater when training fulfilled their role and leadership-set strategic goals, especially with active involvement in planning and goal setting. [→ Nichol Beth 2026](#nichol-beth-2026)
@@ -41,6 +40,20 @@ Nichol Beth, Rodrigues Angela M., Audsley Sarah, Haste Anna, Tang Mei Yee, Robso
 Qualitative Framework Method analysis of interviews with 21 participants and post-survey free text (n = 373, 72% response rate) found that "Individuals felt more ready to deliver MECC training if it helped to fulfil their role and achieve strategic goals"; imposed goals were less motivating.
 
 > "Individuals felt more ready to deliver MECC training if it helped to fulfil their role and achieve strategic goals that were set by leadership and management. Active involvement in the planning and goal setting for MECC training delivery created more motivation and preparedness to deliver MECC training than if goals were imposed onto them."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do new trainers pass the training on more when their role, their time and their organisation support it?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **5 distinct studies** (3 qualitative, 2 design), `q1`–`q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Nichol Beth 2026](https://doi.org/10.1111/bjhp.70076) | q2 · qualitative · r3 | i? | this claim; [Active involvement in tailoring MECC training content builds ownership that facilitates ca](ownership-tailoring-facilitates-cascade.md) (supports) |
+| [Lord Kathryn 2017](https://doi.org/10.1136/bmjopen-2017-017759) | q1 / q2 · design · r2 | i? | [In three areas where attendees had trained colleagues no carers received START, with set-u](start-implementation-barriers-time-and-resources.md) (supports); [Admiral nurses, who do not usually supervise other staff, were unable to cascade START and](admiral-nurses-unable-to-cascade-start.md) (supports) |
+| [Mayrhofer A 2016](https://doi.org/10.1186/s12904-016-0081-z) | q1 / q2 · design · r2 | i? | [Care homes with stable leadership and staffing trained significantly more learners than un](care-home-stability-associated-with-training-uptake.md) (supports); [Training uptake was greater when teaching could be integrated with trainers' everyday work](workflow-integrated-teaching-greater-engagement.md) (supports); [Expert facilitator support alone did not predict programme uptake and could not compensate](facilitation-alone-insufficient-for-uptake.md) (qualifies) |
+| [Lim Hooi Min 2022](https://doi.org/10.1371/journal.pone.0274771) | q1 · qualitative · r3 | i? | [Receivers' confidence in cascading newly learned eLearning knowledge to colleagues increas](cascading-knowledge-confidence-and-institutional-barriers.md) (supports) |
+| [Saguin Emeric 2024](https://doi.org/10.1186/s12909-024-06491-y) | q2 · qualitative · r2 | i? | [Trainers report financial incentives, partner choice, institutional recognition and dedica](trainer-reported-motivators-and-barriers-pfa-o.md) (supports) |
+<!-- synthesis:end -->
 
 ## Discussion
 

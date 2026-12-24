@@ -30,7 +30,7 @@ sources:
 # Cooperative Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 109 claims (71 for, 37 mixed, 1 against) · 102 studies (56 causal, 24 quant-synthesis, 7 review, 6 design, 4 associational, 4 theoretical, 1 qualitative), `q1`–`q4` · 38 of 102 report an effect size · 90 claims rest on one study
+> **Evidence** · 111 claims (71 for, 39 mixed, 1 against) · 104 studies (56 causal, 25 quant-synthesis, 8 review, 6 design, 4 associational, 4 theoretical, 1 qualitative), `q1`–`q4` · 39 of 104 report an effect size · 92 claims rest on one study
 
 ## Description and scope
 
@@ -97,6 +97,12 @@ Ask for three facts when the brief omits them: **the learners' age and experienc
 - *Does structured cooperative group work raise achievement more than individualistic, competitive or traditional whole-class instruction?* [Cooperative Learning Improves Achievement](../claims/cooperative-learning-improves-achievement.md) [+S]
 - *Which structure matters: group rewards tied to each member's learning, assigned roles, or interdependence of any kind?* [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](../claims/cooperative-learning-group-rewards-and-individual-accountability.md) [+M]
 - *Does structured peer tutoring, a paired form of cooperative work, raise achievement, and does its structure matter?* [Peer Tutoring Improves Achievement](../claims/peer-tutoring-improves-achievement.md) [+S]
+- *Does cooperative learning raise mathematics achievement more than traditional teaching?* [Cooperative learning produces a medium, positive, significant effect on mathematics achievement compared with traditional methods (d++ = 0.59)](../claims/cooperative-learning-medium-positive-effect-math-achievement.md) [+M]
+- *Does the jigsaw method raise achievement over ordinary or individual teaching?* [The jigsaw classroom overall leads to positive effects, but findings vary depending on the academic subjects and psychosocial variables measured](../claims/jigsaw-overall-positive-effects-vary-by-subject-and-variable.md) [~M]
+- *Should groups mix learners of different ability or put similar learners together?* [A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning](../claims/heterogeneous-teams-more-benefits-than-homogeneous.md) [~W]
+- *How large should a cooperative group be?* [In engineering and technology courses, small-group learning showed larger average gains over lecture in studies with self-selected or random groups than in those with ability groups, and with groups of three to five than with pairs](../claims/group-formation-and-size-moderate-small-group-effects.md) [~W]
+- *Does cooperative learning improve learners' social and teamwork skills?* [Cooperative learning techniques in university classrooms improve teamwork social skills overall, while students in traditionally organised group work significantly decline in total score, self-assertion and imparting information](../claims/cooperative-learning-improves-teamwork-social-skills-university.md) [+W]
+- *Does learning in cooperative or collaborative groups improve critical thinking?* [Collaborative problem-solving significantly improves students' critical thinking overall (ES = 0.82)](../claims/collaborative-problem-solving-improves-critical-thinking-overall.md) [+W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -113,7 +119,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 
 - [Active learning improves exam performance.](../claims/active-learning-improves-exam-performance.md) [+S] — partly checked: 1 of 2 entries pass, the rest could not be confirmed (abstract)
 - [Feedback is most effective at task and process levels.](../claims/feedback-most-effective-at-task-and-process-levels.md) [+M] — not settled: the text available could not confirm the entries (abstract)
-- [Collaborative Learning Improves Outcomes](../claims/collaborative-learning-improves-outcomes.md) [+M]
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](../claims/collaborative-learning-improves-outcomes.md) [+M]
 - [Cooperative Learning Improves Achievement](../claims/cooperative-learning-improves-achievement.md) [+M]
 - [Research in language classes suggested cooperative learning was better than whole-class instruction for language skills and produced more student turns than teacher-centered classes](../claims/cooperative-learning-language-class-outcomes.md) [+W] — attached 2026-10-07 from Kluge (1999), which proposed "Nine key elements structuring a cooperative lesson".
 - [Three practitioner digests report, second-hand, Johnson and Johnson's finding that cooperative learning tends to promote higher achievement than competitive and individualistic learning across ages, subjects, and types of learning](../claims/cooperative-learning-higher-achievement-than-competitive-individualistic.md) [+W] — attached 2026-10-07 from Kluge (1999), which proposed "Nine key elements structuring a cooperative lesson".
@@ -141,7 +147,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Two pre-school teachers who had doubted group work for young children spoke positively of it after an eight-week cooperative learning programme](../claims/teacher-attitudes-toward-cooperative-learning-improve-after-implementation.md) [+W] — attached 2026-11-03 from Kamuran Tarım (2015), which proposed "Establish social skill standards — active listening, happy talk and participation of each child — before cooperative group work with young children".
 - [Students taught with the TGT cooperative learning model scored higher on a physics test overall than students taught conventionally, but only those with high motivation showed the advantage](../claims/tgt-higher-physics-outcomes-than-conventional.md) [~W] — attached 2026-11-03 from Nadrah et al. (2017), which proposed "Teams Games Tournament five-stage structure"; tests this page's relationship.
 - [Classes taught with Numbered Heads Together had somewhat larger gains in mathematical creative thinking than conventionally taught classes, though they also started higher](../claims/nht-improves-mathematical-creative-thinking.md) [+W] — attached 2026-11-03 from Lince (2016), which proposed "Numbered Heads Together cooperative learning structure with numbered group members and random caller".
-- [In one high-ranking school, a Numbered Heads Together class had a slightly higher normalized gain in mathematical creative thinking than a conventional class (0.50 against 0.44)](../claims/nht-higher-normalized-gain-than-conventional.md) [+W] — attached 2026-11-03 from Lince (2016), which proposed "Use NHT cooperative learning as an alternative model to enhance mathematical creative thinking ability"; tests this page's relationship.
+- [In one high-ranking school, a Numbered Heads Together class had a slightly higher normalized gain in mathematical creative thinking than a conventional class (0.50 against 0.44)](../claims/nht-improves-mathematical-creative-thinking.md) [+W] — attached 2026-11-03 from Lince (2016), which proposed "Use NHT cooperative learning as an alternative model to enhance mathematical creative thinking ability"; tests this page's relationship.
 - [Students who worked cooperatively for a full academic year reported greater gains in teamwork social skills than students who did so for one semester, in a comparison confounded with degree programme](../claims/cooperative-learning-duration-continuity-effect.md) [+W] — attached 2026-12-02 from Mendo-Lázaro S et al. (2018), which proposed "Sustain the use of cooperative methodology over time to develop teamwork social skills".
 - [Self-rated scores for all five cooperative learning elements and the global cooperation factor rose significantly from pre-test to post-test (d = 0.36 to 0.71) in one uncontrolled pre-post study](../claims/cooperative-learning-elements-increased-fidelity.md) [+W] — attached 2026-12-02 from Sergio Rivera-Pérez et al. (2021), which proposed "Cooperative learning structured around five basic elements: interpersonal skills, group processing, positive interdependence, promotive interaction and individual accountability".
 - [University students in structured cooperative learning groups reported higher learning goals at posttest than students in non-randomised traditional group-work classes](../claims/cooperative-learning-raises-learning-goals.md) [+W] — attached 2026-12-10 from Mendo-Lázaro S et al. (2022), which proposed "Structured cooperative learning programme: small heterogeneous teams, high-interdependence techniques and active teacher monitoring".
@@ -221,7 +227,7 @@ This pattern is scoped to small-group work where each member's individual learni
 - [Bhutanese grade 11 and 12 teachers and students most often named large classes in small rooms, then an overfull syllabus, as what limits Kagan cooperative learning structures](../claims/class-size-space-top-kcls-barrier.md) [~W]
 - [Nigerian senior secondary students taught quadratics for four weeks with team assisted individualisation or framing grids reported more positive mathematics attitudes than students taught by chalk and talk](../claims/tai-framing-more-effective-than-traditional-method-attitudes.md) [+W]
 - [About one in six Bhutanese grade 11 and 12 students said that stronger teammates dominate the task in Kagan cooperative learning teams](../claims/high-achiever-dominance-student-resistance-kcls.md) [-W]
-- [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics understanding than a conventionally taught group, but not five weeks after it stopped](../claims/tgt-improves-mathematics-understanding.md) [+W]
+- [In one trial, Grade 11 students taught with Teams-Games-Tournament score higher in mathematics understanding after five weeks than a conventionally taught group](../claims/tgt-improves-mathematics-understanding.md) [+W]
 - [Five weeks after cooperative Teams-Games-Tournament lessons stopped, Grade 11 students' lead over a conventionally taught group in mathematics understanding and communication had gone](../claims/tgt-gains-not-sustained-after-withdrawal.md) [~W]
 
 ## Related Patterns
@@ -431,7 +437,7 @@ The authors organize laboratory work so that "cooperative learning is implemente
 
 ### Claims
 
-- [Collaborative Learning Improves Outcomes](../claims/collaborative-learning-improves-outcomes.md) [+M]
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](../claims/collaborative-learning-improves-outcomes.md) [+M]
 - [Cooperative Learning Improves Achievement](../claims/cooperative-learning-improves-achievement.md) [+M]
 - [Small-group learning improves undergraduate STEM achievement](../claims/small-group-learning-improves-stem-achievement.md) [+M]
 

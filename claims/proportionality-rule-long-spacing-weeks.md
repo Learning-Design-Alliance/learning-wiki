@@ -9,7 +9,6 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 1980
-source_checked: 2026-12-05
 sources:
   - id: glenberg-1980
     resource: "https://doi.org/10.3758/bf03213772"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 1980 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1980 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` After a short retention interval, recall of between-lists repeated words with 0-day spacing (.42) exceeded recall of words with 7-day spacing (.24); after a 7-day retention interval this reversed, with .06 vs .14. [→ Glenberg 1980](#glenberg-1980)
@@ -38,14 +37,15 @@ Glenberg, A. M., & Lehmann, T. S. (1980). Spacing repetitions over 1 week. Memor
 
 `q3 · i?` · `causal · r2`
 
-Experiment 1, a controlled incidental-learning experiment with 48 subjects in four between-subjects conditions (0-0, 0-7, 7-0, 7-7), free recall tested. The spacing x retention interval interaction was significant [F(1,44) = 25.72], showing "significantly greater than recall" for short spacing at short retention intervals and the reverse at long retention intervals.
+Experiment 1, a controlled incidental-learning experiment with 48 subjects in four between-subjects conditions (0-0, 0-7, 7-0, 7-7), free recall tested. The spacing x retention interval interaction was significant [F(1,44) = 25.72], with recall significantly greater after short spacing than after long spacing at the short retention interval, and the reverse at the long retention interval.
 
 > "After a a-day retention inter­val, recall of items with a-day between-lists spacings (.42) was significantly greater than recall of items with 7-day between-lists spacings (.24) [t(22) =4.06, SE = 1.37]. After a 7-day retention interval, recall after a-day between-lists spacings (.06) was significantly inferior to recall after 7-day between-lists spacings (.14) [t(22) = -3.11, SE = .78]."
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The optimal interstudy interval increases as the retention interval increases](optimal-isi-increases-with-retention-interval.md) — the general claim this finding bears on, with the studies behind it
 - [Recall of between-lists repeated words matched two-independent-representations predictions at short retention intervals but exceeded independence after long retention intervals](independence-to-nonindependence-between-lists-recall.md) — related
 - [When the orienting task prevented interitem associations, the within-list lag effect was significant in immediate recall of the latest list and absent after a 1-day interval, though the interaction only approached significance; the absence was not a floor effect](lag-effect-eliminated-long-retention-no-associations.md) — related
 - [A within-list lag effect appeared in almost every list, at retention intervals up to 7 days, when the orienting task allowed interitem associations, contrary to what a context-only retrieval account predicts for that condition](within-list-lag-persists-with-interitem-associations.md) — related

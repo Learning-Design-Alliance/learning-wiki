@@ -62,8 +62,17 @@ The review reports a systematic review commissioned by the ILCOR task force find
 
 ## Discussion
 
-
 ## Related Claims
+
+- [RCDP training yields significantly higher immediate post-training forceps operation scores than traditional teaching among G&O residents](rcdp-higher-immediate-forceps-scores.md) — the general claim this finding bears on, with the studies behind it
+
+- [In one randomized trial, skill declined more after rapid cycle deliberate practice than after traditional training](rcdp-greater-skill-decay-than-ttm.md) — the general claim this finding bears on, with the studies behind it
+
+- [Neither RCDP nor TRD is meaningfully better than the other for improving teamwork knowledge or team performance in interprofessional pediatric emergency department simulation training](rcdp-vs-trd-no-meaningful-difference.md) — the general claim this finding bears on, with the studies behind it
+
+- [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — the general claim this finding bears on, with the studies behind it
+
+- [Stop-and-go debriefing shows no significant difference from post-scenario debriefing in skill acquisition at four weeks in medical simulation training](stop-and-go-debriefing-no-skill-acquisition-difference.md) — the general claim this finding bears on, with the studies behind it
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
 - [Just-in-time e-learning boosters immediately before procedures improved neonatal intubation knowledge and some performance measures](jit-elearning-booster-improves-intubation-knowledge-performance.md) — related
 - [RCDP simulation sessions were perceived as psychologically safe by almost all participants, regardless of the number of facilitators present](rcdp-psychological-safety-high.md) — related

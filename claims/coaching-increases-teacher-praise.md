@@ -43,6 +43,20 @@ Review synthesis of the Results section: studies using teacher praise as a depen
 
 > "Over half of the studies reviewed concentrated on coaching to increase teacher praise. In each study, teacher praise increased with the support of the coaching intervention. In addition to teacher praise, one study found an increase in the use of higher level questioning and a decrease in general, nonspecific praise."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does training or coaching teachers in classroom management raise how often they praise students?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q4`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Carmouche 2018 | q2 · review · r3 | i? | this claim |
+| [Debra Kamps 2015](https://doi.org/10.1177/1098300714565244) | q3 · causal · r2 | i? | [CW-FIT significantly increases teacher praise and attention to appropriate behaviors](cw-fit-increases-teacher-praise.md) (supports) |
+| wills-2018-praise | q4 · causal · r2 | i3; i? | [CW-FIT substantially increases teacher praise statements but shows no statistically signif](cw-fit-increases-teacher-praise-not-reprimands.md) (supports) |
+| [Maureen A. Conroy 2019](https://doi.org/10.17105/spr-2018-0003.v48-1) | q3 · causal · r2 | i? | [BEST in CLASS significantly increased teachers' observed use of rules, precorrection, oppo](best-in-class-increased-teacher-instructional-practices.md) (supports) |
+| [Owens et al. 2017](https://doi.org/10.1007/s12310-017-9217-4) | q3 · causal · r2 | i? | [Teachers in both consultation conditions showed significant improvement over time in label](consultation-improves-teacher-classroom-management-both-conditions.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 ## Related Claims

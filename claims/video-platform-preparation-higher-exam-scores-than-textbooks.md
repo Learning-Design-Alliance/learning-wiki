@@ -43,8 +43,9 @@ Randomized controlled comparison of 44 completing students (23 control, 21 exper
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students given multimedia pre-lectures scored almost 6 points higher than textbook-only students on an immediate assessment of economics concepts](multimedia-prelectures-higher-immediate-assessment.md) — the general claim this finding bears on, with the studies behind it
 - [Preparation time correlated with exam accuracy in the textbook group but not in the video group](prep-time-accuracy-correlation-group-specific.md) — related
 - [Preparation time did not differ significantly between video-platform and textbook groups, though a trend toward less time favored the video group](preparation-time-trend-not-significant.md) — related
 - [Video-platform students made significantly fewer incorrect exam choices than textbook-prepared students](video-group-fewer-incorrect-choices.md) — related

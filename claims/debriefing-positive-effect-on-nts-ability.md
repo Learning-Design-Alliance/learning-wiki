@@ -44,8 +44,9 @@ The review reports, from its synthesis of included studies, that 43% underwent p
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that embedded analytics, timely feedback, and structured reflection strengthen conceptual consolidation and learning gains](analytics-feedback-reflection-strengthen-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 - [NTS training improves observable team behavioural performance in EDs, including more frequent closed-loop communication, clearer role allocation and prioritisation, improved situational awareness, and higher teamwork ratings (moderate certainty).](nts-training-improves-ed-team-behaviours.md) — related
 - [NTS training for emergency department professionals is associated with consistent pre- to post-training improvements in knowledge, teamwork attitudes, and self-confidence (low to moderate certainty).](nts-training-improves-ed-learning-outcomes.md) — related
 - [The authors assert meta-debriefing can be adapted to debriefers' needs at any stage of their professional development journey, though its explicit role remains underexplored](meta-debriefing-adaptable-across-development-stages.md) — related

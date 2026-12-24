@@ -29,6 +29,82 @@
         [
           "argumentation-quality-associated-with-reasoning-self-regulation-co-occurrence",
           "~"
+        ],
+        [
+          "debate-increased-dental-students-topic-knowledge",
+          "~"
+        ],
+        [
+          "dvz-improves-argumentation-writing",
+          "+"
+        ],
+        [
+          "debate-plus-srsd-no-significant-group-by-time-effect-on-writing",
+          "-"
+        ],
+        [
+          "academic-controversy-outperforms-lecture-tuce-macroeconomics",
+          "+"
+        ],
+        [
+          "claims-counterarguments-predict-delayed-dck",
+          "~"
+        ],
+        [
+          "socio-scientific-content-knowledge-gains-pre-post",
+          "~"
+        ],
+        [
+          "dialogic-practice-social-to-individual-gains",
+          "~"
+        ],
+        [
+          "im-dialogue-raises-counterargument-usage-both-domains",
+          "+"
+        ],
+        [
+          "delayed-dck-gains-argumentation-intervention",
+          "~"
+        ],
+        [
+          "cde-modules-increase-content-knowledge-and-argumentation-skill-regardless-of-infusion",
+          "-"
+        ],
+        [
+          "argumentation-infusion-lower-content-knowledge-achievement",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "debate-improves-efl-critical-thinking-skills",
+      "question": "Does debating or discussing controversial issues build critical thinking more than lectures or ordinary lessons?",
+      "members": [
+        [
+          "debate-outperforms-control-ct-and-speaking",
+          "+"
+        ],
+        [
+          "dvz-improves-critical-thinking-post-test",
+          "+"
+        ],
+        [
+          "controversial-religious-issues-improve-critical-thinking",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "wsdc-debate-improves-efl-speaking-skill",
+      "question": "Does debating make second-language learners speak better, or more willingly?",
+      "members": [
+        [
+          "dvz-improves-speaking-skills",
+          "~"
+        ],
+        [
+          "debate-and-pi-increase-esl-wtc",
+          "~"
         ]
       ]
     }

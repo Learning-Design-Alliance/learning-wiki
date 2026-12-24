@@ -52,6 +52,6 @@ Meta-analytic moderator result reported in the article's abstract summary: probl
 - [Learning through the experience of solving problems can build both content knowledge and thinking strategies](problem-experience-builds-content-and-thinking-strategies.md) — a broader claim this one bears on
 - [Guidance during initial problem solving does not translate into better learning from subsequent instruction](initial-guidance-does-not-improve-learning-from-instruction.md) — related
 - [Long video-based modelling examples did not improve diagnostic strategy knowledge, skills, self-efficacy, or cognitive load relative to independently practising in a computer simulation](modelling-examples-no-effect-complex-diagnostic-strategy.md) — related
-- [Example-first conditions outperformed problem-first conditions on an immediate circuit test](worked-example-problem-sequences.md) — related
+- [Example-first practice beat problem-first practice on an immediate test in one experiment, while another found no overall difference between the orders](worked-example-problem-sequences.md) — related
 - [Instructional support has a moderate positive effect on diagnostic competences in higher education (g = 0.39)](instructional-support-moderate-effect-diagnostic-competences.md)
 - [The review reports improved diagnostic accuracy from teaching both analytic and nonanalytic reasoning strategies](combined-reasoning-strategies-diagnostic-accuracy.md) — related

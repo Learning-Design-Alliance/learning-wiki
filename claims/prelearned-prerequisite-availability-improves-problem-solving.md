@@ -41,6 +41,21 @@ In the author's randomized factorial experiment, groups with a minimum of new pr
 
 > "The four L groups performed better than the M groups on eachof the RandN prob lems (p <. 001 or . 01)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners who already hold the prerequisite knowledge do better on what comes next, and can a check of it tell you who will struggle?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (2 causal, 2 associational, 1 review, 1 qualitative), `q1`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Scandura 1966 | q3 · causal · r2 | i? | this claim; [Prerequisite practice improved problem solving only when prerequisite material preceded th](prerequisite-practice-helps-only-pc-order.md) (qualifies) |
+| White 1973 | q2 · review · r3 | i? | [Experimental sequence studies using the rigorous transfer method support hypothesized prer](rigorous-sequence-studies-support-hierarchies.md) (supports) |
+| [F. J. Kontur and N. B. Terry 2013](https://doi.org/10.48550/arxiv.1305.2213) | q2 · associational · r1 | i? | [Combined grades in the three prerequisite courses are the best available predictor of E&M ](prerequisite-grades-predict-em-exam-performance.md) (supports) |
+| Hesser 2016 | q2 · causal · r1 | i? | [Students underprepared in math who took chemistry with weekly support sessions scored belo](late-semester-underprepared-outperform-college-ready.md) (qualifies) |
+| [Valdemar Švábenský and Jan Vykopal 2018](https://doi.org/10.1145/3159450.3159454) | q2 · associational · r1 | i? | [A short prerequisite quiz predicted players' performance in one cybersecurity game but not](g2-model-not-significant-generalizability-limited.md) (qualifies) |
+| [Josephine C. Meyer 2022](https://doi.org/10.48550/arxiv.2202.05944) | q1 · qualitative · r2 | i? | [Some instructors report that prior quantum mechanics exposure is not a good indicator of s](prior-qm-exposure-not-performance-indicator.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

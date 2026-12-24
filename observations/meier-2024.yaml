@@ -1,0 +1,944 @@
+# Meier, Hesse, Abele, Renkl & Glogger-Frey (2024): self-explanation prompts about
+# the step just shown (retrospective) or the step to come (anticipatory), in video
+# modelling examples of car fault diagnosis. One experiment, three randomly
+# assigned groups, 67 automotive apprentices analysed.
+#
+# Partial eta squared has no sign; the direction of each effect is in its
+# interpretation or its means. Values printed as 0.000 are recorded as 0. The two
+# prior knowledge moderators were entered as continuous scores, so the boundaries
+# (1.68, -0.85, -0.98) are Johnson-Neyman points on the mean-centred score, not
+# group splits. The comparison of modelling examples with practice confounds
+# examples with prompts: the control group had neither.
+
+schema_version: 2
+
+study:
+  key: meier-2024
+  citation: Meier, J., Hesse, P., Abele, S., Renkl, A., & Glogger-Frey, I. (2024). Better self-explaining
+    backwards or forwards? Prompting self-explanation in video-based modelling examples for learning a
+    diagnostic strategy. Instructional Science, 52, 613–638.
+  doi: 10.1007/s11251-023-09651-7
+  design:
+    family: randomized-controlled-trial
+    design_detail: Experiment with three randomly assigned conditions, pre-test and post-test in two sessions
+      about 10 days apart, run in the apprentices' schools. The two example groups together are compared
+      with the control group (repeated-measures ANOVA and ANOVA); the two prompt groups are compared with
+      each other with two prior knowledge scores as continuous moderators, significant interactions explored
+      with the Johnson-Neyman procedure. The article does not say whether individuals or classes were
+      assigned.
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: anticipatory-prompts-lower-extraneous-load
+    bearing: supports
+    anchor: meier-2024
+  - claim: prior-knowledge-moderates-prompt-direction-self-efficacy
+    bearing: supports
+    anchor: meier-2024
+  - claim: prior-knowledge-moderates-prompt-direction-strategy-description
+    bearing: supports
+    anchor: meier-2024
+  - claim: self-explanation-prompts-before-instruction-most-effective
+    bearing: qualifies
+    anchor: meier-et-al-2024
+
+evidence_base:
+  unit: participants
+  size:
+    value: 67
+    unit: participants
+  additional_sizes:
+    - value: 78
+      unit: participants
+      note: apprentices who took part; 11 data sets were incomplete because of technical problems with
+        the survey software
+    - value: 46
+      unit: participants
+      note: apprentices in the two prompt groups, the sample for the prompt comparison
+  population:
+    description: Automotive apprentices (the article does not name the country; materials were in German
+      and the project was funded in Germany); 65 male and two female; German the first language of 57;
+      55 with an intermediate secondary certificate, seven with a university entrance qualification, five
+      with a lower secondary certificate.
+    age_or_stage: Vocational training
+    age:
+      unit: years
+      mean: 20.85
+      sd: 2.74
+  context:
+    setting: Computers in the apprentices' vocational schools during school hours; page-based online materials
+      with fixed maximum times
+    subject: Diagnosing car faults with a four-step cyclical strategy
+  arms:
+    - id: retrospective-prompts
+      description: 35 minutes of instructional videos and practice tasks on the strategy, then two video
+        modelling examples (22 short videos) of an expert diagnosing faults. After each video, a written
+        prompt to name and explain the step just completed; the correct answer was then shown.
+      size:
+        value: 21
+        unit: participants
+      elements:
+        - term: modelling examples
+        - term: retrospective self-explanation prompts
+      dose:
+        amount: 90
+        unit: minutes, learning phase two
+        detail: after 35 minutes of common instruction
+    - id: anticipatory-prompts
+      description: The same instruction and modelling examples. After each video, a written prompt to
+        name and explain the step that comes next; the correct answer was then shown.
+      size:
+        value: 25
+        unit: participants
+      elements:
+        - term: modelling examples
+        - term: anticipatory self-explanation prompts
+      dose:
+        amount: 90
+        unit: minutes, learning phase two
+        detail: after 35 minutes of common instruction
+      implementation_notes:
+        - In both prompt groups only about 50% of the prompts were answered in a meaningful way
+    - id: independent-diagnosis
+      description: The same instruction, then the same two faults diagnosed independently in the simulation,
+        with no modelling examples and no prompts.
+      size:
+        value: 21
+        unit: participants
+      dose:
+        amount: 90
+        unit: minutes, learning phase two
+        detail: after 35 minutes of common instruction
+
+comparisons:
+  - id: examples-vs-practice
+    kind: between-groups
+    index_arm:
+      - retrospective-prompts
+      - anticipatory-prompts
+    reference_arm: independent-diagnosis
+    description: Modelling examples with prompts of either kind (n = 46) against independent problem solving
+      (n = 21).
+  - id: anticipatory-vs-retrospective
+    kind: between-groups
+    index_arm: anticipatory-prompts
+    reference_arm: retrospective-prompts
+    description: Prompts about the coming step against prompts about the step just shown, within the same
+      modelling examples.
+  - id: pre-post-all
+    kind: within-subject-baseline
+    index_arm:
+      - retrospective-prompts
+      - anticipatory-prompts
+      - independent-diagnosis
+    description: Post-test against pre-test over all apprentices.
+
+observations:
+
+  - id: examples-strategy-description
+    sample:
+      value: 67
+      unit: participants
+    comparison_ref: examples-vs-practice
+    outcome:
+      construct: Conceptual knowledge of a diagnostic strategy
+      source_language: strategy description test
+      measure: Two open questions on how to troubleshoot and narrow down causes of a car fault
+      scale: 0-10 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention in session two, against the pre-test about 10 days
+        earlier
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.0
+      statistic: F(1, 65) = 0.004
+      p_value: '0.948'
+      model: Repeated-measures ANOVA, timepoint within and example condition between subjects; timepoint
+        by condition interaction
+      descriptives: examples 1.48 to 2.80; control 1.10 to 2.38
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: RM-ANOVA ... H1 Timepoint*Example Condition Strategy Description Test Score 1, 65 0.004
+      0.948 0.000
+    source_location: Table 4; means from Table 3
+
+  - id: examples-strategy-completion
+    sample:
+      value: 67
+      unit: participants
+    comparison_ref: examples-vs-practice
+    outcome:
+      construct: Application of steps of a diagnostic strategy
+      source_language: strategy completion test
+      measure: Carrying out or describing steps of the strategy in four scenarios, closed and open questions
+      scale: 0-47 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention in session two, against the pre-test about 10 days
+        earlier
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.022
+      statistic: F(1, 65) = 1.491
+      p_value: '0.227'
+      model: Repeated-measures ANOVA, timepoint within and example condition between subjects; timepoint
+        by condition interaction
+      descriptives: examples 16.52 to 25.33; control 15.14 to 22.00
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Strategy Completion Test Score 1, 65 1.491 0.227 0.022
+    source_location: Table 4; means from Table 3
+
+  - id: examples-first-diagnosis
+    sample:
+      value: 67
+      unit: participants
+    comparison_ref: examples-vs-practice
+    outcome:
+      construct: Skill in diagnosing car faults
+      source_language: first diagnosis in simulation
+      measure: One fault diagnosed in a computer simulation
+      scale: 0-4 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention in session two, against the pre-test about 10 days
+        earlier
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.108
+      statistic: F(1, 65) = 7.884
+      p_value: '0.007'
+      model: Repeated-measures ANOVA, timepoint within and example condition between subjects; timepoint
+        by condition interaction
+      descriptives: examples 1.24 to 1.22; control 0.38 to 1.43
+      interpretation: 'The authors say to disregard it: the control group started lower on this score,
+        F(1, 65) = 7.727, p = .007, and caught up'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: First Diagnosis Score 1, 65 7.884 0.007 0.108 ... Thus, these effects should be disregarded.
+    source_location: Table 4; means from Table 3
+
+  - id: examples-self-efficacy
+    sample:
+      value: 67
+      unit: participants
+    comparison_ref: examples-vs-practice
+    outcome:
+      construct: Self-efficacy for diagnosing car faults
+      source_language: self-efficacy
+      measure: Five self-rated items, Cronbach alpha 0.89
+      scale: 7-point scale
+      direction: higher-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention in session two, against the pre-test about 10 days
+        earlier
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.001
+      statistic: F(1, 65) = 0.086
+      p_value: '0.770'
+      model: Repeated-measures ANOVA, timepoint within and example condition between subjects; timepoint
+        by condition interaction
+      descriptives: examples 4.53 to 4.49; control 4.29 to 4.15
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: H2 Self-efficacy 1, 65 0.086 0.770 0.001
+    source_location: Table 4; means from Table 3
+
+  - id: examples-second-diagnosis
+    sample:
+      value: 67
+      unit: participants
+    comparison_ref: examples-vs-practice
+    outcome:
+      construct: Skill in diagnosing car faults
+      source_language: second diagnosis in simulation
+      measure: A second fault diagnosed in a computer simulation, post-test only
+      scale: 0-6 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention, session two; measured once
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.027
+      statistic: F(1, 65) = 1.797
+      p_value: '0.185'
+      model: ANOVA, example condition between subjects
+      descriptives: examples 0.83 (SD 1.06) vs control 0.48 (SD 0.81)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: ANOVA H1 Example Condition Second Diagnosis Score 1, 65 1.797 0.185 0.027
+    source_location: Table 4; means from Table 3
+
+  - id: examples-extraneous-load
+    sample:
+      value: 67
+      unit: participants
+    comparison_ref: examples-vs-practice
+    outcome:
+      construct: Extraneous cognitive load
+      source_language: extraneous load
+      measure: Self-rated items on the learning phase, Cronbach alpha 0.60
+      scale: 7-point scale
+      direction: lower-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention, session two; measured once
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.003
+      statistic: F(1, 65) = 0.181
+      p_value: '0.672'
+      model: ANOVA, example condition between subjects
+      descriptives: examples 3.41 (SD 1.35) vs control 3.27 (SD 1.10)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The authors' power analysis asked for N = 128 for this between-group ANOVA; data
+      collection stopped early because of school closures.
+    source_quote: Extraneous load 1, 65 0.181 0.672 0.003
+    source_location: Table 4; means from Table 3
+
+  - id: prompts-strategy-description
+    sample:
+      value: 46
+      unit: participants
+    comparison_ref: anticipatory-vs-retrospective
+    outcome:
+      construct: Conceptual knowledge of a diagnostic strategy
+      source_language: strategy description test
+      measure: Two open questions on how to troubleshoot and narrow down causes of a car fault
+      scale: 0-10 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention in session two, against the pre-test about 10 days
+        earlier
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.005
+      statistic: F(1, 40) = 0.192
+      p_value: '0.663'
+      model: Repeated-measures ANOVA, timepoint within and prompt condition between subjects, mean-centred
+        prior knowledge scores as continuous factors; timepoint by condition interaction
+      descriptives: anticipatory 1.48 to 2.96; retrospective 1.48 to 2.62
+    moderators:
+      reported:
+        - variable: Prior knowledge (diagnosis-relevant reception competence, DRC)
+          relationship: Anticipatory prompts gave larger gains for learners more than 1.68 points above
+            the mean
+          source_quote: for learners with mean-centered DRC test scores larger than 1.68, that is, the
+            higher prior knowledge participants, retrospective prompts had detrimental effects and anticipatory
+            prompts had beneficial effects on the difference of strategy description test scores, t(42)
+            = 2.02, p = .05.
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Timepoint*Prompt Condition Strategy Description Test Score 1, 40 0.192 0.663 0.005
+    source_location: Table 6; means from Table 5
+
+  - id: prompts-strategy-completion
+    sample:
+      value: 46
+      unit: participants
+    comparison_ref: anticipatory-vs-retrospective
+    outcome:
+      construct: Application of steps of a diagnostic strategy
+      source_language: strategy completion test
+      measure: Carrying out or describing steps of the strategy in four scenarios, closed and open questions
+      scale: 0-47 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention in session two, against the pre-test about 10 days
+        earlier
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.056
+      statistic: F(1, 40) = 2.368
+      p_value: '0.132'
+      model: Repeated-measures ANOVA, timepoint within and prompt condition between subjects, mean-centred
+        prior knowledge scores as continuous factors; timepoint by condition interaction
+      descriptives: anticipatory 15.56 to 25.68; retrospective 17.67 to 24.90
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: RQ1 Strategy Completion Test Score 1, 40 2.368 0.132 0.056
+    source_location: Table 6; means from Table 5
+
+  - id: prompts-first-diagnosis
+    sample:
+      value: 46
+      unit: participants
+    comparison_ref: anticipatory-vs-retrospective
+    outcome:
+      construct: Skill in diagnosing car faults
+      source_language: first diagnosis in simulation
+      measure: One fault diagnosed in a computer simulation
+      scale: 0-4 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention in session two, against the pre-test about 10 days
+        earlier
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.008
+      statistic: F(1, 40) = 0.339
+      p_value: '0.564'
+      model: Repeated-measures ANOVA, timepoint within and prompt condition between subjects, mean-centred
+        prior knowledge scores as continuous factors; timepoint by condition interaction
+      descriptives: anticipatory 1.24 to 1.12; retrospective 1.24 to 1.33
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: RQ1 First Diagnosis Score 1, 40 0.339 0.564 0.008
+    source_location: Table 6; means from Table 5
+
+  - id: prompts-second-diagnosis
+    sample:
+      value: 46
+      unit: participants
+    comparison_ref: anticipatory-vs-retrospective
+    outcome:
+      construct: Skill in diagnosing car faults
+      source_language: second diagnosis in simulation
+      measure: A second fault diagnosed in a computer simulation, post-test only
+      scale: 0-6 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention, session two; measured once
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.05
+      statistic: F(1, 40) = 2.121
+      p_value: '0.153'
+      model: ANOVA, prompt condition between subjects, mean-centred prior knowledge scores as continuous
+        factors
+      descriptives: anticipatory 1.04 (SD 1.24) vs retrospective 0.57 (SD 0.75)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: ANOVA RQ1 Prompt Condition Second Diagnosis Score 1, 40 2.121 0.153 0.050
+    source_location: Table 6; means from Table 5
+
+  - id: prompts-self-efficacy
+    sample:
+      value: 46
+      unit: participants
+    comparison_ref: anticipatory-vs-retrospective
+    outcome:
+      construct: Self-efficacy for diagnosing car faults
+      source_language: self-efficacy
+      measure: Five self-rated items, Cronbach alpha 0.89
+      scale: 7-point scale
+      direction: higher-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention in session two, against the pre-test about 10 days
+        earlier
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.001
+      statistic: F(1, 40) = 0.045
+      p_value: '0.834'
+      model: Repeated-measures ANOVA, timepoint within and prompt condition between subjects, mean-centred
+        prior knowledge scores as continuous factors; timepoint by condition interaction
+      descriptives: anticipatory 4.56 to 4.47; retrospective 4.50 to 4.51
+    moderators:
+      reported:
+        - variable: Prior knowledge (diagnosis-relevant reception competence, DRC)
+          relationship: Retrospective prompts gave larger gains for learners more than 0.85 points below
+            the mean
+          source_quote: for participants with mean-centered DRC test scores lower than − 0.85, that is,
+            the lower prior knowledge participants, retrospective prompts had beneficial effects and anticipatory
+            prompts had detrimental effects in terms of difference in self-efficacy, t(42) = -2.02, p
+            = .05.
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: RQ2 Self-efficacy 1, 40 0.045 0.834 0.001
+    source_location: Table 6; means from Table 5
+
+  - id: prompts-extraneous-load
+    sample:
+      value: 46
+      unit: participants
+    comparison_ref: anticipatory-vs-retrospective
+    outcome:
+      construct: Extraneous cognitive load
+      source_language: extraneous load
+      measure: Self-rated items on the learning phase, Cronbach alpha 0.60
+      scale: 7-point scale
+      direction: lower-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention, session two; measured once
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.119
+      statistic: F(1, 40) = 5.394
+      p_value: '0.025'
+      model: ANOVA, prompt condition between subjects, mean-centred prior knowledge scores as continuous
+        factors
+      descriptives: anticipatory 3.01 (SD 1.16) vs retrospective 3.89 (SD 1.43)
+      interpretation: Lower with anticipatory prompts; the authors call this rather surprising, since
+        the materials looked the same in both conditions
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The authors' power analysis asked for N = 128 for this between-group ANOVA; data
+      collection stopped early because of school closures.
+    source_quote: RQ3 Extraneous Load 1, 40 5.394 0.025 0.119 ... we found that ECL was lower in the anticipatory
+      prompt group
+    source_location: Table 6; means from Table 5
+
+  - id: prompts-germane-load
+    sample:
+      value: 46
+      unit: participants
+    comparison_ref: anticipatory-vs-retrospective
+    outcome:
+      construct: Germane cognitive load
+      source_language: germane load
+      measure: Self-rated items on the learning phase, Cronbach alpha 0.84
+      scale: 7-point scale
+      direction: higher-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention, session two; measured once
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.004
+      statistic: F(1, 40) = 0.178
+      p_value: '0.675'
+      model: ANOVA, prompt condition between subjects, mean-centred prior knowledge scores as continuous
+        factors
+      descriptives: anticipatory 4.38 (SD 1.73) vs retrospective 4.55 (SD 1.73)
+    moderators:
+      reported:
+        - variable: Prior knowledge (diagnosis-relevant reception competence, DRC)
+          relationship: Retrospective prompts induced higher germane load for learners more than 0.98
+            points below the mean
+          source_quote: for lower prior knowledge participants (mean-centered DRC test scores < -0.98)
+            retrospective prompts induced a higher GCL than anticipatory prompts, t(42) = -2.02, p = .05.
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The authors' power analysis asked for N = 128 for this between-group ANOVA; data
+      collection stopped early because of school closures.
+    source_quote: RQ3 Germane Load 1, 40 0.178 0.675 0.004
+    source_location: Table 6; means from Table 5
+
+  - id: prompts-intrinsic-load
+    sample:
+      value: 46
+      unit: participants
+    comparison_ref: anticipatory-vs-retrospective
+    outcome:
+      construct: Intrinsic cognitive load
+      source_language: intrinsic load
+      measure: Self-rated items on the learning phase, Cronbach alpha 0.74
+      scale: 7-point scale
+      direction: contextual
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention, session two; measured once
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.0
+      statistic: F(1, 40) = 0.010
+      p_value: '0.921'
+      model: ANOVA, prompt condition between subjects, mean-centred prior knowledge scores as continuous
+        factors
+      descriptives: anticipatory 3.94 (SD 1.60) vs retrospective 4.05 (SD 1.68)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The authors' power analysis asked for N = 128 for this between-group ANOVA; data
+      collection stopped early because of school closures.
+    source_quote: RQ3 Intrinsic Load 1, 40 0.010 0.921 0.000
+    source_location: Table 6; means from Table 5
+
+  - id: prior-knowledge-interaction-strategy-description
+    sample:
+      value: 46
+      unit: participants
+    comparison_ref: anticipatory-vs-retrospective
+    outcome:
+      construct: Conceptual knowledge of a diagnostic strategy
+      source_language: strategy description test
+      measure: Two open questions on how to troubleshoot and narrow down causes of a car fault
+      scale: 0-10 points
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention in session two, against the pre-test about 10 days
+        earlier
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.098
+      statistic: F(1, 40) = 4.368
+      p_value: '0.043'
+      model: Repeated-measures ANOVA; timepoint by prompt condition by reception competence score interaction
+      interpretation: With more prior knowledge, anticipatory prompts gave larger gains than retrospective
+        ones; Johnson-Neyman boundary at a mean-centred score of 1.68
+    moderators:
+      reported:
+        - variable: Prior knowledge (diagnosis-relevant reception competence, DRC)
+          relationship: Anticipatory prompts gave larger gains for learners more than 1.68 points above
+            the mean
+          source_quote: for learners with mean-centered DRC test scores larger than 1.68, that is, the
+            higher prior knowledge participants, retrospective prompts had detrimental effects and anticipatory
+            prompts had beneficial effects on the difference of strategy description test scores, t(42)
+            = 2.02, p = .05.
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Timepoint*Prompt Condition*DRC Test Score Strategy Description Test Score 1, 40 4.368
+      0.043 0.098
+    source_location: Table 6 and Results text
+
+  - id: prior-knowledge-interaction-self-efficacy
+    sample:
+      value: 46
+      unit: participants
+    comparison_ref: anticipatory-vs-retrospective
+    outcome:
+      construct: Self-efficacy for diagnosing car faults
+      source_language: self-efficacy
+      measure: Five self-rated items, Cronbach alpha 0.89
+      scale: 7-point scale
+      direction: contextual
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention in session two, against the pre-test about 10 days
+        earlier
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.183
+      statistic: F(1, 40) = 8.968
+      p_value: '0.005'
+      model: Repeated-measures ANOVA; timepoint by prompt condition by reception competence score interaction
+      interpretation: With less prior knowledge, retrospective prompts gave larger gains than anticipatory
+        ones; Johnson-Neyman boundary at a mean-centred score of -0.85
+    moderators:
+      reported:
+        - variable: Prior knowledge (diagnosis-relevant reception competence, DRC)
+          relationship: Retrospective prompts gave larger gains for learners more than 0.85 points below
+            the mean
+          source_quote: for participants with mean-centered DRC test scores lower than − 0.85, that is,
+            the lower prior knowledge participants, retrospective prompts had beneficial effects and anticipatory
+            prompts had detrimental effects in terms of difference in self-efficacy, t(42) = -2.02, p
+            = .05.
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: RQ2 Self-efficacy 1, 40 8.968 0.005 0.183
+    source_location: Table 6 and Results text
+
+  - id: prior-knowledge-interaction-germane-load
+    sample:
+      value: 46
+      unit: participants
+    comparison_ref: anticipatory-vs-retrospective
+    outcome:
+      construct: Germane cognitive load
+      source_language: germane load
+      measure: Self-rated items on the learning phase, Cronbach alpha 0.84
+      scale: 7-point scale
+      direction: contextual
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention, session two; measured once
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.181
+      statistic: F(1, 40) = 8.813
+      p_value: '0.005'
+      model: ANOVA; prompt condition by reception competence score interaction
+      interpretation: With less prior knowledge, retrospective prompts induced higher germane load; Johnson-Neyman
+        boundary at a mean-centred score of -0.98
+    moderators:
+      reported:
+        - variable: Prior knowledge (diagnosis-relevant reception competence, DRC)
+          relationship: Retrospective prompts induced higher germane load for learners more than 0.98
+            points below the mean
+          source_quote: for lower prior knowledge participants (mean-centered DRC test scores < -0.98)
+            retrospective prompts induced a higher GCL than anticipatory prompts, t(42) = -2.02, p = .05.
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The authors' power analysis asked for N = 128 for this between-group ANOVA; data
+      collection stopped early because of school closures.
+    source_quote: RQ3 Germane Load 1, 40 8.813 0.005 0.181
+    source_location: Table 6 and Results text
+
+  - id: extraneous-load-mean-retrospective
+    sample:
+      value: 21
+      unit: participants
+    arm_ref: retrospective-prompts
+    outcome:
+      construct: Extraneous cognitive load
+      source_language: extraneous load
+      measure: Self-rated items on the learning phase, Cronbach alpha 0.60
+      scale: 7-point scale
+      direction: lower-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention, session two; measured once
+    result:
+      measure_type: mean
+      estimate: 3.89
+      sd: 1.43
+      unit: rating on a 7-point scale
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Extraneous Loadg - - 3.89 1.43 - - 3.01 1.16
+    source_location: Table 5
+
+  - id: extraneous-load-mean-anticipatory
+    sample:
+      value: 25
+      unit: participants
+    arm_ref: anticipatory-prompts
+    outcome:
+      construct: Extraneous cognitive load
+      source_language: extraneous load
+      measure: Self-rated items on the learning phase, Cronbach alpha 0.60
+      scale: 7-point scale
+      direction: lower-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention, session two; measured once
+    result:
+      measure_type: mean
+      estimate: 3.01
+      sd: 1.16
+      unit: rating on a 7-point scale
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Extraneous Loadg - - 3.89 1.43 - - 3.01 1.16
+    source_location: Table 5
+
+  - id: timepoint-strategy-description
+    sample:
+      value: 67
+      unit: participants
+    comparison_ref: pre-post-all
+    outcome:
+      construct: Conceptual knowledge of a diagnostic strategy
+      source_language: strategy description test
+      measure: Two open questions on how to troubleshoot and narrow down causes of a car fault
+      scale: 0-10 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention in session two, against the pre-test about 10 days
+        earlier
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.216
+      statistic: F(1, 65) = 17.938
+      p_value: < 0.001
+      model: Repeated-measures ANOVA, main effect of timepoint over all three groups
+      interpretation: Scores rose from pre-test to post-test in both conditions
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: 'A change over time with no untaught comparison group: every group was taught
+      the strategy.'
+    source_quote: Timepoint Strategy Description Test Score 1, 65 17.938 < 0.001 0.216
+    source_location: Table 4
+
+  - id: timepoint-strategy-completion
+    sample:
+      value: 67
+      unit: participants
+    comparison_ref: pre-post-all
+    outcome:
+      construct: Application of steps of a diagnostic strategy
+      source_language: strategy completion test
+      measure: Carrying out or describing steps of the strategy in four scenarios, closed and open questions
+      scale: 0-47 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test directly after the intervention in session two, against the pre-test about 10 days
+        earlier
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.597
+      statistic: F(1, 65) = 96.430
+      p_value: < 0.001
+      model: Repeated-measures ANOVA, main effect of timepoint over all three groups
+      interpretation: Scores rose from pre-test to post-test in both conditions
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: 'A change over time with no untaught comparison group: every group was taught
+      the strategy.'
+    source_quote: Strategy Completion Test Score 1, 65 96.430 < 0.001 0.597
+    source_location: Table 4
+
+not_yet_extracted:
+  - 'Moderation by the partial skills test score: no significant interaction on any outcome (Table 6)'
+  - Non-significant interactions with the reception competence score on strategy completion, both diagnoses,
+    intrinsic and extraneous load (Table 6)
+  - Effects of modelling examples on intrinsic and germane load, both not significant (Table 4)

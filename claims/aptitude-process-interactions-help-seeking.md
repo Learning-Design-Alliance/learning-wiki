@@ -43,8 +43,9 @@ Partial correlations for the average probe test measure split by prior knowledge
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AHS is frequently positively associated with academic performance among preservice teachers, but one study found a negative association explained by help-abuse](ahs-academic-performance-mixed-pst.md) — the general claim this finding bears on, with the studies behind it
 - [After partialling out prior knowledge, errors remain a negative correlate of outcomes while slower operation predicts better outcomes](partialled-process-measures-reverse-associations.md) — related
 - [Homework completion is positively associated with exam performance only for high-aptitude introductory physics students, and negatively associated for medium-low and low-aptitude students](homework-benefit-varies-by-aptitude.md) — related
 - [Learners with more prior algebra knowledge work faster through the contingent tutor, make fewer errors and request help less often](prior-knowledge-predicts-tutor-process-measures.md) — related

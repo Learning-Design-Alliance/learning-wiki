@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Writing To Learn Improves Understanding
+title: "Writing about content during instruction gives a small gain in achievement over conventional teaching"
 status: review
 generated:
   by: claude/unspecified
@@ -30,11 +30,11 @@ sources:
     rigour: 1
 ---
 
-# Writing To Learn Improves Understanding
+# Writing about content during instruction gives a small gain in achievement over conventional teaching
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r1`, 1 quant-synthesis `r?` · `q2`–`q4` · `i2` medium
-> **Currency** · newest study 2022 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Kayaalp et al. 2022: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 Writing about to-be-learned material — rather than only reading or listening — deepens understanding by forcing learners to organize, elaborate, and articulate ideas in their own words. The claim concerns *understanding* (conceptual knowledge, transfer), not rote recall, and applies to writing as a learning activity during instruction — not to writing instruction aimed at improving composition skill, which is a distinct outcome.
@@ -66,7 +66,7 @@ Kayaalp, F., Meral, E., & Başcı Namlı, Z. (2022). An analysis of the effect o
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does writing about content during instruction improve learning of that content, compared with instruction without the writing?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **4 distinct studies** (2 quant-synthesis, 1 causal, 1 review), `q1`–`q4`, 3 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does writing about content during instruction improve learning of that content, compared with instruction without the writing?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **9 distinct studies** (6 causal, 2 quant-synthesis, 1 review), `q1`–`q4`, 4 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -74,6 +74,11 @@ Kayaalp, F., Meral, E., & Başcı Namlı, Z. (2022). An analysis of the effect o
 | [Kayaalp et al. 2022](https://doi.org/10.17275/per.22.18.9.1) | q2 · causal · r1 | i2 · medium effect, d=0.61 | this claim |
 | [Graham et al. 2020](https://doi.org/10.3102/0034654320914744) | q3 · quant-synthesis · r? | i1 · small effect, effect size = 0.30 | [Writing-to-learn activities improve content learning in Grades 1–12, with effects in mathe](writing-improves-mathematical-understanding.md) (supports) |
 | Diaz 1988 | q1 · review · r1 | i? | [Writing is presented as uniquely corresponding to the features of successful learning](writing-uniquely-corresponds-features-successful-learning.md) (supports) |
+| [Pınar 2020](https://doi.org/10.26579/jocress.354) | q2 · causal · r1 | i? | [Journal writing as a writing-to-learn activity raises fourth-grade science achievement mor](journal-writing-wtl-improves-fourth-grade-science-achievement.md) (supports); [Journal writing showed no statistically significant effect on learning retention three wee](journal-writing-wtl-no-retention-effect.md) (counts against) |
+| [Sabriye Seven 2017](https://doi.org/10.13189/ujer.2017.050506) | q2 · causal · r1 | i? | [Keeping a journal as a writing-to-learn activity showed no statistically significant achie](journal-keeping-no-achievement-effect.md) (counts against); [Writing poems as a writing-to-learn activity produced significantly higher Force and Motio](writing-poems-improves-force-motion-achievement.md) (supports) |
+| [Linton 2014](https://doi.org/10.1187/cbe.13-12-0242) | q2 · causal · r2 | i? | [Students scored higher on exam essays about topics they had practised with individual writ](writing-treatments-higher-exam-essay-than-discussion-only.md) (supports) |
+| [Bersamin 2013](https://doi.org/10.53841/bpsptr.2013.19.1.50) | q3 · causal · r2 | i? | [Participating in an informal letter-writing assignment did not significantly improve score](letter-writing-no-effect-mc-quiz.md) (counts against) |
+| Hand et al. 2013 | q3 · causal · r2 | i0 | [Teaching elementary science with the Science Writing Heuristic approach showed no reliable](swh-no-effect-science-scores.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -110,7 +115,7 @@ Open questions the recorded evidence does not settle: how large the effect is re
 - [Cognitive load management](cognitive-load-management.md) — managing transcription and composition demands is a precondition for writing to support content learning.
 - [Brief expressive writing before an exam can raise test-anxious students' scores, but across the wider literature its effect on test performance is negligible](expressive-writing-improves-exam-performance.md) — related
 - [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — related
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — related
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — related
 - [Reflective Practice Improves Outcomes When Structured](reflective-practice-improves-outcomes-when-structured.md) — related
 - [Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one non-randomised study comprehension-monitoring training raised low achievers' reading scores](self-monitoring-comprehension-improves-learning.md) — related
 - [Self-explaining a worked example of a learning journal entry enhances strategy use and transfer of journal-writing benefits to a new topic](worked-example-self-explanation-journal-transfer.md) — related

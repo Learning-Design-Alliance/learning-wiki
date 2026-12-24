@@ -43,8 +43,9 @@ Random-effects meta-analysis of 44 independent between-subjects comparisons from
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](misconceptions-interfere-with-new-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Refutation text outperforms all coded comparison conditions, and methodological features (comparison type, learner age, prior knowledge, assignment, test format, location) did not significantly moderate the effect](refutation-text-methodological-features-no-moderation.md) — a broader claim this one bears on
 - [Refutation text effectiveness is robust across text design features: domain, additional materials, media format, text length, and reading level did not significantly moderate the effect](refutation-text-design-features-no-moderation.md) — a broader claim this one bears on
 - [Positive effects of refutation text persist over time, with no significant difference by outcome test timing](refutation-text-effects-persist-over-time.md) — a broader claim this one bears on

@@ -43,6 +43,8 @@ Two-way repeated measures ANOVA of BOT-2 bilateral coordination subtest scores i
 Problems in the article itself, found on checking this page against it: The balance statistics cannot be right together: F = 0.78 with df 1,15 gives p of about .39 and η2 of about 0.05, not p = 0.727 and η2 = 0.128. Bilateral-coordination means of 10.25 and 13.75 are not possible for whole-number scores from 9 participants, and the limitations section says the study had no control group.
 
 ## Related Claims
+
+- [A 10-week motion recognition-based exercise intervention improved overall fundamental motor skills (TGMD-3 Total) in children with intellectual disability with a large effect](motion-recognition-intervention-tgmd3-total-large-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Boys with mild intellectual disability who added Life Kinetik training gained more in upper-limb coordination than a non-randomised group with regular physical education only](life-kinetik-upper-limb-coordination-mid.md) — related
 - [Boys with mild intellectual disability who added Life Kinetik training gained more on d2 test attention, concentration, speed and error measures than a non-randomised group with regular physical education only](life-kinetik-d2-attention-improvements-mid.md) — related
 - [Balance improves over time in both Life Kinetik and regular physical education groups, with no significant between-group difference](life-kinetik-balance-no-differential-effect.md) — related

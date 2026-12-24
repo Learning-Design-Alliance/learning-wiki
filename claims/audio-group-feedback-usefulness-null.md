@@ -43,8 +43,9 @@ SEOI question ten compared the written-group-feedback control (mean 4.735294118,
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Oral, written and combined teacher feedback produced no reliable difference in how much developmental writing students' revised drafts improved](feedback-method-no-difference-rubric-revisions.md) — the general claim this finding bears on, with the studies behind it
 - [Audio versus written group feedback showed no statistically significant difference on perceived instructor engagement in class](audio-group-feedback-engagement-null.md) — related
 - [Online students given audio group feedback rated the instructor as more genuinely concerned with whether students learned than students given written group feedback](audio-group-feedback-instructor-concern-satisfaction.md) — related
 - [Audio versus written group feedback showed no statistically significant difference on perceived timeliness of feedback on student progress](audio-group-feedback-timeliness-null.md) — related

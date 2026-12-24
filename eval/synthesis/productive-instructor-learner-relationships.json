@@ -1,0 +1,92 @@
+{
+  "principle": "principles/productive-instructor-learner-relationships",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "fsr-positive-correlation-academic-outcomes-meta-analysis",
+      "question": "Do college and adult learners who have better relationships with their instructors do better in their studies?",
+      "members": [
+        [
+          "isr-perceptions-predict-final-exams-and-persistence",
+          "+"
+        ],
+        [
+          "human-connection-tied-to-online-satisfaction",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "teacher-student-relationships-improve-engagement",
+      "question": "Does a warm, personal contact with the teacher go with, or raise, students' engagement?",
+      "members": [
+        [
+          "positive-greetings-at-the-door-improve-engagement",
+          "+"
+        ],
+        [
+          "brief-intervention-empathic-discipline-cuts-suspensions",
+          "~"
+        ],
+        [
+          "low-teacher-contact-motivation-decline",
+          "~"
+        ],
+        [
+          "teacher-relationships-moderate-displaced-student-gains",
+          "+"
+        ],
+        [
+          "tcb-emotion-performance-correlations",
+          "+"
+        ],
+        [
+          "strong-student-tutor-relationships-key-to-tutoring-success",
+          "+"
+        ],
+        [
+          "teacher-conflict-undermines-achievement",
+          "~"
+        ],
+        [
+          "closeness-benefits-concurrent-not-prospective",
+          "~"
+        ],
+        [
+          "blueprint-larger-groups-scores-up-relationships-weaker",
+          "~"
+        ],
+        [
+          "teacher-emotional-support-stress-only",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "spt-induction-raises-student-tsr-positivity",
+      "question": "Can a short programme for teachers improve their relationships with their students?",
+      "members": [
+        [
+          "relationship-enhancing-interventions-effective-ebp",
+          "+"
+        ],
+        [
+          "teacher-treatment-improves-teacher-perceived-tsr-not-student",
+          "~"
+        ],
+        [
+          "iirp-wsra-relationships-discipline-mixed-rct",
+          "~"
+        ],
+        [
+          "similarity-intervention-null-on-isr-grades-exams-persistence",
+          "-"
+        ],
+        [
+          "e-emr-no-significant-main-effects-high-school",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

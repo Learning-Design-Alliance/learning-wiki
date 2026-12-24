@@ -44,8 +44,9 @@ RQ2 thematic analysis found ethical acceptability framed around whether GenAI us
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AI-assisted ideation was conditionally acceptable when researchers retained decision-making authority, but problematic when it displaced conceptual labour](conditional-ideation-dialogic-aid-vs-outsourcing.md) — the general claim this finding bears on, with the studies behind it
 - [Ethical acceptability of GenAI use varied with disciplinary norms: assistance was more acceptable for supporting or procedural tasks than for core intellectual tasks](disciplinary-norms-shape-genai-acceptability.md) — a broader claim this one bears on
 - [Editing and proofreading was the most prevalent category of GenAI use among PGR students, reported by over half of participants](editing-proofreading-most-prevalent-genai-use.md) — related
 - [Nearly all postgraduate research students in the study used GenAI across multiple research stages, positioning it as a supportive assistant with human oversight retained](pgr-genai-supportive-assistant-human-oversight.md) — related

@@ -43,8 +43,9 @@ Randomized controlled trial comparing 'select', 'difficulty' and 'random' groups
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reinforcement-learning sequencing policies beat baseline sequencing in about half of controlled studies, mostly in constrained tasks and against weak baselines](rl-sequencing-policies-beat-baselines-in-constrained-tasks.md) — the general claim this finding bears on, with the studies behind it
 - [The selection algorithm affects engagement: select and difficulty groups were more likely to return within 4–7 days than the random group, but select-group learners were more likely to stop using the app in the initial 2 days](select-algorithm-engagement-effects.md) — related
 - [Regression analysis shows the spacing effect holds in aggregate and the select group's advantage over other groups increases with number of reviews](spacing-effect-and-advantage-grows-with-reviews.md) — related
 - [Algorithm-selected learners remember content over ~69% longer, with median half-life increases of ~92% vs random and ~40% vs difficulty groups](select-group-longer-retention-half-life.md) — possibly the same claim (merge candidate)

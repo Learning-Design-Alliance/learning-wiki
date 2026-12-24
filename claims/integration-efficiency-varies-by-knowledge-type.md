@@ -123,6 +123,6 @@ Efficiency analysis for simultaneous application: "the provided integration cond
 ## Related Claims
 - [Integrated conditions produce greater simultaneous application of PPK and PCK to teaching problems than separated presentation](integrated-presentation-increases-simultaneous-application.md) — related
 - [Learning PPK and PCK with provided or prompted integration enhances mathematics student teachers' application of general PPK compared with separated presentation](integration-fosters-ppk-application-student-teachers.md) — related
-- [Integrating pedagogical/psychological knowledge with PCK in instruction showed positive effects on teacher training outcomes](integrated-ppk-pck-instruction-positive-effects.md) — related
+- [A review reports one experiment with 60 mathematics students in which teaching pedagogical and psychological knowledge together with pedagogical content knowledge led to wider use of the former than teaching them separately](integrated-ppk-pck-instruction-positive-effects.md) — related
 - [Integrated presentation does not improve application of PCK aspects relative to separated presentation](integration-no-pck-application-effect.md) — related
 - [Integration conditions do not significantly change application of PCK itself](integration-no-effect-pck-application.md) — related

@@ -43,8 +43,9 @@ Narrative synthesis of 84 experimental and quasi-experimental studies (in 79 art
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — the general claim this finding bears on, with the studies behind it
 
 - [Students in online learning conditions performed better on average than those receiving face-to-face instruction (mean effect size +0.24, p < .01, across 51 contrasts).](online-outperforms-face-to-face-meta-analysis.md)
 - [Of 13 online learning practice variables examined, only use of a blended approach and expanded time on task significantly influenced effectiveness; the other 11 did not.](eleven-of-thirteen-practice-variables-nonsignificant.md) — reports the opposite

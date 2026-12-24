@@ -60,6 +60,24 @@ The review reports, citing Chien and Hsieh and Chutinan et al., that long-term e
 
 > "However, Chien and Hsieh [19] and Chutinan et al. [21] showed that the long-term effects of the flipped classroom were insignificant, when students returned to a traditional classroom setting."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does the advantage of a flipped course over lecture last weeks or months later?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **9 distinct studies** (8 causal, 1 review), `q2`–`q3`, 1 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Oudbier et al. 2022](https://doi.org/10.1186/s12909-021-03052-5) | q2 · review · r3 | i? | this claim |
+| [Oliván Blázquez Bárbara 2019](https://doi.org/10.1371/journal.pone.0214623) | q3 · causal · r2 | i? | [Long-term learning at eight months did not differ significantly between flipped classroom ](flipped-classroom-no-long-term-learning-difference.md) (supports) |
+| [Khodadadeh Alireza 2025](https://doi.org/10.1186/s12909-025-07662-1) | q2 · causal · r2 | i? | [No statistically significant difference in retention of course content among flipped class](no-retention-difference-three-methods.md) (supports) |
+| [Onódi Zsófia 2025](https://doi.org/10.1186/s12909-025-06913-5) | q2 · causal · r1 | i? | [Six months after flipped seminars, students retained more topic knowledge than conventiona](fc-six-month-long-term-retention.md) (counts against); [Flipped classroom performance advantages persisted at two weeks in all topics except FC #2](fc-delayed-two-week-retention.md) (counts against) |
+| [Chu Tsung-Lan 2019](https://doi.org/10.1371/journal.pone.0210606) | q2 · causal · r2 | i? | [Nurses taught evidence-based nursing in a flipped classroom scored higher on knowledge tha](flipped-classroom-knowledge-advantage-fades-one-month.md) (supports) |
+| [Ji M 2022](https://doi.org/10.3389/fpubh.2022.835810) | q2 · causal · r1 | i? | [A class taught physiology with a flipped classroom later scored higher than a lecture-taug](fc-long-term-clinical-courses-mixed.md) (qualifies) |
+| [Minkyung Gu and Sohyune R. Sok 2020](https://doi.org/10.3390/ijerph17186829) | q2 · causal · r2 | i? | [The flipped-learning simulation group's advantage on all four outcomes persisted two weeks](flipped-simulation-advantage-persists-two-weeks.md) (counts against) |
+| [Aslan Seda Aktı 2025](https://doi.org/10.1371/journal.pone.0335721) | q2 · causal · r1 | i2 | [Students taught with a flipped classroom model in live online classes show significantly h](fcm-loc-higher-delayed-retention.md) (counts against) |
+| [Fatemeh Soltanpour 2018](https://doi.org/10.7575/aiac.alls.v.9n.1p.5) | q2 · causal · r? | i? | [The flipped classroom's advantage in argumentative essay quality was maintained over time ](flipped-advantage-maintained-delayed-posttest.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

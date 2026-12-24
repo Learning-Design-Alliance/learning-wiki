@@ -44,7 +44,8 @@ Initial comparison of nine student-variance-only models (Table IV, McFadden's R2
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Individualized Knowledge Tracing parameters fit student data significantly better and change mastery-learning practice decisions for many students](individualized-kt-parameters-change-practice-decisions.md) — the general claim this finding bears on, with the studies behind it
 - [Ablation study: removing any component lowers evaluation AUC, and removing all additional features yields the lowest public and private AUCs](ablation-all-features-maximize-auc.md) — related
 - [Self-management and self-efficacy show highly collinear growth during middle school, with slopes correlated .95 and intercepts .74](sel-growth-construct-collinearity.md) — related

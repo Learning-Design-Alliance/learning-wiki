@@ -86,6 +86,8 @@ This meta-analysis compared teaching with and without concept maps in science, t
 No independent study was found that compares studying a model map, completing a map and self-explaining after worked examples. The meta-analysis bears on one part only, in other subjects and with general achievement as the outcome: supplied maps were not better than maps students built alone, and the average leaned the other way without a significant difference. The physiotherapy result should be read as one immediate finding in one setting. A second study by the same team found the advantage over completing a map gone on its delayed test. Other studies on this question were found but could not be read in full, so they are not weighed here: Schroeder et al. (2017); Oni et al. (2023); Sunday et al. (2026).
 
 ## Related Claims
+
+- [Students who self-explain worked examples learn more effectively than those who do not, and the quality of self-explanations relates to explaining deep structure](self-explanation-effect-worked-examples.md) — the general claim this finding bears on, with the studies behind it
 - [Concept Map Study Lower Mental Effort Learning Phase](concept-map-study-lower-mental-effort-learning-phase.md)
 - [Self-explanation after worked/completion example pairs yields higher post-test problem-solving (near transfer) performance than concept map completion or model concept map study in novice physiotherapy students](self-explanation-higher-posttest-problem-solving-physiotherapy.md) — related
 - [Concept map study yields higher immediate conceptual knowledge than completion, but the difference disappears after the self-study phase](concept-map-condition-conceptual-knowledge-interaction.md) — related

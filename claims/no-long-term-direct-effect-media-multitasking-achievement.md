@@ -43,8 +43,9 @@ Three-wave longitudinal study with 3–4 month intervals among 1215 adolescents 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Off-task laptop use during lecture is negatively correlated with university exam scores, accounting for 4.8% of variance beyond standardized test scores](off-task-laptop-use-negative-exam-correlation.md) — the general claim this finding bears on, with the studies behind it
 - [Academic-media multitasking and academic achievement are cross-sectionally related in adolescents](cross-sectional-link-multitasking-achievement.md) — related
 - [Academic-media multitasking predicts an increase in subsequent academic attention problems](multitasking-increases-subsequent-academic-attention-problems.md) — related
 - [Academic attention problems do not mediate a long-term relationship between academic-media multitasking and achievement](no-indirect-long-term-effect-via-attention-problems.md) — related

@@ -44,8 +44,9 @@ G-study of longitudinal WBA scores nested within residents in Dutch residency po
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](many-tasks-needed-performance-assessment-generalizability.md) — the general claim this finding bears on, with the studies behind it
 - [Combining WBA tools in a portfolio reaches a reliability coefficient of 0.80 with seven mini-CEX, eight DOPS, and one MSF round (six DOPS and five mini-CEX for the year-1 portfolio)](portfolio-composite-reliability-g08.md) — related
 - [Formative DOPS assessments at least every 10 training procedures are recommended to track EUS skill progression, and assessment frequency increases reliability of competency estimation](formative-dops-every-10-eus-cases.md) — related
 - [Multivariable optimisation of WBA weights minimising SEM yields weights of 0.371 (DOPS), 0.314 (mini-CEX), 0.314 (MSF) for the complete dataset and 0.316, 0.342, 0.342 for year 1](optimised-wba-weights-sem-minimisation.md) — related

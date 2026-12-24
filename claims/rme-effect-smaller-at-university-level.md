@@ -43,8 +43,9 @@ Moderator analysis across educational stages (Qb = 10.79, p = 0.01): primary sch
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](cbl-positive-overall-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Education level does not significantly moderate the effect of RME on mathematical literacy](education-level-no-moderating-effect-rme-literacy.md) — reports the opposite
 - [The effect of learning stations differs significantly by education level, largest at primary level](learning-stations-effect-education-level-moderator.md) — related
 - [Implementing RME has a large positive overall effect on students' mathematical abilities compared to conventional approaches (g = 0.97)](rme-overall-positive-effect-mathematical-ability.md) — related

@@ -43,8 +43,9 @@ Meta-analysis comparing baseline checklist scores to delayed scores in five part
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](substantial-skill-loss-with-nonuse.md) — the general claim this finding bears on, with the studies behind it
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [In one uncontrolled pre-post study of medical students, confidence scores were higher three months after the SBE ophthalmology workshop than before it, while knowledge scores were lower than immediately after but higher than before the workshop](sbe-ophthalmology-three-month-retention.md) — related
 - [Primary assessment performance declines significantly between the end of the course and 3–4 months later, but remains above the pre-course level](abcde-performance-declines-but-remains-above-baseline.md) — related

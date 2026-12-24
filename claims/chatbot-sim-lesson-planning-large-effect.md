@@ -65,6 +65,8 @@ Descriptive individual-change analysis reported for the same quasi-experiment: 7
 Problems in the article itself, found on checking this page against it: Two printed effect sizes do not follow from their F values: Concrete, F(1, 89) = 0.144, gives partial eta squared of about 0.002, not 0.02; Explanation, F = 0.100, gives about 0.001, not 0.01. Table 1 heads its columns n = 48 and 56, while the analysed samples were 44 and 47.
 
 ## Related Claims
+
+- [The review reports, citing Chernikova and colleagues, that simulations of professional situations such as classroom interactions are beneficial in teacher training](simulations-of-professional-situations-beneficial-teacher-training.md) — the general claim this finding bears on, with the studies behind it
 - [Chatbot simulation shows a small non-significant effect on content knowledge](chatbot-sim-content-knowledge-null.md) — related
 - [Pre-service teachers who chose chatbot simulation reported higher teaching self-efficacy afterwards than self-selected controls, overall and for instructional strategies and student engagement](chatbot-sim-self-efficacy-gain.md) — related
 - [Pre-service teachers who chose chatbot simulation scored slightly better on the questioning part of lesson planning than self-selected controls, at marginal significance](chatbot-sim-question-subcategory-gain.md) — related

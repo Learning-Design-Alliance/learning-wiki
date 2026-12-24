@@ -52,7 +52,7 @@ ARM single-antecedent rules in the 530-student survey. Table 2 shows LI rules (e
 - [Peer-related help-seeking and learner-learner engagement strategies appear less often in profiles of students with lower digital distraction](peer-help-seeking-inversely-associated-lower-distraction.md) — related
 - [Personal instructor messages and reflective assignments showed the largest individual associations with online course satisfaction, and personal messages with fewer motivation problems](personal-messages-largest-satisfaction-effect.md) — related
 - [Technical confidence using digital learning tools co-occurred with lower distraction among online learners, but the association was very weak and not significant (phi = −0.072, p = .098)](technical-competency-associated-lower-distraction.md) — related
-- [Online students value learner-to-instructor engagement strategies most among the three interaction categories](learner-to-instructor-strategies-most-valued-online.md) — related
+- [In one survey of 155 online students, learner-to-instructor engagement strategies seemed to be the most valued of the three interaction types](learner-to-instructor-strategies-most-valued-online.md) — related
 - [Instructors who visibly promoted iHelp and the peer help model seemed to engender greater student engagement](ihelp-instructor-promotion-engagement.md) — related
 - [Attending to students' experiences and three interaction types is proposed as a route to more equitable online courses](equitable-online-courses-through-interaction-design.md) — related
 - [Technology sometimes distracted students from the learning experience, but distraction was balanced by the usefulness of content and structure](pda-distraction-balanced-by-structure.md) — related

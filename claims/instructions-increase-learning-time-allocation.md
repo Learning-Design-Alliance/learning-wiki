@@ -48,7 +48,7 @@ Experiment 1 time-allocation analysis: instructed group M = 21.89 minutes versus
 
 ## Related Claims
 
-- [Learners underuse effective learning strategies such as spacing and retrieval practice](learners-underuse-effective-learning-strategies.md) — the general claim this finding bears on, with the studies behind it
+- [Most surveyed undergraduates say they test themselves, but many also reread and cram, about half do not space their study, and few quiz themselves in order to learn](learners-underuse-effective-learning-strategies.md) — the general claim this finding bears on, with the studies behind it
 - [Instructions increased self-testing and cumulative learning but not study choices or feedback seeking in Experiment 1](instructions-increase-self-testing-cumulative-learning.md) — related
 - [Retrieval practice instructions led students to recall items to a criterion of about three correct retrievals before dropping them](instructions-promote-three-recall-criterion.md) — related
 - [Items retrieved successfully more often during learning were more likely to be recalled on a final test, in two experiments and in a medical-student cross-over study](repeated-retrieval-success-predicts-final-recall.md) — related

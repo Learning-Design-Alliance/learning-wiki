@@ -47,4 +47,4 @@ Multiple regression on posttest titration-specific questions (max 17 points) wit
 - [No aptitude-treatment interaction: prior proficiency did not interact with hint type](no-ati-hint-type-proficiency.md) — related
 - [Cooperative learning showed a significant cross-level interaction with pretest computation competence at posttest, with higher-pretest students benefiting more from CL than control peers](cl-pretest-cross-level-interaction-posttest.md) — related
 - [Instructional approach interacts with prior knowledge for lasting learning, with benefits concentrated among stronger students](aptitude-treatment-interaction-prior-knowledge-lasting-learning.md) — a broader claim this one bears on
-- [High-embodied haptic and keyboard conditions showed equivalent posttest general chemistry knowledge in an RCT](mr-haptics-no-general-chemistry-advantage.md) — related
+- [In a randomised study of 136 undergraduates, a mixed-reality haptic burette condition and a keyboard condition did not differ significantly in posttest general chemistry knowledge](mr-haptics-no-general-chemistry-advantage.md) — related

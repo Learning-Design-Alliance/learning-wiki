@@ -43,8 +43,9 @@ Pretest-posttest control group study with 60 SMA students at SMA N 3 Yogyakarta 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A 1993 case-study paper on culturally aware teachers asserts, without data of its own, that instruction incorporating students' life experiences, language and skills improves academic performance](incorporating-home-culture-improves-academic-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Experimental-class students showed higher diagrammatic representation gains than control-class students after using the Android media](diagrammatic-gain-higher-experimental-class.md) — related
 - [The difference in argumentative representation competence between the experimental and control classes was not significant](argumentative-difference-not-significant.md) — reports the opposite
 - [The insertion of Balinese local culture helped both groups find the English reading content easier to understand](local-culture-insertion-eases-reading-both-groups.md) — related

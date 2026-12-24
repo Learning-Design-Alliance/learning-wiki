@@ -50,7 +50,6 @@ Problems in the article itself, found on checking this page against it: Table 3 
 
 ## Related Claims
 - [Twenty-three 5th graders' creativity scores rose after nine CREACT drawing-arts lessons in a one-group pretest-posttest study without a control group (eta squared .71)](creact-improves-creative-thinking-drawing-arts.md) — related
-- [Fifth graders' creativity scores were higher after a three-week programme than before it, which the authors take as support for short-term creativity interventions, though there was no control group](short-term-interventions-change-creativity.md) — a broader claim this one bears on
 - [Girls in the online E-5C-guided clubs showed significant pretest-to-posttest gains in creativity, critical thinking, and overall computational thinking, but not in algorithmic thinking, cooperativity, or problem solving](e5c-ct-survey-significant-gains.md) — related
 - [PBL improves EFL students' critical thinking disposition, creativity, and language scores, with noted gender differences](pbl-improves-efl-critical-thinking.md) — related
 - [Mean task scores rose progressively across the nine tasks, dipping at Story completion and peaking at Group Discussion](oct-task-score-trajectory.md) — related

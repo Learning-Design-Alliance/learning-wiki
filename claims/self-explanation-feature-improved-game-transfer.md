@@ -43,10 +43,11 @@ Value-added study conducted in the author's UCSB lab comparing students who play
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prompted self-explanation improves children's procedural transfer on mathematical equivalence problems regardless of instructional condition, and the benefit persists over a 2-week delay](self-explanation-promotes-transfer-regardless-of-condition.md) — the general claim this finding bears on, with the studies behind it
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — a broader claim this one bears on
-- [Self-explanation beats unguided studying for equal time, but instructional explanations, problem solving and retrieval practice can be equally or more effective](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — related
+- [Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — related
 - [Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here](generative-processing-improves-learning.md) — a broader claim this one bears on
 - [Explaining one's own potentially incorrect ideas can reduce learning, while explaining known-correct content supports it](explaining-own-incorrect-ideas-reduces-learning.md) — related
 - [In one study, backward fading and principle prompts each improved transfer in probability learning; in two later studies in other topics, backward fading was not reliably better than studying worked examples](fading-and-principle-prompts-improve-probability-transfer.md) — related

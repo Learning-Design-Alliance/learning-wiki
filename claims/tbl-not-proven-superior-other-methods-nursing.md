@@ -43,8 +43,9 @@ Synthesis of the 12 included studies in the systematic review. The authors concl
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In Iranian medical universities, team-based learning showed no consistent advantage over other active methods: no significant difference from standardized patients, and lower clinical evaluation scores than task-based learning](tbl-iran-mixed-vs-other-active-methods.md) — the general claim this finding bears on, with the studies behind it
 - [Freshmen, academically weaker students, undergraduates, Chinese female students and nursing students appear to benefit most from TBL](tbl-beneficiary-groups.md) — related
 - [TBL produces significant results in favour of academic performance and skills development in nine of 12 reviewed studies in undergraduate nursing education](tbl-effective-learning-outcomes-nursing.md) — reports the opposite
 - [In Chinese neurology education, TBL alone or combined with other methods is associated with improved self-study ability, communication skills, and teamwork ability versus LBL](tbl-improves-self-study-communication-teamwork.md) — related
@@ -52,5 +53,5 @@ Synthesis of the 12 included studies in the systematic review. The authors concl
 - [TBL significantly improves communication skills while PBL does not](tbl-significant-pbl-not-communication.md) — related
 - [TBL is associated with higher practical skill scores than LBL in Chinese neurology education (SMD = 1.72)](tbl-higher-practical-skill-scores-neurology-china.md) — related
 - [TBL is associated with higher theoretical knowledge scores than LBL in Chinese neurology education (SMD = 1.16)](tbl-higher-theoretical-knowledge-scores-neurology-china.md) — related
-- [TBL improves some nursing core competencies (clinical competence, self-leadership, communication, self-directed learning) but effects on problem-solving and critical thinking are mixed across trials](tbl-competency-effects-mixed.md) — related
+- [In a review of six studies, TBL was favoured over lectures on some competencies in one trial, while results for problem-solving were mixed](tbl-competency-effects-mixed.md) — related
 - [Video is a credible teaching method when a learner is mastering clinical psychomotor skills in nursing, with six of eight included studies concluding video is beneficial](video-teaching-psychomotor-skills-nursing-review.md) — related

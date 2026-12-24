@@ -29,6 +29,106 @@
         [
           "mentors-may-inhibit-concern-development",
           "~"
+        ],
+        [
+          "ai-integration-self-task-impact-trajectory",
+          "+"
+        ],
+        [
+          "prior-workshop-experience-differentiates-concerns",
+          "+"
+        ],
+        [
+          "unmentored-first-year-task-concerns-flat",
+          "~"
+        ],
+        [
+          "management-concerns-never-predominated-scis",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "cpd-programs-tailored-teacher-needs",
+      "question": "Does professional development work better when it is fitted to the teachers' own needs?",
+      "members": [
+        [
+          "content-focus-pivotal-when-addressing-teacher-needs",
+          "+"
+        ],
+        [
+          "pr-teachers-dissatisfied-pd-want-tailored-workshops",
+          "+"
+        ],
+        [
+          "lack-tailored-pd-barrier-digital-integration",
+          "+"
+        ],
+        [
+          "ta-engagement-six-elements-interviews",
+          "+"
+        ],
+        [
+          "personalized-coaching-coherence-fit",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "cpd-long-term-engagement-impact",
+      "question": "Does professional development with follow-up over time change teaching more than a single session or short course?",
+      "members": [
+        [
+          "follow-up-contact-strongest-adoption-success-factor",
+          "+"
+        ],
+        [
+          "iterative-follow-up-supports-lasting-change",
+          "+"
+        ],
+        [
+          "structured-professional-learning-builds-differentiation-skills",
+          "+"
+        ],
+        [
+          "resource-mismatch-and-support-discontinuity-constrain-transfer",
+          "+"
+        ],
+        [
+          "coaching-dosage-null-effect",
+          "-"
+        ],
+        [
+          "fifty-hour-professional-development-practice-change",
+          "+"
+        ],
+        [
+          "pd-duration-intensity-15-to-80-hours",
+          "+"
+        ],
+        [
+          "longitudinal-rat-programs-durable-gains",
+          "+"
+        ],
+        [
+          "one-time-peer-observations-no-impact",
+          "+"
+        ],
+        [
+          "structured-pd-30-percent-higher-adoption",
+          "+"
+        ],
+        [
+          "minimal-books-workshop-intervention-insufficient",
+          "~"
+        ],
+        [
+          "raise-teacher-impacts-increased-year1-to-year2",
+          "~"
+        ],
+        [
+          "tas-grading-practices-unchanged-after-pd-course",
+          "-"
         ]
       ]
     }

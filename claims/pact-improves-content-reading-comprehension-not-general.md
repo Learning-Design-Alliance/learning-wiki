@@ -62,11 +62,12 @@ Multilevel model on the standardized Gates–MacGinitie subtest in the same RCT;
 
 ## Discussion
 
-
 ## Learner Variables
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Integrated literacy and content-area instruction significantly improves comprehension, including on standardized measures (g = 0.40 overall; g = 0.25 standardized)](integrated-instruction-comprehension-g-040.md) — the general claim this finding bears on, with the studies behind it
 - [The three-way interaction on content-related reading comprehension (MASK) was not statistically significant](mask-threeway-interaction-not-significant.md) — related
 - [The modified PACT treatment improved eighth-grade students' social studies content knowledge acquisition relative to business-as-usual comparison classes (ES = .40)](pact-improves-content-knowledge-acquisition-eighth-grade.md) — related
 - [Class-level initial reading achievement does not moderate effects on content reading comprehension](class-reading-achievement-no-moderation-comprehension.md) — related

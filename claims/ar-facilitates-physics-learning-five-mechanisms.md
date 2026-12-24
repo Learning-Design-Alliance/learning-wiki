@@ -50,5 +50,5 @@ Systematic review of 96 peer-reviewed papers on AR in physics education publishe
 - [Gestures and bodily actions lighten cognitive load and extend mathematical ideas across group members during collaboration](gestures-material-scaffolding-collaboration.md) — related
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — related
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
-- [Scaffolding improves learning](scaffolding-improves-learning.md) — related
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — related
 - [IVR can support physics learning through complementary visualizations, optimized cognitive load, haptic learning, time savings, and collaborative inquiry, according to a thematic review](ivr-opportunities-physics-learning-review.md) — related

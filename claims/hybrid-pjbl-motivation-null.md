@@ -43,8 +43,9 @@ ANCOVA on ARCS-model motivation questionnaires in the same quasi-experiment; the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Lower secondary pupils in design-based cross-domain STEM lessons reported higher intrinsic motivation than pupils in reconstruction-based or biology-only lessons](design-group-higher-intrinsic-motivation-than-reconstruction-biology.md) — the general claim this finding bears on, with the studies behind it
 - [Hybrid-PjBL produces significantly higher learning outcomes than lecture-based instruction in an environmental knowledge course for preservice teachers](hybrid-pjbl-higher-learning-outcomes.md) — related
 - [Hybrid-PjBL produces significantly higher creative thinking skills than conventional instruction in preservice teacher education](hybrid-pjbl-higher-creative-thinking.md) — related
 - [The Expert Mathematician shows a positive but not statistically significant effect on middle school math achievement (effect size 0.35, improvement index +14 percentile points)](expert-mathematician-potentially-positive-math-achievement.md) — related

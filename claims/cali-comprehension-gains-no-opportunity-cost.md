@@ -44,11 +44,12 @@ In the trial, 418 students in kindergarten through fourth grade were randomly as
 
 ## Discussion
 
-
 ## Learner Variables
 - [Academic and Critical Literacy](../learner-variables/academic-and-critical-literacy.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Integrated literacy and content-area instruction significantly improves comprehension, including on standardized measures (g = 0.40 overall; g = 0.25 standardized)](integrated-instruction-comprehension-g-040.md) — the general claim this finding bears on, with the studies behind it
 - [Child Characteristic X Instruction (CXI) interactions in content learning were reduced through iterative design: leveled readers, explicit vocabulary instruction, and passage-comprehension-based flexible grouping eliminated significant CXI effects by the fourth iteration.](cali-cxi-interactions-reduced-through-design.md) — related
 - [CALI significantly improves social studies knowledge (g = 2.27) and science knowledge (g = 2.10) in K-4 students compared to business-as-usual control.](cali-improves-content-knowledge-k4.md) — related
 - [Supplemental first-grade interventions for ELLs improved phonological and word-level skills but not comprehension, with comprehension gains emerging at one-year follow-up](ell-early-reading-intervention-word-level-gains.md) — related

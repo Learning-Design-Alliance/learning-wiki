@@ -42,6 +42,19 @@ Two-arm randomized controlled trial of 69 medical and nursing interns randomized
 
 > "The intervention group achieved significantly higher theoretical scores than the control group (95% CI 5.08 to 9.64; Cohen's d = 1.59; P < 0.001)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching through cases joined to simulation or clinical pathways raise written exam scores over conventional teaching?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (4 causal), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Lin Xiaoyan 2026](https://doi.org/10.1186/s12909-026-10371-y) | q3 · causal · r2 | i3 | this claim |
+| [Chen Xiaolin 2026](https://doi.org/10.1186/s12909-026-09074-1) | q3 · causal · r2 | i? | [Integrated clinical pathway and case-based teaching yields higher post-training theoretica](clinical-pathway-cbt-higher-theoretical-scores.md) (supports) |
+| [Rao Lijia 2026](https://doi.org/10.1186/s12909-026-08937-x) | q3 · causal · r1 | i? | [The hybrid CBL-SST-simulator model shows no significant difference from lecture-based lear](hybrid-cbl-sst-no-difference-theoretical-knowledge.md) (counts against) |
+| [Yang et al. 2018](https://doi.org/10.5430/ijhe.v7n1p10) | q2 · causal · r1 | i? | [Integrated simulation-and-clinical-practice teaching produced no statistically significant](integrated-simulation-clinical-practice-no-score-difference.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: The practical effects are implausibly large (total Mini-CEX d = 5.89, dimensions 2.5-3.5) for a 4-hour course where controls also practised on manikins. They follow from the printed means and SDs. The abstract calls the four satisfaction differences significant although two miss the study's own Bonferroni level of P < 0.01.
 

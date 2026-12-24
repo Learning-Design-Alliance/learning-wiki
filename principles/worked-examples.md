@@ -31,7 +31,7 @@ sources:
 # Worked Examples
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 47 claims (23 for, 21 mixed, 3 against) · 47 studies (35 causal, 5 theoretical, 4 review, 3 quant-synthesis), `q1`–`q4` · 14 of 47 report an effect size · 34 claims rest on one study
+> **Evidence** · 48 claims (24 for, 21 mixed, 3 against) · 48 studies (35 causal, 5 review, 5 theoretical, 3 quant-synthesis), `q1`–`q4` · 14 of 48 report an effect size · 34 claims rest on one study
 
 ## Conditional relationship
 
@@ -90,12 +90,17 @@ Retain learner/sample, assignment, exclusions, baseline assessment, help, dose, 
 
 Each question below links a general claim that gathers the studies behind it into one table, one row per distinct study, with each study's design and effect as recorded and no averaged verdict (`eval/synthesis/worked-examples.json`, `scripts/synthesize_claim.py`). The count is of distinct studies across the claim and the narrower claims that bear on it.
 
-- Do novices learn more from studying worked examples than from solving the same problems unaided? [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [+S]: 7 distinct studies.
-- Should the example come before or after the practice problem? [Example-first conditions outperformed problem-first conditions on an immediate circuit test](../claims/worked-example-problem-sequences.md) [~M]: 3 distinct studies.
+- Do novices learn more from studying worked examples than from solving the same problems unaided? [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](../claims/worked-examples-with-practice-improve-transfer.md) [+S]: 7 distinct studies.
+- Should the example come before or after the practice problem? [Example-first practice beat problem-first practice on an immediate test in one experiment, while another found no overall difference between the orders](../claims/worked-example-problem-sequences.md) [~M]: 3 distinct studies.
 - For whom: how does the benefit change with prior knowledge? [Worked-example guidance becomes less effective as learner expertise increases.](../claims/worked-examples-less-effective-with-expertise.md) [~S]: 3 distinct studies.
 - How should learners move from studying examples to solving problems alone? [Fading out worked solution steps is reported to ease the move from worked examples to problem solving better than example-problem pairs, but a later experiment detected no advantage on transfer](../claims/fading-worked-steps-facilitates-example-to-problem-transition.md) [~M]: 2 distinct studies.
 - What should learners do while studying an example, and which examples should they see? [Students who self-explain worked examples learn more effectively than those who do not, and the quality of self-explanations relates to explaining deep structure](../claims/self-explanation-effect-worked-examples.md) [~M]: 3 distinct studies.
 - How should a worked example be presented? [Split-attention worked examples lose their advantage over conventional practice, while integrated formats restore it](../claims/split-attention-effect-in-worked-examples.md) [~M]: 2 distinct studies.
+- *In ordinary lessons and homework over weeks, do worked-example assignments raise scores over the usual problem sets?* [Algebra assignments pairing worked examples with practice problems showed no reliable overall gain over problem-only assignments, with a non-significant trend toward better procedural scores in high-minority classrooms](../claims/example-based-assignments-high-minority-classrooms-procedural-gains.md) [~W]
+- *Do worked examples help learners solve problems unlike the examples?* [Worked examples show positive average effects on learning, but findings about their effects on transfer are mixed and depend on specific instructional practices](../claims/worked-example-transfer-effects-inconclusive.md) [~M]
+- *Do worked examples take less time or effort than solving problems for the same or better learning?* [Studying worked examples is more effective and more efficient than problem solving for novice learners (the worked example effect)](../claims/worked-example-effect-novices-review.md) [+M]
+- *Teach the method first, or let learners attempt problems before instruction?* [Productive Failure Improves Conceptual Learning](../claims/productive-failure-improves-conceptual-learning.md) [~M]
+- *Do examples that contain errors teach more than correct examples or ordinary problems?* [Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals](../claims/erroneous-examples-build-conceptual-knowledge.md) [+M]
 
 ## Further evidence, not yet read against this model
 <!-- Re-read 2026-10-19: all sixteen claims listed here (eight restored 2026-10-01 from before the 2026-09-30 rewrite, eight attached by the linker 2026-10-07 to 2026-10-18) were read against the model and now sit in it: the situation table, the observation table, or Evidence and qualifications. New claims the linker attaches land below until the next re-read. -->

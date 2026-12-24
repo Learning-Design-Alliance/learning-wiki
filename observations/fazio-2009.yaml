@@ -1,0 +1,326 @@
+# Fazio & Marsh (2009): is feedback better remembered when it is surprising? Two laboratory
+# experiments with undergraduates, recorded in one file because the article discusses them together.
+#
+# The main results are not contrasts between configurations. Each is the mean of within-subject
+# gamma correlations between a participant's confidence on the first test and a later memory score.
+# They are recorded as `correlation` under `kind: none` comparisons that name the group concerned;
+# a gamma is not a Pearson r and is not converted.
+#
+# The article prints the t values for the negative gammas without a minus sign; they are kept as
+# printed. It gives no exact p for the main results, only the blanket statement "Unless otherwise
+# noted, differences were significant at the .05 level".
+#
+# Experiment 2 had a source-test and a retest condition. The article does not say how participants
+# were allocated to them, so no randomised design is named. The key is one file for both experiments.
+
+schema_version: 2
+
+study:
+  key: fazio-2009
+  citation: "Fazio, L. K., & Marsh, E. J. (2009). Surprising feedback improves later memory. Psychonomic Bulletin & Review, 16(1), 88–92."
+  doi: "10.3758/pbr.16.1.88"
+  design:
+    family: other
+    design_detail: >-
+      Two laboratory experiments. Participants answered general knowledge questions, rated their
+      confidence in each answer and saw the correct answer after every response, in one of two
+      appearances (Experiment 1: red or green font; Experiment 2: female or male voice, picture and
+      lettering). Experiment 1: all took a source test on the feedback's appearance. Experiment 2: one
+      group took the source test, another retook the general knowledge test. Confidence was measured,
+      not manipulated. The article does not say how participants were allocated to the two conditions.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+
+appears_in:
+  - claim: high-confidence-errors-improve-retention
+    bearing: supports
+    anchor: fazio-marsh-2009
+
+evidence_base:
+  unit: participants
+  size: {value: 46, unit: participants}
+  additional_sizes:
+    - {value: 72, unit: participants, note: "Experiment 2 (the size above is Experiment 1): 50 in the source-test condition and 22 in the retest condition"}
+    - {value: 17, unit: participants, note: "Experiment 1, tested and excluded for chance performance (under 55% correct) on the source test"}
+    - {value: 6, unit: participants, note: "Experiment 2 source-test condition, tested and excluded for chance performance on the source test"}
+    - {value: 1, unit: participants, note: "Experiment 2 retest condition, excluded because he corrected all of his initial errors"}
+    - {value: 140, unit: items, note: "general knowledge questions in Experiment 1, from the Nelson and Narens (1980) norms; 120 of them were used in Experiment 2"}
+  population:
+    description: "Undergraduates taking part for partial fulfilment of a course requirement; Experiment 1 names Duke University. None in Experiment 1 was color-blind."
+    age_or_stage: "Undergraduates"
+    age: unreported
+  context:
+    setting: "Laboratory, computer-presented; one session"
+  arms:
+    - id: exp1-source-test
+      description: "Experiment 1: general knowledge test with confidence ratings (1 sure wrong to 7 sure correct) and 5 s of correct-answer feedback in red or green font after every response, then an immediate unexpected test of which font each answer had appeared in."
+      size: {value: 46, unit: participants}
+      elements:
+        - term: "feedback in the form of the correct answer to each question"
+          anchors: [elements/immediate-feedback]
+      dose: {amount: 140, unit: "questions, each with 5 s of feedback"}
+    - id: exp2-source-test
+      description: "Experiment 2: the same first test with 6 s of feedback delivered by a female or a male voice with a matching picture and lettering, then an immediate test of which source had presented each answer."
+      size: {value: 50, unit: participants}
+      elements:
+        - term: "feedback in the form of the correct answer to each question"
+          anchors: [elements/immediate-feedback]
+      dose: {amount: 120, unit: "questions, each with 6 s of feedback"}
+    - id: exp2-retest
+      description: "Experiment 2: the same first test and feedback, then visuo-spatial puzzles for 4 minutes, then the same general knowledge test again without feedback."
+      size: {value: 22, unit: participants}
+      elements:
+        - term: "feedback in the form of the correct answer to each question"
+          anchors: [elements/immediate-feedback]
+      dose: {amount: 120, unit: "questions, each with 6 s of feedback"}
+
+comparisons:
+  - id: exp1-confidence-association
+    kind: none
+    index_arm: exp1-source-test
+    description: "Association, within each participant, between first-test confidence and later memory for the feedback's font; no contrast between configurations."
+  - id: exp2-confidence-source-association
+    kind: none
+    index_arm: exp2-source-test
+    description: "Association, within each participant, between first-test confidence and later memory for who presented the feedback."
+  - id: exp2-confidence-correction-association
+    kind: none
+    index_arm: exp2-retest
+    description: "Association, within each participant, between confidence in an error and its correction on the retest."
+
+observations:
+
+  - id: exp2-hypercorrection-gamma
+    sample: {value: 22, unit: participants}
+    comparison_ref: exp2-confidence-correction-association
+    outcome:
+      construct: "Correction of errors after feedback"
+      source_language: "proportion of errors later corrected"
+      measure: "Retest on the same general knowledge questions, without feedback"
+      scale: "mean within-subject gamma correlation with initial confidence"
+      direction: contextual
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time: &retest_time
+      label: "same session, after 4 minutes of visuo-spatial puzzles"
+      offset: {value: 4, unit: minutes, from: "end of the first test with feedback"}
+    result:
+      measure_type: correlation
+      estimate: 0.23
+      standard_error: 0.10
+      statistic: "t(21) = 2.27"
+      p_value: "significant at the .05 level (blanket statement; no exact p)"
+      note: "Gamma correlation, not Pearson. Positive: errors made with higher confidence were more often corrected."
+    moderators: {reported: [], candidate: []}
+    observability: &obs
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: "The mean within-subject gamma correlation between initial confidence and proportion of errors later corrected was significantly positive, γ = .23, t(21) = 2.27, SEM = .10."
+    source_location: "Experiment 2, Results, General Knowledge Retest"
+
+  - id: exp1-source-memory-errors-gamma
+    sample: {value: 46, unit: participants}
+    comparison_ref: exp1-confidence-association
+    outcome: &src1
+      construct: "Memory for the appearance of feedback"
+      source_language: "source memory"
+      measure: "Source test: was the feedback sentence shown in red or green font"
+      scale: "mean within-subject gamma correlation with initial confidence"
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time: &immediate
+      label: "immediately after the first test with feedback"
+      offset: {value: 0, unit: days, from: "end of the first test with feedback"}
+    result:
+      measure_type: correlation
+      estimate: 0.12
+      standard_error: 0.05
+      statistic: "t(45) = 2.23"
+      p_value: "significant at the .05 level (blanket statement; no exact p)"
+      note: "Questions first answered incorrectly. Gamma correlation, not Pearson."
+    moderators: {reported: [], candidate: []}
+    observability: *obs
+    source_quote: "For incorrect answers, higher confidence was associated with better source memory, γ = .12, t(45) = 2.23, SEM = .05."
+    source_location: "Experiment 1, Results, Source Test"
+
+  - id: exp1-source-memory-correct-gamma
+    sample: {value: 46, unit: participants}
+    comparison_ref: exp1-confidence-association
+    outcome: *src1
+    time: *immediate
+    result:
+      measure_type: correlation
+      estimate: -0.19
+      standard_error: 0.07
+      statistic: "t(45) = 2.61 (printed without a sign)"
+      p_value: "significant at the .05 level (blanket statement; no exact p)"
+      note: "Questions first answered correctly: lower confidence went with better memory for the feedback's font. Gamma correlation, not Pearson."
+    moderators: {reported: [], candidate: []}
+    observability: *obs
+    source_quote: "The mean within-subject gamma correlation between initial confidence and later source memory was significantly negative, γ = −.19, t(45) = 2.61, SEM = .07."
+    source_location: "Experiment 1, Results, Source Test"
+
+  - id: exp2-source-memory-errors-gamma
+    sample: {value: 50, unit: participants}
+    comparison_ref: exp2-confidence-source-association
+    outcome: &src2
+      construct: "Memory for the source of feedback"
+      source_language: "memory for the source of the feedback"
+      measure: "Source test: had the male or the female source presented the feedback"
+      scale: "mean within-subject gamma correlation with initial confidence"
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time: *immediate
+    result:
+      measure_type: correlation
+      estimate: 0.12
+      standard_error: 0.06
+      statistic: "t(49) = 2.18"
+      p_value: "significant at the .05 level (blanket statement; no exact p)"
+      note: "Questions first answered incorrectly. Gamma correlation, not Pearson."
+    moderators: {reported: [], candidate: []}
+    observability: *obs
+    source_quote: "participants were more likely to remember the source of the feedback if they had answered with high confidence than if they had answered with low confidence γ = .12, t(49) = 2.18, SEM = .06."
+    source_location: "Experiment 2, Results, Source Test"
+
+  - id: exp2-source-memory-correct-gamma
+    sample: {value: 50, unit: participants}
+    comparison_ref: exp2-confidence-source-association
+    outcome: *src2
+    time: *immediate
+    result:
+      measure_type: correlation
+      estimate: -0.28
+      standard_error: 0.07
+      statistic: "t(49) = 4.24 (printed without a sign)"
+      p_value: "significant at the .05 level (blanket statement; no exact p)"
+      note: "Questions first answered correctly. Gamma correlation, not Pearson."
+    moderators: {reported: [], candidate: []}
+    observability: *obs
+    source_quote: "participants were more likely to remember the source of the feedback if they had answered with low confidence than if they had answered with high confidence γ = −.28, t(49) = 4.24, SEM = .07."
+    source_location: "Experiment 2, Results, Source Test"
+
+  - id: exp2-first-test-mean-retest-group
+    sample: {value: 22, unit: participants}
+    arm_ref: exp2-retest
+    outcome: &gk
+      construct: "General knowledge, questions answered correctly"
+      source_language: "answering 80% of the questions correctly on the second test"
+      measure: "120 general knowledge questions, same items on both tests"
+      scale: "percent correct"
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "first test, before feedback"
+    result:
+      measure_type: mean
+      estimate: 43
+      unit: "percent of questions correct"
+    moderators: {reported: [], candidate: []}
+    observability: &obs_nosd
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: "No SD is printed for the test means."
+    source_quote: "participants answering 80% of the questions correctly on the second test as compared to 43% on the initial test, t(21) = 26.17, SEM = .01."
+    source_location: "Experiment 2, Results, General Knowledge Retest"
+
+  - id: exp2-retest-mean
+    sample: {value: 22, unit: participants}
+    arm_ref: exp2-retest
+    outcome: *gk
+    time: *retest_time
+    result:
+      measure_type: mean
+      estimate: 80
+      unit: "percent of questions correct"
+      statistic: "t(21) = 26.17, SEM = .01, against the first test"
+      note: "A gain within one group that all received feedback; there was no group without feedback."
+    moderators: {reported: [], candidate: []}
+    observability: *obs_nosd
+    observability_notes: "No SD is printed for the test means."
+    source_quote: "Feedback improved performance, with participants answering 80% of the questions correctly on the second test as compared to 43% on the initial test, t(21) = 26.17, SEM = .01."
+    source_location: "Experiment 2, Results, General Knowledge Retest"
+
+  - id: exp1-confidence-accuracy-gamma
+    sample: {value: 46, unit: participants}
+    comparison_ref: exp1-confidence-association
+    outcome:
+      construct: "Calibration of confidence"
+      source_language: "gamma correlation between initial test accuracy and confidence"
+      measure: "First general knowledge test and 7-point confidence rating"
+      scale: "average within-participant gamma correlation"
+      direction: higher-is-better
+      role: learner-characteristic
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: "first test"
+    result:
+      measure_type: correlation
+      estimate: 0.78
+      note: "Gamma correlation, not Pearson. Experiment 2 printed .81 (source condition) and .76 (retest condition), t(70) = 1.35, p = .18."
+    moderators: {reported: [], candidate: []}
+    observability: *obs
+    source_quote: "the average within-participant gamma correlation between initial test accuracy and confidence was .78."
+    source_location: "Experiment 1, Results, Initial Test"
+
+  - id: exp1-source-test-mean
+    sample: {value: 46, unit: participants}
+    arm_ref: exp1-source-test
+    outcome: &srcmean
+      construct: "Memory for the appearance or source of feedback"
+      source_language: "correctly identified the prior color of the feedback; correctly identified the source"
+      measure: "Two-choice source test"
+      scale: "percent correct"
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time: *immediate
+    result:
+      measure_type: mean
+      estimate: 69
+      unit: "percent of facts whose font colour was identified"
+      note: "Participants under 55% correct were excluded, so chance performers are not in this mean."
+    moderators: {reported: [], candidate: []}
+    observability: *obs_nosd
+    source_quote: "Participants correctly identified the prior color of the feedback for 69% of the facts."
+    source_location: "Experiment 1, Results, Source Test"
+
+  - id: exp2-source-test-mean
+    sample: {value: 50, unit: participants}
+    arm_ref: exp2-source-test
+    outcome: *srcmean
+    time: *immediate
+    result:
+      measure_type: mean
+      estimate: 68
+      unit: "percent of facts whose source was identified"
+      note: "Participants at chance were excluded, as in Experiment 1."
+    moderators: {reported: [], candidate: []}
+    observability: *obs_nosd
+    source_quote: "On average, participants correctly identified the source for 68% of the facts."
+    source_location: "Experiment 2, Results, Source Test"
+
+not_yet_extracted:
+  - "Checks that one appearance was not simply more memorable: Experiment 1 red .72 vs green .65, t(45) = 3.07; Experiment 2 male .70 vs female .66, t(49) = 2.53."
+  - "Distribution of the two feedback appearances over confidence levels (F tests, both experiments)."
+  - "Figures 1 to 3 plot scores at each confidence level; the values are not printed in the text."

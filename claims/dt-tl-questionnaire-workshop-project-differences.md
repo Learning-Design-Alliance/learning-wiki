@@ -64,8 +64,9 @@ The article's reading of its Kruskal-Wallis analysis: "for the variable test-pro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning-by-design shows medium- to large-sized positive effects on student achievement in K-12 STEM education, per meta-analysis cited by the review](learning-by-design-medium-large-effects-stem.md) — the general claim this finding bears on, with the studies behind it
 - [Post-test and final scores showed no statistically significant difference between the design thinking and traditional learning groups](dt-tl-posttest-final-no-significant-difference.md) — related
 - [A large-class flipped classroom with design thinking produced no statistically significant difference in classroom quiz scores versus traditional large-class teaching](dt-flipped-classroom-no-quiz-score-difference.md) — related
 - [Pre-service teachers who used a design thinking approach in a makerspace rated their design thinking higher than those who used a traditional design approach](dt-makerspace-design-thinking-skills.md) — related

@@ -41,6 +41,25 @@ Study of non-expert students interacting with LLM-based AI systems through promp
 
 > "The results show that higher-quality prompt engineering skills predict the quality of LLM output, suggesting that prompt engineering is indeed a required skill for the goal-directed use of generative AI tools."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a better structured or more detailed prompt get a better answer from the AI?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **10 distinct studies** (4 design, 3 causal, 2 associational, 1 review), `q1`–`q3`, 1 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Knoth 2024](https://doi.org/10.1016/j.caeai.2024.100225) | q2 · associational · r? | i? | this claim |
+| [Lee 2025](https://doi.org/10.1186/s41239-025-00503-7) | q2 · review · r2 | i? | [Structured CRISPE-framework prompts can elicit more complete and in-depth ChatGPT answers ](crispe-prompts-beat-freestyle.md) (supports) |
+| [Andrew Low and Z. Yasemin Kalender 2023](https://doi.org/10.48550/arxiv.2311.12415) | q2 · design · r2 | i? | [The quality and accuracy of ChatGPT's output on a lab activity varies significantly with t](prompt-detail-determines-chatgpt-lab-output-quality.md) (supports) |
+| [Krushynska 2026](https://doi.org/10.48550/arxiv.2602.08383) | q2 · design · r3 | i? | [A multi-step three-prompt model with human control between steps generated more acceptable](multi-step-prompt-model-mcq-prototypes.md) (supports) |
+| [Farrokhnia 2026](https://doi.org/10.1186/s41239-026-00579-9) | q3 · causal · r2 | i2 | [Chain-of-thought prompting yields higher-quality GenAI feedback on argumentative essays th](cot-prompting-higher-feedback-quality-than-zero-shot-and-teacher.md) (supports) |
+| [evolution-1](https://doi.org/10.48550/arxiv.2605.17857) | q2 · design · r? | i? | [Iterative prompt refinement shifted a generative-AI tutor from tutorial-style explanation ](prompt-refinement-shifts-genai-toward-socratic-support.md) (supports) |
+| [Nguyen 2026](https://doi.org/10.1007/s10956-026-10333-5) | q2 · design · r2 | i? | [Iterative prompting to revise overly complex responses raised readability alignment, with ](iterative-prompting-improves-readability-alignment.md) (qualifies) |
+| [Amogh Sirnoorkar and N. Sanjay Rebello 2026](https://doi.org/10.1103/v3pj-8491) | q1 · associational · r1 | i? | [Physics students ranked AI feedback from a prompt combining prompt engineering with effect](students-prefer-structured-prompt-feedback.md) (supports) |
+| [Will Yeadon 2024](https://doi.org/10.1088/1361-6552/ad1fa2) | q2 · causal · r2 | i? | [Choice of prompting technique (Zero Shot, In Context Learning, Confirmatory Check) shows n](prompting-technique-no-significant-effect-physics-questions.md) (counts against) |
+| Keith 2026 | q2 · causal · r1 | i? | [Adding a persona, author names, a definition or instructions to a zero-shot prompt made no](prompt-type-minimal-impact-llm-coding.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

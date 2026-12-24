@@ -44,8 +44,9 @@ Correlation-matrix analysis of the two final exams (Table V); item correlations 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Scores on open-ended and multiple-choice assessments are highly correlated, with correlations of 0.92 for stem-equivalent items and 0.85 for non-stem-equivalent items across published studies](mcq-open-ended-high-score-correlations.md) — the general claim this finding bears on, with the studies behind it
 - [Factor-analytic studies generally find open-ended and multiple-choice formats load on a single construct in precise-science domains, though two-factor models fit better in English and government assessments](single-construct-factor-analysis-formats.md) — a broader claim this one bears on
 - [A mixed-format exam combining constructed-response and integrated-testlet questions achieves satisfactory internal-consistency reliability](mixed-format-exam-reliability-alpha-079.md) — related
 - [Constructed-response questions discriminate slightly better between stronger and weaker students than integrated testlets](cr-more-discriminating-than-it.md) — related

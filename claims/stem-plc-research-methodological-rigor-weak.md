@@ -64,7 +64,7 @@ The synthesis's judgment in the How Well Do We Know It section, based on its met
 
 ## Related Claims
 
-- [Studies of mathematics PLC describe participating teachers as changing their collaboration norms, their understanding of mathematics and its teaching, and their ability to design and carry out teaching](plc-participation-changes-teacher-norms-understanding-practice.md) — the general claim this finding bears on, with the studies behind it
+- [Reviewed studies describe teachers in mathematics learning communities giving students more of the talk and gaining insight into students' mathematical thinking](plc-participation-changes-teacher-norms-understanding-practice.md) — the general claim this finding bears on, with the studies behind it
 - [A small set of mathematics-only studies gives existence proof that teacher participation in a mathematics PLC can enhance student learning, but evidence is insufficient to link formal assessment results to PLC participation](stem-plc-math-student-learning-existence-proof.md) — related
 - [Published policy statements and expert advice universally recommend STEM PLCs, with cautions against superficial definition and implementation](stem-plcs-universally-recommended.md) — related
 - [A 2010 synthesis found moderate support for the claim that STEM PLCs can contribute to changes in teachers' content and pedagogical knowledge, and studies reported gains in preparedness and attitudes](stem-plc-teacher-knowledge-attitude-gains.md) — related

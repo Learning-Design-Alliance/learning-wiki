@@ -81,8 +81,9 @@ Results-section contrast naming both sides: the pictorial-gloss and picto-textua
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Multiple (text+visual) hypertext glosses have a large, positive effect on L2 vocabulary acquisition compared with single (text-only) glosses](multiple-glosses-large-positive-effect-l2-vocabulary.md) — the general claim this finding bears on, with the studies behind it
 - [Post-test reading comprehension differed significantly across the three multimedia-gloss groups](gloss-type-post-test-anova-significant.md) — a broader claim this one bears on
 - [EFL learners scored higher on reading passages when multimedia glosses were available than on the same passages without glosses earlier that day](multimedia-glosses-improve-efl-reading-comprehension.md) — related
 - [Seventh-graders who read with video annotations scored higher on difficult English words than classes given picture or text-only annotations](video-annotations-outperform-pictures-for-difficult-words.md) — related

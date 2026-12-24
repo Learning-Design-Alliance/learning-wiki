@@ -21,6 +21,18 @@
         [
           "micro-intervention-targets-cognitive-appraisal-sequence",
           "~"
+        ],
+        [
+          "pre-exam-emotion-regulation-boosts-lower-income-exam-performance",
+          "~"
+        ],
+        [
+          "test-anxiety-interventions-raise-exam-points-for-all-students",
+          "~"
+        ],
+        [
+          "exam-performance-comparable-three-conditions",
+          "~"
         ]
       ]
     },
@@ -87,6 +99,34 @@
         [
           "no-condition-difference-state-ma",
           "-"
+        ],
+        [
+          "mbis-small-positive-effects-all-rcts-youth",
+          "+"
+        ],
+        [
+          "school-mindfulness-mixed-results",
+          "+"
+        ],
+        [
+          "mindfulness-yoga-interventions-improved-sr-4-of-8",
+          "+"
+        ],
+        [
+          "meditation-improves-cognitive-functioning-measures",
+          "+"
+        ],
+        [
+          "meditation-small-wellbeing-gains-negative-outcomes",
+          "+"
+        ],
+        [
+          "mindfulness-rct-ysr-improvements-both-groups",
+          "~"
+        ],
+        [
+          "no-condition-difference-math-learning",
+          "~"
         ]
       ]
     },
@@ -140,6 +180,58 @@
         ],
         [
           "pretend-play-facilitates-perspective-taking-abstract-thought",
+          "+"
+        ],
+        [
+          "japanese-sel-five-outcome-category-effects",
+          "+"
+        ],
+        [
+          "sel-meta-analyses-significant-positive-effects",
+          "+"
+        ],
+        [
+          "paths-preschool-improves-emotion-knowledge-social-competence",
+          "+"
+        ],
+        [
+          "paths-primary-effect-teacher-rated-secchi",
+          "+"
+        ],
+        [
+          "paths-no-primary-effects-child-rated-sec",
+          "-"
+        ],
+        [
+          "sacd-consortium-null-effects",
+          "-"
+        ],
+        [
+          "ssis-cip-teacher-rated-social-skills-effects",
+          "~"
+        ],
+        [
+          "ssis-cip-no-observed-behavior-effects",
+          "-"
+        ],
+        [
+          "see-plus-improves-socio-emotional-task-performance",
+          "~"
+        ],
+        [
+          "s4l-no-overall-effects-low-achieving",
+          "-"
+        ],
+        [
+          "happy-12-16-regulation-social-null-results",
+          "-"
+        ],
+        [
+          "rd-program-improved-prosocial-behavior-and-social-responsibility",
+          "+"
+        ],
+        [
+          "positive-action-improves-social-emotional-health-outcomes",
           "+"
         ]
       ]

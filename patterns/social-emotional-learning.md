@@ -22,7 +22,7 @@ sources:
 # Social Emotional Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 109 claims (69 for, 32 mixed, 8 against) · 95 studies (48 causal, 18 quant-synthesis, 18 review, 6 associational, 3 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 38 of 95 report an effect size · 93 claims rest on one study
+> **Evidence** · 111 claims (72 for, 31 mixed, 8 against) · 99 studies (50 causal, 19 quant-synthesis, 18 review, 7 associational, 3 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 38 of 99 report an effect size · 94 claims rest on one study
 
 ## Description and scope
 
@@ -118,6 +118,12 @@ Do not rank SEL against academic instruction from these claims: none compares th
 - *Which programme and delivery features go with larger effects, and who besides the teacher should be involved?* [Program and delivery characteristics moderate SEL effects](../claims/sel-effects-moderators-implementation-delivery.md) [~M]
 - *Does explicit teaching of a social skill add to reinforcing it?* [Taking Part training](../claims/taking-part-training-increases-sharing-behaviors.md) [+W]
 - *Does the school's climate limit what SEL lessons can achieve?* [SEL requires educative, inclusive environments](../claims/sel-requires-educative-inclusive-environments.md) [~W]; [belonging interventions](../claims/belonging-interventions-improve-outcomes.md) [~M], carried from college entry
+- *Do the gains from an SEL programme last after it ends?* [Social-emotional learning benefits persist at follow-up](../claims/sel-benefits-persist-follow-up.md) [+M]
+- *Do SEL programmes help the learners who start with more difficulties or fewer resources more than others?* [SEL program effects vary by student risk level, sometimes larger for those least at risk and sometimes larger for those most at risk](../claims/sel-effects-vary-by-risk-level.md) [~W]
+- *Do SEL programmes improve children's executive function?* [Six of eight studies of teacher-led SEL programmes find at least one gain in executive function, with about half of all effects significant](../claims/sel-programs-preschool-ef-efficacy.md) [+W]
+- *Does teaching an SEL programme improve the climate and quality of the classroom?* [Only three reviewed SEL studies measured classroom-level outcomes, and effects on CLASS-measured classroom environments ranged from moderate to large](../claims/sel-classroom-level-class-effects.md) [~W]
+- *Do learners with stronger social and emotional skills go on to achieve more in school?* [Social competence is positively and externalizing problems negatively prospectively related to academic achievement](../claims/social-competence-positive-externalizing-negative-achievement.md) [+W]
+- *Does an emotional intelligence programme raise learners' emotional intelligence scores?* [An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control](../claims/ei-program-increases-adolescent-ei.md) [+W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -191,7 +197,7 @@ This pattern is scoped to sustained, explicit teaching and reinforcement of name
 - [Cognitive, emotional, and social skills should be taught alongside content because learning is integrated in the brain](../claims/integrated-skills-habits-mindsets-instruction.md) [+W]
 - [Schoolwide SEL programs are associated with long-term achievement gains, with multiple meta-analyses estimating an 11-percentile-point gain on average for participating students](../claims/schoolwide-sel-meta-analytic-11-percentile-achievement-gain.md) [+W]
 - [Students who learned mindfulness-based conflict resolution strategies used them outside school with siblings and friends](../claims/mindfulness-conflict-resolution-transfer-out-of-school.md) [+W]
-- [SEL programs reduce disruptive behavior problems and emotional distress and foster prosocial behavior](../claims/sel-programs-reduce-behavior-problems-distress.md) [+W]
+- [SEL programs reduce conduct problems and emotional distress by small amounts](../claims/sel-programs-reduce-behavior-problems-distress.md) [+W]
 - [SEL programs are associated with an 11 percentile-point improvement in academic performance](../claims/sel-programs-improve-academic-performance.md) [+W]
 - [A Learning Policy Institute report argues that SEL programs cannot support meaningful long-term growth in authoritarian, punitive or exclusionary schools, and recommends restorative practices](../claims/sel-requires-educative-inclusive-environments.md) [~W]
 - [Curriculum add-ons PATHS and CSRP improve children's EFs and related outcomes in regular classrooms, with CSRP's academic gains mediated largely via EF improvement](../claims/paths-csrp-addon-ef-improvement.md) [+W]
@@ -232,7 +238,6 @@ This pattern is scoped to sustained, explicit teaching and reinforcement of name
 - [In PATHS schools, moderate rather than low teaching quality went with higher Year 6 English and maths scores, while fidelity to the script and number of lessons did not](../claims/paths-implementation-quality-outcomes.md) [~W]
 - [In grade 3 to 5 classrooms using a social-emotional program, a rise in classroom emotional support was associated with less teacher-reported aggression and fewer conduct problems in spring](../claims/emotional-support-reduces-teacher-reported-aggression.md) [+W]
 - [Students in grades 4 to 7 taught a nine-lesson programme on respecting diverse strengths rose in self-reported self-respect, awareness of others and respect for others, while students in comparison schools declined](../claims/rd-program-increased-self-respect-awareness-of-others-and-respect-for-others.md) [+W]
-- [School test scores rose more with Positive Action than in control schools on Hawai'i's state tests, but no reliable overall difference was detected in Chicago](../claims/positive-action-effects-replicated-across-contexts.md) [~W]
 - [Teacher-recorded problem behavior fell faster over four semesters in Texas charter schools that used the Second Step social-emotional curriculum than in schools of the same system that did not, though it had started higher](../claims/second-step-reduces-problem-behaviors-longitudinal.md) [+W]
 - [No reliable difference in observed positive social behavior or engaged time was detected between classrooms using a classwide social skills program (SSIS-CIP) and control classrooms](../claims/ssis-cip-no-observed-behavior-effects.md) [-W]
 - [A classwide social skills program (SSIS-CIP) improved teacher-rated social skills and engagement more in primary classes that started with lower average ratings](../claims/ssis-cip-class-pretest-moderation.md) [~W]

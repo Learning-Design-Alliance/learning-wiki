@@ -65,8 +65,9 @@ Univariate follow-up in the same two-way MANOVA showed a large group difference 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Hybrid-PjBL produces significantly higher creative thinking skills than conventional instruction in preservice teacher education](hybrid-pjbl-higher-creative-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [Student gender had no significant impact on any of the four TTCT creative-thinking measures](no-gender-effect-creative-thinking-stem.md) — related
 - [Grade level influenced TTCT fluency, elaboration, and originality but not flexibility among the studied physics students](grade-level-effects-ttct-fluency-elaboration-originality.md) — related
 - [A STEM-based curriculum did not significantly change TTCT elaboration relative to a traditional curriculum](stem-curriculum-no-elaboration-gain.md) — related

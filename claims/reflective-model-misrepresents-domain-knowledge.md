@@ -45,4 +45,4 @@ Analytical argument from the article's misrepresentation section. It reasons tha
 - [Domain knowledge is theoretically a formative construct formed by distinct, not necessarily associated, aspects](domain-knowledge-formative-construct.md) — related
 - [A high Cronbach's alpha across items measuring distinct knowledge aspects indicates the test is not working as intended](high-alpha-indicates-domain-knowledge-test-failure.md) — related
 - [A low alpha does not necessarily indicate high content validity, because reliability and validity can both be high](low-alpha-not-evidence-of-content-validity.md) — related
-- [Cronbach's alpha does not generally indicate the reliability of knowledge tests because knowledge is a heterogeneous construct](alpha-not-reliability-knowledge-tests.md) — related
+- [A commentary argues that a low Cronbach's alpha on a test of heterogeneous knowledge need not mean high measurement error](alpha-not-reliability-knowledge-tests.md) — related

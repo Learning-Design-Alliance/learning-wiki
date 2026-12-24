@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adding instructor-standardized debriefing to a serious-game session did not improve learning efficacy beyond traditional teaching in this trial
-description: Adding instructor-standardized debriefing to a serious-game session did not improve learning efficacy beyond traditional teaching in this trial
+title: "A serious-game session followed by a debriefing gave nursing students learning results similar to traditional teaching; the trial did not test the debriefing separately"
+description: "A serious-game session followed by a debriefing gave nursing students learning results similar to traditional teaching; the trial did not test the debriefing separately"
 id: sg-debriefing-no-added-efficacy
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Adding instructor-standardized debriefing to a serious-game session did not improve learning efficacy beyond traditional teaching in this trial
+# A serious-game session followed by a debriefing gave nursing students learning results similar to traditional teaching; the trial did not test the debriefing separately
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

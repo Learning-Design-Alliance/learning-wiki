@@ -43,8 +43,9 @@ ANCOVA post hoc (LSD) pairwise comparison of post-test scores among three treatm
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — the general claim this finding bears on, with the studies behind it
 - [Pupils using the audio-and-image (AI) mode significantly outperformed pupils using the audio-image-text (AIT) mode on the music theory post-test](ai-mode-outperformed-ait-mode-music-theory.md) — related
 - [There was no significant difference in music theory post-test scores between pupils using the text-and-image (TI) mode and the audio-image-text (AIT) mode](ti-vs-ait-no-significant-difference.md) — related
 - [There were no significant differences in pupils' attitude scores toward the courseware across the three presentation modes](no-attitude-differences-three-modes.md) — related

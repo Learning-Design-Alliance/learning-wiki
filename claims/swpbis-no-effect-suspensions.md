@@ -43,8 +43,9 @@ Multilevel logistic regression in the 4-year group RCT found "no signi ﬁcant d
 
 ## Discussion
 
-
 ## Related Claims
+
+- [School-based interventions produce a small but statistically significant reduction in school exclusion](school-based-interventions-small-significant-reduction-exclusion.md) — the general claim this finding bears on, with the studies behind it
 - [SWPBIS reduced receipt of counseling for inappropriate behavior among at-risk and socially-emotionally skilled children](swpbis-reduces-counseling-services.md) — related
 - [At-risk children in SWPBIS schools were significantly less likely to be referred to special education than at-risk peers in comparison schools](swpbis-reduces-special-education-referral-at-risk.md) — related
 - [At-risk children in SWPBIS schools are slightly less likely to receive an office discipline referral than at-risk peers in comparison schools (41.3% vs 46.5%, d = -0.13)](swpbis-reduces-odr-at-risk-high-risk.md) — related

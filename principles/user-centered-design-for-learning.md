@@ -19,7 +19,7 @@ sources:
 # User-Centered Design for Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 70 claims (57 for, 12 mixed, 1 against) · 58 studies (28 design, 13 causal, 8 qualitative, 5 associational, 3 review, 1 quant-synthesis), `q1`–`q4` · 5 of 58 report an effect size · 67 claims rest on one study
+> **Evidence** · 75 claims (62 for, 12 mixed, 1 against) · 63 studies (30 design, 14 causal, 8 qualitative, 5 review, 5 associational, 1 quant-synthesis), `q1`–`q4` · 6 of 63 report an effect size · 72 claims rest on one study
 
 ## Conditional relationship
 
@@ -116,6 +116,11 @@ Learners, products and outcomes differ across these claims (report-card readers,
 - *Does avoidable processing that the presentation imposes lower learning?* [Cognitive Overload Degrades Learning](../claims/cognitive-overload-degrades-learning.md) [+S]: the general claim, whose table gathers the studies behind it (8 distinct studies as the table counts them, mostly multimedia presentation design, one association study of extraneous load with a post-test). None of them manipulates the interface around the content, so for this page it supports the mechanism, carried from content presentation to controls and screens.
   - [Self-reported extraneous cognitive load correlates negatively with germane load and with expected probability of success in an algebra task](../claims/extraneous-cognitive-load-correlates-negatively-with-germane-load-and-probability-of-success.md) [+W]: one algebra study ([Gupta & Zheng, 2020](https://doi.org/10.20897/ejsteme/9252)), correlations of r = −.26 with germane load and r = −.19 with a success measure. Small associations of self-reported load, not traced to any interface; consistent with the mechanism, not a test of it.
 - *Does testing and revising an interface with users improve learning, compared with not doing so?* No claim in the wiki. The nearest are the report-card design comparison (usability and understanding of a score, not learning) and single-group usability ratings collected after a tool was built.
+- *Does redesigning a learning site or app around user feedback make it more usable in the eyes of its users?* [Students rated a user-centred redesign prototype of a university information system about 6 points more usable than the current system, though still below the acceptable level](../claims/ucd-redesign-significant-sus-improvement-ais.md) [+W]
+- *Do interface and technical problems stop learners from using a tool or learning from it?* [Hardware and software problems including small screens and system crashes hinder mLearning](../claims/hardware-software-problems-hinder-mlearning.md) [+M]
+- *Does an expert check against usability rules find the problems learners will meet, before learners are asked?* [Heuristic evaluation was effective in the number and nature of problems identified in a web-based learning application by a complementary team of experienced experts](../claims/he-effective-wbl-problem-identification.md) [+W]
+- *Is a learning tool that feels easy to use more likely to be used?* [Reviews of teachers' technology acceptance name attitude towards technology most often, and perceived usefulness and ease of use less often](../claims/tam-predicts-teacher-technology-integration.md) [+M]
+- *In virtual reality, are hand-held controllers easier for learners than using their bare hands?* [Technology acceptance was high for both VR variants, with the simpler controller-based VRlow rated significantly easier and more enjoyable than the hand-tracking VRhigh](../claims/vrlow-higher-technology-acceptance-than-vrhigh.md) [+W]
 
 ## Further evidence, not yet read against this model
 

@@ -43,8 +43,11 @@ Comparison of BMV performance scores (mean of two blinded assessors) among 5th-y
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Pre-class videos, whether filmed from a first-person or side view, raise pre-training checklist scores in ultrasound-guided CVC compared with no video](pre-class-video-higher-pre-training-checklist-cvc.md) — the general claim this finding bears on, with the studies behind it
+
+- [A brief video just before splinting beats textbook reading in one study, while results of just-in-time training for infant intubation and lumbar puncture conflict](jitt-videos-faster-learning-procedural-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Pre-class video watching showed no significant difference in intravenous cannulation performance scores, unlike bag mask ventilation](pre-class-video-no-ivc-performance-difference.md) — related
 - [Students who watched the IVC video before class received fewer peer interventions during triad practice, but intervention count was not correlated with skill performance](pre-class-video-fewer-peer-interventions-ivc.md) — related
 - [Video-debriefing improved bag-mask ventilation skill at immediate post-test, the only individual skill component significant at that time point](video-debriefing-improved-bmv-post-test.md) — related

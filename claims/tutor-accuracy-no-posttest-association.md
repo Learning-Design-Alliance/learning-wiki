@@ -44,7 +44,8 @@ Exploratory correlational analysis (N = 63) of contingent-condition sessions rel
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [In the replication, children's posttest outcome scores did not significantly differ across the four instructional conditions, failing to replicate the contingent-instruction advantage of D. Wood et al. (1978)](contingent-instruction-no-outcome-advantage-replication.md) — related
 - [Trained tutors following a contingent-help rule applied it correctly in 68.9% of interventions, close to the 70% reported for the original 1978 tutor](tutor-adherence-contingency-rule-replicated.md) — related

@@ -37,7 +37,7 @@ Julia Kienzler, Thamar Voss, Jörg Wittwer. (2023). Student teachers' conceptual
 
 `q3 · i3` · `causal · r2`
 
-ANCOVA on self-noted learning time in the randomized experiment with 181 student teachers. The printed effect size was η² = 0.30, showing more-guided comparison was more efficient.
+Analysis of self-noted learning time in the randomized experiment with 181 student teachers. The printed effect size was η² = 0.30, showing more-guided comparison was more efficient.
 
 > "The learning time significantly differed as a function of the factor provision of key features: The groups with key features needed less time (M = 12.16 min) than the two groups without provided key features (M = 16.88 min), F(3, 161) = 23.10, p < .001, η2 = 0.30."
 

@@ -46,7 +46,7 @@ Authors' overall conclusion from the pre-post study of 90 postgraduate medical s
 
 ## Related Claims
 - [Medical postgraduate students' attitude scores toward online literature searching rose from before to after a 4-month literature search training course in a single-group pre-post study without a comparison group](training-improves-attitudes-toward-online-searching.md) — a narrower finding that bears on this claim
-- [Undergraduates who complete either an interactive GotS tutorial or a screencast score significantly higher on a database-searching post-test than an uninstructed control group](online-tutorials-outperform-control-database-searching.md) — a narrower finding that bears on this claim
+- [In a randomised experiment with 90 undergraduates, post-test scores on library searching differed among a tutorial, a screencast and a no-instruction control group](online-tutorials-outperform-control-database-searching.md) — a narrower finding that bears on this claim
 - [Seven of the 20 included studies reported an overall increase across all EBP domains indicating higher EBP competence, and two studies focused on the searching databases skill](seven-studies-overall-ebp-domain-increase.md) — related
 - [Post-session survey responses indicated students found the session relevant and worthwhile, valuing database search skills and citation management software](post-session-survey-perceptions-positive.md) — related
 - [Students' familiarity with medical resources and databases rose from pre-test to post-test after training, in one uncontrolled pre-post study](training-improves-familiarity-medical-databases.md) — related

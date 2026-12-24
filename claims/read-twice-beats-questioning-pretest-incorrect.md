@@ -52,4 +52,4 @@ Undergraduates (N = 245) were randomly assigned to conditions, with everyone in 
 - [Diagrams in a probability lesson raised posttest scores for undergraduates who had already solved the pretest problem, whether or not the text repeated the diagram's information](diagrams-help-pretest-correct-students-posterior-probability.md) — related
 - [Elaborative interrogation improved true/false test performance in an introductory biology course context](elaborative-interrogation-biology-course-context.md) — related
 - [Elaborative interrogation increased perceived difficulty and time spent with the lesson](elaborative-interrogation-increases-difficulty-and-time-on-lesson.md) — related
-- [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — a broader claim this one bears on
+- [Asking learners why a stated fact is true helps memory in some studies but not others, and evidence from classrooms is limited](elaborative-interrogation-improves-learning.md) — a broader claim this one bears on

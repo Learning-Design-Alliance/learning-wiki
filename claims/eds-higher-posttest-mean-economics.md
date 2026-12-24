@@ -62,8 +62,9 @@ Post-test comparison in the same experiment: the article states that "students f
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students taught with digital stories scored higher on achievement measures than students taught with other methods, by an average of 0.75 standard deviations across 45 studies](digital-story-high-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Eds No Main Group Effect Economics](eds-no-main-group-effect-economics.md)
 - [Both experimental and control groups improved significantly from pre-test to post-test](eds-prepost-gains-both-groups.md) — related
 - [GenAI-based digital storytelling produced higher learning engagement and higher cross-cultural learning outcomes than expository text and conventional digital storytelling in a randomized experiment](genai-storytelling-higher-engagement-and-cross-cultural-outcomes.md) — related

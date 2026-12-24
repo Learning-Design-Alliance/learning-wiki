@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [Algebraic Thinking](../learner-variables/algebraic-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Algebra assignments pairing worked examples with practice problems showed no reliable overall gain over problem-only assignments, with a non-significant trend toward better procedural scores in high-minority classrooms](example-based-assignments-high-minority-classrooms-procedural-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Students taught Algebra with Gagné's instructional strategy significantly outperformed those taught with the conventional method after adjusting for pretest scores, with a large effect](gagne-strategy-outperforms-conventional-algebra-performance.md) — related
 - [Micro productive failure (problem solving before instruction) improved sixth-graders' isomorphic algebraic procedural problem solving, with the advantage stable across one-day and one-week delays](micro-productive-failure-improves-isomorphic-procedural-problems.md) — related
 - [Order of worked examples and problem solving had no significant effect on application and transfer scores in experimental design or graphing](we-ps-sequence-no-effect-inquiry-competencies.md) — related

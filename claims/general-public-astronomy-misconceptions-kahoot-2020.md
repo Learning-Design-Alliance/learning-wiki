@@ -83,8 +83,9 @@ Same Kahoot! quiz during the 2020 broadcast, on the position of the Sun at the z
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Astronomy misconceptions are numerous and persistent, yet student preconceptions can serve as resources for cognitive growth](astronomy-misconceptions-persistent-yet-productive.md) — the general claim this finding bears on, with the studies behind it
 - [Roughly a third of school students in synchronous online sessions show misconceptions about seasons, polar day/night, and the zenith position of the Sun](school-students-astronomy-misconceptions-online-sessions.md) — possibly the same claim (merge candidate)
 - [Pre-service primary teachers largely relate seasons to the Sun's height, but about a third misplace the zenith Sun in Rome](pre-service-teachers-misconceptions-seasons-zenith.md) — related
 - [Widespread misconceptions persist among Belgian respondents about seasons, lunar phases, the Moon's light and the Moon's rotation](astronomy-misconceptions-seasons-moon-phases.md) — related

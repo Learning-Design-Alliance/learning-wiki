@@ -44,8 +44,9 @@ Organizational-level theme in the review's synthesis, supported by multiple stud
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Time constraints are among the most frequently cited barriers to CPD implementation](cpd-time-constraints-barrier.md) — the general claim this finding bears on, with the studies behind it
 - [Small school contexts may both enable and constrain professional communities: collegiality rises but heavy workloads make collective instructional focus difficult](small-school-contexts-enable-and-constrain-communities.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [Clear role assignment, training resources, and advisory support facilitated CA-supported continuous improvement and reduced faculty workload perceptions](clear-roles-and-training-support-ca-implementation.md) — related

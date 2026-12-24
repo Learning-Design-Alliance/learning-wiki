@@ -27,7 +27,7 @@ GRR operationalizes [Scaffolding](../principles/scaffolding.md) as a temporal se
 - A clear model of expert performance ([Demonstration](../elements/demonstration.md), ideally with [Think-Aloud](../elements/think-aloud.md) narration of reasoning)
 - Structured joint-practice activities with instructor monitoring and immediate feedback
 - Criteria for judging readiness to release — typically accuracy or fluency thresholds, not time elapsed
-- Independent tasks that are isomorphic to (not easier than) the modeled task [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [+S]
+- Independent tasks that are isomorphic to (not easier than) the modeled task [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](../claims/worked-examples-with-practice-improve-transfer.md) [+S]
 - A well-defined target skill or strategy that can be modeled and articulated
 - [Modeling](../elements/modeling.md) with [Think-Aloud](../elements/think-aloud.md) narration so expert reasoning is visible, not just the final product
 - Structured guided-practice tasks with teacher proximity for immediate feedback ([Coaching](../elements/coaching.md))
@@ -61,7 +61,7 @@ GRR operationalizes [Scaffolding](../principles/scaffolding.md) as a temporal se
 ### Target Learning Goals
 - Procedural skills and strategies: reading comprehension strategies, mathematical procedures, writing processes, lab techniques
 - Strategy use and self-regulation: the explicit goal of the original Pearson–Gallagher model was independent strategic reading
-- Transfer of modeled procedures to novel tasks, contingent on faded practice [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [+S]
+- Transfer of modeled procedures to novel tasks, contingent on faded practice [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](../claims/worked-examples-with-practice-improve-transfer.md) [+S]
 - Procedural and strategic skill acquisition (reading strategies, problem-solving routines, writing processes)
 - Self-regulation: the endpoint is learners monitoring and directing their own performance [Self-regulated learning strategies improve achievement.](../claims/self-regulated-learning-improves-achievement.md) [+M]
 - Metacognitive strategy use — knowing not just the steps but when and why to deploy them

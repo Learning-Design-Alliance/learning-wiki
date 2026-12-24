@@ -107,6 +107,12 @@ Medical students in Kuwait who took psychiatry after the course moved to problem
 Later comparisons agree in direction with the meta-analysis. Both Chinese studies mixed problem-based learning with lectures, as some studies in the meta-analysis did; the randomised one found more high marks but no difference in average marks or in failures. The immunochemistry and Kuwaiti studies compared different year groups, and the Kuwaiti one found no difference at 90% or above, so the size of the gain depends on where the line for excellence is set.
 
 ## Related Claims
+
+- [Four meta-analyses, all carried out in China, found PBL more effective than lecture-based learning for knowledge and other skills](chinese-meta-analyses-favor-pbl.md) — the general claim this finding bears on, with the studies behind it
+
+- [PBL+LBL significantly increases knowledge scores compared with LBL alone in Chinese medical education](pbl-lbl-increases-knowledge-scores-china.md) — the general claim this finding bears on, with the studies behind it
+
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 - [Excellence rates exceeded lecture-based learning by more with PBL alone (RR = 2.02) than with PBL+LBL (RR = 1.57) in Chinese medical courses, but the difference was not significant](pbl-alone-higher-excellence-than-pbl-lbl-combination.md) — related
 - [PBL yields higher course examination scores than LBL in introductory Chinese undergraduate medical courses](pbl-higher-examination-scores-chinese-medical-courses.md) — related
 - [PBL yields higher course examination pass rates than LBL in introductory Chinese undergraduate medical courses](pbl-higher-pass-rates-chinese-medical-courses.md) — related

@@ -43,11 +43,12 @@ Simple-effects (CATE) estimates from the primary linear mixed effects model in T
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In two studies, a wise intervention had its main effect only when the context was also changed to support the proffered perspective](context-change-complements-wise-interventions.md) — the general claim this finding bears on, with the studies behind it
 - [The intervention effect was stronger for students who began with more of a fixed mindset, especially in growth-mindset classrooms (0.16 grade points, p < .001)](baseline-fixed-mindset-students-benefit-most.md) — related
 - [Students benefit from mindset interventions only in classrooms with growth-mindset teachers](teacher-mindset-climate-moderates-student-gains.md) — possibly the same claim (merge candidate)
 - [Growth mindset interventions improve math outcomes, particularly for disadvantaged and high-risk students, but effects depend on a supportive teacher-mindset context](growth-mindset-interventions-conditional-teacher-context.md) — possibly the same claim (merge candidate)
 - [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](growth-mindset-improves-achievement.md) — related
 - [A short online growth mindset intervention improved ninth-grade core-course GPAs among lower-achieving students in a nationally representative US sample](growth-mindset-raises-lower-achiever-gpas-national-experiment.md) — related
-- [Short growth mindset interventions improved grades, challenge-seeking, and advanced math course-taking for U.S. and Norwegian high school students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — related
+- [Short growth mindset interventions raised core grades of lower-achieving U.S. ninth graders and raised challenge-seeking among U.S. and Norwegian students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — related

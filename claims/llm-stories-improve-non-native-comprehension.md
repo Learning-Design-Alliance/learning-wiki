@@ -43,8 +43,9 @@ RCT with 136 participants (71 non-native speakers) recruited through Prolific, c
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Narrative texts are better recalled and comprehended than expository texts, with an average advantage of just over half a standard deviation](narrative-advantage-over-expository-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 - [Stories consistently help both native and non-native participants relate legal concepts to their personal lives](stories-increase-relevance-both-groups.md) — related
 - [Non-native speakers who read stories show higher retention of concept knowledge after three days](stories-higher-retention-non-native.md) — related
 - [Stories increase interest in law among non-native speakers but not native speakers](stories-increase-interest-non-native-only.md) — related

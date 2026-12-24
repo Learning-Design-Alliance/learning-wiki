@@ -65,4 +65,4 @@ Mann-Whitney U test on Task 2 scores shows experimental class Y01 (Mean = 84.42)
 
 
 ## Related Claims
-- [Learning Space Redesign Alone Insufficient](learning-space-redesign-alone-insufficient.md) — related
+- [In one Australian secondary school, two of three mathematics classes taught in redesigned rooms outperformed matched classes and the third did not, a difference the authors link to how far teachers changed their teaching](learning-space-redesign-alone-insufficient.md) — related

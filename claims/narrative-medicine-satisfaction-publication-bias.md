@@ -43,8 +43,9 @@ Random-effects meta-analysis of 6 randomized controlled studies (192 vs 192 resi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students in the SCL group report greater satisfaction than those in the LBL group](scl-greater-student-satisfaction.md) — the general claim this finding bears on, with the studies behind it
 - [Narrative medicine education improves residents' humanistic care ability and doctor-patient communication compared with lecture-based learning](narrative-medicine-improves-care-and-communication.md) — related
 - [Narrative medicine education improves residents' empathy ability compared with lecture-based learning, though with publication bias detected](narrative-medicine-improves-empathy.md) — related
 - [Narrative medicine education improves residents' procedural skill scores compared with lecture-based learning](narrative-medicine-improves-procedural-skill.md) — related

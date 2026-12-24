@@ -43,8 +43,9 @@ Descriptive implementation data from meeting logbooks and end-of-program questio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Time spent on specific mentoring activities varied widely, with some teachers never observed by mentors and others observed an hour or more a month](mentoring-activity-time-varied-widely.md) — the general claim this finding bears on, with the studies behind it
 - [The main barrier to preceptorship was limited time and irregular preceptor schedules, reported by 71.4% of participants](preceptorship-barrier-limited-time-irregular-schedules.md) — related
 - [Residents perceived preceptorship positively, reporting more structured learning and gains in knowledge, skills, and motivation](preceptorship-positive-resident-perceptions-structured-learning.md) — related
 - [Structured preceptorship improved SCT clinical reasoning scores in only one of 14 pediatric topics (hematology & oncology)](preceptorship-sct-hematology-oncology-only-topic-improved.md) — related

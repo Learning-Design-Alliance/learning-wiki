@@ -43,8 +43,9 @@ Thematic content analysis (Braun and Clarke's framework) of eleven experts' open
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Instructor verification of AI-generated content before delivery is feasible and crucial for quality, per prior systems reviewed](instructor-verification-feasible-crucial.md) — the general claim this finding bears on, with the studies behind it
 
 - [Expert plan preferences were split, with some experts preferring the lower-scoring general-purpose plan for its social-emotional emphasis](expert-preferences-split-despite-c2-higher-scores.md)
 - [The education-focused AI platform (C2) received numerically higher expert ratings than the general-purpose platform (C1) across all eight overall quality criteria](education-focused-ai-platform-higher-overall-lesson-plan-ratings.md)

@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Positioning students as sources increases productive participation in science discourse
+title: "In one lower-secondary genetics class, most of the everyday resources that students brought into talk came up in exchanges among several participants"
 id: positioning-students-as-sources-increases-productive-participation-in-science-discourse
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Positioning students as sources increases productive participation in science discourse
+# In one lower-secondary genetics class, most of the everyday resources that students brought into talk came up in exchanges among several participants
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2` · n=38 lower-secondary students and one teacher, 330 minutes of transcribed whole-class video across 11 lessons
@@ -43,6 +43,20 @@ Furberg, A., & Silseth, K. (2022). Invoking student resources in whole-class con
 
 A Norwegian lower-secondary science class was video-recorded across an 11-lesson genetics unit. The authors identified 77 instances of students spontaneously invoking everyday experiences (e.g., a fictional superhero, a soccer player's hair) and analyzed three sequences in fine-grained discourse detail. Two sequences in which the teacher retained a "source" (answer-providing) role produced students positioned as "listeners" posing validation-seeking questions; a third sequence in which the teacher explicitly positioned students as "sources" — inviting elaboration, withholding the correct answer, and prompting peer response — produced substantially more student argumentation. See [Dialogic Facilitation of Student Resources](../strategies/dialogic-facilitation-of-student-resources.md) for the strategy this pattern motivates.
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does treating learners' everyday words and experiences as a resource in class talk widen or deepen the discussion?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (3 qualitative, 1 theoretical, 1 design), `q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Furberg & Silseth 2022](https://doi.org/10.1080/10508406.2021.1954521) | q2 · qualitative · r3 | i? | this claim |
+| [Gerry Stahl 2012](https://doi.org/10.1007/s11412-012-9142-3) | q2 · theoretical · r3 | i? | [Personal, out-of-school experiences serve as real resources for sense making in classroom ](personal-experiences-as-classroom-learning-resources.md) (supports) |
+| [Suarez 2013](https://doi.org/10.1063/1.4789738) | q2 · qualitative · r2 | i? | [Third-grade ELLs recruit familiar everyday language, including onomatopoeic labels, to tal](ells-recruit-everyday-language-sound-discussion.md) (supports); [Everyday and invented terminology became formalized through classroom discussion, establis](everyday-language-formalized-classroom-protocol.md) (supports) |
+| [C. Efthimiou and R. Llewellyn 2004](https://doi.org/10.48550/arxiv.physics/0404064) | q2 · design · r2 | i? | [Students participated enthusiastically in physical science discussions when topics were fa](familiar-media-topics-drive-enthusiastic-discussion.md) (supports) |
+| [Takeuchi 2020](https://doi.org/10.1080/07370008.2020.1825438) | q2 · qualitative · r3 | i? | [Translanguaging practices briefly afforded multilingual participation, but this positionin](translanguaging-afforded-participation-not-enduring.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 The authors are explicit that the co-variation between student-resource invocation and multi-party discussion is not established as causal ("we cannot ascertain a causal relationship"). The three-sequence contrast is illustrative rather than a systematic experiment — it demonstrates the pattern exists and is analytically well-supported by transcript evidence, but with only one instance of the dialogic pattern documented in this level of detail, its reliability across topics, teachers, and classes is untested.
 
@@ -55,7 +69,7 @@ The authors are explicit that the co-variation between student-resource invocati
 - (none yet linked)
 - [Anonymous real-time sharing of student responses mitigates evaluation apprehension while preserving individual accountability (authors' account)](anonymity-mitigates-evaluation-apprehension.md) — related
 - [Dialogic teacher support cultivates all four aspects of statistical modeling practice over a multi-week unit](dialogic-teacher-support-cultivates-statistical-modeling-practice.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
 - [Translanguaging practices briefly afforded multilingual participation, but this positioning did not endure across the unit](translanguaging-afforded-participation-not-enduring.md) — related
 - [The IRE classroom discourse structure constrains students' everyday mathematical register, conjectures, and participation of lower socioeconomic groups](ire-structure-constrains-math-participation.md) — a narrower finding that bears on this claim
 - [Small-group interaction generates and retains resources across all three planes](small-group-interaction-generates-shared-resources.md) — related

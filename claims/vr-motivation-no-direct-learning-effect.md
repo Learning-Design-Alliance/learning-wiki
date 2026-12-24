@@ -46,7 +46,7 @@ SEM submodels on the 91-student dataset testing CAMIL's motivation-to-learning p
 
 ## Related Claims
 - [SEM shows perceived presence and realism are positively and significantly related to motivation (perceived value and enjoyment), supporting CAMIL](sem-presence-realism-motivation.md) — related
-- [Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence and effort/importance, and a significant pressure/tension change that the authors read as decreased tension although the reported scores rose, while the traditional class did not improve and declined significantly in effort/importance and pressure/tension](se-motivation-gains-kuwaiti-students.md) — related
+- [Kuwaiti sixth graders in a Sport Education class gained in interest-enjoyment, perceived competence and effort from before to after, while the traditional class did not improve; their pressure/tension scores rose, which the authors read as decreased tension](se-motivation-gains-kuwaiti-students.md) — related
 - [The Sport Education Model group scored significantly higher than the control group on all three intrinsic motivation dimensions after the intervention](sem-intrinsic-motivation-posttest-advantage.md) — related
 - [The sports education model raises students' perceived competence in physical education more than the direct teaching model](sem-raises-perceived-competence-over-direct-teaching.md) — related
 - [The sports education model raises students' interest/enjoyment in physical education lessons more than the direct teaching model](sem-raises-interest-enjoyment-over-direct-teaching.md) — related

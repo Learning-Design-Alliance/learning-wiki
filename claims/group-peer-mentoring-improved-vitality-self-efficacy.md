@@ -42,8 +42,9 @@ Controlled trial of 35 intervention faculty and 70 propensity-matched controls w
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer mentoring increased self-confidence of operating room students compared with traditional clinical training](peer-mentoring-raises-self-confidence-or-students.md) — the general claim this finding bears on, with the studies behind it
 - [The intervention improved measured vitality for non-URM faculty but appeared to have no effect on vitality for URM faculty](peer-mentoring-vitality-urm-non-urm-difference.md) — related
 - [Group peer mentoring improved mentoring self-efficacy, cognitive empathy, and anti-sexism/anti-racism skills but not valuing diversity](peer-mentoring-improved-secondary-cross-cultural-outcomes.md) — related
 - [Same-class peer mentorship did not significantly improve mentees' overall subjective vitality relative to controls](peer-mentorship-no-significant-subjective-vitality-gain.md) — reports the opposite

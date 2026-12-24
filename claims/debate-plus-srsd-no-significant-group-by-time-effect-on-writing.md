@@ -63,8 +63,11 @@ Same analysis across all groups and four writing tasks: "Significant effects wer
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
+
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Debate Before Or After Srsd No Difference In Text Quality](debate-before-or-after-srsd-no-difference-in-text-quality.md)
 - [Lower-track students are reported to benefit more than higher-track students from debating plus SRSD lessons](lower-track-students-reported-to-gain-more-from-debate-and-srsd.md) — related
 - [French fourth- and fifth-graders who received SRSD instruction produced higher-quality stories than matched peers who received regular writing instruction](srsd-improves-french-pupils-story-quality.md) — related

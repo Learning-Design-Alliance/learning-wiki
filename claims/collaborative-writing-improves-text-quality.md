@@ -61,6 +61,18 @@ Yarrow, F., & Topping, K. J. (2001). Collaborative writing: The effects of metac
 
 Twenty-eight 10- and 11-year-olds in one mixed-ability class were all trained in the Paired Writing system and its metacognitive prompts, then matched by gender and pre-test writing score and randomly assigned to write with a partner (the more able writer tutoring the less able) or alone. Over six weeks, pairs produced five pieces of personal writing collaboratively while the other children wrote the same pieces on their own. Every group improved in the quality of its individual writing, but the children who had written interactively gained significantly more than the lone writers, and there was some evidence of more positive self-esteem as writers. Unlike the main claim, the outcome here is the quality of later individual writing, so it bears on transfer from collaborative to independent writing; the sample is one class, and the abstract gives no effect size.
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does writing together with others improve learners' writing more than writing alone?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 quant-synthesis), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Graham and Perin 2007](https://doi.org/10.1037/0022-0663.99.3.445) | q3 · quant-synthesis · r? | i2 · medium effect, weighted mean ES = 0.75 (95% CI 0.54–0.97) | this claim |
+| [Yarrow and Topping 2001](https://doi.org/10.1348/000709901158514) | q3 · causal · r2 | i? | this claim |
+| [Khatib and Meihami 2015](https://doi.org/10.7575/aiac.alls.v.6n.1p.203) | q2 · causal · r1 | i? | [Collaborative writing instruction improves overall writing performance of low-intermediate](collaborative-writing-improves-efl-overall-writing.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 **Mechanisms.** Several plausible mechanisms are consistent with the claim as stated, though neither study in this page's Evidence section tests one. Collaborative writing distributes cognitive load across writers, allowing each partner to attend to content while a partner monitors audience, structure, and mechanics — consistent with the load-management logic of [Cognitive load theory.](../theories/cognitive-load-theory.md) and the broader argument that [cognitive load reduction improves learning](cognitive-load-reduction-improves-learning.md). Peer dialogue during planning and revision externalizes text-quality criteria, giving writers immediate feedback that a solitary writer must generate internally. Collaboration also creates a genuine audience and purpose, which is known to raise the quality of student work — see [Authentic audiences improve student work.](authentic-audiences-improve-student-work.md).
@@ -84,7 +96,7 @@ Twenty-eight 10- and 11-year-olds in one mixed-ability class were all trained in
 - [Cognitive load reduction improves learning.](cognitive-load-reduction-improves-learning.md) — distributing drafting and revision demands across writers is a proposed load-sharing mechanism
 - [Cooperative learning.](../patterns/cooperative-learning.md) — positive interdependence and individual accountability are design features that mitigate free-riding in co-writing tasks
 - [In one observed session, six five-year-olds composing text with their teacher as scribe exercised autonomy of composition and judgement and stayed on task for 240 turns](co-construction-scribe-teacher-fosters-composition-autonomy.md) — related
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — related
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — related
 - [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — related
 - [Acting on the collaborative writing recommendations is argued to produce active student writers who attend to what their peers say](collaborative-writing-recommendations-argued-to-produce-active-student-writers.md) — a narrower finding that bears on this claim
 - [Most interviewees attributed writing improvement to explicit instruction, scaffolding and collaborative learning, and self-regulated writing, though some felt uncomfortable in pair work](gbsri-interview-attributions-and-pair-work-discomfort.md) — a narrower finding that bears on this claim

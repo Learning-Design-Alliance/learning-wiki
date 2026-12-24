@@ -41,8 +41,9 @@ Post-convening survey of district leaders administered after the Melbourne conve
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Most principals in implementation networks reported moderate reductions in school-community isolation as a result of network participation](networks-reduce-school-community-isolation.md) — the general claim this finding bears on, with the studies behind it
 - [Most convening participants strongly agreed they could collaborate with district colleagues during the Melbourne convening](convening-collaboration-decision-makers-implementors.md) — related
 - [District teams reported that meeting the same peers across many convenings built trust and made it easier to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related
 - [Intensive training and residency programs for school leaders helped facilitate sharing of best practices, but some schools had not progressed to implementing the shared practices](leader-training-residency-facilitated-practice-sharing-but-implementation-lagged.md) — related

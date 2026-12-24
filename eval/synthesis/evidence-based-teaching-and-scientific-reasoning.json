@@ -13,6 +13,94 @@
         [
           "literacy-apps-lack-research-reference",
           "+"
+        ],
+        [
+          "only-20-percent-top-edtech-research-rationale",
+          "+"
+        ],
+        [
+          "edtech-decisions-rigorous-external-research-under-20-percent",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "teachers-rarely-consult-research-decision-making",
+      "question": "Do teachers use research when they decide how to teach, and what gets in the way?",
+      "members": [
+        [
+          "educators-find-research-insufficiently-localized",
+          "+"
+        ],
+        [
+          "literacy-octopus-engagement-low-passive-active-not-key",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "educator-belief-learning-styles-persists",
+      "question": "Do most educators still believe that teaching should match learning styles?",
+      "members": [
+        [
+          "educators-endorse-learning-styles-neuromyth",
+          "+"
+        ],
+        [
+          "learning-styles-vak-persist-teacher-training",
+          "+"
+        ],
+        [
+          "multimedia-misconceptions-prevalent-student-teachers",
+          "+"
+        ],
+        [
+          "belief-versus-practice-meshing",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "single-workshop-no-literature-searching-gain",
+      "question": "Is one short workshop enough to teach people to find and appraise research evidence?",
+      "members": [
+        [
+          "ebm-workshop-no-test-score-effect",
+          "+"
+        ],
+        [
+          "ebd-education-improves-critical-appraisal-dental-students",
+          "~"
+        ],
+        [
+          "medline-searching-intervention-fewer-errors",
+          "-"
+        ],
+        [
+          "online-tutorials-outperform-control-database-searching",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "brief-bias-education-reduces-bias-for-months-review",
+      "question": "Does teaching people to spot and counter their own biases reduce biased judgement, and does it carry over?",
+      "members": [
+        [
+          "single-session-debiasing-boosts-intuitive-accuracy",
+          "+"
+        ],
+        [
+          "ct-instruction-practice-improves-unbiased-reasoning",
+          "+"
+        ],
+        [
+          "no-cb-reduction-in-context",
+          "~"
+        ],
+        [
+          "fae-training-no-transfer",
+          "~"
         ]
       ]
     }

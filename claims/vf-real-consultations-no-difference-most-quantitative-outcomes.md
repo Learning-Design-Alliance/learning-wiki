@@ -43,8 +43,9 @@ Repeated-measures ANOVA of 54 medical residents pre/post with a control group ac
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In surgical training, video-based coaching produces significantly larger improvement in technical skill from baseline to final assessment than control conditions](vbc-larger-change-scores-baseline.md) — the general claim this finding bears on, with the studies behind it
 - [Video-based feedback on real consultations is associated with a significant group-by-time increase in residents' self-perceived empathy on the Jefferson Scale](vf-real-consultations-increases-self-perceived-empathy.md) — related
 - [SPIKES checklist scores increased significantly over time in both groups, with no significant difference between control and intervention groups](vf-spikes-scores-increase-over-time-not-between-groups.md) — related
 - [Residents perceived video-based feedback with real consultations as beneficial for self-perception, peer feedback, patient-centered approach and reflective practice](vf-real-consultations-perceived-benefits-themes.md) — related

@@ -44,8 +44,9 @@ Social presence measured with the nine-item CoI social presence scale (Cronbach'
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students working with a human partner reported more collaboration and social presence than students working with only an AI partner or alone](human-pairing-highest-collaboration-social-presence.md) — the general claim this finding bears on, with the studies behind it
 - [Qualitative interviews show peer accountability operated through affective responses, cohesive bonds, and interactive support among learning pals](qualitative-social-presence-experiences-learning-pal.md) — related
 - [SEM shows perceived presence and realism are positively and significantly related to motivation (perceived value and enjoyment), supporting CAMIL](sem-presence-realism-motivation.md) — related
 - [Learners using an app's learning-pal feature logged more vocabulary learning days than learners in a class without it](learning-pal-gamification-increases-vocabulary-learning-grit.md) — related

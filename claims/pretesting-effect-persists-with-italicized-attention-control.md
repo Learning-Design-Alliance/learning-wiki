@@ -48,5 +48,5 @@ Experiment 2: 61 undergraduates (2 excluded) read the same passage with all 10 t
 - [The pretesting effect persists when attention is directed via bolded keywords in both conditions](pretesting-effect-persists-with-bolded-keywords.md) — related
 - [Pretesting before study enhances posttest recall of tested content compared to extended study time, even when pretest answers are unsuccessful](pretesting-enhances-retention-over-extended-study.md) — a broader claim this one bears on
 - [The pretesting effect persists after a one-week delay between study and final test](pretesting-effect-persists-one-week-delay.md) — related
-- [Pretesting enhances learning](pretesting-enhances-learning.md) — a broader claim this one bears on
+- [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](pretesting-enhances-learning.md) — a broader claim this one bears on
 - [Bolding keywords directs attention and modestly benefits retention in extended study, but testing provides a larger benefit](bolding-directs-attention-modest-benefit.md) — related

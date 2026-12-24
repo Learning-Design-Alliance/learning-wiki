@@ -43,8 +43,9 @@ Conclusion of the 16-week two-group experiment (CG built-in mode, EG stand-alone
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Whole practice versus part practice shows no statistically significant difference on procedural performance tests](whole-vs-part-practice-no-significant-difference.md) — the general claim this finding bears on, with the studies behind it
 - [16 weeks of consecutive interpreting training significantly improves interpreting beginners' intensive listening skill (dictation), with no difference between built-in and stand-alone active-listening modes](ci-training-improves-intensive-listening-skill.md) — related
 - [16 weeks of CI training significantly improves selective listening skill (summary writing), and the stand-alone active-listening group significantly outperforms the built-in group at post-test](ci-training-improves-selective-listening-standalone-better.md) — a broader claim this one bears on
 - [Longitudinal, integrated RaT programs produce more durable teaching skill gains than brief stand-alone workshops](longitudinal-rat-programs-durable-gains.md) — related

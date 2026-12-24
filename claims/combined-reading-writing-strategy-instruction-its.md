@@ -49,5 +49,5 @@ The editors report, citing Weston-Sementelli et al., a comparison of reading-com
 - [Combining intentional and incidental vocabulary learning produces greater gains and better retention than either mode alone](combined-intentional-incidental-greater-gains.md) — a broader claim this one bears on
 - [Reflective Practice Improves Outcomes When Structured](reflective-practice-improves-outcomes-when-structured.md) — related
 - [Combining cognitive and metacognitive prompts optimizes germane processing; metacognitive prompts alone help only when remedial planning is prompted and remediation is possible](combine-cognitive-metacognitive-prompts.md) — a broader claim this one bears on
-- [Strategy Instruction Improves Academic Performance](strategy-instruction-improves-academic-performance.md) — a broader claim this one bears on
+- [Training school students in self-regulated learning has a medium average effect across performance, strategy use and motivation combined](strategy-instruction-improves-academic-performance.md) — a broader claim this one bears on
 - [Students taught pronunciation by teacher plus software reported a larger average gain in attitude than those taught by either alone, but the overall difference between the three modes was not significant](combined-instruction-best-for-attitudes.md) — a narrower finding that bears on this claim

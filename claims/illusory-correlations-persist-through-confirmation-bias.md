@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Illusory correlations, like the belief that a full moon affects behavior, persist through confirmation bias despite having no basis in evidence
+title: "A meta-analysis of nearly 40 studies found no relationship between the phase of the moon and human behaviour, although many people believe there is one"
 id: illusory-correlations-persist-through-confirmation-bias
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: "?"
 ---
 
-# Illusory correlations, like the belief that a full moon affects behavior, persist through confirmation bias despite having no basis in evidence
+# A meta-analysis of nearly 40 studies found no relationship between the phase of the moon and human behaviour, although many people believe there is one
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q4` · n=aggregated across ~40 studies

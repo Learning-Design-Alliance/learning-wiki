@@ -44,8 +44,9 @@ Delayed posttest results for dictogloss writing accuracy in the four-session exp
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Written feedback focused on two uses of English articles has a large positive effect on second-language writers' article accuracy about a month later](focused-feedback-large-beneficial-long-term-effect.md) — the general claim this finding bears on, with the studies behind it
 - [All four written CF types, including metalinguistic code CF, outperformed the control group on the delayed posttest of explicit L2 knowledge two weeks later.](cf-type-explicit-long-term-benefits.md) — related
 - [On the immediate posttest of implicit L2 knowledge, direct CF and metalinguistic CF with rule explanations outperformed the control group while metalinguistic code CF did not.](cf-type-implicit-short-term-differences.md) — related
 - [On the immediate posttest of explicit L2 knowledge, direct CF and metalinguistic CF with rule explanations outperformed the control group while metalinguistic code CF did not.](cf-type-explicit-short-term-differences.md) — related

@@ -64,6 +64,8 @@ The trial's noninferiority conclusion: this difference, "along with the predefin
 Problems in the article itself, found on checking this page against it: Printed 95% CI for the noninferiority difference (−1.41 to –1.67 around −0.133) cannot be right; the upper bound is evidently +1.67, which still supports noninferiority.
 
 ## Related Claims
+
+- [VR-based training significantly improves procedural/technical performance compared with traditional teaching methods in health professions education (SMD = 0.90), with considerable heterogeneity](vr-procedural-outcomes-meta-analysis-smd-090.md) — the general claim this finding bears on, with the studies behind it
 - [Correct execution of the donning steps was similar across the VR, face-to-face, and video training groups](donning-steps-similar-across-training-groups.md) — related
 - [Video training produced significantly lower accuracy than VR and face-to-face training on four doffing steps](video-group-inferior-doffing-accuracy.md) — related
 - [In one single-group pre-test/post-test study with no comparison group, medical students' PPE donning and doffing scores rose from pre-test to post-test after simulation-based mastery learning, with 151 of 153 reaching mastery in a simulated clinical environment](sbml-improves-medical-student-ppe-donning-doffing.md) — related

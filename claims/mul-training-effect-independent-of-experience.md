@@ -45,7 +45,7 @@ Mixed-effects linear regression with experience (<10 vs ≥10 years) and trainin
 
 
 ## Related Claims
-- [Less experienced users benefit more from XR training, though evidence is mixed across longitudinal studies](novices-benefit-more-from-xr-training.md) — reports the opposite
+- [Four longitudinal studies give no clear answer on whether less experienced users gain more from XR training](novices-benefit-more-from-xr-training.md) — reports the opposite
 - [Completion time detects training gains only in less experienced trainees, per the review's account of Kim et al.](completion-time-significant-only-less-experienced-trainees.md) — related
 - [Construct validity evidence shows statistically significant proficiency differences favouring junior over senior groups across modalities, though junior and senior residents did not differ on some metrics](simulation-construct-validity-junior-senior-differences.md) — reports the opposite
 - [All three online training methods significantly improved diagnostic performance for MUL measurements on prostate MRI with no significant differences between groups](online-training-improves-mul-diagnostic-performance.md) — related

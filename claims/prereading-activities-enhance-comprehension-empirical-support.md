@@ -43,8 +43,9 @@ Narrative literature review attributing this conclusion to studies it cites, inc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Primary pupils taught reading comprehension with prior knowledge questions scored higher on a comprehension post-test than pupils at another school given their usual lessons](prior-knowledge-questions-improve-reading-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [EFL preparatory students explicitly taught four reading comprehension strategies with short stories scored higher on a reading comprehension post-test than a non-randomised group following the regular syllabus, in a study with no pre-test](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related
 - [L1 glosses do not significantly improve EFL reading comprehension compared with no glosses](l1-glosses-no-reading-comprehension-gain.md) — related
 - [The review reports vocabulary pre-teaching was less effective than pictorial context and pre-questioning in prior EFL studies](vocabulary-preteaching-less-effective-than-other-prereading-strategies-prior-studies.md) — a narrower finding that bears on this claim

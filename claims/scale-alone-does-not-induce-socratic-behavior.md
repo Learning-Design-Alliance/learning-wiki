@@ -44,8 +44,9 @@ Scale-baseline condition in the same 30-question simulated evaluation (Table 3).
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A general-purpose LLM used as a tutor without pedagogical prompting overwhelmingly provides high assistance, with more than 95% of responses classified as Explaining or Solving](default-llm-tutoring-high-assistance-concentration.md) — the general claim this finding bears on, with the studies behind it
 - [Model scale does not consistently improve pedagogical safety: within the Qwen2.5 family the 72B model beats the 7B on only 17 of 33 subject-dimension pairs](llm-scale-does-not-predict-tutor-safety.md) — a broader claim this one bears on
 - [Single-turn tutors disclose answers pervasively while challenge scores are near zero across every model and subject](single-turn-answer-disclosure-challenge-near-zero.md) — related
 - [A 7B tutor model fine-tuned with GRPO guided simulated students to the concept more often than a prompt-engineered larger model (0.633 vs 0.400), but leaked key terms more often (13.3% vs 6.7%)](grpo-parameter-training-beats-prompt-engineering-socratic.md) — related

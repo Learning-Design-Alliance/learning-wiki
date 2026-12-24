@@ -62,8 +62,9 @@ The review describes dissonance in Beischel (2013), a mixed-methods study of 124
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a systematic review of 20 healthcare simulation studies, 11 found poorer performance under stress, eight found no significant difference and one found better performance](high-stress-simulation-impairs-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Stress and anxiety are the predominant emotions reported in simulation-based education research and affect academic outcomes mainly in an obstructive way](stress-anxiety-predominant-sbe-review.md) — reports the opposite
 - [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — related
 - [Peer tutoring contributes to psychological safety and reduced anxiety in demanding simulation learning environments](peer-tutoring-psychological-safety-anxiety.md) — related

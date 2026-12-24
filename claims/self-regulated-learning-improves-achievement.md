@@ -90,8 +90,8 @@ A systematic review of 35 studies of approaches to support self-regulated learni
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Dignath & Büttner 2008](https://doi.org/10.1007/s11409-008-9029-x) | q4 · quant-synthesis · r? | i2 · medium-to-large effect, average ES = 0.69 | this claim; [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) (supports) |
-| [Dent & Koenka 2016](https://doi.org/10.1007/s10648-015-9320-8) | q3 · quant-synthesis · r? | i1 · small correlation, r = 0.20 (metacognitive processes), r = 0.11 (cognitive strategies) | this claim; [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) (supports) |
+| [Dignath & Büttner 2008](https://doi.org/10.1007/s11409-008-9029-x) | q4 · quant-synthesis · r? | i2 · medium-to-large effect, average ES = 0.69 | this claim; [Training school students in self-regulated learning improves performance, strategy use and](metacognitive-strategies-improve-learning.md) (supports) |
+| [Dent & Koenka 2016](https://doi.org/10.1007/s10648-015-9320-8) | q3 · quant-synthesis · r? | i1 · small correlation, r = 0.20 (metacognitive processes), r = 0.11 (cognitive strategies) | this claim; [Training school students in self-regulated learning improves performance, strategy use and](metacognitive-strategies-improve-learning.md) (supports) |
 | [Wong et al. 2019](https://doi.org/10.1080/10447318.2018.1543084) | q3 · review · r3 | i? | this claim |
 | [Ergen 2017](https://doi.org/10.14689/ejer.2017.69.4) | q3 · quant-synthesis · r2 | i3; i? | [Self-regulated learning strategies show a large pooled association (d = 0.859) with academ](srl-strategies-large-effect-academic-achievement.md) (supports); [The pooled effect of self-regulated learning does not differ significantly by school level](srl-effect-no-school-level-difference.md) (qualifies) |
 | [Guntur 2024](https://doi.org/10.24059/olj.v28i3.4025) | q2 / q3 · quant-synthesis · r2 | i2; i? | [In a meta-analysis of 15 intervention and association studies, self-regulated learning had](srl-interventions-moderate-effect-online-blended.md) (supports); [Publication bias is unlikely to explain the consistency of SRL intervention effect sizes](srl-meta-analysis-no-publication-bias.md) (supports) |
@@ -208,7 +208,7 @@ Open questions that evidence entries should address include: which strategy fami
 
 ## Related Claims
 
-- [Parent Implemented Intervention Improves Outcomes](parent-implemented-intervention-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](parent-implemented-intervention-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 
 - [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — feedback from assessment gives learners the information their self-monitoring acts on.
 - [Autonomy supports intrinsic motivation](autonomy-supports-intrinsic-motivation.md) — autonomous motivation sustains the effortful strategy use SRL requires.
@@ -232,10 +232,10 @@ Open questions that evidence entries should address include: which strategy fami
 - [Autonomy supports intrinsic motivation](../claims/autonomy-supports-intrinsic-motivation.md) — self-regulation instruction works best when learners own their goals rather than follow imposed routines.
 - [Clear structure improves learning](../claims/clear-structure-improves-learning.md) — clear task structure gives learners the stable goals and criteria that self-monitoring requires.
 - [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — related
-- [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — possibly the same claim (merge candidate)
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — possibly the same claim (merge candidate)
 - [Process-tracing measures should accompany outcome measures because process changes may not be immediately reflected in outcomes](process-tracing-measures-for-learning.md) — related
 - [Reflective Practice Improves Outcomes When Structured](reflective-practice-improves-outcomes-when-structured.md) — related
-- [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) — a narrower finding that bears on this claim
+- [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](self-assessment-accuracy-is-low-without-training.md) — a narrower finding that bears on this claim
 - [Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one non-randomised study comprehension-monitoring training raised low achievers' reading scores](self-monitoring-comprehension-improves-learning.md) — a narrower finding that bears on this claim
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](self-monitoring-improves-self-regulation.md) — a narrower finding that bears on this claim
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — possibly the same claim (merge candidate)
@@ -244,7 +244,7 @@ Open questions that evidence entries should address include: which strategy fami
 - [Student-created Facebook groups support self-directed design learning and sharing of expertise outside the formal curriculum](sns-groups-support-informal-design-learning.md) — related
 - [Logged time investment on an online mathematics preparation platform differed significantly across SRL intervention groups, rising from control through diary and training + diary to training + diary + peer feedback groups](srl-interventions-increase-logged-time-investment-online-math-prep-course.md) — a narrower finding that bears on this claim
 - [In a randomized trial of SRL interventions in an online mathematics preparation course, group and time interacted significantly on SRL knowledge, self-efficacy and the SRL overall score, with Group TDP (training + diary + peer feedback) showing the most prominent gains](srl-web-training-peer-feedback-group-by-time-interaction-online-math-prep.md) — related
-- [Strategy Instruction Improves Academic Performance](strategy-instruction-improves-academic-performance.md) — possibly the same claim (merge candidate)
+- [Training school students in self-regulated learning has a medium average effect across performance, strategy use and motivation combined](strategy-instruction-improves-academic-performance.md) — possibly the same claim (merge candidate)
 - [Strategy Instruction Needs Conditional Knowledge](strategy-instruction-needs-conditional-knowledge.md) — related
 - [Asked what helps in distress, vocational students most often named emotional support and distraction; 12.7% of answers named professional help and 5.3% self-regulation](students-prefer-peer-support-diversion-over-professional-help.md) — related
 - [Guiding analytics for learners can improve mathematics achievement, retention, learning strategies, and reduce math anxiety](guiding-analytics-improves-achievement-and-strategies.md) — related
@@ -266,8 +266,8 @@ Open questions that evidence entries should address include: which strategy fami
 - [Metacognitive awareness shapes whether learners use ChatGPT reflectively or copy shallowly, and metacognitive support sustains self-regulated learning](metacognition-gates-genai-use-quality.md) — a narrower finding that bears on this claim
 - [A survey of agentic AI in education reports an unidentified randomized trial (86 K-12 students) finding a significant SRL-strategy gain from agentic coaching](agentic-srl-coaching-rct-86-significant-strategy-gain.md) — related
 - [LLMs can deliver scalable, personalized, interactive feedback almost instantly, reducing dependency on teacher availability and supporting self-regulated learning in large courses](llms-scalable-personalized-feedback-large-courses.md) — a narrower finding that bears on this claim
-- [Learner characteristics — prior knowledge, self-regulatory skills, cognitive styles, and attitudes towards learning — moderate hypermedia learning effectiveness](learner-characteristics-moderate-hypermedia-effectiveness.md) — related
-- [Metacognitive prompts improve learning](../claims/metacognitive-prompts-improve-learning.md) — prompts operationalize the monitoring step of self-regulation
+- [Prior knowledge moderates learning from hypermedia: structured maps and built-in prompts help learners with little of it and make no reliable difference to those with more](learner-characteristics-moderate-hypermedia-effectiveness.md) — related
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](../claims/metacognitive-prompts-improve-learning.md) — prompts operationalize the monitoring step of self-regulation
 - [Retrieval practice improves long-term retention](../claims/retrieval-practice-improves-retention.md) — a strategy learners can be taught to deploy on their own
 - [Goal setting improves performance](../claims/goal-setting-improves-performance.md) — goal-setting is the planning phase of self-regulation
 - [Holding a strong goal intention alone does not guarantee goal achievement](goal-intention-alone-insufficient-for-achievement.md) — related

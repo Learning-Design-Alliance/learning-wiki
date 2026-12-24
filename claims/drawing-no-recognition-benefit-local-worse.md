@@ -43,8 +43,11 @@ ANCOVA on recognition performance with prior knowledge as covariate in the four-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Instructional drawing support does not significantly improve students' comprehension or transfer compared with unsupported drawing overall](drawing-support-no-overall-effect.md) — the general claim this finding bears on, with the studies behind it
+
+- [Drawing improves STEM learning by a small-to-moderate amount over not drawing and over other active study strategies, in one meta-analysis](drawing-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [All three drawing conditions scored better than the control condition on the drawing test and performed equally well](drawing-outperforms-control-drawing-test.md) — related
 - [Unsupported drawing and drawing with local support outperformed reading only on a transfer test, while drawing with global support did not differ from reading only](drawing-outperforms-control-transfer.md) — related
 - [Neither global nor local drawing support increased drawing quality, and local support significantly decreased it relative to unsupported drawing](drawing-support-did-not-increase-quality.md) — related

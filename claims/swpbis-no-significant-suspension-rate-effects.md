@@ -45,6 +45,8 @@ Nonparametric Mann-Whitney tests on school-level in-school and out-of-school sus
 Problems in the article itself, found on checking this page against it: Table 3 is mislabelled or misprinted: the averaged coefficients (-0.83, 0.91, 0.24, -0.17) appear in a row called 'Test statistics', and the printed p values (.59, .64, .19, .14) do not follow from those coefficients and their standard errors.
 
 ## Related Claims
+
+- [School-based interventions produce a small but statistically significant reduction in school exclusion](school-based-interventions-small-significant-reduction-exclusion.md) — the general claim this finding bears on, with the studies behind it
 - [SW-PBIS implementation showed no statistically significant longitudinal effects on elementary and middle school academic achievement in Minnesota](swpbis-no-significant-academic-achievement-effects-minnesota.md) — related
 - [SWPBIS reduces the odds of receiving an office discipline referral](swpbis-reduces-office-discipline-referrals.md) — reports the opposite
 - [SW-PBIS is theorized to improve academic achievement indirectly by reducing problem behavior and lost instructional time](swpbis-theorized-mechanism-reduced-problem-behavior-instructional-time.md) — related

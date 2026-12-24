@@ -45,13 +45,14 @@ Two-group experiment: 30 fifth-grade learners at one Tamil Nadu government schoo
 
 ## Discussion
 
-
 ## Learner Variables
 - [Oral Language](../learner-variables/oral-language.md) — outcome: instruction changes it
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: instruction changes it
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Intentional vocabulary learning can give higher early scores than incidental learning through reading, but findings on whether the words are better retained are mixed](intentional-beats-incidental-vocabulary-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Observed classroom vocabulary teaching in the studied Tamil Nadu government school was a partial embedded method with minimal importance given to vocabulary and no intentional learning environment](partial-embedded-vocabulary-teaching-observed.md) — related
 - [Combining intentional and incidental vocabulary learning produces greater gains and better retention than either mode alone](combined-intentional-incidental-greater-gains.md) — a broader claim this one bears on
 - [Pairing Contextual Encounters With Explicit Instruction Produces Stronger Vocabulary Outcomes Than Either Alone](pairing-contextual-encounters-with-explicit-instruction-produces-stronger-vocabulary-outcomes-than-either-alone.md) — a broader claim this one bears on

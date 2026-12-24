@@ -45,5 +45,5 @@ Cross-study comparison reported in the Results section: the article cites Malone
 
 
 ## Related Claims
-- [All 13 students in the Physics 180 course on teaching and learning physics scored higher on an electricity and magnetism test after ten weeks (mean 54% before, 74% after; one group, no comparison group)](physics180-prepost-conceptual-gains.md) — possibly the same claim (merge candidate)
+- [All 13 students in the Physics 180 course on teaching and learning physics scored higher on an electricity and magnetism test after ten weeks (mean 54% before, 74% after; one group, no comparison group)](tlp-course-conceptual-gains-em.md) — possibly the same claim (merge candidate)
 - [Introductory physics students taught with Just-in-Time Teaching showed larger overall Force Concept Inventory gains (37.6%±2.0%) than students in traditional lecture courses (17.9%±2.5%)](jitt-larger-fci-gains-than-lecture.md) — related

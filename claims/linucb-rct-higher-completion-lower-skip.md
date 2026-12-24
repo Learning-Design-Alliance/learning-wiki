@@ -44,8 +44,9 @@ Randomized controlled trial on the Korbit platform with students signing up Dece
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reinforcement-learning sequencing policies beat baseline sequencing in about half of controlled studies, mostly in constrained tasks and against weak baselines](rl-sequencing-policies-beat-baselines-in-constrained-tasks.md) — the general claim this finding bears on, with the studies behind it
 - [Students under the LinUCB policy spent more study time on the platform in the free cohort (174 vs 109 minutes), but slightly less in the customer cohort (258 vs 265 minutes)](linucb-study-time-free-cohort-only.md) — related
 - [In simulation, the LinUCB policy achieved a higher average success rate (64%) than the Heuristic (60%) and Random (58%) policies on historical student trajectories](linucb-simulation-beats-heuristic-random.md) — related
 - [A logistic regression exercise affinity model predicted exercise outcomes with 66% cross-validated accuracy, above a 60% majority-class baseline, and was used to simulate unattempted exercises for bandit pre-training](exercise-affinity-model-66-percent-accuracy.md) — related

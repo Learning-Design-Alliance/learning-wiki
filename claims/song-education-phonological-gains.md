@@ -44,8 +44,9 @@ Questionnaire data from the 48 students (Likert scale, 15 statements) comparing 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Explicit reduced-forms instruction increases the number of reduced forms EFL learners produce in a short recorded speaking task, while regular instruction alone does not](reduced-forms-instruction-improves-production.md) — the general claim this finding bears on, with the studies behind it
 - [Experimental-group students reported larger cultural gains than control-group students, including respect for values and beliefs (92% vs 80%) and awareness of social issues (88% vs 71%)](song-education-cultural-gains.md) — related
 - [First-year Chinese EFL majors taught with song education scored 3.1 points higher on the Comprehensive English Course post-test than a parallel control class](song-education-post-test-advantage-efl-majors.md) — related
 - [Song education produced only slight lexico-grammatical gains, with no difference between groups on word choice and identifying good sentences](song-education-lexicogrammatical-gains-limited.md) — related

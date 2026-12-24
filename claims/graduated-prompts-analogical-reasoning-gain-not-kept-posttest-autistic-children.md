@@ -62,8 +62,9 @@ Within the prompted group, "There was no significant difference between posttest
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Graduated Prompts Analogical Reasoning Scores Autistic Children During Support](graduated-prompts-analogical-reasoning-scores-autistic-children-during-support.md)
 - [Autistic children given animated prompts make more fixations during picture-analogy tasks than unprompted children, but not before or after the prompted phase](animated-prompts-more-fixations-autistic-children-analogies.md) — related
 - [Autistic children with lower unprompted scores gain more from graduated prompts on picture analogies than children with higher unprompted scores](low-initial-ability-autistic-children-larger-prompted-gain-analogies.md) — related

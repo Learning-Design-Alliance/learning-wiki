@@ -43,8 +43,9 @@ Comparison with students' results in earlier semesters: "M_traditional = 78.35, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The 5E and related instructional models significantly improve pre-K–12 science achievement (g = 0.82)](5e-model-improves-science-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Ai Supported 5E Blended Course Lower Failure Rate Than Earlier Semesters Remote Sensing](ai-supported-5e-blended-course-lower-failure-rate-than-earlier-semesters-remote-sensing.md)
 - [Average achievement of skill and quality objectives was higher in a remote sensing course after an AI-supported 5E redesign, with a smaller difference for knowledge objectives](ai-supported-5e-blended-course-higher-skill-objective-achievement-than-earlier-semesters.md) — related
 - [The authors report higher video completion, quiz participation and forum interaction in platform logs of an AI-supported 5E blended course, without printing the figures](ai-supported-5e-blended-course-higher-logged-platform-participation.md) — related

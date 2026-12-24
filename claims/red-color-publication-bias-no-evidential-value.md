@@ -43,8 +43,9 @@ Publication-bias analyses (rank correlation, PET/PEESE, regression, selection mo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Publication-bias adjustment via limit meta-analysis lowers the overall STEM benchmarks to 0.14, 0.32, and 0.59](stem-benchmarks-publication-bias-adjusted.md) — the general claim this finding bears on, with the studies behind it
 
 - [Control color choice, color matching, presentation medium, and presentation timing showed no moderating effects on red color effects](red-color-moderators-null.md)
 - [Red color effects declined over time: initial studies found substantially larger effects than subsequent research](red-color-decline-over-time.md)

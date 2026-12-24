@@ -42,6 +42,19 @@ The review cites established research on the expertise-reversal effect: "student
 
 > "There is robust empirical evidence showing that students with lower cognitive abilities and lower levels of prior knowledge are less capable of self-regulating their own learning process and require increased instructional support and guidance, a phenomenon known as the “expertise-reversal effect”"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners who know little about the topic need more help to regulate their learning?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 review), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Hanna Dumont and Douglas D. Ready 2023](https://doi.org/10.1038/s41539-023-00174-x) | q3 · review · r3 | i? | this claim |
+| Lee 2008 | q2 · causal · r2 | i? | [Low-prior-knowledge students struggle to deploy key self-regulatory processes during learn](low-prior-knowledge-students-struggle-self-regulation.md) (supports) |
+| [Herold A and Seufert T 2025](https://doi.org/10.3389/fpsyg.2025.1543024) | q2 / q3 · causal · r2 | i? | [Prior knowledge moderates how regulation agency and scaffolding affect comprehension, repl](prior-knowledge-moderates-scaffolding-comprehension.md) (supports) |
+| [Meier 2024](https://doi.org/10.1007/s11251-023-09651-7) | q3 · causal · r2 | i? | [Lower-prior-knowledge apprentices gained more self-efficacy with retrospective prompts, wh](prior-knowledge-moderates-prompt-direction-self-efficacy.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

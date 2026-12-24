@@ -67,7 +67,7 @@ The Learner Variability Project, developed by Digital Promise, provides the Lear
 - [Educators reported the LVN strategy bank improved their understanding, use, and identification of strategies](../claims/lvn-strategy-bank-improves-practice.md) [+W]
 - [Educator-led peer professional development reinforced educators' own understanding and connected LVN to existing practice](../claims/peer-pd-reinforces-variability-understanding.md) [+W]
 - [Time to plan, more than tools or training, was the largest reported barrier to implementing LVN strategies](../claims/time-biggest-barrier-strategy-implementation.md) [~W]
-- [Classroom teachers rarely consult research when making decisions about their classroom practices, citing time constraints, the vastness of research, paywalls, and perceived distance from practice](../claims/teachers-rarely-consult-research-decision-making.md) [+W]
+- [Members of one advisory board said that research seldom reaches teachers and can make them nervous](../claims/teachers-rarely-consult-research-decision-making.md) [+W]
 - [In the Learner Variability Navigator case, feedback loops across multiple partners generated an output of need that the authors say simple surveys may not have produced](../claims/lvn-generator-feedback-loop-case.md) [+W]
 - [In the district study, teachers assigned articles above students' STAR Lexile levels (about 375 points higher on average), and greater STAR growth related to completing more, harder, and more accurate ReadWorks assignments](../claims/readworks-assignment-difficulty-growth-association.md) [+W]
 - [Changing the audio default from opt-in to opt-out raised audio availability from 72% to 99% of assignments and student audio use from 68% to 84%](../claims/readworks-audio-default-change-increased-use.md) [+W]
@@ -133,7 +133,7 @@ The LVN is a free, open-source web app built by the Learner Variability Project 
 - [Educators reported the LVN strategy bank improved their understanding, use, and identification of strategies](../claims/lvn-strategy-bank-improves-practice.md) [+W]
 - [Educator-led peer professional development reinforced educators' own understanding and connected LVN to existing practice](../claims/peer-pd-reinforces-variability-understanding.md) [+W]
 - [Time to plan, more than tools or training, was the largest reported barrier to implementing LVN strategies](../claims/time-biggest-barrier-strategy-implementation.md) [~W]
-- [Classroom teachers rarely consult research when making decisions about their classroom practices, citing time constraints, the vastness of research, paywalls, and perceived distance from practice](../claims/teachers-rarely-consult-research-decision-making.md) [+W]
+- [Members of one advisory board said that research seldom reaches teachers and can make them nervous](../claims/teachers-rarely-consult-research-decision-making.md) [+W]
 - [In the Learner Variability Navigator case, feedback loops across multiple partners generated an output of need that the authors say simple surveys may not have produced](../claims/lvn-generator-feedback-loop-case.md) [+W]
 
 ## Related Elements

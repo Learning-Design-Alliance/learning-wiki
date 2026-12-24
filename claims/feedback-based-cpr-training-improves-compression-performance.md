@@ -42,6 +42,23 @@ Synthesis across randomized trials in the review's instructional modality and fe
 
 > "Across randomized trials, interventions incorporating real-time feedback demonstrated more accurate chest compression performance compared with standard instruction."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a device that gives feedback during CPR practice improve how well learners perform compressions?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **8 distinct studies** (4 causal, 2 review, 2 quant-synthesis), `q1`–`q4`, 1 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Lee Hyeon-Ji 2026](https://doi.org/10.1186/s12909-026-09538-4) | q3 · review · r2 | i? | this claim |
+| [Lin Yiqun 2025](https://doi.org/10.1016/j.resplu.2025.100939) | q4 · quant-synthesis · r3 | i3; i2 | [CPR feedback devices during training improve compression depth compliance immediately afte](feedback-devices-improve-depth-compliance-acquisition.md) (supports); [CPR feedback devices during training improve mean compression depth immediately after trai](feedback-devices-improve-mean-compression-depth-acquisition.md) (supports) |
+| [Abel Nicolau; Inês Jorge; Pedro Vieira-Marques; Carla Sa-Couto 2024](https://doi.org/10.2196/59720) | q4 · quant-synthesis · r3 | i? | [Corrective feedback devices during CPR training improve immediate skills acquisition, with](cpr-feedback-devices-improve-skills-acquisition.md) (supports) |
+| [Sabery Mahdieh 2026](https://doi.org/10.1186/s12873-026-01553-4) | q2 / q3 · review · r2 | i? | [Real-time feedback systems generally improve CPR quality in simulation-based training, par](real-time-feedback-improves-cpr-quality-simulation.md) (supports); [Some accelerometer-based and AED-integrated audiovisual feedback devices improved certain ](some-feedback-devices-reduce-compression-depth.md) (qualifies); [Feedback from trained humans was in some settings as effective as mechanical feedback devi](human-feedback-equivalent-to-mechanical-devices.md) (qualifies) |
+| [Piñeros-Alvarez JL 2026](https://doi.org/10.5811/westjem.50647) | q3 · causal · r2 | i? | [Medical students who trained and were tested with real-time feedback met the combined comp](real-time-feedback-improves-compression-target-hands-only-cpr.md) (supports) |
+| [Smart JR 2015](https://doi.org/10.1186/s13049-015-0160-9) | q1 · causal · r1 | i? | [EMS providers' adult manikin CPR scores were higher after six months of access to manikins](real-time-feedback-improves-adult-cpr-performance.md) (supports) |
+| [Joyce Kelly Barreto Silva 2025](https://doi.org/10.31744/einstein_journal/2025ao1257) | q3 · causal · r2 | i? | [Feedback-equipped CPR training does not significantly change chest recoil or hand position](feedback-cpr-no-change-recoil-hand-position.md) (qualifies) |
+| [Di Mitri 2022](https://doi.org/10.1007/s40593-021-00281-z) | q2 · causal · r1 | i? | [Sessions with CPR Tutor feedback showed no significant difference in overall mistake frequ](cpr-tutor-no-overall-mistake-frequency-reduction.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

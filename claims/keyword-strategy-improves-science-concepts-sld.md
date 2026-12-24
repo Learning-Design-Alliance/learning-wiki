@@ -43,7 +43,8 @@ Pretest-posttest control group study with 27 students with SLD in grades 5-8 in 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mnemonic Instruction Improves Recall For Students With Disabilities](mnemonic-instruction-improves-recall-for-students-with-disabilities.md) — the general claim this finding bears on, with the studies behind it
 - [Middle school students with specific learning disabilities scored about as high on taught science concepts six weeks after keyword-strategy lessons as right after them](keyword-strategy-gains-retained-six-weeks.md) — related
 - [Students with disabilities benefited similarly from PACT but remained about 1 standard deviation behind nondisabled peers at posttest](students-with-disabilities-similar-gains-remain-behind.md) — related

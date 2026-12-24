@@ -43,8 +43,9 @@ Thirteen students with high-functioning autism (mean age 9) in one French-langua
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching word meanings improves comprehension of texts that contain those words, with little effect on standardised comprehension tests](vocabulary-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [The CCT intervention produced statistically significant main effects favoring CCT on reading comprehension (ES = 0.14), TOSREC (ES = 0.28), and taught vocabulary (ES = 0.43), but not on SWE or ORF](cct-main-effects-comprehension-tosrec-vocabulary.md) — related
 - [About 17 hours of small-group text discussion improved struggling middle-school readers' main-idea statements (g = .45) and taught vocabulary (g = .39), with no reliable difference detected on standardized comprehension tests](study2-proximal-gains-no-standardized-transfer.md) — related
 - [About 28 hours of small-group read-aloud and text discussion improved struggling middle-school readers' knowledge of taught words (d = .78), with no reliable difference detected on comprehension measures](study1-vocabulary-gain-no-standardized-transfer.md) — related

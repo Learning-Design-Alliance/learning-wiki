@@ -62,8 +62,9 @@ Numerical results across N = 65 country-level three-level analyses. The article 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [One measurement article argues that low test-taking motivation biases an individual student's achievement test score downward](test-taking-motivation-negative-score-bias.md) — the general claim this finding bears on, with the studies behind it
 - [The decrease in examinee effort and the individual differences in persistence are larger in countries with lower PISA national reading scores](persistence-related-to-national-reading-score.md) — related
 - [Individual differences in persistence exist in all countries, with about 20% of students showing zero or positive change in effort, and most persistence variance located within rather than between schools](individual-differences-in-persistence-pisa.md) — related
 - [Persistence and reading ability correlate near zero or slightly negatively within schools but positively between schools in most countries](persistence-ability-correlation-within-between-schools.md) — related

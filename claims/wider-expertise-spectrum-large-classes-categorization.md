@@ -44,8 +44,9 @@ The authors' comparison of their 180-student class data with the eight introduct
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experts categorise problems by solution principles while novices categorise by surface features](experts-categorise-by-solution-novices-by-surface.md) — the general claim this finding bears on, with the studies behind it
 - [In an in-class study, introductory students used surface-feature categories (ramps, pulleys, springs) significantly less often than the eight volunteers in Chi et al.'s earlier study](inclass-novices-fewer-surface-categories-than-chi-et-al.md) — related
 - [No statistically significant difference between the two algebra-based classes on the 15 common problems (p = 0.90; per-problem p-values 0.42–0.96)](algebra-versions-no-significant-difference.md) — related
 - [Calculus-based introductory students show large overlap with physics graduate students in good categorizations, suggesting a wide distribution of expertise](calc-intro-grad-overlap-categorization.md) — a broader claim this one bears on

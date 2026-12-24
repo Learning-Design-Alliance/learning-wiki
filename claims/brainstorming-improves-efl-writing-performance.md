@@ -45,6 +45,8 @@ Quasi-experimental study of 80 English-major students randomly assigned to exper
 Problems in the article itself, found on checking this page against it: The printed means and SDs imply a standardised difference of about 5, which is implausibly large; the pre-test scores are not reported, the methods describe a concept-mapping group with no results, and the control mean is 35.30 in Table 2 but 35.32 in the text.
 
 ## Related Claims
+
+- [In one randomised study of 120 Iranian EFL learners, writing scores differed greatly across four kinds of pre-task planning and no planning](pre-task-planning-improves-essay-organization.md) — the general claim this finding bears on, with the studies behind it
 - [At post-test, the multiple intelligences group significantly outperformed the traditionally instructed control group on the writing test](mi-group-outperformed-control-post-test-writing.md) — related
 - [Sixth-grade students taught English grammar with the brainstorming method achieved significantly higher post-test scores than students taught with traditional methods](brainstorming-improves-english-grammar-achievement-sixth-grade.md) — related
 - [Sixth-grade EFL students taught through multiple intelligences activities showed a statistically significant pre-test to post-test improvement in essay writing scores](mi-activities-significant-within-group-writing-gain.md) — related

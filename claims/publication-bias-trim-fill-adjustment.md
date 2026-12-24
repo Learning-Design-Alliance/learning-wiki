@@ -43,8 +43,9 @@ Publication bias assessment for the main blended-versus-traditional comparison (
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Publication-bias adjustment via limit meta-analysis lowers the overall STEM benchmarks to 0.14, 0.32, and 0.59](stem-benchmarks-publication-bias-adjusted.md) — the general claim this finding bears on, with the studies behind it
 - [Blended learning produces significantly better knowledge outcomes than traditional learning in health professions education (pooled SMD 1.07)](blended-learning-knowledge-outcomes-meta-analysis.md) — related
 - [Publication bias inflates flipped classroom effect estimates for knowledge outcomes but not for baseline knowledge.](flipped-classroom-publication-bias-knowledge-outcomes.md) — related
 - [Blended learning is more effective than or at least as effective as nonblended learning for knowledge acquisition, with the adjusted effect small after publication-bias correction](blended-versus-nonblended-pooled-effect.md) — related

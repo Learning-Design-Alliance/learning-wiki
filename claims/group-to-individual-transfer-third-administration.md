@@ -50,6 +50,5 @@ Comparing third-administration individual performance between conditions, the ar
 - [Effective small-group work in physics produces co-construction of knowledge: students can figure out answers together that they would not figure out alone](peer-co-construction-of-knowledge-physics.md) — a broader claim this one bears on
 - [Peer pairs co-constructed correct responses in 29% of eligible cases, at a frequency roughly ten times higher than predicted by random guessing.](peer-co-construction-correct-group-response.md) — related
 - [Co-construction of knowledge is rare in unguided peer groups: correct consensus when neither member was correct individually occurred in only 19% of eligible cases](co-construction-rare-19-percent-graduate-csem.md) — related
-- [Peer collaboration can produce co-construction of knowledge: pairs answered correctly questions neither member could answer individually, with 29% of responses moving from both-incorrect individually to correct as a pair](peer-interaction-co-construction-of-knowledge.md) — related
 - [Students in one uncontrolled pre-test-to-post-test study: groups in which no member answered the ICT correctly all answered the GCT correctly 31% of the time](qm-clicker-co-construction-31-percent.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related

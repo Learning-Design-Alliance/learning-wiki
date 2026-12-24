@@ -62,8 +62,9 @@ Paired 't' tests of confidence scores at post-course versus pre-clinics in the s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL is superior to conventional instruction for long-term retention, according to a meta-synthesis of meta-analyses](pbl-superior-long-term-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Dental students' knowledge and confidence scores rose significantly from pre-course to post-course for didactic lecture-based and PBL items over a Head and Neck Anatomy course, in one single-group pre-post study](pbl-didactic-short-term-knowledge-confidence-gains.md) — related
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [In a randomised trial of 80 first-year postgraduate oncology trainees, a CBL group that also had PowerPoint teaching reported significantly higher examination scores and satisfaction than lecture-based teaching, though confidence intervals crossed the null for examination results](bi-rct-cbl-higher-posttest-scores-satisfaction.md) — related

@@ -44,8 +44,9 @@ One-group pretest-posttest quasi-experiment with 32 Thai first-year English majo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Genre-based instruction produces significantly better post-test writing performance than traditional instruction for Iranian EFL learners](genre-based-instruction-improves-efl-writing-posttest.md) — the general claim this finding bears on, with the studies behind it
 - [One fourth-grade class made no significant gain on word problems after three weeks of explicit, language-focused strategy instruction](explicit-strategy-instruction-no-significant-gain.md) — related
 - [A four-phase teaching process for congruent triangles significantly improves grade 8 students' test scores](four-phase-process-improves-congruent-triangle-scores.md) — related
 - [Both procedural and descriptive writing scores rose significantly from pre-test to post-test in one group with no comparison group after GBSRI](gbsri-improves-procedural-and-descriptive-genres.md) — a narrower finding that bears on this claim
@@ -53,7 +54,7 @@ One-group pretest-posttest quasi-experiment with 32 Thai first-year English majo
 - [Most questionnaire respondents (96.88%) reported that GBSRI activities improved their writing, and collaborative activities were the most preferred](gbsri-respondents-reported-writing-improvement.md) — related
 - [Most interviewees attributed writing improvement to explicit instruction, scaffolding and collaborative learning, and self-regulated writing, though some felt uncomfortable in pair work](gbsri-interview-attributions-and-pair-work-discomfort.md) — related
 - [Before the intervention, most students could not write assumptions and conclusions, and only one student achieved the maximum pre-test score](pretest-assumption-conclusion-difficulties.md) — related
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — related
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — related
 - [Tekster, a strategy-focused writing instruction program, statistically significantly improves the writing quality of upper-elementary students, with an overall effect size of 0.32](tekster-improves-writing-quality-es-032.md) — related
 - [Scaffolding between planning and translating stages produced high-effectiveness improvement in pre-service physics teachers' ability to write teaching materials](scaffolding-high-effect-writing-teaching-materials.md) — related
 - [Three weeks of chatbot-assisted practice produced a statistically significant pre-to-post score gain in the experimental group](chatbot-practice-significant-gain-experimental-group.md) — related

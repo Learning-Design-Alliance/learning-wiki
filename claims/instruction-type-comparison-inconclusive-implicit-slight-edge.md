@@ -45,5 +45,9 @@ Authors' comparison of post-test ratings between the implicit instruction group 
 Problems in the article itself, found on checking this page against it: The printed 79.93% of the explicit group cannot be a share of its 19 students (15/19 is 78.95%, 16/19 is 84.21%), and the article says both that the explicit group did better on Figure 2 and that the implicit group did.
 
 ## Related Claims
+
+- [Iranian EFL learners taught refusals explicitly had higher ratings after instruction than those taught implicitly, though the two groups were not tested against each other](explicit-outperforms-implicit-refusal-instruction.md) — the general claim this finding bears on, with the studies behind it
+
+- [English learners taught pragmatic routines explicitly scored higher at post-test than learners taught them implicitly, though they had also started ahead](explicit-teaching-beats-implicit-for-pragmatic-routines.md) — the general claim this finding bears on, with the studies behind it
 - [Direct CT instruction combined with modeling, coaching, and discussion yields more consistent CT improvement than implicit teaching strategies](direct-ct-instruction-outperforms-implicit-strategies.md) — reports the opposite
 - [Explicit grammar teaching outperforms implicit teaching; one review found the advantage only for complex rules, but a meta-analysis found it for simple rules too](explicit-teaching-complex-rules-only-advantage.md) — reports the opposite

@@ -63,8 +63,9 @@ Fisher-Irwin comparison across the two experimental conditions on the science to
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Dialogic argumentation practice increases overall counterargument usage in sixth graders on both the intervention topic and the nonintervention topic across domains](im-dialogue-raises-counterargument-usage-both-domains.md) — the general claim this finding bears on, with the studies behind it
 - [With argumentation practice, sixth graders decrease exposition of their own position (Clarify) on both intervention and nonintervention topics](clarify-exposition-decreases-with-practice.md) — related
 - [The PS-GenAI-PF group outperformed the PF group on rebuttal data and warrant and on addressing the opposing view](ps-genai-pf-improves-rebuttals-and-opposing-view.md) — related
 - [Adolescents who engaged in reflective activities alongside dialogic argumentation showed greater gains in using evidence to weaken the opposing position than peers who only argued](reflection-boosts-weakening-other-argument-skill.md) — related

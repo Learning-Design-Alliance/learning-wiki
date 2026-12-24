@@ -45,5 +45,5 @@ Semi-structured interviews with 20 students (5 per group) in week 17, analyzed v
 
 
 ## Related Claims
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — reports the opposite
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — reports the opposite
 - [Students report that peer collaboration and group work support their learning, and many want teachers to offer more group work](students-report-peer-collaboration-supports-learning.md) — related

@@ -62,8 +62,9 @@ Recommendation item scored 0 to 10 in the deferred-phase questionnaire. Means we
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learners hold significantly more positive attitudes toward blended learning than traditional learning with a medium pooled effect size (d = 0.63)](attitudes-more-positive-toward-blended-meta.md) — the general claim this finding bears on, with the studies behind it
 - [Post-training satisfaction and self-confidence ratings were significantly higher for VR training than traditional training](vr-training-higher-satisfaction-self-confidence.md) — related
 - [All students with access to the PBL modules considered them useful for learning medical statistics, and total satisfaction with the course was significantly higher in the hPBL group](pbl-modules-satisfaction-usefulness-medical-statistics.md) — related
 - [Nursing students using the NSTIS-based simulation rated overall classroom teaching effectiveness higher than students using printed materials](nstis-higher-teaching-effect-questionnaire-total.md) — related

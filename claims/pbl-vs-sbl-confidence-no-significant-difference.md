@@ -41,6 +41,7 @@ Secondary exploratory outcome in the same class-randomized trial: a single item 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [First graders in classes with an inquiry-based final project reported higher self-efficacy for real-world problem solving and a more inquiry-oriented view of learning than control classes](inquiry-final-project-real-world-inquiry-mindset.md) — the general claim this finding bears on, with the studies behind it
 -

@@ -44,8 +44,9 @@ Quasi-experimental study with 25 students per group, groups formed by prior achi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classroom has a moderately positive effect on college students' academic performance (SMD = 0.66)](flipped-classroom-moderate-positive-effect-college.md) — the general claim this finding bears on, with the studies behind it
 - [Pre-service teachers who learned ICT spreadsheets via a Semantic Web based learning environment achieved significantly higher post-test scores than those receiving traditional teaching](swbl-higher-ict-achievement-than-traditional-teaching.md) — related
 - [Flipped and traditional instruction did not differ in students' technological perception scores](flipped-classroom-no-technological-perception-difference.md) — related
 - [SRL support modules (progress dashboard and reflection prompts) in a flipped unit produced higher SRL skills, engagement, and learning performance than control](yoon-2021-srl-modules-fc-benefits.md) — related

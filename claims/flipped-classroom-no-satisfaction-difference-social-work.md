@@ -43,8 +43,9 @@ Null result from the cluster-randomized trial, measured with a seven-item Likert
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Undergraduate health professional students report more positive satisfaction with flipped class learning than with traditional class learning (SMD = 0.48), at low certainty](flipped-classroom-student-satisfaction-positive.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped classroom residents reported significantly higher overall satisfaction with teaching than lecture-based residents](fc-higher-overall-teaching-satisfaction.md) — reports the opposite
 - [Student satisfaction was significantly lower in the flipped classroom group than in the lecture group on course content, learning, prepared content, and total satisfaction](flipped-classroom-lower-satisfaction-than-lecture.md) — reports the opposite
 - [Students in both the flipped classroom and jigsaw groups reported high satisfaction and preferred these active methods over lecture-based teaching](high-satisfaction-fc-and-jigsaw.md) — related

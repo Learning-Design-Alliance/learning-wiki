@@ -46,7 +46,7 @@ Three-level random-effects meta-analysis (meta-analysis 1) pooling effect sizes 
 
 ## Related Claims
 - [Digital game-based instruction outperformed both traditional and multimedia control treatments, with no statistically significant difference between the two control types](control-treatment-traditional-multimedia-no-difference.md) — related
-- [Digital game-based STEM education showed a moderate overall positive effect on students' learning achievement compared with non-digital game instruction (ES = 0.667)](digital-games-moderate-overall-effect-stem-achievement.md) — related
+- [Digital game-based STEM education had a moderate positive effect on students' learning achievement compared with traditional or multimedia instruction (ES = 0.667)](digital-games-moderate-overall-effect-stem-achievement.md) — related
 - [Digital games showed positive effects across science, mathematics, and technology/engineering, with science highest (ES = 0.750) but no significant between-discipline difference](science-highest-es-subject-discipline.md) — related
 - [Added game-design elements enhance STEM learning over base game versions with a small-to-medium pooled effect (g = 0.301)](meta2-added-design-elements-enhancement-effect.md) — related
 - [Computer-based and mobile digital games both significantly enhanced STEM learning, with no significant difference between the two platforms](gaming-platform-computer-mobile-no-difference.md) — related

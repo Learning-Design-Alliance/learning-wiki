@@ -41,6 +41,21 @@ Experiment 2 replication analysis of practice performance on all volume problems
 
 > "t(101) = 4.59, p < .001, d = .90, which demonstrated a significant decline in practice performance for the interleaved group."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does mixing make performance during practice itself look worse?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (5 causal, 1 quant-synthesis), `q2`–`q4`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Foster 2019](https://doi.org/10.3758/s13421-019-00918-4) | q3 · causal · r2 | i3 | this claim |
+| [Nakata 2019](https://doi.org/10.1111/modl.12581) | q3 · causal · r2 | i3 | [Blocked practice yields better performance than interleaved and increasing practice during](blocking-better-during-training.md) (supports) |
+| [Joshua Samani and Steven C. Pan 2021](https://doi.org/10.1038/s41539-021-00110-x) | q2 · causal · r2 | i? | [Students perform worse on interleaved homework than blocked homework and misjudge its lear](interleaved-homework-worse-performance-metacognitive-judgments.md) (supports) |
+| [Shea 1979](https://doi.org/10.1037/0278-7393.5.2.179) | q3 · causal · r2 | i? | [Random (high contextual interference) practice impairs acquisition performance relative to](ci-random-practice-slows-acquisition.md) (supports) |
+| [Carvalho 2014](https://doi.org/10.3758/s13421-013-0371-0) | q3 · causal · r2 | i? | [Blocking yields better study-phase categorization performance than interleaving regardless](blocking-better-study-phase-performance.md) (supports) |
+| [Achraf Ammar 2024](https://doi.org/10.1007/s10648-024-09892-z) | q4 · quant-synthesis · r3 | i0 | [Low (blocked) and high (random/serial) contextual interference practice do not differ sign](ci-no-acquisition-advantage-difference.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

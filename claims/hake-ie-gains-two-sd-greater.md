@@ -50,7 +50,7 @@ The article reports (Introduction) Hake's large multi-course survey as backgroun
 ## Related Claims
 
 - [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — the general claim this finding bears on, with the studies behind it
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — a broader claim this one bears on
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — a broader claim this one bears on
 - [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](clasp-fci-normalized-gain.md) — a narrower finding that bears on this claim
 - [When the γ-process (associative interaction of correct and incorrect knowledge) is considered, the normalized gain correlates positively with pretest score](gamma-process-positive-gain-pretest-correlation.md) — related
 - [High-ability students' learning behaves as a dominant α-process even at low pretest scores, while average-ability students show more γ-process behavior](high-ability-alpha-dominant-low-pretest.md) — related
@@ -123,7 +123,6 @@ The article reports (Introduction) Hake's large multi-course survey as backgroun
 - [High-gain IE courses are disproportionately taught by instructors active in physics-education research](high-gain-ie-courses-linked-to-per-active-instructors.md) — a narrower finding that bears on this claim
 - [IE courses show higher Mechanics Baseline problem-solving scores than traditional courses, and MB and FCI posttest scores correlate strongly (r = + 0.91)](ie-enhances-problem-solving-mb-fci-r91.md) — related
 - [The IE gain advantage holds across high schools, colleges, and universities, with IE courses about equally effective at each level](ie-gains-across-school-levels.md) — a narrower finding that bears on this claim
-- [Normalized gain is correlated with pretest mean and pretest standard deviation while Cohen's d is not, indicating bias in favor of high pretest populations](g-correlated-with-pretest-statistics.md) — reports the opposite
 - [Combining peer discussion with instructor explanation yields larger learning gains than peer discussion alone](pi-instructor-explanation-adds-gains.md) — related
 - [Students using the integrated STM32Lab platform reported greater perceived conceptual improvement (40.09% Hake gain) than students using traditional breadboard methods (16.22%)](stm32lab-higher-hake-gain-than-breadboard.md) — a narrower finding that bears on this claim
 - [Active instruction raises college humanities and social science students' assessment scores by about half a standard deviation compared with traditional lecturing](active-learning-hss-achievement-gain-0-489.md) — related

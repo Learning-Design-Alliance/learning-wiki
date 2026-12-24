@@ -48,7 +48,7 @@ Narrative review attribution to Palmer (2009), Patall (2013), and Pintrich and S
 ## Related Claims
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — related
 - [Autonomy, meaningful purpose, and interest improve intrinsic motivation and deeper processing](interest-autonomy-purpose-boost-motivation.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — related
 - [Providing meaningful choice during a lesson increases perceived autonomy and triggered situational interest in undergraduates learning statistics](choice-increases-autonomy-triggered-situational-interest.md) — a narrower finding that bears on this claim
 - [Lee and Hannafin's framework holds that learners in student-centered classrooms need autonomy, scaffolding, and authentic audiences to enhance engagement](lee-hannafin-autonomy-scaffolding-authentic-audiences.md) — related
 - [Active methodologies increase student motivation and engagement, with durability contingent on guided autonomy, meaningful tasks, and regular low-stakes feedback](active-methodologies-motivation-engagement-gains.md) — a broader claim this one bears on

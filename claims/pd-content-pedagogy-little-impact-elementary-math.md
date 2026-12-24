@@ -43,8 +43,11 @@ Meta-analytic finding for the content-and-pedagogy professional development cate
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Professional development focused on teachers' content knowledge, pedagogical content knowledge, or how students learn is associated with larger student outcomes](pd-focus-content-knowledge-how-students-learn-larger-effects.md) — the general claim this finding bears on, with the studies behind it
+
+- [Teacher coaching raises student achievement on standardized tests by a pooled 0.18 SD across 31 causal studies](coaching-pooled-achievement-effect-0-18-sd.md) — the general claim this finding bears on, with the studies behind it
 - [STeLLA content-plus-pedagogy PD produced greater student science gains than content-only training](stella-outperformed-content-only-pd.md) — related
 - [Team-based professional development is associated with shifts toward more student-centered teaching in qualitative studies, but not in one quantitative online-training study](team-pd-teaching-approach-shift.md) — related
 - [Best-evidence syntheses find inquiry-oriented approaches with teacher professional development most effective in primary science, and professional development, technology and support most effective in secondary science](best-evidence-synthesis-effective-school-science-programs.md) — related

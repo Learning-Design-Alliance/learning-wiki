@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: The arti
 - [Syntax](../learner-variables/syntax.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [IEGI students significantly outperformed DEGI students in oral production of English tenses one week after treatment](iegi-outperforms-degi-oral-production.md) — the general claim this finding bears on, with the studies behind it
 - [Young EFL learners report positive attitudes toward grammar consciousness-raising, viewing it as useful and age-appropriate](young-learners-positive-attitudes-gcr-questionnaire.md) — related
 - [All student groups preferred deductive over inductive grammar instruction](efl-students-prefer-deductive-over-inductive-grammar-instruction.md) — related
 - [Explicit grammar teaching outperforms implicit teaching; one review found the advantage only for complex rules, but a meta-analysis found it for simple rules too](explicit-teaching-complex-rules-only-advantage.md) — a broader claim this one bears on

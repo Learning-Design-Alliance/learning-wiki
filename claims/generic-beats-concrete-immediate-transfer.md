@@ -43,8 +43,11 @@ Planned contrast at the immediate transfer test, a novel children's-game instant
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Manipulatives Improve Math Learning](manipulatives-improve-math-learning.md) — the general claim this finding bears on, with the studies behind it
+
+- [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](cbl-positive-overall-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Generic Advantage Dissipates Over Weeks](generic-advantage-dissipates-over-weeks.md)
 - [Undergraduates who learned via concreteness fading exhibited the best transfer performance across immediate, one-week, and three-week tests](concreteness-fading-best-transfer-undergraduates.md) — related
 - [In a nonparametric analysis, the fading condition was more likely to achieve the maximum transfer score, and the concrete–generic difference was not significant at any time point](fading-max-score-logistic-regression.md) — reports the opposite

@@ -45,6 +45,7 @@ Content analysis of written work, code, video and field notes from the Spring 20
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students in an upper-division physics lab engage in meaningful modeling of measurement tools, not just knob-turning](students-meaningfully-model-measurement-tools.md) — the general claim this finding bears on, with the studies behind it
 -

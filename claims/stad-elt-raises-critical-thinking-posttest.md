@@ -43,8 +43,9 @@ Posttest two-sample t-test comparison between an experimental class taught with 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Collaborative problem-solving significantly improves students' critical thinking overall (ES = 0.82)](collaborative-problem-solving-improves-critical-thinking-overall.md) — the general claim this finding bears on, with the studies behind it
 - [The STAD-based electronic learning tool group excelled in five of six critical thinking aspects, with the lecture group higher only in interpretation](stad-elt-aspect-level-critical-thinking-differences.md) — a narrower finding that bears on this claim
 - [Posttest critical thinking scores averaged 11.64 in the e-book class versus 9.41 in the control class, with pretest means of 4.42 and 4.31](posttest-means-ebook-1164-vs-control-941.md) — related
 - [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment](tps-roundtable-cooperative-learning-critical-thinking-gains.md) — related

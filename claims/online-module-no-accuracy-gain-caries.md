@@ -48,7 +48,7 @@ Observational pilot study of the Class of 2016 (n=31): one-tailed t-tests compar
 - [Students who used the module reported positive perceptions and supported its curricular implementation with modifications](student-perceptions-online-caries-module.md) — related
 - [Module users showed a different response-frequency pattern: more correct responses but also more extreme over- and under-diagnoses](chi2-response-frequency-pattern-module.md) — related
 - [Most module users reviewed the module before entering clinic](module-review-before-clinic-62-5.md) — related
-- [PBL methods produce significantly better knowledge scores than traditional teaching among dental students (pooled MD 4.15)](pbl-improves-knowledge-scores.md) — related
+- [Across four studies of dental students, knowledge scores averaged higher with PBL than with traditional teaching (pooled mean difference 4.15), but the printed range of -0.35 to 8.65 includes zero](pbl-improves-knowledge-scores.md) — related
 - [PBL methods produce significantly better radiographic interpretation skills than traditional teaching among dental students (pooled MD 0.54)](pbl-improves-radiographic-interpretation-skills.md) — related
 - [The review rejects the null hypothesis that PBL and traditional teaching do not differ in improving radiographic interpretation skills](null-hypothesis-rejected-pbl-vs-tt.md) — related
 - [Pre-service teachers' collaborative diagnostic accuracy does not per se exceed individual diagnostic accuracy, but collaboration support can significantly enhance the added value of collaborative diagnosis](collaboration-support-enhances-added-value-collaborative-diagnosis.md) — related

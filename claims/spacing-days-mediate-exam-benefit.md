@@ -62,8 +62,9 @@ Same GSEM analysis: among students with the same GPA and total questions, spacin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a self-regulated MOOC, spacing study across more sessions predicts higher unit quiz performance within participants](self-regulated-spacing-predicts-mooc-quiz-performance.md) — the general claim this finding bears on, with the studies behind it
 - [A counting days grading incentive raises final exam scores more than a per-question points incentive in an introductory programming course](counting-days-incentive-higher-exam-scores.md) — related
 - [Counting days incentive strongly increases the number of days of practice in both a within-class and a between-instructor experiment](counting-days-increases-practice-days.md) — related
 - [The spacing incentive benefits lower-GPA students more, nearly equalizing exam performance across prior GPA levels](counting-days-benefits-lower-gpa-students.md) — related

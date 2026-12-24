@@ -43,11 +43,12 @@ Forty-two high schools in California and Pennsylvania were randomly assigned (22
 
 ## Discussion
 
-
 ## Learner Variables
 - [Academic and Critical Literacy](../learner-variables/academic-and-critical-literacy.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Reading Apprenticeship® shows uncertain effects on reading comprehension across five studies](reading-apprenticeship-uncertain-reading-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [RAISE produced significant positive impacts on student metacognitive conversations (ES = 0.21) and integration of content and literacy activity (ES = 0.18), with other student mediating outcomes positive but not significant](raise-student-mediating-outcomes-metacognitive-integration.md) — related
 - [Training high school teachers in Reading Apprenticeship raised literacy scores for students in biology classes after two years, with no reliable difference detected in English or history classes](raise-literacy-impact-significant-science-only.md) — a narrower finding that bears on this claim
 - [High school teachers trained in Reading Apprenticeship reported more student practice of comprehension strategies, metacognitive inquiry and collaboration, and more confidence teaching literacy, than control teachers](raise-significant-teacher-practice-confidence-impacts.md) — related

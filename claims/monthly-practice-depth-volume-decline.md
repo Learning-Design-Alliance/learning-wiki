@@ -46,6 +46,14 @@ Review's summary of Oermann et al. (n = 606 nursing students; control group with
 Problems in the article itself, found on checking this page against it: The review contradicts itself on Roppolo et al. [9]: the results text says voice advisory manikin groups had significantly better skills, Table 3 says the only significant skill difference favoured the traditional group.
 
 ## Related Claims
+
+- [Frequent clinical practice, refresher sessions and structured longitudinal training are associated with better ultrasound skill retention](reinforcement-associated-with-retention.md) — the general claim this finding bears on, with the studies behind it
+
+- [Spaced CPR training is associated with improved skill retention compared with single-session massed instruction](spaced-cpr-training-improves-retention.md) — the general claim this finding bears on, with the studies behind it
+
+- [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](skill-decay-6-months-after-simulation.md) — the general claim this finding bears on, with the studies behind it
+
+- [Task exposure during the retention interval mitigates procedural skill loss](intervening-performance-opportunities-mitigate-decay.md) — the general claim this finding bears on, with the studies behind it
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — a broader claim this one bears on
 - [An augmented-reality CPR training application did not improve CPR quality compared with a standard audio-visual feedback manikin](ar-cpr-training-no-improvement-over-manikin.md) — related
 - [Some accelerometer-based and AED-integrated audiovisual feedback devices improved certain CPR parameters but reduced compression depth](some-feedback-devices-reduce-compression-depth.md) — related

@@ -43,8 +43,9 @@ In the fully controlled regression (column D, N = 86,038), STRUC_1 has coefficie
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom structure interventions produce significant positive average effects on achievement and engagement and reduce disengagement, with a non-significant effect on competence beliefs](classroom-structure-intervention-average-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Perceived autonomy support and provision of good materials are not directly linked to higher achievement once fixed effects are included](autonomy-support-materials-not-linked-achievement.md) — related
 - [In the joint final model, instructional clarity shows an unexpected negative and significant relation with mathematics achievement at the student level](instructional-clarity-negative-achievement-student-level.md) — related
 - [Student-perceived instructional clarity is significantly and substantially related to mathematics confidence at both student and classroom levels](instructional-clarity-math-confidence-both-levels.md) — related

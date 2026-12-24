@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Schema-based instruction outperformed general-strategy instruction on word-problem measures
-description: Schema-based instruction outperformed general-strategy instruction on word-problem measures
+title: "Schema-based instruction beats general-strategy instruction on third graders' word problems in one randomised trial and does not differ from it in another"
+description: "Schema-based instruction beats general-strategy instruction on third graders' word problems in one randomised trial and does not differ from it in another"
 id: schema-based-instruction-outperforms-general-strategy
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Schema-based instruction outperformed general-strategy instruction on word-problem measures
+# Schema-based instruction beats general-strategy instruction on third graders' word problems in one randomised trial and does not differ from it in another
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q3` · `i2` medium
@@ -60,6 +60,18 @@ The review reports Griffin and Jitendra (2009) matched 60 third-grade students (
 
 > "On an experimenter-designed word-problem measure, there were no significant differences between the two groups at posttest or at 12-week maintenance (even though both groups demonstrated growth from pretest to posttest to maintenance)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do general problem-solving steps work as well as methods tied to the type of problem or the subject?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 review, 1 causal), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Powell 2011](https://doi.org/10.1111/j.1540-5826.2011.00329.x) | q3 · review · r2 | i2; i? | this claim |
+| PERKINS 1989 | q2 · review · r2 | i? | [General heuristics act as weak methods that yield weak results in complex domains, with a ](weak-methods-power-generality-tradeoff.md) (supports) |
+| Bassler 1972 | q2 · causal · r2 | i? | [Polya Method students outscore Dahmus Method students on the equation criterion for verbal](polya-method-beats-dahmus-on-equation-criterion.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -69,7 +81,7 @@ The review reports Griffin and Jitendra (2009) matched 60 third-grade students (
 - [Schema-broadening instruction with explicit transfer-feature instruction improves word-problem transfer, with wider feature coverage aiding the most distant transfer](schema-broadening-transfer-features.md) — related
 - [SBI effects did not accrue on the ITBS Problem Solving and Data Interpretation measure](sbi-no-itbs-effect.md) — related
 - [Schema-based instruction significantly improves seventh-grade students' proportional problem solving at posttest compared with business-as-usual instruction](sbi-improves-proportional-problem-solving-posttest.md) — related
-- [SBI significantly improves seventh-grade students' general mathematical problem solving (GMADE) relative to business-as-usual instruction, contrary to prior SBI studies](sbi-improves-gmade-general-problem-solving.md) — related
+- [Seventh graders taught with SBI scored higher than business-as-usual peers on a general problem-solving test (GMADE) after adjustment for pretest and other covariates (g = 0.32), though unadjusted posttest means were nearly equal](sbi-improves-gmade-general-problem-solving.md) — related
 - [Schema-broadening instruction with algebraic equations improved second graders' word-problem skill relative to business-as-usual instruction](sbi-second-grade-word-problem-superior-vsp.md) — related
 - [Schema-based word-problem intervention improves multiplicative fraction word-problem solving, with no advantage of the explaining component on that outcome](word-problem-intervention-improves-fraction-word-problems.md) — related
 - [Schema-based instruction improves immediate proportional problem-solving performance of seventh graders with mathematics problem-solving difficulties](sbi-improves-pps-posttest-mdps.md) — related

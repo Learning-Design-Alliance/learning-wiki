@@ -59,7 +59,6 @@ Country categorization of all 183 publications by author affiliations shows "73%
 - [Educational outcome research for autistic students is geographically concentrated in North America and Europe, with no disciplinary or attendance items from Asia or South America](autism-outcome-research-geographic-concentration.md) — related
 - [A major gap identified in the review was the underrepresentation of Global South leadership in global health diplomacy training](global-south-underrepresentation-ghd-training.md) — related
 - [No included study of school-based adolescent CPR training came from Africa, limiting evidence for resource-limited settings](no-african-studies-school-cpr-training-gap.md) — related
-- [Virtual patient effectiveness was demonstrated in both high-income and low- and middle-income countries, supporting global applicability](vp-global-applicability-hic-lmic.md) — related
 - [A majority (61%) of LEAPS participants who pursued a PhD did so in a different country than their pre-LEAPS affiliation](leaps-participants-moved-country-for-phd.md) — related
 - [Access to quantum education remains uneven, concentrated in North America and Europe with limited access elsewhere](quantum-education-inequitable-global-access.md) — a narrower finding that bears on this claim
 - [Evidence on HMDs in medical education comes overwhelmingly from high-income countries](hmd-evidence-scarce-in-lmics.md) — related

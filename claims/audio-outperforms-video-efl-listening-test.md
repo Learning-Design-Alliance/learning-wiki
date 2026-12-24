@@ -43,11 +43,12 @@ Posttest-only control group design with 57 first-grade ELT students randomly ass
 
 ## Discussion
 
-
 ## Learner Variables
 - [Oral Language](../learner-variables/oral-language.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Undergraduates understand lecture clips with slides and the instructor's image better than audio-only clips](audio-visual-outperforms-audio-only-at-speed.md) — the general claim this finding bears on, with the studies behind it
 - [In an EFL listening test, students given audio only scored significantly higher than students given video on two of four texts, with no significant difference on the other two](aot-significant-texts-3-4-only.md) — related
 - [Interactive multimedia materials using Wondershare Quizcreator produced significantly higher posttest listening scores than audio materials in a quasi-experiment with 72 undergraduates](wondershare-quizcreator-multimedia-higher-posttest-listening.md) — reports the opposite
 - [Audio-visual listening tasks produce higher oral accuracy than audio-only listening tasks for intermediate Iranian EFL learners](av-listening-tasks-higher-oral-accuracy-than-audio-only.md) — reports the opposite

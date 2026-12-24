@@ -46,6 +46,6 @@ Qualitative inspection of the blending vector along example trajectories (Figure
 
 
 ## Related Claims
-- [Scaffolding improves learning](scaffolding-improves-learning.md) — a broader claim this one bears on
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — a broader claim this one bears on
 - [Learners' lap times and failure counts in drone racing fell after coaching by L2C, an adaptive AI coach, but its advantage over two other AI coaches was not statistically significant](l2c-within-subject-lap-time-failure-gains.md) — related
 - [L2C outperformed both the Rule-based Fading and Minimally-invasive Assistance baselines on lap time and failure count](l2c-outperforms-rbf-mia-baselines.md) — related

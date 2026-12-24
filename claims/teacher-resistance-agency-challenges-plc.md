@@ -47,5 +47,5 @@ Theoretical argument drawing on Tarnoczi (2006), Ball (1987) and Achistein (2002
 ## Related Claims
 
 - [Current PLC formulations trivialize teacher practice, which the authors argue severely limits the model's usefulness](plc-literature-trivializes-teacher-practice.md) — related
-- [Productive collaboration norms in mathematics PLC fall into three categories, with trust norms acting as prerequisites for critical inquiry, and develop over time](plc-norms-three-categories-trust-prerequisite.md) — related
+- [A review of teacher collaboration finds that productive norms take time to develop and that critical inquiry needs trust](plc-norms-three-categories-trust-prerequisite.md) — related
 - [A 2010 synthesis found moderate support for the claim that STEM PLCs can contribute to changes in teachers' content and pedagogical knowledge, and studies reported gains in preparedness and attitudes](stem-plc-teacher-knowledge-attitude-gains.md) — related

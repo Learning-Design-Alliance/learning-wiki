@@ -69,4 +69,4 @@ Quasi-experimental study of medical students reported in the review: 78% obtaine
 ## Related Claims
 - [TBL is associated with higher student satisfaction among Iranian medical sciences students, and attitudes toward TBL correlate with teamwork and academic performance](tbl-iran-higher-student-satisfaction.md) — related
 - [Students' self-rated attitudes toward team-based learning rose significantly from pre-test to post-test after a TBL course, except satisfaction with group member evaluation, in one uncontrolled pre-post study](tbl-improves-teamwork-attitudes-except-peer-assessment.md) — related
-- [TBL is associated with higher satisfaction, positive attitudes and motivation versus lecture, but preferences are mixed](tbl-feeling-of-learning-satisfaction-mixed.md) — related
+- [Reviews mostly report positive attitudes to team-based learning compared with lectures, but preferences are mixed and some students object to the workload](tbl-feeling-of-learning-satisfaction-mixed.md) — related

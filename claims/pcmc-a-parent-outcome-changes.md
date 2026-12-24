@@ -43,7 +43,8 @@ In the randomized trial, parent outcomes were collected pre and post via self-re
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Behavioral parent training improves parenting behaviors, by more in parents' own ratings (SMD 0.70) than in observations (0.41)](behavioral-parent-training-parenting-behaviors-smd-070.md) — the general claim this finding bears on, with the studies behind it
 - [PCMC-A favored children over both control groups on standardized cognition and parent-reported behavior, with effect sizes from one-quarter to one-half a standard deviation](pcmc-a-cognition-behavior-gains-quarter-half-sd.md) — related
 - [PCMC-A produced significantly greater changes than both comparison groups across parent changes, parent-reported child behavior changes, and child cognition changes](pcmc-a-three-domain-greater-changes.md) — related

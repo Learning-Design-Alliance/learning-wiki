@@ -84,7 +84,7 @@ Sixty-eight 11th-grade students took eight lessons on strategies for evaluating 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does teaching learners how to check a source improve their judgments of unfamiliar sources, and how much can one session do?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **9 distinct studies** (7 causal, 1 qualitative, 1 design), `q2`–`q3`, 1 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does teaching learners how to check a source improve their judgments of unfamiliar sources, and how much can one session do?* This table gathers the studies behind this claim and the 14 narrower claims that bear on it: **13 distinct studies** (10 causal, 1 qualitative, 1 design, 1 review), `q2`–`q3`, 3 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -97,6 +97,10 @@ Sixty-eight 11th-grade students took eight lessons on strategies for evaluating 
 | [Lowe et al. 2021](https://doi.org/10.14434/josotl.v21i3.30744) | q2 · causal · r1 | i? | [One-session checklist (CRAAP) instruction in source evaluation did no better than the alte](checklist-evaluation-ineffective-online.md) (qualifies) |
 | [Ratcliffe 2026](https://doi.org/10.5860/crl.87.5.555) | q2 · causal · r? | i? | [One-session checklist (CRAAP) instruction in source evaluation did no better than the alte](checklist-evaluation-ineffective-online.md) (qualifies) |
 | [Dishon et al. 2024](https://doi.org/10.1080/07370008.2023.2248641) | q3 · design · r2 | i? | [Collaborative critique-and-redesign instruction shifts students from a value-free view of ](collaborative-evidence-critique-shifts-students-toward-procedural-objectivity.md) (qualifies) |
+| [Hämäläinen 2023](https://doi.org/10.1007/s11251-022-09597-2) | q3 · causal · r2 | i1 | [The intervention improved students' sourcing in credibility judgments and in written produ](sourcing-intervention-improves-credibility-judgments-written-products.md) (supports) |
+| [Kiili 2025](https://doi.org/10.1016/j.compedu.2025.105252) | q2 · causal · r2 | i?; i3; i1 | [Sixth graders in classes given explicit video-based instruction gave nearly twice as many ](video-explicit-instruction-justifying-credibility.md) (supports); [Sixth graders in classes given explicit video-based instruction questioned less credible o](video-explicit-instruction-questioning-credibility.md) (supports); [Explicit video-based instruction did not improve sixth graders' skills to confirm the cred](video-explicit-instruction-confirming-null.md) (qualifies) |
+| [Macedo-Rouet 2024](https://doi.org/10.1007/s11251-024-09676-6) | q3 · causal · r? | i? | [The impact of the strategy training was higher for evaluation than for search skills, in t](training-impact-higher-evaluation-than-search.md) (supports); [An analytical strategy training program embedded in a digital literacy course improved uni](analytical-strategy-training-improves-online-reading-performance.md) (supports) |
+| [Rau 2025](https://doi.org/10.1007/s10648-025-10012-8) | q3 · review · r3 | i? | [Comprehensive information-literacy curricula yield mixed results on misinformation detecti](info-literacy-curricula-mixed-results.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

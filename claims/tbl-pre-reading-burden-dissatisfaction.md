@@ -44,8 +44,11 @@ Thematic analysis of focus group discussions with 15 students purposively sample
 
 ## Discussion
 
-
 ## Related Claims
+
+- [TBL requires more student preparation time than LBL](tbl-requires-more-preparation-time-than-lbl.md) — the general claim this finding bears on, with the studies behind it
+
+- [Reviews mostly report positive attitudes to team-based learning compared with lectures, but preferences are mixed and some students object to the workload](tbl-feeling-of-learning-satisfaction-mixed.md) — the general claim this finding bears on, with the studies behind it
 - [Cluster analysis identifies PBL + WeChat, TBL and CBL + WeChat as most promising for theoretical and practical performance with low dissatisfaction](cluster-analysis-pbl-wechat-tbl-cbl-wechat-most-promising.md) — related
 - [Intervention-enabled decreases in autonomy dissatisfaction uniquely predicted decreased end-of-semester disengagement after controlling for autonomy satisfaction and frustration](dissatisfaction-unique-predictor-disengagement.md) — related
 - [Learners face compounding systemic challenges: widening gaps, isolation, and shifting skill demands](systemic-challenges-gaps-isolation-shifting-skills.md) — related

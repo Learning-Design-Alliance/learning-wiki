@@ -45,4 +45,6 @@ The article's prior-studies section reports, citing Kinder et al. (2005), a meta
 Problems in the article itself, found on checking this page against it: Post-test means disagree: Table 1 prints 40.73 and 22.70 for achievement but the ANCOVA text gives 36.33 and 18.30; Table 3 prints 34.47 and 22.77 for attitudes but the text gives 31.07 and 18.37. Both groups' means fall together, which covariate adjustment cannot do with near-equal pre-tests.
 
 ## Related Claims
+
+- [Engelmann's Direct Instruction curricula improve academic outcomes across reading, mathematics, language and spelling](direct-instruction-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Self-determination skills instruction for students with disabilities increases self-determination on some measures but not others](self-determination-instruction-improves-outcomes.md) — related

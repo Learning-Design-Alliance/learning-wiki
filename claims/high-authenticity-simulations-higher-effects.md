@@ -1,7 +1,7 @@
 ---
 type: claim
-title: High authenticity simulations show higher effects than low authenticity simulations
-description: High authenticity simulations show higher effects than low authenticity simulations
+title: "High-authenticity simulations show larger average effects than low-authenticity ones across studies, but direct trials of realistic against simple manikins give mixed results"
+description: "High-authenticity simulations show larger average effects than low-authenticity ones across studies, but direct trials of realistic against simple manikins give mixed results"
 id: high-authenticity-simulations-higher-effects
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-24
 sources:
   - id: olga-chernikova-2020
     resource: "https://doi.org/10.3102/0034654320933544"
@@ -48,11 +47,11 @@ sources:
     rigour: 1
 ---
 
-# High authenticity simulations show higher effects than low authenticity simulations
+# High-authenticity simulations show larger average effects than low-authenticity ones across studies, but direct trials of realistic against simple manikins give mixed results
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 quant-synthesis `r1`–`r2`, 1 causal `r2` · `q3`–`q4` · `i2`–`i3`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Simulations resembling reality at a high level had larger effects (g = 0.86) than low authenticity simulations (g = 0.58). [→ Olga Chernikova 2020](#olga-chernikova-2020)
@@ -102,6 +101,27 @@ This registered review of randomised trials in critical care teaching looked at 
 
 > "effect size of 1.00 (95% CI 0.63 to 1.37; p<0.001).33, 34 The other study (43 participants) 6 favoured low fidelity simulation over high fidelity simulation, with a median (Interquartile 7 Range) of 29 (29 to 30) and 26 (25 to 28) respectively (p=0.03)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners learn more when a task, model or setting is more like the real thing?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **12 distinct studies** (8 causal, 3 quant-synthesis, 1 review), `q2`–`q4`, 4 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Olga Chernikova 2020](https://doi.org/10.3102/0034654320933544) | q3 · quant-synthesis · r? | i2 | this claim |
+| [Huang et al. 2019](https://doi.org/10.1186/s12909-019-1763-z) | q3 · quant-synthesis · r2 | i2 · medium effect, SMD 0.64 for skill | this claim |
+| [Massoth et al. 2019](https://doi.org/10.1186/s12909-019-1464-7) | q3 · causal · r2 | i? | this claim |
+| [Beal et al. 2017](https://doi.org/10.1097/sih.0000000000000189) | q4 · quant-synthesis · r1 | i3 · large effect, SMD 1.00 for high over low fidelity (two trials) | this claim |
+| [Merkt 2020](https://doi.org/10.1037/edu0000414) | q3 · causal · r? | i? | [An authentic (greenhouse) video setting improves retention but not application of instruct](exp1-authentic-setting-retention-benefit.md) (qualifies); [In Experiment 2 the authentic-setting effect on retention did not replicate and reinstatin](exp2-setting-retention-nonreplication-no-context-effects.md) (counts against) |
+| [Valentina Nachtigall 2021](https://doi.org/10.1007/s11251-021-09556-3) | q2 / q3 · causal · r? | i? | [Prior OSL research shows highly inconsistent cognitive and motivational effects of authent](osl-authenticity-studies-inconsistent-effects.md) (qualifies); [Students' perceived authenticity of the learning activity correlated with their situationa](perceived-authenticity-correlates-interest-not-knowledge.md) (counts against) |
+| [Charlott Sellberg & Oskar Lindwall 2025](https://doi.org/10.1007/s11251-025-09763-2) | q3 · review · r2 | i? | [Functional correspondence predicts simulation learning outcomes better than physical resem](functional-correspondence-predicts-outcomes.md) (qualifies) |
+| [Maximilian Haberbosch 2025](https://doi.org/10.3390/educsci15020123) | q2 · causal · r2 | i? | [Perceived authenticity correlated positively with molecular biology knowledge gain and six](authenticity-correlates-with-molecular-biology-gain.md) (qualifies) |
+| [Yan Y and Bakhir NM 2026](https://doi.org/10.3389/frvir.2026.1823519) | q2 · causal · r2 | i3 | [Immersive presence and perceived cultural authenticity correlate with knowledge and attitu](presence-authenticity-correlate-outcomes.md) (supports) |
+| [Hagenkötter 2024](https://doi.org/10.1007/s10212-024-00843-4) | q3 · causal · r2 | i? | [Observing scientist versus peer models has no direct or authenticity-mediated effect on st](model-authenticity-no-effect-knowledge-acquisition.md) (counts against) |
+| [Larmuseau 2025](https://doi.org/10.1016/j.cexr.2025.100098) | q3 · causal · r2 | i? | [Learning gains did not differ significantly between the minimalistic and authentic VR envi](vr-realism-no-learning-gain-difference.md) (counts against) |
+| [Sørensen JL 2015](https://doi.org/10.1136/bmjopen-2015-008344) | q3 · causal · r2 | i? | [In situ participants rate simulation authenticity significantly higher than off-site parti](iss-higher-authenticity-rating-no-outcome-effect.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 The original result compares different studies with each other. Trials that assign learners to more or less realistic simulators give mixed answers. Pooled trials in neonatal resuscitation favour realistic manikins right after training, a trial of life support training with 135 students found no advantage, and critical care trials point both ways. These trials vary the realism of the manikin and room, while the meta-analysis coded the authenticity of the whole task, so they do not test exactly the same thing.
@@ -110,6 +130,8 @@ The original result compares different studies with each other. Trials that assi
 - [Domain Context](../learner-variables/domain-context.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — the general claim this finding bears on, with the studies behind it
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
 - [Adult learners expect AI to support transformative and experiential learning through assumption-challenging simulations, role play, and authentic virtual contexts](ai-supports-transformative-experiential-learning.md) — related
 - [Domain-specific challenges and authentic environmental prompting in the VR simulation fostered both experiential and vicarious learning of teaching](vr-authentic-prompting-fosters-experiential-vicarious-learning.md) — related
@@ -121,7 +143,7 @@ The original result compares different studies with each other. Trials that assi
 - [VR-trained trainees show shorter screw penetration distances and fewer displaced screws per resident](vr-training-shorter-penetration-fewer-displaced-screws.md) — a narrower finding that bears on this claim
 - [Body donor models are perceived by postgraduate trainees as authentic and of high educational value for laparoscopic training](bdm-perceived-authentic-high-educational-value.md) — a narrower finding that bears on this claim
 - [VR learning units do not per se lead to better learning success; quality and design of the unit are decisive](vr-units-not-per-se-better-design-decisive.md) — related
-- [High-fidelity simulation shows only small-to-moderate benefits over low-fidelity simulation in skill performance (SMD 0.64) and knowledge (SMD 0.39)](hf-vs-lf-small-moderate-benefit.md) — narrower: the source page for Huang et al. 2019
+- [In neonatal resuscitation training, high-fidelity simulation gives moderately better skill and slightly better knowledge than low-fidelity simulation, with three trials behind each result](hf-vs-lf-small-moderate-benefit.md) — narrower: the source page for Huang et al. 2019
 - [In all eight reviewed laparoscopic skill training studies, high-fidelity simulators did not yield outcomes superior to low-fidelity simulators](laparoscopic-hf-not-superior-eight-studies.md) — opposite: no advantage of high fidelity in laparoscopic training
 - [Post-test medical knowledge performance was statistically equivalent between low-fidelity table-top and high-fidelity simulation groups in undergraduate emergency medicine education](post-test-equivalence-low-vs-high-fidelity-simulation.md) — opposite: equivalent knowledge scores
 - [No significant difference in acquired or retained intubation skills between residents trained on high- versus low-fidelity mannequins at any assessment point](no-fidelity-difference-intubation-skills.md) — opposite: no difference in intubation skill

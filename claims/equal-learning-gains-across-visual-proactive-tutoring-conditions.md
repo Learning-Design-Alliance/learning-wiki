@@ -60,6 +60,19 @@ ANCOVA with continuous pre-test covariate and robust standard errors compared ad
 
 > "Condition (robust): 𝐹(2,113)=1.18, 𝑝=.310; partial 𝜂2=.022."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a tutor that steps in unasked produce more learning than one that waits to be asked?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 review), `q2`–`q3`, 3 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Nachiket Kotalwar 2026](https://doi.org/10.48550/arxiv.2610.26411) | q3 · causal · r2 | i2; i? | this claim |
+| [Ashish Gurung 2026](https://doi.org/10.48550/arxiv.2605.11155) | q2 · causal · r2 | i? | [At the median cutoff, proactive and reactive tutoring show no significant difference in MA](didc-cutoff-null-proactive-benefit-increases-below-cutoff.md) (supports) |
+| [Kim 2006](https://doi.org/10.1007/s11423-006-8805-z) | q3 · causal · r2 | i2 | [A proactive PAL improves learners' recall of the agent's ideas more than a responsive PAL ](proactive-pal-improves-recall.md) (counts against) |
+| [VanLehn 2015](https://doi.org/10.1007/s40593-015-0067-7) | q2 · review · r2 | i2 | [Unsolicited hints and meta-hints raised first-attempt correctness by d=0.682 and problem c](unsolicited-meta-hints-effect-sizes.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

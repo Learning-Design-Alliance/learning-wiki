@@ -62,8 +62,11 @@ No reliable difference was detected on the other eight measures: passage compreh
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Academic vocabulary instruction improves linguistically diverse sixth graders' knowledge of the academic words taught](alias-academic-vocabulary-improves-word-level-vocabulary.md) — the general claim this finding bears on, with the studies behind it
+
+- [Vocabulary instruction increases knowledge of taught words but shows limited transfer to untaught words or general reading comprehension](vocabulary-instruction-limited-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [About 17 hours of small-group text discussion improved struggling middle-school readers' main-idea statements (g = .45) and taught vocabulary (g = .39), with no reliable difference detected on standardized comprehension tests](study2-proximal-gains-no-standardized-transfer.md) — related
 - [The text-processing intervention significantly improved struggling middle school readers' performance on a proximal vocabulary measure](text-processing-intervention-proximal-vocabulary-gain.md) — related
 - [The text-processing intervention significantly improved struggling middle school readers' identification of key words and main ideas on a proximal measure](text-processing-intervention-proximal-main-idea-gain.md) — related

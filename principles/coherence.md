@@ -64,7 +64,7 @@ sources:
 # Coherence Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 50 claims (25 for, 21 mixed, 4 against) · 56 studies (30 causal, 9 review, 6 quant-synthesis, 5 theoretical, 3 associational, 2 qualitative, 1 design), `q1`–`q4` · 19 of 56 report an effect size · 39 claims rest on one study
+> **Evidence** · 52 claims (26 for, 22 mixed, 4 against) · 58 studies (30 causal, 11 review, 6 quant-synthesis, 5 theoretical, 3 associational, 2 qualitative, 1 design), `q1`–`q4` · 20 of 58 report an effect size · 41 claims rest on one study
 
 ## Conditional relationship
 
@@ -157,6 +157,9 @@ Each question links a general claim that gathers the studies behind it and the n
 - Does leaving out interesting but irrelevant material improve comprehension and transfer? [Coherence principle: irrelevant material hurts learning](../claims/coherence-principle-irrelevant-material-hurts-learning.md) [+S]
 - For whom does cutting extraneous material matter, and does it change with prior knowledge? [Multimedia principles benefit novices](../claims/expertise-reversal-effect.md) [~M]
 - When does presentation design matter most: pacing and complexity? [Design principle effects moderated by pacing and complexity](../claims/design-principle-effects-moderated-by-pacing-and-complexity.md) [~M]
+- *Are learners with weaker working memory or attention hurt more by irrelevant material?* [Working memory capacity interacts with illustration type: seductive illustrations impair comprehension only for low-WMC readers](../claims/wmc-moderates-seductive-details-effect.md) [~W]
+- *Does background music hurt learning and reading, and does it matter whether it has words?* [Background music with lyrics lowers recall and reading comprehension relative to silence, with smaller and less consistent decrements for instrumental music, a mini-review reports](../claims/lyrical-music-recall-reading-costs-esports-review.md) [+W]
+- *Does showing the instructor on screen help learners learn from a video?* [On-screen instructor presence does not reliably improve learning performance, retention, or transfer](../claims/instructor-presence-cognitive-outcomes-inconclusive.md) [~M]
 
 ## Further evidence, not yet read against this model
 

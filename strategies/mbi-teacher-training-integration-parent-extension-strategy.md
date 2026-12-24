@@ -39,7 +39,7 @@ The review's forward-looking recommendation for MBI program development: "Future
 ## Claims
 
 - [Teachers generally found MBIs feasible, acceptable, and desirable, but parent-teacher rating discrepancies and low parent participation limit generalization evidence](../claims/mbi-social-validity-parent-discrepancy.md) [-W]
-- [The evidence base for school mindfulness interventions is promising but too variable for definitive practice recommendations](../claims/mbi-evidence-base-variability-limitation.md) [~W]
+- [School mindfulness programmes share common practices but vary a lot in how they are carried out, for example in length](../claims/mbi-evidence-base-variability-limitation.md) [~W]
 - [Longer duration and higher frequency of MBIs were associated with greater self-regulation benefits; single-session interventions showed limited or no effects](../claims/mbi-duration-frequency-dose-response.md) [+W]
 
 ## Related Strategies

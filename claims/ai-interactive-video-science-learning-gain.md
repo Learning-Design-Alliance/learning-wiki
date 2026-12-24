@@ -43,10 +43,12 @@ Preregistered between-subjects RCT; regression analyses covaried age, baseline s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Questions interpolated between video lecture segments improve subsequent test performance and reduce mind wandering](interpolated-questions-improve-video-learning.md) — the general claim this finding bears on, with the studies behind it
+
+- [More interactive digital education interventions mostly show no advantage over less interactive forms, with attrition and low usage challenging low-interactivity interventions](interactivity-digital-education-guidelines-mixed.md) — the general claim this finding bears on, with the studies behind it
 - [Contingent AI feedback outperformed pseudo-interactive generic feedback: interactive viewers scored 0.16 standard deviations higher than pseudo-interactive viewers on science learning](contingency-beats-pseudo-interactive-learning.md) — related
 - [Pseudo-interactive videos also outperformed non-interactive videos by 0.16 standard deviations on science learning](pseudo-interactive-beats-non-interactive.md) — related
 - [AI-mediated feedback in hands-on exhibits improves learning and engagement](ai-mediated-feedback-in-hands-on-exhibits-improves-learning-and-engagement.md) — related
 - [In studies one essay cites, students given guiding questions while watching a video scored higher on a later test, and students who could control movement through a video learned more and were more satisfied](guiding-questions-and-video-control-improve-learning.md) — related
-- [Guiding questions provided while watching a video raise later test scores](guiding-questions-video-test-scores.md) — related

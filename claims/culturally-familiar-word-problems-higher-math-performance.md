@@ -46,6 +46,10 @@ Quasi-experimental between-subjects study of 160 multilingual Ghanaian students 
 Problems in the article itself, found on checking this page against it: Abstract and results contradict each other: performance M 7.21 vs 5.83, d=.89 (abstract) against 18.35 vs 14.70, d=.96 (Table 4); interaction F=4.31 favouring high-proficiency students (abstract) against F=8.31 favouring low-proficiency students (Table 5). Error df of 71 and 74 in the regression and MANOVA do not fit n=160.
 
 ## Related Claims
+
+- [A 1993 case-study paper on culturally aware teachers asserts, without data of its own, that instruction incorporating students' life experiences, language and skills improves academic performance](incorporating-home-culture-improves-academic-performance.md) — the general claim this finding bears on, with the studies behind it
+
+- [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Students in the culturally familiar context reported higher engagement, clarity and confidence and lower cognitive load than unfamiliar-context peers](familiar-contexts-lower-cognitive-load-higher-clarity.md) — related
 - [Culturally familiar word problems predict higher self-reported engagement, lower self-reported anxiety and greater perceived relevance](cultural-familiarity-predicts-engagement-anxiety-relevance.md) — related
 - [The benefit of culturally familiar word problems varied with language proficiency, but the article contradicts itself on which students gained more](language-proficiency-moderates-cultural-familiarity-effect.md) — related

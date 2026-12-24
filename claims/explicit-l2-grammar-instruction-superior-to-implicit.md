@@ -126,7 +126,7 @@ A quasi-experiment with Iranian intermediate EFL learners compared two ways of t
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*In second-language grammar, does explicit instruction about a form help more than leaving it to implicit exposure?* This table gathers the studies behind this claim and the 22 narrower claims that bear on it: **23 distinct studies** (9 causal, 6 review, 4 quant-synthesis, 4 theoretical), `q1`–`q3`, 1 of 23 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*In second-language grammar, does explicit instruction about a form help more than leaving it to implicit exposure?* This table gathers the studies behind this claim and the 23 narrower claims that bear on it: **24 distinct studies** (10 causal, 6 review, 4 quant-synthesis, 4 theoretical), `q1`–`q3`, 1 of 24 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -153,17 +153,18 @@ A quasi-experiment with Iranian intermediate EFL learners compared two ways of t
 | [Darcy 2018](https://doi.org/10.5070/b5.35963) | q1 · theoretical · r2 | i? | [Learners receiving both form- and meaning-focused instruction improved more than a form-fo](form-and-meaning-focus-beats-form-only.md) (qualifies) |
 | Young-Scholten 1999 | q2 · review · r1 | i? | [A 1999 conference paper argues that gains from form-focused manipulation of input in adult](form-focused-input-manipulation-illusory-for-competence.md) (counts against); [A 1999 conference paper reports, citing White (1991) and Schwartz and Gubala-Ryzak (1992),](white-adverb-placement-negative-evidence-failed.md) (counts against) |
 | [Susanne Carroll 1992](https://doi.org/10.1017/s0142716400005555) | q3 · causal · r? | i? | [Explicit correction did not produce evidence of learned morphological generalizations to n](correction-no-learned-generalizations-novel-stimuli.md) (counts against) |
+| [Peter Robinson 1996](https://doi.org/10.1017/s0272263100014674) | q3 · causal · r? | i? | [Instructed learners outperform all other condition groups in learning simple second langua](instructed-learners-outperform-others-simple-rules.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
-
-
 
 ## Learner Variables
 
 - [Syntax](../learner-variables/syntax.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Direct instruction is neither necessary nor sufficient for lasting learning, and problem-based learning does better on long-term retention, in the studies one article reports](direct-instruction-advantages-vanish-long-term.md) — the general claim this finding bears on, with the studies behind it
 
 - [Review synthesis: explicit teaching matters, but its advantage over other approaches varies by context and structure](explicit-instruction-context-dependent-synthesis.md) — a broader claim this one bears on
 - [Explicit grammar teaching outperforms implicit teaching; one review found the advantage only for complex rules, but a meta-analysis found it for simple rules too](explicit-teaching-complex-rules-only-advantage.md) — related

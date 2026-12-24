@@ -44,11 +44,12 @@ Randomized experiment with 137 tenth-grade students (PF COLL n = 87 analysed, of
 
 ## Discussion
 
-
 ## Learner Variables
 - [Collaboration](../learner-variables/collaboration.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Awareness of knowledge gaps and curiosity do not mediate the effect of collaboration on conceptual knowledge in PF](pf-knowledge-gaps-curiosity-no-mediation.md) — related
 - [Solution quality does not mediate the effect of collaboration on conceptual knowledge in PF](pf-solution-quality-no-mediation.md) — related
 - [Solution quality correlates with conceptual knowledge and gap awareness only for individual problem solvers](pf-solution-quality-correlation-individual-only.md) — related

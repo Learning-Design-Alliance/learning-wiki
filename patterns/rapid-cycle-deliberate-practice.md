@@ -20,7 +20,7 @@ sources:
 # Rapid-Cycle Deliberate Practice
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (14 for, 13 mixed, 2 against) · 20 studies (11 causal, 5 design, 2 review, 1 associational, 1 qualitative), `q1`–`q3` · 1 of 20 report an effect size · 29 claims rest on one study
+> **Evidence** · 34 claims (16 for, 16 mixed, 2 against) · 27 studies (16 causal, 5 design, 2 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q1`–`q3` · 2 of 27 report an effect size · 33 claims rest on one study
 
 ## Description and scope
 
@@ -86,6 +86,17 @@ Ask for three facts when the brief omits them: **what the target skill and its c
 | `online-instructor-led` | Use screen-shared or video-recorded performances with the coach pausing the recording, and replay the segment. | untested proposal |
 | `online-self-paced` | There is no live coach; replace interruption with automatic feedback at the named step and a forced redo of that step. | untested proposal |
 | The goal is a `concept` or reasoning rather than a performable `skill` | Do not use this pattern as the main design; there is no observable error to interrupt. Choose a discussion or direct-instruction design. | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do trainees perform better straight after rapid-cycle deliberate practice than after ordinary teaching or simulation?* [RCDP training yields significantly higher immediate post-training forceps operation scores than traditional teaching among G&O residents](../claims/rcdp-higher-immediate-forceps-scores.md) [+M]
+- *Does stopping a scenario to coach and repeat beat debriefing once it is over?* [Stop-and-go debriefing shows no significant difference from post-scenario debriefing in skill acquisition at four weeks in medical simulation training](../claims/stop-and-go-debriefing-no-skill-acquisition-difference.md) [~W]
+- *How soon do practical skills fade without practice, so that a refresher is needed?* [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](../claims/skill-decay-6-months-after-simulation.md) [~M]
+- *Do learners rate rapid-cycle deliberate practice better than other teaching, or find it more of a strain?* [RCDP trainees report higher satisfaction with debriefing and reflection, driving a higher overall SSE score, while confidence in independent operation does not differ](../claims/rcdp-higher-debriefing-reflection-satisfaction.md) [+M]
+- *Does training built around deliberate practice (mastery standards, feedback on each attempt, repetition) beat ordinary training?* [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](../claims/simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) [+M]
+- *In practising a physical skill, does feedback during or after each attempt, or on fewer attempts, change what is retained?* [Feedback timing and frequency do not significantly affect CPR skill retention: overall follow-up scores did not differ among concurrent-100%, concurrent-50%, terminal-100%, and terminal-50% groups](../claims/feedback-timing-frequency-no-effect-cpr-retention.md) [~M]
 
 ## Elements and limits
 

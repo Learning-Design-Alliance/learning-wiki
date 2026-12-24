@@ -63,8 +63,9 @@ Descriptive statistics for the same quasi-experiment's post-test scores: "The 95
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Integrated instruction significantly improves content knowledge of taught science and social studies material (g = 0.89), but not on standardized knowledge measures](integrated-instruction-content-knowledge-g-089.md) — the general claim this finding bears on, with the studies behind it
 - [Post-test scores did not differ significantly across below-average, average, and above-average prior-achievement subgroups taught with the four-stage model](kruskal-wallis-no-prior-knowledge-difference-cycloidal-model.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [In a quasi-experiment with 40 fifth-grade girls in Kermanshah, Iran, those taught science through inquiry-based instruction supported by the 5E learning cycle achieved significantly higher post-test scores than those taught by traditional methods](5e-inquiry-higher-achievement-than-traditional.md) — related

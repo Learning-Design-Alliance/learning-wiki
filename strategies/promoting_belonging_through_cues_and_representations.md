@@ -34,7 +34,7 @@ This strategy treats the ambient signals of a learning environment as a design s
 
 The evidence that ambient cues matter is unusually clean. Cheryan and colleagues changed nothing about a computer science classroom except the objects in it — swapping *Star Trek* posters, video games, and soda cans for art, plants, and general-interest magazines — and women's stated interest in the subject rose to match men's, with no effect on men. The cues had not told anyone they were unwelcome; they had signalled a prototype, and learners assessed their fit against it. That is what makes this strategy distinctive: the intervention is on the environment, not on the learner, and it requires no one to be told they might not belong.
 
-Belonging matters because doubt about it is self-confirming. Learners uncertain whether they belong interpret ordinary difficulty — a bad grade, an awkward seminar, having no one to sit with — as evidence about their fit rather than as normal experience, and withdraw accordingly. Brief interventions that reframe those difficulties as common and temporary produce durable achievement gains for students facing this doubt [Belonging Interventions Improve Outcomes](../claims/belonging-interventions-improve-outcomes.md) [+M]. Environmental cues work on the same mechanism earlier: they reduce the ambiguity that the doubt feeds on. Both the structural and symbolic aspects of a room contribute [Classroom design affects learning progress.](../claims/classroom-design-affects-learning-progress.md) [+M].
+Belonging matters because doubt about it is self-confirming. Learners uncertain whether they belong interpret ordinary difficulty — a bad grade, an awkward seminar, having no one to sit with — as evidence about their fit rather than as normal experience, and withdraw accordingly. Brief interventions that reframe those difficulties as common and temporary produce durable achievement gains for students facing this doubt [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](../claims/belonging-interventions-improve-outcomes.md) [+M]. Environmental cues work on the same mechanism earlier: they reduce the ambiguity that the doubt feeds on. Both the structural and symbolic aspects of a room contribute [Classroom design affects learning progress.](../claims/classroom-design-affects-learning-progress.md) [+M].
 
 ### Context
 #### Requirements
@@ -45,7 +45,7 @@ Belonging matters because doubt about it is self-confirming. Learners uncertain 
 - Examples and problem contexts reviewed as carefully as images, since they carry the same signal more subtly
 
 #### Constraints
-- Cue changes shift interest and comfort; they do not on their own change instruction, assessment, or who gets called on [Learning Space Redesign Alone Insufficient](../claims/learning-space-redesign-alone-insufficient.md) [-M]
+- Cue changes shift interest and comfort; they do not on their own change instruction, assessment, or who gets called on [In one Australian secondary school, two of three mathematics classes taught in redesigned rooms outperformed matched classes and the third did not, a difference the authors link to how far teachers changed their teaching](../claims/learning-space-redesign-alone-insufficient.md) [-M]
 - Representation that reads as decorative or added-on can undercut the message, and singling learners out as representatives of a group is actively harmful [-M]
 - Belonging interventions are targeted, not universal: the framing that helps a student experiencing belonging doubt is inert for one who is not, and effects vary considerably by context [~M]
 - Making identity salient at the wrong moment can prime stereotype threat rather than reduce it; the strategy works through ambient signal, not through announcement [-M]
@@ -68,7 +68,7 @@ Belonging matters because doubt about it is self-confirming. Learners uncertain 
 - Universal in application, targeted in effect: changing cues costs nothing for learners who were not questioning their fit
 
 ### Target Learning Goals
-- Belonging and its downstream effects on persistence and achievement [Belonging Interventions Improve Outcomes](../claims/belonging-interventions-improve-outcomes.md) [+M]
+- Belonging and its downstream effects on persistence and achievement [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](../claims/belonging-interventions-improve-outcomes.md) [+M]
 - Interest and continued participation in the subject, particularly the decision to take the next course
 - Reduced stereotype threat in performance settings
 - Willingness to participate visibly — asking questions, seeking help, contributing in seminar

@@ -45,6 +45,8 @@ Random-effects meta-analysis of 15 empirical studies published 2015–2025, sele
 Problems in the article itself, found on checking this page against it: The printed overall I2 of 58% cannot follow from Q = 82.4 with df = 14 (that gives about 83%), and Table 4 prints Q = 186.86 and I2 = 92.51% for the same intercept-only model.
 
 ## Related Claims
+
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Effects of STEM project-based learning vary widely across the 15 studies in a meta-analysis, with a prediction interval from −0.09 to 3.60](stem-pjbl-solar-studies-heterogeneity.md) — related
 - [Controlled experiment: STEM–PjBL and control groups did not differ at pre-test but did at post-test, with a large effect (d = 1.27)](stem-pjbl-solar-experiment-post-test-difference.md) — a narrower finding that bears on this claim
 - [In an exploratory meta-regression of 15 STEM-oriented studies, interactive digital tools and fully applied formats (PBL/PjBL/real-world) were associated with larger effects](meta-regression-moderators-atomic-physics-stem.md) — related

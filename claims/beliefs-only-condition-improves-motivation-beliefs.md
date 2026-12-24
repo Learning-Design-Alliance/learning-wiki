@@ -66,7 +66,7 @@ Univariate test for responsibility for motivation: F = 4.82, p = .003, partial �
 ## Related Claims
 - [A brief online intervention differentially shifts pre-service teachers' motivation beliefs across four experimental conditions](online-beliefs-intervention-omnibus-belief-effect.md) — possibly the same claim (merge candidate)
 - [A short growth mindset intervention raised growth mindset belief but produced no significant difference from control in recall performance, interest, enjoyment or perceived difficulty and effort, for either knowledge type](growth-mindset-no-effect-vocabulary-learning.md) — related
-- [The growth mindset intervention reduced fixed-mindset beliefs among lower-achieving adolescents, with no significant variation in this effect detected across schools](growth-mindset-reduces-fixed-mindset-beliefs.md) — related
+- [A two-session growth mindset intervention reduced students' self-reported fixed-mindset beliefs in a national randomized experiment (0.33 SD)](growth-mindset-reduces-fixed-mindset-beliefs.md) — related
 - [A growth mindset reading–writing intervention significantly enhances growth mindset beliefs in primary school children aged 10–12.](growth-mindset-reading-writing-raises-mindset-beliefs-primary.md) — related
 - [The growth mindset intervention successfully fostered mindset beliefs but this did not transfer to learning outcomes](mindset-belief-fostered-without-outcome-change.md) — related
 - [The intervention changed students' self-reported mindsets on average (d = .37) but this manipulation-check effect was not moderated by teachers' mindsets](manipulation-check-not-moderated-by-teacher-mindset.md) — related

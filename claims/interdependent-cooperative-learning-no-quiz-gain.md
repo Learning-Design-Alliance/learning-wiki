@@ -37,7 +37,7 @@ Premo Joshua, Cavagnetto Andy, Davis William B. (2018). Promoting Collaborative 
 
 `q2 · i?` · `causal · r2`
 
-Multilevel analysis of weekly quiz scores (n = 435) from 20 laboratory classrooms, divided into cooperative-learning and comparison sections with no random assignment stated; 18.3% of quiz variance was between classrooms, and TA identity, academic ability, and science interest accounted for most of it before condition was entered. The article reports that "condition did not predict significant variance in quiz scores."
+Multilevel analysis of weekly quiz scores (n = 435) from about 19 laboratory classrooms, divided into cooperative-learning and comparison sections with no random assignment stated; 18.3% of quiz variance was between classrooms, and TA identity, academic ability, and science interest accounted for most of it before condition was entered. The article reports that "condition did not predict significant variance in quiz scores."
 
 > "With these controls in place, condition did not predict significant variance in quiz scores."
 

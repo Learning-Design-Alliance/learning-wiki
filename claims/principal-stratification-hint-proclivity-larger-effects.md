@@ -43,8 +43,9 @@ Bayesian principal stratification model (per Sales and Pane 2019a) using a laten
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students frequently used on-demand help ineffectively, and raw help frequency correlated negatively with learning gains](ineffective-help-seeking-log-data-findings.md) — the general claim this finding bears on, with the studies behind it
 - [In a matched observational study within the CTA1 trial, being a high hint user is associated with posttest scores around 0.15 standard deviations lower](high-hint-users-lower-posttest-observational.md) — reports the opposite
 - [The estimated direct effect of CTA1 assignment holding hint usage at control levels is 0.18 standard deviations when covariate-adjusted, with confidence intervals crossing zero](mediation-direct-effect-cta1.md) — related
 - [Mediation analysis estimates that hint availability lowers the CTA1 treatment effect, with an average indirect effect of -0.04 standard deviations](mediation-indirect-hint-effect-negative.md) — reports the opposite

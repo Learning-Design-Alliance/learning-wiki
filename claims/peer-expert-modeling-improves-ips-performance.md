@@ -62,9 +62,12 @@ Narrative synthesis of studies using non-expert peer models. The review attribut
 
 ## Discussion
 
-
 ## Related Claims
-- [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](worked-examples-with-practice-improve-transfer.md) — a broader claim this one bears on
+
+- [Observational learning is more effective than no observational learning for students' motor skill learning in physical education (strong evidence)](observational-learning-improves-pe-motor-skills.md) — the general claim this finding bears on, with the studies behind it
+
+- [In a meta-analysis of scaffolding, expert modeling and feedback had close to medium effects, while question prompts had a negligible effect](scaffolding-strategy-moderator-question-prompts-null.md) — the general claim this finding bears on, with the studies behind it
+- [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](worked-examples-with-practice-improve-transfer.md) — a broader claim this one bears on
 - [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](reflective-practice-evidence-mixed-in-professional-education.md) — related
 - [Video review enhances practical skill performance in both modalities and eliminates the hands-on versus virtual simulation difference](video-review-eliminates-modality-performance-gap.md) — related
 - [Practice-problem performance favored PS-I overall, but the advantage was concentrated on the first two worksheets (d = 0.52)](practice-problems-favor-ps-i-first-worksheets.md) — related

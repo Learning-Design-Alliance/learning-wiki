@@ -43,8 +43,9 @@ Confirmatory factor analysis of item-level data from 858 Spanish-speaking langua
 
 ## Discussion
 
-
 ## Related Claims
+
+- [L1 orthographic, phonological, and morphological awareness each significantly predict the corresponding L2 skill (construct-level transfer facilitation), with PA showing the largest path coefficient](construct-level-transfer-metalinguistic-awareness.md) — the general claim this finding bears on, with the studies behind it
 - [A common underlying proficiency exists for print knowledge, and it accounted for more variance than for phonological awareness, contrary to the authors' hypothesis](common-underlying-proficiency-print-knowledge.md) — related
 - [Spanish phonological awareness items loaded more strongly on the general factor than English items, while English print knowledge items loaded more strongly than Spanish items](language-asymmetry-general-factor-loadings.md) — related
 - [No common underlying proficiency emerges for oral language: bifactor models of expressive and definitional vocabulary did not converge](no-common-underlying-proficiency-oral-language.md) — related

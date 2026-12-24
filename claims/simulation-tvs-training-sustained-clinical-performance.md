@@ -43,8 +43,11 @@ Multicenter randomized observer-blind superiority trial (n = 26 assessed) in thr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — the general claim this finding bears on, with the studies behind it
+
+- [Skills lab training shows transfer of procedural skills to clinical practice, though transfer evidence is limited](skills-lab-transfer-to-clinical-practice.md) — the general claim this finding bears on, with the studies behind it
 - [Evidence for simulation-based ultrasound education improving clinical competence was already limited before this trial, per a cited 2011 systematic review](limited-evidence-simulation-ultrasound-competence.md) — related
 - [The training effect on clinical performance did not vary by hospital](no-hospital-effect-on-performance.md) — related
 - [A far greater proportion of simulation-trained residents passed a pre-established OSAUS pass/fail level than clinically trained controls](simulation-tvs-training-pass-fail-proportion.md) — a narrower finding that bears on this claim

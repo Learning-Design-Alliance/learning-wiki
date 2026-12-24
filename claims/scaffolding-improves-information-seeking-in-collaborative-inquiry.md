@@ -44,8 +44,9 @@ Qualitative discourse analysis of recorded discussions from two groups of three 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An analytical strategy training program embedded in a digital literacy course improved university students' performance on online search and evaluation tasks, though to varying extent.](analytical-strategy-training-improves-online-reading-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Scaffolded and unscaffolded groups showed few differences in knowledge of flu symptoms, home resources and self-care medicines during the Inquiry Stage](few-group-differences-inquiry-stage-knowledge.md) — related
 - [Self- and peer-assessment showed no big differences between groups, though the scaffolded group was rated higher on its inquiry process and its decision-making argumentation](self-peer-assessment-inquiry-process-scaffolded-advantage.md) — related
 - [Both scaffolded and unscaffolded groups discussed and rated the reliability of the three given websites in the same way](website-reliability-evaluation-similar-across-groups.md) — related

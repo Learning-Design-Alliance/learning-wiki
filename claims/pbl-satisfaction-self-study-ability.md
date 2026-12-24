@@ -46,6 +46,8 @@ Meta-analysis of 6 studies involving 939 students reporting satisfaction with im
 Problems in the article itself, found on checking this page against it: The subgroup effects printed for examination scores (SMD = 15.91 for nursing students, 8.10 for studies over 200 students) are not credible as standardized mean differences and suggest standard errors were entered as standard deviations; this undermines the pooled examination SMD of 2.03, which neither claim here uses.
 
 ## Related Claims
+
+- [A scoping review reports that PBL and active learning support self-directed learning while lectures and tests do not, though evidence is inconsistent](pbl-promotes-sdl-lectures-deter.md) — the general claim this finding bears on, with the studies behind it
 - [Students report higher satisfaction with PBL-CBL teaching than with LBL in orthopedic education](pbl-cbl-higher-teaching-satisfaction.md) — related
 - [More PBL than LBL students report satisfaction with improved communication skills (RR = 1.66)](pbl-satisfaction-communication-skills.md) — related
 - [More PBL than LBL students report satisfaction with improved comprehension of knowledge (RR = 1.84)](pbl-satisfaction-comprehension-knowledge.md) — related

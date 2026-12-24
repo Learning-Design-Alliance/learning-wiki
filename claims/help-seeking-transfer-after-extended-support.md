@@ -82,8 +82,9 @@ Study 2 mean hint level transfer: not carried over to Month 2; marginally signif
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Preliminary evidence suggests effective AI help-seeking is itself a skill whose benefits may be unevenly distributed among students, so access to an assistant is not equivalent to effective help-seeking](ai-help-seeking-is-a-skill.md) — the general claim this finding bears on, with the studies behind it
 - [Metacognitive help-seeking feedback did not improve domain-level learning gains in either study](help-seeking-feedback-no-domain-gain.md) — related
 - [Students' help-seeking error frequencies correlate strongly across different Cognitive Tutor units and cohorts (r = 0.89)](help-seeking-errors-stable-across-units.md) — related
 - [While comprehensive help-seeking support was in effect in Study 2, students in the supported classes made fewer faulty hint requests and asked for lower hint levels than comparison classes](study2-comprehensive-support-reduces-hint-errors.md) — related

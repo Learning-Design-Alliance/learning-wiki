@@ -45,8 +45,9 @@ Classroom design case study with 63 Japanese undergraduates (34 knowledge-mappin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [EFL students taught paper-and-pencil concept mapping before writing raised their argumentative essay scores significantly on five writing aspects, while the randomly assigned control group did not](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — the general claim this finding bears on, with the studies behind it
 - [Use of yellow quotation nodes (marking logical inconsistencies) correlated negatively with essay logical coherence in the knowledge-mapping class](yellow-quotation-nodes-negative-coherence-correlation.md) — related
 - [Appropriately identifying the author's statement and grounds while underlining was not associated with essay coherence or constructiveness scores](identification-during-underlining-not-critical-for-essay-quality.md) — related
 - [Knowledge-mapping students more often identified the author's main statement and grounds and explained them in relation to each other in their essays](knowledge-mapping-fosters-capture-of-text-argument.md) — related

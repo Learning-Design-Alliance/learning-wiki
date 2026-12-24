@@ -48,5 +48,5 @@ Meta-regression moderator analyses across the 19 included single-case studies te
 - [Least-to-most prompting and teaching wh-word meanings meet evidence-based criteria; explicit comprehension-strategy instruction is potentially evidence-based](evidence-based-strategies-shared-reading-id.md) — related
 - [Reciprocal Teaching Improves Reading Comprehension](reciprocal-teaching-improves-reading-comprehension.md) — related
 - [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — related
-- [Vocabulary Instruction Improves Comprehension](vocabulary-instruction-improves-comprehension.md) — related
+- [Teaching word meanings improves comprehension of texts that contain those words, with little effect on standardised comprehension tests](vocabulary-instruction-improves-comprehension.md) — related
 - [Shared text reading effects for students with intellectual disability did not differ significantly between students who need augmentative and alternative communication and those who communicate verbally](shared-reading-effective-regardless-aac-status.md) — related

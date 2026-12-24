@@ -103,6 +103,21 @@ Fourteen teachers in Australia, all but one in secondary schools, were filmed te
 
 > "Although the frequencies of types of promotion were all in the expected direction, there were statistically significant increases only in utterances promoting motivational capabilities"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do teachers already teach self-regulation strategies explicitly in ordinary lessons?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **6 distinct studies** (2 causal, 2 review, 2 associational), `q1`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Patrick Sins 2024](https://doi.org/10.1007/s11409-023-09368-5) | q3 · causal · r1 | i? | this claim |
+| [Dignath & Veenman 2021](https://doi.org/10.1007/s10648-020-09534-0) | q2 · review · r2 | i? | this claim |
+| [Backers & Van Keer 2025](https://doi.org/10.3390/bs15121627) | q1 · associational · r1 | i? | this claim |
+| [Vosniadou et al. 2025](https://doi.org/10.3390/bs15111512) | q1 · causal · r1 | i? | this claim |
+| [Charlotte Dignath 2021](https://doi.org/10.1007/s11409-021-09285-5) | q2 · review · r2 | i? | [Teachers typically provide only little explicit support for SRL in their classrooms](teachers-provide-little-explicit-srl-support.md) (supports) |
+| [Vosniadou 2024](https://doi.org/10.1007/s11409-024-09374-1) | q2 · associational · r1 | i? | [Direct SRL promotion in observed classrooms was dominated by implicit strategy instruction](implicit-strategy-instruction-dominates-direct-srl-promotion.md) (supports); [Most direct SRL promotion targeted cognitive capabilities and rarely mentioned the benefit](cognitive-capability-dominance-benefit-rarely-mentioned.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 Observation studies in several countries agree that teachers seldom teach self-regulation strategies explicitly, in primary and in secondary classrooms. One small study found explicit teaching as often as implicit teaching, but its teachers had been asked to show such strategies in the filmed lessons. That suggests low frequency in everyday lessons rather than inability. It also stayed rare in a small group of Australian, mostly secondary, teachers after a training programme, although that study had no untrained group. In the original study it was rare in both groups but more frequent after training.

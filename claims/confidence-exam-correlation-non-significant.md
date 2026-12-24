@@ -43,8 +43,9 @@ Pearson correlation analysis across the study cohort relating end-of-course conf
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student self-assessments correlate moderately with expert ratings, with correlations varying widely across educational contexts](self-assessment-accuracy-correlations-vary-context.md) — the general claim this finding bears on, with the studies behind it
 - [Sepsis knowledge correlates only weakly with self-rated confidence (r = .213)](weak-knowledge-confidence-correlation-sepsis.md) — related
 - [Objective knowledge and self-perceived clinical confidence show a weak negative correlation (r = -0.201) among dental interns](negative-knowledge-confidence-correlation-veneers.md) — related
 - [A significant positive correlation exists between OSCE performance and self-reported knowledge and skill levels](osce-correlates-self-reported-competence.md) — related

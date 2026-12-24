@@ -46,6 +46,8 @@ Class-randomized controlled study of 300 second-year clinical medicine undergrad
 Problems in the article itself, found on checking this page against it: The printed t values do not follow from the printed means, SDs and n = 150 per group: report quality d = 1.08 implies t of about 9.4, not 7.14 (skills about 10.1, not 9.15; data interpretation about 11.3, not 10.42). Theme frequencies are given out of 20 although 10 students were interviewed.
 
 ## Related Claims
+
+- [Across trials of community nurse training, hybrid programmes show a larger effect on nurses' skills than onsite programmes, each compared with its own control group](hybrid-training-larger-skill-effects-than-onsite.md) — the general claim this finding bears on, with the studies behind it
 - [Blended laboratory instruction improves laboratory report quality versus traditional teaching, especially discussion depth](blended-lab-instruction-improves-report-quality.md) — related
 - [Blended laboratory instruction improves data interpretation accuracy versus traditional teaching, including SDS-PAGE and enzyme-kinetics subtasks](blended-lab-instruction-improves-data-interpretation.md) — related
 - [Medical students taught histology with a flipped-classroom blended model scored significantly higher on the end-of-course exam than students taught conventionally in a randomized trial](flipped-classroom-higher-histology-exam-scores.md) — a broader claim this one bears on

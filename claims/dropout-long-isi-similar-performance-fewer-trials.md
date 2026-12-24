@@ -62,8 +62,9 @@ Replication experiment with 66 undergraduates in three groups (5-5-5, 23-23-23, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Allowing learners to drop flashcards they deem learned slightly lowered later recall (59% vs. 63%), and learners rated dropped items only about 50% likely to be recalled](dropping-flashcards-hurts-recall.md) — the general claim this finding bears on, with the studies behind it
 - [Dropping initially correct items incurred a cost relative to a long-ISI conventional schedule in Experiment 2, but this was offset by gains on initially incorrect items](dropout-cost-for-initially-correct-items.md) — related
 - [The effectiveness of dropout retrieval schedules may depend on the interval between presentations of an item: a 23-item initial interval matched conventional recall in fewer trials, a 5-item interval lowered recall](dropout-effectiveness-depends-on-interval.md) — a broader claim this one bears on
 - [The dropout schedule was particularly effective for initially incorrect items, an advantage not attributable to initial ISI length and, the authors judge, unlikely to be due to item difficulty in Experiment 2](dropout-benefits-initially-incorrect-items.md) — related

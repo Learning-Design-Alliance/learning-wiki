@@ -46,7 +46,7 @@ The authors' stated rationale in the abstract for the GA-based curriculum: it av
 
 ## Related Claims
 - [Conventional Gibbs vector calculus hinders students' intuitive understanding of physics because vectors do not integrate with basic algebraic operations](gibbs-vectors-limit-student-intuition.md) — related
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — related
 - [Undergraduate students learning electromagnetism created their own Maple routines for vector-calculus operators and explored the meaning of the operators by applying them to fields](undergraduates-create-maple-routines-vector-operators.md) — related
 - [No overall multimedia effect on problem-solving performance in vector calculus: graphs did not significantly improve correctness](no-overall-multimedia-effect-vector-calculus.md) — related
 - [Calculus-based students at RIT and UMaine answered far more often correctly than algebra-based students, with no significant representational differences in response patterns](calculus-based-higher-vector-addition-accuracy-uniform-methods.md) — related

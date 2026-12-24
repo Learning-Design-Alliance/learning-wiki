@@ -43,6 +43,7 @@ Meta-analysis of three articles (8 studies) of student satisfaction, 846 cases (
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL is superior to conventional instruction for skill development and for satisfaction of students and teachers](pbl-superior-skill-development-satisfaction.md) — the general claim this finding bears on, with the studies behind it
 - [PBL produces better clinical competence than LBL in surgical education (SMD = 0.81)](pbl-better-clinical-competence-than-lbl-surgery.md) — related

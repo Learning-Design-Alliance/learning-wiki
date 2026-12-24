@@ -41,6 +41,22 @@ Review finding across the three studies (Second Step, RULER, 4Rs) that included 
 
 > "In the studies we reviewed, effects measured by CLASS ranged from moderate for classroom emotional support to large for instructional support."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching an SEL programme improve the climate and quality of the classroom?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (4 causal, 2 review, 1 quant-synthesis), `q2`–`q3`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Stephanie M. Jones 2017 | q2 · review · r2 | i? | this claim |
+| [Domitrovich 2009](https://doi.org/10.3102/0002831208328089) | q3 · causal · r2 | i2 | [The REDI intervention improves positive emotional climate in Head Start classrooms.](redi-improves-positive-emotional-climate.md) (supports) |
+| [Raver C. Cybele 2012](https://doi.org/10.1037/a0030085) | q3 · review · r2 | i? | [The CSRP classroom intervention produced significantly more emotionally and behaviorally s](csrp-improved-classroom-emotional-behavioral-support.md) (supports) |
+| Katz 2011 | q3 · causal · r2 | i2 | [Classroom climate significantly improved for treatment classrooms and decreased in control](rd-program-improved-classroom-climate.md) (supports) |
+| Downer 2013 | q2 · causal · r1 | i? | [Prior randomized evaluation of the 4Rs program found moderate to large positive impacts on](prior-4rs-rct-impacts.md) (supports) |
+| Murray 2014 | q3 · causal · r2 | i? | [Incredible Years teacher training improved observed positive classroom climate in grades K](iyt-improved-classroom-positive-climate.md) (qualifies) |
+| [Oliveira S 2021](https://doi.org/10.3389/fpsyg.2021.677217) | q3 · quant-synthesis · r2 | i? | [Pooled effects of teacher-targeted SEL interventions are not statistically significant for](sel-teachers-no-effect-physical-distress-classroom-climate.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -45,6 +45,6 @@ Comparison of practice completion in the field RCT: the "average number of quest
 
 
 ## Related Claims
-- [A physics section that met ideas largely qualitatively for six weeks before four weeks of computationally complicated practice scored higher on the final exam than a section taught topic by topic](qualitative-first-organization-higher-final-exam-scores.md) — related
+- [A physics section that met ideas largely qualitatively for six weeks before four weeks of computationally complicated practice scored higher on the final exam than a section taught topic by topic](ideas-first-sequencing-final-exam-advantage.md) — related
 - [Adaptive LLM-guided problem sequencing improves unassisted final exam performance by 0.156 SD relative to a fixed easy-to-hard sequence](adaptive-problem-sequencing-exam-gain-0-15sd.md) — related
 - [Engaging symbolic number representations does not by itself prime subsequent symbolic arithmetic: second test-set performance declined in both training groups](symbolic-activation-insufficient-to-prime-arithmetic.md) — related

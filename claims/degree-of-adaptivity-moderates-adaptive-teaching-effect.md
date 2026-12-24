@@ -62,8 +62,9 @@ Additional moderation analysis in the same study; the self-efficacy benefit appe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [One evaluation suggests personalized learning works better where schools implement it more fully; another found no clear relationship](personalized-learning-effects-vary-with-fidelity.md) — the general claim this finding bears on, with the studies behind it
 - [Technology-enhanced adaptive teaching improves delayed but not immediate learning outcomes compared with business-as-usual teaching](adaptive-teaching-delayed-learning-benefit.md) — related
 - [Technology-enhanced adaptive teaching shows no significant effects on monitoring accuracy, subject-specific interest, or self-efficacy](adaptive-teaching-no-metacognitive-motivational-effects.md) — reports the opposite
 - [Classes taught with technology-supported adaptive units outperformed parallel classes in languages, but not in STEM or humanities](domain-moderates-adaptive-teaching-effect.md) — related

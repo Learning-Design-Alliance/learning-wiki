@@ -43,8 +43,11 @@ Quasi-experimental BACI study with 393 eighth graders in Bavaria; Mann-Whitney U
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Seventh graders taught technical education with a hypertext didactic text scored higher on a final didactic test than pupils taught by traditional methods](hypertext-didactic-text-higher-didactic-test-scores-grade-7.md) — the general claim this finding bears on, with the studies behind it
+
+- [Offline digital education produces postintervention knowledge scores similar to traditional learning in medical students (pooled SMD 0.11, low-quality evidence)](offline-digital-education-knowledge-equivalent-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [Teacher-assisted consolidation (CALT) produced significantly higher long-term retention than computer-aided consolidation (CALC) among computer-aided learners.](teacher-assisted-consolidation-improves-retention.md) — related
 - [The absence of a teacher-guided consolidation phase was disadvantageous notably for girls, who yielded lower retention scores in CALC than in CALT or TAL.](lack-of-teacher-guidance-disadvantages-girls.md) — related
 - [Girls outperformed boys on knowledge tests in the teacher-assisted conditions, and this gender advantage persisted at retention.](girls-outperform-boys-teacher-assisted-conditions.md) — related

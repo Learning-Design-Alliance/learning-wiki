@@ -44,6 +44,7 @@ The review reports multistage screening studies (e.g., Compton et al., 2010; Com
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Literacy screener benchmarks predict which grade 3 students will not meet MCAS ELA expectations, but not necessarily who will meet them](screeners-predict-mcas-failure-not-success.md) — the general claim this finding bears on, with the studies behind it
 - [Static percentile screening cut points carried across norm sets can under-identify students who remain below grade level](static-percentile-cutpoints-underidentify-post-renorming.md) — related

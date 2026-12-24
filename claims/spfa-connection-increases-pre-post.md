@@ -63,8 +63,9 @@ Same pre/post connection analysis; the article also reports conclusion connected
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students and teachers report that PRiSE research projects developed student skills, most often teamwork, research, data analysis, programming and presentation](prise-student-skills-development.md) — the general claim this finding bears on, with the studies behind it
 - [Pre- to post-instruction flowchart item counts and rubric ratings rose significantly in one group with no comparison group in a summer STEM research program](spfa-pre-post-significant-improvement.md) — related
 - [Separate, unintegrated structures within flowcharts decreased after the summer program intervention, from 31% pre to 15% post](spfa-separate-structures-decrease.md) — related
 - [The largest pre-to-post gains in the summer program occurred in the nature-of-science and interconnectivity dimensions](spfa-nos-interconnectivity-gains.md) — related

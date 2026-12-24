@@ -46,6 +46,8 @@ Independent-samples t-tests on reading comprehension improvement scores (Results
 Problems in the article itself, found on checking this page against it: Two printed results do not fit their own statistics: Table 8 pairs t = 2.655 with p = 0.027 and the smaller t = 2.265 with p = 0.010 (the p values look swapped), and Table 9 pairs t = 0.618 with p = 0.981.
 
 ## Related Claims
+
+- [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — the general claim this finding bears on, with the studies behind it
 - [Pre-to-post improvement in Basque reading comprehension and morphological awareness did not differ between high- and low-exposure students when intervention and control classes were pooled](equal-intervention-gains-regardless-of-exposure.md) — related
 - [A sixth-grade class given explicit multilingual morphological instruction gained more in morphological awareness in Basque, Spanish, and English than two comparison classes, with large effect sizes](morphological-instruction-gains-across-three-languages.md) — related
 - [Out-of-school exposure to Basque is positively associated with reading comprehension and morphological awareness in Basque](basque-exposure-correlates-with-literacy-skills.md) — related

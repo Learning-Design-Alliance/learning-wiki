@@ -33,6 +33,26 @@
         [
           "wwc-recalculation-nullifies-reported-cdp-effects",
           "~"
+        ],
+        [
+          "positive-action-reduces-absenteeism",
+          "+"
+        ],
+        [
+          "positive-action-slows-secd-decline",
+          "+"
+        ],
+        [
+          "play-based-character-education-improves-basc-total",
+          "+"
+        ],
+        [
+          "lessons-in-character-no-discernible-behavior-effects",
+          "-"
+        ],
+        [
+          "fhao-no-discernible-effects-behavior",
+          "-"
         ]
       ]
     },
@@ -58,6 +78,140 @@
         ],
         [
           "bds-null-self-esteem-general-responsibility",
+          "-"
+        ],
+        [
+          "service-learning-civic-gains-celio",
+          "+"
+        ],
+        [
+          "sl-pathways-attitudes-competences-wellbeing",
+          "+"
+        ],
+        [
+          "sl-improves-trait-ei-wleis-dimensions",
+          "+"
+        ],
+        [
+          "sl-eg-higher-social-participation-posttest",
+          "+"
+        ],
+        [
+          "sl-with-ells-heightens-pst-awareness",
+          "+"
+        ],
+        [
+          "conociendonos-intragroup-attitude-gains",
+          "+"
+        ],
+        [
+          "service-learning-empathy-increase-dental-students",
+          "+"
+        ],
+        [
+          "service-learning-increases-socioeducational-commitment",
+          "+"
+        ],
+        [
+          "sl-social-self-realisation-improvement",
+          "+"
+        ],
+        [
+          "service-learning-reduces-negative-attitudes-short-term",
+          "~"
+        ],
+        [
+          "sl-teamwork-gain-eg-only-leadership-both-groups",
+          "~"
+        ],
+        [
+          "sl-null-results-help-collaboration-social-responsibility",
+          "-"
+        ],
+        [
+          "seven-csas-subscales-no-change-ceiling",
+          "-"
+        ],
+        [
+          "sl-self-esteem-no-significant-change",
+          "-"
+        ],
+        [
+          "service-learning-improves-attitudes-willingness",
+          "+"
+        ],
+        [
+          "service-learning-increases-self-efficacy-asd-oral-health",
+          "+"
+        ],
+        [
+          "sl-project-improves-asd-all-dimensions",
+          "+"
+        ],
+        [
+          "sl-academic-self-efficacy-no-significant-change",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "cre-pe-pm-large-overall-effect-conflict-resolution-skills",
+      "question": "Does teaching students to resolve conflicts improve how they handle them?",
+      "members": [
+        [
+          "crpm-peer-mediation-reduces-aggression-primary",
+          "+"
+        ],
+        [
+          "ei-program-increases-assertive-strategies",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "dilemma-discussion-meta-analysis-moderate-effect",
+      "question": "Does working through moral or ethical problems improve learners' moral reasoning?",
+      "members": [
+        [
+          "bds-improves-ethical-perspective",
+          "+"
+        ],
+        [
+          "cl-post-test-reasoning-gains-dialogue-curriculum",
+          "+"
+        ],
+        [
+          "tbl-improves-ethical-reasoning-moral-sensitivity",
+          "~"
+        ],
+        [
+          "fhao-four-outcomes-favor-comparison-group",
+          "-"
+        ],
+        [
+          "value-fellowship-no-schema-distribution-change",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "classic-stories-weak-inconsistent-moral-behavior-effects",
+      "question": "Do moral stories and exemplars change how learners behave?",
+      "members": [
+        [
+          "negative-consequence-moral-stories-no-honesty-effect",
+          "+"
+        ],
+        [
+          "adapted-negative-ending-story-no-honesty-effect",
+          "+"
+        ],
+        [
+          "positive-consequence-moral-stories-promote-child-honesty",
+          "~"
+        ],
+        [
+          "attainable-exemplars-increase-service-engagement-lab",
           "-"
         ]
       ]

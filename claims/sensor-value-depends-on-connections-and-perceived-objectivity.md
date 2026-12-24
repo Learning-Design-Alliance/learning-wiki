@@ -66,4 +66,4 @@ The review reports a surgical knot-tying study where auditory or visual augmente
 ## Related Claims
 - [Whether examiners accept or dismiss benchmark information depends on dispositional amenability to change, panel credibility, explanatory clarity, opportunity to discuss, and cognitive engagement](accept-or-dismiss-benchmark-depends-on-credibility-and-engagement.md) — related
 - [Receptive, thoroughly engaged examiners perceived their judgements of subsequent performances as more aligned with the expected standard after effective benchmarking](engaged-benchmarking-improves-perceived-subsequent-alignment.md) — related
-- [Life science students accept and engage enthusiastically with physics and mathematical modeling when applications are perceived as biologically authentic, and resist when they perceive them as irrelevant to biology.](authentic-relevance-drives-life-science-student-engagement.md) — related
+- [Interviewed biology students at one university welcomed physics and mathematics applications when they saw them as relevant to biology, and some resisted when they did not](authentic-relevance-drives-life-science-student-engagement.md) — related

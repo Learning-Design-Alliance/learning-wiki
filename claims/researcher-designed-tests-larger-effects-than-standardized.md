@@ -43,7 +43,8 @@ Moderator analysis within the random-effects meta-analysis comparing outcome-mea
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reading interventions produce a large effect on trained reading for students with disorders of intellectual development (g = 0.95)](reading-interventions-large-trained-reading-effect-id.md) — the general claim this finding bears on, with the studies behind it
 - [Phonics instruction has a large overall effect on the decoding skills of students with intellectual disability (g = 1.42)](phonics-large-effect-decoding-intellectual-disability.md) — related
 - [Type of interventionist was not a significant moderator of phonics instruction effects on decoding for students with intellectual disability](interventionist-type-not-significant-moderator-phonics-id.md) — related

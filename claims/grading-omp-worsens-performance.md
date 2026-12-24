@@ -43,8 +43,9 @@ The review reports this comparison from the OMP test-performance studies, attrib
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students whose clicker questions were graded for right/wrong answers did better on those questions than students graded for participation, but no better on written exams](right-wrong-grading-clicker-questions-no-exam-carryover.md) — the general claim this finding bears on, with the studies behind it
 - [Regular one-minute paper completion is associated with statistically significantly superior performance on assessments containing subjective elements](omp-completion-improves-subjective-test-performance.md) — related
 - [One-minute paper completion is associated with multiple-choice test scores 6.6 percent higher relative to the mean score](omp-increases-multiple-choice-performance.md) — related
 - [The one-minute paper is rarely used in UK and US higher education, chiefly due to lack of awareness and perceived analysis time cost](omp-rarely-used-barriers-awareness-time.md) — related

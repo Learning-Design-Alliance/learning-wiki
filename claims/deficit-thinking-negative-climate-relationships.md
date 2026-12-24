@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "White teachers' deficit thinking about Black students produces a negative campus racial climate and unfriendly teacher-student relationships"
-description: "White teachers' deficit thinking about Black students produces a negative campus racial climate and unfriendly teacher-student relationships"
+title: "One review argues that White teachers' deficit thinking about Black students leads to a negative campus racial climate and unfriendly teacher-student relationships"
+description: "One review argues that White teachers' deficit thinking about Black students leads to a negative campus racial climate and unfriendly teacher-student relationships"
 id: deficit-thinking-negative-climate-relationships
 status: review
 generated:
@@ -22,7 +22,7 @@ sources:
     rigour: 1
 ---
 
-# White teachers' deficit thinking about Black students produces a negative campus racial climate and unfriendly teacher-student relationships
+# One review argues that White teachers' deficit thinking about Black students leads to a negative campus racial climate and unfriendly teacher-student relationships
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q2`

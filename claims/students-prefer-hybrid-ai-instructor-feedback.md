@@ -41,6 +41,20 @@ Perception data from the mixed-methods study of 30 first-year EAP students, anal
 
 > "Student responses indicated a clear preference for a hybrid feedback model, which combines the immediacy of AI-generated comments with the depth and pedagogical value of instructor feedback."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students want AI feedback on its own, or together with feedback from a person?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (3 design, 1 associational, 1 qualitative), `q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Reza Farzi 2026](https://doi.org/10.18192/olbij.v15i1.7773) | q2 · associational · r1 | i? | this claim |
+| Serpil 2026 | q2 · qualitative · r? | i? | [Students bound their reliance on AI feedback and advocate a hybrid model assigning AI broa](bounded-reliance-hybrid-feedback-preference.md) (supports) |
+| [Alpay Suha 2025](https://doi.org/10.1186/s12909-025-08358-2) | q2 · design · r2 | i? | [A majority of students (53.1%) preferred a combination of AI and expert feedback over eith](majority-prefer-combined-ai-expert-feedback.md) (supports) |
+| [Sperber 2025](https://doi.org/10.1016/j.compcom.2025.102921) | q2 · design · r2 | i? | [Most students preferred combined peer and AI feedback over either source alone, and rated ](students-prefer-combined-peer-and-ai-feedback.md) (supports) |
+| [MacArthur M 2025](https://doi.org/10.3389/fcomm.2025.1615752) | q2 · design · r2 | i? | [After PAIRR, most students prefer combined peer and AI feedback over either source alone](pairr-builds-confidence-in-ai-while-affirming-human-feedback.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: abstract only
 

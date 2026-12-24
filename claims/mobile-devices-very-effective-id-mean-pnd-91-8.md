@@ -41,6 +41,20 @@ Meta-analysis of 23 single-subject design studies (78 participants, 140 observed
 
 > "The average PND score of 140 observed cases was 91.8, which means mobile device-based intervention was a very effective intervention for individuals with ID."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching with a phone, tablet or computer help people with intellectual disabilities learn skills?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (2 causal, 2 review, 1 quant-synthesis), `q1`–`q2`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Jemma Kim & Christina H. Kimm 2017](https://doi.org/10.58729/2167-3454.1058) | q2 · quant-synthesis · r2 | i? | this claim |
+| [Altindağ Kumaş Ö 2024](https://doi.org/10.1371/journal.pone.0302128) | q2 · causal · r1 | i3 | [An 8-week digital story intervention produced significantly higher post-test TEMA-3 scores](ds-posttest-tema3-higher-control.md) (supports) |
+| [Mitsea 2023](https://doi.org/10.3390/educsci13070639) | q2 · review · r2 | i? | [VRG training improved memory, perception, and self-control in people with intellectual dis](vrg-id-memory-self-control-gains.md) (supports) |
+| Cobb 2013 | q1 · review · r3 | i? | [Computer-based instruction and prompting strategies may help students with intellectual di](computer-instruction-prompting-independent-living-hypothesis.md) (qualifies) |
+| Woods-Groves et al. 2017 | q1 · causal · r2 | i? | [College students with intellectual and developmental disabilities who had spell check and ](tool-access-alone-insufficient-editing.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

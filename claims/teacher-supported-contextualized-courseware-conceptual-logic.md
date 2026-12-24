@@ -44,7 +44,8 @@ Post hoc Bonferroni tests (alpha = 0.0125) following an ANOVA on achievement sco
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](cbl-positive-overall-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Ninth-graders who used multiple-context logic courseware with teacher support gained more procedural knowledge than those taught by a teacher only, and no reliable difference was detected among the courseware groups](procedural-knowledge-multiple-context-teacher-support.md) — related
 - [Combined teacher-plus-software instruction significantly outperformed software alone on pronunciation performance](combined-instruction-beats-software-alone.md) — related

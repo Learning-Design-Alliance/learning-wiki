@@ -43,8 +43,11 @@ Plaque-index outcome in the randomized experiment using the Turesky modification
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students trained with simulated patients before bedside teaching scored significantly better on the final practical examination than students trained in reverse order](simulation-first-better-final-exam-pain-medicine.md) — the general claim this finding bears on, with the studies behind it
+
+- [A narrative review reports that combining real and virtual experiments beats real experiments alone, with one study of 202 secondary students as its quoted example](combined-real-virtual-labs-outperform-single-modes.md) — the general claim this finding bears on, with the studies behind it
 - [Combined virtual-jaw training produces higher supragingival scaling operation process scores than jaw-model or virtual-reality training alone](combined-training-higher-operation-process-scores.md) — related
 - [Students in combined virtual-jaw training groups report higher satisfaction across questionnaire items than single-method groups](combined-training-higher-student-satisfaction.md) — related
 - [Combining virtual simulation with jaw-model training improves second theoretical examination scores in undergraduate periodontal training compared with either method alone](combined-vr-jaw-training-improves-theoretical-scores.md) — related

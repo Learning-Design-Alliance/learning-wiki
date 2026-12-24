@@ -43,8 +43,11 @@ ANOVA on researcher-scored essays (inter-rater ICCs all above 0.85) in the rando
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students' argumentative essay quality improves substantially from initial to revised drafts regardless of feedback source](essay-quality-improves-from-initial-to-revised.md) — the general claim this finding bears on, with the studies behind it
+
+- [AI-generated feedback was statistically equivalent to teacher feedback on revised-essay quality within a prespecified ±0.35 SD margin](ai-feedback-equivalent-to-teacher-on-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Process mining shows the ChatGPT group's revision loop centred on consulting ChatGPT, while the human-expert group strengthened connections between revising and reading, orientation and evaluation](chatgpt-process-map-loop-metacognitive-disengagement.md) — related
 - [During revision, supported groups (AI, human expert, checklist) engage more in elaboration, organisation and orientation, while AI and human-expert groups read less than the control group](agent-support-srl-frequency-differences-revision.md) — related
 - [Checklist tool use significantly increases Evaluation processes, an effect not observed in the ChatGPT and human-expert groups](checklist-tools-increase-evaluation-processes.md) — related

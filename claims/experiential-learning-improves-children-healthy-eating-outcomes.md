@@ -42,6 +42,19 @@ Systematic review (PROSPERO CRD42018103629) of 25 RCTs/CRCTs in children with a 
 
 > "Experiential learning activities are a useful strategy to improve children’s knowledge, attitudes, and behaviors towards healthy eating."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do hands-on food activities (gardening, cooking, tasting) change what children know about food and what they eat?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **4 distinct studies** (2 quant-synthesis, 1 review, 1 causal), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Varman Sumantla D. 2021](https://doi.org/10.3390/ijerph182010824) | q3 · quant-synthesis · r2 | i? | this claim; [Most programmes that included taste-testing had small effects on children's eating behavio](taste-testing-large-behavioral-effects-usually-combined.md) (qualifies) |
+| [Dudley 2015](https://doi.org/10.1186/s12966-015-0182-8) | q2 · quant-synthesis · r2 | i2; i? | [School healthy-eating programmes using experiential learning, such as gardening and cookin](experiential-learning-fv-consumption-md-0-68.md) (supports); [Experiential learning approaches (school/community gardens, cooking, food preparation) pro](experiential-learning-largest-effect-food-consumption-energy-intake.md) (supports) |
+| [Bisogno Arianna; Leone Ludovica; D'Oria Veronica; Agostoni Carlo; Abodi Martina 2026](https://doi.org/10.3390/nu18101610) | q3 · review · r2 | i? | [The TX Sprouts gardening-cooking-nutrition cluster-randomized trial improved diet quality,](tx-sprouts-improved-diet-quality-components.md) (supports); [Evidence that school gardening increases total fruit and vegetable intake is mixed: a larg](school-gardening-fv-intake-mixed-implementation-dose.md) (qualifies) |
+| [McCaughtry N 2011](https://doi.org/10.1080/19325037.2011.10599198) | q3 · causal · r2 | i? | [The intervention changed dietary behaviors for fruits, vegetables, meats and 'other' foods](constructivist-nutrition-education-behavior-changes.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

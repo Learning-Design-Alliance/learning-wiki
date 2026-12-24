@@ -48,7 +48,7 @@ Middle-school teaching teams across 10 Israeli schools designed and taught two-t
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do designs that have groups integrate disciplinary perspectives together (themed units, simulations, guided deliberation) develop interdisciplinary competences and practices?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (4 qualitative, 1 causal, 1 design), `q1`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do designs that have groups integrate disciplinary perspectives together (themed units, simulations, guided deliberation) develop interdisciplinary competences and practices?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **10 distinct studies** (6 qualitative, 3 design, 1 causal), `q1`–`q3`, 2 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -58,6 +58,10 @@ Middle-school teaching teams across 10 Israeli schools designed and taught two-t
 | [Warr 2020](https://doi.org/10.14434/ijpbl.v14i1.28590) | q2 · qualitative · r2 | i? | [Interdisciplinary studio collaboration deepened students' disciplinary skills while exposi](interdisciplinary-collab-deepens-disciplinary-and-cross-disciplinary-skills.md) (supports); [Interdisciplinary studio collaboration produced challenges including uneven workloads, voc](interdisciplinary-collab-challenges-workload-vocabulary-feedback.md) (qualifies) |
 | [Schwarz et al. 2024](https://doi.org/10.1080/10508406.2024.2344809) | q2 · qualitative · r2 | i? | [Subtle teacher guidance, not imposition, enables interdisciplinary integration in small-gr](subtle-teacher-guidance-not-imposition-enables-interdisciplinary-integration.md) (qualifies) |
 | [Chang 2022](https://doi.org/10.51388/20.500.12265/156) | q1 · qualitative · r1 | i? | [Interdisciplinary collaboration is fundamentally relational; tools assist but relationship](collaboration-fundamentally-relational.md) (qualifies) |
+| [Idit Adler · Saja Rabie 2026](https://doi.org/10.1007/s11251-026-09785-4) | q2 · qualitative · r2 | i? | [Collaborative multidisciplinary modeling tasks elicit all four cognitive processes of inte](modeling-task-elicits-four-interdisciplinary-processes.md) (supports); [Three discourse patterns emerged during collaborative multidisciplinary modeling, differin](three-interdisciplinary-discourse-patterns.md) (qualifies) |
+| [Papendieck & Clarke 2024](https://doi.org/10.1080/10508406.2024.2347597) | q2-q3 · qualitative · r3 | i2 · clear qualitative pattern with real analytic weight plus concrete network/co-authorship counts, but no quantified pre/post learning-gain measure | [Course-based research experience boundary objects support disciplinary integration and aut](course-based-research-experience-boundary-objects-support-disciplinary-integration-and-authentic-research-networks.md) (supports) |
+| Rhee 2014 | q2 · design · r2 | i? | [Students on a co-instructed multidisciplinary capstone did not report reliably larger gain](no-self-assessed-gain-differences.md) (counts against) |
+| [Benjamin W. Dreyfus 2013](https://doi.org/10.1119/1.4870391) | q2 · design · r2 | i? | [In the first year of the course, around half of the analyzed students met or exceeded expe](half-students-met-expectations-atp-essay-rubric.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

@@ -43,8 +43,9 @@ Linear mixed model analysis of pretest compression scores across 396 completers 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Spaced CPR training is associated with improved skill retention compared with single-session massed instruction](spaced-cpr-training-improves-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Compression depth improves across sessions but shows no training-interval differences by session 4](compression-depth-no-interval-difference.md) — reports the opposite
 - [Adequate compression rate is the hardest compression component, improving across sessions with no interval differences](compression-rate-lowest-component.md) — reports the opposite
 - [Overall compression scores improve significantly across four training sessions in all CPR training intervals](compression-scores-improve-all-training-intervals.md) — related

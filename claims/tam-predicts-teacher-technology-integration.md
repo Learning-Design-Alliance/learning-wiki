@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Teachers' technology acceptance follows the TAM: perceived usefulness, perceived ease of use, and attitude toward technology predict technology integration, moderated by organizational, technological, and individual factors"
-description: "Teachers' technology acceptance follows the TAM: perceived usefulness, perceived ease of use, and attitude toward technology predict technology integration, moderated by organizational, technological, and individual f..."
+title: "Reviews of teachers' technology acceptance name attitude towards technology most often, and perceived usefulness and ease of use less often"
+description: "Reviews of teachers' technology acceptance name attitude towards technology most often, and perceived usefulness and ease of use less often"
 id: tam-predicts-teacher-technology-integration
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Teachers' technology acceptance follows the TAM: perceived usefulness, perceived ease of use, and attitude toward technology predict technology integration, moderated by organizational, technological, and individual factors
+# Reviews of teachers' technology acceptance name attitude towards technology most often, and perceived usefulness and ease of use less often
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
@@ -40,6 +40,26 @@ Olivia Wohlfart, Ingo Wagner. (2022). Teachers' role in digitalizing education: 
 The umbrella review reports this meta-analysis of 46 correlation matrices on in-service and preservice teachers; attitude towards technology was the most prominent factor across reviews (n = 8), with PU (n = 3) and PEOU (n = 2). No effect size is printed.
 
 > "In their meta-analysis, Scherer and Teo (2019) conclude that all relations within the TAM exhibit statistical significance, and they note the validity of PU, PEOU, and ATT in predicting technology integration."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Is a learning tool that feels easy to use more likely to be used?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **11 distinct studies** (7 associational, 2 review, 1 design, 1 causal), `q1`–`q3`, 4 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Olivia Wohlfart 2022](https://doi.org/10.1007/s11423-022-10166-0) | q3 · review · r2 | i? | this claim |
+| [Chenxi Liu 2025](https://doi.org/10.1007/s11423-025-10514-w) | q3 · associational · r2 | i? | [Perceived usefulness and perceived ease of use both significantly predict behavioral inten](pu-peou-predict-behavioral-intention.md) (supports) |
+| [Rafique 2020](https://doi.org/10.1016/j.compedu.2019.103732) | q3 · associational · r2 | i3 | [Perceived usefulness and perceived ease of use are direct significant predictors of intent](pu-peou-predict-intention-mobile-library-apps.md) (supports) |
+| [Ulfiah Ulfiah 2025](https://doi.org/10.11591/eei.v14i1.8023) | q2 · associational · r? | i? | [Users' usability ratings, taken together, predicted their intention to keep using three ga](usability-aspects-influence-cui.md) (supports) |
+| [Alturkustani S 2025](https://doi.org/10.1002/ase.70045) | q2 · associational · r1 | i? | [Perceived ease of use was the strongest predictor of both perceived usefulness (β = 1.02) ](ease-of-use-strongest-predictor-usefulness-intention.md) (supports) |
+| [Guillén-Gámez 2026](https://doi.org/10.1007/s11423-026-10647-6) | q2 · associational · r1 | i1 | [Perceived usefulness and perceived ease of use of GenAI tools significantly predict teache](usefulness-ease-predict-attitude-intention-genai.md) (supports) |
+| [Pei-Hua Chen 2026](https://doi.org/10.1186/s40594-026-00634-x) | q2 · associational · r1 | i3 | [Attitude, facilitating conditions, and social influence correlate most strongly with behav](at-fc-si-strongest-bi-correlates-peou-weakest.md) (qualifies) |
+| [de Vreugd 2024](https://doi.org/10.18608/jla.2024.8529) | q1 · design · r3 | i? | [Students rated a study-behaviour dashboard good to excellent on usability but were neutral](thermos-lad-sus-good-excellent-usability.md) (qualifies) |
+| [Bodke Parag 2026](https://doi.org/10.1186/s12909-026-09999-7) | q2 · review · r3 | i? | [Perceived usefulness, rather than perceived ease of use, was the primary predictor of LLM ](perceived-usefulness-predicts-llm-adoption.md) (qualifies) |
+| [Mesenhöller J and Böhme K 2026](https://doi.org/10.3389/feduc.2026.1875856) | q2 · causal · r1 | i? | [Behavioural intention to use AI-based technologies does not change significantly following](insight-training-no-change-behavioural-intention.md) (counts against) |
+| [Rodriguez 2025](https://doi.org/10.2139/ssrn.5321233) | q2 · associational · r2 | i0 | [Perceived Usefulness, Perceived Ease of Use, and Behavioral Intention toward ABCD technolo](pu-peou-bi-no-relationship-abcd-assessments.md) (counts against) |
+<!-- synthesis:end -->
 
 ## Discussion
 

@@ -65,7 +65,7 @@ Item-level correlations between training and six APPS/ATTS items, with r values 
 
 ## Related Claims
 - [Male counselors accepted rape myths more than female counselors in both label groups, while age and attitudes predicted acceptance only in the group shown 'prostitute' labels](attitudes-demographics-predict-counselor-rape-myth-acceptance.md) — related
-- [Building Empathy Improves Intergroup Attitudes](building-empathy-improves-intergroup-attitudes.md) — related
+- [Inducing empathy or teaching perspective-taking improves self-reported attitudes toward outgroups in several experiments, though publication bias and mostly light-touch tests leave the usual size of the effect uncertain](building-empathy-improves-intergroup-attitudes.md) — related
 - [Counselors exposed to 'sex trafficking' labels reported more victimization-oriented attitudes than counselors exposed to 'prostitute' labels](trafficking-labels-shift-counselor-attitudes-toward-victimization.md) — related
 - [Male counselors reported more rape myth acceptance and lower empathy than female counselors](male-counselors-more-rape-myths-less-empathy.md) — related
 - [Counselor race predicted overall self-reported empathy in the group shown 'prostitute' labels, while no overall prediction was found in the group shown 'sex trafficking' labels](label-condition-moderates-empathy-predictors.md) — related

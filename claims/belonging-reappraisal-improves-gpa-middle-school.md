@@ -47,7 +47,7 @@ District-wide double-blind randomized field trial with 1,304 sixth graders block
 
 ## Related Claims
 - [The belonging intervention reduces absences and behavioral referrals among transitioning sixth graders](belonging-reappraisal-reduces-absences-referrals.md) — related
-- [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — related
+- [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](belonging-interventions-improve-outcomes.md) — related
 - [An expanded 50-minute intervention raised fourth-quarter GPA for sixth graders, driven by lower-achievers](expanded-intervention-raises-fourth-quarter-gpa-study4.md) — related
 - [Latino girls reported higher belonging and achievement than boys, and Latino subgroup and parent-education differences emerged in the sixth grade](latino-gender-subgroup-covariate-differences.md) — related
 - [Among Latino sixth graders, increases in same-ethnic representation from elementary to middle school are associated with higher school belonging and GPA, qualified by school ethnic diversity](latino-representation-change-belonging-gpa-main-effect.md) — related

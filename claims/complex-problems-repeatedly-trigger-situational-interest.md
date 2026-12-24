@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Complex problems promote learning and repeatedly trigger situational interest, unlike intriguing problems whose interest declines once solved
-description: Complex problems promote learning and repeatedly trigger situational interest, unlike intriguing problems whose interest declines once solved
+title: "Complex problems promote learning more than well-structured ones, and in one 15-lesson climate unit rising complexity repeatedly triggered situational interest"
+description: "Complex problems promote learning more than well-structured ones, and in one 15-lesson climate unit rising complexity repeatedly triggered situational interest"
 id: complex-problems-repeatedly-trigger-situational-interest
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Complex problems promote learning and repeatedly trigger situational interest, unlike intriguing problems whose interest declines once solved
+# Complex problems promote learning more than well-structured ones, and in one 15-lesson climate unit rising complexity repeatedly triggered situational interest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
@@ -59,6 +59,20 @@ Harackiewicz Judith M., Smith Jessi L., Priniski Stacy J. (2016). Interest Matte
 The review reports, citing Knogler, Harackiewicz, Gegenfurtner, and Lewalter (2015), a 15-lesson unit on climate change in which increasing problem complexity "repeatedly triggered situational interest across the 15-lesson unit." No effect size is printed.
 
 > "a problem (climate change) that increased in complexity as students learned more about potential solutions repeatedly triggered situational interest across the 15-lesson unit, rather than dropping off once a potential solution was discovered (Knogler, Harackiewicz, Gegenfurtner, & Lewalter, 2015)."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does building a long unit around a real problem or investigation keep learners interested?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (2 review, 2 causal, 1 design), `q1`–`q3`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Harackiewicz Judith M. 2016](https://doi.org/10.1177/2372732216655542) | q2 · review · r2 | i? | this claim |
+| [Potvin et al. 2017](https://doi.org/10.30935/scimath/9510) | q2 · causal · r2 | i2 | [Secondary students' self-reported interest in school science held steady in classes with i](inquiry-interventions-increase-school-science-interest.md) (supports) |
+| [Yu L 2026](https://doi.org/10.3389/fpsyg.2026.1899422) | q3 · causal · r2 | i3 | [A 16-week project-based C-STEAM science course raises primary students' enjoyment, curiosi](c-steam-course-raises-enjoyment-curiosity-engagement-lowers-boredom.md) (supports) |
+| [McElhaney et al. 2023](https://doi.org/10.51388/20.500.12265/171) | q2 · review · r2 | i? | [OpenSciEd enactment faces key challenges: project fatigue, unit length and pacing, pseudoa](openscied-enactment-challenges-fatigue-pacing-pseudoagency.md) (counts against) |
+| [Vera Montalbano 2013](https://doi.org/10.48550/arxiv.1310.4868) | q1 · design · r2 | i? | [Hands-on laboratory activities were appreciated by vocational students but did not suffice](hands-on-appreciated-insufficient-when-topic-perceived-useless.md) (qualifies) |
+<!-- synthesis:end -->
 
 ## Discussion
 

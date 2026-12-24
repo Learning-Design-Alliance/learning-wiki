@@ -43,8 +43,15 @@ In a four-week summer statistics programme at the University of Tehran, 50 under
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Open AI use gives as good or better supported work, while limits on the AI improve later unaided work in some studies and not in others](genai-supported-performance-independent-divergence.md) — the general claim this finding bears on, with the studies behind it
+
+- [Persistence and performance costs concentrate among participants who used the AI to obtain direct solutions, while hint-users resemble controls](persistence-costs-concentrated-among-direct-solution-users.md) — the general claim this finding bears on, with the studies behind it
+
+- [Reviews citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal](gpt4-access-harms-learning-after-withdrawal.md) — the general claim this finding bears on, with the studies behind it
+
+- [Across 133 studies, mostly in higher education and with ChatGPT, learners who use a language model score higher on knowledge and skill outcomes than those who do not (g = 0.75), with widely varying results](qualification-moderators-role-duration.md) — the general claim this finding bears on, with the studies behind it
 - [Undergraduates who used an LLM in a guided, reasoning-first way during statistics practice scored higher than those without an LLM on the last of three no-help quizzes, but not reliably on the first two](guided-llm-no-help-quiz-advantage-exploratory.md) — related
 - [After the last of four statistics topics, undergraduates who practised without an LLM overrated their understanding, unrestricted LLM users underrated it, and guided LLM users were close to their quiz scores on average](guided-llm-self-assessment-calibration-alignment.md) — related
 - [A scaffolded AI Study Coach produced no assignment-performance or concept-inventory advantage over unrestricted AI use in a master's programming course pilot](scaffolded-coach-no-assignment-performance-advantage.md) — related

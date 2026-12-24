@@ -43,8 +43,9 @@ Randomized pretest-posttest control group study with 139 treatment and 65 compar
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Targeted school-based interventions have positive short-term effects on standardised reading and mathematics tests for K-6 students with or at risk of academic difficulties](targeted-k6-interventions-positive-short-term-effects.md) — the general claim this finding bears on, with the studies behind it
 - [The intervention produced no significant group differences on distal problem-solving measures, as the authors predicted because problem solving was not directly taught](no-problem-solving-transfer-gains.md) — related
 - [Treatment students significantly outperformed comparison students on TEMI-O Mathematics Computation (g* = .44), with a marginal, non-significant-after-adjustment effect on SAT-10 Mathematics Procedures (g* = .23)](temi-o-computation-gain-sat10-mp-marginal.md) — related
 - [The intervention produced significant effects on the Addition/Subtraction Combinations, Place Value, and Number Sequences subtests but not on Magnitude Comparisons](temi-pm-subtest-effects-asc-pv-ns.md) — related

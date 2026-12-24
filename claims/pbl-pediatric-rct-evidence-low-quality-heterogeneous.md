@@ -43,8 +43,9 @@ Risk-of-bias assessment of the 12 included RCTs (Fig. 2) using Cochrane guidelin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Four meta-analyses, all carried out in China, found PBL more effective than lecture-based learning for knowledge and other skills](chinese-meta-analyses-favor-pbl.md) — the general claim this finding bears on, with the studies behind it
 - [Evidence for PBL's DREEM advantage comes from six small Chinese RCTs with randomization and blinding weaknesses](pbl-dreem-evidence-limited-chinese-rcts.md) — possibly the same claim (merge candidate)
 - [The evidence base for GAI-based teaching in medical education is of low quality with substantial heterogeneity and reporting gaps](gai-teaching-evidence-low-quality-heterogeneous.md) — related
 - [Evidence for AI-powered PBL/CBL is limited: six RCTs, all with some concerns about risk of bias, and insufficient evidence of long-term effectiveness](ai-pbl-cbl-evidence-limitations.md) — related

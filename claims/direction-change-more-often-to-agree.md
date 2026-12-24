@@ -50,6 +50,6 @@ Within-subject experiment comparing change-to-agree versus change-to-disagree oc
 - [Learners converge toward an unknown other's assumptions after seeing the other's answers and confidence, reducing the distance between their own and the partner's answers](convergence-toward-others-assumptions.md) — related
 - [Perceived partner competence does not predict how often learners change the direction of their assumptions](perceived-competence-no-impact-on-adjustment.md) — related
 - [Partner confidence does not significantly affect whether learners change their assumption in the face of disagreement](partner-confidence-no-effect-on-change.md) — related
-- [Learners with lower own confidence are more inclined to change their assumption in the face of disagreement](low-own-confidence-drives-assumption-change.md) — related
+- [When others disagreed, learners were more likely to change the answers they were less confident in](low-own-confidence-drives-assumption-change.md) — related
 - [The more confident a learning partner's answers, the more competent the partner is perceived](partner-confidence-raises-perceived-competence.md) — related
-- [Answer switching during peer disagreement is driven by both one's own confidence and the partner's confidence](confidence-predicts-answer-switching.md) — related
+- [When peers disagree, students are more likely to keep their answer when it is correct, when they are more confident and when their partner is less confident](confidence-predicts-answer-switching.md) — related

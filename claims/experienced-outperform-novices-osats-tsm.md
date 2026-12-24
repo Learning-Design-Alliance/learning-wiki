@@ -43,11 +43,12 @@ Wilcoxon–Mann–Whitney comparison of 30 participants stratified into novices 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [HFPS assessment scores showed moderate-to-strong concurrent criteria validity distinguishing early trainees from faculty, but predictive validity was low and discrimination between training levels was inconsistent](hfps-concurrent-validity-predictive-low.md) — the general claim this finding bears on, with the studies behind it
 - [Surgeons and residents with robotic simulation training scored higher on a simulated laparoscopic crural repair than those with no simulation training, after adjusting for training level](robotic-simulation-training-higher-performance.md) — related
 - [Three trained graders agreed well when scoring simulated laparoscopic crural repair with task-specific metrics (ICC = 0.85)](tsm-excellent-inter-rater-reliability-crural-repair.md) — related
 - [TSM and OSATS scores strongly positively correlated (Spearman's ρ = 0.88)](tsm-osats-strong-correlation.md) — related

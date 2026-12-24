@@ -43,8 +43,9 @@ Regression of self-reported achievement on rehearsal, elaboration, spacing, cram
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a self-regulated MOOC, spacing study across more sessions predicts higher unit quiz performance within participants](self-regulated-spacing-predicts-mooc-quiz-performance.md) — the general claim this finding bears on, with the studies behind it
 
 - [Self-control was not a significant predictor of any learning strategy or of self-reported achievement, and MCSR predicted only elaboration](self-control-null-predictor-strategies-achievement.md)
 - [Cramming was negatively correlated with spacing (r = -0.54) and with all other learning strategies investigated](cramming-negatively-correlated-spacing-and-strategies.md) — related

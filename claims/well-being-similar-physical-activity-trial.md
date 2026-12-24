@@ -43,7 +43,8 @@ Assessed with the 5-item World Health Organization Well-Being Index (range 0-25)
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom physical activity breaks show strong evidence of improving positive academic emotions in university students](pa-breaks-positive-emotions-strong-evidence.md) — the general claim this finding bears on, with the studies behind it
 - [Adding 2 hours of after-school outdoor physical activity is noninferior to free after-school time in mathematics scores among grade 3-4 children over 1 academic year](after-school-physical-activity-noninferior-math-scores.md) — related
 - [Higher extracurricular physical activity correlates with lower psychological distress, better cognitive ability, and better academic performance at follow-up](correlations-activity-distress-cognition-academics.md) — related

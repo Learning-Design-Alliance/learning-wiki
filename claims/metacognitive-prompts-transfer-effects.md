@@ -44,12 +44,13 @@ Individual experimental studies reviewed in the training section: "students who 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Metacognition](../learner-variables/metacognition.md) — outcome: instruction changes it
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Cognitive and metacognitive prompts did not increase self-reported online strategy use, the quality of strategies in learners' notes, or learning outcomes in hypermedia learning](prompts-no-effect-strategy-use-outcomes-hypermedia.md) — reports the opposite
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — a broader claim this one bears on
 - [Explanation prompts direct attention to targeted information and can reduce attention to other important information](explanation-prompts-redirect-attention-with-hidden-costs.md) — related

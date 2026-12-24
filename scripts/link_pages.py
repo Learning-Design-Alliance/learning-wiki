@@ -328,7 +328,8 @@ def classify_claim(rec: dict, cands: list, key: str, model: str) -> dict:
             "model": model, "cost_usd": gen.cost_usd}
 
 
-def run_orphans(keys: list, out: Path, model: str, concurrency: int, kinds: tuple = ORPHAN_TARGETS) -> list:
+def run_orphans(keys: list, out: Path, model: str, concurrency: int, kinds: tuple = ORPHAN_TARGETS,
+                given: dict = None) -> list:
     """Ask, for each orphan claim, which concept pages it is evidence about. Returns the
     decisions regrouped by concept page, the shape verify() and apply() take."""
     api_key = os.environ.get("OPENROUTER_API_KEY") or sys.exit("OPENROUTER_API_KEY is not set")
@@ -349,8 +350,8 @@ def run_orphans(keys: list, out: Path, model: str, concurrency: int, kinds: tupl
             r = rec(k)
             # Retrieved per kind: searched across the whole wiki, the top rows were nearly all other
             # claims, and 3,607 claims reached the model with no candidate at all.
-            cands = []
-            for f in targets_kinds:
+            cands = [c for c in given[k] if c in pages] if given else []
+            for f in targets_kinds if not given else ():
                 rows = search_index.query(local, r["title"] + " " + r["description"], folder=f,
                                           limit=40, mode="OR")
                 cands += [c for c in dict.fromkeys(f"{x[1]}/{x[2]}" for x in rows) if c in targets][:3]
@@ -629,6 +630,8 @@ def main() -> None:
                          "claim, such as knowledge-tracing accuracy, belongs on its product, research-method "
                          "or element page; a context claim on a learner variable or a design method.")
     ap.add_argument("--only", metavar="FILE", help="with --orphan-claims or --unlinked: only these page keys, one per line")
+    ap.add_argument("--candidates", metavar="FILE", help="with --orphan-claims: ask only about the claims in this JSON "
+                    "file, each against the pages it lists (graph_links.py writes one)")
     ap.add_argument("--out", default=None)
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--verify", action="store_true",
@@ -648,10 +651,13 @@ def main() -> None:
         if args.only:
             only = {l.strip() for l in Path(args.only).read_text(encoding="utf-8").splitlines() if l.strip()}
             keys = [k for k in keys if k in only]
+        given = json.loads(Path(args.candidates).read_text(encoding="utf-8")) if args.candidates else None
+        if given:
+            keys = [k for k in keys if k in given]
         out = Path(args.out) if args.out else WIKI_ROOT / "eval" / "runs" / "page-links" / "orphan-claims.ndjson"
         print(f"{len(keys)} claim(s) no concept page cites; asking {args.model}; decisions -> {out}", flush=True)
         results = run_orphans(keys, out, args.model, args.concurrency,
-                              tuple(args.targets) if args.targets else ORPHAN_TARGETS)
+                              tuple(args.targets) if args.targets else ORPHAN_TARGETS, given)
     else:
         folder = None
         if args.claims_for:

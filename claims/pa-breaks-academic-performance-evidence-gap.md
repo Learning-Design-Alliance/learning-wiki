@@ -51,5 +51,5 @@ Evidence-gap statement in the Background: the authors state 'there is not enough
 - [Acute PA before mathematics testing shows mixed effects: 10- and 20-min exercise breaks raised math scores but 5-min breaks did not, and pre-test PA sessions helped in two of four studies](acute-pa-timing-dose-math-performance.md) — related
 - [Dose-response evidence suggests 10-minute active breaks, moderate intensity, and twice-daily frequency favour academic-related outcomes](active-break-dose-response-academic-outcomes.md) — related
 - [A 20-week classroom PA break program combining high cognitive engagement with high physical exertion improves children's shifting performance more than a low-cognitive-engagement aerobic program](combo-pa-breaks-improve-shifting.md) — related
-- [In-classroom physical activity breaks significantly improve primary school children's spelling performance](icpab-improve-spelling.md) — related
+- [In a review that found one spelling study, with two intervention arms and 188 primary school children, in-classroom physical activity breaks improved spelling (SMD = 2.13, 95% CI 0.21 to 4.05)](icpab-improve-spelling.md) — related
 - [Duration and intensity of PA bouts may moderate attention effects, consistent with an inverted-U hypothesis](pa-duration-intensity-inverted-u-attention.md) — related

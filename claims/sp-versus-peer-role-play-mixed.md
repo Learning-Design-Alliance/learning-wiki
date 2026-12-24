@@ -63,12 +63,13 @@ The review reports other SP-versus-role-play comparison studies found "higher le
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Post-intervention OSCE scores and smoking-knowledge scores do not differ significantly between the SP module and the peer role-play module](no-difference-between-sp-and-role-play-osce-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Conversation analytic comparisons show role-played and simulated interactions differ systematically from real interactions](ca-shows-simulation-inauthenticity.md) — related
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — related
 - [Two direct comparisons found no significant difference between simulated and real patients in communication skills training outcomes](sp-equivalent-to-real-patients-cst.md) — related
-- [Competency-based progression simulation combined with e-learning yields higher communication competence than e-learning alone or standard simulation](competency-based-progression-simulation-communication.md) — related
+- [Competency-based progression simulation combined with e-learning yields higher communication competence than e-learning alone or standard simulation](pbp-simulation-higher-isbar-proficiency-than-e-learning-or-standard-simulation.md) — related
 - [AI-powered simulations show short-term gains in communication confidence and structured knowledge in RCTs, with limited or inferior effects for tactile psychomotor skills](ai-simulation-short-term-gains-nursing.md) — related
 - [Literature offers no consensus on whether video demonstration or standardized patient teaching is better for psychomotor skills, motivating direct comparison](no-consensus-vd-vs-sp-psychomotor-teaching.md) — related
 - [Simulation technicians were more likely than their academic and clinical collaborators to say technicians should play roles in scenarios (48% vs. 17%)](technician-role-scenario-disagreement.md) — related

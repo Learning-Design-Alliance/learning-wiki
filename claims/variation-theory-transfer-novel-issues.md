@@ -45,6 +45,10 @@ One-way independent ANOVAs on two post-test-only essay tasks not used in either 
 ## Discussion
 ## Related Claims
 
+- [Learning techniques have smaller average effects on deep than on surface outcomes, and somewhat smaller effects on far than on near transfer](learning-techniques-smaller-effects-on-deep-learning-and-far-transfer.md) — the general claim this finding bears on, with the studies behind it
+
+- [Presenting multiple cases from different perspectives supports transfer in ill-structured domains](cognitive-flexibility-theory-multiple-cases.md) — the general claim this finding bears on, with the studies behind it
+
 - [Variation-theory-based teaching produces significantly larger gains than control teaching in 9th-grade students' alternations of points of view on a taught societal issue](variation-theory-teaching-gains-alternating-points-of-view-taught-task.md)
 - [Intervention transfers to an integrative number knowledge task with ES = 0.27](intervention-transfer-number-knowledge-es-027.md) — a narrower finding that bears on this claim
 - [The short-term intervention significantly improves spelling growth, representing far transfer to untaught words](short-term-intervention-spelling-far-transfer-growth.md) — related

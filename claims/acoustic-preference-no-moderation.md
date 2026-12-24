@@ -50,4 +50,4 @@ Problems in the article itself, found on checking this page against it: In Exper
 ## Related Claims
 - [Matching instruction (audiobook vs. e-text) to learners' auditory or visual word style preference does not improve immediate comprehension](style-instruction-match-no-comprehension-benefit.md) — related
 - [Middle school science students preferred all four learning modalities, with significantly higher preference for visual and sensorimotor means than for auditory means and agency support](visual-sensorimotor-preferred-over-auditory-agency-science.md) — related
-- [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — a broader claim this one bears on
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — a broader claim this one bears on

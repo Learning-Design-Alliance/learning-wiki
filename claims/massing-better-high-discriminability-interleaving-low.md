@@ -81,8 +81,9 @@ Follow-up t-tests on Experiment 2 accuracy revealed "significant differences bet
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interleaving effects are stronger when material is more similar between categories, less similar within categories, and more complex](similarity-and-complexity-moderate-interleaving.md) — the general claim this finding bears on, with the studies behind it
 - [Discriminability Presentation Style Interaction Induction](discriminability-presentation-style-interaction-induction.md)
 - [Low-discriminability materials produced lower overall inductive-learning accuracy than high-discriminability materials](low-discriminability-lower-overall-accuracy.md) — related
 - [Participants judged massing more effective than spacing even when their performance favored interleaving](massing-judged-more-effective-despite-performance.md) — related

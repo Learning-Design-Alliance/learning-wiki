@@ -46,6 +46,6 @@ ANOVA on Intrinsic Motivation Inventory subscales across SRL groups. "High SRL s
 
 ## Related Claims
 - [Students perceiving high task value exert greater effort and achieve more than students perceiving low value](high-task-value-effort-achievement.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Topic-related interest, but not importance, utility, or self-efficacy, predicted task-related enjoyment while secondary students learned with an ITS](interest-predicts-task-enjoyment-its.md) — related
 - [High SRL students report significantly more immersion and involvement than Medium or Low SRL students](high-srl-higher-presence-involvement.md) — related

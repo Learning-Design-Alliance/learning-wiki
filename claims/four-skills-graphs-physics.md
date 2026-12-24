@@ -47,7 +47,7 @@ The article's framing section enumerates four skills, stating that "Learning to 
 
 ## Related Claims
 - [Students reported that modelling with Modellus helped them distinguish and interpret multiple representations such as trajectories and coordinate graphs](modellus-multiple-representations-interpretation.md) — related
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — related
 - [Sensorimotor action supports learning when it makes concept-relevant relations easier to process](action-helps-when-concept-relevant-relations-easier.md) — related
 - [The authors judge, from informal physics teaching and without a test, that simple digital weather stations could develop students' skills in collecting data, working with graphs and interpreting measurements](weather-station-preliminary-data-skills-potential.md) — related
 - [Professors planned and thought about data before graph construction, while most undergraduates relied on intuition and task data when reflecting](expert-novice-graph-reasoning-differences.md) — a narrower finding that bears on this claim

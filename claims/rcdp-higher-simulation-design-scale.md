@@ -43,8 +43,9 @@ Mann-Whitney U comparison of Simulation Design Scale responses from 134 students
 
 ## Discussion
 
-
 ## Related Claims
+
+- [RCDP trainees report higher satisfaction with debriefing and reflection, driving a higher overall SSE score, while confidence in independent operation does not differ](rcdp-higher-debriefing-reflection-satisfaction.md) — the general claim this finding bears on, with the studies behind it
 - [Students rate RCDP higher than SWSP on active learning, diverse ways of learning, and high expectations in the Educational Practices Questionnaire](rcdp-higher-educational-practices-factors.md) — related
 - [Students rate SWSP higher than RCDP on the collaboration factor of the Educational Practices Questionnaire](swsp-higher-collaboration-factor.md) — related
 - [Both SWSP and RCDP significantly improve nursing students' knowledge of initial stroke care, with no difference between the two strategies](swsp-rcdp-equal-knowledge-gains-stroke.md) — related

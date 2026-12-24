@@ -63,7 +63,7 @@ sources:
 # Active Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 123 claims (74 for, 45 mixed, 4 against) · 101 studies (57 causal, 13 quant-synthesis, 10 review, 9 associational, 6 theoretical, 3 qualitative, 3 design), `q1`–`q4` · 20 of 101 report an effect size · 112 claims rest on one study
+> **Evidence** · 125 claims (76 for, 45 mixed, 4 against) · 108 studies (59 causal, 13 quant-synthesis, 11 review, 11 associational, 7 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 20 of 108 report an effect size · 112 claims rest on one study
 
 ## Conditional relationship
 
@@ -131,13 +131,18 @@ Retain the learners, setting, comparator, which course features changed, the ins
 
 Each question below links a general claim that gathers the studies behind it into one table, one row per distinct study, with each study's design and effect as recorded and no averaged verdict (`eval/synthesis/active-learning.json`, `scripts/synthesize_claim.py`). The count is of distinct studies across the claim and the narrower claims that bear on it.
 
-- Does replacing part of lecture with active learning raise exam scores and pass rates? [Active Learning Improves Exam Performance](../claims/active-learning-improves-exam-performance.md) [+S]: 5 distinct studies.
+- Does replacing part of lecture with active learning raise exam scores and pass rates? [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](../claims/active-learning-improves-exam-performance.md) [+S]: 5 distinct studies.
 - Which outcomes move: information recall, concept understanding, general reasoning, or learners' sense of having learned? [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](../claims/discussion-promotes-more-active-thought-than-lecture.md) [~S]: 6 distinct studies.
 - For whom: does it narrow gaps for underrepresented and low-income students? [Active learning narrows achievement gaps for disadvantaged and underrepresented students](../claims/active-learning-narrows-achievement-gaps.md) [+S]: 3 distinct studies.
 - How much class time has to be active, and does class size matter? [High-intensity active learning narrows achievement gaps far more than low-intensity active learning; intensity of in-class active engagement is positively correlated with narrower gaps](../claims/high-intensity-active-learning-narrows-gaps.md) [~M]: 3 distinct studies.
 - Which kind of activity: manipulating material, generating beyond it, or building on a partner's ideas? [Constructive learning beats active and passive learning](../claims/constructive-learning-beats-active-passive.md) [~M]: 8 distinct studies.
 - What makes it fail: too little guidance for novices, or tasks that are hard to design well? [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [~S]: 13 distinct studies.
 - Is the gain due to the activities or to what else changed with the course format? [Most active learning comparison studies differ on more than one course feature, limiting attribution of effects to single features](../claims/most-comparisons-differ-on-multiple-features.md) [~M]: 1 distinct studies.
+- *In physics, do interactive-engagement courses raise conceptual understanding more than traditional lecture courses?* [Interactive Engagement introductory mechanics courses achieve average normalized gains about twice those of Traditional courses](../claims/ie-courses-double-normalized-gain-of-traditional.md) [+M]
+- *In health professions education, do problem-, case- and team-based classes raise knowledge scores over lectures?* [Eight new teaching methods (PBL + CBL, PBL + CP, CBL + WeChat, PBL + WeChat, TBL, PBL, PBL + EBM, CBL) each significantly outperform LBL on residents' theoretical scores](../claims/new-methods-outperform-lbl-theoretical-scores.md) [+W]
+- *Does guided-inquiry group work (POGIL) raise achievement and pass rates over lecture?* [Students taught with POGIL score slightly but significantly higher on achievement measures than students in standard lecture (g = 0.29)](../claims/pogil-small-achievement-effect.md) [+W]
+- *Does learning from an experience the learner acts in (a simulation, a hands-on task, a practical activity) improve outcomes over being told the same content?* [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](../claims/experiential-learning-engagement-skills-ethical-reasoning.md) [+W]
+- *In real courses, do in-class quizzes and clicker questions raise exam scores?* [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](../claims/classroom-quizzing-improves-exam-performance-across-grades-and-content.md) [+M]
 
 ## Further evidence, not yet read against this model
 <!-- Kept 2026-10-02: claims this page cited before the 2026-10-02 rewrite, plus two neighbours from the same review as a core claim, found while writing it. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
@@ -220,7 +225,7 @@ A course-end exam advantage, a narrowed achievement gap, durable retention, tran
 Every claim this page cites is in the model above or under Further evidence (re-read 2026-10-19).
 - [Student self-determination was infrequent and more common during Active, Constructive, and Interactive tasks than Passive tasks](../claims/student-self-determination-rare-higher-in-active-tasks.md) [~W]
 - [Students who report more lecture time in a course report less engagement, while those who report more class discussion and group work report more](../claims/lecture-decreases-discussion-groupwork-increase-engagement.md) [+W]
-- [The authors conclude that students in Just-in-Time Teaching courses better understand Newton's Third Law after instruction than students in traditional lecture courses](../claims/jitt-better-newtons-third-law-understanding.md) [+W]
+- [The authors conclude that students in Just-in-Time Teaching courses better understand Newton's Third Law after instruction than students in traditional lecture courses](../claims/jitt-newtons-third-law-question-gains.md) [+W]
 - [Simulation games are more effective when they actively rather than passively convey course material](../claims/simulation-games-effective-when-instruction-active.md) [+W]
 - [About two-thirds of Freeman et al. (2014) articles reported results favoring only the active learning group, but most comparisons were active learning versus lecture with weak internal validity controls](../claims/active-learning-results-favor-experimental-group.md) [~M]
 - [In one medical ethics clerkship study, TBL groups outscored lecture groups at 1 and 2 years, although end-of-clerkship scores did not differ significantly](../claims/tbl-improves-ethics-knowledge-retention.md) [+W]
@@ -251,7 +256,6 @@ Every claim this page cites is in the model above or under Further evidence (re-
 - [Physics classes that prepared for in-class tutorials with textbook reading and lecture gained less than the national average for traditional courses, while classes that prepared with multimedia modules gained about twice as much](../claims/non-mlm-group-below-national-average-gain.md) [-W]
 - [Gender had no significant influence on performance when taught solubility with practical activities](../claims/no-gender-difference-practical-activities-solubility.md) [~W]
 - [Students taught with integrated Rain Classroom and CBL scored significantly higher on subjective questions than students taught with traditional lectures](../claims/rain-classroom-cbl-higher-subjective-scores.md) [+W]
-- [Exam performance was marginally higher on the student-generated exam but not statistically significant in the intention-to-treat analysis](../claims/itt-exam-score-no-significant-difference.md) [+W]
 - [Secondary students taught economics concepts through demonstrations they took part in scored higher on a multiple-choice test than students taught the same topics by lecture](../claims/demonstration-more-effective-than-lecture-economics-borno.md) [+W]
 - [Singapore secondary classes taught algebra with networked, function-based generative activities gained more on an algebra test than traditionally taught classes in a comparable school](../claims/function-based-generative-intervention-improved-2010-algebra-gains.md) [+W]
 - [First-year engineering students who took a single-use camera apart proposed workable redesigns of it more often than students who had a lecture on the same camera](../claims/daa-transfer-variant-design-controlled-prior-knowledge.md) [+W]

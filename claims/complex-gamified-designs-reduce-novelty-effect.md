@@ -46,6 +46,6 @@ Review Discussion §4 synthesis: complex designs reduce the novelty effect's inf
 
 ## Related Claims
 - [Gamification strategies generally show a positive influence on students' motivation, but motivation can decline with long-term exposure](gamification-positive-motivation-declines-long-term.md) — related
-- [The novelty effect produces short-term motivational gains from gamification that decline with further exposure](gamification-novelty-effect-short-term-gains.md) — related
+- [In longitudinal studies, activity in gamified settings is high at first and drops once the novelty wears off](gamification-novelty-effect-short-term-gains.md) — related
 - [Prior gamification studies show mixed long-term effects, with some reporting declining motivation over time and competition potentially harming satisfaction](mixed-long-term-gamification-motivation-evidence.md) — related
 - [Gamified cohorts' lead over an earlier non-gamified cohort shrank after four weeks on all behavioral measures, for less time on attempts than on system access and IDE usage, which the authors read as a novelty effect](gamification-novelty-effect-decrease-after-four-weeks.md) — related

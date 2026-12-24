@@ -44,8 +44,9 @@ Post-session surveys after the first three IVR lessons using nine MSQ items (Cro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cybersickness remains a persistent practical challenge, affecting approximately 42% of VR users, and can occur in AR where symptoms may exceed those in VR](cybersickness-prevalence-vr-ar-immersive-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Retail apprentices in classes taught with IVR gained more domain-specific knowledge than those in classes taught with paper-based tasks](ivr-larger-knowledge-gain-retail-vet.md) — related
 - [Motion sickness symptoms experienced during IVR lessons show no significant link to domain-specific posttest performance](motion-sickness-no-link-posttest.md) — related
 - [VR sickness in the system is minimal overall (SSQ total 12.88), with nausea lowest and oculomotor symptoms most significant](photon-fusion-minimal-vr-sickness-ssq.md) — related

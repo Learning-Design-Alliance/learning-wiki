@@ -44,8 +44,9 @@ ANCOVA of pre- and posttest TOSLS scores from the three public research universi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Students majoring in a course's field outperform nonmajors (β 0.027–0.114; 0.088–0.397 grade points higher)](major-status-boost-life-science-grades.md) — related
 - [Posttest TOSLS scores were significantly higher than pretest scores in the project-based, traditional, and biology majors classes at the public research university, but not at the private research university or the midsized state college](tosls-prepost-gains-course-contexts.md) — related
 - [Project-based nonmajors students made greater gains than traditional nonmajors students in specific skill areas (skills 1, 4, and 6), while traditional students improved in skills 2 and 9](skill-area-gain-differences-pal.md) — related

@@ -43,8 +43,9 @@ Pilot study (January-May 2002) of six student teachers in one urban elementary s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one nursing education study, students' written reflections gained depth over time as they came to merge observation with evaluation](reflection-deepens-over-time-schmidt-brown.md) — the general claim this finding bears on, with the studies behind it
 - [In case studies of ten preservice teachers, how each approached classroom dilemmas matched her level of reflective judgment, which was mostly at the stages where evidence is not yet used well](reflective-judgment-levels-shape-dilemma-perception-and-action.md) — related
 - [A structured feedback-and-reflection cycle (pre-lesson plan review, immediate verbal comments, written feedback, take-up time, and open-ended questioning) supported the mentee's reflective development](structured-feedback-reflection-cycle-mentoring.md) — related
 - [Revised post-teaching prompts (RPTAA) advanced candidates' capacity for more sophisticated analysis compared with the original prompts (PTAA)](revised-prompts-advance-sophisticated-analysis.md) — related

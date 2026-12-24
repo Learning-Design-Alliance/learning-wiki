@@ -43,7 +43,7 @@ The Creativity, Innovation, and Design (CID) studio was a space created in a uni
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Students in interdisciplinary design studio courses reported high authentic motivation stemming from the problems rather than grades](../claims/studio-authentic-motivation-beyond-grades.md) [+W]
+- [Students in design studio courses report high personal motivation and attribute it to world impact, authentic career-relevant work, autonomy and outside collaboration](../claims/studio-authentic-motivation-beyond-grades.md) [+W]
 - [Interdisciplinary studio collaboration deepened students' disciplinary skills while exposing them to cross-disciplinary skills](../claims/interdisciplinary-collab-deepens-disciplinary-and-cross-disciplinary-skills.md) [+W]
 - [Interdisciplinary studio collaboration produced challenges including uneven workloads, vocabulary barriers, and difficulty giving cross-disciplinary feedback](../claims/interdisciplinary-collab-challenges-workload-vocabulary-feedback.md) [+W]
 - [Students believed interdisciplinary studio experiences would ease their transition into the workforce](../claims/studio-experience-prepares-students-for-workforce.md) [+W]

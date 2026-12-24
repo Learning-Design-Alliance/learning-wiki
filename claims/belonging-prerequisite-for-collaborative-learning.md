@@ -47,7 +47,7 @@ The primer's Key Takeaways state this as a foundational argument of the document
 
 ## Related Claims
 
-- [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](collaborative-situations-often-fail-productive.md) — the general claim this finding bears on, with the studies behind it
+- [One presentation asserts, without data, that collaborative situations often fail to be productive](collaborative-situations-often-fail-productive.md) — the general claim this finding bears on, with the studies behind it
 -
 - [Students with belonging, purpose, collaboration, goal-setting, and perseverance skills alongside academic knowledge are more likely to reach their full potential](sel-skills-plus-academics-full-potential.md) — a broader claim this one bears on
 - [A CCSR research review concludes that four academic mindsets (belonging, growth beliefs, self-efficacy and value) increase perseverance and improve academic behaviors](four-academic-mindsets-increase-perseverance-and-behaviors.md) — related

@@ -43,8 +43,9 @@ Synthesis across the 12 reviewed studies of teachers aged 50 and above identifie
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teachers prefer professional learning led by their colleagues over training from outside consultants](teachers-prefer-colleague-led-professional-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Professional learning for late-career teachers is operationalised in varied ways, from formal structured programmes to informal workplace-embedded practices](late-career-professional-learning-operationalisation-varied.md) — related
 - [Mentoring of late-career teachers is typically treated as a one-way relationship in which only the mentee learns, not a shared learning experience](mentoring-late-career-teachers-one-way.md) — related
 - [Effective professional development is content focused, active, collaborative, modeled, coached, feedback-rich, and sustained over time](effective-pd-seven-features.md) — a broader claim this one bears on

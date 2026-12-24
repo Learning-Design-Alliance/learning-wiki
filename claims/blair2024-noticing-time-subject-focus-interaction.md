@@ -43,8 +43,9 @@ Study 1 repeated measures ANCOVA with within-subject factors time, subject-focus
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Preservice teachers who used a video-based virtual learning environment gained more in multiperspective professional vision of classroom management and instructional support than a non-randomised, untreated control group](vle-improves-multiperspective-professional-vision.md) — the general claim this finding bears on, with the studies behind it
 
 - [After a dialogic-focused professional development intervention, mathematics teachers noticed student dialogue significantly more, in both attending (83 to 170 cases) and responding (24 to 71 cases)](pd-intervention-increases-teacher-dialogue-noticing.md)
 - [Preservice teachers became more likely to notice the absence of students building on each other's ideas and marginally more likely to notice open-ended questions](blair2024-noticing-absences-increase.md) — related

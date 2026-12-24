@@ -63,8 +63,11 @@ Null finding for intervention 1 in the calculus-based course: no significant imp
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+
+- [In Gick and Holyoak's radiation-problem studies, most trained participants did not transfer a solution without a hint, but virtually all solved the problem once told to use the earlier one](hinted-analogical-transfer-spontaneous-failure.md) — the general claim this finding bears on, with the studies behind it
 - [Scaffolding supports involving an analogical tension problem significantly improved introductory physics students' performance on a friction problem involving a strong alternative conception, except for calculus-based intervention group 1](scaffolding-improves-friction-problem-performance.md) — possibly the same claim (merge candidate)
 - [Intervention 2 (solve the target problem first, then learn from the analogical solved problem) was among the most effective scaffolds in both courses, while intervention 1 was among the least effective](intervention-2-most-effective-scaffold.md) — related
 - [Calculus-based students outperformed algebra-based students on the tire swing problem in all three groups, but the between-course gap decreased after the interventions](course-type-gap-narrowed-by-interventions.md) — related

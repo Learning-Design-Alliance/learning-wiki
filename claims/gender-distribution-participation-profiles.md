@@ -44,8 +44,9 @@ Chi-square test of profile membership by gender in the clustered sample, with ad
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Deliberation produces a substantial gender gap in voice and authority](deliberation-substantial-gender-gap-voice-authority.md) — the general claim this finding bears on, with the studies behind it
 
 - [Trajectory patterns of teacher-student warmth and conflict differ between boys and girls, with a high-stable conflict class found only for boys](gender-differences-relationship-trajectories.md)
 - [Low warmth trajectories predict lower achievement gains for boys but not for girls](warmth-trajectories-boys-not-girls.md)

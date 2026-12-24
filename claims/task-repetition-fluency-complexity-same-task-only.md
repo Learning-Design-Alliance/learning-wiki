@@ -42,6 +42,18 @@ The review reports Bygate's (2001) larger study of practicing a type of task on 
 
 > "It was proved that practice led to greater fluency and complexity of performance on the same task, but it did not help with performance of another task of the same type."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does repeating a speaking task make learners more fluent, and only on that task?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (1 review, 1 design, 1 theoretical), `q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Yingli Wang 2008](https://doi.org/10.5539/elt.v1n1p83) | q2 · review · r2 | i? | this claim |
+| [Rafael Zaccaron 2019](https://doi.org/10.15448/2178-3640.2019.2.32988) | q2 · design · r1 | i? | [Studies of task repetition in second-language speaking report better fluency, and repeatin](immediate-repetition-benefits-oral-performance.md) (supports); [Lynch and Maclean's carousel task showed immediate repetition benefits in pronunciation, v](carousel-task-immediate-repetition-benefits.md) (qualifies) |
+| [Joshua Wedlock & Christopher Binnie 2025](https://doi.org/10.55593/ej.29115a5) | q2 · theoretical · r2 | i? | [Structured repetition gains in fluency depend on repeating the same task](structured-repetition-fluency-task-specific.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 ## Related Claims

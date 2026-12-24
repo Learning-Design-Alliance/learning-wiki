@@ -64,6 +64,8 @@ In the delayed post-test two days later, both groups solved the six-disk task on
 Problems in the article itself, found on checking this page against it: Germane load was rated 1 = strongly agree to 5 = strongly disagree, so the Round 2 means (1.92 vs 1.48) contradict the text calling the Round 2 effect of high complexity positive. The error df (84) imply fewer students analysed than the 98 reported.
 
 ## Related Claims
+
+- [In two randomized trials, young children taught each level of a mathematics learning trajectory in turn outscored children taught at the target level from the start](teaching-each-trajectory-level-beats-skipping-to-target.md) — the general claim this finding bears on, with the studies behind it
 - [Students given the full-complexity task from the start reported higher germane load in the first round only, with no group difference two days later](complexity-germane-load-round-effects.md) — related
-- [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](worked-examples-with-practice-improve-transfer.md) — a broader claim this one bears on
+- [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](worked-examples-with-practice-improve-transfer.md) — a broader claim this one bears on
 - [Metacognition correlates with meta-awareness in the gradually increasing complexity group in Round 2, but not significantly in the consistently high complexity group](metacognition-meta-awareness-correlation-by-condition.md) — related

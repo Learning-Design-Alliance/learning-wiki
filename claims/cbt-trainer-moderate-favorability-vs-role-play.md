@@ -49,4 +49,4 @@ Poststudy comparative evaluation question (n=31) rating CBT Trainer against trad
 - [Online CBT training satisfaction was noninferior to in-person training](online-cbt-training-noninferior-satisfaction.md) — related
 - [Students rate role plays with standardised patients as more realistic, more motivating and more beneficial than role plays with peers](sp-role-play-rated-more-realistic-motivating.md) — related
 - [Trainees who assessed peer performance during simulation training were more satisfied with the training format than those who did not](peer-assessment-raises-training-satisfaction.md) — related
-- [Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)](vp-traditional-skills-advantage.md) — related
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — related

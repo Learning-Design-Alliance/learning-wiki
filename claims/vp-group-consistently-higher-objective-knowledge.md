@@ -43,8 +43,9 @@ Adjusted linear mixed-effects model on the 15-item weighted MCQ knowledge test i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual patients and traditional education show no significant difference in knowledge outcomes (pooled SMD=0.11, 95% CI −0.17 to 0.39)](vp-traditional-knowledge-no-difference.md) — the general claim this finding bears on, with the studies behind it
 - [Prior experience in asking about IPV predicts higher general self-efficacy irrespective of training group](prior-ipv-inquiry-experience-predicts-self-efficacy.md) — related
 - [Adding a virtual patient simulation to standard nursing training produces significantly greater improvement in confidence in asking about IPV than standard training alone](vp-simulation-greater-confidence-asking-about-ipv.md) — related
 - [Controlled GenAI virtual-patient and communication studies reported short-term skill gains, but positive findings were not universal](genai-virtual-patient-short-term-gains-mixed.md) — related

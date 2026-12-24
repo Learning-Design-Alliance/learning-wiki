@@ -42,6 +42,20 @@ Two surveys of medical students: an online behaviour-based survey of years 1 and
 
 > "39% of the responders utilised the blueprinted feedback report to direct further learning and correction."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*How often do learners use the feedback or progress report they get?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (3 associational, 1 causal, 1 review), `q2`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Burr Steven A 2013](https://doi.org/10.1186/1472-6920-13-63) | q2 · associational · r1 | i? | this claim |
+| [Pozdniakov 2026](https://doi.org/10.1016/j.compedu.2026.105591) | q3 · associational · r2 | i? | [Uptake of AI assistance in peer feedback was low, with just 9% of AI suggestions leading t](low-uptake-ai-assistance-peer-feedback.md) (supports) |
+| [Omar Alsaiari 2026](https://doi.org/10.48550/arxiv.2608.11625) | q2 · causal · r? | i? | [Students edited their work after AI-generated feedback more often in a semester using an E](enacted-feedback-higher-uptake-than-directed-self-directed.md) (qualifies) |
+| [Dirk Ifenthaler 2021](https://doi.org/10.1007/s11423-020-09909-8) | q2 · review · r2 | i? | [The review reports that 79% of university students using a learning dashboard perceived po](dashboard-usage-79-positive-25-never-used.md) (qualifies) |
+| [Steve Woollaston 2026](https://doi.org/10.48550/arxiv.2607.14575) | q2 · associational · r2 | i? | [When EFL learners revised their writing after chatbot feedback, the revision repaired at l](penny-feedback-successful-uptake.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

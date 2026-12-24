@@ -43,12 +43,13 @@ Observational analysis of the CIVED 1999 civic education study data. The article
 
 ## Discussion
 
-
 ## Learner Variables
 - [Civic Mindedness](../learner-variables/civic-mindedness.md) — outcome: instruction changes it
 - [Safety](../learner-variables/safety.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [An open and democratic classroom climate with discussion and dialogue appears to effectively promote citizenship development among secondary school students](open-democratic-classroom-climate-promotes-citizenship.md) — the general claim this finding bears on, with the studies behind it
 - [An open classroom climate fosters adolescents' intention to be an informed voter](open-classroom-climate-fosters-informed-voter-intention.md) — related
 - [An open classroom climate at school can partially compensate for the disadvantages of young people with low socioeconomic status](open-classroom-climate-compensates-low-ses.md) — related
 - [Open, autonomous, familiar, and controlled school climate types significantly affect adolescent psychological hardiness dimensions, with gender differences favoring male students](school-climate-type-psychological-hardiness-gender.md) — related

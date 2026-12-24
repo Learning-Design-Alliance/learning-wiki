@@ -46,7 +46,7 @@ Undergraduates (N = 177) in four educational psychology courses at a Canadian un
 
 ## Related Claims
 - [Undergraduates given a brief web message on the drawbacks of studying only what interests them ended the semester with slightly lower mastery goals than a control group](ibs-intervention-reduced-mastery-goals.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — related
 - [A brief web message about underestimating how hard goals are went with less self-reported interest-based studying only among undergraduates low in both prior grades and mastery goals, not among the mastery-oriented students it was meant for](gd-three-way-interaction-low-mastery.md) — related
 - [A brief web message warning undergraduates not to underestimate goal difficulty backfired: they later rated their course goals as less difficult than a control group did](goal-difficulty-intervention-lowered-perceived-difficulty.md) — related
 - [The effect of a brief web message on the drawbacks of studying only what is interesting depended on prior grades: lower-GPA undergraduates reported less such studying than controls and higher-GPA undergraduates reported more](ibs-intervention-by-prior-gpa-interaction.md) — related

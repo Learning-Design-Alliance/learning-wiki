@@ -1,0 +1,90 @@
+{
+  "principle": "patterns/modeling-cycle",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "explicit-prompting-increases-model-refinement",
+      "question": "Do students revise their models more when the lab prompts or trains them to?",
+      "members": [
+        [
+          "comparison-cycles-model-critique",
+          "+"
+        ],
+        [
+          "electromagnet-no-iteration-most-agreement",
+          "~"
+        ],
+        [
+          "scaffolding-levels-affect-documented-modeling-completeness",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "students-reject-anomalous-data-methodological-error",
+      "question": "When results contradict what learners expect, do they explain the results away instead of changing their ideas?",
+      "members": [
+        [
+          "students-misattribute-theory-experiment-discrepancy",
+          "+"
+        ],
+        [
+          "non-problematizing-groups-confirmation-hoops-frames",
+          "~"
+        ],
+        [
+          "students-do-not-resolve-discrepancies-unprompted",
+          "~"
+        ],
+        [
+          "anomalous-data-instruction-single-session-theory-change",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "students-meaningfully-model-measurement-tools",
+      "question": "Do physics students reason with models while they work with equipment and data?",
+      "members": [
+        [
+          "model-based-reasoning-during-troubleshooting",
+          "+"
+        ],
+        [
+          "students-engage-nonlinear-computational-modeling-practices",
+          "+"
+        ],
+        [
+          "students-most-time-measurements-comparisons-revisions",
+          "~"
+        ],
+        [
+          "comparison-step-least-documented-unsophisticated-criteria",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "modeling-instruction-demonstrably-effective-multiple-outcomes",
+      "question": "Does teaching physics through building and testing models teach concepts better than ordinary teaching?",
+      "members": [
+        [
+          "system-schema-fci-third-law-posttest-gain",
+          "+"
+        ],
+        [
+          "formative-e-assessment-modeling-instruction-improved-motion-concepts",
+          "~"
+        ],
+        [
+          "fci-gain-22-percent-traditional-instruction",
+          "~"
+        ],
+        [
+          "honors-modeling-vs-traditional-no-significant-difference",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

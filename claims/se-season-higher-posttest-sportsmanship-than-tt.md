@@ -44,8 +44,9 @@ A 2 x 2 MANOVA on a clustered-randomized pre/post study of 148 high school stude
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A Sport Education Model intervention improved social adjustment, prosocial behavior, and perceived social efficacy in adolescents more than traditional direct instruction, with low effect sizes](sem-improves-social-adjustment-prosocial-behavior-social-efficacy.md) — the general claim this finding bears on, with the studies behind it
 - [A Sport Education season does not significantly reduce negative approach in high school students](se-no-significant-reduction-negative-approach.md) — reports the opposite
 - [Within-group pre-to-post gains in four sportsmanship orientations occur under Sport Education but not under traditional teaching](se-within-group-gains-four-orientations-tt-null.md) — related
 - [Sportsmanship orientation outcomes do not differ by gender or after-school sport participation in the SE intervention](se-sportsmanship-no-gender-afterschool-effects.md) — related

@@ -43,8 +43,9 @@ Mixed design ANOVA on cloze test scores (max 18) from 30 L2 learners. The enhanc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reading with textual input enhancement yields significantly higher incidental collocation learning gains than reading-only and reading-while-listening](textual-input-enhancement-highest-collocation-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Visual input enhancement did not improve learners' accurate use of past tense in oral production beyond input flood alone.](input-enhancement-no-differential-oral-production-gains.md) — related
 - [Visual input enhancement of Spanish preterit and imperfect forms did not increase L2 learners' attention as measured by eye tracking.](visual-input-enhancement-no-increased-attention-eye-tracking.md) — related
 - [Input flood may be just as salient and beneficial as input enhancement for short, simplified texts.](input-flood-as-salient-as-input-enhancement.md) — related

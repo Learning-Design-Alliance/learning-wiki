@@ -45,6 +45,6 @@ Program description by the author, not an empirical evaluation. The article stat
 
 
 ## Related Claims
-- [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — a broader claim this one bears on
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — a broader claim this one bears on
 - [In a small upper-secondary class, computer simulations held up at least as well as ordinary student experiments on circuit quizzes once deteriorations were taken into account, though the effect may be much weaker than the per-item counting suggests](simulations-hold-up-against-experiments-on-circuit-quizzes.md) — related
 - [Laboratory environments produce a larger creativity effect than ordinary classrooms in robotics education](robotics-creativity-laboratory-vs-classroom.md) — related

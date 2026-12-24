@@ -43,8 +43,9 @@ Descriptive survey analysis of the AI allowability items in the 2023-24 six-scho
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AI-assisted ideation was conditionally acceptable when researchers retained decision-making authority, but problematic when it displaced conceptual labour](conditional-ideation-dialogic-aid-vs-outsourcing.md) — the general claim this finding bears on, with the studies behind it
 - [The most common reported AI chatbot use for school tasks is explaining concepts (81.63%), followed by idea generation (68.65%) and text summarization (59.21%)](ai-chatbot-school-task-use-concept-explanation-most-common.md) — related
 - [Most students favour allowing ChatGPT in assessments if tasks require original thinking or guidance is provided](students-favor-guided-chatgpt-allowed-assessments.md) — related
 - [Random assignment to AI access produces a strong first stage: about 70 percent of treated students use AI, most often to explain concepts](genai-first-stage-usage-patterns.md) — related

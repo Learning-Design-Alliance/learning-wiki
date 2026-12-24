@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Differentiated instruction in a 16-week calculus program produced significantly higher final-exam scores than traditional teaching for Taiwanese college freshmen
-description: Differentiated instruction in a 16-week calculus program produced significantly higher final-exam scores than traditional teaching for Taiwanese college freshmen
+title: "Taiwanese college freshmen given 16 weeks of differentiated calculus instruction scored higher on the final exam than traditionally taught freshmen, but they had also scored much higher on the pre-test (51.70 against 31.03)"
+description: "Taiwanese college freshmen given 16 weeks of differentiated calculus instruction scored higher on the final exam than traditionally taught freshmen, but they had also scored much higher on the pre-test (51.70 against 31.03)"
 id: differentiated-instruction-improves-calculus-achievement-college
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Differentiated instruction in a 16-week calculus program produced significantly higher final-exam scores than traditional teaching for Taiwanese college freshmen
+# Taiwanese college freshmen given 16 weeks of differentiated calculus instruction scored higher on the final exam than traditionally taught freshmen, but they had also scored much higher on the pre-test (51.70 against 31.03)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -43,8 +43,9 @@ Quasi-experimental non-equivalent control group design with 60 Army Academy fres
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher PD on differentiated instruction produced a small significant positive effect on mathematics achievement growth in Year 1 (β = 0.15, p = .007)](pd-differentiation-year1-positive-growth-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students taught under the reformed biochemistry model (stomatology cohorts) earned significantly higher final-exam grades than traditionally taught peers (clinical medicine cohorts) across 2020–2022, with mean differences of 2.76–3.92 points](biochem-reform-higher-exam-scores-three-cohorts.md) — related
 - [Flipped classroom instruction produced significantly higher calculus achievement than traditional instruction in a quasi-experiment at University of Tabuk](flipped-classroom-significant-achievement-gain-tabuk-calculus.md) — related
 - [PBL-DeepSeek students achieve higher theoretical examination scores than traditionally taught students in a glaucoma clerkship](deepseek-pbl-higher-theory-scores-glaucoma.md) — related

@@ -44,15 +44,18 @@ Randomly assigned two-group experiment in which first year industrial trade stud
 
 ## Discussion
 
-
 ## Learner Variables
 - [Working Memory](../learner-variables/working-memory.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](pretraining-improves-transfer.md) — the general claim this finding bears on, with the studies behind it
+
+- [Part-task training produced an overall transfer cost relative to whole-task training](ptt-overall-transfer-cost.md) — the general claim this finding bears on, with the studies behind it
 - [With conceptual material, the isolated-interacting elements condition was superior only at phase 2 for novices (Experiment 3)](exp3-conceptual-material-phase2-superiority.md) — related
 - [Isolated-interacting elements instruction yielded higher instructional efficiency for novices (Experiment 1)](exp1-instructional-efficiency-advantage.md) — related
 - [The review reports that the isolated-elements mixed instructional method benefits novices but the benefit disappears for experienced learners, and that the imagination effect reverses with expertise](expertise-reversal-isolated-elements-and-imagination-review.md) — a broader claim this one bears on
-- [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](part-task-practice-reduces-load-for-novices.md) — a broader claim this one bears on
+- [Learners new to a complex task tend to rate its load or complexity lower when they study its parts before the whole, with mixed results on tests](part-task-practice-reduces-load-for-novices.md) — a broader claim this one bears on
 - [Reviews report that the split-attention benefit for novices reverses into a redundancy effect for more experienced learners: Kalyuga et al. (2003) cite Kalyuga et al. (1998) and Yeung et al. (1998), and Ginns (2006) cites Kalyuga et al. (1998)](expertise-reversal-split-attention-redundancy-review.md) — related
 - [No difference between instructional groups on low-element interactivity knowledge for novices (Experiment 1)](exp1-low-element-knowledge-no-difference.md) — related
 - [Novices in the isolated-interacting elements condition rated mental load lower across both phases (Experiment 1)](exp1-reduced-mental-load-novices.md) — related

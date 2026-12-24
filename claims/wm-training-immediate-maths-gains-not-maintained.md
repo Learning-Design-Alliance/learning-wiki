@@ -62,8 +62,9 @@ Mixed models at 3-month follow-up found the immediate maths gain had dissipated:
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cognitive training produces no far-transfer effect once publication bias and control-group type are corrected for](cognitive-training-far-transfer-null.md) — the general claim this finding bears on, with the studies behind it
 - [Working memory training improves children's working memory performance relative to an adaptive control group, immediately and at 3 months](wm-training-near-transfer-adaptive-control-children.md) — related
 - [Computer-based training reliably improves children's working memory and reasoning, but computerized training has not succeeded in improving 4- to 6-year-olds' inhibitory control](computerized-training-wm-reasoning-not-young-inhibition.md) — related
 - [Near transfer after working memory training is greatest on tasks structurally similar to the training tasks, and metacognitive strategy training extends transfer to the least similar task](near-transfer-depends-on-task-similarity.md) — related

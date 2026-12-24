@@ -43,8 +43,9 @@ Chi-square test of the future-interest item in the 176-child comparison: 'no sta
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student-centered, problem-driven learning has a small, positive, heterogeneous effect on students' motivation compared to teacher-centered instruction (d = 0.498)](problem-driven-learning-small-positive-effect-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [An inquiry-based final project does not measurably change first graders' self-perception of their building abilities](inquiry-final-project-building-confidence-null.md) — related
 - [Participation in an inquiry-based final robotics project is associated with more positive attitudes toward peer collaboration among first graders](inquiry-final-project-peer-collaboration-attitudes.md) — related
 - [First graders in classes with an inquiry-based final project reported higher self-efficacy for real-world problem solving and a more inquiry-oriented view of learning than control classes](inquiry-final-project-real-world-inquiry-mindset.md) — related

@@ -51,7 +51,7 @@ Learners studied and retrieved pairs to one correct recall, then items were assi
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should the gaps expand, stay equal, or contract?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **10 distinct studies** (6 causal, 3 quant-synthesis, 1 review), `q1`–`q4`, 3 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Should the gaps expand, stay equal, or contract?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **12 distinct studies** (7 causal, 3 quant-synthesis, 2 review), `q1`–`q4`, 3 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -65,6 +65,8 @@ Learners studied and retrieved pairs to one correct recall, then items were assi
 | [Cepeda 2006](https://doi.org/10.1037/0033-2909.132.3.354) | q2 · quant-synthesis · r2 | i? | [Expanding interstudy intervals led to better recall than fixed intervals, but conclusions ](expanding-isis-better-than-fixed-tentative.md) (counts against) |
 | [John Duplice 2022](https://doi.org/10.22492/ije.10.1.05) | q2 · causal · r2 | i? | [Uniform two-week spacing between distillations yielded the greatest benefit among the test](two-week-uniform-spacing-greatest-benefit.md) (supports); [Only the Standard two-week-interval treatment showed a statistically significant improveme](standard-two-week-spacing-significant-over-baseline.md) (supports) |
 | [Reddy 2016](https://doi.org/10.1145/2939672.2939850) | q1 · causal · r2 | i? | [Under the mean-recall approximation, the optimal Leitner Queue Network schedule increases ](optimal-leitner-schedule-expands-intervals-between-reviews.md) (qualifies) |
+| [Pyc 2007](https://doi.org/10.3758/bf03192925) | q3 · causal · r2 | i? | [An expanding retrieval schedule (1-5-9) gave no better final recall of word pairs than a f](expanding-not-better-than-fixed-interval.md) (supports) |
+| [Ouhao Chen & Fred Paas & John Sweller 2021](https://doi.org/10.1007/s10648-021-09613-w) | q2 · review · r2 | i? | [Expanding and uniform spaced practice better for long retention intervals; contracting bet](expanding-uniform-spacing-retention-interval-moderator.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Related Claims

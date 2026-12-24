@@ -43,8 +43,9 @@ Re-analyses of data from four recently published studies, each including repeate
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Perceived mental effort has a negative indirect association with learning outcomes, mediated by monitoring judgments (β = -0.05)](mental-effort-indirect-negative-effect-on-outcomes-via-monitoring.md) — the general claim this finding bears on, with the studies behind it
 - [Repeated measures of invested mental effort, perceived task difficulty, interest, and self-assessed understanding differ significantly across measurement points within complex learning tasks and are not adequately represented by their mean](repeated-load-interest-measures-vary-within-complex-tasks.md) — related
 - [The relationship between invested mental effort and self-assessed understanding is weak and inconsistent, with most correlations non-significant and mixed directions](effort-understanding-weak-inconsistent-relationship.md) — related
 - [Prior knowledge and intervention condition predict repeated cognitive load and interest measures: prior knowledge lowers effort and difficulty and raises interest and understanding, and prompting groups perceive tasks as more difficult](prior-knowledge-and-prompting-moderate-load-and-interest.md) — related

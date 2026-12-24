@@ -44,7 +44,8 @@ Ethnographic findings report that an initial imaginary-school activity left chil
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The paper reports that culturally responsive pedagogies are associated with more student engagement, agency, and responsibility for seeking information](crse-pedagogies-engagement-agency-claim.md) — the general claim this finding bears on, with the studies behind it
 - [All families took photographs at each microsite as evidence of their observation, with only one family personalizing photos by including children.](photo-taking-evidence-of-observation.md) — related
 - [Students exposed to robot storytelling report significantly higher enjoyment than students exposed to robot explanation in a 1-week classroom study](robot-storytelling-higher-enjoyment-than-explanation.md) — related

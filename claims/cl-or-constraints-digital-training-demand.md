@@ -48,6 +48,6 @@ Conceptual argument in the Background section, supported by cited literature rat
 ## Related Claims
 - [XR technologies improve surgical skills and procedural accuracy while reducing risks and operating room time (performance expectancy)](xr-improves-surgical-skills-accuracy-reduces-or-time.md) — related
 - [Simulation-based surgical skills are retained for extended periods and transfer to the operating room, per the review's cited studies](simulation-skill-retention-and-or-transfer.md) — related
-- [Simulation-based training translates laparoscopic surgical skills to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — related
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — related
 - [No evidence currently supports transfer of simulator-based VRS training to the operating room](no-evidence-vrs-simulator-transfer-operating-room.md) — related
 - [Six weeks of ex vivo laparoscopic basic-skills simulation training significantly improves residents' GOALS-scored operating-room performance between their first and second laparoscopic cholecystectomy](laparoscopic-simulation-training-improves-goals-performance.md) — related

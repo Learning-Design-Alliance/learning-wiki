@@ -44,8 +44,9 @@ Component analysis of the randomised controlled trial comparing PETT classes to 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](parent-implemented-intervention-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [No reliable effect of offering Parent Academy classes to parents was detected in maths or reading for pupils eligible for free school meals](fsm-subgroup-null-parent-academy.md) — related
 - [No reliable effect of Mind the Gap on attainment was detected for pupils eligible for free school meals or for pupils with low starting scores](mind-the-gap-no-fsm-attainment-effect.md) — related
 - [No reliable effect on pupils' attainment was detected from Mind the Gap's one-day teacher training in metacognition on its own](teacher-training-alone-null-effect.md) — related

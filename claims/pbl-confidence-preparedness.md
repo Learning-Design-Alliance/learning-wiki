@@ -81,8 +81,9 @@ Spearman correlation analysis across both cohorts between self-rated confidence 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student self-assessments correlate moderately with expert ratings, with correlations varying widely across educational contexts](self-assessment-accuracy-correlations-vary-context.md) — the general claim this finding bears on, with the studies behind it
 - [Final-year students report low confidence in prescription writing and feel underprepared for prescribing](students-underprepared-prescription-writing-confidence.md) — related
 - [After quiz implementation, students reported lower agreement with feeling prepared for prescribing and mixed changes in prescribing confidence](confidence-changes-after-quiz-implementation.md) — related
 - [Final-year medical students show a general lack of preparedness, self-confidence, knowledge and skills for prescribing, especially in general and antimicrobial prescribing and pharmacovigilance](final-year-students-insufficient-prescribing-competencies.md) — a broader claim this one bears on

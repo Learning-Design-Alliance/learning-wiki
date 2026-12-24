@@ -47,7 +47,7 @@ Narrative review of prior literature within the theoretical framework section: t
 ## Related Claims
 - [Presentation condition does not differentially affect microstructure comprehension over five weeks, though VNT and NT groups improved while the text-only group did not](mics-pre-post-no-group-differential-effect.md) — related
 - [Social presence from social cues can improve task performance (social facilitation) but may impair performance on complex tasks (social inhibition)](social-facilitation-social-presence-performance.md) — related
-- [Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall](human-embodiment-video-presence-effects.md) — related
+- [Showing the instructor in a video made no reliable difference to learning in most studies, though one small study with very short lectures found higher scores, and learners preferred human to robot presenters](human-embodiment-video-presence-effects.md) — related
 - [Interaction among peers and instructors is found to be crucial for meaningful learning experiences and effectiveness in online learning](interaction-crucial-online-learning-effectiveness.md) — related
 - [The article reports, citing prior studies, that absence of face-to-face interaction between students and instructors negatively affects student performance in online learning](no-face-to-face-interaction-hurts-online-performance.md) — related
 - [Interactive, student-centered online methods are suggested to be preferred over simple provision of online material for asynchronous fruition](interactive-methods-preferred-over-static-material.md) — related

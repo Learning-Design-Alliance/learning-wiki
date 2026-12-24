@@ -43,8 +43,9 @@ RQ1 Pearson correlation tests of group network parameters against grades (Table 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mixed courses show the largest effect among teaching types (ES = 1.34), and effects decline as group size increases beyond 2–3 members](mixed-courses-and-small-groups-strongest-cps-effects.md) — the general claim this finding bears on, with the studies behind it
 - [In online problem-based learning groups, more tutor interaction went with lower grades within most courses but was unrelated to grades across all courses combined](tutor-interaction-parameters-mixed-correlation.md) — related
 - [Students' SNA centrality measures (participation, information exchange, connectedness, social capital) correlate moderately to strongly with grades in online PBL](sna-centrality-correlates-with-pbl-performance.md) — related
 - [An explanatory stepwise regression including student, tutor and group factors explains 75% of grade variance, with interactivity, cohesion and social capital as significant positive predictors](explanatory-regression-explains-grade-variance.md) — related

@@ -43,8 +43,9 @@ Bayesian network meta-analysis of 52 studies; Table 3 lists the MTR combination 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Text structure instruction improves students' expository reading comprehension on proximal measures (average weighted g = 0.57)](tsi-improves-proximal-expository-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Instruction of more strategies did not necessarily produce stronger reading comprehension effects in struggling readers](more-strategies-not-stronger-effects.md) — related
 - [No single reading comprehension strategy proved strongest for struggling readers; taught alone, only main idea and graphic organizers significantly outperformed control](no-single-strongest-strategy.md) — related
 - [Reading comprehension strategy effects for struggling readers were statistically significant only when background knowledge instruction was included](strategy-effects-require-background-knowledge.md) — related

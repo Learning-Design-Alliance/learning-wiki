@@ -45,6 +45,8 @@ Random-effect meta-analysis of 17 group-contrast studies (N = 1,148) computed in
 Problems in the article itself, found on checking this page against it: The article reads I2 = 96.1% as high homogeneity; it is very high heterogeneity, and single-study effects run from d = -1.77 to 5.18, so the pooled d = 1.32 is an average over very different results.
 
 ## Related Claims
+
+- [Incidental vocabulary exposure produces reliable learning, but learners pick up only a small share of the unknown words they meet](incidental-vocabulary-exposure-limited.md) — the general claim this finding bears on, with the studies behind it
 - [Comprehension questions are the most effective extensive reading treatment for vocabulary learning, followed by dictionary usage and vocabulary exercise](comprehension-questions-most-effective-er-treatment.md) — a narrower finding that bears on this claim
 - [Extensive reading produces a huge pre-post improvement in vocabulary learning (d = 3.26), to be interpreted cautiously without control groups](extensive-reading-huge-effect-prepost-contrasts.md) — related
 - [Extensive reading benefits vocabulary learning across all age groups, with the largest effect for children (d = 5.18), though most subgroup estimates rest on very few studies](extensive-reading-vocabulary-across-age-groups.md) — a broader claim this one bears on

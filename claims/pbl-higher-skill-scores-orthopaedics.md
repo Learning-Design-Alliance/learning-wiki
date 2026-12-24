@@ -62,8 +62,9 @@ Meta-analysis of 12 RCTs (N=1090), random effects model with high heterogeneity 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL significantly improves clinical skill scores compared with lecture-based learning in medical education](pbl-improves-clinical-skill-scores-versus-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [PBL teaching yields higher knowledge scores than traditional teaching in orthopaedics education](pbl-higher-knowledge-scores-orthopaedics.md) — related
 - [PBL teaching yields higher total scores than traditional teaching in orthopaedics education](pbl-higher-total-scores-orthopaedics.md) — related
 - [VR teaching yields significantly higher clinical operation scores than traditional teaching in orthopedic education](vr-higher-clinical-operation-scores.md) — related

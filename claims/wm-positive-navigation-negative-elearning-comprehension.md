@@ -43,8 +43,9 @@ Study 2 generalized linear regression (normal distribution, identity link) predi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prior knowledge moderates learning from hypermedia: structured maps and built-in prompts help learners with little of it and make no reliable difference to those with more](learner-characteristics-moderate-hypermedia-effectiveness.md) — the general claim this finding bears on, with the studies behind it
 - [Previous domain knowledge did not affect e-learning text comprehension, directly or as a moderator](previous-knowledge-null-elearning-comprehension.md) — related
 - [Language comprehension and numerical working memory predict comparing decimals to the one-half benchmark](vocabulary-counting-recall-predict-compare-to-half.md) — related
 - [Working memory capacity moderated disfluency effects in one study but not another](wmc-moderates-disfluency-mixed.md) — related

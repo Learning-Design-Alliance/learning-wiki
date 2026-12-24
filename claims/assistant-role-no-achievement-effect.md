@@ -44,8 +44,9 @@ Controlled comparison of posttest scores on the American Language Course Placeme
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — the general claim this finding bears on, with the studies behind it
 - [No group differences on immediate posttests for either feedback type on either measure](no-immediate-posttest-feedback-group-differences.md) — related
 - [Final grades of A or B did not differ between U-Pace and either single-component condition (concept mastery or amplified assistance)](u-pace-grades-no-difference-single-components.md) — related
 - [Paired Reading: no reliable difference in overall reading was detected for Year 7 tutees (-0.02) or Year 9 tutors (-0.06)](paired-reading-no-impact-overall-reading-ability.md) — related

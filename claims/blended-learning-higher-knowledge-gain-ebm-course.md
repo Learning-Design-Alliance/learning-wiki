@@ -43,8 +43,9 @@ Comparative study of two cohorts of first-year postgraduates at a Chinese medica
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one cluster trial of 147 third-year medical students, blended and didactic teaching of evidence-based medicine showed no reliable difference on the Berlin Questionnaire a month later](bl-vs-dl-no-competency-difference-berlin.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students taught histology with a flipped-classroom blended model scored significantly higher on the end-of-course exam than students taught conventionally in a randomized trial](flipped-classroom-higher-histology-exam-scores.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — a broader claim this one bears on
 - [Flipped classroom and lecture-based teaching showed no significant difference in learning scores](fc-vs-lbt-no-learning-difference.md) — reports the opposite

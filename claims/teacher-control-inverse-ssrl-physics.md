@@ -43,8 +43,9 @@ The primer reports a study conducted in high school physics classrooms finding "
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher-supported learning scaffolds show the largest effect (ES = 0.92), and longer intervention durations yield larger effects](teacher-scaffolds-and-longer-duration-stronger-cps-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — related
 - [Homogeneous problem perceptions predict better regulation outcomes in collaborative groups](homogeneous-problem-perceptions-predict-regulation-success.md) — related
 - [Only students receiving SSRL and co-regulation support achieved superior performance in collaborative programming activities](ssrl-support-collaborative-activity-performance.md) — related

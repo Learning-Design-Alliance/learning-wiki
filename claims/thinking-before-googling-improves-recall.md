@@ -48,7 +48,7 @@ Randomized two-condition experiment with 104 undergraduates (52 per group) searc
 - [Generating answers before searching raises pre-search curiosity, but the group difference disappears after the search](answer-first-raises-pre-search-curiosity.md) — related
 - [Answer-first searching produced no significant group differences in cognitive self-esteem or performance and study time estimations](no-group-differences-metacognitive-judgments.md) — related
 - [Correlates of recall diverge by condition: search performance and prior knowledge predict recall only in the thinking-before-googling group, while metacognitive and motivational correlates emerge only in the googling-only group](recall-correlates-diverge-by-condition.md) — related
-- [Pretesting enhances learning](pretesting-enhances-learning.md) — related
+- [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](pretesting-enhances-learning.md) — related
 - [Pretesting before instruction enhances learning of subsequently presented material even when pretest answers are wrong, with multiple-choice pretesting more effective than cued-recall pretesting](pretesting-enhances-learning-mc-beats-cued-recall.md) — related
 - [A 10-minute pre-testing review improves multiple-choice performance in all three learning conditions](pre-testing-review-additive-benefit.md) — related
 - [Students who first answered without ESR eGUIDE improved significantly when subsequently using it](eguide-improvement-after-unaided-first-set.md) — related

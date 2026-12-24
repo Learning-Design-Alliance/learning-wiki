@@ -62,8 +62,9 @@ Item-level ANOVAs (Table 2): anxiety item F = 8.05* favoured nursing home; learn
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Medical students perceive standardized patients as more authentic than virtual patients across realness, involvement, and spatial presence in performance-based assessment](sps-higher-perceived-authenticity-than-vps.md) — the general claim this finding bears on, with the studies behind it
 - [Only students interacting with a real nursing home resident reported increased empathy after the placement; the two simulated conditions did not](empathy-gain-only-traditional-placement.md) — possibly the same claim (merge candidate)
 - [Students evaluated the traditional nursing home placement more favourably than the virtual patient placement, and the standardised patient placement more favourably than the virtual one](placement-evaluations-favour-traditional-over-virtual.md) — related
 - [Speech pathology students rated their communication skill, knowledge and confidence higher after a single conversational placement of up to 30 minutes, whether the partner was a nursing home resident, an actor or a virtual patient](single-conversational-placement-raises-communication-self-efficacy.md) — related

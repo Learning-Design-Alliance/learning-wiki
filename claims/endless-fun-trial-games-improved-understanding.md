@@ -43,6 +43,7 @@ Authors' report of informal trial games with volunteer graduate and undergraduat
 
 ## Discussion
 
-
 ## Related Claims
+
+- [All scaffolding conditions show significant pre-to-post learning gains in quantum technology concepts in the serious game Qookies](qookies-significant-learning-gains-all-groups.md) — the general claim this finding bears on, with the studies behind it
 - [VSG students reported predominantly positive views of the game, with technical glitches the most common criticism](vsg-student-opinions-positive-with-technical-glitches.md) — related

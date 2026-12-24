@@ -46,6 +46,6 @@ Authors' didactical interpretation (type e) in section 4, grounded in the Potsda
 
 ## Related Claims
 - [Many secondary school students hold a deterministic view of light, associating particle paths with light particles](students-deterministic-light-conceptions.md) — related
-- [Alternative conceptions persist alongside scientific conceptions and resist change even after instruction](alternative-conceptions-persist-coexist.md) — a broader claim this one bears on
+- [A theoretical review of earlier behavioural and brain-imaging work argues that learning science suppresses earlier intuitions rather than replacing them](alternative-conceptions-persist-coexist.md) — a broader claim this one bears on
 - [Students investigated in optics often construct hybrid models of light lacking distinction between different models](students-hybrid-light-models.md) — related
 - [Peer interaction can produce regression in understanding, as one student adopted a more naive current-flow model from a classmate](peer-transmission-naive-model.md) — related

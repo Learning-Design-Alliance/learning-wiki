@@ -42,6 +42,18 @@ The review's synthesis of experimental studies on classic stories reports that o
 
 > "However, the empirical evidence for the direct socialization effect of narrative fiction on sociomoral development is weak and inconsistent. Most studies have focused on the effects of narrative fiction on honesty and generosity in young children."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do moral stories and exemplars change how learners behave?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Luciano Gasser · Yvonne Dammert · P. Karen Murphy 2022](https://doi.org/10.1007/s10648-022-09667-4) | q2 · review · r3 | i? | this claim |
+| [Liang 2025](https://doi.org/10.3390/bs15020178) | q3 · causal · r2 | i? | [Moral stories emphasizing negative consequences of lying did not significantly affect hone](negative-consequence-moral-stories-no-honesty-effect.md) (supports); [Adapting the same story to emphasize negative consequences of lying eliminated the honesty](adapted-negative-ending-story-no-honesty-effect.md) (supports); [Moral stories emphasizing positive consequences of honesty significantly promote honest be](positive-consequence-moral-stories-promote-child-honesty.md) (qualifies) |
+| [Han H 2017](https://doi.org/10.3389/fpsyg.2017.00283) | q3 · causal · r2 | i2 | [Stories of attainable moral exemplars increased undergraduates' voluntary service engageme](attainable-exemplars-increase-service-engagement-lab.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

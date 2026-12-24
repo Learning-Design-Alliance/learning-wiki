@@ -60,6 +60,19 @@ Third interview item in the same 176-child comparison: the final-project group w
 
 > "and endorse an inquiry-oriented approach to learning over simply receiving answers (χ2(1, N = 176) = 6.65, p = 0.010)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do real-world projects make learners more confident in what they can do?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 qualitative), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Rina Zviel-Girshin and Nathan Rosenberg 2025](https://doi.org/10.3390/educsci15101404) | q3 · causal · r2 | i? | this claim |
+| [selfefficacy-yahaira](https://doi.org/10.51388/20.500.12265/217) | q2 · qualitative · r? | i? | [Authors of a project report say that one student's podcasting project in the Learning Stud](authentic-projects-build-career-self-efficacy.md) (supports) |
+| [Mishra I and Orosz G 2026](https://doi.org/10.3389/feduc.2026.1695476) | q3 · causal · r1 | i? | [A single-item confidence measure did not differ significantly between the Project-Based an](pbl-vs-sbl-confidence-no-significant-difference.md) (counts against) |
+| [Assylzhan Yessimbekova 2025](https://doi.org/10.3389/feduc.2025.1620642) | q3 · causal · r2 | i3; i2; i1 | [Student-teachers in a school-based service-learning project report lower self-efficacy for](project-service-learning-lower-self-efficacy-instruction-engagement.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -71,4 +84,4 @@ Third interview item in the same 176-child comparison: the final-project group w
 - [Girls in classes with an inquiry-based final robotics project reported higher problem-solving self-efficacy than control-class girls, while boys showed no significant difference](gender-moderation-inquiry-robotics-gains.md) — related
 - [Most students (71–83%) experienced working more on real-world problems in CCS projects than in everyday school (33–44%), while collaboration showed no significant distinction from everyday schoolwork](ccs-real-world-problem-solving-distinct-collaboration-not.md) — related
 - [Spontaneous responsiveness to real-world events in PBL can deepen student-directed inquiry beyond what designed curriculum achieves](spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry.md) — related
-- [Authentic, challenging projects in the Learning Studio developed students' self-efficacy for future careers](authentic-projects-build-career-self-efficacy.md) — related
+- [Authors of a project report say that one student's podcasting project in the Learning Studio helped develop her self-efficacy and her belief that she could succeed as a podcaster](authentic-projects-build-career-self-efficacy.md) — related

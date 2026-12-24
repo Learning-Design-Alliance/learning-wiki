@@ -46,4 +46,6 @@ Independent-samples t-test comparison in a quasi-experimental post-test-only non
 Problems in the article itself, found on checking this page against it: The self-confidence t-test cannot be right: the printed means, SDs, confidence interval (5.78 to 11.24) and d = 1.05 imply t of about 6.2, not t(135) = 3.64.
 
 ## Related Claims
+
+- [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Undergraduate nursing students who received structured peer tutoring reported significantly higher academic self-confidence than students receiving lectures only (Cohen's d = 1.05)](peer-tutoring-higher-academic-self-confidence-nursing.md) — related

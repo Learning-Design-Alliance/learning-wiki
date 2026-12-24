@@ -1,0 +1,1436 @@
+# Alfieri, Brooks, Aldrich & Tenenbaum (2011): two meta-analyses of discovery-based instruction, unassisted
+# discovery against explicit instruction and enhanced discovery against other instruction.
+#
+# Read from the author manuscript in the Surrey repository, not the journal's typeset version, so wording and
+# number formats differ slightly from quotations taken from the published article.
+#
+# Signs are as printed: negative favours the comparison instruction, positive favours discovery. The moderator
+# results treat comparisons as independent, which the article says violates independence.
+#
+# The k column of Tables 4 to 14 is recorded as printed, but it runs one short of the number of comparisons in each
+# level (the three age groups sum to 577 of 580; Table 12 even prints k = 0 for a row with an estimate). The
+# article does not explain this. Two printed inconsistencies are noted on the observations they touch: the post hoc
+# Q for acquisition against post-test scores, and the direction of the self-rating contrast.
+
+schema_version: 2
+study:
+  key: alfieri-2011
+  citation: Alfieri, L., Brooks, P. J., Aldrich, N. J., & Tenenbaum, H. R. (2011). Does discovery-based instruction
+    enhance learning? Journal of Educational Psychology, 103(1), 1–18.
+  doi: 10.1037/a0021017
+  design:
+    family: meta-analysis
+    design_detail: 'Two meta-analyses: unassisted discovery against explicit instruction (580 comparisons, 108 studies)
+      and enhanced discovery against other instruction (360 comparisons, 56 studies). Each run at the level of studies
+      and of comparisons; every moderator except publication rank was tested on comparisons.'
+    preregistration:
+      status: unreported
+  synthesis:
+    model: Random-effects models, Comprehensive Meta-analysis Version 2; fixed-effect results also printed for the
+      overall effects
+    heterogeneity_statistic: Q
+    search:
+      databases:
+      - PsycINFO
+      - ERIC
+      - Dissertation Abstracts International
+      records_included: 164
+    inclusion:
+    - 'First meta-analysis: a direct test of explicit instruction against unassisted discovery, meaning no guidance
+      or feedback during the task'
+    - 'Second meta-analysis: a discovery condition given guidance in the task, with a comparison condition'
+    exclusion:
+    - Unclear statistical information or qualitative data alone, after asking the authors
+    - Conditions that were fundamentally different or equivocated before testing
+    data_handling:
+    - Effect sizes entered as g and reported as Cohen’s d as calculated by the program
+    - Negative values favour the compared instruction, positive values favour discovery
+    - Overall kappa of 0.87 for the coding of moderators, disagreements resolved by discussion
+    - Post hoc alphas adjusted for the number of comparisons
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+appears_in:
+- claim: age-moderates-discovery-effects
+  bearing: supports
+  anchor: alfieri-2011
+- claim: dependent-measure-moderates-discovery-effects
+  bearing: supports
+  anchor: alfieri-2011
+- claim: domain-moderates-unassisted-discovery-deficit
+  bearing: supports
+  anchor: alfieri-2011
+- claim: enhanced-discovery-beats-other-instruction
+  bearing: supports
+  anchor: alfieri-2011
+- claim: minimal-guidance-less-effective-for-novices
+  bearing: qualifies
+  anchor: alfieri-et-al-2011
+- claim: worked-examples-largest-advantage-over-unassisted-discovery
+  bearing: supports
+  anchor: alfieri-2011
+evidence_base:
+  unit: studies
+  size:
+    value: 164
+    unit: studies
+  additional_sizes:
+  - value: 108
+    unit: studies
+    note: unassisted discovery against explicit instruction
+  - value: 580
+    unit: comparisons
+    note: unassisted discovery against explicit instruction
+  - value: 56
+    unit: studies
+    note: enhanced discovery against other instruction
+  - value: 360
+    unit: comparisons
+    note: enhanced discovery against other instruction
+  - value: 5226
+    unit: participants
+    note: N of the unassisted discovery analysis at the level of studies (Table 2)
+  - value: 4243
+    unit: participants
+    note: N of the enhanced discovery analysis at the level of studies (Table 2)
+  population:
+    description: Children, adolescents and adults in studies of learning tasks across six domains. Prior knowledge
+      was not coded.
+    age_or_stage: Coded as children, adolescents and adults, by mean age or grade level
+    age: unreported
+  context:
+    setting: Published articles, book chapters, dissertations and unpublished works on instruction in mathematics,
+      computer skills, science, problem solving, physical and motor skills, and verbal and social skills.
+  variation:
+  - dimension: Domain
+    distribution: Mathematics, computer skills, science, problem solving, physical/motor skills, verbal/social skills
+  - dimension: Dependent measure
+    distribution: Post-test, acquisition, reaction time, self-ratings, peer ratings, mental effort or load
+  arms:
+  - id: unassisted-discovery
+    description: 'Learning with no guidance or feedback during the task: teaching oneself, practice problems, invention,
+      simulation, or work with a naïve peer.'
+    elements:
+    - term: unassisted discovery
+      anchors:
+      - theories/discovery-learning-induction-errorful-framework
+  - id: explicit-instruction
+    description: 'More explicit instruction of any kind: direct teaching, feedback, worked examples, explanations
+      provided; also a few conditions with no exposure.'
+  - id: direct-teaching
+    description: Explicit teaching of strategies, procedures, concepts or rules by lecture, model or demonstration,
+      or structured problem solving.
+    elements:
+    - term: direct teaching
+      anchors:
+      - elements/direct-instruction
+  - id: feedback
+    description: Instruction in which experimenters responded to learners’ progress with hints, cues or objectives.
+    elements:
+    - term: feedback
+      anchors:
+      - elements/feedback
+  - id: worked-examples
+    description: Provided solutions to problems similar to the targets.
+    elements:
+    - term: worked examples
+      anchors:
+      - elements/worked-examples
+  - id: enhanced-discovery
+    description: 'Discovery with guidance built in: generation, elicited explanation or guided discovery.'
+  - id: generation
+    description: Learners generate rules, strategies, images or answers to questions.
+    elements:
+    - term: generation
+      anchors:
+      - elements/generation
+  - id: elicited-explanation
+    description: Learners explain part of the task or material to themselves or to the experimenter.
+    elements:
+    - term: elicited explanation
+      anchors:
+      - elements/self-explanation
+  - id: guided-discovery
+    description: Instructional guidance (scaffolding) or regular feedback at each stage of the task.
+    elements:
+    - term: guided discovery
+      anchors:
+      - elements/guided-discovery
+  - id: other-instruction
+    description: 'Any other instruction: direct teaching, worked examples, explanations provided, unassisted discovery
+      or textbook study, or pre- and post-tests only.'
+comparisons:
+- id: unassisted-vs-explicit
+  kind: between-groups
+  index_arm: unassisted-discovery
+  reference_arm: explicit-instruction
+  description: Unassisted discovery against more explicit instruction of any kind; negative favours explicit instruction.
+- id: enhanced-vs-other
+  kind: between-groups
+  index_arm: enhanced-discovery
+  reference_arm: other-instruction
+  description: Enhanced discovery against any other instruction, including unassisted discovery and textbook study;
+    positive favours enhanced discovery.
+- id: c-unassisted-children
+  kind: between-groups
+  index_arm: unassisted-discovery
+  reference_arm: explicit-instruction
+  description: Children (12 years or younger, or up to sixth grade) only.
+- id: c-unassisted-adolescents
+  kind: between-groups
+  index_arm: unassisted-discovery
+  reference_arm: explicit-instruction
+  description: Adolescents (13 to 17 years, or seventh to twelfth grade) only.
+- id: c-unassisted-adults
+  kind: between-groups
+  index_arm: unassisted-discovery
+  reference_arm: explicit-instruction
+  description: Adults (18 years or older) only.
+- id: c-unassisted-verbal-social
+  kind: between-groups
+  index_arm: unassisted-discovery
+  reference_arm: explicit-instruction
+  description: Verbal and social skills only.
+- id: c-unassisted-math
+  kind: between-groups
+  index_arm: unassisted-discovery
+  reference_arm: explicit-instruction
+  description: Mathematics and numbers only.
+- id: c-unassisted-vs-direct-teaching
+  kind: between-groups
+  index_arm: unassisted-discovery
+  reference_arm: direct-teaching
+  description: Unassisted discovery against direct teaching.
+- id: c-unassisted-vs-feedback
+  kind: between-groups
+  index_arm: unassisted-discovery
+  reference_arm: feedback
+  description: Unassisted discovery against instruction with feedback.
+- id: c-unassisted-vs-worked-examples
+  kind: between-groups
+  index_arm: unassisted-discovery
+  reference_arm: worked-examples
+  description: Unassisted discovery against worked examples.
+- id: c-unassisted-post-test
+  kind: between-groups
+  index_arm: unassisted-discovery
+  reference_arm: explicit-instruction
+  description: Post-test measures only.
+- id: c-unassisted-acquisition
+  kind: between-groups
+  index_arm: unassisted-discovery
+  reference_arm: explicit-instruction
+  description: Acquisition measures only.
+- id: c-enhanced-generation
+  kind: between-groups
+  index_arm: generation
+  reference_arm: other-instruction
+  description: Generation conditions only.
+- id: c-enhanced-elicited-explanation
+  kind: between-groups
+  index_arm: elicited-explanation
+  reference_arm: other-instruction
+  description: Elicited explanation conditions only.
+- id: c-enhanced-guided-discovery
+  kind: between-groups
+  index_arm: guided-discovery
+  reference_arm: other-instruction
+  description: Guided discovery conditions only.
+- id: c-enhanced-children
+  kind: between-groups
+  index_arm: enhanced-discovery
+  reference_arm: other-instruction
+  description: Children only.
+- id: c-enhanced-adolescents
+  kind: between-groups
+  index_arm: enhanced-discovery
+  reference_arm: other-instruction
+  description: Adolescents only.
+- id: c-enhanced-adults
+  kind: between-groups
+  index_arm: enhanced-discovery
+  reference_arm: other-instruction
+  description: Adults only.
+- id: c-enhanced-post-test
+  kind: between-groups
+  index_arm: enhanced-discovery
+  reference_arm: other-instruction
+  description: Post-test measures only.
+- id: c-enhanced-acquisition
+  kind: between-groups
+  index_arm: enhanced-discovery
+  reference_arm: other-instruction
+  description: Acquisition measures only.
+- id: c-enhanced-reaction-time
+  kind: between-groups
+  index_arm: enhanced-discovery
+  reference_arm: other-instruction
+  description: Reaction-time measures only.
+- id: c-enhanced-self-rating
+  kind: between-groups
+  index_arm: enhanced-discovery
+  reference_arm: other-instruction
+  description: Self-rating measures only.
+- id: c-enhanced-vs-worked-examples
+  kind: between-groups
+  index_arm: enhanced-discovery
+  reference_arm: worked-examples
+  description: Enhanced discovery against worked examples.
+observations:
+- id: unassisted-overall-comparisons
+  sample:
+    value: 580
+    unit: comparisons
+  comparison_ref: unassisted-vs-explicit
+  outcome:
+    construct: Learning outcome, all measures pooled
+    source_language: learning outcomes
+    measure: Post-test, acquisition, reaction-time, self-rating, peer-rating and mental-effort measures of the primary
+      studies
+    scale: standardised mean difference; positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: -0.38
+    ci_lower: -0.44
+    ci_upper: -0.31
+    interval_type: confidence
+    k:
+      value: 580
+      unit: comparisons
+    p_value: <.001
+    statistic: Z = -11.40
+    model: Random effects, comparisons as the unit of analysis
+    heterogeneity:
+      statistic: Q
+      value: 3490.42
+      interpretation: df = 579, p printed as 0.00 (from the fixed-effect row of Table 2)
+    publication_bias:
+      method: Failsafe N at alpha .05, two-tailed
+      finding: 3,588 unpublished studies would be needed to make the effect nonsignificant
+    descriptives: N = 25,986
+    note: Comparisons are treated as independent although many share a sample.
+  moderators:
+    reported:
+    - variable: Age of participants
+      relationship: Significant, Q(2) = 12.29; the deficit of unassisted discovery was larger for adolescents than
+        for adults
+      source_quote: "for adolescents (d = -.53) was significantly greater than the mean effect size for adults (d\
+        \ = -.26), \nQ (1) = 10.41, p = .001."
+    - variable: Domain
+      relationship: Significant; the deficit was largest for verbal and social skills
+      source_quote: The domain was also found to moderate effect sizes, Q (5) = 91.75, p < .001.
+    - variable: Dependent measure
+      relationship: Significant; the deficit was larger on acquisition scores than on post-tests, time to solution
+        and self-ratings
+      source_quote: "The type of dependent variable was also found to moderate the findings, \nQ (5) = 37.38, p\
+        \ < .001."
+    - variable: Type of explicit instruction compared
+      relationship: Significant; the deficit was larger against worked examples than against direct teaching
+      source_quote: "The type of explicit condition moderated the \nfindings, Q (5) = 32.31, p < .001."
+    - variable: Type of unassisted discovery
+      relationship: Significant overall, but no pair of types differed reliably
+      source_quote: "The type of unassisted-discovery condition moderated the findings, Q (4) = 10.02, p < \n.05,\
+        \ but post-hoc comparisons failed to reveal any reliable differences."
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: "Random effects analyses of 580 comparisons revealed that outcomes were \nfavorable for explicit\
+    \ instruction when compared to unassisted discovery under most conditions, \nd = -.38 (95% CI = -.44/-.31)."
+  source_location: Abstract; Table 2
+- id: unassisted-overall-studies
+  sample:
+    value: 108
+    unit: studies
+  comparison_ref: unassisted-vs-explicit
+  outcome:
+    construct: Learning outcome, all measures pooled
+    source_language: learning outcomes
+    measure: Post-test, acquisition, reaction-time, self-rating, peer-rating and mental-effort measures of the primary
+      studies
+    scale: standardised mean difference; positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: -0.38
+    ci_lower: -0.5
+    ci_upper: -0.25
+    interval_type: confidence
+    k:
+      value: 108
+      unit: studies
+    p_value: <.001
+    statistic: Z = -5.69
+    model: Random effects, studies as the unit of analysis
+    heterogeneity:
+      statistic: Q
+      value: 522.11
+      interpretation: df = 107, p < .001; highly heterogeneous
+    publication_bias:
+      method: Failsafe N at alpha .05, two-tailed
+      finding: 3,551 unpublished studies would be needed; effects were larger in first-tier journals (d = -.67)
+        than second-tier (d = -.24), and not significant in book chapters or unpublished works
+    descriptives: N = 5,226
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: "With the random effects analysis, the \n108 studies had a mean effect size of d = -.38 (95% CI\
+    \ = -.50/-.25)"
+  source_location: Results, Unassisted Discovery, Overall Effects
+- id: unassisted-children
+  sample:
+    value: 163
+    unit: comparisons
+  comparison_ref: c-unassisted-children
+  outcome:
+    construct: Learning outcome, all measures pooled
+    source_language: learning outcomes
+    measure: Post-test, acquisition, reaction-time, self-rating, peer-rating and mental-effort measures of the primary
+      studies
+    scale: standardised mean difference; positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: -0.44
+    ci_lower: -0.56
+    ci_upper: -0.32
+    interval_type: confidence
+    k:
+      value: 163
+      unit: comparisons
+    p_value: <.01
+    statistic: Z = -7.11
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 8,784
+    note: 'The printed k is one less than the number of comparisons: across the levels of a moderator the k column
+      sums to the total minus the number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Children -.44 [-.56, -.32] -7.11** 163 8,784
+  source_location: Table 5
+- id: unassisted-adolescents
+  sample:
+    value: 148
+    unit: comparisons
+  comparison_ref: c-unassisted-adolescents
+  outcome:
+    construct: Learning outcome, all measures pooled
+    source_language: learning outcomes
+    measure: Post-test, acquisition, reaction-time, self-rating, peer-rating and mental-effort measures of the primary
+      studies
+    scale: standardised mean difference; positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: -0.53
+    ci_lower: -0.66
+    ci_upper: -0.4
+    interval_type: confidence
+    k:
+      value: 148
+      unit: comparisons
+    p_value: <.01
+    statistic: Z = -8.01
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 5,556
+    interpretation: Larger than for adults, Q(1) = 10.41, p = .001; not different from children, Q = 1.51.
+    note: 'The printed k is one less than the number of comparisons: across the levels of a moderator the k column
+      sums to the total minus the number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Adolescents -.53 [-.66, -.40] -8.01** 148 5,556
+  source_location: Table 5
+- id: unassisted-adults
+  sample:
+    value: 266
+    unit: comparisons
+  comparison_ref: c-unassisted-adults
+  outcome:
+    construct: Learning outcome, all measures pooled
+    source_language: learning outcomes
+    measure: Post-test, acquisition, reaction-time, self-rating, peer-rating and mental-effort measures of the primary
+      studies
+    scale: standardised mean difference; positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: -0.26
+    ci_lower: -0.35
+    ci_upper: -0.16
+    interval_type: confidence
+    k:
+      value: 266
+      unit: comparisons
+    p_value: <.01
+    statistic: Z = -5.28
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 11,646
+    note: 'The printed k is one less than the number of comparisons: across the levels of a moderator the k column
+      sums to the total minus the number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Adults -.26 [-.35, -.16] -5.28** 266 11,646
+  source_location: Table 5
+- id: unassisted-verbal-social
+  sample:
+    value: 87
+    unit: comparisons
+  comparison_ref: c-unassisted-verbal-social
+  outcome:
+    construct: Learning outcome, all measures pooled
+    source_language: learning outcomes
+    measure: Post-test, acquisition, reaction-time, self-rating, peer-rating and mental-effort measures of the primary
+      studies
+    scale: standardised mean difference; positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: -0.95
+    ci_lower: -1.11
+    ci_upper: -0.79
+    interval_type: confidence
+    k:
+      value: 87
+      unit: comparisons
+    p_value: <.01
+    statistic: Z = -11.66
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 5,164
+    interpretation: Larger than in every other domain at the adjusted alpha of .003.
+    note: 'The printed k is one less than the number of comparisons: across the levels of a moderator the k column
+      sums to the total minus the number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Verbal/social skills -.95 [-1.11, -.79] -11.66** 87 5,164
+  source_location: Table 4
+- id: unassisted-math
+  sample:
+    value: 129
+    unit: comparisons
+  comparison_ref: c-unassisted-math
+  outcome:
+    construct: Learning outcome, all measures pooled
+    source_language: learning outcomes
+    measure: Post-test, acquisition, reaction-time, self-rating, peer-rating and mental-effort measures of the primary
+      studies
+    scale: standardised mean difference; positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: -0.16
+    ci_lower: -0.3
+    ci_upper: -0.03
+    interval_type: confidence
+    k:
+      value: 129
+      unit: comparisons
+    p_value: <.05
+    statistic: Z = -2.38
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 6,639
+    note: 'The printed k is one less than the number of comparisons: across the levels of a moderator the k column
+      sums to the total minus the number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Math/numbers -.16 [-.30, -.03] -2.38* 129 6,639
+  source_location: Table 4
+- id: unassisted-vs-direct-teaching
+  sample:
+    value: 272
+    unit: comparisons
+  comparison_ref: c-unassisted-vs-direct-teaching
+  outcome:
+    construct: Learning outcome, all measures pooled
+    source_language: learning outcomes
+    measure: Post-test, acquisition, reaction-time, self-rating, peer-rating and mental-effort measures of the primary
+      studies
+    scale: standardised mean difference; positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: -0.29
+    ci_lower: -0.38
+    ci_upper: -0.2
+    interval_type: confidence
+    k:
+      value: 272
+      unit: comparisons
+    p_value: <.001
+    statistic: Z = -6.10
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 14,145
+    note: 'The printed k is one less than the number of comparisons: across the levels of a moderator the k column
+      sums to the total minus the number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Direct teaching -.29 [-.38, -.20] -6.10** 272 14,145
+  source_location: Table 8
+- id: unassisted-vs-feedback
+  sample:
+    value: 74
+    unit: comparisons
+  comparison_ref: c-unassisted-vs-feedback
+  outcome:
+    construct: Learning outcome, all measures pooled
+    source_language: learning outcomes
+    measure: Post-test, acquisition, reaction-time, self-rating, peer-rating and mental-effort measures of the primary
+      studies
+    scale: standardised mean difference; positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: -0.46
+    ci_lower: -0.64
+    ci_upper: -0.29
+    interval_type: confidence
+    k:
+      value: 74
+      unit: comparisons
+    p_value: <.001
+    statistic: Z = -5.11
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 2,578
+    note: 'The printed k is one less than the number of comparisons: across the levels of a moderator the k column
+      sums to the total minus the number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Feedback -.46 [-.64, -.29] -5.11** 74 2,578
+  source_location: Table 8
+- id: unassisted-vs-worked-examples
+  sample:
+    value: 150
+    unit: comparisons
+  comparison_ref: c-unassisted-vs-worked-examples
+  outcome:
+    construct: Learning outcome, all measures pooled
+    source_language: learning outcomes
+    measure: Post-test, acquisition, reaction-time, self-rating, peer-rating and mental-effort measures of the primary
+      studies
+    scale: standardised mean difference; positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: -0.63
+    ci_lower: -0.76
+    ci_upper: -0.5
+    interval_type: confidence
+    k:
+      value: 150
+      unit: comparisons
+    p_value: <.001
+    statistic: Z = -9.70
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 5,319
+    interpretation: Larger deficit than against direct teaching, Q(1) = 18.98, p < .001; a comparison between sets
+      of studies, not within them.
+    note: 'The printed k is one less than the number of comparisons: across the levels of a moderator the k column
+      sums to the total minus the number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Worked examples -.63 [-.76, -.50] -9.70** 150 5,319
+  source_location: Table 8
+- id: unassisted-post-test
+  sample:
+    value: 430
+    unit: comparisons
+  comparison_ref: c-unassisted-post-test
+  outcome:
+    construct: Learning on post-tests
+    source_language: post-test scores
+    measure: Assessments given after the learning phase, including improvement scores
+    scale: standardised mean difference, coded so that positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: -0.35
+    ci_lower: -0.42
+    ci_upper: -0.28
+    interval_type: confidence
+    k:
+      value: 430
+      unit: comparisons
+    p_value: <.001
+    statistic: Z = -9.30
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 20,070
+    note: 'The printed k is one less than the number of comparisons: across the levels of a moderator the k column
+      sums to the total minus the number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Post-test scores -.35 [-.42, -.28] -9.30** 430 20,070
+  source_location: Table 6
+- id: unassisted-acquisition
+  sample:
+    value: 54
+    unit: comparisons
+  comparison_ref: c-unassisted-acquisition
+  outcome:
+    construct: Performance during learning
+    source_language: acquisition scores
+    measure: Learning, success or errors during the learning phase
+    scale: standardised mean difference, coded so that positive favours discovery
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: -0.95
+    ci_lower: -1.16
+    ci_upper: -0.74
+    interval_type: confidence
+    k:
+      value: 54
+      unit: comparisons
+    p_value: <.001
+    statistic: Z = -8.93
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 2,059
+    interpretation: Larger deficit than on post-tests (p < .001).
+    note: 'The contrast with post-tests is Q(1) = 31.41 in the text and 28.14 in Table 6. The printed k is one less
+      than the number of comparisons: across the levels of a moderator the k column sums to the total minus the
+      number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Acquisition scores -.95 [-1.16, -.74] -8.93** 54 2,059
+  source_location: Table 6
+- id: enhanced-overall-comparisons
+  sample:
+    value: 360
+    unit: comparisons
+  comparison_ref: enhanced-vs-other
+  outcome:
+    construct: Learning outcome, all measures pooled
+    source_language: learning outcomes
+    measure: Post-test, acquisition, reaction-time, self-rating, peer-rating and mental-effort measures of the primary
+      studies
+    scale: standardised mean difference; positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: 0.3
+    ci_lower: 0.23
+    ci_upper: 0.36
+    interval_type: confidence
+    k:
+      value: 360
+      unit: comparisons
+    p_value: <.001
+    statistic: Z = 9.12
+    model: Random effects, comparisons as the unit of analysis
+    heterogeneity:
+      statistic: Q
+      value: 2037.19
+      interpretation: df = 359, p printed as 0.00 (from the fixed-effect row of Table 2)
+    publication_bias:
+      method: Failsafe N at alpha .05, two-tailed
+      finding: 4,138 unpublished studies would be needed to make the effect nonsignificant
+    descriptives: N = 25,925
+    note: Comparisons are treated as independent although many share a sample.
+  moderators:
+    reported:
+    - variable: Type of enhanced discovery
+      relationship: Significant; guided discovery and elicited explanation were favourable, generation was not
+      source_quote: "65.00, p < .001. Table 13 shows that elicited explanation (d = .36) and guided discovery (d\
+        \ = .50) \nfavored enhanced discovery whereas generation (d = -.15) favored other instructional methods."
+    - variable: Age of participants
+      relationship: Significant; the benefit was larger for adults than for children
+      source_quote: "revealed that the mean effect size for adults was significantly greater than the effect size\
+        \ for \nchildren, Q (1) = 7.64, p < .01."
+    - variable: Domain
+      relationship: Significant; largest for physical and motor skills and computer skills
+      source_quote: Domain was also found to moderate the findings, Q (5) = 65.53, p < .001.
+    - variable: Dependent measure
+      relationship: Significant; reversed on reaction times
+      source_quote: variable was found to moderate the findings, Q (4) = 64.60, p < .001.
+    - variable: Type of comparison condition
+      relationship: Not a significant moderator, Q(4) = 9.12, p = .06
+      source_quote: "the type of comparison condition failed to moderate the \nfindings, Q (4) = 9.12, p = .06,\
+        \ n.s."
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: "analyses of 360 comparisons revealed that outcomes \nwere favorable for enhanced discovery when\
+    \ compared to other forms of instruction, d = .30 \n(95% CI = .23/.36)."
+  source_location: Abstract; Table 2
+- id: enhanced-overall-studies
+  sample:
+    value: 56
+    unit: studies
+  comparison_ref: enhanced-vs-other
+  outcome:
+    construct: Learning outcome, all measures pooled
+    source_language: learning outcomes
+    measure: Post-test, acquisition, reaction-time, self-rating, peer-rating and mental-effort measures of the primary
+      studies
+    scale: standardised mean difference; positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: 0.3
+    ci_lower: 0.15
+    ci_upper: 0.44
+    interval_type: confidence
+    k:
+      value: 56
+      unit: studies
+    p_value: <.001
+    statistic: Z = 4.10
+    model: Random effects, studies as the unit of analysis
+    heterogeneity:
+      statistic: Q
+      value: 260.14
+      interpretation: df = 55, p < .001; highly heterogeneous
+    publication_bias:
+      method: Failsafe N at alpha .05, two-tailed
+      finding: 960 unpublished studies would be needed; unpublished studies and dissertations went the other way
+        (d = -.54), four of the five using generation conditions
+    descriptives: N = 4,243
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: "the 56 studies had a mean effect size \nof d = .30 (95% CI = .15/.44)"
+  source_location: Results, Enhanced Discovery, Overall Effects
+- id: enhanced-generation
+  sample:
+    value: 87
+    unit: comparisons
+  comparison_ref: c-enhanced-generation
+  outcome:
+    construct: Learning outcome, all measures pooled
+    source_language: learning outcomes
+    measure: Post-test, acquisition, reaction-time, self-rating, peer-rating and mental-effort measures of the primary
+      studies
+    scale: standardised mean difference; positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: -0.15
+    ci_lower: -0.28
+    ci_upper: -0.02
+    interval_type: confidence
+    k:
+      value: 87
+      unit: comparisons
+    p_value: <.05
+    statistic: Z = -2.32
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 3,905
+    interpretation: Favours the other instruction; differs from elicited explanation and from guided discovery (both
+      p < .001).
+    note: 'The printed k is one less than the number of comparisons: across the levels of a moderator the k column
+      sums to the total minus the number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Generation -.15 [-.28, -.02] -2.32* 87 3,905
+  source_location: Table 13
+- id: enhanced-elicited-explanation
+  sample:
+    value: 128
+    unit: comparisons
+  comparison_ref: c-enhanced-elicited-explanation
+  outcome:
+    construct: Learning outcome, all measures pooled
+    source_language: learning outcomes
+    measure: Post-test, acquisition, reaction-time, self-rating, peer-rating and mental-effort measures of the primary
+      studies
+    scale: standardised mean difference; positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: 0.36
+    ci_lower: 0.26
+    ci_upper: 0.47
+    interval_type: confidence
+    k:
+      value: 128
+      unit: comparisons
+    p_value: <.001
+    statistic: Z = 6.93
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 7,037
+    note: 'The printed k is one less than the number of comparisons: across the levels of a moderator the k column
+      sums to the total minus the number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Elicited explanation .36 [.26, .47] 6.93** 128 7,037
+  source_location: Table 13
+- id: enhanced-guided-discovery
+  sample:
+    value: 142
+    unit: comparisons
+  comparison_ref: c-enhanced-guided-discovery
+  outcome:
+    construct: Learning outcome, all measures pooled
+    source_language: learning outcomes
+    measure: Post-test, acquisition, reaction-time, self-rating, peer-rating and mental-effort measures of the primary
+      studies
+    scale: standardised mean difference; positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: 0.5
+    ci_lower: 0.4
+    ci_upper: 0.59
+    interval_type: confidence
+    k:
+      value: 142
+      unit: comparisons
+    p_value: <.001
+    statistic: Z = 9.96
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 14,983
+    interpretation: Not different from elicited explanation, Q = 3.86.
+    note: 'The printed k is one less than the number of comparisons: across the levels of a moderator the k column
+      sums to the total minus the number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Guided discovery .50 [.40, .59] 9.96** 142 14,983
+  source_location: Table 13
+- id: enhanced-children
+  sample:
+    value: 157
+    unit: comparisons
+  comparison_ref: c-enhanced-children
+  outcome:
+    construct: Learning outcome, all measures pooled
+    source_language: learning outcomes
+    measure: Post-test, acquisition, reaction-time, self-rating, peer-rating and mental-effort measures of the primary
+      studies
+    scale: standardised mean difference; positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: 0.24
+    ci_lower: 0.14
+    ci_upper: 0.33
+    interval_type: confidence
+    k:
+      value: 157
+      unit: comparisons
+    p_value: <.001
+    statistic: Z = 4.94
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 16,556
+    note: 'The printed k is one less than the number of comparisons: across the levels of a moderator the k column
+      sums to the total minus the number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Children .24 [.14, .33] 4.94** 157 16,556
+  source_location: Table 11
+- id: enhanced-adolescents
+  sample:
+    value: 71
+    unit: comparisons
+  comparison_ref: c-enhanced-adolescents
+  outcome:
+    construct: Learning outcome, all measures pooled
+    source_language: learning outcomes
+    measure: Post-test, acquisition, reaction-time, self-rating, peer-rating and mental-effort measures of the primary
+      studies
+    scale: standardised mean difference; positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: 0.19
+    ci_lower: 0.04
+    ci_upper: 0.33
+    interval_type: confidence
+    k:
+      value: 71
+      unit: comparisons
+    p_value: <.05
+    statistic: Z = 2.50
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 3,420
+    note: 'The printed k is one less than the number of comparisons: across the levels of a moderator the k column
+      sums to the total minus the number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Adolescents .19 [.04, .33] 2.50* 71 3,420
+  source_location: Table 11
+- id: enhanced-adults
+  sample:
+    value: 129
+    unit: comparisons
+  comparison_ref: c-enhanced-adults
+  outcome:
+    construct: Learning outcome, all measures pooled
+    source_language: learning outcomes
+    measure: Post-test, acquisition, reaction-time, self-rating, peer-rating and mental-effort measures of the primary
+      studies
+    scale: standardised mean difference; positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: 0.44
+    ci_lower: 0.33
+    ci_upper: 0.55
+    interval_type: confidence
+    k:
+      value: 129
+      unit: comparisons
+    p_value: <.001
+    statistic: Z = 7.97
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 5,949
+    interpretation: Larger than for children, Q(1) = 7.64, p < .01; not significantly different from adolescents.
+    note: 'The printed k is one less than the number of comparisons: across the levels of a moderator the k column
+      sums to the total minus the number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Adults .44 [.33, .55] 7.97** 129 5,949
+  source_location: Table 11
+- id: enhanced-post-test
+  sample:
+    value: 303
+    unit: comparisons
+  comparison_ref: c-enhanced-post-test
+  outcome:
+    construct: Learning on post-tests
+    source_language: post-test scores
+    measure: Assessments given after the learning phase, including improvement scores
+    scale: standardised mean difference, coded so that positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: 0.28
+    ci_lower: 0.22
+    ci_upper: 0.33
+    interval_type: confidence
+    k:
+      value: 303
+      unit: comparisons
+    p_value: <.001
+    statistic: Z = 8.38
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 22,636
+    note: 'The printed k is one less than the number of comparisons: across the levels of a moderator the k column
+      sums to the total minus the number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Post-test scores .28 [.22, .33] 8.38** 303 22,636
+  source_location: Table 12
+- id: enhanced-acquisition
+  sample:
+    value: 34
+    unit: comparisons
+  comparison_ref: c-enhanced-acquisition
+  outcome:
+    construct: Performance during learning
+    source_language: acquisition scores
+    measure: Learning, success or errors during the learning phase
+    scale: standardised mean difference, coded so that positive favours discovery
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: 0.54
+    ci_lower: 0.35
+    ci_upper: 0.74
+    interval_type: confidence
+    k:
+      value: 34
+      unit: comparisons
+    p_value: <.001
+    statistic: Z = 5.50
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 2,205
+    note: 'The printed k is one less than the number of comparisons: across the levels of a moderator the k column
+      sums to the total minus the number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Acquisition scores .54 [.35, .74] 5.50** 34 2,205
+  source_location: Table 12
+- id: enhanced-reaction-time
+  sample:
+    value: 11
+    unit: comparisons
+  comparison_ref: c-enhanced-reaction-time
+  outcome:
+    construct: Time to reach the answer
+    source_language: reaction times
+    measure: Time employed to arrive at the target answer; coded so that slower counts as poorer
+    scale: standardised mean difference, coded so that positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: -0.72
+    ci_lower: -1.07
+    ci_upper: -0.37
+    interval_type: confidence
+    k:
+      value: 11
+      unit: comparisons
+    p_value: <.001
+    statistic: Z = -4.04
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 668
+    interpretation: Favours the comparison conditions; differs from post-tests, Q(1) = 31.61, p < .001, and acquisition
+      scores, Q(1) = 10.19, p = .001.
+    note: 'The printed k is one less than the number of comparisons: across the levels of a moderator the k column
+      sums to the total minus the number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Reaction times -.72 [-1.07, -.37] -4.04** 11 668
+  source_location: Table 12
+- id: enhanced-self-rating
+  sample:
+    value: 7
+    unit: comparisons
+  comparison_ref: c-enhanced-self-rating
+  outcome:
+    construct: Self-rated motivation, competence and other aspects
+    source_language: self-ratings
+    measure: Learners’ ratings of their own motivation, competencies or other aspects of the task
+    scale: standardised mean difference, coded so that positive favours discovery
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: 1.25
+    ci_lower: 0.84
+    ci_upper: 1.65
+    interval_type: confidence
+    k:
+      value: 7
+      unit: comparisons
+    p_value: <.001
+    statistic: Z = 6.02
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 384
+    interpretation: Self-report, not learning.
+    note: 'The text says post-tests led to greater effects than self-ratings, Q(1) = 29.68; the printed values show
+      the reverse. The printed k is one less than the number of comparisons: across the levels of a moderator the
+      k column sums to the total minus the number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Self-ratings 1.25 [.84, 1.65] 6.02** 7 384
+  source_location: Table 12
+- id: enhanced-vs-worked-examples
+  sample:
+    value: 22
+    unit: comparisons
+  comparison_ref: c-enhanced-vs-worked-examples
+  outcome:
+    construct: Learning outcome, all measures pooled
+    source_language: learning outcomes
+    measure: Post-test, acquisition, reaction-time, self-rating, peer-rating and mental-effort measures of the primary
+      studies
+    scale: standardised mean difference; positive favours discovery
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during or after learning, as measured in the primary studies
+  result:
+    measure_type: cohens_d
+    estimate: 0.06
+    ci_lower: -0.21
+    ci_upper: 0.32
+    interval_type: confidence
+    k:
+      value: 22
+      unit: comparisons
+    statistic: Z = 0.41
+    model: Random effects, comparisons as the unit of analysis
+    descriptives: N = 634
+    interpretation: Not significant.
+    note: 'The printed k is one less than the number of comparisons: across the levels of a moderator the k column
+      sums to the total minus the number of levels.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Worked examples .06 [-.21, .32] 0.41 22 634
+  source_location: Table 14
+not_yet_extracted:
+- Unassisted discovery by the remaining domains, dependent measures and comparison conditions, and by type of unassisted
+  discovery (Tables 4, 6, 7, 8)
+- Enhanced discovery by domain and by the remaining comparison conditions (Tables 10, 14)
+- Effects by publication rank
+- Fixed-effect estimates (Table 2)

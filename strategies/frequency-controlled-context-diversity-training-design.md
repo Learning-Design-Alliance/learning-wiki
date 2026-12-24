@@ -44,7 +44,7 @@ The article recommends a specific research and instructional design: children re
 
 - [Contextual diversity — the number of unique documents a word appears in — is more closely associated with adult lexical processing than raw frequency](../claims/contextual-diversity-beats-raw-frequency.md) [+W]
 - [Training experiments with adults suggest linguistic diversity supports word learning](../claims/linguistic-diversity-training-supports-learning.md) [+W]
-- [Vocabulary Knowledge Grows Incrementally With Repeated Encounters In Varied Contexts](../claims/vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts.md) [+M]
+- [Learners pick up a small share of unknown words from reading, and words met more often tend to be learned more often](../claims/vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts.md) [+M]
 - [Single exposures yield partial word knowledge, and repeated encounters in varied contexts build complete word meaning (fast mapping then full mapping)](../claims/fast-mapping-full-mapping-word-learning.md) [+W]
 
 ## Related Strategies

@@ -48,7 +48,7 @@ The WWC's summary for the science achievement domain, from the Steele et al. (20
 - [Reading Apprenticeship® shows uncertain effects on social studies achievement in one study](reading-apprenticeship-uncertain-social-studies.md) — related
 - [Good Behavior Game shows uncertain effects on literacy achievement, with a pooled effect size of 0.07 that is not statistically significant](gbg-uncertain-literacy-effects.md) — related
 - [Good Behavior Game shows uncertain effects on school climate in after-school programs, with a pooled effect size of 0.15 that is not statistically significant](gbg-uncertain-school-climate-effects.md) — related
-- [Reading Apprenticeship® shows uncertain effects on literacy achievement across five studies](reading-apprenticeship-uncertain-literacy-achievement.md) — related
+- [Reading Apprenticeship® shows uncertain effects on literacy achievement across three studies that met What Works Clearinghouse standards](reading-apprenticeship-uncertain-literacy-achievement.md) — related
 - [Reading Recovery shows uncertain effects on mathematics achievement three years after the intervention](reading-recovery-uncertain-mathematics-achievement.md) — related
 - [Reading Apprenticeship® shows uncertain effects on mathematics achievement, with one significant negative finding](reading-apprenticeship-uncertain-mathematics-achievement.md) — related
 - [Reading Recovery shows uncertain effects on general academic achievement ten years after the intervention](reading-recovery-uncertain-longterm-academic-achievement.md) — related

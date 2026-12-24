@@ -43,10 +43,32 @@ Human annotation of 822 interactions (2,395 dialogue turns) by six physics gradu
 
 > "Nearly 20% of interactions contain at least one definitively incorrect statement. Furthermore, we also analyzed whether the AI made ambiguous or misleading statements"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners notice when the AI helping them is wrong?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **12 distinct studies** (6 causal, 3 review, 1 design, 1 qualitative, 1 theoretical), `q1`–`q3`, 2 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Weijers 2025](https://doi.org/10.48550/arxiv.2504.00408) | q2 · causal · r2 | i? | this claim |
+| [Lars Krupp 2024](https://doi.org/10.3233/faia240195) | q1 · causal · r1 | i? | [Physics students rated as correct 57% of the ChatGPT answers that experts judged incorrect](chatgpt-answer-overtrust-fpr-57-percent.md) (supports) |
+| [Holger Maus 2026](https://doi.org/10.1142/s2661339526500125) | q2 · design · r2 | i? | [Despite ECD grounding, about 20% of the LLM-generated feedback contained minor to substant](llm-feedback-20-percent-errors.md) (supports) |
+| [Wei J and Shang Y 2026](https://doi.org/10.3389/fpsyg.2026.1965371) | q2 · review · r2 | i? | [Checking can coexist with unresolved errors: 7 of 15 students failed a task containing pla](checking-coexists-with-unresolved-error-zhang.md) (supports) |
+| [Zhao J 2026](https://doi.org/10.3389/feduc.2026.1907589) | q2 · review · r3 | i? | [Warning labels alone did not improve performance or reduce reliance on GenAI advice, and s](genai-warning-labels-insufficient-reliance.md) (supports) |
+| [Taylor A. W. R. 2026](https://doi.org/10.1111/tct.70360) | q2 · qualitative · r3 | i? | [Students rarely cross-check ChatGPT outputs, and use it most on topics where they have lea](students-rarely-cross-check-chatgpt-errors.md) (supports) |
+| [Malikova Z 2026](https://doi.org/10.3389/feduc.2026.1964629) | q2 · review · r3 | i3 | [Students did not consistently detect scientific errors in ChatGPT responses, and students ](prior-knowledge-supports-critical-ai-evaluation.md) (qualifies) |
+| [Lovett 2026](https://doi.org/10.1177/15344843261470602) | q3 · theoretical · r3 | i? | [Surface validation can function while substantive validation fails: most participants dete](surface-validation-works-substantive-validation-fails.md) (qualifies) |
+| [Ren S 2026](https://doi.org/10.3389/fpsyg.2026.1926110) | q3 · causal · r2 | i? | [In one experiment, a brief metacognitive reflection prompt reduced acceptance of incorrect](reflection-reduces-incorrect-ai-advice-acceptance.md) (qualifies) |
+| [Tao et al. 2026](https://doi.org/10.48550/arxiv.2609.23936) | q3 · causal · r2 | i? | [In one experiment, a brief metacognitive reflection prompt reduced acceptance of incorrect](reflection-reduces-incorrect-ai-advice-acceptance.md) (qualifies) |
+| [Buçinca et al. 2021](https://doi.org/10.1145/3449287) | q3 · causal · r2 | i1 · small effect, d = 0.36 | [In one experiment, a brief metacognitive reflection prompt reduced acceptance of incorrect](reflection-reduces-incorrect-ai-advice-acceptance.md) (qualifies) |
+| [Vejandla et al. 2025](https://doi.org/10.1038/s41598-025-30506-3) | q3 · causal · r2 | i? | [In one experiment, a brief metacognitive reflection prompt reduced acceptance of incorrect](reflection-reduces-incorrect-ai-advice-acceptance.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Generative AI-generated hints can be as effective as human-generated hints for mathematics performance, but ensuring accuracy requires validation procedures that discard a substantial share of generated hints](genai-hints-effective-but-require-validation.md) — the general claim this finding bears on, with the studies behind it
 - [GPT-4 grading feedback sounds plausible but frequently contains incorrect or misleading statements](gpt4-feedback-plausible-but-misleading.md) — related
 - [General-purpose LLMs show accuracy and reliability limits, including hallucinations and task-specific accuracy below perfect, making them risky as expert advice sources](llm-accuracy-hallucination-coaching-risk.md) — a broader claim this one bears on
 - [Students discussing their errors with an AI peer answered about 68-71% of matched post-test questions correctly whether the AI had explained the key concept clearly or inaccurately](post-test-performance-independent-of-ai-explanation-quality.md) — related

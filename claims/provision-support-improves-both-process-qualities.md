@@ -80,6 +80,25 @@ Meta-analysis of 15 studies (k = 54 effect sizes) for feedback provision support
 
 > "Regarding RQ4, our analyses revealed small to medium-sized positive effects of feedback provision support on the quality of feedback provision and on the quality of feedback reception. For subject-matter-related knowledge, we did not find a significant effect of feedback provision support"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does training or scripting reviewers improve the feedback they give and what authors do with it?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **10 distinct studies** (7 causal, 2 review, 1 quant-synthesis), `q2`–`q4`, 1 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Hornstein 2025](https://doi.org/10.1007/s10648-025-10017-3) | q4 · quant-synthesis · r2 | i2; i? | this claim |
+| [Peters 2018](https://doi.org/10.1007/s10212-017-0344-y) | q2 · causal · r2 | i? | [A formative assessment script increases the quantity and quality of peer feedback vocation](fas-improves-peer-feedback-generation.md) (supports) |
+| [Lahza 2025](https://doi.org/10.1016/j.compedu.2025.105260) | q3 · causal · r2 | i? | [Students using a scripting interface for peer feedback produce higher-quality feedback tha](scripting-interface-higher-quality-peer-feedback.md) (supports) |
+| [David Carless & David Boud 2018](https://doi.org/10.1080/02602938.2018.1463354) | q2 · review · r2 | i? | [Coached peer review improves the specificity of reviewer comments and receivers' uptake of](coached-peer-review-improves-comment-quality-and-uptake.md) (supports) |
+| [Amber Van Hoe 2024](https://doi.org/10.3390/educsci14111231) | q2 · causal · r2 | i? | [In iteration 3, students in the scripted PF dialogue condition reported being more recepti](scripted-dialogic-pf-increases-receptivity.md) (supports) |
+| [Kerman et al. 2024](https://doi.org/10.1007/s10639-023-12273-8) | q2 · review · r2 | i? | [Peer feedback training improves writing outcomes but not always assessment knowledge](peer-feedback-training-improves-writing.md) (supports) |
+| [Li et al. 2022](https://doi.org/10.1145/3543321.3543344) | q2 · causal · r1 | i? | [In two online comparisons, a rubric changed what peer reviewers commented on (one study) a](rubrics-improve-peer-feedback-quality.md) (qualifies) |
+| [Ashton And Davies 2015](https://doi.org/10.1080/01587919.2015.1081733) | q2 · causal · r? | i? | [In two online comparisons, a rubric changed what peer reviewers commented on (one study) a](rubrics-improve-peer-feedback-quality.md) (qualifies) |
+| [Senden M 2023](https://doi.org/10.3389/feduc.2023.1198011) | q2 · causal · r1 | i? | [Grade improvement after peer assessment did not differ between groups, while the control g](no-group-difference-grade-improvement-control-higher-grades.md) (qualifies) |
+| [Franke 2024](https://doi.org/10.1007/s11423-024-10403-8) | q2 · causal · r2 | i? | [Adding prompts alone did not significantly change the focus of peer feedback in Cycle 1](prompts-no-effect-feedback-focus-cycle1.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

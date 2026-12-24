@@ -171,6 +171,18 @@
         [
           "structured-peer-tutoring-outperforms-unstructured",
           "~"
+        ],
+        [
+          "dyadic-domination-unequal-engagement",
+          "+"
+        ],
+        [
+          "low-exclusion-reports-competency-predicts",
+          "~"
+        ],
+        [
+          "group-size-three-or-four-avoid-freeloading",
+          "~"
         ]
       ]
     }

@@ -81,8 +81,11 @@ Same meta-analytic model: 'Neither the number of teachers per assignment nor the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief frame-of-reference rater training made raters grade more stringently, closer to observers' overall level, but did not improve rating accuracy](rater-training-increases-stringency-toward-observers.md) — the general claim this finding bears on, with the studies behind it
+
+- [Increasing the number of peer reviews per submission generally enhances grading accuracy, but returns diminish beyond roughly five to six reviewers](more-reviewers-improve-accuracy-with-diminishing-returns.md) — the general claim this finding bears on, with the studies behind it
 - [Graduate courses show significantly higher peer-teacher agreement than undergraduate courses, while the undergraduate-K-12 difference is not significant](graduate-courses-higher-peer-teacher-agreement.md) — related
 - [Involving peer raters in developing rating criteria yields much higher peer-teacher agreement](peer-rater-involvement-criteria-higher-agreement.md) — related
 - [Exemplar-based calibration is expected to align student ratings with expert ratings at the criterion level](trainer-calibration-expected-align-rater-judgments.md) — related

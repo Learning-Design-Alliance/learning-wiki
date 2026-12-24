@@ -43,8 +43,9 @@ Independent samples t-test comparing retention exam scores of returning students
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Weekly spaced recall quizzes on fundamental concepts significantly improve 6-month retention of those concepts in a precalculus course](spaced-recall-quizzes-improve-long-term-retention-fundamental-math-concepts.md) — the general claim this finding bears on, with the studies behind it
 - [In a course with frequent assessment, cumulative versus non-cumulative midterm format has no effect on final exam performance in introductory biology](cumulative-midterms-no-final-exam-effect-frequent-testing.md) — related
 - [Long-term retention after five months depends on an interaction between midterm format and students' entry scientific reasoning skills](cumulative-midterms-reasoning-retention-interaction.md) — related
 - [Students tested immediately after learning a topic score higher than students tested on the same items after a delay](delayed-midterm-items-lower-scores.md) — reports the opposite

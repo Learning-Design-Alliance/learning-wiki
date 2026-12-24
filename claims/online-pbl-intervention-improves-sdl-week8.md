@@ -43,7 +43,8 @@ Randomised waitlist-control trial of undergraduate nursing students (101 interve
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A scoping review reports that PBL and active learning support self-directed learning while lectures and tests do not, though evidence is inconsistent](pbl-promotes-sdl-lectures-deter.md) — the general claim this finding bears on, with the studies behind it
 - [Self-reported self-directed learning and problem-solving gains were maintained through week 28, after both groups had received the online PBL intervention](sustained-sdl-ps-effects-week-28.md) — related
 - [After the waitlist control group crossed over to the intervention, only the desire-for-learning and personal-control subscales differed significantly between groups at the 16th week](waitlist-delayed-sdl-ps-gains-week16.md) — related

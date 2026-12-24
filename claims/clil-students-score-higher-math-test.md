@@ -43,11 +43,12 @@ Quasi-experimental comparison of a CLIL group (10 tested of 11 students) and a c
 
 ## Discussion
 
-
 ## Learner Variables
 - [Algebraic Thinking](../learner-variables/algebraic-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Sixth-graders taught science in English learned the content, with no reliable difference detected from classes taught in their first language](content-knowledge-gains-both-groups.md) — the general claim this finding bears on, with the studies behind it
 - [Tenth-grade students in a PBL environment enriched with virtual manipulatives significantly outperformed students in a traditional PBL environment on an achievement test in Polynomials and Quadratic Equations](vm-enriched-pbl-outperformed-traditional-pbl-achievement.md) — related
 - [Students exposed to AI-generated responses achieved higher performance in solving quadratic equations than those taught through conventional teaching methods](ai-generated-responses-higher-quadratic-achievement.md) — related
 - [Nursing students taught with CLIL activities started behind a comparison group in English and no longer differed significantly from it at post-test, though both groups gained similar amounts](clil-experimental-group-levels-with-control-posttest.md) — related

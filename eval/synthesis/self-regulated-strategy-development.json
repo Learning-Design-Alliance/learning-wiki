@@ -1,0 +1,192 @@
+{
+  "principle": "patterns/self-regulated-strategy-development",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "strategy-instruction-improves-writing-quality",
+      "question": "Does teaching pupils strategies for planning, revising and managing their own writing improve the quality of what they write, compared with usual writing lessons?",
+      "members": [
+        [
+          "srsd-writing-es-084-vs-other-strategies-051",
+          "+"
+        ],
+        [
+          "srsd-tier1-improves-writing-elements-quality",
+          "+"
+        ],
+        [
+          "srsd-improves-french-pupils-story-quality",
+          "+"
+        ],
+        [
+          "srsd-conditions-outperform-week-journals-h2",
+          "+"
+        ],
+        [
+          "srsd-memorable-experiences-improve-transition-writing",
+          "+"
+        ],
+        [
+          "planning-strategy-instruction-first-grade-holistic-gains",
+          "+"
+        ],
+        [
+          "di-and-modeling-improve-individual-writing-quality-vs-control",
+          "+"
+        ],
+        [
+          "tekster-improves-writing-quality-es-032",
+          "+"
+        ],
+        [
+          "strategy-instruction-significant-us-ell-writing",
+          "+"
+        ],
+        [
+          "srsd-writing-ebp-ebd",
+          "~"
+        ],
+        [
+          "srsd-potentially-positive-writing-achievement-sld",
+          "+"
+        ],
+        [
+          "srsd-improves-written-expression-vs-control-not-comparison",
+          "+"
+        ],
+        [
+          "debate-plus-srsd-no-significant-group-by-time-effect-on-writing",
+          "-"
+        ],
+        [
+          "coherence-devices-direct-instruction-advantage",
+          "~"
+        ],
+        [
+          "planning-instruction-gains-sustained-follow-up",
+          "+"
+        ],
+        [
+          "srsd-no-effect-level-4a-above-year6-only",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "srsd-vs-transcription-moderation-writing-quality",
+      "question": "Do weaker writers gain more from this teaching than stronger writers?",
+      "members": [
+        [
+          "tekster-effect-independent-of-writing-proficiency",
+          "-"
+        ],
+        [
+          "srsd-effects-vary-by-writing-ability",
+          "-"
+        ],
+        [
+          "lower-track-students-reported-to-gain-more-from-debate-and-srsd",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "srsd-effects-decay-but-maintain",
+      "question": "Do the writing gains last for weeks after the lessons stop?",
+      "members": [
+        [
+          "planning-instruction-gains-sustained-follow-up",
+          "+"
+        ],
+        [
+          "tekster-writing-gains-maintained-8-weeks",
+          "+"
+        ],
+        [
+          "srsd-improves-written-expression-vs-control-not-comparison",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "explicit-srl-instruction-rare-primary-teachers-both-conditions",
+      "question": "Do teachers already teach self-regulation strategies explicitly in ordinary lessons?",
+      "members": [
+        [
+          "teachers-provide-little-explicit-srl-support",
+          "+"
+        ],
+        [
+          "implicit-strategy-instruction-dominates-direct-srl-promotion",
+          "+"
+        ],
+        [
+          "cognitive-capability-dominance-benefit-rarely-mentioned",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "strategy-instruction-improves-academic-performance",
+      "question": "Does explicitly teaching learners cognitive and self-regulatory strategies (elaboration, organisation, monitoring) improve their achievement, and what kind of training works best?",
+      "members": [
+        [
+          "srl-strategies-large-effect-academic-achievement",
+          "+"
+        ],
+        [
+          "srl-effect-no-strategy-type-difference",
+          "~"
+        ],
+        [
+          "mixed-srl-strategy-interventions-greatest-impact",
+          "~"
+        ],
+        [
+          "multiple-strategy-training-better-comprehension-than-single-strategy",
+          "~"
+        ],
+        [
+          "learning-strategy-instruction-contextualized-more-effective",
+          "~"
+        ],
+        [
+          "strategy-prompts-increase-strategy-use-mediated-outcomes",
+          "+"
+        ],
+        [
+          "elaboration-strategy-affects-posttest-performance",
+          "+"
+        ],
+        [
+          "short-srl-strategy-training-enhances-math-performance",
+          "+"
+        ],
+        [
+          "diary-plus-srl-instruction-raises-strategy-use-self-efficacy",
+          "+"
+        ],
+        [
+          "strategy-instruction-needs-conditional-knowledge",
+          "~"
+        ],
+        [
+          "reading-strategy-instruction-improves-comprehension",
+          "+"
+        ],
+        [
+          "explicit-strategy-instruction-associated-with-performance-gain",
+          "~"
+        ],
+        [
+          "srl-reading-education-improves-comprehension",
+          "+"
+        ],
+        [
+          "learning-strategies-instruction-no-comprehension-gains-ae",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

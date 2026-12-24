@@ -62,8 +62,9 @@ Multiple linear regression on the 27-student pilot sample comparing standardised
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student self-assessments correlate moderately with expert ratings, with correlations varying widely across educational contexts](self-assessment-accuracy-correlations-vary-context.md) — the general claim this finding bears on, with the studies behind it
 - [Self-confidence scores show a positive but non-significant correlation with exam performance in this cohort](confidence-exam-correlation-non-significant.md) — related
 - [A significant positive correlation exists between OSCE performance and self-reported knowledge and skill levels](osce-correlates-self-reported-competence.md) — reports the opposite
 - [Medical students report variable and generally low self-assessed confidence across core clinical skills, with arterial blood gases and male urinary catheterisation rated lowest, and confidence did not differ significantly by year group](variable-low-student-confidence-core-clinical-skills.md) — related

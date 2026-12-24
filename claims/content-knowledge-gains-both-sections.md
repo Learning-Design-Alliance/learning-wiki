@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Content knowledge increased significantly across the semester in both classroom types, with the Traditional section showing greater gains
-description: Content knowledge increased significantly across the semester in both classroom types, with the Traditional section showing greater gains
+title: "Content knowledge rose significantly across the semester in both a traditional and a SCALE-UP active-learning classroom, with no significant difference in gains between them"
+description: "Content knowledge rose significantly across the semester in both a traditional and a SCALE-UP active-learning classroom, with no significant difference in gains between them"
 id: content-knowledge-gains-both-sections
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Content knowledge increased significantly across the semester in both classroom types, with the Traditional section showing greater gains
+# Content knowledge rose significantly across the semester in both a traditional and a SCALE-UP active-learning classroom, with no significant difference in gains between them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`

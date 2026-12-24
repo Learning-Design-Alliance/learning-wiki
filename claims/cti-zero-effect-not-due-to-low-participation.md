@@ -43,8 +43,9 @@ Preliminary reanalysis of 614 beginning reading/language arts teachers (336 in t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher coaching programs improve teachers' instructional practice by a pooled 0.49 SD across 43 causal studies](coaching-pooled-instruction-effect-0-49-sd.md) — the general claim this finding bears on, with the studies behind it
 - [Higher participation in CTI programs did not lead to superiority in teaching practices compared with control teachers](cti-participation-no-teaching-practice-advantage.md) — possibly the same claim (merge candidate)
 - [Treatment teachers received more class observations and feedback from mentors than control teachers](cti-more-mentor-observations-feedback.md) — related
 - [Treatment teachers showed higher engagement in specific learning activities such as working with study groups and observing other teachers](cti-higher-engagement-learning-activities.md) — related

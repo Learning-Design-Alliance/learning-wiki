@@ -62,11 +62,12 @@ Within-group paired comparisons in the experimental group from T1 to T2 on STAI-
 
 ## Discussion
 
-
 ## Learner Variables
 - [Academic Anxiety](../learner-variables/academic-anxiety.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Perceived stress decreases from the first to the second simulation in both groups, while presence remains stable and group-equal](perceived-stress-decreases-across-simulations.md) — the general claim this finding bears on, with the studies behind it
 - [VR/haptics intravenous simulator training reduced state anxiety in all groups with no significant group differences](vr-haptics-iv-simulator-anxiety-no-group-difference.md) — related
 - [No statistically significant between-group difference in posttest total self-confidence or perceived stress after high-fidelity simulation versus theoretical instruction](hfs-no-posttest-between-group-difference-confidence-stress.md) — possibly the same claim (merge candidate)
 - [In one pre-post study, STAI-6 anxiety scores fell from pre-test to post-test in the medical sector but did not significantly change in the nursing sector; self-reported readiness to identify and manage neurological emergencies rose from pre-test to post-test in both sectors](sbme-anxiety-reduction-medical-not-nursing-sector.md) — related

@@ -47,7 +47,7 @@ Theme from the 10-participant interview study on the role of simulation-based le
 ## Related Claims
 - [Expert interviewees endorse IG4 for its holistic approach, integration with clinical practice, and adaptability across international learning environments](experts-endorse-ig4-holistic-adaptable.md) — related
 - [Trainees who have practised on simulators enter the operating room more self-assured, and expert mentors spend less time teaching basic skills](simulation-confidence-and-mentor-time-benefits.md) — a narrower finding that bears on this claim
-- [Simulation-based training translates laparoscopic surgical skills to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — related
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — related
 - [Six weeks of ex vivo laparoscopic basic-skills simulation training significantly improves residents' GOALS-scored operating-room performance between their first and second laparoscopic cholecystectomy](laparoscopic-simulation-training-improves-goals-performance.md) — related
 - [Surgeons gave the model their highest ratings for training usefulness, including resident preparation before the operating room](hernia-model-highest-ratings-training-usefulness.md) — related
 - [Students and oral surgeons at every experience level agreed that combining model practice with clinical experience is the best preparation and that the model cannot replace clinical experience](combination-model-and-clinic-best-model-cannot-replace-clinic.md) — possibly the same claim (merge candidate)

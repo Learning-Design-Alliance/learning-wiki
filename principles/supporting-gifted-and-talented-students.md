@@ -23,7 +23,7 @@ sources:
 # Supporting Gifted and Talented Students
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 26 claims (8 for, 18 mixed) · 34 studies (13 review, 8 causal, 6 quant-synthesis, 3 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 6 of 34 report an effect size · 20 claims rest on one study
+> **Evidence** · 30 claims (11 for, 19 mixed) · 39 studies (14 review, 10 causal, 7 quant-synthesis, 4 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 8 of 39 report an effect size · 23 claims rest on one study
 
 ## Conditional relationship
 
@@ -119,6 +119,11 @@ Learners, settings, outcomes and comparisons differ across these claims (trainee
 ## The evidence by question
 
 - *Does selecting students for gifted provision by test score or teacher referral miss students from some groups?* [Culturally and linguistically diverse students, except Asian students, are underrepresented in gifted identification nationwide](../claims/gifted-underrepresentation-diverse-students.md) [~W]
+- *Does a programme or teaching adapted for gifted students raise their achievement over the usual teaching?* [Students in the Level 1 and 2 programs scored somewhat higher in academic performance than controls (d = 0.38), with negligible differences in autonomy and personal growth](../claims/gift-combined-experimental-vs-control.md) [+M]
+- *Does differentiated instruction raise achievement over teaching the whole class the same way?* [Teacher PD on differentiated instruction produced a small significant positive effect on mathematics achievement growth in Year 1 (β = 0.15, p = .007)](../claims/pd-differentiation-year1-positive-growth-effect.md) [+M]
+- *Do able learners think less of their own ability when they are placed with other high achievers?* [Equally able students have lower academic self-concepts in high-average-ability schools (the BFLPE), with a cross-national effect size of 0.49](../claims/bflpe-lower-asc-high-average-ability-schools.md) [~M]
+- *How much of performance does accumulated practice account for, and in which domains?* [Accumulated deliberate practice is associated with performance, explaining a domain-dependent share of its variance: about a quarter in games, 4% in education and under 1% in professions](../claims/deliberate-practice-improves-performance.md) [+M]
+- *Should praise speak to the learner's ability, or to their work and effort?* [Praise for intelligence, rather than for effort, after success undermines children's motivation and performance after a later failure](../claims/feedback-praise-reduces-learning.md) [+M]
 
 ## Further evidence, not yet read against this model
 

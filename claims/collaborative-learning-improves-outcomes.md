@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Collaborative Learning Improves Outcomes
+title: "Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates"
 status: review
 generated:
   by: claude/unspecified
@@ -29,11 +29,11 @@ sources:
     rigour: "?"
 ---
 
-# Collaborative Learning Improves Outcomes
+# Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r?` · `q4` · `i2` medium
-> **Currency** · newest study 2008 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 Structured collaborative learning — where students work interdependently toward shared goals with individual accountability — produces higher achievement than individualistic instruction. The claim applies to *structured* collaboration; unstructured group work is not covered.
 
@@ -64,14 +64,14 @@ This meta-analysis covered 39 classroom (not laboratory) studies from 1980 onwar
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does working jointly on a task raise achievement over working alone or instruction without group work?* This table gathers the studies behind this claim and the 18 narrower claims that bear on it: **28 distinct studies** (7 quant-synthesis, 6 review, 5 causal, 4 qualitative, 3 design, 3 theoretical), `q1`–`q4`, 7 of 28 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does working jointly on a task raise achievement over working alone or instruction without group work?* This table gathers the studies behind this claim and the 31 narrower claims that bear on it: **41 distinct studies** (16 causal, 8 quant-synthesis, 6 review, 4 qualitative, 4 theoretical, 3 design), `q1`–`q4`, 11 of 41 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Roseth et al. 2008](https://doi.org/10.1037/0033-2909.134.2.223) | q4 · quant-synthesis · r? | i? | this claim; [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) (supports) |
 | [Springer et al. 1999](https://doi.org/10.3102/00346543069001021) | q4 · quant-synthesis · r? | i2 · medium effect, d=0.51 on achievement; i2 · medium effect, d=0.51 | this claim; [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) (supports) |
-| [Smith et al. 2009](https://doi.org/10.1126/science.1165919) | q2 · causal · r? | i? | [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) (supports) |
-| [Smith et al. 2011](https://doi.org/10.1187/cbe.10-08-0101) | q2 · causal · r? | i? | [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) (supports) |
+| [Smith et al. 2009](https://doi.org/10.1126/science.1165919) | q2 · causal · r? | i? | [After discussing a clicker question with peers, undergraduates in genetics courses answer ](peer-discussion-improves-conceptual-understanding.md) (supports) |
+| [Smith et al. 2011](https://doi.org/10.1187/cbe.10-08-0101) | q2 · causal · r? | i? | [After discussing a clicker question with peers, undergraduates in genetics courses answer ](peer-discussion-improves-conceptual-understanding.md) (supports) |
 | [Chi 2018](https://doi.org/10.1111/cogs.12626) | q2 · design · r2 | i? | [An ICAP theory article reports, second-hand and without describing the design, a study in ](interactive-beats-constructive-concept-mapping.md) (supports) |
 | Dubin and Taveggia 1968 | q2 · review · r? | i? | [Discussion promotes more active thinking than lecture, though lecture is no worse for tran](discussion-promotes-more-active-thought-than-lecture.md) (qualifies) |
 | [Siegel et al 1963](https://doi.org/10.1037/h0049171) | q3 · causal · r? | i? | [Discussion promotes more active thinking than lecture, though lecture is no worse for tran](discussion-promotes-more-active-thought-than-lecture.md) (qualifies) |
@@ -96,6 +96,19 @@ This meta-analysis covered 39 classroom (not laboratory) studies from 1980 onwar
 | [Palatnik & Abrahamson 2026](https://doi.org/10.1080/10508406.2026.2622059) | q1 · qualitative · r2 | i? | [Embodied collaborative construction can build shared geometric reasoning](embodied-collaborative-construction-can-build-shared-geometric-reasoning.md) (qualifies) |
 | Barbara Jones 2024 | q1 · theoretical · r2 | i? | [Sociocultural learning theory holds that knowledge develops through engagement in social i](el-collaborative-discussion-sociocultural-benefit.md) (supports) |
 | Nelson 2001 | q2 · qualitative · r2 | i? | [Students' appropriation of class interaction practices was mediated by prior sociohistoric](prior-practices-mediate-class-interaction-appropriation.md) (qualifies) |
+| [Kolloffel 2011](https://doi.org/10.1007/s11412-011-9110-3) | q3 · causal · r2 | i? | [Collaborative inquiry learners had significantly higher overall post-test scores than indi](collaborative-inquiry-outperforms-individual-overall.md) (supports) |
+| [Acun Aysun 2026](https://doi.org/10.1186/s12909-026-08687-w) | q3 · causal · r2 | i2 | [Collaborative learning (Jigsaw) produces higher immediate post-test enteral nutrition know](collaborative-learning-higher-posttest-knowledge-enteral-nutrition.md) (supports) |
+| [Hanna Onyi Yusuf 2013](https://doi.org/10.7575/aiac.alls.v.4n.1p.51) | q2 · causal · r1 | i? | [Students taught reading comprehension with Joint Productive Activity scored higher on post](jpa-group-outperformed-traditional-group-post-test.md) (supports) |
+| [Ruf 2023](https://doi.org/10.1007/s11423-023-10275-4) | q3 · causal · r2 | i2 | [Knowledge gains occur in all conditions; collaboration shows no significant advantage, and](enhanced-tools-no-conceptual-understanding-advantage.md) (counts against) |
+| [Charleen Brand 2023](https://doi.org/10.1007/s11251-023-09619-7) | q3 · causal · r2 | i? | [Collaborative and individual problem solving in traditional PF do not differ in conceptual](pf-collaborative-individual-no-conceptual-knowledge-difference.md) (counts against) |
+| [Claudia Mazziotti 2019](https://doi.org/10.1038/s41539-019-0041-5) | q2 · causal · r2 | i? | [Collaborative versus individual problem solving during PF showed no significant benefit fo](collaboration-null-effects-pf-young-students.md) (counts against) |
+| [Olsen 2014](https://doi.org/10.1007/978-3-319-07221-0_16) | q3 · causal · r2 | i? | [Elementary students using a collaborative ITS and those using it individually show equival](collaborative-its-equal-conceptual-gains-elementary.md) (counts against) |
+| [Stokstad JM 2026](https://doi.org/10.1186/s12909-026-08608-x) | q3 · causal · r2 | i? | [No statistically significant differences in anatomy and physiology knowledge between Jigsa](no-knowledge-difference-jigsaw-vs-tt.md) (counts against) |
+| [Serap Ergin 2016](https://doi.org/10.11114/jets.v4i6.1390) | q2 · causal · r1 | i? | [Group work with concept-based activities produced no statistically significant reduction i](group-work-no-significant-misconception-difference-newton-laws.md) (counts against) |
+| [Jeroen Janssen 2020](https://doi.org/10.1007/s11423-019-09729-5) | q4 · theoretical · r3 | i2 | [Meta-analysis finds collaboration, computer use, and learning environments/tools/scaffolds](chen-2018-meta-analysis-cscl-positive-effects.md) (supports) |
+| [Nurşat Biçer 2017](https://doi.org/10.13189/ujer.2017.050419) | q3 · quant-synthesis · r2 | i3 | [Collaborative learning has a large positive effect on academic success in Turkish language](collaborative-learning-large-effect-turkish.md) (supports) |
+| [Kühl Susanne J. 2019](https://doi.org/10.1186/s12909-019-1497-y) | q3 · causal · r2 | i? | [Students instructed to prepare in collaborative dyads during the self-study phase of an in](dyadic-self-study-beats-individual-inverted-classroom.md) (supports) |
+| Akpinar 2014 | q2 · causal · r1 | i? | [Grade 7 and 9 students' gains did not differ significantly between individual and paired s](lo-modes-no-significant-difference-three-of-four-units.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -124,7 +137,7 @@ This meta-analysis covered 39 classroom (not laboratory) studies from 1980 onwar
 - [Competitive (norm-referenced) grading pits students against one another and discourages cooperation, according to the author's argument](competitive-grading-pits-students-against-each-other.md) — related
 - [Cooperative learning shows benefits for gifted and high-ability students, though long-term evidence is lacking](cooperative-learning-gifted-students.md) — a narrower finding that bears on this claim
 - [A 2007 report on an online peer-assisted learning community asserts, citing no studies, that peer coaching has proved a highly effective form of teacher professional development in the UK, US and other countries since the 1980s](peer-coaching-supports-teacher-professional-development.md) — related
-- [Project-based learning improves achievement](project-based-learning-improves-achievement.md) — related
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — related
 - [Research at primary and secondary levels indicates students learn more through non-competitive collaborative group work than in individualized competitive classrooms](collaborative-group-work-beats-competitive-classrooms-k12.md) — a broader claim this one bears on
 - [Collaborative tasks should be complex enough that joint effort is worthwhile, engaging the collective working memory effect](collective-working-memory-effect-task-complexity.md) — related
 - [Educators who implemented FH2T through partner or group work perceived it promoted peer collaboration and mathematical discussion](fh2t-promoted-peer-collaboration-discussion.md) — related

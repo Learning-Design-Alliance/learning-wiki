@@ -69,7 +69,9 @@ Omnibus MANCOVA on post relevance as identification and post math class interest
 
 ## Related Claims
 
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — the general claim this finding bears on, with the studies behind it
+- [A classroom-delivered relevance intervention raised ninth-graders' utility value at 3-month follow-up in both delivery conditions, despite an average decline in self-reported utility value](moma-utility-value-effectiveness-scale.md) — the general claim this finding bears on, with the studies behind it
+
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — the general claim this finding bears on, with the studies behind it
 
 - [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](personalized-problem-contexts-boost-engagement-grades-4-8.md) — the general claim this finding bears on, with the studies behind it
 - [The generative AI relevance intervention did not significantly increase students' interest in the math class](ai-relevance-intervention-no-interest-effect.md) — related

@@ -1,0 +1,458 @@
+# Donenfeld, Kaldy & Blaser (2026): is the interleaving effect in learning painters'
+# styles an artefact of response bias? Two preregistered online within-subjects
+# experiments, an identification test (n = 288) and a two-alternative forced-choice
+# test (n = 276).
+#
+# Both experiments are in this one record: evidence_base.size is Experiment 1 and
+# Experiment 2 is in additional_sizes.
+#
+# The results sentence for Experiment 2 prints the condition means swapped
+# (interleaved 0.73, blocked 0.79) while stating that interleaving was better. The
+# Figure 4 caption gives interleaved 0.79 and blocked 0.73, which agrees with the
+# stated direction, so the caption is what is recorded and quoted.
+# The abstract calls the Experiment 1 interval a 96% interval; the results section
+# says 95%.
+
+schema_version: 2
+study:
+  key: donenfeld-2026
+  citation: 'Donenfeld, J., Kaldy, Z., & Blaser, E. (2026). Testing the interleaving effect without response
+    bias: A forced-choice reevaluation of Kornell and Bjork (2008). Psychonomic Bulletin & Review, 33(6),
+    179.'
+  doi: 10.3758/s13423-026-02944-1
+  design:
+    family: other
+    design_detail: Two online within-subjects experiments with one variable, interleaved or blocked presentation;
+      the 12 artists were randomly assigned to condition (six each) for every participant. Experiment
+      1 directly replicates Kornell and Bjork (2008) Experiment 1A with an identification test; Experiment
+      2 changes only the test, to two-alternative forced choice.
+    preregistration:
+      status: preregistered
+      registry: Open Science Framework
+      id: https://osf.io/u436s
+      source_quote: The preregistration, data, and analysis scripts are available at https://osf.io/u436s/
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-author-manuscript (PubMed Central full text)
+  verification: unverified
+appears_in:
+- claim: interleaving-improves-inductive-learning
+  bearing: supports
+  anchor: donenfeld-et-al-2026
+evidence_base:
+  unit: participants
+  size:
+    value: 288
+    unit: participants
+  additional_sizes:
+  - value: 276
+    unit: participants
+    note: analysed in Experiment 2, a separate sample; the size above is Experiment 1
+  - value: 358
+    unit: participants
+    note: recruited for Experiment 1, before screening and exclusions
+  - value: 365
+    unit: participants
+    note: recruited for Experiment 2, before screening and exclusions
+  population:
+    description: 'Adults in the United States recruited through Prolific, fluent in English, screened
+      out if they already knew the work of more than 2 of the 12 artists. Experiment 1: 176 identified
+      as female. Experiment 2: 173 identified as female, mean age 25.3 years (SD 3.5).'
+    age_or_stage: Adults aged 18 to 30
+    age:
+      unit: years
+      min: 18
+      max: 30
+      mean: 25.4
+      sd: 3.3
+      note: Experiment 1; the article gives these beside the recruited sample
+  context:
+    setting: Online, at home on participants' own computers
+    materials: 'The original 120 landscape paintings of Kornell and Bjork (2008), 10 by each of 12 artists:
+      six per artist studied, four kept for the test'
+  arms:
+  - id: interleaved-identification
+    description: 'Experiment 1 (identification test): six artists studied interleaved, each epoch showing
+      one painting by each of the six.'
+    size:
+      value: 288
+      unit: participants
+    elements:
+    - term: interleaved exemplars
+      anchors:
+      - principles/interleaving
+    dose:
+      amount: 6
+      unit: paintings per artist, 3 s each
+      detail: six artists in each condition; epochs ordered BIIBBIIBBIIB
+    delivery:
+      grouping: individual
+      basis: stated
+  - id: blocked-identification
+    description: 'Experiment 1 (identification test): the other six artists studied blocked, each epoch
+      showing six paintings by one artist.'
+    size:
+      value: 288
+      unit: participants
+    dose:
+      amount: 6
+      unit: paintings per artist, 3 s each
+      detail: six artists in each condition; epochs ordered BIIBBIIBBIIB
+    delivery:
+      grouping: individual
+      basis: stated
+  - id: interleaved-2afc
+    description: 'Experiment 2 (two-alternative forced-choice test): six artists studied interleaved,
+      each epoch showing one painting by each of the six.'
+    size:
+      value: 276
+      unit: participants
+    elements:
+    - term: interleaved exemplars
+      anchors:
+      - principles/interleaving
+    dose:
+      amount: 6
+      unit: paintings per artist, 3 s each
+      detail: six artists in each condition; epochs ordered BIIBBIIBBIIB
+    delivery:
+      grouping: individual
+      basis: stated
+  - id: blocked-2afc
+    description: 'Experiment 2 (two-alternative forced-choice test): the other six artists studied blocked,
+      each epoch showing six paintings by one artist.'
+    size:
+      value: 276
+      unit: participants
+    dose:
+      amount: 6
+      unit: paintings per artist, 3 s each
+      detail: six artists in each condition; epochs ordered BIIBBIIBBIIB
+    delivery:
+      grouping: individual
+      basis: stated
+comparisons:
+- id: interleaved-vs-blocked-identification
+  kind: other
+  index_arm: interleaved-identification
+  reference_arm: blocked-identification
+  description: 'Within-subject contrast in Experiment 1: each person''s score on artists studied interleaved
+    against artists studied blocked, artists randomly assigned to condition for each person.'
+- id: interleaved-vs-blocked-2afc
+  kind: other
+  index_arm: interleaved-2afc
+  reference_arm: blocked-2afc
+  description: 'Within-subject contrast in Experiment 2: each person''s score on artists studied interleaved
+    against artists studied blocked, artists randomly assigned to condition for each person.'
+observations:
+- id: exp1-identification-dz
+  sample:
+    value: 288
+    unit: participants
+  comparison_ref: interleaved-vs-blocked-identification
+  outcome:
+    construct: Classifying new paintings by artist, naming the artist
+    source_language: proportion correct
+    measure: 'Identification test: 48 new paintings, each named from a list of 12 artists plus "I don''t
+      know", with feedback and a 10 s limit'
+    scale: proportion correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after a filler task of three addition problems (15 s limit)
+  result:
+    measure_type: cohens_d
+    estimate: 0.48
+    ci_lower: 0.36
+    ci_upper: 0.59
+    interval_type: confidence
+    p_value: <.001
+    statistic: t(287) = 8.08
+    model: Paired-samples t test
+    descriptives: interleaved M = 0.38, 95% CI [0.35, 0.40]; blocked M = 0.29, 95% CI [0.27, 0.31]
+    interpretation: Interleaved study led to more correct answers. The equivalence test against bounds
+      of dz = 0.2 either way was consistent with a meaningful effect.
+    note: The effect size is dz, standardised by the SD of the paired differences, not a between-groups
+      d. The abstract and discussion label the same interval 96%; the results section says 95%.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Participants performed significantly better when learning materials were interleaved rather
+    than blocked (t(287) = 8.08, p < 0.001, dz = 0.48, 95% CI [0.36, 0.59]
+  source_location: Experiment 1, Section 3.1 Main analyses
+- id: exp2-forced-choice-dz
+  sample:
+    value: 276
+    unit: participants
+  comparison_ref: interleaved-vs-blocked-2afc
+  outcome:
+    construct: Classifying new paintings by artist, choosing between two
+    source_language: proportion correct
+    measure: 'Two-alternative forced-choice test: 48 trials, "Which of these paintings is by [artist]?",
+      with feedback and a 10 s limit'
+    scale: proportion correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after a filler task of three addition problems (15 s limit)
+  result:
+    measure_type: cohens_d
+    estimate: 0.43
+    ci_lower: 0.32
+    ci_upper: 0.55
+    interval_type: confidence
+    p_value: <.001
+    statistic: t(275) = 7.19
+    model: Paired-samples t test
+    descriptives: interleaved M = 0.79, 95% CI [0.77, 0.81]; blocked M = 0.73, 95% CI [0.72, 0.75] (Figure
+      4 caption)
+    interpretation: Interleaved study led to more correct answers on a test that response bias cannot
+      affect. The equivalence test was again consistent with a meaningful effect.
+    note: The effect size is dz. The results sentence prints the two means the other way round (interleaved
+      0.73, blocked 0.79) while saying interleaving was better; the Figure 4 caption, the abstract and
+      the stated direction agree on interleaved 0.79.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: t(275) = 7.19, p << 0.001, dz = 0.43, 95% CI [0.32, 0.55]
+  source_location: Experiment 2, Section 5.1 Main analyses; Figure 4 caption
+- id: exp1-identification-d
+  sample:
+    value: 288
+    unit: participants
+  comparison_ref: interleaved-vs-blocked-identification
+  outcome:
+    construct: Classifying new paintings by artist, naming the artist
+    source_language: proportion correct
+    measure: 'Identification test: 48 new paintings, each named from a list of 12 artists plus "I don''t
+      know", with feedback and a 10 s limit'
+    scale: proportion correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after a filler task of three addition problems (15 s limit)
+  result:
+    measure_type: cohens_d
+    estimate: 0.46
+    ci_lower: 0.3
+    ci_upper: 0.63
+    interval_type: confidence
+    note: Cohen's d for the same result as exp1-identification-dz, printed so that the two experiments
+      can be compared; not a second finding.
+    interpretation: The authors compared the two experiments' intervals, found that they overlapped substantially,
+      and judged it unlikely that the effect was meaningfully smaller in Experiment 2.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the effect size estimates for Experiment 1 (d = 0.46 (95% CI [0.30, 0.63]) and Experiment
+    2 (d = 0.34 (95% CI [0.17, 0.51])
+  source_location: Section 6.0; Figure 6 caption
+- id: exp2-forced-choice-d
+  sample:
+    value: 276
+    unit: participants
+  comparison_ref: interleaved-vs-blocked-2afc
+  outcome:
+    construct: Classifying new paintings by artist, choosing between two
+    source_language: proportion correct
+    measure: 'Two-alternative forced-choice test: 48 trials, "Which of these paintings is by [artist]?",
+      with feedback and a 10 s limit'
+    scale: proportion correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after a filler task of three addition problems (15 s limit)
+  result:
+    measure_type: cohens_d
+    estimate: 0.34
+    ci_lower: 0.17
+    ci_upper: 0.51
+    interval_type: confidence
+    note: Cohen's d for the same result as exp2-forced-choice-dz; not a second finding.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the effect size estimates for Experiment 1 (d = 0.46 (95% CI [0.30, 0.63]) and Experiment
+    2 (d = 0.34 (95% CI [0.17, 0.51])
+  source_location: Section 6.0; Figure 6 caption
+- id: exp1-mean-interleaved
+  sample:
+    value: 288
+    unit: participants
+  arm_ref: interleaved-identification
+  outcome:
+    construct: Classifying new paintings by artist, naming the artist
+    source_language: proportion correct
+    measure: 'Identification test: 48 new paintings, each named from a list of 12 artists plus "I don''t
+      know", with feedback and a 10 s limit'
+    scale: proportion correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after a filler task of three addition problems (15 s limit)
+  result:
+    measure_type: mean
+    estimate: 0.38
+    ci_lower: 0.35
+    ci_upper: 0.4
+    interval_type: confidence
+    unit: proportion correct on new paintings
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: proportion correct in the Blocked condition was M = 0.29, 95% CI [0.27, 0.31] and proportion
+    correct in the Interleaved condition was M = 0.38, 95% CI [0.35 0.40]
+  source_location: Experiment 1, Section 3.1 Main analyses
+- id: exp1-mean-blocked
+  sample:
+    value: 288
+    unit: participants
+  arm_ref: blocked-identification
+  outcome:
+    construct: Classifying new paintings by artist, naming the artist
+    source_language: proportion correct
+    measure: 'Identification test: 48 new paintings, each named from a list of 12 artists plus "I don''t
+      know", with feedback and a 10 s limit'
+    scale: proportion correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after a filler task of three addition problems (15 s limit)
+  result:
+    measure_type: mean
+    estimate: 0.29
+    ci_lower: 0.27
+    ci_upper: 0.31
+    interval_type: confidence
+    unit: proportion correct on new paintings
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: proportion correct in the Blocked condition was M = 0.29, 95% CI [0.27, 0.31] and proportion
+    correct in the Interleaved condition was M = 0.38, 95% CI [0.35 0.40]
+  source_location: Experiment 1, Section 3.1 Main analyses
+- id: exp2-mean-interleaved
+  sample:
+    value: 276
+    unit: participants
+  arm_ref: interleaved-2afc
+  outcome:
+    construct: Classifying new paintings by artist, choosing between two
+    source_language: proportion correct
+    measure: 'Two-alternative forced-choice test: 48 trials, "Which of these paintings is by [artist]?",
+      with feedback and a 10 s limit'
+    scale: proportion correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after a filler task of three addition problems (15 s limit)
+  result:
+    measure_type: mean
+    estimate: 0.79
+    ci_lower: 0.77
+    ci_upper: 0.81
+    interval_type: confidence
+    unit: proportion correct on new paintings
+    note: The results sentence prints the two means of Experiment 2 the other way round; the figure caption
+      matches the stated direction of the effect.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Proportion correct in the Blocked condition was M = 0.73, 95% CI [0.72, 0.75], and proportion
+    correct in the Interleaved condition was M = 0.79, 95% CI [0.77, 0.81]
+  source_location: Figure 4 caption
+- id: exp2-mean-blocked
+  sample:
+    value: 276
+    unit: participants
+  arm_ref: blocked-2afc
+  outcome:
+    construct: Classifying new paintings by artist, choosing between two
+    source_language: proportion correct
+    measure: 'Two-alternative forced-choice test: 48 trials, "Which of these paintings is by [artist]?",
+      with feedback and a 10 s limit'
+    scale: proportion correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after a filler task of three addition problems (15 s limit)
+  result:
+    measure_type: mean
+    estimate: 0.73
+    ci_lower: 0.72
+    ci_upper: 0.75
+    interval_type: confidence
+    unit: proportion correct on new paintings
+    note: The results sentence prints the two means of Experiment 2 the other way round; the figure caption
+      matches the stated direction of the effect.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Proportion correct in the Blocked condition was M = 0.73, 95% CI [0.72, 0.75], and proportion
+    correct in the Interleaved condition was M = 0.79, 95% CI [0.77, 0.81]
+  source_location: Figure 4 caption
+not_yet_extracted:
+- 'Pooled effect from the authors'' own meta-analysis of 10 direct replications of Kornell and Bjork (2008):
+  g = 0.57, 95% CI [0.48, 0.66]; its methods are in Supplementary Materials Section 1, which was not read.'
+- Equivalence tests against dz = 0.2 either way (Figures 3 and 5).
+- Differences between artists in how well they were learned (for example Braque 3.3 times Schlorff).
+- 'Response biases in Experiment 1: the most preferred response was used 5 times as often as the least
+  preferred, with similar patterns in both conditions; no test statistic is printed in the article.'

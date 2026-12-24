@@ -73,6 +73,46 @@
         [
           "low-motivation-formulaic-writing",
           "+"
+        ],
+        [
+          "context-personalization-increases-interest-learning-content",
+          "+"
+        ],
+        [
+          "gai-personalized-material-motivation-interest",
+          "+"
+        ],
+        [
+          "gai-context-personalized-math-materials-primary-school",
+          "+"
+        ],
+        [
+          "medium-level-personalization-superficial-null",
+          "~"
+        ],
+        [
+          "personalized-math-problems-improve-performance",
+          "+"
+        ],
+        [
+          "gai-personalized-tasks-interest",
+          "+"
+        ],
+        [
+          "gai-personalized-tasks-learning-performance",
+          "+"
+        ],
+        [
+          "gai-personalized-material-learning-performance-mixed",
+          "~"
+        ],
+        [
+          "personalized-podcast-higher-philosophy-test-scores",
+          "~"
+        ],
+        [
+          "favored-context-hypothesis-rejected-sport-vs-geography",
+          "~"
         ]
       ]
     }

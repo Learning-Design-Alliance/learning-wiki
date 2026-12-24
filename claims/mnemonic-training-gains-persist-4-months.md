@@ -43,8 +43,9 @@ Follow-up ANOVA in the same training arm on change from pre-training 20-min reca
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A meta-analysis found a large pooled effect of the method of loci on immediate serial recall compared with rehearsal in adults (d = 0.88), but with strong publication bias and small-study effects](mol-large-effect-immediate-serial-recall-adults.md) — the general claim this finding bears on, with the studies behind it
 - [Similarity with memory-athlete connectivity patterns predicts individual memory improvements up to four months after training](connectivity-similarity-predicts-memory-gains.md) — related
 - [Mnemonic training yields limited far-transfer: only the number-noun pairs measure improved, persisting at 4-month follow-up](mnemonic-training-limited-transfer-number-noun-pairs.md) — related
 - [Six weeks of method-of-loci training improves 20-minute free recall more than active and passive control conditions](mnemonic-training-improves-20min-recall.md) — related

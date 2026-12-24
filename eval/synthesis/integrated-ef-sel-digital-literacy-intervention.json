@@ -25,6 +25,46 @@
         [
           "integrated-skills-habits-mindsets-instruction",
           "+"
+        ],
+        [
+          "paths-no-academic-attainment-impact-uk-rct",
+          "+"
+        ],
+        [
+          "ssstp-no-test-score-effect",
+          "+"
+        ],
+        [
+          "ssel-no-direct-effects-readiness",
+          "~"
+        ],
+        [
+          "positive-action-improves-academic-outcomes",
+          "~"
+        ],
+        [
+          "pa-growth-curve-achievement-interactions",
+          "+"
+        ],
+        [
+          "second-step-improves-gpa-growth",
+          "+"
+        ],
+        [
+          "stp-prek-enhanced-academic-growth",
+          "~"
+        ],
+        [
+          "kc-higher-grades-three-domains",
+          "~"
+        ],
+        [
+          "sel-interventions-improve-school-outcomes",
+          "+"
+        ],
+        [
+          "sel-programs-academic-outcomes",
+          "+"
         ]
       ]
     }

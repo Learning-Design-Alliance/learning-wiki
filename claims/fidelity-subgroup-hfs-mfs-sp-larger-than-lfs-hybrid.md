@@ -43,8 +43,9 @@ Subgroup analysis of the 40-study meta-analysis comparing effect sizes by fideli
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In neonatal resuscitation training, high-fidelity simulation gives moderately better skill and slightly better knowledge than low-fidelity simulation, with three trials behind each result](hf-vs-lf-small-moderate-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [For affective outcomes, high-fidelity simulation (0.80) and standardized patients (0.73) show the largest effect sizes](hfs-sp-largest-affective-outcome-effect.md) — related
 - [For psychomotor outcomes, medium-fidelity simulation (1.76), standardized patients (1.27), and high-fidelity simulation (1.03) show the largest effect sizes](mfs-sp-hfs-largest-psychomotor-effect.md) — related
 - [For cognitive outcomes, high-fidelity simulation shows the largest effect size (0.50)](hfs-largest-cognitive-outcome-effect.md) — related

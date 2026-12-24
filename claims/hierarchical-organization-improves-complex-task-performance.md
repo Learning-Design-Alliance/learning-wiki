@@ -107,12 +107,12 @@ The review reports Eylon and Reif's 1984 study in which students learned content
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does giving learners the content as an organised whole, general ideas above details, improve performance over the same details without that organisation, and on which tasks and for whom?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **16 distinct studies** (9 causal, 3 associational, 2 review, 2 quant-synthesis), `q2`–`q3`, 4 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does giving learners the content as an organised whole, general ideas above details, improve performance over the same details without that organisation, and on which tasks and for whom?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **18 distinct studies** (10 causal, 3 associational, 2 review, 2 quant-synthesis, 1 theoretical), `q2`–`q3`, 4 of 18 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Eylon 1979 | q2 / q3 · causal · r2 | i? | this claim; [No hierarchical organization is best for every task: students given organization A did bet](organization-task-match-determines-benefit.md) (qualifies); [After the same reading and interspersed tasks, learners who then rebuilt the organization ](strong-acquisition-tasks-improve-internalization.md) (supports); [Information at higher levels of an acquired hierarchical organization is recalled better t](higher-hierarchy-levels-recalled-better.md) (qualifies); [Hierarchical versus single-level organization does not significantly affect performance on](no-organization-effect-on-local-tasks.md) (qualifies); [In one physics experiment, the hierarchical-organization advantage was significant for med](ability-moderates-hierarchical-organization-benefit.md) (qualifies) |
-| Mestre et al. 1988 | q2 · causal · r2 | i? | this claim |
+| Mestre et al. 1988 | q2 · causal · r2 | i? | this claim; [One study reports that hierarchical top-down schema-based instruction improved novices' tr](hierarchical-schema-instruction-transfer.md) (qualifies) |
 | Carson & Reigeluth 1983 | q3 · causal · r2 | i? | this claim |
 | [Alexandru Maries and Chandralekha Singh 2023](https://doi.org/10.3390/educsci13020156) | q2 · review · r2 | i? | this claim |
 | Mayer 1978 | q3 · causal · r2 | i? | [No hierarchical organization is best for every task: students given organization A did bet](organization-task-match-determines-benefit.md) (qualifies) |
@@ -127,6 +127,8 @@ The review reports Eylon and Reif's 1984 study in which students learned content
 | [Luiten et al. 1980](https://doi.org/10.3102/00028312017002211) | q3 · quant-synthesis · r? | i1 · small effect, mean ES=0.21 on learning | [Advance organizers produce a small average learning benefit, larger for high-ability than ](advance-organizers-improve-learning.md) (qualifies) |
 | [Stone 1983](https://doi.org/10.1080/00220973.1983.11011862) | q3 · quant-synthesis · r? | i? | [Advance organizers produce a small average learning benefit, larger for high-ability than ](advance-organizers-improve-learning.md) (qualifies) |
 | [Mayer 1979](https://doi.org/10.3102/00346543049002371) | q2 · review · r? | i? | [Advance organizers produce a small average learning benefit, larger for high-ability than ](advance-organizers-improve-learning.md) (qualifies) |
+| [Slava Kalyuga 2010](https://doi.org/10.1007/s10648-010-9132-9) | q2 · theoretical · r3 | i? | [One study reports that hierarchical top-down schema-based instruction improved novices' tr](hierarchical-schema-instruction-transfer.md) (qualifies) |
+| Frey & Reigeluth 1981 | q3 · causal · r1 | i? | [One study reports that hierarchical top-down schema-based instruction improved novices' tr](hierarchical-schema-instruction-transfer.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

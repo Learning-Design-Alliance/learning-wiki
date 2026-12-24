@@ -67,7 +67,7 @@ A long review that asks, for each of ten study techniques, whether its benefits 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does asking learners to highlight or underline while reading improve learning over reading alone, and for which outcomes?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (3 quant-synthesis, 2 causal, 1 review), `q2`–`q4`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does asking learners to highlight or underline while reading improve learning over reading alone, and for which outcomes?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (3 quant-synthesis, 3 causal, 1 review, 1 associational), `q1`–`q4`, 3 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -77,6 +77,8 @@ A long review that asks, for each of ten study techniques, whether its benefits 
 | [Donoghue & Hattie 2021](https://doi.org/10.3389/feduc.2021.581216) | q3 · quant-synthesis · r? | i2 · medium effect, overall d = 0.56; 0.85 distributed practice, 0.74 practice testing | [Across ten learning techniques, distributed practice and practice testing have the largest](ten-learning-techniques-ranked-distributed-practice-and-practice-testing-highest.md) (qualifies) |
 | [Ruitenburg et al. 2026](https://doi.org/10.1007/s10648-026-10225-5) | q4 · quant-synthesis · r3 | i1 · small average effect for spacing, g = 0.20; testing g = 0.37, interleaving g = 0.40 | [Across ten learning techniques, distributed practice and practice testing have the largest](ten-learning-techniques-ranked-distributed-practice-and-practice-testing-highest.md) (qualifies) |
 | [Rickards 1979](https://doi.org/10.1007/bf00054983) | q3 · causal · r? | i? | [Underlining and adjunct questions may hinder rather than help recall in young readers, ref](underlining-adjunct-questions-hinder-young-readers-comprehension-deficit.md) (counts against); [Recall of passage details is most depressed when children receive both underlining and con](underlining-plus-postquestions-most-depress-detail-recall.md) (counts against) |
+| [Annette Kujawski Taylor 2011](https://doi.org/10.1177/0098628311421330) | q3 · causal · r2 | i? | [Engagement via annotation (underlining, highlighting, notes) shows no significant effect o](annotation-engagement-no-comprehension-effect.md) (supports) |
+| Wu-Yuin Hwang & Guo-Liang Hsu 2011 | q1 · associational · r1 | i? | [Sixth graders who wrote more text annotations while pre-reading scored higher on the post-](explicit-annotations-correlate-achievement.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

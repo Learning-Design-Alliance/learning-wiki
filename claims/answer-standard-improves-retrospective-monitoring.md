@@ -44,8 +44,11 @@ The review's synthesis of studies by Baars et al. (2014b) and Oudman et al. (sub
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interventions to improve monitoring accuracy in problem-solving tasks have a small positive overall effect (g = 0.25)](monitoring-accuracy-interventions-small-positive-effect-problem-solving.md) — the general claim this finding bears on, with the studies behind it
+
+- [Expert example standards improve university students' judgment accuracy (bias, absolute accuracy, and relative accuracy) when evaluating self-generated examples](expert-example-standards-improve-judgment-accuracy.md) — the general claim this finding bears on, with the studies behind it
 - [Adults' confidence judgments track answer accuracy: confidence is higher on correct than incorrect general-knowledge trials (metacognitive monitoring)](confidence-higher-correct-than-incorrect-trials.md) — related
 - [Young and older adults make accurate retrospective confidence judgments but not prospective ease-of-selection judgments about their arithmetic strategy selections](retrospective-not-prospective-accuracy-strategy-selection.md) — related
 - [Self-explaining does not improve retrospective monitoring accuracy, while problem complexity reduces it](self-explanation-null-complexity-hurts-monitoring.md) — related

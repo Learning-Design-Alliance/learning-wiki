@@ -43,8 +43,9 @@ Narrative review section on teaching effectiveness in technology-mediated learni
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one cohort of 164 students, chat messages differ slightly from forum posts in their share of social and cognitive process words, but not in affective words](synchronous-vs-asynchronous-communication-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Lecturer presence was experienced positively by synchronous students while asynchronous students reported reduced social pressure despite missing the personal contact](lecturer-presence-social-pressure-theme.md) — related
 - [Asynchronous courses scored higher than synchronous on system quality, self-efficacy, and continuance intention, while synchronous scored higher on teaching presence](asyn-vs-syn-latent-mean-differences.md) — related
 - [Asynchronous video is reported to enhance social presence and to have helped keep isolated faculty and students connected during the COVID-19 shift online](asynchronous-video-enhances-social-presence-covid.md) — reports the opposite

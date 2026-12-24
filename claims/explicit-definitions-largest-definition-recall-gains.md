@@ -64,4 +64,8 @@ Same ANCOVA on definition recall; the Strategies group never saw written definit
 Problems in the article itself, found on checking this page against it: Table 4 prints a partial eta squared of 1.69 for strategy use, which is impossible; F(1, 18) = 3.66 gives about .169.
 
 ## Related Claims
+
+- [Ninth graders taught English vocabulary through prefixes, roots and suffixes scored higher on a post-test than matched classmates taught definitions](smtv-outperforms-dmtv-posttest.md) — the general claim this finding bears on, with the studies behind it
+
+- [Academic vocabulary instruction improves linguistically diverse sixth graders' knowledge of the academic words taught](alias-academic-vocabulary-improves-word-level-vocabulary.md) — the general claim this finding bears on, with the studies behind it
 - [During-treatment procedure use: Strategies plus Definitions significantly outperformed Definitions-only in applying definitions (an early second-session boost, partial η² = .24), while strategy use did not distinguish the two strategy-trained groups](strategies-plus-definitions-early-boost-definition-use.md) — related

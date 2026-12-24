@@ -41,6 +41,21 @@ Multivariate interaction test (Model * Cognitive Style) in the quasi-experiment:
 
 > "The multivariate test results in table 9 show that the F class prices for Pillai's Trace, Wilks' Lambda, Hotelling's Trace, and Roy's Largest Root have a significance value of 0.884 > 0.05."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a teaching method work better for learners of one cognitive style than another?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (6 causal), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Surur 2020](https://doi.org/10.29333/iji.2020.1343a) | q2 · causal · r1 | i? | this claim |
+| [Jelatu 2019](https://doi.org/10.29333/iji.2019.12435a) | q2 · causal · r1 | i? | [No interaction between collaborative TPS/m-Learning instruction and cognitive style on tri](no-interaction-tps-mlearning-cognitive-style.md) (supports) |
+| [Mery Luz Vega; Christian Hederich M 2015](https://doi.org/10.7821/naer.2015.7.124) | q2 · causal · r1 | i? | [Cooperative learning benefited all three cognitive style groups equally in mathematics, wi](cooperative-learning-math-equivalent-across-cognitive-styles.md) (supports); [In language, a significant methodology-by-cognitive-style interaction emerged, apparently ](language-posttest-style-interaction-favors-field-independent.md) (counts against) |
+| [Margunayasa 2019](https://doi.org/10.29333/iji.2019.12147a) | q2 · causal · r1 | i? | [Teaching model and cognitive style interacted in their effect on science learning achievem](teaching-model-cognitive-style-interaction-science-achievement.md) (counts against) |
+| [Gholam Reza Haji Pour Nezhad & Nasrin Shokrpour 2012](https://doi.org/10.5539/elt.v5n9p17) | q3 · causal · r1 | i? | [Field-dependent learners are more sensitive to task type: they perform best of all subgrou](field-dependent-learners-sensitive-to-task-type.md) (counts against) |
+| [Valencia-Vallejo et al. 2017](https://doi.org/10.9743/jeo2018.15.1.5) | q3 · causal · r2 | i? | [Among 31 students who received motivational scaffolding, no significant difference in lear](scaffolding-equalizes-achievement-across-cognitive-styles.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

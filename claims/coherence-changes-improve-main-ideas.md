@@ -43,8 +43,11 @@ Experiment with 67 tenth graders randomly assigned to four text versions; 2x2 AN
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Organized texts are better remembered when readers are aware of their structure, and high-level information is more likely to be recalled than details](organized-text-high-structure-recall-advantage.md) — the general claim this finding bears on, with the studies behind it
+
+- [Text cohesion interacts with background knowledge: low-knowledge readers benefit from high cohesion, high-knowledge readers from low cohesion (reverse cohesion effect)](reverse-cohesion-effect-background-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Neither textual change significantly improves recall of low-level idea units, contradicting the recall hypothesis](low-level-recall-null.md) — related
 - [The revised coherence version measurably increased textual coherence on two quantitative indices](coherence-indices-manipulation-check.md) — related
 - [Each kind of textual change selectively aids recall of the idea units it itself highlights](each-change-highlights-its-own-ideas.md) — related

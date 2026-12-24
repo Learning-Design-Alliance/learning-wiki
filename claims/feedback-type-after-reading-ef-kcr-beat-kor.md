@@ -41,6 +41,21 @@ Moderator analysis of feedback type among contrasts with feedback directly after
 
 > "If provided directly after reading, elaborate feedback (EF), showed the largest positive effect on learning from text (g+ = 0.92, k=6, SE=0.25, 95% CI=[0.42, 1.42], p < .001)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does feedback that explains, or gives the correct answer, teach more than being told right or wrong?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (3 causal, 2 review, 1 quant-synthesis), `q2`–`q4`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Swart et al. 2019](https://doi.org/10.1016/j.edurev.2019.100296) | q4 · quant-synthesis · r? | i? | this claim |
+| [Hepburn CY 2026](https://doi.org/10.1002/bcp.70302) | q2 · review · r2 | i2 | [Elaborate feedback produces larger achievement effects than corrective feedback in compute](elaborate-feedback-larger-effects-than-corrective-cba.md) (supports) |
+| [Lipnevich AA and Panadero E 2021](https://doi.org/10.3389/feduc.2021.720195) | q3 · review · r2 | i? | [Feedback type moderates effectiveness: providing an explanation is more powerful than indi](feedback-explanation-more-powerful-than-correctness.md) (supports) |
+| [Ryan Anna 2020](https://doi.org/10.1007/s40037-020-00606-z) | q3 · causal · r2 | i1 | [Response-oriented and conceptually focused feedback produce higher transfer scores than ri](elaborated-feedback-beats-right-wrong-transfer.md) (supports) |
+| [Fynn Töllner 2026](https://doi.org/10.1016/j.learninstruc.2026.102413) | q3 · causal · r2 | i? | [Elaborated feedback did not significantly outperform non-elaborated KR feedback on achieve](elaborated-not-superior-to-kr-feedback.md) (counts against) |
+| [Andy Bown 2017](https://doi.org/10.5539/elt.v10n12p164) | q3 · causal · r2 | i1 | [For the sample as a whole, elaborative feedback and knowledge of response feedback showed ](no-overall-difference-elaborative-vs-kor-feedback-l2-reading.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

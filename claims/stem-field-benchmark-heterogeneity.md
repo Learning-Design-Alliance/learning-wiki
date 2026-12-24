@@ -44,8 +44,9 @@ Subgroup analysis of the umbrella dataset by STEM field (Table 2) reports that "
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cohen's generic small, medium, and large conventions mislead for education outcomes; by appropriate norms an effect size of .25 on standardized achievement tests is large and .50 is huge](cohen-benchmarks-misleading-education-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Cognitive, metacognitive, and strategic learning supports show the largest intervention-category benchmarks, while assessment and contextual interventions show the smallest](intervention-category-benchmark-heterogeneity.md) — related
 - [Raw effect size quartiles for STEM education interventions overall are 0.21, 0.48, and 0.86 at the 25th, 50th, and 75th percentiles](stem-raw-overall-benchmark-quartiles.md) — a broader claim this one bears on
 - [Science-related subject areas (mathematics, science, medical science) show larger effects than programming technology and other fields](subject-area-moderates-cps-critical-thinking-effects.md) — reports the opposite

@@ -62,11 +62,12 @@ Cross-sectional survey; one-way analysis of variance compared mean critical thin
 
 ## Discussion
 
-
 ## Learner Variables
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — predictor: learners reporting different styles differed here; not a test of matching instruction to style
 
 ## Related Claims
+
+- [In one study reported by a review, personality scores of students with different Kolb styles contradicted what the theory predicts](kolb-inventory-limited-validity-career-and-personality.md) — the general claim this finding bears on, with the studies behind it
 - [Critical thinking skills are not significantly related to the academic achievement of nursing students](critical-thinking-not-related-academic-achievement-nursing.md) — related
 - [Effects of SBAR-based simulation on communication ability, critical thinking, confidence, learning self-efficacy, and attitude toward patient safety are divergent across studies](sbar-simulation-divergent-other-outcomes.md) — related
 - [Learning style is significantly related to academic achievement, with accommodating-style students earning the highest GPA](learning-style-related-academic-achievement-nursing.md) — related

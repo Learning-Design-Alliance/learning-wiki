@@ -27,7 +27,7 @@ The Help Tutor is a modular plug-in agent developed by Aleven et al. that monito
 - [In a four-student pilot, one session with the Help Tutor produced a statistically significant reduction in students' meta-cognitive error rate](../claims/pilot-significant-reduction-metacognitive-error-rate.md) [+W]
 - [Immediate metacognitive feedback on help-seeking errors improves students' help-seeking behavior while learning with a tutoring system](../claims/metacognitive-feedback-improves-help-seeking-behavior.md) [+M]
 - [Metacognitive help-seeking feedback did not improve domain-level learning gains in either study](../claims/help-seeking-feedback-no-domain-gain.md) [~M]
-- [Students' actions in the Geometry Cognitive Tutor's Angles unit did not conform to the help-seeking model 73% of the time, with Help Abuse and Clicking Through Hints the most frequent meta-cognitive errors](../claims/help-seeking-errors-73-percent-of-actions.md) [+M]
+- [Students' actions in the Geometry Cognitive Tutor's Angles unit did not conform to the help-seeking model 73% of the time, with Help Abuse and Clicking Through Hints the most frequent meta-cognitive errors](../claims/help-seeking-error-rate-73-percent.md) [+M]
 - [Help Abuse and Miscellaneous Bugs correlate negatively with learning, whereas Try-Step Abuse and Help Avoidance do not](../claims/help-abuse-misc-bugs-correlate-learning.md) [~M]
 
 ## Related Products and Programmes

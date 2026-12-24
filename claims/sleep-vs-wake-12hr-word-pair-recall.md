@@ -62,11 +62,12 @@ Follow-up t-tests decomposing the significant Condition x Word-pair type interac
 
 ## Discussion
 
-
 ## Learner Variables
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Sleep in the retention interval after learning reduces forgetting of declarative memories compared with wakefulness](sleep-after-learning-reduces-forgetting.md) — the general claim this finding bears on, with the studies behind it
 - [A night of sleep improves auditory declarative memory in early adolescents, with a 20.6% advantage in paired-associate recall over an equal interval without sleep](sleep-improves-declarative-memory-adolescents.md) — possibly the same claim (merge candidate)
 - [The sleep advantage in paired-associate recall remains significant when outliers are included, with a 32.7% increase for the sleep group](sleep-memory-advantage-with-outliers-included.md) — related
 - [Sleep shortly after learning stabilizes declarative memories, slowing the rate of forgetting during subsequent wakefulness](sleep-stabilizes-memories-against-wake.md) — related

@@ -91,7 +91,7 @@ Neither added study repeats van Gog's (2011) design, because their examples and 
 
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — the general claim this finding bears on, with the studies behind it
 
-- [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](worked-examples-with-practice-improve-transfer.md) — the general claim this finding bears on, with the studies behind it
+- [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](worked-examples-with-practice-improve-transfer.md) — the general claim this finding bears on, with the studies behind it
 
 - [Four-arm novice circuit contrast](worked-example-problem-sequences.md)
 - [Training objects identical to those in the transfer test, learned by trial and error, give no detectable transfer advantage over generic objects](stimulus-correspondence-no-detectable-transfer-advantage-vr-search.md) — related

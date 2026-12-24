@@ -50,7 +50,7 @@ MANCOVA on post-test engagement scores (pretest as covariate) among 121 undergra
 - [Synchronous online discussions improve self-regulation more than asynchronous online discussions](synchronous-discussion-improves-self-regulation.md) — related
 - [Combining synchronous online discussion with online flipped learning yields an interaction effect on behavioral and cognitive engagement](synchronous-flipped-interaction-engagement.md) — related
 - [No significant main effect of learning approach on behavioral, emotional, or cognitive engagement](no-main-effect-learning-approach-engagement.md) — related
-- [Students communicate more frequently but with lower-quality content in the synchronous chat room than in the asynchronous discussion forum](synchronous-vs-asynchronous-communication-quality.md) — related
+- [In one cohort of 164 students, chat messages differ slightly from forum posts in their share of social and cognitive process words, but not in affective words](synchronous-vs-asynchronous-communication-quality.md) — related
 - [No significant interaction effect of learning approach and discussion type on self-regulation](no-interaction-self-regulation.md) — related
 - [The time students had to prepare responses before interacting was connected with all three dimensions of online learner engagement across asynchronous, synchronous, and quasi-synchronous debates](time-to-prepare-connected-all-ole-dimensions.md) — related
 - [Synchronous online forum discussion produces no statistically significant difference in lexical density compared with asynchronous blog writing](ofd-blog-no-difference-lexical-density.md) — related

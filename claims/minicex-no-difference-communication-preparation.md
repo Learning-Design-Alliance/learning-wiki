@@ -45,6 +45,8 @@ Blinded Mini-CEX assessment in the same 60-intern randomized study. Printed effe
 Problems in the article itself, found on checking this page against it: Table 1's final-exam t = 2.271, P = 0.027 and d = 0.586 cannot follow from the printed 90.01 ± 5.74 and 87.53 ± 4.57 with 30 per group, which give t of about 1.85 (P about 0.07) and d of about 0.48.
 
 ## Related Claims
+
+- [Simulation effects vary by complex skill: highest for technical performance, lowest for communication skills](simulation-effects-vary-by-complex-skill.md) — the general claim this finding bears on, with the studies behind it
 - [In a comparison of two consecutive cohorts, adding peer role-play and peer assessment was associated with higher scores on non-technical clinical competencies (doctor-patient communication, humanistic care, preoperative preparation)](peer-roleplay-improves-nontechnical-clinical-competencies.md) — related
 - [BOPPPS-CBL raises Mini-CEX clinical competence scores in six of seven dimensions but not physical examination skills](boppps-cbl-mini-cex-six-dimensions-higher.md) — related
 - [Humanistic care-integrated Mini-CEX teaching improves Mini-CEX scores and comprehensive course performance but not the personal traits dimension](mini-cex-humanistic-care-minicex-course-gains.md) — related

@@ -48,5 +48,5 @@ Problems in the article itself, found on checking this page against it: The arti
 ## Related Claims
 - [A didactic pedagogical approach to MECC TtT and MECC training limits accessibility, particularly for participants outside health care settings](didactic-pedagogy-limits-ttt-accessibility.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
-- [Trainees feel more ready to cascade MECC training when delivery fulfils their role and goals they helped set, and many attendees are not prepared to become trainers](preparedness-role-goals-mecc-cascade.md) — related
+- [People trained to pass on MECC training feel readier to deliver it when it fits their role and strategic goals, and are less motivated by goals imposed on them](preparedness-role-goals-mecc-cascade.md) — related
 - [Cultural differences affected knowledge transfer: receivers under-rated their own skills in self-assessment, and clan versus hierarchy organisational cultures required mutual accommodation](cultural-differences-self-assessment-knowledge-transfer.md) — related

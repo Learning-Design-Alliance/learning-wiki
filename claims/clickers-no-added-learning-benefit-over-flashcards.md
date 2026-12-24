@@ -43,7 +43,8 @@ Randomized comparison of two sections of an algebra-based mechanics course taugh
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students taught with audience response systems (ARS) score slightly higher on examinations than control groups (pooled g = 0.29)](ars-positive-moderate-small-pooled-effect-exam-scores.md) — the general claim this finding bears on, with the studies behind it
 - [Treatment and control sections showed similar, statistically indistinguishable FCI conceptual gains](fci-gains-similar-not-significant.md) — related
 - [Courses dominated by Worksheets or Other Groupwork show larger pooled conceptual learning gains than Lecture or Clickers courses, but the heterogeneity test is not significant](student-centered-profiles-larger-gains-not-significant.md) — related

@@ -43,8 +43,9 @@ Multilevel analysis of knowledge assignment scores in the experimental classroom
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [With task effort controlled, multiple-choice scores rose with low contingent support when groups worked alone for short periods, and with high contingent support when they worked alone for long periods](contingency-by-working-time-interaction-achievement.md) — related
 - [Students' self-reported task effort rose under low contingent support when independent working time was short; when it was long, effort fell under both, but less with high contingency](contingency-working-time-task-effort-interaction.md) — related
 - [Higher levels of contingent support were related to higher appreciation of support, regardless of measurement occasion or independent working time](contingency-relates-to-appreciation-of-support.md) — related

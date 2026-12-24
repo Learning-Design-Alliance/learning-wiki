@@ -50,6 +50,8 @@ Problems in the article itself, found on checking this page against it: The pros
 - [Interest](../learner-variables/interest.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Gamification positively and significantly affects students' perceptions of autonomy](gamification-enhances-perceived-autonomy.md) — the general claim this finding bears on, with the studies behind it
 - [Vocabulary performance shifted from B1–B2 CEFR levels at pre-test to B2–C1 at post-test after four weeks of Mangomon play](cefr-band-shift-business-vocabulary-mangomon.md) — related
 - [In one mixed-methods study of university students, reported in a review, gamified vocabulary learning gave better test results, motivation and satisfaction than traditional instruction](gamification-raises-motivation-satisfaction.md) — related
 - [Thai undergraduates' business vocabulary test scores rose from pre-test to post-test after four weeks of out-of-class role-playing gamification with Mangomon, in a single-group study with no control group](mangomon-rpg-gamification-improves-business-vocabulary.md) — related
@@ -63,7 +65,7 @@ Problems in the article itself, found on checking this page against it: The pros
 - [Webinar participants perceive greater freedom of choice than learning-platform participants](webinar-greater-perceived-choice.md) — related
 - [The most valued motivational item was autonomy or freedom of choice of the skills to acquire (M = 8.33)](maes-autonomy-choice-main-motivational-stimulus.md) — related
 - [The RPG condition showed 21–27% higher one-week vocabulary retention than the control, whose retention declined](rpg-higher-one-week-retention-slang.md) — related
-- [Gamification improves student intrinsic motivation in the majority of reviewed studies](gamification-improves-intrinsic-motivation-review.md) — related
+- [In a review's highest-rated studies, all seven that addressed it found that gamification improves intrinsic motivation](gamification-improves-intrinsic-motivation-review.md) — related
 - [Game mechanics mismatched with the learning goal produce worse vocabulary learning than observing the same gameplay](mechanic-goal-mismatch-worse-vocabulary-learning.md) — related
 - [The serious mini-game platform increased adolescents' flow more than an informational booklet, but did not significantly raise enjoyment or perceived learning except indirectly through flow](mini-game-platform-raises-flow-enjoyment-perceived-learning.md) — related
 - [Interest/enjoyment was the most common intrinsic-motivation subscale associated with learning in the corpus's experimental studies](interest-enjoyment-most-common-subscale-learning.md) — related

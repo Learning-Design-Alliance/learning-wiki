@@ -43,8 +43,9 @@ Consistency test using Spearman's rank correlation between pre/post-course self-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student self-assessments correlate moderately with expert ratings, with correlations varying widely across educational contexts](self-assessment-accuracy-correlations-vary-context.md) — the general claim this finding bears on, with the studies behind it
 - [On the post-course suturing test, the module-plus-animation group did not differ significantly from traditional teaching, but both outperformed the module-video group](post-test-ma-equals-te-both-beat-mv.md) — related
 - [Students' post-training confidence ratings do not correlate with their objectively assessed US-PIVC competency scores.](us-pivc-confidence-not-correlated-with-competency.md) — related
 - [Practice frequency and perceived competence were positively but weakly correlated (Spearman's r = 0.303, p = 0.019)](practice-frequency-perceived-competence-correlation.md) — related

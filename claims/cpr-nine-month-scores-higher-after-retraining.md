@@ -43,10 +43,11 @@ Wilcoxon comparison of nine-month follow-up scores between the two training cycl
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Spaced CPR training is associated with improved skill retention compared with single-session massed instruction](spaced-cpr-training-improves-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Nursing professionals showed insufficient baseline CPR knowledge and skills before training despite frequent exposure to resuscitation situations](cpr-baseline-deficits-nursing-professionals.md) — related
 - [After retraining nine months after first training, theoretical knowledge and practical skills declined less over nine months than after first training among nursing professionals, in a single-group pre-post study](cpr-retraining-greater-retention-than-first-training.md) — related
 - [No statistically significant reduction in CPR knowledge or skills was detected between six and nine months after the first training](cpr-no-significant-decline-six-to-nine-months.md) — related
 - [Short theoretical-practical CPR training significantly increased nursing professionals' knowledge and skills immediately after both trainings](cpr-training-immediate-knowledge-skill-gains.md) — related
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md) — related

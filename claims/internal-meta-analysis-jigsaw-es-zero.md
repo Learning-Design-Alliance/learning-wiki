@@ -43,7 +43,8 @@ Internal mini meta-analysis combining the five experiments' estimates, conducted
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The jigsaw classroom overall leads to positive effects, but findings vary depending on the academic subjects and psychosocial variables measured](jigsaw-overall-positive-effects-vary-by-subject-and-variable.md) — the general claim this finding bears on, with the studies behind it
 - [With scrambled randomization and novel material, jigsaw produced no difference versus individualistic learning on a life-sciences test](jigsaw-vs-individualistic-null-sleep-cycle-e2.md) — a narrower finding that bears on this claim
 - [In a two-hour randomized experiment, sixth graders in a jigsaw condition did not outperform those in an individualistic condition on a mathematics learning test](jigsaw-vs-individualistic-null-math-e1.md) — a narrower finding that bears on this claim

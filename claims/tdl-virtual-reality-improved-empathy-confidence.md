@@ -44,11 +44,12 @@ Survey study of one group of 35 informal caregivers (mean age 55 years) using th
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Simulation and immersive technology interventions show a moderate, statistically significant positive effect on self-reported empathy in healthcare learners (pooled SMD = 0.43)](simulation-immersive-tech-moderate-empathy-effect.md) — the general claim this finding bears on, with the studies behind it
 - [E-learning programs help informal dementia caregivers feel more confident, reduce perceived stress, and enhance empathy](e-learning-dementia-caregiver-confidence-stress-empathy.md) — a broader claim this one bears on
 - [A docudrama helped graduate nurses gain empathy and understanding of families experiencing dementia](docudrama-built-graduate-nurse-empathy-dementia.md) — related
 - [Virtual-reality delirium training increased nurses' empathy and knowledge, with larger empathy gains when VR preceded didactic instruction](vr-delirium-empathy-order-effect.md) — related

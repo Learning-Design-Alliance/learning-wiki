@@ -44,11 +44,12 @@ Self-report outcomes (emotional and effort cost index; single frustration item) 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Affect Regulation](../learner-variables/affect-regulation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Withholding direct answers frustrated some pre-service teachers, while an updated tutor with adaptive scaffolding received an overwhelmingly positive reception from approximately 95 in-service teachers](socratic-tutor-motivation-frustration-reception.md) — the general claim this finding bears on, with the studies behind it
 - [Socratic tutoring raised situational interest and judgments of learning relative to explanation-only conditions](socratic-tutoring-raises-interest-and-jol.md) — related
 - [Socratic LLM tutoring improved learning on practice-aligned transfer questions by 0.24 SD relative to explanation-only feedback conditions](socratic-tutoring-practice-aligned-transfer-benefit.md) — related
 - [Frustration under the contingent tutor sat between the answer-on-request assistant and the question-only tutor](contingent-tutor-frustration-between-baselines.md) — related

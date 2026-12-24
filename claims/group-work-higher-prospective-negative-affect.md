@@ -45,6 +45,8 @@ OLS regression (Model 5a) on prospective negative affect (PANAS, assessed direct
 Problems in the article itself, found on checking this page against it: F(1, 120) = 3.71 is printed with p = .029, which fits only a one-sided test (two-sided p is about .056). The text calls the Model 5a overall fit significant, but Table 6 prints p = .13.
 
 ## Related Claims
+
+- [Students who collaborated (in collaborative and combined conditions) reported higher situational interest in the fractions activity](collaborating-students-higher-situational-interest.md) — the general claim this finding bears on, with the studies behind it
 - [No effect of conjunctive or additive group work on task performance among high trait-procrastinators](group-work-no-performance-effect.md) — related
 - [No significant difference in perceived indispensability was found between conjunctive and additive group work](indispensability-no-difference-task-structures.md) — related
 - [Conjunctive group work shows mixed evidence of lower self-rated task procrastination than individual work among high trait-procrastinators](conjunctive-group-work-lower-procrastination.md) — related

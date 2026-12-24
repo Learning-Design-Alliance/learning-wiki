@@ -43,8 +43,9 @@ Review reports the Canning et al. (2018) experiment in three sections of introdu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Utility-value interventions improve grades, with the largest gains for first-generation and underrepresented minority students, and can improve STEM persistence years later](utility-value-interventions-improve-grades-and-persistence.md) — the general claim this finding bears on, with the studies behind it
 - [A utility-value writing intervention increases continuation to the second course of the biology sequence](uv-intervention-increases-sequence-continuation.md) — related
 - [The overall intervention contrast comparing all UV conditions to control was not significant, and no individual UV condition significantly outperformed control in the dummy-coded model](uv-no-overall-effect-versus-control.md) — reports the opposite
 - [A UV essay in the final unit of the course promotes enrollment in the second biology course, especially for high-performing students](uv-third-essay-promotes-continuation-for-high-performers.md) — a narrower finding that bears on this claim

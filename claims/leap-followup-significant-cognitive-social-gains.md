@@ -83,5 +83,5 @@ In the same blind follow-up battery, Kaufman, TOLD, and Vineland differences fav
 
 
 ## Related Claims
-- [Among CARS-matched pairs, autism symptom scores 4 years post favored the included member of each pair (d = .68), and prosocial skills favored included children (d = .48)](inclusive-placement-autism-symptoms-prosocial.md) — related
+- [Among CARS-matched pairs, autism symptom scores 4 years post favored the included member of each pair (d = .68), and prosocial skills favored included children (d = .48)](cars-matched-pairs-inclusive-outperform-segregated.md) — related
 - [Four years after the LEAP trial, LEAP graduates scored higher than comparison children on all measures, but only cognitive (Leiter) and teacher-rated prosocial skills differences were statistically significant](leap-four-year-outcomes-mixed-significance.md) — possibly the same claim (merge candidate)

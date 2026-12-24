@@ -43,8 +43,9 @@ Quasi-experimental pre-post-delayed-test study with parallel classes as controls
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Technology-supported adaptive units outperformed parallel classes only when they held more than 18 adaptive elements; self-efficacy in using technology was also higher right after those units](degree-of-adaptivity-moderates-adaptive-teaching-effect.md) — related
 - [Classes taught with technology-supported adaptive units outperformed parallel classes in languages, but not in STEM or humanities](domain-moderates-adaptive-teaching-effect.md) — related
 - [In Study 1, university students using ChatTutor scored significantly higher than teaching-as-usual students on a delayed conceptual knowledge test four weeks after the lesson, but did not differ significantly from ChatGPT students](chattutor-delayed-conceptual-knowledge-study1.md) — related

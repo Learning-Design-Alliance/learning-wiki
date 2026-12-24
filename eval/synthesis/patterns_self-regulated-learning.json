@@ -167,6 +167,46 @@
         [
           "deep-prompt-advantage-fades-at-follow-up",
           "~"
+        ],
+        [
+          "prompts-metacognitive-feedback-beat-tools-alone-generative-learning",
+          "+"
+        ],
+        [
+          "metacognitive-prompts-transfer-effects",
+          "+"
+        ],
+        [
+          "prompts-no-effect-strategy-use-outcomes-hypermedia",
+          "-"
+        ],
+        [
+          "prompting-no-recall-performance-effect",
+          "-"
+        ],
+        [
+          "scaffolding-no-domain-knowledge-effect",
+          "-"
+        ],
+        [
+          "scaffolds-increase-metacognitive-activities-equally",
+          "~"
+        ],
+        [
+          "metacognitive-prompts-increase-metacognitive-learning-events",
+          "+"
+        ],
+        [
+          "metacognitive-prompts-no-added-benefit-video-modeling",
+          "-"
+        ],
+        [
+          "strategy-mediation-of-prompt-self-efficacy-not-confirmed",
+          "-"
+        ],
+        [
+          "prior-knowledge-moderates-prompt-direction-self-efficacy",
+          "~"
         ]
       ]
     },
@@ -273,6 +313,238 @@
         [
           "exp2-signed-metacognitive-bias-not-replicated",
           "~"
+        ],
+        [
+          "overconfidence-evaluating-self-generated-examples",
+          "+"
+        ],
+        [
+          "poor-correlation-self-perceived-objective-ebm-searching",
+          "+"
+        ],
+        [
+          "students-rate-empathy-higher-than-sps",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "srl-interventions-moderate-effect-online-blended",
+      "question": "Does building self-regulation support (planning, if-then plans, self-checks) into an online course improve learning and completion?",
+      "members": [
+        [
+          "implementation-intentions-improve-goal-attainment",
+          "+"
+        ],
+        [
+          "srl-interventions-improve-activity-achievement",
+          "+"
+        ],
+        [
+          "planning-prompts-increase-mooc-completion",
+          "+"
+        ],
+        [
+          "epsrl-higher-course-completion-deadline-rate",
+          "~"
+        ],
+        [
+          "commitment-devices-mixed-effectiveness-education",
+          "~"
+        ],
+        [
+          "srl-interventions-raised-exit-quiz-scores-mooc",
+          "+"
+        ],
+        [
+          "personalized-srl-interventions-raised-srl-scores-mooc",
+          "~"
+        ],
+        [
+          "regulatory-support-no-increase-srl-aptitude",
+          "~"
+        ],
+        [
+          "srl-scaffolds-positive-effect-academic-performance",
+          "+"
+        ],
+        [
+          "srl-ivr-posttest-outperformed-nsrl",
+          "+"
+        ],
+        [
+          "srl-cgf-improves-multimedia-knowledge-performance",
+          "+"
+        ],
+        [
+          "mrs-strategy-increased-exam-scores",
+          "~"
+        ],
+        [
+          "yoon-2021-srl-modules-fc-benefits",
+          "+"
+        ],
+        [
+          "multiple-scaffolds-dls-achievement-srl",
+          "~"
+        ],
+        [
+          "srl-interventions-math-overall-score-marginal-focus-score-significant-online-prep-course",
+          "~"
+        ],
+        [
+          "metacognitive-prompts-no-added-benefit-video-modeling",
+          "-"
+        ],
+        [
+          "fcs-vs-fcn-significant-learning-gain",
+          "~"
+        ],
+        [
+          "learning-diary-alone-no-significant-srl-gains-online-math-prep-course",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "srl-interventions-improve-activity-achievement",
+      "question": "Do self-regulation programmes and prompts change how learners actually regulate their studying?",
+      "members": [
+        [
+          "srl-reading-education-improves-reading-strategies",
+          "+"
+        ],
+        [
+          "srl-cgf-improves-metacognition-and-srl",
+          "+"
+        ],
+        [
+          "meta-learning-tasks-increased-self-regulatory-strategies",
+          "+"
+        ],
+        [
+          "reflection-prompts-tutor-feedback-self-regulation",
+          "+"
+        ],
+        [
+          "gpt-feedback-vr-improves-srl",
+          "+"
+        ],
+        [
+          "adaptable-script-monitoring-self-regulation-effects",
+          "~"
+        ],
+        [
+          "combined-condition-improved-specific-srl-components",
+          "~"
+        ],
+        [
+          "strategy-mediation-of-prompt-self-efficacy-not-confirmed",
+          "-"
+        ],
+        [
+          "musical-play-intervention-no-on-task-self-regulation-effect",
+          "-"
+        ],
+        [
+          "regulatory-support-no-increase-srl-aptitude",
+          "-"
+        ],
+        [
+          "diaries-no-effect-cognitive-strategies",
+          "~"
+        ],
+        [
+          "pedagogical-agent-metacognitive-support-raises-self-regulation",
+          "+"
+        ],
+        [
+          "integrated-training-increases-srl-utterances-selectively",
+          "~"
+        ],
+        [
+          "personalized-srl-interventions-raised-srl-scores-mooc",
+          "~"
+        ],
+        [
+          "metacognitive-prompts-increase-metacognitive-learning-events",
+          "+"
+        ],
+        [
+          "srl-skills-increase-all-conditions",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "iself-pdp-increases-explicit-srl-instruction",
+      "question": "Does training teachers lead them to teach learning strategies more explicitly?",
+      "members": [
+        [
+          "sri-implementation-observations-modeling-evaluation",
+          "+"
+        ],
+        [
+          "three-way-interaction-explicitness-not-duration",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "explicit-srl-instruction-rare-primary-teachers-both-conditions",
+      "question": "Do teachers already teach self-regulation strategies explicitly in ordinary lessons?",
+      "members": [
+        [
+          "teachers-provide-little-explicit-srl-support",
+          "+"
+        ],
+        [
+          "implicit-strategy-instruction-dominates-direct-srl-promotion",
+          "+"
+        ],
+        [
+          "cognitive-capability-dominance-benefit-rarely-mentioned",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "expertise-reversal-effect-self-regulation-support",
+      "question": "Do learners who know little about the topic need more help to regulate their learning?",
+      "members": [
+        [
+          "low-prior-knowledge-students-struggle-self-regulation",
+          "+"
+        ],
+        [
+          "prior-knowledge-moderates-scaffolding-comprehension",
+          "+"
+        ],
+        [
+          "prior-knowledge-moderates-prompt-direction-self-efficacy",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "srl-effect-no-significant-moderator-differences",
+      "question": "For whom, at which school level and in which subjects?",
+      "members": [
+        [
+          "srl-effect-no-school-level-difference",
+          "+"
+        ],
+        [
+          "srl-effect-no-course-type-difference",
+          "+"
+        ],
+        [
+          "srl-intervention-moderators-agent-domain-age",
+          "-"
+        ],
+        [
+          "metacognitive-theory-background-larger-achievement-effects",
+          "-"
         ]
       ]
     }

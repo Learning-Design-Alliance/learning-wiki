@@ -43,8 +43,9 @@ Inductive grounded-theory analysis of three focus groups with 23 physiotherapy s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [After experiencing exclusive e-learning, a majority of Croatian health sciences students preferred a future combination of classroom and e-learning over either alone](students-prefer-blended-future.md) — the general claim this finding bears on, with the studies behind it
 - [Physiotherapy students report knowledge gaps in practical application of interdisciplinary approaches and in developing physiotherapy management plans for chronic conditions](physiotherapy-students-interdisciplinary-practice-knowledge-gaps.md) — related
 - [Coaching can be effective in all delivery modes: face-to-face, distance, and a combination](coaching-effective-all-delivery-modes.md) — related
 - [Most nurses are willing to attend frailty training and prefer blended online-offline formats, short sessions, and practice-oriented content](nurses-frailty-training-preferences.md) — related

@@ -49,5 +49,5 @@ Descriptive baseline of the VARK questionnaire (Version 8.01) administered to al
 - [Visual learning styles are dominant among surveyed physics students, reaching 53.06% at SHS A](visual-learning-style-dominant-physics-survey.md) — reports the opposite
 - [Learning styles tend to change with cognitive and mental development, shifting from kinesthetic dominance in elementary school toward visual and multimodal styles at higher levels](learning-styles-change-across-education-levels.md) — related
 - [Exploratory subgroup analyses suggest modality-matched Visual and Kinesthetic learners showed marginal, uncorrected performance improvements](modality-matched-subgroup-marginal-improvements.md) — related
-- [Aligning instructional modality with learner-stated VARK preference does not significantly improve short-term learning gains](preference-alignment-no-significant-learning-gains.md) — related
+- [In 37 graduate students taught in several modalities, knowledge did not change reliably from pre-test to post-test, and alignment with stated VARK preference did not reliably predict gains](preference-alignment-no-significant-learning-gains.md) — related
 - [Self-reported learning style distribution: kinesthetic most common (48%), visual second (43%), auditory least (5%)](learning-style-distribution-medical-students.md) — related

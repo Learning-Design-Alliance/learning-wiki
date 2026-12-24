@@ -63,7 +63,8 @@ Same longitudinal models predicting second-grade outcomes three years after pre-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Social competence is positively and externalizing problems negatively prospectively related to academic achievement](social-competence-positive-externalizing-negative-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Relations between pre-K emotion knowledge and later achievement are attenuated among children from immigrant families compared to children from non-immigrant families](immigrant-status-moderates-ek-achievement-relation.md) — a narrower finding that bears on this claim
 - [The relation between pre-K emotion knowledge and second-grade achievement is attenuated when controlling for kindergarten achievement, with reading no longer predicted](kindergarten-achievement-attenuates-ek-second-grade-relation.md) — related

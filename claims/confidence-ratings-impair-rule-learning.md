@@ -44,8 +44,9 @@ Pre-registered mixed ANOVA on the full sample (N = 710; 235 confidence rating, 2
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Making JOLs is not a neutral act: metacognitive ratings reactively affect subsequent learning, so experiments need judgment-free conditions](jol-reactivity-requires-judgment-free-control-condition.md) — the general claim this finding bears on, with the studies behind it
 - [High levels of induced social presence during non-interactive teaching can impair learning relative to restudy (a double-edged sword)](social-presence-double-edged-sword-noninteractive-teaching.md) — related
 - [Rule learners report higher confidence in their described rules than non-learners, but confidence does not differ within flexibility groups](rule-learner-confidence-higher-than-non-learners.md) — related
 - [The confidence-rating impairment on ambiguous transfer items persists among participants who met the learning criterion](rule-learning-impairment-persists-among-learners.md) — a narrower finding that bears on this claim

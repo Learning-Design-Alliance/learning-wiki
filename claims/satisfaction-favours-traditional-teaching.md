@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Student satisfaction favours traditional teaching over PBL methods (pooled MD -0.14), conflicting with the skills and knowledge findings
-description: Student satisfaction favours traditional teaching over PBL methods (pooled MD -0.14), conflicting with the skills and knowledge findings
+title: "A meta-analysis of two studies with dental students found no reliable difference in satisfaction between problem-based and traditional teaching (pooled difference -0.14, range -0.36 to 0.08)"
+description: "A meta-analysis of two studies with dental students found no reliable difference in satisfaction between problem-based and traditional teaching (pooled difference -0.14, range -0.36 to 0.08)"
 id: satisfaction-favours-traditional-teaching
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Student satisfaction favours traditional teaching over PBL methods (pooled MD -0.14), conflicting with the skills and knowledge findings
+# A meta-analysis of two studies with dental students found no reliable difference in satisfaction between problem-based and traditional teaching (pooled difference -0.14, range -0.36 to 0.08)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Across two included studies, the overall mean difference in satisfaction level favoured the TT group over the PBL group, -0.14 with a range of -0.36 to 0.08. [→ Luke Alexander Maniangat 2021](#luke-alexander-maniangat-2021)
+`q3 i?` Across two included studies, the overall mean difference in satisfaction level leaned towards the TT group over the PBL group, -0.14 with a range of -0.36 to 0.08, which includes no difference. [→ Luke Alexander Maniangat 2021](#luke-alexander-maniangat-2021)
 
 ## Evidence
 
@@ -43,9 +43,10 @@ Random-effects meta-analysis of two studies [22, 24] assessing satisfaction; Fig
 
 ## Discussion
 
-
 ## Related Claims
-- [PBL methods produce significantly better knowledge scores than traditional teaching among dental students (pooled MD 4.15)](pbl-improves-knowledge-scores.md) — related
+
+- [PBL is superior to conventional instruction for skill development and for satisfaction of students and teachers](pbl-superior-skill-development-satisfaction.md) — the general claim this finding bears on, with the studies behind it
+- [Across four studies of dental students, knowledge scores averaged higher with PBL than with traditional teaching (pooled mean difference 4.15), but the printed range of -0.35 to 8.65 includes zero](pbl-improves-knowledge-scores.md) — related
 - [PBL methods produce significantly better radiographic interpretation skills than traditional teaching among dental students (pooled MD 0.54)](pbl-improves-radiographic-interpretation-skills.md) — related
 - [Students report higher teaching interest and satisfaction in PBL than in traditional teaching in orthopaedics education](pbl-higher-interest-satisfaction-orthopaedics.md) — reports the opposite
 - [Students report higher satisfaction and more positive perception of hybrid-PBL than of TT or pure PBL across all studies that measured perception](h-pbl-higher-student-satisfaction.md) — reports the opposite

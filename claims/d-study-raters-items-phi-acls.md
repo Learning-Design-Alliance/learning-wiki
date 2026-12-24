@@ -62,8 +62,9 @@ D-study for the two-facet nested r:(p×i) design, which matches the course's rat
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding tasks raises score reliability markedly and regularly, while adding raters yields irregular gains depending on the rater-to-score reliability ratio](claim-adding-tasks-raises-score-reliability-more-than-raters.md) — the general claim this finding bears on, with the studies behind it
 - [Two raters' total scores on the ten-item ACLS simulation rubric correlate 0.70 (p < 0.001) among pre-clinical medical students](acls-rubric-interrater-reliability-070.md) — related
 - [Three instructors grading 1200 short bash exam responses independently with a shared question-specific rubric agreed almost perfectly (ICC = 0.949)](expert-triad-high-inter-rater-reliability-bash-grading.md) — related
 - [Raters differed significantly in severity/leniency in the MFRM analysis](raters-differed-severity-mfrm.md) — related

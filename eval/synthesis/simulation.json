@@ -53,6 +53,58 @@
         [
           "simulation-larger-overall-il-gains",
           "+"
+        ],
+        [
+          "simulation-based-learning-large-positive-effect-complex-skills",
+          "+"
+        ],
+        [
+          "debriefing-simulation-higher-osce",
+          "+"
+        ],
+        [
+          "simulation-nursing-education-pooled-effect-070",
+          "+"
+        ],
+        [
+          "hf-vs-traditional-skill-knowledge-benefit",
+          "+"
+        ],
+        [
+          "hfs-plus-lessons-higher-als-post-test",
+          "+"
+        ],
+        [
+          "active-comparison-instruction-reverses-simulation-game-advantage",
+          "~"
+        ],
+        [
+          "simulation-effects-vary-by-complex-skill",
+          "~"
+        ],
+        [
+          "simulation-improves-skill-scores-rct-review",
+          "~"
+        ],
+        [
+          "no-clear-simulation-advantage-over-expository",
+          "-"
+        ],
+        [
+          "hf-skill-benefit-lf-not-traditional",
+          "~"
+        ],
+        [
+          "low-fidelity-simulation-no-additional-benefit-tffl",
+          "-"
+        ],
+        [
+          "integrated-simulation-clinical-practice-no-score-difference",
+          "-"
+        ],
+        [
+          "sl-speaking-activities-increase-achievement",
+          "-"
         ]
       ]
     },
@@ -61,11 +113,67 @@
       "question": "How much guidance should learners get while they explore a simulation, and does the answer change with what they already know?",
       "members": [
         [
-          "minimal-guidance-less-effective-for-novices",
+          "hh-guidance-beats-ll-cvs-children",
+          "+"
+        ],
+        [
+          "guidance-improves-inquiry-performance-success",
+          "+"
+        ],
+        [
+          "guidance-improves-inquiry-learning-activities",
+          "+"
+        ],
+        [
+          "unscaffolded-problem-solving-exploratory-hypotheses-versus-failures",
+          "~"
+        ],
+        [
+          "mercury-case-hypothesis-discarding-limit",
+          "~"
+        ],
+        [
+          "teacher-guided-inquiry-larger-effects",
           "+"
         ],
         [
           "teacher-guided-inquiry-outperforms-student-led",
+          "+"
+        ],
+        [
+          "pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction",
+          "~"
+        ],
+        [
+          "mentored-inquiry-supports-transition-from-intuitive-to-formal-equation-reasoning",
+          "+"
+        ],
+        [
+          "guided-discovery-outperformed-both-extremes",
+          "+"
+        ],
+        [
+          "minimal-guidance-inquiry-inferior-explicit-instruction",
+          "+"
+        ],
+        [
+          "enhanced-discovery-beats-other-instruction",
+          "+"
+        ],
+        [
+          "guidance-advantage-recedes-with-high-prior-knowledge",
+          "~"
+        ],
+        [
+          "guided-inquiry-computational-model-overcomes-amplitude-misconception",
+          "~"
+        ],
+        [
+          "students-criticize-inquiry-worksheets-low-thinking",
+          "~"
+        ],
+        [
+          "minimal-guidance-less-effective-for-novices",
           "+"
         ],
         [
@@ -79,6 +187,62 @@
         [
           "cscl-simulation-conceptual-change-cognitive-engagement",
           "~"
+        ],
+        [
+          "inquiry-advance-organizer-improves-problem-solving",
+          "+"
+        ],
+        [
+          "stage-level-n-gain-inquiry-ao",
+          "+"
+        ],
+        [
+          "video-modeling-improves-inquiry-products-training",
+          "~"
+        ],
+        [
+          "significant-difference-among-inquiry-levels-2-3-4-process-skills",
+          "+"
+        ],
+        [
+          "guidance-moderates-digital-inquiry",
+          "~"
+        ],
+        [
+          "scaffolding-added-value-partly-supported",
+          "~"
+        ],
+        [
+          "prior-knowledge-moderates-scaffolding-effectiveness",
+          "~"
+        ],
+        [
+          "guided-inquiry-class-higher-physics-posttest-than-cubing",
+          "+"
+        ],
+        [
+          "student-led-inquiry-least-effective-instructional-element",
+          "+"
+        ],
+        [
+          "assimilators-gain-most-vr-guided-exploration",
+          "~"
+        ],
+        [
+          "inksurvey-sims-scaffolded-gains",
+          "+"
+        ],
+        [
+          "structuring-discovery-process-effects",
+          "~"
+        ],
+        [
+          "model-progression-complexity-boundary",
+          "~"
+        ],
+        [
+          "modelling-examples-no-effect-complex-diagnostic-strategy",
+          "-"
         ]
       ]
     },
@@ -113,6 +277,102 @@
         [
           "anatomage-vr-engagement-34-percent",
           "~"
+        ],
+        [
+          "virtual-matches-physical-conceptual-mastery",
+          "~"
+        ],
+        [
+          "physical-virtual-materials-equal-cvs-learning",
+          "-"
+        ],
+        [
+          "ai-and-prebuilt-sims-outperform-physical-lab-on-conceptual-questions",
+          "-"
+        ],
+        [
+          "online-labs-equal-or-greater-gains-brinson",
+          "-"
+        ],
+        [
+          "exploratory-simulation-retention-outperforms-traditional-lab",
+          "-"
+        ],
+        [
+          "us-simulator-fast-skills-equivalent-traditional-pilot",
+          "-"
+        ],
+        [
+          "vs-less-effective-procedural-skills-nursing",
+          "~"
+        ],
+        [
+          "home-experiment-kits-met-critical-learning-goals",
+          "~"
+        ],
+        [
+          "simulations-beat-experiments-complex-content-knowledge",
+          "-"
+        ],
+        [
+          "combined-simulation-laboratory-beats-either-alone-electricity",
+          "~"
+        ],
+        [
+          "vr-sims-higher-conceptual-comprehension-secondary-physics",
+          "-"
+        ],
+        [
+          "phet-simulation-better-than-real-circuits",
+          "-"
+        ],
+        [
+          "modality-differences-in-process-and-transfer",
+          "~"
+        ],
+        [
+          "combined-real-virtual-labs-outperform-single-modes",
+          "~"
+        ],
+        [
+          "simulations-no-difference-practical-skills-light",
+          "-"
+        ],
+        [
+          "simulation-week-raises-biology-lab-posttest-1-59-sd",
+          "-"
+        ],
+        [
+          "vr-comparable-procedural-accuracy-composite-lab",
+          "-"
+        ],
+        [
+          "real-world-practice-beats-tablet-text-accuracy",
+          "+"
+        ],
+        [
+          "dl-higher-posttest-technical-performance-pooled",
+          "+"
+        ],
+        [
+          "more-vs-less-simulation-mixed",
+          "~"
+        ],
+        [
+          "hour-for-hour-simulation-substitution-no-benefit",
+          "-"
+        ],
+        [
+          "vr-supplemented-lp-training-comparable-overall-proficiency",
+          "-"
+        ],
+        [
+          "simulation-partial-replacement-knowledge-gains-nursing-homes",
+          "-"
+        ],
+        [
+          "anatomage-pelvis-musculoskeletal-equivalent-cadaveric",
+          "-"
         ]
       ]
     }

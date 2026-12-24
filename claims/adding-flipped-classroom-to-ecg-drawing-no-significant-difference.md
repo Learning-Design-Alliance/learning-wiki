@@ -43,8 +43,9 @@ Posttest comparison of two yearly cohorts, drawing with and without a flipped cl
 
 ## Discussion
 
-
 ## Related Claims
+
+- [When both versions of a biology course use active learning, a flipped class gives no higher learning gains than a nonflipped one](active-learning-not-flipping-drives-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Residents given lecture, ECG drawing and a flipped classroom score higher on an ECG interpretation test than a lecture-only cohort](ecg-drawing-plus-flipped-classroom-vs-lecture-only-resident-scores.md) — related
 - [Combined traditional plus simulator training did not improve FAST skills over either training alone, suggesting the US simulator alone may be sufficient](combined-training-no-benefit-simulator-alone-sufficient.md) — a broader claim this one bears on
 - [Multimodal active learning (flipped classroom plus modified Peyton's 4-steps during simulation) did not produce better composite learning outcomes than simulation alone for CVC insertion training](multimodal-active-learning-no-better-composite-cvc.md) — a broader claim this one bears on

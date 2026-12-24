@@ -62,8 +62,9 @@ Moderation analyses within the same multilevel path models found that "school co
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Following school-wide Double Check professional development, all teachers reported improved culturally responsive teaching self-efficacy, multicultural efficacy, behavior management self-efficacy, and lower stress](double-check-pd-improves-teacher-efficacy-prepost.md) — the general claim this finding bears on, with the studies behind it
 - [Leadership-level culture cycle training decreased school-wide endorsement of color blindness among teachers](elt-training-decreased-school-wide-colorblindness.md) — related
 - [Multicultural approach to education may increase cultural sensitivity and reduce race-related stressors (review attribution)](multicultural-approach-sensitivity-stressors.md) — a broader claim this one bears on
 - [Teachers' endorsement of multiculturalism predicted more frequent use of interdependent teaching practices, while color blindness predicted less use](multiculturalism-beliefs-predict-interdependent-practices.md) — related

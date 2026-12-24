@@ -43,8 +43,9 @@ Multilevel path analyses of annual teacher surveys compared schools whose equity
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Following school-wide Double Check professional development, all teachers reported improved culturally responsive teaching self-efficacy, multicultural efficacy, behavior management self-efficacy, and lower stress](double-check-pd-improves-teacher-efficacy-prepost.md) — the general claim this finding bears on, with the studies behind it
 - [Leadership-level training increased school-wide endorsement of multiculturalism, more strongly in schools with more racial minority and low-income students and teachers](elt-training-increased-multiculturalism-diverse-schools.md) — related
 - [Teachers' endorsement of multiculturalism predicted more frequent use of interdependent teaching practices, while color blindness predicted less use](multiculturalism-beliefs-predict-interdependent-practices.md) — related
 - [Multicultural approach to education may increase cultural sensitivity and reduce race-related stressors (review attribution)](multicultural-approach-sensitivity-stressors.md) — related

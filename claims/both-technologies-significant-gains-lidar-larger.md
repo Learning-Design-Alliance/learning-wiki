@@ -63,8 +63,9 @@ Pre-test equivalence check before the laboratory intervention: "The two groups (
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Embodied learning environments using students' own motion immediately linked to its graphical representation are most effective in terms of learning outcomes for graphing motion](immediate-own-motion-most-effective-graphing-motion.md) — the general claim this finding bears on, with the studies behind it
 - [Lidar Motion Gains Exceed Ultrasonic Ranger Gains](lidar-motion-gains-exceed-ultrasonic-ranger-gains.md)
 - [LiDAR Motion sections improved more than ultrasonic sections on twelve of the fifteen assessment questions, with the largest gains on constant-velocity single-segment items](lidar-sections-improved-more-on-12-of-15-questions.md) — related
 - [In a voluntary survey, eleven of fourteen respondents preferred LiDAR Motion over the ultrasonic ranger, and LiDAR-preferring students rated enjoyment and engagement more favorably](students-prefer-lidar-motion-survey.md) — related

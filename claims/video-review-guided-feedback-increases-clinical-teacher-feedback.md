@@ -62,7 +62,8 @@ Pairwise Tukey comparisons among the three randomized groups in the same eight-w
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In surgical training, video-based coaching produces significantly larger improvement in technical skill from baseline to final assessment than control conditions](vbc-larger-change-scores-baseline.md) — the general claim this finding bears on, with the studies behind it
 - [Pre-service clinical teachers who took a seminar and reviewed videos of their teaching with a researcher gave more evaluative, explanatory and movement-specific feedback than those given the seminar alone or no training](fishman-subcategory-differences-video-feedback-group.md) — possibly the same claim (merge candidate)
 - [Pre-service clinical teachers given only a four-hour effective-teaching seminar showed no reliable difference in how much feedback they gave from an untrained control group](teaching-seminar-alone-insufficient-for-feedback-frequency.md) — related

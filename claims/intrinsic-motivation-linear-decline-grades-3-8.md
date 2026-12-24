@@ -42,6 +42,25 @@ One-way ANOVA across six grade levels in the cross-sectional sample of 797 stude
 
 > "levels of reported intrinsic motivation were highest for the youngest students (third grade, M ⫽ 4.07, SD ⫽ .67) and lowest for the oldest students (eighth grade, M ⫽ 3.42, SD ⫽ .75), F(5, 791) ⫽ 19.27, p ⬍ .001."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does motivation for learning fall as pupils move up through school?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **10 distinct studies** (8 associational, 1 causal, 1 review), `q2`–`q3`, 0 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Lepper 2005](https://doi.org/10.1037/0022-0663.97.2.184) | q2 · associational · r2 | i? | this claim |
+| [Kilp-Kabel 2025](https://doi.org/10.1007/s10212-024-00928-0) | q3 · associational · r2 | i? | [Grade eight students report lower positive motivation and higher effort cost and math anxi](motivation-declines-grade-five-to-grade-eight.md) (supports) |
+| [Mizuno K 2011](https://doi.org/10.1186/1744-9081-7-4) | q3 · associational · r2 | i? | [Intrinsic academic motivation scores are lower in 7th- and 8th-grade junior high students ](motivation-scores-lower-junior-high-than-4th-grade.md) (supports) |
+| [Lehikoinen 2025](https://doi.org/10.1007/s11251-024-09678-4) | q2 · causal · r1 | i? | [Sixth-graders' mathematics self-concept and individual interest both decline over one scho](math-self-concept-interest-decline-one-school-year.md) (supports) |
+| [Poorthuis 2015](https://doi.org/10.1037/edu0000002) | q3 · associational · r2 | i? | [Emotional and behavioral engagement decline during the first year of secondary school, wit](engagement-declines-first-year-secondary-school.md) (supports) |
+| [Jacquelynne S. Eccles · Allan Wigfield 2024](https://doi.org/10.1007/s10648-024-09888-9) | q2 · review · r2 | i? | [Junior high math teachers were more controlling and less supportive than elementary teache](junior-high-teachers-more-controlling-motivation-declines.md) (qualifies) |
+| [Anna Widlund 2023](https://doi.org/10.31234/osf.io/wzqa2_v1) | q2 · associational · r2 | i? | [Math self-concept declined then leveled off (U-shaped), L1 self-concept declined slightly,](domain-divergent-motivation-trends-lower-secondary.md) (qualifies) |
+| [Wang 2016](https://doi.org/10.1007/s10964-016-0620-1) | q2 · associational · r3 | i? | [A majority of adolescents (about 63%) followed stable trajectories of physics and chemistr](stable-motivation-majority-adolescents.md) (qualifies) |
+| [Watson PWSJ 2019](https://doi.org/10.3389/fpsyg.2019.02307) | q3 · associational · r2 | i? | [Within a 3-year teacher-expectation intervention, students' mathematics self-concept incre](math-self-concept-increase-not-decline-in-intervention.md) (counts against) |
+| [Liang 2026](https://doi.org/10.1007/s10639-026-13998-y) | q2 · associational · r3 | i? | [During a year-long AI curriculum, most students maintained or moved upward in motivational](upward-motivational-transitions-year-ai-curriculum.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

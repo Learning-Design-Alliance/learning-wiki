@@ -44,7 +44,6 @@ The review cites cross-language transfer research (Durgunoğlu, 2009; Geva & Wan
 
 ## Discussion
 
-
 ## Learner Variables
 - [Morphological Awareness](../learner-variables/morphological-awareness.md) — predictor: learners who differ on it differ in outcomes
 - [Oral Language](../learner-variables/oral-language.md) — predictor: learners who differ on it differ in outcomes
@@ -52,6 +51,8 @@ The review cites cross-language transfer research (Durgunoğlu, 2009; Geva & Wan
 - [Reading and Language](../learner-variables/reading-and-language.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [L1 orthographic, phonological, and morphological awareness each significantly predict the corresponding L2 skill (construct-level transfer facilitation), with PA showing the largest path coefficient](construct-level-transfer-metalinguistic-awareness.md) — the general claim this finding bears on, with the studies behind it
 - [Cross-linguistic transfer is skill-specific: phonological awareness and print concepts are more likely to transfer across languages, while vocabulary and comprehension are more language-dependent](cross-linguistic-transfer-skill-specific.md) — a broader claim this one bears on
 - [Oral language measures of syntax, listening comprehension, and oral vocabulary do not predict which English learners will struggle with learning to read](oral-language-measures-do-not-predict-reading-struggle.md) — reports the opposite
 - [Foundational literacy components remain essential in bilingual contexts when coordinated across languages and supported by oral language development and cross-linguistic transfer](foundational-literacy-essential-in-bilingual-contexts.md) — related

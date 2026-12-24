@@ -44,7 +44,7 @@ The authors recommend moving BLS training from a centralised model to decentrali
 - [BLS certification coverage is low and often expired, with 50.8% certified and 52.5% of certificates expired](../claims/low-expired-bls-certification-rates.md) [+W]
 - [Nurses at Cape Town district hospitals show very low BLS knowledge and skill scores, with only 3.0% reaching the 80% knowledge threshold](../claims/nurses-district-hospital-low-bls-competency.md) [+W]
 - [Nurses hold positive attitudes towards BLS but report needing more training, particularly for infants and AED use](../claims/nurses-positive-attitudes-need-more-bls-training.md) [+W]
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](../claims/cpr-skills-decay-3-6-months.md) [+M]
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](../claims/cpr-skills-decay-3-6-months.md) [+M]
 
 ## Related Strategies
 

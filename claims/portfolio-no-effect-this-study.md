@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Portfolio evaluation did not affect the clinical competency of nursing students in this study, unlike in prior studies against conventional evaluation
-description: Portfolio evaluation did not affect the clinical competency of nursing students in this study, unlike in prior studies against conventional evaluation
+title: "The authors of one quasi-experiment conclude that portfolio evaluation did not affect nursing students' clinical competency, although self-reported scores in the portfolio group rose significantly over the course"
+description: "The authors of one quasi-experiment conclude that portfolio evaluation did not affect nursing students' clinical competency, although self-reported scores in the portfolio group rose significantly over the course"
 id: portfolio-no-effect-this-study
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Portfolio evaluation did not affect the clinical competency of nursing students in this study, unlike in prior studies against conventional evaluation
+# The authors of one quasi-experiment conclude that portfolio evaluation did not affect nursing students' clinical competency, although self-reported scores in the portfolio group rose significantly over the course
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

@@ -161,7 +161,7 @@ One cognitive psychology class answered two to four short review questions at th
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How much comes from answering the question at all, before any discussion?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **12 distinct studies** (7 causal, 2 review, 2 associational, 1 quant-synthesis), `q2`–`q4`, 3 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How much comes from answering the question at all, before any discussion?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **16 distinct studies** (11 causal, 2 review, 2 associational, 1 quant-synthesis), `q2`–`q4`, 4 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -177,6 +177,10 @@ One cognitive psychology class answered two to four short review questions at th
 | [Deborah K. Anderson 2023](https://doi.org/10.1128/jmbe.00151-22) | q3 · causal · r2 | i2 | [HOCS clicker questions during learning improve performance on LOCS exam questions more tha](hocs-clickers-improve-locs-exam-performance.md) (qualifies) |
 | Woods & Andre 1978 | q3 · causal · r2 | i? | [HOCS clicker questions during learning improve performance on LOCS exam questions more tha](hocs-clickers-improve-locs-exam-performance.md) (qualifies) |
 | Andre et al. 1978 | q3 · causal · r2 | i? | [HOCS clicker questions during learning improve performance on LOCS exam questions more tha](hocs-clickers-improve-locs-exam-performance.md) (qualifies) |
+| Termos 2013 | q2 · causal · r1 | i? | [Four anatomy and physiology sections using clickers (CPS) gained more from the first to th](cps-higher-lecture-exam-improvement.md) (qualifies) |
+| [Palmer EJ 2005](https://doi.org/10.1186/1472-6920-5-24) | q3 · causal · r2 | i? | [Tutorials with an electronic voting system produced small but significant benefits in long](evs-small-significant-retention-problem-solving.md) (supports) |
+| [Duggan 2007](https://doi.org/10.1186/1472-6920-7-25) | q3 · causal · r2 | i? | [Using an electronic voting system in large group lectures produces no difference in topic-](no-mcq-difference-evs-vs-traditional-lectures.md) (counts against) |
+| [James Schombert 2010](https://doi.org/10.48550/arxiv.1008.4410) | q2 · causal · r1 | i0 | [Introducing clickers raised attendance from 40% to 85% and evaluations by 30% but produced](clickers-raise-attendance-not-scores-astronomy.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -192,7 +196,7 @@ The added studies are all from college courses, so the middle school part of the
 
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Most middle and high school students surveyed after classroom retrieval practice programs viewed them positively and said frequent retrieval practice helped them feel less nervous about exams](students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
 - [Active learning conditions more often include quizzes, homework, and learning/exam preparation than lecture conditions](active-learning-conditions-more-other-pedagogical-features.md) — related
 - [Retrieval practice benefits have been observed in children, healthy older adults, and memory-impaired patient groups, not only college students](retrieval-practice-benefits-generalize-to-children-older-adults-and-memory-impaired-patients.md) — related
 - [Benefits of retrieval practice have persisted for 6 months in medical students and 9 months in middle-school students](retrieval-practice-benefits-persist-six-to-nine-months.md) — related
@@ -204,7 +208,7 @@ The added studies are all from college courses, so the middle school part of the
 - [Test-enhanced learning generalizes across education levels, from elementary school (g = 0.328) through university/college (g = 0.486).](testing-effect-generalizes-education-levels.md) — related
 - [A significant but negligible benefit of peer assessment (d = .122) persisted to the final exam in one college statistics course](peer-assessment-gains-persist-to-final-exam.md) — related
 - [Participating in peer assessment causes a small but significant improvement in short-term achievement on unit quizzes in a college statistics course](peer-assessment-improves-unit-quiz-achievement.md) — related
-- [More frequent exams are associated with better learning outcomes, including better grades and lower dropout, in classroom comparisons](frequent-exams-better-outcomes-leeming.md) — related
+- [In one classroom comparison, classes with an exam every day got better grades and lost fewer students than classes with only a few exams](frequent-exams-better-outcomes-leeming.md) — related
 - [Clicker participation and homework completion each significantly predict performance on isomorphic exam questions, with no synergistic interaction](clicker-participation-and-homework-completion-predict-exam-performance.md) — related
 - [Overall, students with any clicker vote pattern scored higher on related exam questions than absent students, but by quartile only answering both votes correctly was significantly better, and only for the second and fourth quartiles](any-clicker-pattern-beats-absence-except-lowest-quartile.md) — related
 - [Weekly spaced recall quizzes on fundamental concepts significantly improve 6-month retention of those concepts in a precalculus course](spaced-recall-quizzes-improve-long-term-retention-fundamental-math-concepts.md) — related

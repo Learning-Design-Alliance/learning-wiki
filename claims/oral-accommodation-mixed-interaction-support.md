@@ -81,8 +81,9 @@ Experimental study in which students with and without disabilities took a standa
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Text-to-speech and read-aloud tools have a significant positive average effect on reading comprehension for students with reading disabilities (d̄ = .35)](tts-read-aloud-positive-average-effect-reading-disabilities.md) — the general claim this finding bears on, with the studies behind it
 - [Large-scale admissions-test studies found extended-time score gains for students with disabilities several times larger than gains for students without disabilities retesting under standard conditions](admissions-test-extended-time-gains-swd.md) — related
 - [Quasi-experimental read-aloud study found much larger gains for students with disabilities (effect size .56) than for students without disabilities (.10), though the SWD gain only approached significance](kosciolek-readaloud-swld-larger-gain.md) — related
 - [In a yoked repeated-measures experiment, students without disabilities given accommodations also made substantial score gains, though gains for students with disabilities were larger](schulte-accommodation-gains-both-groups.md) — possibly the same claim (merge candidate)

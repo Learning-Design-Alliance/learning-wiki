@@ -60,6 +60,29 @@ The review reports that instruction in multiple problem-solving strategies showe
 
 > "A second aspect is instruction in multiple problem-solving strategies (four studies, effect sizes 0.20–0.33 for immediate post-test)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching students explicit problem-solving steps or strategies make them better at solving problems than ordinary teaching?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **14 distinct studies** (11 causal, 2 review, 1 theoretical), `q1`–`q3`, 2 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Mark Boylan 2018](https://doi.org/10.3390/educsci8040202) | q2 · theoretical · r3 | i? | this claim |
+| [Tambunan 2019](https://doi.org/10.29333/iejme/5715) | q2 · causal · r2 | i? | [10th-grade students taught with a problem solving strategy scored higher in mathematical p](problem-solving-strategy-more-effective-problem-solving.md) (supports) |
+| Kousar Perveen 2010 | q3 · causal · r1 | i? | [Tenth-grade girls taught mathematics for six weeks with explained content followed by Poly](problem-solving-approach-beats-expository-secondary-math.md) (supports) |
+| [Alexandru Maries and Chandralekha Singh 2023](https://doi.org/10.3390/educsci13020156) | q2 · review · r? | i? | [The review reports that students required to use effective problem-solving strategies perf](required-strategy-use-beats-exposure-review.md) (supports) |
+| [Zulkarnain 2021](https://doi.org/10.29333/iji.2021.14128a) | q2 · causal · r2 | i2 | [High school students taught with the SSCS model show higher mathematical problem-solving a](sscs-improves-problem-solving-ability.md) (supports) |
+| [Uysal 2014](https://doi.org/10.30935/cedtech/6125) | q3 · causal · r2 | i? | [Web-supported well-structured problem-solving instruction produced higher academic achieve](ps-instruction-higher-cp-achievement.md) (supports) |
+| Şen 2017 | q2 · causal · r2 | i? | [Sixth graders taught several strategies for solving ratio problems scored higher on a prop](strategy-teaching-improves-proportional-reasoning-posttest.md) (supports) |
+| Zambo 1994 | q2 · causal · r1 | i? | [Sixth-grade classes whose word-problem posttest had a seven-step plan printed on each page](formatted-problem-solving-plan-posttest-advantage.md) (qualifies) |
+| PERKINS 1989 | q2 · review · r2 | i? | [Contextualized heuristic instruction with metacognitive control yields dramatic problem-so](contextualized-heuristic-instruction-yields-gains.md) (qualifies) |
+| [Kelly Miller 2026](https://doi.org/10.1103/7pqt-gd9c) | q2 · causal · r1 | i? | [Students taught an explicit problem-solving framework (DP1) made goals, features, difficul](dp1-rp2-decision-differences.md) (qualifies) |
+| [Lapon Jirasophin 2026](https://doi.org/10.5430/wje.v16n2p17) | q2 · causal · r? | i0 | [Undergraduates taught with a scenario-based, Polya-integrated Go approach did not score si](sbl-polya-go-posttest-control-difference-not-significant.md) (qualifies) |
+| [Robabeh Puran 2017](https://doi.org/10.13187/ejced.2017.3.448) | q2 · causal · r1 | i? | [Students taught with a hands-on active method scored higher on problem solving than classe](active-training-best-for-problem-solving.md) (counts against) |
+| [Aaron Reinhard 2022](https://doi.org/10.1103/physrevphyseducres.18.010109) | q1 · causal · r1 | i? | [Problem-solving strategy maps were unsuccessful with introductory physics students and jud](strategy-maps-unsuccessful-intro-physics.md) (counts against) |
+| Stein 1998 | q1 · causal · r1 | i? | [One fourth-grade class made no significant gain on word problems after three weeks of expl](explicit-strategy-instruction-no-significant-gain.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -43,8 +43,9 @@ The comment reports, citing its references 11 and 12, that reanalyses of two phy
 
 ## Discussion
 
-
 ## Related Claims
+
+- [GRE subtest scores do not predict graduating with a Ph.D. among biomedical graduate students after controlling for other admissions criteria](gre-no-predict-phd-completion.md) — the general claim this finding bears on, with the studies behind it
 - [Dropping both GREs from physics graduate admissions would substantially reduce graduation predictive power, while dropping only GRE-P would lose substantially less](dropping-both-gres-loses-graduation-predictive-power.md) — related
 - [Undergraduate GPA is the only admissions metric statistically significantly associated with physics PhD completion across all models studied](ugpa-only-consistent-predictor-physics-phd-completion.md) — reports the opposite
 - [UGPA is the only tested admissions metric that significantly predicts PhD completion, and its effect is entirely indirect through graduate GPA (total effect 6.0% for a 25th-to-75th percentile change)](ugpa-only-significant-predictor-completion-indirect.md) — reports the opposite

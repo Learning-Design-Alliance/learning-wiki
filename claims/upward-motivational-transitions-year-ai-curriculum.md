@@ -45,6 +45,8 @@ Latent transition analysis of 2,086 students across one academic year, with no c
 Problems in the article itself, found on checking this page against it: The text and Table 7 disagree on the Self-Determined row: 80%, 18%, 2% in the text and 0.76, 0.23, 0.02 in the table.
 
 ## Related Claims
+
+- [Intrinsic motivation shows a significant linear decrease from third through eighth grade when measured independently of extrinsic motivation](intrinsic-motivation-linear-decline-grades-3-8.md) — the general claim this finding bears on, with the studies behind it
 - [Students who transitioned into or remained in the Self-Determined profile showed the greatest improvements in AI literacy](self-determined-profile-transitions-ai-literacy-gains.md) — related
 - [Secondary students in AI learning fall into three distinct SDT-based motivational profiles — Disengaged, Developing, and Self-Determined — at both pre- and post-test](three-sdt-motivational-profiles-ai-learning.md) — related
 - [Greater prior AI learning experience and female gender predicted upward motivational profile transitions](prior-ai-experience-gender-predict-profile-transitions.md) — related

@@ -65,4 +65,4 @@ Descriptive statistics (SPSS) for the 60 distance-learning fourth-grade students
 
 ## Related Claims
 - [The distance-education group outperformed the face-to-face group on the Module II clinical-cases assessment](de-group-higher-module-ii-performance.md) — related
-- [Distance learning shows no significant difference in knowledge acquisition compared to traditional classroom teaching](distance-learning-knowledge-null-physiotherapy.md) — related
+- [A review found one trial of distance learning in physiotherapy education, with 33 students, and reports no significant difference between the groups, though the result it prints is for baseline knowledge](distance-learning-knowledge-null-physiotherapy.md) — related

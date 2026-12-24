@@ -40,8 +40,9 @@ Effort-score analysis of real data from the Czech grammar and spelling practice 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across studies, larger mastery learning effects go with group pacing, higher standards and locally made tests, but one trial found no effect of the standard](mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) — the general claim this finding bears on, with the studies behind it
 - [Effort-score graph analysis of real data suggests a mastery threshold of 0.95 is a reasonable compromise for the Czech grammar and spelling system.](effort-score-graphs-threshold-0-95.md) — possibly the same claim (merge candidate)
 - [Higher mastery thresholds improve post-mastery score at the cost of higher effort, and a reasonable threshold is where the effort-score curve levels off](effort-score-threshold-tradeoff.md) — possibly the same claim (merge candidate)
 - [For mastery decisions, the choice whether to use response times is more consequential than the choice whether to use a learner model.](response-times-more-consequential-than-model-choice.md) — related

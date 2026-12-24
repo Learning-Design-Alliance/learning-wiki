@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The intentional group lost more of its immediate vocabulary gain over four weeks than the incidental group, so the two groups scored about the same at the delayed test"
-description: "The intentional group lost more of its immediate vocabulary gain over four weeks than the incidental group, so the two groups scored about the same at the delayed test"
+title: "Intentional and incidental vocabulary groups scored about the same after four weeks, and the intentional group's larger loss of its initial gain (32.57% against 23.66%) was not statistically significant"
+description: "Intentional and incidental vocabulary groups scored about the same after four weeks, and the intentional group's larger loss of its initial gain (32.57% against 23.66%) was not statistically significant"
 id: intentional-group-greater-loss-delayed-retention
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The intentional group lost more of its immediate vocabulary gain over four weeks than the incidental group, so the two groups scored about the same at the delayed test
+# Intentional and incidental vocabulary groups scored about the same after four weeks, and the intentional group's larger loss of its initial gain (32.57% against 23.66%) was not statistically significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

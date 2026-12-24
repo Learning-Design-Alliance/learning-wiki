@@ -82,8 +82,9 @@ The review reports a study by Lee and Songer in which phase-controlled fading "y
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Fading worked steps improves near transfer over fixed example-problem pairs, while the idea that fading hands responsibility to the learner is a concept that studies have not isolated](fading-support-promotes-transfer-of-responsibility.md) — the general claim this finding bears on, with the studies behind it
 - [Adaptive fading adjusted to discourse quality is reported as more effective than fixed fading regimes for developing internal script components, but long-term evidence is lacking](adaptive-fading-beats-fixed-regimes-short-term.md) — related
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
 - [Teachers described AI-guided modules that gave explicit guidance early and later asked them to justify and generalize without hints as like a coach fading away](ai-scaffold-fading-independent-justification.md) — related

@@ -44,8 +44,9 @@ Qualitative reviewer feedback in the results section: all four reviewers noted o
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AI-generated assessment items frequently need faculty correction, supporting AI as a draft generator within quality assurance](genai-assessment-items-draft-generator-quality-assurance.md) — the general claim this finding bears on, with the studies behind it
 - [Reviewers identified recurring weaknesses in AI-generated ethics MCQs: incorrect or missing best answers, overly obvious answers, and non-ethics content](ai-ethics-mcq-recurring-weaknesses.md) — a broader claim this one bears on
 - [All eight AI models scored above 75% overall and above 70% in each rating category for ethics MCQ generation](all-eight-models-above-75-percent-ethics-mcqs.md) — related
 - [Claude 3.5 Sonnet achieved the highest overall performance (86.28%), accuracy (85.57%), and clarity (91.73%) in generating USMLE-style medical ethics MCQs](claude-35-sonnet-highest-ethics-mcq-performance.md) — related

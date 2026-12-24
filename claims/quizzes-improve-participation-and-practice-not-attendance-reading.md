@@ -81,8 +81,9 @@ In the same within-subject study, attendance showed no omnibus effect (F = 2.47,
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cumulative assessment leads students to spend significantly more self-study time than end-of-course assessment in all course weeks except weeks 5, 9 and 10](cumulative-assessment-more-self-study-time.md) — the general claim this finding bears on, with the studies behind it
 - [Quiz scores did not significantly differ between the 5-question and 10-question quiz conditions](quiz-scores-did-not-differ-5q-vs-10q.md) — related
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — related
 - [Exam scores after five-question and ten-question quizzes did not differ significantly in one small college course](quiz-question-number-does-not-moderate-testing-effect.md) — related

@@ -69,7 +69,7 @@ In the same regression analyses, access modality did not significantly predict t
 ## Related Claims
 - [Medical students given access to problem-based learning modules within a blended learning course had a significantly higher problem solving score than students in the blended-learning-only course](pbl-modules-higher-problem-solving-score-medical-statistics.md) — related
 - [Students with access to problem-based learning modules in the blended course had a significantly higher total medical statistics score than blended-learning-only students](pbl-modules-higher-total-medical-statistics-score.md) — related
-- [Distributing hardware without capable software produced no measurable effect on mathematics or language scores in a large randomized evaluation, as the article reports citing Cristia et al.](olpc-randomized-hardware-null-no-score-effect.md) — related
+- [In a large randomised evaluation in Peru, giving pupils many more laptops has no measurable effect on mathematics or language scores](olpc-randomized-hardware-null-no-score-effect.md) — related
 - [Learners used products outside class despite infrastructure limits: 65% of surveyed students reported doing software work outside class while mobile access was largely unavailable](adult-ed-out-of-class-use-mobile-gap.md) — related
 - [Number of failed subjects differs significantly by connecting device type among LMS-connecting students](device-type-failed-subjects-differences.md) — related
 - [Students predominantly accessed the podcasts on smartphones and laptops, contrasting with earlier computer-dominated access patterns](podcasts-accessed-mainly-smartphones.md) — related

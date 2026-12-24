@@ -41,6 +41,20 @@ Meta-analysis of ten quasi-experimental studies of written corrective feedback, 
 
 > "With five studies clearly demonstrating a large positive ef fect size, two neutral, one mixed and one negative, it appears that in about 55% the cases, CF has a positive effect on students’ long-term learning."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do language learners keep the accuracy they gain from having their written errors corrected?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (3 causal, 2 quant-synthesis), `q2`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Albatool Abalkheel & Tara Brandenburg 2020](https://doi.org/10.5539/elt.v13n7p97) | q2 · quant-synthesis · r1 | i? | this claim |
+| Khanlarzadeh and Nemati 2016 | q2 · causal · r1 | i? | [Accuracy gains from unfocused WCF during revision do not extend to a new piece of writing ](unfocused-wcf-gains-do-not-extend-to-delayed-posttest.md) (supports) |
+| [Al-Hazzani and Altalhab 2018](https://doi.org/10.7575/aiac.ijels.v.6n.4p.16) | q2 · causal · r1 | i? | [Writing gains from written corrective feedback decline between post-test and delayed post-](wcf-gains-decline-delayed-posttest.md) (supports) |
+| [Ahmed Ali Saleh Al Ajmi 2015](https://doi.org/10.7575/aiac.alls.v.6n.1p.61) | q2 · causal · r1 | i3 | [Students given written corrective feedback with an oral grammar tutorial still used prepos](wcf-gains-retained-delayed-posttest.md) (qualifies) |
+| Kao 2013 | q2 · quant-synthesis · r1 | i3 | [Across five controlled studies, second-language writers given written metalinguistic expla](metalinguistic-explanation-large-effects-english-articles.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: Statistics that cannot be right: Lalande (1982) is measured in errors and the feedback group made fewer (25.23 against 32.87), yet it is entered as a negative effect (-0.512), while Truscott & Hsu, also error counts, is entered as positive although the feedback group made slightly more. Benchmarks for correlations (.10, .30, .50) are applied to Cohen's d.
 

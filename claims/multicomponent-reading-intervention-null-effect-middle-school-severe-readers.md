@@ -43,8 +43,9 @@ Randomized experiment in one urban middle school: 38 students in grades 6–8 ra
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Tier 3 interventions produce significant positive effects for K–3 inadequate responders when compared with control groups of also-inadequate responders, in three of four studies with comparable controls](tier3-significant-growth-inadequate-responders.md) — the general claim this finding bears on, with the studies behind it
 
 - [Only one of 38 severely struggling middle school readers met a standard-score benchmark of 93 for adequate response to intervention after the study](benchmark-93-adequate-response-met-by-one-student.md)
 - [Neither treatment nor typical-practice students with severe reading difficulties demonstrated significant standard-score growth over the 13-week study](no-significant-growth-severe-adolescent-readers-either-condition.md) — related

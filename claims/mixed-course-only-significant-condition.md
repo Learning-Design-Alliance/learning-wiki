@@ -43,7 +43,8 @@ Within-group t-tests comparing pretest with posttest and follow-up for each cond
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Combining teaching methods (PBL + WeChat, CBL + WeChat, PBL + CBL) achieves better academic performance than single methods in Chinese resident training](combined-methods-better-academic-performance-residents.md) — the general claim this finding bears on, with the studies behind it
 - [Student teachers' reflective knowledge for teaching systems thinking differed across three courses and an untaught control group at a two-week follow-up, but not right after the courses](intervention-promotes-reflective-crk-systems-thinking-followup.md) — a broader claim this one bears on
 - [The posttest increase in reflective CRK across conditions was marginally non-significant](posttest-crk-increase-marginal-nonsignificant.md) — related

@@ -46,4 +46,4 @@ Moderator analysis of recipient characteristics (country) on social and emotiona
 
 ## Related Claims
 - [Including a community component is associated with significantly higher social and emotional adjustment effect sizes in whole school interventions](community-component-moderates-sel-outcomes.md) — related
-- [Program and delivery characteristics moderate SEL effects: implementation quality, duration, skill practice, and delivery agent](sel-effects-moderators-implementation-delivery.md) — related
+- [In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects](sel-effects-moderators-implementation-delivery.md) — related

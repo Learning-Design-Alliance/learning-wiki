@@ -62,8 +62,9 @@ Same meta-analysis (Dignath et al., 2008) as reported by this conceptual article
 
 ## Discussion
 
-
 ## Related Claims
+
+- [One meta-analysis reports that the effect of self-regulated learning does not differ by course type, strategy type, school level or learning context, but its printed statistics contradict this for all but strategy type](srl-effect-no-significant-moderator-differences.md) — the general claim this finding bears on, with the studies behind it
 
 - [In a review of school meditation, well-being effects were more often significant in programmes that were longer, practised more than once a day, teacher-led or for senior students](meditation-programme-characteristics-moderators.md) — reports the opposite
 - [Effects of SRL scaffolds did not differ significantly by treatment duration, though 2–4 week studies had the largest mean effect](treatment-duration-moderates-scaffold-effects.md) — related

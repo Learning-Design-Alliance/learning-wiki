@@ -81,8 +81,9 @@ Subgroup analysis for university-level studies found a small but statistically s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Sport Education and Traditional Teaching both increase students' learning outcomes, but higher values are observed when Sport Education is implemented](sport-education-higher-learning-gains-than-traditional-teaching.md) — the general claim this finding bears on, with the studies behind it
 - [SEM effectiveness is greatest in small class sizes and non-significant in large classes](sem-class-size-moderator.md) — related
 - [SEM shows a small positive effect on cognitive outcomes and a moderate positive effect on non-cognitive outcomes](sem-cognitive-noncognitive-dimension-effects.md) — related
 - [The effect of computer-based teaching on academic success differs significantly by grade level, with the largest effect in secondary schools (ES = 1.31) and the smallest in primary schools (ES = .66)](cbt-effect-differs-by-grade-level-secondary-largest.md) — related

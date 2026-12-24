@@ -45,8 +45,9 @@ Observational psychometric analysis of two high-stakes admission cohorts (78 can
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](many-tasks-needed-performance-assessment-generalizability.md) — the general claim this finding bears on, with the studies behind it
 - [Under 2010 modalities, an ICC of 0.80 would require 16 single-rater stations ($570 per candidate) or twelve stations with two raters ($605), with reliability gains becoming costly at high reliability levels](ham-int-cost-reliability-extrapolation-080.md) — related
 - [Inter-rater reliability improved from 2009 to 2010, with three-rater stations rising from ICC 0.67 to 0.80 and two-rater stations from 0.68 to 0.71](ham-int-inter-rater-reliability-improved-2010.md) — related
 - [Reorganization of the Hamburg MMI cut per-candidate costs from $915 to $495, mainly through reuse of stations and reduced development effort](ham-int-costs-cut-915-to-495.md) — related

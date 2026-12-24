@@ -48,6 +48,6 @@ The author's own classroom observation, reported in the introduction as motivati
 ## Related Claims
 - [Simulating central forces can illustrate problems without analytical solutions and help students grasp the exceptional nature of Newtonian and harmonic forces](simulation-illustrates-non-analytical-central-force-problems.md) — related
 - [Through the eccentric orbit of a comet on the Human Orrery, students observed varying velocity and realized why force and speed are not directly related](comet-orbit-force-speed-not-directly-related.md) — related
-- [Students remain confused when changes of referential are needed to understand astronomical phenomena such as moon phases, seasons, eclipses and orbital motion around a common centre of mass](referential-change-difficulty-astronomy-students.md) — related
+- [One article, citing earlier literature, names frames of reference as a main cause of students' difficulty interpreting motions in astronomy](referential-change-difficulty-astronomy-students.md) — related
 - [UK gravity assessment concentrates on orbits and calculation questions, with mostly positive examiner sentiment overall](gravity-assessment-topic-type-distribution.md) — related
 - [Post-intervention, descriptions of motion in gravitational fields shift away from falling-toward-ground answers, with orbital-motion descriptions doubling](orbital-motion-descriptions-double.md) — related

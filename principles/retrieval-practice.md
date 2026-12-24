@@ -23,7 +23,7 @@ sources:
 # Retrieval Practice
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 176 claims (83 for, 83 mixed, 10 against) · 113 studies (69 causal, 17 review, 10 quant-synthesis, 9 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 48 of 113 report an effect size · 155 claims rest on one study
+> **Evidence** · 177 claims (85 for, 82 mixed, 10 against) · 115 studies (72 causal, 17 review, 9 quant-synthesis, 9 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 50 of 115 report an effect size · 154 claims rest on one study
 
 ## Conditional relationship
 
@@ -91,7 +91,15 @@ Each question below links a general claim that gathers the studies behind it int
 - How much should retrieval succeed during practice, and how much support should it get? [Retrieval Failure Reduces Benefit](../claims/retrieval-failure-reduces-benefit.md) [~M]: 4 distinct studies.
 - How many practice tests, and how should they be scheduled? [Spaced Retrieval Improves Retention](../claims/spaced-retrieval-improves-retention.md) [+M]: 8 distinct studies.
 - For whom, and with what materials, does it work? [Test-enhanced learning generalizes across education levels, from elementary school (g = 0.328) through university/college (g = 0.486).](../claims/testing-effect-generalizes-education-levels.md) [+M]: 3 distinct studies.
-- Will learners choose to retrieve on their own, and can they be taught to? [Learners underuse effective learning strategies such as spacing and retrieval practice](../claims/learners-underuse-effective-learning-strategies.md) [~M]: 6 distinct studies.
+- Will learners choose to retrieve on their own, and can they be taught to? [Most surveyed undergraduates say they test themselves, but many also reread and cram, about half do not space their study, and few quiz themselves in order to learn](../claims/learners-underuse-effective-learning-strategies.md) [~M]: 6 distinct studies.
+- *In real courses, do quizzes and practice tests raise later exam scores?* [Classroom testing (quizzing) significantly boosts student academic achievement to a medium extent (g = 0.499).](../claims/classroom-quizzing-medium-effect-achievement.md) [+M]
+- *Is retrieval practice better than other active study methods, such as explaining or concept mapping?* [Retrieval practice's advantage over alternative learning strategies in classrooms is unresolved, with studies using stronger controls less conclusive](../claims/retrieval-practice-vs-alternative-strategies-unresolved.md) [~W]
+- *When learners study worked examples, does solving a problem from memory help more than studying another example?* [No testing effect was found for acquiring problem-solving skills through worked example study across eight experiments](../claims/testing-effect-absent-worked-example-study.md) [~W]
+- *Does the benefit of retrieval shrink when the material is a connected text or its parts are closely related?* [The argument that retrieval practice effects do not occur with materials high in element interactivity is contested, and the chapter judges its research base not convincing](../claims/whether-element-interactivity-limits-retrieval-practice-effects-is-contested.md) [~M]
+- *Must learners say or write the answer, or is recalling it silently enough?* [Overt retrieval practice produces higher delayed recall of definitions than covert retrieval practice for learners studying declarative concepts](../claims/overt-beats-covert-retrieval-definitions.md) [+M]
+- *Does testing learners on what they have just studied help them learn the new material that comes next?* [Retrieval practice boosts learning, and the testing effect generalizes to the acquisition of entirely new material (forward testing effect)](../claims/testing-effect-backward-and-forward.md) [+W]
+- *Do learners pick up wrong answers from multiple-choice practice questions?* [Taking initial multiple-choice tests without feedback can lead students to later produce the incorrect lure answers they selected, even when an overall retrieval practice benefit occurs](../claims/multiple-choice-lures-can-be-learned-as-false-knowledge.md) [-M]
+- *Does asking questions on the material before it is taught improve later learning of it?* [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](../claims/pretesting-enhances-learning.md) [+M]
 
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-01 (maintainer's decision): claims this page cited before the 2026-10-01 rewrite. Reread 2026-10-15: all sixteen were read against the model and worked into the situation rows and the evidence-and-qualifications section above, with markers capped by each claim's recorded evidence. -->
@@ -231,7 +239,7 @@ A within-session quiz score, delayed recall, transfer to new questions and value
 - [Offering corrective feedback after class quizzes significantly increases learning gains over withholding feedback (g = 0.537 vs. g = 0.374).](../claims/feedback-enhances-retrieval-practice.md) [+W]
 - [Offloading work to AI costs learning: students given answers did well in practice but scored lower on an unassisted exam](../claims/gpt4-access-harms-learning-after-withdrawal.md) [+W]
 - [Effects of instructions on some measures were inconsistent across experiments, and instructed students did not recall all items to criterion](../claims/mixed-effects-across-experiments-criterion-failures.md) [~W]
-- [Learners underuse effective learning strategies such as spacing and retrieval practice](../claims/learners-underuse-effective-learning-strategies.md) [~W]
+- [Most surveyed undergraduates say they test themselves, but many also reread and cram, about half do not space their study, and few quiz themselves in order to learn](../claims/learners-underuse-effective-learning-strategies.md) [~W]
 - [Test-enhanced learning generalizes across education levels, from elementary school (g = 0.328) through university/college (g = 0.486).](../claims/testing-effect-generalizes-education-levels.md) [+W]
 - [Overall posttest performance does not differ between targeted and holistic retrieval conditions](../claims/no-overall-performance-difference-between-retrieval-task-types.md) [~W]
 - [Students rate their situational interest higher after free-recall than after short-answer retrieval practice, and better recall performance predicts greater interest](../claims/free-recall-increases-situational-interest-performance-mediated.md) [~W]
@@ -299,7 +307,6 @@ A within-session quiz score, delayed recall, transfer to new questions and value
 - [Failure learning and transfer parameters are not sustained in later trials, suggesting repeating the same feedback does not provide sustained assistance](../claims/failure-feedback-not-cumulative-later-trials.md) [~W]
 - [Hints in multiple-try feedback improve performance on a delayed test one week later](../claims/hints-improve-delayed-testing-one-week-later.md) [+W]
 - [Practice testing outperforms no-activity controls and restudy, with format and feedback moderators](../claims/practice-testing-superior-to-restudy.md) [~W]
-- [Science effects differed by country of evaluation, with U.S. studies (g = 0.46) showing smaller effects than Turkish studies (g = 0.96)](../claims/country-moderates-5e-science-effects.md) [~W]
 - [Practice tests are probably more effective than restudying for both retention of information and transfer of knowledge or skills.](../claims/practice-tests-probably-more-effective-than-restudying.md) [+W]
 - [In a model of retrieval practice, each earlier correct answer predicted more later success when the questions were short answer, and slightly more when they were applied, than when they were multiple choice or factual](../claims/successful-difficult-retrieval-greater-future-success.md) [~W]
 

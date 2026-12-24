@@ -13,7 +13,7 @@ generated:
 # Communication Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 244 claims (165 show a difference, 47 mixed, 32 no difference) · 198 studies (85 causal, 32 review, 26 associational, 23 quant-synthesis, 15 design, 10 qualitative, 7 theoretical), `q1`–`q4` · 39 of 198 report an effect size · 238 claims rest on one study
+> **Evidence** · 244 claims (165 show a difference, 47 mixed, 32 no difference) · 198 studies (85 causal, 32 review, 26 associational, 23 quant-synthesis, 15 design, 10 qualitative, 7 theoretical), `q1`–`q4` · 39 of 198 report an effect size · 237 claims rest on one study
 
 ## Description
 Communication is expressing one's thoughts, ideas and emotions and understanding those of others. Language is its main medium (spoken and signed language, reading and writing, listening), but it also includes gesture, drawing, numbers and technology, and the use of more than one language. Using several modes, and mixing languages when a learner's vocabularies do not overlap, is described as extending thinking and making ideas easier for others to engage with. It is measured through vocabulary and language tests, self-assessments of oral competence, and, in mathematics, by coding the detail and soundness of students' spoken explanations and their participation in discussion.
@@ -61,7 +61,7 @@ It overlaps with [reading and language](reading-and-language.md) and [English-le
 - [Mode-specific advantages: SCMC favors productive and written L2 outcomes; FTF favors receptive and oral outcomes](../claims/mode-specific-advantages-productive-written-vs-receptive-oral.md) [~W] — instruction changes it
 - [Technology-enhanced stories (any digital addition, not multimedia alone) significantly improve expressive vocabulary for children disadvantaged by environmental factors such as low parental education](../claims/multimedia-expressive-vocabulary-environmentally-disadvantaged.md) [+M] — instruction changes it
 - [Oral language measures of syntax, listening comprehension, and oral vocabulary do not predict which English learners will struggle with learning to read](../claims/oral-language-measures-do-not-predict-reading-struggle.md) [-W] — learners who differ on it differ in outcomes
-- [Positioning students as sources increases productive participation in science discourse](../claims/positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) [+M] — instruction changes it
+- [In one lower-secondary genetics class, most of the everyday resources that students brought into talk came up in exchanges among several participants](../claims/positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) [+M] — instruction changes it
 - [Pre-K Mathematics with DLM Early Childhood Express Math shows no discernible effects on preschool oral language](../claims/prek-mathematics-no-oral-language-effects.md) [-M] — instruction changes it
 - [Pre-K Mathematics with DLM Early Childhood Express Math shows no discernible effects on preschool phonological processing](../claims/prek-mathematics-no-phonological-effects.md) [-M] — instruction changes it
 - [Productive discourse practices correlate with improved performance on standardized tests of reasoning](../claims/discourse-practices-correlate-reasoning-tests.md) [+W] — learners who differ on it differ in outcomes

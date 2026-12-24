@@ -45,8 +45,9 @@ Consequences analysis comparing pass/fail levels from contrasting-groups' method
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Pass/fail standards set by the contrasting-groups method separated novice from experienced colonoscopists on two simulator tests, with few participants misclassified](contrasting-groups-pass-fail-standards-colonoscopy.md) — the general claim this finding bears on, with the studies behind it
 - [APM and surgical gesture scores disagree on the skill level of 3 of 10 novice surgeons, driven by increased instrument collisions in the urethrovesical anastomosis](apm-gestures-disagree-three-novices-instrument-collisions.md) — reports the opposite
 - [APM and surgical gesture assessment show moderate agreement in simulated RARP, with an overall ICC of 0.70 (95% CI 0.34–0.88)](apm-gestures-moderate-agreement-icc-070.md) — related
 - [Gesture usage correlates with DART technical skills scores, with retraction proportion negatively associated with total DART score](gestures-correlate-dart-scores.md) — related

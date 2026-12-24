@@ -44,7 +44,8 @@ Wave 3 ANCOVA analysis of the RCT subsample of 123 students with disabilities (4
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Junior high students given brief bystander bullying training gained no reliably more in self-rated knowledge and confidence to intervene than wait-list students at the same school, as both groups rose](stac-knowledge-confidence-increase-both-groups-carryover.md) — the general claim this finding bears on, with the studies behind it
 - [Willingness-to-intervene effect at Wave 2 was not statistically significant despite a medium effect size](wave2-willingness-intervene-nonsignificant.md) — reports the opposite
 - [A two-year quasi-experimental study in Hong Kong found full-implementation restorative whole-school approach students reported significantly less bullying and larger empathy and self-esteem gains than control students](rwsa-hong-kong-less-bullying-empathy-gains.md) — related

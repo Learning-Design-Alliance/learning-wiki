@@ -43,8 +43,9 @@ Multiple linear regression of the viewing index (average minutes per video divid
 
 ## Discussion
 
-
 ## Related Claims
+
+- [MOOC video engagement declines with video length, with median engagement under half the duration for videos longer than nine minutes](mooc-engagement-declines-with-video-length.md) — the general claim this finding bears on, with the studies behind it
 - [No factor showed a significant effect on early drop-out rate, and embedded questions showed only non-significant trends on other outcomes](null-early-dropout-and-nonsignificant-embedded-question-effects.md) — related
 - [Seminar-linked videos and earlier release timing are associated with higher video viewing, viewing index and question response, and lower non-access](seminar-status-and-early-release-drive-engagement.md) — related
 - [Videos under 5 minutes have higher audience retention and higher response rates to embedded questions in a flipped undergraduate medical classroom](videos-under-5-minutes-higher-retention-and-question-response.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "KSX participation is associated with substantially higher MOOC completion rates (64.9% vs 6.4%), persisting after propensity score matching"
-description: "KSX participation is associated with substantially higher MOOC completion rates (64.9% vs 6.4%), persisting after propensity score matching"
+title: "In one management MOOC, students who chose to join the KSX completed far more often than others (64.9% against 6.4%), a gap that may reflect who joined"
+description: "In one management MOOC, students who chose to join the KSX completed far more often than others (64.9% against 6.4%), a gap that may reflect who joined"
 id: ksx-participation-higher-mooc-completion
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# KSX participation is associated with substantially higher MOOC completion rates (64.9% vs 6.4%), persisting after propensity score matching
+# In one management MOOC, students who chose to join the KSX completed far more often than others (64.9% against 6.4%), a gap that may reflect who joined
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`

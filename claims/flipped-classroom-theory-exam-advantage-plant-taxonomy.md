@@ -44,6 +44,8 @@ Quasi-experiment comparing two consecutive cohorts in plant taxonomy (flipped 20
 Problems in the article itself, found on checking this page against it: The baseline check in Table 1 cannot be right: prior course grades of 78.92 ± 8.20 (n = 111) vs 76.63 ± 7.33 (n = 107) are printed as t = 0.145, p = 0.855, but work out near t = 2.2, p = .03. The flipped cohort started with better grades, which could explain part of its small exam advantage.
 
 ## Related Claims
+
+- [Flipped classroom has a moderately positive effect on college students' academic performance (SMD = 0.66)](flipped-classroom-moderate-positive-effect-college.md) — the general claim this finding bears on, with the studies behind it
 - [Plant taxonomy students in a smart-platform-supported flipped classroom scored higher on the practical exam than the previous year's lecture cohort (d = 0.50), a larger difference than on the theory exam](flipped-classroom-practical-exam-advantage-plant-taxonomy.md) — related
 - [Flipped classroom shows a significant pooled advantage over lecture-based learning in dental education (SMD = 0.50)](flipped-classroom-significant-vs-lbl-dental.md) — a broader claim this one bears on
 - [Flipped classrooms are associated with higher theoretical knowledge scores than lecture-based teaching in medical education (pooled SMD = 1.26), with very high heterogeneity](flipped-classroom-theoretical-knowledge-medical-education.md) — a broader claim this one bears on

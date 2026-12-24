@@ -1,0 +1,890 @@
+# Sarré (2011): how 48 French biology Master's students negotiated meaning in English
+# by text chat, videoconferencing or discussion board, and in open or closed tasks.
+#
+# Everything here is a count of annotated occurrences. The article prints no test,
+# no interval and no agreement between annotators, although it writes of "significant
+# differences". Mode is a between-group difference (16 students each); the article
+# does not say how groups were assigned a mode, so `family: other`. Task type was
+# met by every group.
+#
+# The tables print shares of turns with decimal commas ("3,4%"). Raw counts are
+# therefore the estimates and the shares sit in `descriptives`, with points. The
+# claims about modes rest on the shares, because the modes differed in the amount
+# of talk they produced; the raw counts alone should not be compared across modes.
+
+schema_version: 2
+study:
+  key: sarre-2011
+  citation: 'Sarré, C. (2011). Computer-mediated negotiated interactions: how is meaning negotiated
+    in discussion boards, text chat and videoconferencing? In S. Thouësny & L. Bradley (Eds.), Second
+    language teaching and learning with technology: views of emergent researchers (pp. 189-210).
+    Dublin: Research-publishing.net.'
+  doi: 10.14705/rpnet.2011.000012
+  design:
+    family: other
+    design_detail: Part of an action-research project in one course. Students were split into three
+      meta-groups of four groups of four, each using one CMC mode throughout; groups were formed
+      as mixed-ability from listening test results, and the article does not say how groups were
+      given a mode. Every group did the same six collaborative tasks, three open and three closed.
+      Occurrences of negotiation and negative feedback were annotated and counted; the results are
+      descriptive counts and shares of turns.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-eric-fulltext
+  verification: unverified
+appears_in:
+  - claim: closed-tasks-foster-more-negotiation-than-open-tasks
+    bearing: supports
+    anchor: sarré-2011
+  - claim: cmc-meaning-focused-tasks-foster-negotiated-interactions
+    bearing: supports
+    anchor: sarré-2011
+  - claim: content-triggers-dominate-syntactic-triggers-absent-text-chat
+    bearing: supports
+    anchor: sarré-2011
+  - claim: discussion-board-no-negative-feedback-synchrony-required
+    bearing: supports
+    anchor: sarré-2011
+  - claim: self-correction-dominates-negative-feedback-face-saving
+    bearing: supports
+    anchor: sarré-2011
+  - claim: videoconferencing-more-negotiated-turns-than-chat-and-board
+    bearing: supports
+    anchor: sarré-2011
+evidence_base:
+  unit: participants
+  size:
+    value: 48
+    unit: participants
+  additional_sizes:
+    - value: 12
+      unit: other
+      note: groups of four students, four groups per CMC mode
+    - value: 24
+      unit: sessions
+      note: 'files per mode: 24 chat log files, 24 discussion board files and 24 video files'
+  population:
+    description: First-year Master's students of biology at the Université d'Orléans, France, non-native
+      speakers of English. On a DIALANG listening test taken by the whole class, just under three quarters were at CEFR level
+      A (A1 39%, A2 33%) and most of the rest at level B.
+    age_or_stage: First year of a Master's degree
+    age: unreported
+  context:
+    setting: Online module (about 25 hours) of a required 55-hour English for specific purposes course,
+      January to April 2008; five biology scenarios over ten weeks, the first left out of the analysis.
+      Learners worked with each other, not with native speakers.
+  arms:
+    - id: text-chat
+      description: Groups that did the collaborative tasks by text chat (synchronous, written).
+      size:
+        value: 16
+        unit: participants
+      elements:
+        - term: text chat
+      delivery:
+        grouping: small-group
+        role: core-curriculum
+        basis: inferred
+    - id: videoconferencing
+      description: Groups that did them by desktop videoconferencing in Flashmeeting (synchronous,
+        spoken; one speaker at a time through a queue; sessions limited to 30 minutes).
+      size:
+        value: 16
+        unit: participants
+      elements:
+        - term: desktop videoconferencing
+      delivery:
+        grouping: small-group
+        role: core-curriculum
+        basis: inferred
+    - id: discussion-board
+      description: Groups that did them on a discussion board (asynchronous, written).
+      size:
+        value: 16
+        unit: participants
+      elements:
+        - term: discussion board
+      delivery:
+        grouping: small-group
+        role: core-curriculum
+        basis: inferred
+    - id: closed-tasks
+      description: The three problem-solving or decision-making tasks with a limited number of possible
+        solutions (CT3, CT5, CT7), done by all 12 groups.
+      size:
+        value: 48
+        unit: participants
+      elements:
+        - term: closed tasks
+      delivery:
+        grouping: small-group
+        role: core-curriculum
+        basis: inferred
+    - id: open-tasks
+      description: The three opinion-gap tasks with more possible outcomes (CT4, CT6, CT8), done
+        by all 12 groups.
+      size:
+        value: 48
+        unit: participants
+      elements:
+        - term: open tasks
+      delivery:
+        grouping: small-group
+        role: core-curriculum
+        basis: inferred
+comparisons:
+  - id: video-vs-other-modes
+    kind: between-groups
+    index_arm: videoconferencing
+    reference_arm:
+      - text-chat
+      - discussion-board
+    description: Videoconferencing groups beside the text chat and discussion board groups; described,
+      not tested.
+  - id: closed-vs-open
+    kind: other
+    index_arm: closed-tasks
+    reference_arm: open-tasks
+    description: Closed against open tasks, both done by the same 12 groups; described, not tested.
+observations:
+  - id: negotiation-occurs-in-all-modes
+    sample:
+      value: 48
+      unit: participants
+    arm_ref:
+      - text-chat
+      - videoconferencing
+      - discussion-board
+    outcome:
+      construct: Occurrence of negotiation of meaning
+      source_language: negotiated interactions
+      measure: Occurrences annotated in chat logs, forum files and transcribed video sessions, after
+        Long (1983), Varonis and Gass (1985) and Pellettieri (2000)
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the course, tasks of scenarios 2 to 5 (10-week course)
+    result:
+      measure_type: qualitative
+      finding: Negotiation work occurred in all three modes. Over the whole data set the article
+        counts 50 triggers, 58 signals, 45 responses and 17 reactions.
+      perspective: researcher
+      collection_method: Annotation of 24 chat logs, 24 discussion board files and 24 videoconference
+        recordings
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: The analysis of our data has demonstrated that negotiation work occurs using all
+      three CMC modes
+    source_location: Conclusion; Table 4
+  - id: triggers-videoconferencing
+    sample:
+      value: 16
+      unit: participants
+    arm_ref: videoconferencing
+    outcome:
+      construct: Negotiation of meaning routines, by CMC mode
+      source_language: negotiation routines
+      measure: Occurrences annotated in chat logs, forum files and transcribed video sessions, after
+        Long (1983), Varonis and Gass (1985) and Pellettieri (2000)
+      scale: number of annotated occurrences
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the course, tasks of scenarios 2 to 5 (10-week course)
+    result:
+      measure_type: count
+      estimate: 31
+      unit: triggers
+      descriptives: Triggers 3.4% of turns; signals 35 (3.8%), responses 27 (2.9%), reactions 9 (1%)
+      interpretation: The mode with the highest share of negotiated turns.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No inferential test, confidence interval or annotation agreement is printed;
+      the article's 'significant differences' is not backed by a printed test. Decimal commas in
+      the table are written here as points.
+    source_quote: TOTAL 15 0,6% 31 3,4% 4 1,9%
+    source_location: Table 10
+  - id: triggers-text-chat
+    sample:
+      value: 16
+      unit: participants
+    arm_ref: text-chat
+    outcome:
+      construct: Negotiation of meaning routines, by CMC mode
+      source_language: negotiation routines
+      measure: Occurrences annotated in chat logs, forum files and transcribed video sessions, after
+        Long (1983), Varonis and Gass (1985) and Pellettieri (2000)
+      scale: number of annotated occurrences
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the course, tasks of scenarios 2 to 5 (10-week course)
+    result:
+      measure_type: count
+      estimate: 15
+      unit: triggers
+      descriptives: Triggers 0.6% of turns; signals 17 (0.7%), responses 14 (0.6%), reactions 8 (0.3%)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No inferential test, confidence interval or annotation agreement is printed;
+      the article's 'significant differences' is not backed by a printed test. Decimal commas in
+      the table are written here as points.
+    source_quote: TOTAL 15 0,6% 31 3,4% 4 1,9%
+    source_location: Table 10
+  - id: triggers-discussion-board
+    sample:
+      value: 16
+      unit: participants
+    arm_ref: discussion-board
+    outcome:
+      construct: Negotiation of meaning routines, by CMC mode
+      source_language: negotiation routines
+      measure: Occurrences annotated in chat logs, forum files and transcribed video sessions, after
+        Long (1983), Varonis and Gass (1985) and Pellettieri (2000)
+      scale: number of annotated occurrences
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the course, tasks of scenarios 2 to 5 (10-week course)
+    result:
+      measure_type: count
+      estimate: 4
+      unit: triggers
+      descriptives: Triggers 1.9% of turns; signals 6 (2.9%), responses 4 (1.9%), no reactions
+      interpretation: Few in number, but a higher share of turns than in text chat.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No inferential test, confidence interval or annotation agreement is printed;
+      the article's 'significant differences' is not backed by a printed test. Decimal commas in
+      the table are written here as points.
+    source_quote: TOTAL 15 0,6% 31 3,4% 4 1,9%
+    source_location: Table 10
+  - id: content-triggers
+    sample:
+      value: 48
+      unit: participants
+    arm_ref:
+      - text-chat
+      - videoconferencing
+      - discussion-board
+    outcome:
+      construct: What sets off negotiation of meaning
+      source_language: content-related problems
+      measure: Occurrences annotated in chat logs, forum files and transcribed video sessions, after
+        Long (1983), Varonis and Gass (1985) and Pellettieri (2000)
+      scale: number of annotated occurrences
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the course, tasks of scenarios 2 to 5 (10-week course)
+    result:
+      measure_type: count
+      estimate: 30
+      unit: content-related triggers
+      descriptives: 30 of 50 triggers; by mode 12 in text chat, 16 in videoconferencing, 2 on the
+        discussion board
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No inferential test, confidence interval or annotation agreement is printed;
+      the article's 'significant differences' is not backed by a printed test. Decimal commas in
+      the table are written here as points.
+    source_quote: 30 such triggers were counted
+    source_location: Section 3.1, Table 4
+  - id: lexical-triggers
+    sample:
+      value: 48
+      unit: participants
+    arm_ref:
+      - text-chat
+      - videoconferencing
+      - discussion-board
+    outcome:
+      construct: What sets off negotiation of meaning
+      source_language: lexical triggers
+      measure: Occurrences annotated in chat logs, forum files and transcribed video sessions, after
+        Long (1983), Varonis and Gass (1985) and Pellettieri (2000)
+      scale: number of annotated occurrences
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the course, tasks of scenarios 2 to 5 (10-week course)
+    result:
+      measure_type: count
+      estimate: 13
+      unit: lexical triggers
+      descriptives: 13 of 50 triggers
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No inferential test, confidence interval or annotation agreement is printed;
+      the article's 'significant differences' is not backed by a printed test. Decimal commas in
+      the table are written here as points.
+    source_quote: TRIGGER TLEX 13
+    source_location: Table 4
+  - id: syntactic-triggers
+    sample:
+      value: 48
+      unit: participants
+    arm_ref:
+      - text-chat
+      - videoconferencing
+      - discussion-board
+    outcome:
+      construct: What sets off negotiation of meaning
+      source_language: syntactic problems
+      measure: Occurrences annotated in chat logs, forum files and transcribed video sessions, after
+        Long (1983), Varonis and Gass (1985) and Pellettieri (2000)
+      scale: number of annotated occurrences
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the course, tasks of scenarios 2 to 5 (10-week course)
+    result:
+      measure_type: count
+      estimate: 7
+      unit: syntactic triggers
+      descriptives: 7 of 50 triggers; 6 in videoconferencing, 1 on the discussion board, none in
+        text chat
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No inferential test, confidence interval or annotation agreement is printed;
+      the article's 'significant differences' is not backed by a printed test. Decimal commas in
+      the table are written here as points.
+    source_quote: very few were triggered by syntactic problems (7 in total)
+    source_location: Section 3.1, Table 4
+  - id: syntactic-triggers-text-chat
+    sample:
+      value: 16
+      unit: participants
+    arm_ref: text-chat
+    outcome:
+      construct: What sets off negotiation of meaning
+      source_language: syntactic trigger
+      measure: Occurrences annotated in chat logs, forum files and transcribed video sessions, after
+        Long (1983), Varonis and Gass (1985) and Pellettieri (2000)
+      scale: number of annotated occurrences
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the course, tasks of scenarios 2 to 5 (10-week course)
+    result:
+      measure_type: count
+      estimate: 0
+      unit: syntactic triggers
+      descriptives: Average turn length 9 words, against 55 in videoconferencing and 130 on the discussion
+        board
+      interpretation: The author's explanation is short turns; it was not tested.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No inferential test, confidence interval or annotation agreement is printed;
+      the article's 'significant differences' is not backed by a printed test. Decimal commas in
+      the table are written here as points.
+    source_quote: 'no syntactic trigger was found in text chat: this can be explained by the fact
+      that text chat interaction generates shorter turns (9 words per turn on average, versus 55
+      for videoconferencing sessions and 130 for discussion board interactions)'
+    source_location: Section 3.3, Table 10
+  - id: negative-feedback-videoconferencing
+    sample:
+      value: 16
+      unit: participants
+    arm_ref: videoconferencing
+    outcome:
+      construct: Negative feedback, by CMC mode
+      source_language: negative feedback
+      measure: Occurrences annotated in chat logs, forum files and transcribed video sessions, after
+        Long (1983), Varonis and Gass (1985) and Pellettieri (2000)
+      scale: number of annotated occurrences
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the course, tasks of scenarios 2 to 5 (10-week course)
+    result:
+      measure_type: count
+      estimate: 58
+      unit: negative feedback occurrences
+      descriptives: '6.4% of turns: 53 self-corrections, 4 recasts, 1 explicit correction'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No inferential test, confidence interval or annotation agreement is printed;
+      the article's 'significant differences' is not backed by a printed test. Decimal commas in
+      the table are written here as points.
+    source_quote: TOTAL 61 2,7% 58 6,4% 0 -
+    source_location: Table 11
+  - id: negative-feedback-text-chat
+    sample:
+      value: 16
+      unit: participants
+    arm_ref: text-chat
+    outcome:
+      construct: Negative feedback, by CMC mode
+      source_language: negative feedback
+      measure: Occurrences annotated in chat logs, forum files and transcribed video sessions, after
+        Long (1983), Varonis and Gass (1985) and Pellettieri (2000)
+      scale: number of annotated occurrences
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the course, tasks of scenarios 2 to 5 (10-week course)
+    result:
+      measure_type: count
+      estimate: 61
+      unit: negative feedback occurrences
+      descriptives: '2.7% of turns: 59 self-corrections, 2 recasts'
+      interpretation: The highest raw number, but a smaller share of turns than in videoconferencing.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No inferential test, confidence interval or annotation agreement is printed;
+      the article's 'significant differences' is not backed by a printed test. Decimal commas in
+      the table are written here as points.
+    source_quote: TOTAL 61 2,7% 58 6,4% 0 -
+    source_location: Table 11
+  - id: negative-feedback-discussion-board
+    sample:
+      value: 16
+      unit: participants
+    arm_ref: discussion-board
+    outcome:
+      construct: Negative feedback, by CMC mode
+      source_language: negative feedback
+      measure: Occurrences annotated in chat logs, forum files and transcribed video sessions, after
+        Long (1983), Varonis and Gass (1985) and Pellettieri (2000)
+      scale: number of annotated occurrences
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the course, tasks of scenarios 2 to 5 (10-week course)
+    result:
+      measure_type: count
+      estimate: 0
+      unit: negative feedback occurrences
+      interpretation: The author suggests asynchrony accounts for it, since posts can be checked
+        before sending; this was not tested.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No inferential test, confidence interval or annotation agreement is printed;
+      the article's 'significant differences' is not backed by a printed test. Decimal commas in
+      the table are written here as points.
+    source_quote: discussion board interactions generated no negative feedback at all
+    source_location: Conclusion; Table 11
+  - id: self-corrections
+    sample:
+      value: 48
+      unit: participants
+    arm_ref:
+      - text-chat
+      - videoconferencing
+      - discussion-board
+    outcome:
+      construct: Type of negative feedback
+      source_language: unprompted self-corrections (SELCO)
+      measure: Occurrences annotated in chat logs, forum files and transcribed video sessions, after
+        Long (1983), Varonis and Gass (1985) and Pellettieri (2000)
+      scale: number of annotated occurrences
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the course, tasks of scenarios 2 to 5 (10-week course)
+    result:
+      measure_type: count
+      estimate: 112
+      unit: self-corrections
+      descriptives: 112 of 119 negative feedback occurrences
+      interpretation: The author reads this as learners preferring repairs that threaten face less.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No inferential test, confidence interval or annotation agreement is printed;
+      the article's 'significant differences' is not backed by a printed test. Decimal commas in
+      the table are written here as points.
+    source_quote: SELCO 112 TOTAL 119
+    source_location: Table 7
+  - id: recasts
+    sample:
+      value: 48
+      unit: participants
+    arm_ref:
+      - text-chat
+      - videoconferencing
+      - discussion-board
+    outcome:
+      construct: Type of negative feedback
+      source_language: recasts
+      measure: Occurrences annotated in chat logs, forum files and transcribed video sessions, after
+        Long (1983), Varonis and Gass (1985) and Pellettieri (2000)
+      scale: number of annotated occurrences
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the course, tasks of scenarios 2 to 5 (10-week course)
+    result:
+      measure_type: count
+      estimate: 6
+      unit: recasts
+      descriptives: 6 of 119 negative feedback occurrences
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No inferential test, confidence interval or annotation agreement is printed;
+      the article's 'significant differences' is not backed by a printed test. Decimal commas in
+      the table are written here as points.
+    source_quote: very few recasts (example 7) were produced (6 in total)
+    source_location: Section 3.1, Table 7
+  - id: explicit-corrections
+    sample:
+      value: 48
+      unit: participants
+    arm_ref:
+      - text-chat
+      - videoconferencing
+      - discussion-board
+    outcome:
+      construct: Type of negative feedback
+      source_language: explicit correction
+      measure: Occurrences annotated in chat logs, forum files and transcribed video sessions, after
+        Long (1983), Varonis and Gass (1985) and Pellettieri (2000)
+      scale: number of annotated occurrences
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the course, tasks of scenarios 2 to 5 (10-week course)
+    result:
+      measure_type: count
+      estimate: 1
+      unit: explicit corrections
+      descriptives: 1 of 119; no prompting questions and no incorporations were found
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No inferential test, confidence interval or annotation agreement is printed;
+      the article's 'significant differences' is not backed by a printed test. Decimal commas in
+      the table are written here as points.
+    source_quote: only one occurrence of explicit correction was noted
+    source_location: Section 3.1, Table 7
+  - id: routines-closed-tasks
+    sample:
+      value: 48
+      unit: participants
+    arm_ref: closed-tasks
+    outcome:
+      construct: Negotiation routines, by task type
+      source_language: negotiation routine phases
+      measure: Occurrences annotated in chat logs, forum files and transcribed video sessions, after
+        Long (1983), Varonis and Gass (1985) and Pellettieri (2000)
+      scale: number of annotated occurrences
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the course, tasks of scenarios 2 to 5 (10-week course)
+    result:
+      measure_type: count
+      estimate: 102
+      unit: routine phases (triggers, signals, responses and reactions)
+      descriptives: 31 triggers, 36 signals, 28 responses, 7 reactions
+      interpretation: The article puts the total 50% higher than in open tasks. Turns per task type
+        are not printed, so this is not a rate.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No inferential test, confidence interval or annotation agreement is printed;
+      the article's 'significant differences' is not backed by a printed test. Decimal commas in
+      the table are written here as points.
+    source_quote: TOTAL 68 102
+    source_location: Table 9
+  - id: routines-open-tasks
+    sample:
+      value: 48
+      unit: participants
+    arm_ref: open-tasks
+    outcome:
+      construct: Negotiation routines, by task type
+      source_language: negotiation routine phases
+      measure: Occurrences annotated in chat logs, forum files and transcribed video sessions, after
+        Long (1983), Varonis and Gass (1985) and Pellettieri (2000)
+      scale: number of annotated occurrences
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the course, tasks of scenarios 2 to 5 (10-week course)
+    result:
+      measure_type: count
+      estimate: 68
+      unit: routine phases (triggers, signals, responses and reactions)
+      descriptives: 19 triggers, 22 signals, 17 responses, 10 reactions
+      interpretation: The optional reaction phase was the one phase more frequent in open tasks.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No inferential test, confidence interval or annotation agreement is printed;
+      the article's 'significant differences' is not backed by a printed test. Decimal commas in
+      the table are written here as points.
+    source_quote: TOTAL 68 102
+    source_location: Table 9
+  - id: negative-feedback-closed-tasks
+    sample:
+      value: 48
+      unit: participants
+    arm_ref: closed-tasks
+    outcome:
+      construct: Negative feedback, by task type
+      source_language: negative feedback
+      measure: Occurrences annotated in chat logs, forum files and transcribed video sessions, after
+        Long (1983), Varonis and Gass (1985) and Pellettieri (2000)
+      scale: number of annotated occurrences
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the course, tasks of scenarios 2 to 5 (10-week course)
+    result:
+      measure_type: count
+      estimate: 66
+      unit: negative feedback occurrences
+      descriptives: 61 self-corrections, 4 recasts, 1 explicit correction
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No inferential test, confidence interval or annotation agreement is printed;
+      the article's 'significant differences' is not backed by a printed test. Decimal commas in
+      the table are written here as points.
+    source_quote: TOTAL 53 66
+    source_location: Table 9
+  - id: negative-feedback-open-tasks
+    sample:
+      value: 48
+      unit: participants
+    arm_ref: open-tasks
+    outcome:
+      construct: Negative feedback, by task type
+      source_language: negative feedback
+      measure: Occurrences annotated in chat logs, forum files and transcribed video sessions, after
+        Long (1983), Varonis and Gass (1985) and Pellettieri (2000)
+      scale: number of annotated occurrences
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the course, tasks of scenarios 2 to 5 (10-week course)
+    result:
+      measure_type: count
+      estimate: 53
+      unit: negative feedback occurrences
+      descriptives: 51 self-corrections, 2 recasts, no explicit correction
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No inferential test, confidence interval or annotation agreement is printed;
+      the article's 'significant differences' is not backed by a printed test. Decimal commas in
+      the table are written here as points.
+    source_quote: TOTAL 53 66
+    source_location: Table 9
+  - id: video-vs-others-share
+    sample:
+      value: 48
+      unit: participants
+    comparison_ref: video-vs-other-modes
+    outcome:
+      construct: Share of negotiated turns
+      source_language: negotiated turns (negotiation routines and negative feedback)
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the course, tasks of scenarios 2 to 5 (10-week course)
+    result:
+      measure_type: qualitative
+      finding: Videoconferencing had a larger share of negotiated turns than both other modes. The
+        discussion board had a larger share of negotiation routines than text chat but no negative
+        feedback.
+      perspective: researcher
+      collection_method: Comparison of counts and shares of turns (Tables 10 and 11)
+    moderators:
+      reported: []
+      candidate:
+        - The author names the queuing system of the videoconferencing tool, which stopped people
+          talking at the same time, as something that could have influenced the results
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No inferential test, confidence interval or annotation agreement is printed;
+      the article's 'significant differences' is not backed by a printed test. Decimal commas in
+      the table are written here as points.
+    source_quote: videoconferencing sessions contained more negotiated turns (negotiation routines
+      and negative feedback) than both text chat and discussion board interactions.
+    source_location: Conclusion
+  - id: closed-vs-open-share
+    sample:
+      value: 48
+      unit: participants
+    comparison_ref: closed-vs-open
+    outcome:
+      construct: Amount of negotiation work, by task type
+      source_language: negotiation routine phases
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the course, tasks of scenarios 2 to 5 (10-week course)
+    result:
+      measure_type: other
+      estimate: 50
+      unit: percent more routine phases in closed than in open tasks, as printed
+      descriptives: 102 against 68 phases
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: partial
+    observability_notes: No inferential test, confidence interval or annotation agreement is printed;
+      the article's 'significant differences' is not backed by a printed test. Decimal commas in
+      the table are written here as points.
+    source_quote: the total number of all four phases being 50% higher in such tasks than in open
+      tasks.
+    source_location: Section 3.2
+not_yet_extracted:
+  - Signal types (SST 28, SCR 15, SCC 15) and response types (RPAR 34, RSR 5, RSC 3, RCOMPC 3), Table
+    4, and their split by mode, Table 10

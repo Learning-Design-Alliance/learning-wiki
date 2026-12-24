@@ -42,12 +42,13 @@ Structural equation modeling in the pre-literacy/language model of the cluster r
 
 ## Discussion
 
-
 ## Learner Variables
 - [Executive Function](../learner-variables/executive-function.md) — outcome: measured as an outcome of the instruction studied
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Six of eight studies of teacher-led SEL programmes find at least one gain in executive function, with about half of all effects significant](sel-programs-preschool-ef-efficacy.md) — the general claim this finding bears on, with the studies behind it
 - [Social-emotional skills directly predicted kindergarten readiness although SSEL did not improve them](se-directly-predicts-readiness.md) — related
 - [SSEL indirectly improved kindergarten readiness via gains in EF and pre-math skills](ssel-indirect-effect-ef-premath.md) — related
 - [SSEL indirectly improved kindergarten readiness via gains in EF and pre-literacy/language skills](ssel-indirect-effect-ef-preliteracy.md) — related

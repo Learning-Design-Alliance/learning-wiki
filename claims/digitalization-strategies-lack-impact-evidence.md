@@ -46,4 +46,4 @@ The umbrella review's discussion of its synthesis of 23 reviews; earlier it note
 
 ## Related Claims
 - [Rigorous investigation of GenAI's actual educational and cognitive effects remains limited despite increasing integration into learning environments](genai-pedagogical-effects-investigation-limited.md) — related
-- [Teachers' technology acceptance follows the TAM: perceived usefulness, perceived ease of use, and attitude toward technology predict technology integration, moderated by organizational, technological, and individual factors](tam-predicts-teacher-technology-integration.md) — related
+- [Reviews of teachers' technology acceptance name attitude towards technology most often, and perceived usefulness and ease of use less often](tam-predicts-teacher-technology-integration.md) — related

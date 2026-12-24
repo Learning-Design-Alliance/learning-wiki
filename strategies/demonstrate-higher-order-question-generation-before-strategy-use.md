@@ -41,7 +41,7 @@ The article recommends that "Teachers should give more demonstrations regarding 
 
 - [Question-generation strategy significantly improves Iranian female EFL learners' reading comprehension](../claims/question-generation-improves-female-efl-reading-comprehension.md) [+W]
 - [Question-generation strategy significantly improves Iranian male EFL learners' reading comprehension](../claims/question-generation-improves-male-efl-reading-comprehension.md) [+W]
-- [Question-generation strategy produces significantly better overall reading comprehension performance than conventional instruction](../claims/question-generation-significant-overall-effect-reading-comprehension.md) [+W]
+- [One study of 120 Iranian EFL learners reports a significant reading-comprehension difference between question-generation and conventional groups, but the group means it prints barely differ](../claims/question-generation-significant-overall-effect-reading-comprehension.md) [+W]
 
 ## Related Strategies
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Pre-task planning, whether individual or collaborative, with or without teacher feedback, improves structural organization and clarity of argumentative essays relative to no planning
-description: Pre-task planning, whether individual or collaborative, with or without teacher feedback, improves structural organization and clarity of argumentative essays relative to no planning
+title: "In one randomised study of 120 Iranian EFL learners, writing scores differed greatly across four kinds of pre-task planning and no planning"
+description: "In one randomised study of 120 Iranian EFL learners, writing scores differed greatly across four kinds of pre-task planning and no planning"
 id: pre-task-planning-improves-essay-organization
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Pre-task planning, whether individual or collaborative, with or without teacher feedback, improves structural organization and clarity of argumentative essays relative to no planning
+# In one randomised study of 120 Iranian EFL learners, writing scores differed greatly across four kinds of pre-task planning and no planning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -41,6 +41,23 @@ Robust one-way ANCOVA on posttest scores of 120 Iranian EFL learners randomly as
 
 > "The robust one-way ANCOVA revealed that the groups were significantly different in terms of their scores on the posttests (F 4, 114 = 417.12, p = .000 < 0.05, partial eta-squared = 0.93, power = 1.00)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners write better when they plan or brainstorm before drafting?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (8 causal), `q2`–`q3`, 2 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Soltanpour 2018](https://doi.org/10.26634/jelt.8.2.14586) | q3 · causal · r2 | i3 | this claim |
+| Amoush 2015 | q2 · causal · r2 | i? | [Brainstorming-strategy instruction produced significantly higher post-test writing perform](brainstorming-improves-efl-writing-performance.md) (supports) |
+| [Al-Shaer 2014](https://doi.org/10.20429/ijsotl.2014.080210) | q3 · causal · r2 | i? | [EFL students taught paper-and-pencil concept mapping before writing raised their argumenta](concept-mapping-prewriting-improves-efl-argumentative-essays.md) (supports) |
+| [María Arrimada 2019](https://doi.org/10.1111/bjep.12251) | q3 · causal · r2 | i3 | [Strategy-focused planning instruction improves first-graders' narrative structure, coheren](planning-strategy-instruction-first-grade-holistic-gains.md) (supports) |
+| [Tosuncuoğlu 2018](https://doi.org/10.11114/jets.v6i6.3111) | q2 · causal · r1 | i? | [Supplementary exercises targeting outlining, coherence, and unity developed experimental-g](supplementary-exercises-improve-organized-efl-writing.md) (qualifies) |
+| [Baaijen & Galbraith 2018](https://doi.org/10.1080/07370008.2018.1456431) | q3 · causal · r2 | i? | [In one keystroke-logging study, spontaneous sentence production under minimal planning is ](spontaneous-sentence-production-in-synthetic-planning-increases-understanding.md) (qualifies) |
+| [Tagor Pangaribuan & Sondang Manik 2018](https://doi.org/10.5539/elt.v11n1p164) | q2 · causal · r1 | i? | [In one small study, a class using buzz-group pre-writing gained more in writing scores tha](buzz-group-improves-descriptive-writing-scores.md) (supports) |
+| [Khoshsima et al. 2016](https://doi.org/10.7575/aiac.alls.v.7n.1p.148) | q2 · causal · r1 | i? | [Group discussion as a pre-activity task has no significant effect on the writing ability o](group-discussion-preactivity-no-significant-effect-writing.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -53,4 +70,4 @@ Robust one-way ANCOVA on posttest scores of 120 Iranian EFL learners randomly as
 - [Pretest scores strongly predict posttest essay performance in the planning experiment](pretest-covariate-strong-effect-essay-posttest.md) — related
 - [EFL students taught paper-and-pencil concept mapping before writing raised their argumentative essay scores significantly on five writing aspects, while the randomly assigned control group did not](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — related
 - [Students' argumentative essay quality improves substantially from initial to revised drafts regardless of feedback source](essay-quality-improves-from-initial-to-revised.md) — related
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — a broader claim this one bears on
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — a broader claim this one bears on

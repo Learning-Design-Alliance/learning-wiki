@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students communicate more frequently but with lower-quality content in the synchronous chat room than in the asynchronous discussion forum
-description: Students communicate more frequently but with lower-quality content in the synchronous chat room than in the asynchronous discussion forum
+title: "In one cohort of 164 students, chat messages differ slightly from forum posts in their share of social and cognitive process words, but not in affective words"
+description: "In one cohort of 164 students, chat messages differ slightly from forum posts in their share of social and cognitive process words, but not in affective words"
 id: synchronous-vs-asynchronous-communication-quality
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Students communicate more frequently but with lower-quality content in the synchronous chat room than in the asynchronous discussion forum
+# In one cohort of 164 students, chat messages differ slightly from forum posts in their share of social and cognitive process words, but not in affective words
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q3` · `i1` small
@@ -59,6 +59,19 @@ Wen Wu, Li Chen, Qingchang Yang, You Li. (2019). Inferring Students' Personality
 Mann-Whitney tests on CLIWC-coded message content: social and cognitive process word differences significant with small effect sizes (d=-0.292, d=-0.295); the affective-word difference was not significant (p=0.371).
 
 > "students used more social process words (M=0.73 vs. 0.52 in chat messages, Z=-2.643, p =0.008, d=-0.292), affective process words (0.49 vs. 0.40, Z=-0.894, p=0.371, d=-0.099), and cognitive process words (1.88 vs. 1.60, Z=-2.668, p =0.007, d=-0.295) than in messages posted in chat room"
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Is what learners write in live chat thinner than what they write when they have time to compose it?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 associational, 1 review, 1 causal), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Wen Wu 2019](https://doi.org/10.1007/s40593-018-00173-9) | q3 · associational · r2 | i1 | this claim |
+| [Murat Oztok 2012](https://doi.org/10.1016/j.compedu.2012.08.007) | q2 · associational · r1 | i? | [Synchronous private messages are shorter, easier to read, and use fewer academic words tha](sync-messages-shorter-easier-less-academic-than-notes.md) (supports) |
+| [Gallardo-Alba Cristóbal 2021](https://doi.org/10.1371/journal.pcbi.1008922) | q2 · review · r1 | i? | [Synchronous discussions foster social presence while asynchronous communication supports h](synchronous-social-presence-asynchronous-higher-thinking.md) (supports) |
+| [Jayaron Jose & Mohammed Jafre Zainol Abidin 2016](https://doi.org/10.5539/elt.v9n2p84) | q2 · causal · r1 | i? | [Synchronous online forum discussion produces no statistically significant difference in sy](ofd-blog-no-difference-syntactic-complexity.md) (counts against) |
+<!-- synthesis:end -->
 
 ## Discussion
 

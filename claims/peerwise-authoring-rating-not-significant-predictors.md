@@ -43,8 +43,11 @@ Regression on the 2015 cohort testing authoring as a proposed learning mechanism
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student-generated MCQ writing shows mostly positive effects on medical students' learning in terms of both perception and performance, with some countervailing results](mcq-writing-positive-learning-medical-students.md) — the general claim this finding bears on, with the studies behind it
+
+- [Question writing frequency correlates most strongly with summative examination performance among PeerWise activities](question-writing-frequency-correlates-summative-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Students engaged most highly with answering PeerWise questions and perceived answering as the most beneficial element for learning](peerwise-answering-most-engaged-and-perceived-benefit.md) — related
 - [The positive predictive relationship between answering PeerWise questions and exam performance is sustained across four cohorts (2015-2018)](peerwise-answering-multiyear-replication.md) — related
 - [Answering PeerWise questions significantly predicts Stage 4 exam performance in fourth-year medical students after controlling for Stage 3 performance](peerwise-answering-predicts-stage4-exam.md) — related

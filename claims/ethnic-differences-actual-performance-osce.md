@@ -43,10 +43,11 @@ One-way ANOVA on actual scores by ethnic background in the 524-doctor study, fol
 
 ## Discussion
 
-
 ## Learner Variables
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
+
+- [Candidates from minority ethnic backgrounds, especially Black or Black British candidates, are significantly less likely to pass postgraduate medical examinations at first attempt](minority-ethnic-lower-first-attempt-pass-odds.md) — the general claim this finding bears on, with the studies behind it
 - [A clear attainment gap by ethnic background and qualification region exists in both groups of doctors](ethnic-qualification-region-attainment-gap.md) — a broader claim this one bears on
 - [The self-affirmation intervention significantly improved OSCE performance for both white and ethnic minority students, with no ethnicity by intervention interaction](self-affirmation-osce-both-groups-improved.md) — related

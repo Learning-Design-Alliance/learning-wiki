@@ -45,6 +45,8 @@ Quasi-experimental study with three intact classes of Japanese university EFL le
 Problems in the article itself, found on checking this page against it: The abstract says the word-target group read significantly more in the post-treatment period; the results section says that increase was not statistically significant (p = .045, corrected threshold .008).
 
 ## Related Claims
+
+- [Goal setting improves performance](goal-setting-improves-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Short in-class SSR may not increase out-of-class reading for learners lacking intrinsic motivation](short-ssr-limited-out-of-class-reading.md) — related
 - [Word-target participants were the only group to increase free reading after targets were removed](word-targets-increase-post-treatment-free-reading.md) — related
 - [Only the class given weekly word-targets showed a significant rise in reading self-efficacy; the silent-reading and verbal-encouragement classes did not](word-targets-increase-reading-self-efficacy.md) — related

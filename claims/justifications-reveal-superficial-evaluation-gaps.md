@@ -45,11 +45,12 @@ Reflexive thematic analysis (Braun and Clarke's framework) of written justificat
 
 ## Discussion
 
-
 ## Learner Variables
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Students' critical examination of AI-generated outputs increased across learning cycles, though unevenly, with some participants continuing to seek confirmation from AI](critical-evaluation-of-ai-outputs-increased-unevenly.md) — the general claim this finding bears on, with the studies behind it
 - [Requiring written justification reduces acceptance of flawed AI writing suggestions (65% to 41%) without reducing acceptance of sound suggestions (81% vs. 86%)](written-justification-reduces-flawed-suggestion-acceptance.md) — related
 - [GenAI feedback limitations require students to exercise evaluative judgement](genai-limitations-require-evaluative-judgement.md) — a broader claim this one bears on
 - [Friction-based interventions may widen gaps because justification helps students apply domain knowledge they already have but does not support what they lack](friction-may-widen-domain-knowledge-gaps.md) — related

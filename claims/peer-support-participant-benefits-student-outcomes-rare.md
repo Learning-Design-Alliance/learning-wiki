@@ -62,11 +62,12 @@ Outcome-evaluation synthesis: 12 papers evaluated participant reactions or attit
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reviewed studies describe teachers in mathematics learning communities giving students more of the talk and gaining insight into students' mathematical thinking](plc-participation-changes-teacher-norms-understanding-practice.md) — the general claim this finding bears on, with the studies behind it
 - [Peer support strategies in health care workplaces most commonly use a collaborative model, voluntary participation and direct observation by a clinician peer](collaborative-voluntary-clinician-observation-trends.md) — related
 - [Workplace-based peer support for clinical teachers is an acceptable and effective faculty development strategy, based on a review of 34 papers](peer-support-acceptable-effective-faculty-development-review.md) — a broader claim this one bears on
-- [Student engagement in online courses is associated with satisfaction, motivation, reduced isolation, and improved performance](engagement-benefits-satisfaction-motivation-isolation-performance.md) — related
+- [An article on engagement strategies asserts, without giving data for it, that student engagement in online courses raises satisfaction, motivation and performance and reduces isolation](engagement-benefits-satisfaction-motivation-isolation-performance.md) — related
 - [Students experience a perceived sense of support and connectedness through conversational ChatGPT interaction, though this is not genuine human relatedness](chatgpt-perceived-relatedness-support.md) — related
 - [A hub-and-spoke ECHO-supported OUD program reported majority-physician gains in knowledge, reduced isolation, improved MOUD ability, and reduced patient wait times](echo-hub-spoke-kawasaki-outcomes.md) — related
 - [One-time peer classroom observations have virtually no impact on faculty teaching](one-time-peer-observations-no-impact.md) — related

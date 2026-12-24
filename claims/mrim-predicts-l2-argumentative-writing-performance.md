@@ -63,8 +63,9 @@ Per-predictor regression results against argumentative writing performance with 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self Regulated Learning Predicts Achievement](self-regulated-learning-predicts-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Monitoring of interactive metadiscourse has the strongest predictive power among the three MRIM strategies for L2 argumentative writing](mim-strongest-predictor-of-l2-writing.md) — a narrower finding that bears on this claim
 - [The predictive effects of writing self-efficacy and motivation regulation strategies on writing achievement vary across achievement goal profiles and writing genre](profile-varying-predictive-effects-writing-achievement.md) — related
 - [All three types of self-regulated learning are positively associated with learning achievement in emergency language courses.](srl-types-predict-achievement.md) — related

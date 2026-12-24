@@ -47,5 +47,5 @@ Interaction-quality coding of the discussion logs compared disagreement and evid
 ## Related Claims
 - [Disagreement over an answer can be, at bottom, an implicit argument over which type of mathematical justification counts](framing-negotiation-under-surface-disagreement.md) — related
 - [Debate Mode: two students argue conflicting understandings with dissonant interaction style and argumentation discourse](debate-mode-dissonant-argumentation.md) — related
-- [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — related
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — related
 - [Argumentative scaffolding did not change the measured degree of change before and after discussion](argumentative-scaffolding-no-change-degree-before-after.md) — related

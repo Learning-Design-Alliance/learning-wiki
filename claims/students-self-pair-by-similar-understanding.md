@@ -45,5 +45,5 @@ Observational analysis of pairing patterns in the classroom data: "When students
 
 
 ## Related Claims
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
 - [Confusion+frustration and curiosity+engagement were the only affective state pairs co-occurring above chance, and within each pair one state was more likely to imply the other](affect-cooccurrence-confusion-frustration-curiosity-engagement.md) — related

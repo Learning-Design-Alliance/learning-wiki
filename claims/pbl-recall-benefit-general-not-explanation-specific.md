@@ -131,11 +131,9 @@ Follow-up ANOVAs on the trial's recall protocols showed both explanatory and des
 - [Propositional knowledge showed a prior knowledge main effect but no instructional method × prior knowledge interaction](no-expertise-reversal-propositional-knowledge.md) — related
 - [Problem-based tutorial discussion of a relevant problem before studying an expository text increases the number of accurate propositions recalled from that text](pbl-discussion-prior-to-text-increases-free-recall.md) — related
 - [Problem-based discussion prior to studying a text did not significantly increase the number of inferences during immediate free recall](pbl-discussion-no-increase-in-immediate-inferences.md) — related
-- [Prior problem-based discussion does not change the number of inaccurate propositions recalled](pbl-discussion-no-change-in-inaccurate-recall.md) — related
+- [Prior problem-based discussion does not change the number of inaccurate propositions recalled](pbl-discussion-no-increase-inaccurate-propositions.md) — related
 - [Analyzing a problem before reading facilitates subsequent recall of a relevant text for both novices and experts](problem-analysis-facilitates-text-recall.md) — related
 - [Problem analysis through small-group discussion particularly stimulates the production of explanatory propositions, via a significant treatment-by-proposition-type interaction](problem-analysis-favors-explanatory-propositions.md) — reports the opposite
 - [The text-recall benefit of problem analysis is confined to explanatory propositions; descriptive facts are not better remembered](recall-benefit-limited-to-explanatory-propositions.md) — reports the opposite
-- [Analyzing a problem before reading facilitates overall free recall of a relevant expository text](exp2-problem-analysis-total-recall-gain.md) — related
 - [Small-group discussion of a problem activates relevant prior knowledge, more than doubling free recall of propositions about the underlying process](problem-analysis-activates-prior-knowledge.md) — related
 - [Novices and experts benefit alike from problem analysis before reading; the treatment-by-expertise interaction is not significant](problem-analysis-benefits-novices-and-experts-alike.md) — related
-- [No reliable difference in the number of inaccurate propositions recalled was detected between students who discussed a relevant problem before study and a control group (p < .92)](pbl-discussion-no-increase-inaccurate-propositions.md) — related

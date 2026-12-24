@@ -65,8 +65,9 @@ Fairness analysis across gender and free or reduced-price lunch status found "no
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Large language models scoring ten NAEP maths items showed no meaningful demographic bias relative to human scores](no-meaningful-demographic-bias-naep-scoring-models.md) — the general claim this finding bears on, with the studies behind it
 - [A fine-tuned BERT model achieves almost perfect agreement with human coders when classifying student self-affirmation essays, matching human-human reliability](fine-tuned-bert-matches-human-coders-self-affirmation-essays.md) — related
 - [The fine-tuned BERT model generalizes to an external dataset collected by a different research team, maintaining almost perfect agreement with human coders](bert-generalizes-external-self-affirmation-dataset.md) — related
 - [In one reviewed study, GPT-4 automated essay scoring showed score inflation, with AI–human rating discrepancies exceeding 1.5 standard deviations in 38% of graduate-level bibliographies](gpt4-essay-score-inflation.md) — related

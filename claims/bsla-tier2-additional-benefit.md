@@ -43,8 +43,11 @@ Controlled comparison of 98 children receiving Tier 2 teaching against 26 childr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Early reading interventions in Grades K-3 yield moderate positive effects on code-focused reading skills](k-3-code-focused-interventions-moderate-effects.md) — the general claim this finding bears on, with the studies behind it
+
+- [Tier 2 type reading interventions in grades K-3 show a moderate positive effect on standardized measures of foundational reading skills (mean ES = 0.49)](tier2-standardized-foundational-skills-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Group differences on literacy measures disappeared once both groups had received BSLA teaching](bsla-delayed-treatment-convergence.md) — related
 - [BSLA Tier 1 teaching significantly improved non-word reading with no age differences](bsla-tier1-nonword-reading-effect.md) — related
 - [BSLA Tier 1 teaching significantly improved non-word spelling](bsla-tier1-nonword-spelling-effect.md) — related

@@ -43,8 +43,9 @@ Focus-group evidence from the pilot shows participants "were able to correctly u
 
 ## Discussion
 
-
 ## Related Claims
+
+- [All scaffolding conditions show significant pre-to-post learning gains in quantum technology concepts in the serious game Qookies](qookies-significant-learning-gains-all-groups.md) — the general claim this finding bears on, with the studies behind it
 - [Playing Quantum Odyssey increases participants' interest in finding out more about quantum computing](quantum-odyssey-increases-quantum-learning-interest.md) — related
 - [Students with no prior quantum computing background can solve entry-level quantum compilation puzzles using Quantum Odyssey's visual puzzle interface](quantum-odyssey-untrained-students-solve-quantum-puzzles.md) — possibly the same claim (merge candidate)
 - [Physics faculty attribute student difficulty in quantum physics chiefly to its abstract, non-intuitive nature and, for some, to heavy mathematical demands](faculty-attribute-qp-difficulty-abstractness-math.md) — related

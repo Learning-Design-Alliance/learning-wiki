@@ -43,8 +43,9 @@ Analysis of A2i-generated teacher user-logs for immediate-treatment teachers onl
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The ISI intervention produced greater reading comprehension growth than control, about a two-month grade-equivalent difference (d = .25)](isi-treatment-effect-reading-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [A2i use produced a significant intent-to-treat effect on letter-word identification for kindergarten and first-grade students (d = 0.37)](a2i-itt-word-reading-k1-effect.md) — related
 - [For first graders with weak initial self-regulation, ISI is associated with greater self-regulation gains, increasing with teachers' A2i use](isi-greater-gains-weak-initial-self-regulation.md) — related
 - [More teacher time using A2i software is associated with less classroom time in disruption and discipline events](a2i-use-fewer-disruptions.md) — related

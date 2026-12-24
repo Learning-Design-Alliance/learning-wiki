@@ -14,7 +14,7 @@ grain_size: lesson
 # Structured Creative Drama Session Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 26 claims (18 for, 8 mixed) · 13 studies (6 causal, 4 quant-synthesis, 3 qualitative), `q1`–`q4` · 3 of 13 report an effect size · 26 claims rest on one study
+> **Evidence** · 28 claims (19 for, 9 mixed) · 14 studies (6 causal, 4 quant-synthesis, 3 qualitative, 1 review), `q1`–`q4` · 3 of 14 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -87,6 +87,16 @@ Ask for three facts when the brief omits them: **what the learning goal is and h
 | `online-instructor-led` | Use breakout rooms with role cards, a movement-free warm-up (voice, chat or camera-off gestures) and written checks. | untested proposal |
 | `online-self-paced` | Group improvisation is not available; use solo role-writing or recorded speaking in role, with a written reflective closing. | untested proposal |
 | High stakes, or learners who avoid performing | Make participation low-risk (roles in pairs, written or small-group enactment) and base any credit on each learner's own written answer, not on the performance. | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do students taught a subject through creative drama learn more of it than students taught the usual way?* [Creative drama has a large significant positive effect on academic achievement (overall weighted ES = 1.68 under a random effects model across 40 studies)](../claims/creative-drama-positive-effect-academic-achievement.md) [+M]
+- *Does drama build speaking, writing and social skills better than other teaching?* [Across 63 experimental studies, students taught with creative drama scored much higher on skill measures than students taught by other methods, with very uneven results between studies](../claims/creative-drama-large-effect-skills.md) [+M]
+- *Does a longer run of drama lessons work better than a short one?* [Creative drama's effect on achievement does not significantly differ by implementation period (QB = 7.63, df = 4, p > .05), though the 9–18-week group showed the largest descriptive ES (2.55)](../claims/creative-drama-effect-no-implementation-period-difference.md) [~M]
+- *Does drama work equally well at every age?* [Creative drama's effect on achievement does not significantly differ by grade level (QB = 3.75, df = 4, p > .05)](../claims/creative-drama-effect-no-grade-level-difference.md) [~M]
+- *Does acting out content (role-play, or embodying a concept with movement) improve understanding and skill more than describing or discussing it?* [The review reports that role-playing exercises significantly enhanced students' 21st-century skills including communication, collaboration, and critical thinking](../claims/role-play-enhances-21st-century-skills.md) [+W]
 
 ## Elements and limits
 

@@ -43,8 +43,9 @@ Quasi-experimental study of pre-clerkship medical students in a Chinese clinical
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL significantly improves clinical skill scores compared with lecture-based learning in medical education](pbl-improves-clinical-skill-scores-versus-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [Scores rose after virtual lab simulations for blood typing, with reported motivation benefits and technical and language barriers](virtual-labs-improve-blood-typing-knowledge-motivation.md) — related
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
 - [Adding simulation to online patient-safety training improved nursing students' patient safety competency, but adding classroom teaching to clinical simulation did not further improve teamwork attitudes](blended-simulation-versus-simulation-alone-mixed.md) — related

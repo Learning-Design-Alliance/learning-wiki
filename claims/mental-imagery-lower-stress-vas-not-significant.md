@@ -43,8 +43,9 @@ Secondary outcome measured on the day of the final evaluation, just prior to the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mental training methods for surgical stress management show positive effects on stress experience and technical performance](mental-training-positive-effects-surgical-stress.md) — the general claim this finding bears on, with the studies behind it
 - [Novice anesthesia residents who were assigned repeated mental imagery of a cognitive aid scored higher on non-technical skills, but not technical skills, in simulated resuscitation at 6 months than a non-randomised control group](mental-imagery-cognitive-aid-improves-nontechnical-skills-cpr-simulation.md) — related
 - [Students who complete VR haptic simulator training before artificial-tooth practice report lower stress before and after access cavity preparation than students who start with artificial teeth](vr-first-lower-stress-artificial-teeth.md) — related
 - [Mental imagery training developed epidural anesthesia technical skills as effectively as low-fidelity haptic simulators in novices](mental-imagery-as-effective-as-haptic-simulator.md) — related

@@ -42,7 +42,8 @@ Quasi-experimental pretest-posttest control group study with 57 fourth-grade stu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across 63 experimental studies, students taught with creative drama scored much higher on skill measures than students taught by other methods, with very uneven results between studies](creative-drama-large-effect-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Fourth-graders in a class given an inclusive-literature and drama program rated themselves higher than a comparison class on cognitive, emotional, and behavioral empathy, with a smaller difference on cognitive empathy](drama-literature-empathy-subdimension-effects.md) — related
 - [Seventh graders learning Turkish as a second language who were randomly assigned to eight weeks of drama lessons reported lower speech anxiety afterwards than classmates given regular curriculum activities](drama-instruction-reduces-speech-anxiety-more-than-conventional.md) — related

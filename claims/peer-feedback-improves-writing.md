@@ -106,7 +106,7 @@ A quasi-experiment at an Indonesian university compared two classes writing argu
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a responding audience of peers improve later drafts?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **13 distinct studies** (6 causal, 4 quant-synthesis, 3 associational), `q2`–`q4`, 4 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a responding audience of peers improve later drafts?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **16 distinct studies** (7 causal, 4 quant-synthesis, 3 associational, 2 design), `q1`–`q4`, 5 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -123,6 +123,9 @@ A quasi-experiment at an Indonesian university compared two classes writing argu
 | [Schunn et al. 2016](https://doi.org/10.1002/jaal.525) | q2 · associational · r2 | i? | [In one secondary-school study, peer reviewers' own writing performance predicted how helpf](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
 | [Li et al. 2022](https://doi.org/10.1145/3543321.3543344) | q2 · causal · r1 | i? | [In two online comparisons, a rubric changed what peer reviewers commented on (one study) a](rubrics-improve-peer-feedback-quality.md) (qualifies) |
 | [Ashton And Davies 2015](https://doi.org/10.1080/01587919.2015.1081733) | q2 · causal · r? | i? | [In two online comparisons, a rubric changed what peer reviewers commented on (one study) a](rubrics-improve-peer-feedback-quality.md) (qualifies) |
+| [Mulyati 2023](https://doi.org/10.29333/iji.2023.16212a) | q2 · causal · r2 | i3 | [Argumentative essay scores rose from draft to revision after online peer feedback, in a st](online-peer-feedback-improves-argumentative-essay-quality.md) (qualifies) |
+| [Graul 2020](https://doi.org/10.48550/arxiv.2010.14632) | q1 · design · r2 | i? | [Students' second video submissions, made after peer review, were graded higher than their ](iterative-peer-review-improves-video-quality.md) (qualifies) |
+| [Daniel L. Reinholz 2016](https://doi.org/10.1119/1.4961181) | q1 · design · r2 | i? | [Peer feedback prompts students to elaborate unclear reasoning and revise inconsistent grap](peer-feedback-prompts-revision-open-ended-homework.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -149,7 +152,9 @@ The studies do not ask quite the same question. Huisman et al. (2019) show gains
 
 ## Related Claims
 
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
+- [Feedback on student writing produces moderate gains in writing development compared with control groups, though not among L1-English writers](feedback-results-in-writing-development-gains.md) — the general claim this finding bears on, with the studies behind it
+
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 
 - [Assessment for Learning improves achievement](assessment-for-learning-improves-achievement.md) — peer feedback is a core formative-assessment practice
 - [Collaborative learning improves outcomes](collaborative-learning-improves-outcomes.md) — peer review is a structured form of peer collaboration

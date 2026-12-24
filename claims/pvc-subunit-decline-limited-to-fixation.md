@@ -43,8 +43,9 @@ Figure 1 depicts student performance by sub-unit in the pre- and post-tests (n=1
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Retention at performance benchmarks is mixed: about 85% of participants maintained benchmarks at 12 months in two studies, while only 54.5% did in another](benchmark-retention-mixed-at-12-months.md) — the general claim this finding bears on, with the studies behind it
 - [Students' PVC insertion performance declines significantly in the week after mastery learning, with only 74.5% passing an unannounced retest](pvc-skill-decline-eight-days-after-mastery-learning.md) — related
 - [Third-year medical students' peripheral venous catheter insertion test scores rose from pre-test to post-test after a one-hour simulation-based mastery learning intervention, in one uncontrolled pre-post study](mastery-learning-increases-pvc-insertion-skills.md) — a broader claim this one bears on
 - [In novice optometry students, fixation hits in the PL group decreased from post-training to three-month retention and remained higher than baseline](fixation-gains-decline-at-retention.md) — related

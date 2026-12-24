@@ -45,8 +45,9 @@ Small randomized controlled trial: 19 treatment and 15 control students screened
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Randomized trials of tutoring programs yield a pooled effect of 0.42 SD on student achievement across the full meta-analytic sample](tutoring-pooled-effect-042sd-full-sample.md) — the general claim this finding bears on, with the studies behind it
 - [Struggling English learners in TRI classrooms significantly outperformed control struggling ELs on spring Letter-Word Identification (g = .43)](tri-struggling-els-letter-word-identification-gain.md) — related
 - [TRI treatment did not significantly improve spring Passage Comprehension for struggling English learners](tri-no-passage-comprehension-effect.md) — related
 - [Struggling English learners in TRI classrooms significantly outperformed control struggling ELs on spring Word Attack (g = .45)](tri-struggling-els-word-attack-gain.md) — related

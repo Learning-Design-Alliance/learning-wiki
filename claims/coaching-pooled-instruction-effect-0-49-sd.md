@@ -68,7 +68,7 @@ The report's literature review attributes this to a recent meta-analysis of "60 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does coaching teachers on their classroom practice change their observed instruction?* This table gathers the studies behind this claim and the 17 narrower claims that bear on it: **19 distinct studies** (8 causal, 4 review, 3 associational, 2 quant-synthesis, 2 qualitative), `q2`–`q4`, 6 of 19 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does coaching teachers on their classroom practice change their observed instruction?* This table gathers the studies behind this claim and the 30 narrower claims that bear on it: **32 distinct studies** (19 causal, 5 review, 4 associational, 2 quant-synthesis, 2 qualitative), `q1`–`q4`, 9 of 32 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -91,6 +91,19 @@ The report's literature review attributes this to a recent meta-analysis of "60 
 | Steven Glazerman 2008 | q3 · causal · r? | i? | [Comprehensive teacher induction generated no significant improvements in novice teachers' ](comprehensive-induction-no-classroom-practice-gains-first-year.md) (counts against) |
 | Steven Glazerman 2009 | q3 · causal · r? | i? | [Comprehensive teacher induction generated no significant improvements in novice teachers' ](comprehensive-induction-no-classroom-practice-gains-first-year.md) (counts against) |
 | Sartain 2011 | q2 · qualitative · r2 | i? | [Principal-teacher conferences were perceived as more reflective and objective than past ev](conferences-reflective-but-coaching-skills-lacking.md) (qualifies) |
+| Kraft 2019 | q4 · causal · r3 | i2; i1 | [MQI Coaching produced large follow-up-year effects on observed instruction across three MQ](mqi-coaching-mqi-dimension-effects-followup.md) (supports) |
+| [Maureen A. Conroy 2019](https://doi.org/10.17105/spr-2018-0003.v48-1) | q3 · causal · r2 | i? | [BEST in CLASS significantly increased teachers' observed use of rules, precorrection, oppo](best-in-class-increased-teacher-instructional-practices.md) (supports) |
+| [Bulotsky-Shearer RJ 2025](https://doi.org/10.3389/feduc.2024.1488405) | q3 · causal · r2 | i? | [Head Start teachers given practice-based coaching and communities of practice show faster ](pyramid-model-coaching-communities-of-practice-teaching-practices.md) (supports) |
+| Leyva 2014 | q3 · causal · r2 | i3 | [Workshops plus in-class coaching for Chilean preschool teachers raised observed emotional ](ubc-improved-prek-classroom-quality-year-one.md) (qualifies) |
+| [Dudek et al. 2019](https://doi.org/10.1177/1534508418772919) | q1 · causal · r1 | i1 | [Teachers' use of instructional strategies, counted by observers, did not change significan](csc-coaching-no-significant-instructional-count-gains.md) (counts against) |
+| [Blazar 2018](https://doi.org/10.18404/ijemst.408935) | q3 · causal · r2 | i? | [In a randomized trial, MQI video-based coaching improved teachers' instruction on three MQ](mqi-coaching-randomized-trial-improved-instruction.md) (supports) |
+| Downer 2013 | q2 · associational · r1 | i? | [Past trials of MTP web-mediated coaching yielded moderate to large improvements in teacher](mtp-past-trial-improvements.md) (supports) |
+| [Shikuku DN 2024](https://doi.org/10.1186/s12909-024-06581-x) | q4 · causal · r2 | i? | [Educators who received training plus 3-monthly mentoring had significantly higher observed](mentored-educators-teaching-skills-higher-endline.md) (supports) |
+| Slim-Topdjian and Pinto Zipp 2016 | q2 · causal · r1 | i? | [In a six-teacher exploratory study, teachers of children with autism who reviewed videos o](mentored-vsm-training-greatest-improvement.md) (supports) |
+| Hong 2013 | q3 · causal · r2 | i? | [New teachers whose schools were randomly assigned to comprehensive induction received more](cti-zero-effect-not-due-to-low-participation.md) (counts against) |
+| Gall 1994 | q2 · review · r2 | i? | [Research on clinical supervision's effectiveness is inconclusive, partly because practice ](clinical-supervision-effectiveness-inconclusive.md) (qualifies) |
+| Garet 2017 | q3 · causal · r2 | i? | [The feedback intervention improved teachers' classroom practice as measured by the CLASS r](feedback-improved-classroom-practice-class-not-fft.md) (qualifies) |
+| [Hemmeter et al. 2015](https://doi.org/10.1177/0271121415594924) | q2 · causal · r1 | i? | [Training and coaching with performance feedback increased three preschool teachers' use of](coaching-performance-feedback-increases-pyramid-model-practices.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

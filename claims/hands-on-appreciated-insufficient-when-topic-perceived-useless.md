@@ -43,11 +43,14 @@ Authors' interpretation drawn from teachers' observations, informal comments and
 
 ## Discussion
 
-
 ## Learner Variables
 - [Domain Context](../learner-variables/domain-context.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Students in design studio courses report high personal motivation and attribute it to world impact, authentic career-relevant work, autonomy and outside collaboration](studio-authentic-motivation-beyond-grades.md) — the general claim this finding bears on, with the studies behind it
+
+- [Complex problems promote learning more than well-structured ones, and in one 15-lesson climate unit rising complexity repeatedly triggered situational interest](complex-problems-repeatedly-trigger-situational-interest.md) — the general claim this finding bears on, with the studies behind it
 - [Students want curriculum connected to real life, careers, and life skills, and report that the majority of the high school curriculum lacks real-world application](students-want-curricular-relevance-and-life-skills.md) — a broader claim this one bears on
 - [After a physics course built around life science examples, 9 of 15 interviewed students could give specific, physically correct examples linking physics to their interests](life-science-examples-increase-interest-and-relevance.md) — related
 - [Students and faculty value real-world examples in gateway math, but limited resources and training often lead to procedural instruction](real-world-relevance-gateway-math-procedural-instruction.md) — related

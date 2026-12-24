@@ -45,5 +45,5 @@ The review's own comparative observation across the ten included studies, contra
 
 
 ## Related Claims
-- [Skill retention 4–8 weeks after VAD training is superior after practice-based training: theory-trained participants deteriorated significantly while practice-trained participants remained stable](practice-based-vad-training-superior-retention.md) — related
+- [Maternity staff whose hands-on vacuum-delivery practice was instructed one-to-one kept their skills 4-8 weeks later, while those who practised on their own after the same presentation deteriorated significantly](practice-based-vad-training-superior-retention.md) — related
 - [Practice testing outperforms no-activity controls and restudy, with format and feedback moderators](practice-testing-superior-to-restudy.md) — related

@@ -60,6 +60,21 @@ The same survey found no significant group differences on two of its five dimens
 
 > "However, no statistically significant differences were observed between the two groups of residents in terms of improvements in awareness of emerging technologies and scientific research advancements, or in communication and interpersonal skills."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students welcome integrated teaching when they experience it?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (4 causal, 2 design), `q1`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Chen Xiaolin 2026](https://doi.org/10.1186/s12909-026-09074-1) | q3 · causal · r2 | i? | this claim |
+| [Huang Cheng-Yi 2020](https://doi.org/10.3390/ijerph17124612) | q2 · causal · r1 | i? | [Nursing students taught Emergency Care with team-based PBL plus scenario simulation rated ](integrative-curriculum-higher-course-teacher-evaluations.md) (supports) |
+| [Yang et al. 2018](https://doi.org/10.5430/ijhe.v7n1p10) | q2 · causal · r1 | i? | [Students in the integrated mode reported higher satisfaction and better perceived mastery ](integrated-mode-higher-student-satisfaction.md) (supports) |
+| [M.J. Everitt 2026](https://doi.org/10.48550/arxiv.2601.10219) | q2 · design · r2 | i? | [Students said interlinking physics, mathematics and computational content across modules h](cross-module-integration-accelerates-understanding.md) (supports) |
+| [Maltagliati AJ 2023](https://doi.org/10.1080/10872981.2023.2167258) | q2 · causal · r1 | i? | [Medical students who actually received a pre-clerkship Spiral Curriculum rated it signific](receptivity-neutral-after-spiral-implementation.md) (counts against) |
+| [Rotthoff T 2015](https://doi.org/10.3205/zma000946) | q1 · design · r1 | i? | [Initial implementation of the integrated curriculum met student and tutor resistance and c](initial-implementation-student-resistance.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: The methods say residents were assigned by a random number table, but the ethics statement says the teaching method was "voluntarily chosen by participating students". Table 2 also prints t = 0.07 for pre-training Mini-CEX means of 14.9 ± 0.5 and 15.9 ± 0.4 (SEM), which does not fit those figures.
 

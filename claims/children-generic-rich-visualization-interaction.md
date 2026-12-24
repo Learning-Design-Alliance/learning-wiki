@@ -43,8 +43,9 @@ In Study 8, 108 children in grades 1 to 5 watched narrated videos stating facts 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Realism effects on learning depend on knowledge type: advantages for surface learning, disadvantages for abstract content](knowledge-type-moderates-realism-effects.md) — the general claim this finding bears on, with the studies behind it
 - [When text is read aloud (reducing split visual attention), undergraduates generalize more broadly from bland than rich visualizations, but the text and visualization cues' effects do not compound](study7-bland-visualization-narration.md) — related
 - [Generic statements are common in elementary science books, and rich visualizations are more likely than bland ones to be accompanied by a generic statement](generics-common-accompany-rich-images.md) — related
 - [Elementary science books are dominated by perceptually rich visualizations, and their prevalence decreases with intended grade level](rich-visualizations-dominate-elementary-books.md) — related

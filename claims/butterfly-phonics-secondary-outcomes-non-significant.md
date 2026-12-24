@@ -43,11 +43,12 @@ Intention-to-treat multilevel analysis of the two secondary outcome measures in 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Decoding](../learner-variables/decoding.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Phonics instruction has a small but statistically confirmed effect for children with reading disabilities, while Orton-Gillingham structured-literacy programs show positive but non-significant effects](structured-literacy-interventions-help-struggling-readers.md) — the general claim this finding bears on, with the studies behind it
 - [No reliable difference from Butterfly Phonics was detected for pupils entitled to free school meals on reading comprehension, word reading or non-word reading](butterfly-phonics-fsm-subgroup-non-significant.md) — related
 - [Struggling Year 7 readers given Butterfly Phonics scored higher on reading comprehension than controls (effect size 0.43), but the evaluators could not rule out chance](butterfly-phonics-reading-comprehension-effect-0-43.md) — related
 - [Remedial reading programs show effects around 0.49 for struggling readers and 0.54 for more severe difficulties](remedial-reading-programs-effectful-struggling-readers.md) — a broader claim this one bears on

@@ -41,10 +41,24 @@ Authors' interpretation (type e) from the Discussion of the two-group cued ASRT 
 
 > "Our study showed that participants learning with accuracy instructions acquired stable probability-based and serial-order-based knowledge despite minimizing motor (response) errors during initial learning."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does practice arranged to keep errors rare still teach the skill or the association?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 theoretical), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Teodóra Vékony 2022](https://doi.org/10.1038/s41539-022-00144-9) | q3 · causal · r? | i? | this claim |
+| [Capio 2024](https://doi.org/10.1038/s41598-024-79538-1) | q3 · causal · r2 | i?; i2 | [A year-long errorless motor skills intervention accelerated the development of object cont](motor-intervention-accelerates-object-control-growth.md) (supports) |
+| Glaser 1966 | q2 · theoretical · r3 | i? | [Errorless discrimination training avoids emotional responses and yields more effective tra](errorless-discrimination-learning-transfer-advantage.md) (supports) |
+| [Lee Grace Y 2013](https://doi.org/10.2147/cia.s45726) | q2 · causal · r1 | i? | [Patients with early Alzheimer's disease scored higher on two general cognitive tests after](celp-within-group-cognitive-gains-early-alzheimers.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [The usefulness of induction and errorful learning varies with the type of terminal task being taught](task-type-moderates-induction-error-usefulness.md) — the general claim this finding bears on, with the studies behind it
 - [Probability-based knowledge acquired under speed versus accuracy instructions is comparable when tested with equal speed-accuracy emphasis](acquired-probability-knowledge-resistant-to-instructions.md) — related
 - [Speed and accuracy instructions produced the intended response tendencies: the Speed Group was faster and less accurate, the Accuracy Group slower and near-ceiling accurate](instructions-shift-response-tendencies.md) — related
 - [Errorless discrimination training avoids emotional responses and yields more effective transfer than errorful training (Terrace's pigeon studies)](errorless-discrimination-learning-transfer-advantage.md) — related

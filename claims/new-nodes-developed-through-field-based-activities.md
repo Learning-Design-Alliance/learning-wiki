@@ -43,7 +43,8 @@ Observation from the Year Three cross-state evaluation based on AD interviews an
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Longer face-to-face contact at a scientific event is associated with a higher likelihood that a researcher names the other as a new potential collaboration partner](contact-duration-predicts-new-collaboration-partner-selection.md) — the general claim this finding bears on, with the studies behind it
 - [Cultivating activities in local nodes produced more tangible outcomes than statewide planning and networking](local-nodes-produce-tangible-alignment-outcomes.md) — related
 - [Core to College network interactions were primarily information sharing and making connections between K–12 and higher education](core-to-college-interactions-primarily-information-sharing.md) — related

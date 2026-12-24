@@ -44,8 +44,9 @@ Study 2 linked the 2009 cohort's kindergarten profiles to standardized test scor
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Social competence is positively and externalizing problems negatively prospectively related to academic achievement](social-competence-positive-externalizing-negative-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Latent profile analysis of five kindergarten SEBs identifies four profiles: SE-Prosocial, SE-Anxious, SE-Aggressive, and SE-Vulnerable](four-kindergarten-seb-profiles-lpa.md) — related
 - [Kindergarten SEB profile membership is differentially associated with gender, age, language background, SES, and learning disability status](seb-profile-socioeducational-associations.md) — related
 - [The four SEB profiles replicate in an independent 2009 kindergarten cohort (n = 52,661)](seb-profiles-replicated-2009-cohort.md) — related

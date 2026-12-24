@@ -46,7 +46,7 @@ Self-testing is the element in which learners quiz themselves or otherwise attem
 - [The same quizzing or concept-mapping activity produces more learning when done without viewing the material, as retrieval, than while viewing it](../claims/closed-book-versions-of-quizzes-and-concept-maps-outperform-open-book-versions.md) [+M]
 - [Evidence on whether initial short-answer questions produce more learning than initial multiple-choice questions is mixed, with recent studies finding little or no difference](../claims/short-answer-versus-multiple-choice-retrieval-practice-evidence-is-mixed.md) [+W]
 - [Feedback Enhances Retrieval Practice](../claims/feedback-enhances-retrieval-practice.md) [+M]
-- [Pretesting enhances learning](../claims/pretesting-enhances-learning.md) [+M]
+- [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](../claims/pretesting-enhances-learning.md) [+M]
 - [Rereading is less effective than retrieval practice](../claims/rereading-less-effective-than-retrieval-practice.md) [+S]
 - [Retrieval Failure Reduces Benefit](../claims/retrieval-failure-reduces-benefit.md) [+M]
 - [Both preclass (g = 0.186) and postclass (g = 0.536) quizzes enhance learning, with postclass quizzes more effective; benefits increase with treatment duration.](../claims/postclass-quizzes-and-longer-duration-larger-gains.md) [+W]
@@ -61,7 +61,7 @@ Self-testing is the element in which learners quiz themselves or otherwise attem
 
 - *Does retrieving material (quizzes, practice tests, recall) improve later retention more than restudying it?* [Retrieval practice improves long-term retention](../claims/retrieval-practice-improves-retention.md) [+S]
 - *Does feedback after retrieval add to the benefit?* [Feedback Enhances Retrieval Practice](../claims/feedback-enhances-retrieval-practice.md) [+S]
-- *Will learners choose to test themselves on their own, and can they be taught to?* [Learners underuse effective learning strategies such as spacing and retrieval practice](../claims/learners-underuse-effective-learning-strategies.md) [+M]
+- *Will learners choose to test themselves on their own, and can they be taught to?* [Most surveyed undergraduates say they test themselves, but many also reread and cram, about half do not space their study, and few quiz themselves in order to learn](../claims/learners-underuse-effective-learning-strategies.md) [+M]
 
 ## Related Elements
 - [Retrieval Practice](retrieval-practice.md)

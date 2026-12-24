@@ -44,8 +44,9 @@ Study with 222 physics students at two universities in Kazakhstan, which the aut
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Immersive virtual reality environments had a positive, medium effect (d = 0.526) on students' academic achievement](immersive-vr-medium-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored higher on the post-test than peers taught by traditional lecture, but the reported significance does not match the printed scores](simulation-method-higher-posttest-human-body-unit.md) — related
 - [Medical students who used a virtual simulation system before hands-on experiments were rated higher on operational skills than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — a broader claim this one bears on
 - [Virtual laboratory training produced higher theoretical knowledge scores than traditional instruction in the randomized trial](virtual-lab-higher-theory-score-rct.md) — a broader claim this one bears on

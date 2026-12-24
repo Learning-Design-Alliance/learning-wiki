@@ -65,13 +65,13 @@ The article reports Lave, Murtaugh, and de la Rocha's (1984) study, in which res
 
 ## Discussion
 
-
-
 ## Learner Variables
 
 - [Domain Context](../learner-variables/domain-context.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
 
 - [Across everyday-mathematics studies, individuals tended to score higher on tasks linked to their everyday practices than on school-format versions of the same questions](everyday-practice-tasks-scored-higher-than-school-format.md) — a broader claim this one bears on
 - [Standard 3 curriculum knowledge gained through the maths tablet intervention generalized to a paper-and-pencil test](s3-maths-tablet-ckg-generalization.md) — related

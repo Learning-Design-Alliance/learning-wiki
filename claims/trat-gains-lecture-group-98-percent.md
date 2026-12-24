@@ -67,4 +67,4 @@ Score-progression analysis showed "the average rate of increase from IRAT to TRA
 - [In the P1 medicinal chemistry cohort, virtual TBL students scored higher on iRATs and tRATs but lower on tAPPs than face-to-face TBL students, with no significant differences in summative exams or total course scores](p1-virtual-tbl-higher-irat-trat-lower-tapp.md) — related
 - [In the P2 pharmacotherapy cohort, virtual TBL students scored higher on iRATs and tRATs but lower on summative exams and total course scores than face-to-face TBL students, with no significant tAPP difference](p2-virtual-tbl-lower-summative-total.md) — related
 - [Students perform significantly higher on the team portion of the Readiness Assessment Test than on the individual portion in a TBL laboratory module](team-rat-scores-higher-than-individual-rat.md) — related
-- [Team composition shows no relevant effect on iRAT or tRAT correctness or on iRAT-to-tRAT gain](team-composition-no-effect-irat-trat-correctness.md) — related
+- [Team composition shows no relevant effect on iRAT or tRAT correctness or on iRAT-to-tRAT gain](assembly-bonus-effect-in-unfamiliar-teams.md) — related

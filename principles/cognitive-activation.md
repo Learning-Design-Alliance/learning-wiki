@@ -30,7 +30,7 @@ sources:
 # Cognitive Activation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 45 claims (26 for, 17 mixed, 2 against) · 59 studies (33 causal, 6 qualitative, 5 review, 5 theoretical, 4 quant-synthesis, 4 associational, 2 design), `q1`–`q4` · 16 of 59 report an effect size · 33 claims rest on one study
+> **Evidence** · 49 claims (29 for, 18 mixed, 2 against) · 64 studies (33 causal, 8 review, 6 quant-synthesis, 6 qualitative, 5 theoretical, 4 associational, 2 design), `q1`–`q4` · 17 of 64 report an effect size · 36 claims rest on one study
 
 ## Conditional relationship
 
@@ -121,6 +121,12 @@ Taken together: two kinds of activating task (explaining, comparing) have synthe
 - *Does a feature meant to provoke explanation actually produce it?* [No effect of fading on productive learning events](../claims/fading-no-effect-productive-learning-events.md) [~W]
 - *Does sustained higher-order teaching improve critical thinking?* [Purposely teaching for higher order thinking skills enhances critical thinking](../claims/hots-teaching-enhances-critical-thinking.md) [+W]
 - *What happens when an AI supplies the explanation?* [Immediate LLM explanations risk bypassing the generative processes required for durable understanding](../claims/genai-offloading-bypasses-desirable-difficulties.md) [~W]
+- *Does teaching critical thinking explicitly, rather than expecting it to emerge from other activities, improve learners' critical thinking, and does it transfer beyond the subject it was taught in?* [Direct CT instruction combined with modeling, coaching, and discussion yields more consistent CT improvement than implicit teaching strategies](../claims/direct-ct-instruction-outperforms-implicit-strategies.md) [+M]
+- *Does having learners predict an answer before they see it improve what they learn?* [Generating predictions is effective from lower elementary grades onward, with children benefiting more from predicting than from generating examples](../claims/predicting-effective-young-children.md) [+W]
+- *Should learners explain or answer practice questions with the material closed or open?* [Learning-outcome effects of open- versus closed-book generative tasks are mixed](../claims/open-closed-book-outcome-effects-mixed.md) [~M]
+- *Does explaining material to someone else, even an imagined learner, teach the explainer more than restudying it?* [Learning By Teaching Improves Tutor Learning](../claims/learning-by-teaching-improves-tutor-learning.md) [+M]
+- *Do explanation prompts that give learners more support work better than open ones?* [Assisting self-explanation prompts particularly foster conceptual knowledge, an effect mediated by self-explanations on the rationale of a principle](../claims/assisting-prompts-foster-conceptual-knowledge.md) [+W]
+- *Does prompting learners to explain what they study or solve improve their understanding, and on which outcomes?* [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S]
 
 ## Further evidence, not yet read against this model
 <!-- Kept 2026-10-02: claims this page cited before the 2026-10-02 rewrite. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->

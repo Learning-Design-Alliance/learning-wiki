@@ -43,8 +43,9 @@ Three-group randomized experiment (concluding reflection n = 42, accompanying re
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that embedded analytics, timely feedback, and structured reflection strengthen conceptual consolidation and learning gains](analytics-feedback-reflection-strengthen-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Accompanying reflection and concluding reflection do not differ in their effect on learning to diagnose accurately with virtual patients](accompanying-versus-concluding-reflection-no-difference.md) — related
 - [In the control group, diagnostic accuracy rose from the initial hypothesis to the end of simulation-based learning with virtual students without reflection phases](diagnostic-process-improves-during-simulation-learning.md) — related
 - [In reflection conditions, learners' current hypotheses rose from the start to the end of reflection phases; diagnostic accuracy at the end of the virtual patient encounter was higher than the current hypothesis at its start](hypotheses-improve-during-reflection-phases.md) — related

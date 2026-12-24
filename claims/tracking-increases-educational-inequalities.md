@@ -43,11 +43,12 @@ The article synthesizes prior empirical research on school tracking, citing meta
 
 ## Discussion
 
-
 ## Learner Variables
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
+
+- [A practice-framework article, quoting Johnston and Wildy (2016), reports that the literature generally finds attainment grouping (streaming) harms learning outcomes, while noting the research is contested](streaming-impacts-negatively-on-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [The pandemic's adverse effects on track recommendation and seventh-grade enrollment were largest for socioeconomically disadvantaged students, enlarging existing inequalities](pandemic-tracking-effects-largest-disadvantaged.md) — a narrower finding that bears on this claim
 - [Some personalization methods such as ability tracking may increase achievement gaps, though empirical evidence is mixed](personalization-methods-achievement-inequality-mixed.md) — a broader claim this one bears on
 - [The COVID-19 pandemic had small but statistically significant negative average effects on Dutch students' track recommendation (-0.068 levels) and seventh-grade track enrollment (-0.039 levels)](pandemic-small-negative-effects-track-recommendation-enrollment.md) — related

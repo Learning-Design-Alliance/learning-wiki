@@ -43,8 +43,9 @@ Interventional randomised controlled pilot study; 14 Year 4 dental students rand
 
 ## Discussion
 
-
 ## Related Claims
+
+- [VR-based training significantly improves procedural/technical performance compared with traditional teaching methods in health professions education (SMD = 0.90), with considerable heterogeneity](vr-procedural-outcomes-meta-analysis-smd-090.md) — the general claim this finding bears on, with the studies behind it
 - [An overwhelming majority of dental students (86%) disagreed that HVRS can replace conventional pre-clinical pulpotomy training, preferring it as an adjunct](hvrs-adjunct-not-replacement-student-perceptions.md) — related
 - [The null performance effect of HVRS augmentation is bounded by the pilot's small sample, single procedure, and participants' prior experience with both simulators](hvrs-pilot-study-limitations.md) — possibly the same claim (merge candidate)
 - [Haptic virtual reality simulation reduces procedural time for pulpotomy training compared with conventional simulators](ir-reduces-procedural-time-dental.md) — reports the opposite

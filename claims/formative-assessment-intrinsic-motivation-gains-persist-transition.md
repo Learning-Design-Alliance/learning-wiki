@@ -60,6 +60,8 @@ Follow-up multilevel analysis after the transition to secondary education (580 s
 Problems in the article itself, found on checking this page against it: Table 6 marks F = 0.65 (time, self-regulation) as p < 0.05, which is impossible, and the text contradicts the table on time effects for external regulation and extrinsic motivation. The condition and condition × time results the claims rest on are consistent.
 
 ## Related Claims
+
+- [A review chapter reports, citing a few studies, that formative assessment can raise students' self-efficacy and motivation](formative-assessment-self-efficacy-low-achievers.md) — the general claim this finding bears on, with the studies behind it
 - [Extrinsic motivation increased at the entrance of secondary education among all students, unaffected by the formative assessment intervention](extrinsic-motivation-increase-after-secondary-transition.md) — related
 - [Sixth graders given formative self- or peer-assessment reported better self-regulation at posttest, and the gains persisted after the transition to secondary education](formative-assessment-self-regulation-gains-persist-transition.md) — related
 - [In one uncontrolled pre-post study, student motivation rose from pre-test to post-test after self-assessment implementation, while cognitive strategies, resource management and total MSLQ scores did not change significantly](self-assessment-increases-motivation-not-total-mslq.md) — related

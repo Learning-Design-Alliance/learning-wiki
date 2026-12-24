@@ -74,5 +74,5 @@ Analysis of a single cohort of 315 undergraduate electrical engineering students
 - [The high-stakes final exam gender gap is about 50% larger than the medium-stakes in-term exam gap and is not removed by controlling for in-term exam scores](final-exam-higher-stakes-larger-gap.md) — related
 - [Exam gender gaps that depend on exam stakes indicate that high-stakes exams are not measuring differences in physics knowledge or ability between demographic groups](stakes-gap-invalidates-exam-measure.md) — related
 - [Gender differences in high-stakes exam scores appear in Physics 1 but not Physics 2, with no gender differences in low-stakes homework in either course](gender-exam-gaps-physics1-not-physics2.md) — related
-- [High-stakes examinations can disadvantage marginalised groups, including gendered performance differences in STEM](high-stakes-exams-disadvantage-marginalised-groups.md) — related
+- [Some studies find women score lower than men on examinations but not on other assessment, while others find no such gap](high-stakes-exams-disadvantage-marginalised-groups.md) — related
 - [Performance under high-stakes archival SAT conditions exceeded laboratory study performance by 52.09 points on average](lab-sat-performance-below-high-stakes-records.md) — related

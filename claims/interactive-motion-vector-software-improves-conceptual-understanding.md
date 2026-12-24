@@ -63,8 +63,9 @@ Paired comparison within the experimental group: pre-test mean 39.815, post-test
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students in intact classes taught with GeoGebra-supported instruction scored higher in geometry achievement than conventionally taught classes, with a small difference](geogebra-instruction-higher-geometry-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Students learning with the software showed higher learning motivation at post-test than students taught by traditional method](motion-vector-software-raises-learning-motivation.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related

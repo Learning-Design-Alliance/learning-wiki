@@ -48,6 +48,6 @@ La revue rapporte l'analyse systématique de Ye et coll. : « douze types de bia
 
 
 ## Related Claims
-- [El uso de IA para evaluaciones basadas en competencias no es actualmente la mejor práctica](ai-assessment-not-best-practice-microcredentials.md) — related
+- [El uso de IA para evaluaciones basadas en competencias no es actualmente la mejor práctica](ai-not-best-practice-competency-based-assessment.md) — related
 - [Panelists strongly agreed human oversight must remain central in academic decisions involving GenAI, with clear accountability assignments](human-oversight-central-genai-academic-decisions.md) — related
 - [Poorly grounded GenAI self-study risks fabricated content, and in several reviewed comparisons, though not all, it did no better, and sometimes worse, than internet search, blended teaching, textbooks or video](genai-self-study-fabrication-curated-resources.md) — related

@@ -219,6 +219,34 @@
         [
           "audience-prior-knowledge-determines-information-density",
           "+"
+        ],
+        [
+          "high-prior-knowledge-learners-benefit-from-low-assistance",
+          "+"
+        ],
+        [
+          "expertise-reversal-redundancy-retention",
+          "+"
+        ],
+        [
+          "year6-auditory-only-transfer-advantage-magnetism",
+          "+"
+        ],
+        [
+          "no-expertise-reversal-context",
+          "-"
+        ],
+        [
+          "ivr-signaling-prior-knowledge-cognitive-load-interaction",
+          "+"
+        ],
+        [
+          "full-width-spaces-stronger-facilitation-low-proficiency-readers",
+          "~"
+        ],
+        [
+          "ivr-signaling-interaction-null-motivation-performance",
+          "-"
         ]
       ]
     },

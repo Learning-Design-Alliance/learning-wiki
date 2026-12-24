@@ -47,7 +47,7 @@ The review's conclusions section synthesises knowledge outcomes across the inclu
 ## Related Claims
 
 - [Downloading large compressed video and animation files took students one to two hours, prompting growing requests for CD and DVD copies as the course progressed](oms-download-time-barrier.md)
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md)
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md)
 - [Voice advisory mannequin training produces better CPR skill acquisition than other training resources among health science students, though not in every comparison](vam-training-better-cpr-skills-health-students.md) — related
 - [Community health professionals and laymen learned BLS effectively from student-led courses](community-learns-bls-from-student-teachers.md) — related
 - [HPS and CD-ROM teaching strategies produce no statistically significant difference in lower-level cognition scores](hps-cdrom-no-difference-lower-level-cognition.md) — related

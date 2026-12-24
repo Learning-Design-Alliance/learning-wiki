@@ -85,6 +85,8 @@ Per-question t-tests on the 'helpfulness' component, rated by SMEs and students 
 Problems in the article itself, found on checking this page against it: Table 3 cannot be right as printed: with the same degrees of freedom, F = 4.835 is given p = .001 (Q1) and F = 4.801 p = .411 (Q4), and F = 6.025 p = .501 (Q5). Table 5 prints identical SME and learner columns although the text gives different ranges, and a Shapiro-Wilk p = .01 is read as normal. The per-question accuracy tests are unreliable.
 
 ## Related Claims
+
+- [Trained human evaluators provided higher-quality formative feedback than ChatGPT on four of five components, while ChatGPT outperformed humans on criteria-based feedback](chatgpt-feedback-quality-versus-human-raters.md) — the general claim this finding bears on, with the studies behind it
 - [SMEs rated ChatGPT's content accuracy acceptable but inconsistent across questions and significantly below human TAs' accuracy](chatgpt-lab-accuracy-acceptable-inconsistent-below-human-tas.md) — related
 - [Students rated human TA responses more favorably overall but preferred ChatGPT responses 40% of the time](students-prefer-human-ta-responses-but-40-percent-prefer-chatgpt.md) — related
 - [Students found ChatGPT responses useful but insufficient in depth and detail compared with TA responses](students-find-chatgpt-useful-but-lacking-depth.md) — related

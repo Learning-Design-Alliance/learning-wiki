@@ -45,7 +45,7 @@ Cumulative link mixed model on students' ordinal 1-5 self-assessment confidence 
 
 ## Related Claims
 
-- [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](self-assessment-improves-self-regulated-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Practice condition showed no significant association with self-reported financial behaviors about credit](practice-condition-no-effect-financial-behaviors.md) — related
 - [Students edited their work after AI-generated feedback more often in a semester using an Enacted Feedback workflow than in earlier semesters using Directed or Self-Directed workflows](enacted-feedback-higher-uptake-than-directed-self-directed.md) — related
 - [Student confidence ratings do not differ significantly across directive, metacognitive, and hybrid AI feedback conditions](ai-feedback-type-confidence-null.md) — related

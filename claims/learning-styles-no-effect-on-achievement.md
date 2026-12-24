@@ -43,11 +43,12 @@ Conclusion summarising the quasi-experiment's two-way ANOVA results; the article
 
 ## Discussion
 
-
 ## Learner Variables
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — predictor: learners reporting different styles differed here; not a test of matching instruction to style
 
 ## Related Claims
+
+- [Correlational meta-analyses of learning styles and achievement average r = 0.24 but do not test or support the matching hypothesis](learning-style-achievement-correlations-r24.md) — the general claim this finding bears on, with the studies behind it
 - [Learning style and form of teaching show no statistically significant interaction effect on university students' academic achievement](no-learning-style-form-interaction-on-achievement.md) — related
 - [Only competitive learning style correlated significantly with achievement, and only in the online group](competitive-style-correlation-online-only.md) — related
 - [Instruction tailored to students' learning styles shows a large pooled random-effects effect on academic achievement (d = 1.029) across 29 Turkish studies, most of them quasi-experimental](learning-styles-instruction-large-pooled-achievement-effect.md) — reports the opposite

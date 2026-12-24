@@ -17,6 +17,26 @@
         [
           "aa-students-passive-users-of-rubrics",
           "~"
+        ],
+        [
+          "rubrics-moderate-positive-effect-academic-performance",
+          "+"
+        ],
+        [
+          "rubrics-boost-student-performance-skill-acquisition",
+          "+"
+        ],
+        [
+          "self-diagnosis-no-presentation-score-effect",
+          "-"
+        ],
+        [
+          "rubric-instruction-improves-efl-writing-performance",
+          "+"
+        ],
+        [
+          "rubric-assessment-higher-crown-preparation-total-scores",
+          "+"
         ]
       ]
     },
@@ -38,6 +58,10 @@
         ],
         [
           "stp-low-reliability-complex-construct",
+          "+"
+        ],
+        [
+          "analytic-rubric-higher-inter-evaluator-agreement-endodontics",
           "+"
         ]
       ]

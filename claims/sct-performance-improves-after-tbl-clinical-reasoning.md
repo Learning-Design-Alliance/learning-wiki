@@ -46,7 +46,7 @@ Before-and-after evaluation in a TBL course without a control group; 89 of 92 st
 
 
 ## Related Claims
-- [Effects of TBL on clinical decision-making and clinical reasoning are mixed across studies and seminar topics](tbl-clinical-decision-making-mixed-effects.md) — related
+- [In one study, team-based learning improves neurological clinical reasoning more than interactive lectures in one seminar but not in another](tbl-clinical-decision-making-mixed-effects.md) — related
 - [Overall SCT-measured antibiotic-stewardship reasoning scores rose from pre-test to post-test, without a statistically significant change, among MBBS learners after a single-session rule-based DCBL intervention in one uncontrolled pre-post study](single-session-dcbl-no-significant-overall-sct-change.md) — related
 - [Both instructional methods produced statistically significant pre-to-post SCT gains, with a larger effect size for the e-LbC theme](elbc-lecture-both-improved-sct-gains.md) — related
 - [Post-SCT scores were significantly higher after e-LbC instruction of painless vision loss than after interactive lecture instruction of painful vision loss](elbc-post-sct-higher-than-lecture.md) — related

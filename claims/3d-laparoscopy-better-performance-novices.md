@@ -59,6 +59,20 @@ The same crossover study reports median technical errors significantly lower und
 
 > "Median technical errors (times) were 1.2 and 0.7 (P < 0.001) with 2D and 3D systems for task 1; 2.8 and 0.9 (P < 0.001) with 2D and 3D systems for task 2; and 10.5 and 6.9 (P < 0.001) with 2D and 3D systems for task 3, respectively."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do novices learn keyhole-surgery skills better with a 3D display than with a 2D one, and does the gain last when they go back to 2D?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Harada Hitoshi 2017](https://doi.org/10.1007/s00464-017-5654-2) | q3 · causal · r2 | i? | this claim; [Novices trained first on a 3D laparoscopic display did worse on the harder tasks after swi](3d-start-worsens-after-switch-to-2d.md) (qualifies) |
+| [Beattie 2021](https://doi.org/10.1007/s00464-020-07923-8) | q3 · causal · r2 | i3; i? | [Novices training in 3D take fewer repetitions and achieve lower time-plus-error performanc](3d-training-fewer-repetitions-lower-scores-laparoscopic.md) (supports); [In basic laparoscopic tasks, novices' test performance depended on the viewing mode used d](test-performance-dictated-by-test-viewing-mode.md) (qualifies) |
+| [Kunert W 2020](https://doi.org/10.1007/s00464-020-07768-1) | q3 · causal · r2 | i? | [Laparoscopy novices training under 3D vision were faster and had lower fitted time plateau](3d-lower-learning-plateaus-than-2d-laparoscopic-box-trainer.md) (qualifies); [3D-trained novices' final 2D performance was not significantly better than 2D-trained novi](3d-trained-final-2d-performance-not-significantly-better.md) (qualifies) |
+| [Wahba R 2020](https://doi.org/10.1097/sla.0000000000004328) | q3 · causal · r2 | i? | [3D display reduces overall Parkour performance time compared to 4K across all experience l](3d-display-shorter-parkour-time-than-4k.md) (supports) |
+| [Grossi Sarah 2023](https://doi.org/10.1186/s12909-023-04482-z) | q2 · review · r2 | i? | [3D video systems reduced task time and errors compared with 2D systems in basic endoscopic](3d-video-system-reduced-time-errors-uniportal-training.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

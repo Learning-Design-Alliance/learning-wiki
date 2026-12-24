@@ -43,8 +43,11 @@ Randomized posttest-only comparison of fourth-year medical students assigned to 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The advantage of simulation games shrinks or reverses when the comparison group learns via active instructional methods](active-comparison-instruction-reverses-simulation-game-advantage.md) — the general claim this finding bears on, with the studies behind it
+
+- [Individually played serious games with objective knowledge assessment outperform traditional learning for health professions knowledge, with moderate-to-large effect sizes](serious-gaming-knowledge-superior-traditional-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Self-efficacy for patient safety did not differ between the game, e-module, and control groups](no-group-difference-patient-safety-self-efficacy.md) — related
 - [Students evaluated the serious game as more engaging but the e-module as easier to use](game-more-engaging-emodule-easier-to-use.md) — related
 - [Reported stress and patient safety awareness during a 10-week rotation were low and similar across game, e-module, and control groups](no-group-difference-rotation-stress-awareness.md) — related

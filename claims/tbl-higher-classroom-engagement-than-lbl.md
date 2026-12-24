@@ -64,6 +64,8 @@ In the same trial, the intervention group showed no significant CES changes acro
 Problems in the article itself, found on checking this page against it: The article prints p = .65 for the pre-test comparison with t = 1.86 (n = 115), which gives p of about .065. Each arm was a single school, so the trial has one cluster per arm.
 
 ## Related Claims
+
+- [Health learners respond positively to team-based learning, and in one non-randomised study medical students were more engaged in it than an earlier group was in lectures](tbl-improves-engagement.md) — the general claim this finding bears on, with the studies behind it
 - [TBL students show significantly higher classroom engagement than LBL students](tbl-higher-engagement-than-lbl.md) — possibly the same claim (merge candidate)
 - [Midwifery students taught postpartum hemorrhage via team-based learning show significantly higher clinical reasoning scores than lecture-based learning students at post-test and 2 weeks post-test](tbl-higher-clinical-reasoning-than-lbl-midwifery.md) — related
 - [TBL students maintain clinical reasoning scores above the accomplishment rate at 2 weeks while LBL students fall below it](tbl-maintains-clinical-reasoning-above-accomplishment-rate.md) — related

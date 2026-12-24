@@ -43,6 +43,9 @@ Randomized study of 94 fourth-grade classes using a 40-session (8 week) integrat
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An article on STEAM teaching cites, through another paper, a meta-analysis of 30 studies (Hartzler, 2000) as evidence that integrated instruction raises student achievement, and gives no effect size](hartzler-2000-meta-analysis-integrated-instruction-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Integrated literacy and content-area instruction significantly improves comprehension, including on standardized measures (g = 0.40 overall; g = 0.25 standardized)](integrated-instruction-comprehension-g-040.md) — the general claim this finding bears on, with the studies behind it
 - [Integrated instruction significantly improves content knowledge of taught science and social studies material (g = 0.89), but not on standardized knowledge measures](integrated-instruction-content-knowledge-g-089.md) — a broader claim this one bears on

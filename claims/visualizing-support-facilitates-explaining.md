@@ -82,8 +82,9 @@ Narrative review attributing this to Fiorella and Kuhlmann (2020): college stude
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Drawing improves STEM learning by a small-to-moderate amount over not drawing and over other active study strategies, in one meta-analysis](drawing-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Sequencing generated drawing before viewing a provided visual improves transfer, suggesting provided visuals work best as feedback](drawing-before-provided-visual-improves-transfer.md) — related
 - [Drawing can underperform the generative strategy of explaining, particularly on verbally aligned tests](explaining-outperforms-drawing.md) — related
 - [Provided visuals can act as a crutch: explaining with provided visuals yielded higher-quality explanations but no transfer advantage over explaining without them](provided-visuals-crutch-no-transfer-advantage.md) — related
@@ -102,7 +103,7 @@ Narrative review attributing this to Fiorella and Kuhlmann (2020): college stude
 - [Students given a partial diagram (empty tube) scored significantly worse on the standing-wave quiz than students prompted to draw a diagram or given no support](partial-diagram-intervention-worse-quiz-performance.md) — reports the opposite
 - [In Study 2, scaffolded prompts before error-based self-explanation improved explanation quality over standard and no prompts, and monitoring accuracy over no prompts only, with no comprehension differences](scaffolded-prompts-error-based-self-explanation-study2.md) — related
 - [In Study 1, self-explanation alone did not improve critical reading comprehension relative to reading-only control](self-explanation-alone-no-comprehension-gain.md) — related
-- [Argument writing tasks produce better understanding of electronic text than narrative or essay writing](argument-writing-task-better-understanding-electronic-text.md) — related
+- [Argument writing tasks produce better understanding of electronic text than narrative or essay writing](argument-writing-better-understanding-than-narrative-essay.md) — related
 - [Self-explanations were negatively correlated with transfer when learning with molecular-level diagrams](diagram-condition-self-explanations-negatively-correlated-with-transfer.md) — related
 - [Diagram interaction improves posttest transfer on diagram application items, especially when diagram application explanations were not practiced](diagram-interaction-posttest-diagram-application-transfer.md) — a narrower finding that bears on this claim
 - [Adding diagrams to text improved students' mental models of the heart and circulatory system](diagrams-with-text-improved-mental-models.md) — related

@@ -43,8 +43,9 @@ Review synthesis of four studies totaling 167 participants with intellectual dis
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mobile device-based interventions are very effective for individuals with intellectual disabilities, with a mean PND of 91.8 across 140 observed cases](mobile-devices-very-effective-id-mean-pnd-91-8.md) — the general claim this finding bears on, with the studies behind it
 - [VRG training improved attention control, learning performance, and motivation in people with specific learning difficulties across four reviewed studies](vrg-sld-attention-learning-gains.md) — related
 - [VRG training improved attentional awareness, self-regulation, and motivation in people with ADHD across eight reviewed studies](vrg-adhd-attention-self-regulation-gains.md) — related
 - [VRG training improved self- and socio-emotional awareness in people with ASD across eight reviewed studies](vrg-asd-socio-emotional-awareness-gains.md) — related

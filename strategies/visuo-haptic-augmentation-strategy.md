@@ -44,7 +44,7 @@ The article recommends augmenting traditional classroom learning with haptic too
 - [A haptic-hardware tutorial before the simulation produced no quiz-score difference between the two force-feedback groups](../claims/haptic-tutorial-no-quiz-difference.md) [~W]
 - [94% of participating students gave positive comments on the effectiveness of the physics simulation](../claims/student-feedback-94-percent-positive.md) [+W]
 - [Haptic simulator trials more frequently show superior accuracy outcomes when force-feedback and structured guidance are included](../claims/haptic-simulator-force-feedback-accuracy-gains.md) [+W]
-- [Physical Experience Enhances Science Learning](../claims/physical-experience-enhances-science-learning.md) [+M]
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](../claims/physical-experience-enhances-science-learning.md) [+M]
 
 ## Related Strategies
 - 

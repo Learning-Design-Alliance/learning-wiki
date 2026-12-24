@@ -62,8 +62,9 @@ One study in the blended comparison assessed "students’ satisfaction with the 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learners hold significantly more positive attitudes toward blended learning than traditional learning with a medium pooled effect size (d = 0.63)](attitudes-more-positive-toward-blended-meta.md) — the general claim this finding bears on, with the studies behind it
 - [No significant difference in learner satisfaction between mLearning and traditional learning (pooled SMD=0.39, very low-quality evidence)](mlearning-satisfaction-no-difference.md) — related
 - [mLearning modestly improves postintervention attitudes (self-confidence) versus traditional learning (pooled SMD=0.51, low-quality evidence)](mlearning-improves-attitudes-smd-0-51.md) — related
 - [Findings on satisfaction and attitude outcomes of DPBL are mixed, and no studies reported cost or adverse effects](dpbl-satisfaction-attitudes-mixed.md) — related

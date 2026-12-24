@@ -14,7 +14,7 @@ grain_size: unit
 # Differentiated Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (15 for, 14 mixed, 2 against) · 29 studies (11 causal, 7 qualitative, 7 design, 2 associational, 1 review, 1 theoretical), `q1`–`q3` · 1 of 29 report an effect size · 30 claims rest on one study
+> **Evidence** · 35 claims (16 for, 16 mixed, 3 against) · 36 studies (13 causal, 7 qualitative, 7 design, 4 review, 2 quant-synthesis, 2 associational, 1 theoretical), `q1`–`q4` · 3 of 36 report an effect size · 32 claims rest on one study
 
 ## Description and scope
 
@@ -86,6 +86,15 @@ Ask for three facts when the brief omits them: **what the shared goal is and how
 | Little planning time, or a `classroom` teacher new to differentiation | Differentiate one dimension first (support during the product), diagnose one area per segment, and give planning support | [Teacher efficacy and pedagogical content knowledge underpin differentiation](../claims/teacher-efficacy-pck-underpin-differentiation.md) [~M]; [lack of student profile data is a named challenge](../claims/five-challenges-lesson-plan-adaptation.md) [~M] |
 | A large class, where many simultaneous group tasks are hard to manage | Limit how many different tiers and group tasks run at once, and simplify the group task that is hardest to manage (untested proposal). In one physics-instruction model the lecturer had difficulty managing group reciprocal teaching and thinking aloud, two stages were excluded from the structure, and the claim records the group reciprocal-teaching stage as dropped. | [Group reciprocal-teaching stage dropped from one model after reflection](../claims/edi-group-reciprocal-teaching-dropped.md) [~W]; the limit itself is an untested proposal |
 | A common high-stakes exam on the same goals | Keep the goals and the final individual assessment identical; vary only the route and the support | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does teaching that is differentiated to learners' needs raise achievement over the same teaching for everyone?* [Teacher PD on differentiated instruction produced a small significant positive effect on mathematics achievement growth in Year 1 (β = 0.15, p = .007)](../claims/pd-differentiation-year1-positive-growth-effect.md) [~M]
+- *Does professional development get teachers to differentiate more?* [Sporadic, disconnected professional learning does not change practice long term, whereas well-structured programs can build differentiation skills with positive student outcomes](../claims/structured-professional-learning-builds-differentiation-skills.md) [~W]
+- *Does fitting instruction to each learner's diagnosed level raise achievement over the same or an unmatched sequence?* [Intelligent tutoring systems improve achievement over non-individualised instruction](../claims/adaptive-learning-improves-outcomes.md) [+M]
+- *Should tasks be matched to a learner's preferred style?* [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](../claims/learning-styles-matching-does-not-improve-learning.md) [-M]
 
 ## Elements and limits
 

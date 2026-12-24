@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Distance learning shows no significant difference in knowledge acquisition compared to traditional classroom teaching
-description: Distance learning shows no significant difference in knowledge acquisition compared to traditional classroom teaching
+title: "A review found one trial of distance learning in physiotherapy education, with 33 students, and reports no significant difference between the groups, though the result it prints is for baseline knowledge"
+description: "A review found one trial of distance learning in physiotherapy education, with 33 students, and reports no significant difference between the groups, though the result it prints is for baseline knowledge"
 id: distance-learning-knowledge-null-physiotherapy
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Distance learning shows no significant difference in knowledge acquisition compared to traditional classroom teaching
+# A review found one trial of distance learning in physiotherapy education, with 33 students, and reports no significant difference between the groups, though the result it prints is for baseline knowledge
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3`
@@ -43,8 +43,9 @@ Single RCT of a distance learning design using an interactive course website (CA
 
 ## Discussion
 
-
 ## Related Claims
+
+- [For college students who can choose between online and in-person sections, taking a course online lowers grades both in that course and in future courses](online-course-lower-grades-current-and-future.md) — the general claim this finding bears on, with the studies behind it
 - [AI-powered PBL/CBL outperforms traditional lectures for knowledge acquisition, but shows no significant advantage over AI-free PBL/CBL](ai-pbl-cbl-knowledge-subgroups.md) — related
 - [Experimental-group trainees' theoretical implantology knowledge scores rose significantly from pre-course to post-course in a within-group pre-post comparison; the only comparison group was six already-trained doctors tested after the course](digital-cbl-significant-pre-post-theoretical-gain.md) — related
 - [Single-group studies uniformly reported improvement after distance simulation training in self-assessment, knowledge, or skills](single-group-prepost-all-improved.md) — related

@@ -45,7 +45,7 @@ The review's discussion recommends that White teachers in schools upholding Whit
 
 ## Claims
 
-- [White teachers' deficit thinking about Black students produces a negative campus racial climate and unfriendly teacher-student relationships](../claims/deficit-thinking-negative-climate-relationships.md) [+W]
+- [One review argues that White teachers' deficit thinking about Black students leads to a negative campus racial climate and unfriendly teacher-student relationships](../claims/deficit-thinking-negative-climate-relationships.md) [+W]
 
 ## Related Strategies
 - 

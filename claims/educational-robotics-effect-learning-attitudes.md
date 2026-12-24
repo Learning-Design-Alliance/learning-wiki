@@ -43,8 +43,9 @@ Multilevel meta-analysis of the learning-attitude outcome (motivation, interest,
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Lower secondary pupils in design-based cross-domain STEM lessons reported higher intrinsic motivation than pupils in reconstruction-based or biology-only lessons](design-group-higher-intrinsic-motivation-than-reconstruction-biology.md) — the general claim this finding bears on, with the studies behind it
 - [Educational robotics has a moderate-to-large effect on students' STEM learning performance](educational-robotics-effect-learning-performance.md) — related
 - [Educational robotics has a moderate positive overall effect on K-16 students' STEM learning compared to non-robotics instruction](educational-robotics-moderate-overall-effect-stem-learning.md) — related
 - [AI applications in STEM education foster positive affective perception, including attitude, interest, and motivation](ai-stem-positive-affective-perception-effects.md) — a broader claim this one bears on

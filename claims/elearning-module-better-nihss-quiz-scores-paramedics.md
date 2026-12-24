@@ -43,8 +43,9 @@ Randomized (1:1) controlled trial with 39 paramedics (20 e-learning, 19 video) i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video benefits learning only when its interactivity matches or exceeds the comparison condition](video-benefit-depends-on-relative-interactivity.md) — the general claim this finding bears on, with the studies behind it
 - [E-learning paramedics scored better on key NIHSS concepts and the consciousness-commands and ataxia items](elearning-better-key-concepts-commands-ataxia.md) — related
 - [Paramedics who used the e-learning module were more likely to recommend the course to a colleague than those who used the video](elearning-higher-recommendation-nihss-paramedics.md) — related
 - [Satisfaction with the learning method was higher among paramedics using the e-learning module than among those using the video](elearning-higher-satisfaction-nihss-paramedics.md) — related

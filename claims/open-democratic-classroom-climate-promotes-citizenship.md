@@ -41,6 +41,19 @@ The review's synthesis of empirical citizenship education studies from 2003-2009
 
 > "An open and democratic classroom climate in which discussion and dialogue takes place appears to effectively promote the development of citizenship among secondary school students."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a class where learners can discuss political views freely build civic knowledge and readiness to take part?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **4 distinct studies** (3 associational, 1 review), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [E. Geboers 2013](https://doi.org/10.1016/j.edurev.2012.02.001) | q3 · review · r? | i? | this claim |
+| [David E. Campbell 2008](https://doi.org/10.1007/s11109-008-9063-z) | q2 · associational · r3 | i? | [An open classroom climate has a positive impact on adolescents' civic knowledge and apprec](open-classroom-climate-boosts-civic-knowledge-conflict-appreciation.md) (supports); [An open classroom climate fosters adolescents' intention to be an informed voter](open-classroom-climate-fosters-informed-voter-intention.md) (supports) |
+| [Graf 2023](https://doi.org/10.1016/j.learninstruc.2023.101869) | q3 · associational · r2 | i? | [No association was found between open classroom climate and political knowledge in this Au](no-climate-political-knowledge-association-austria.md) (counts against); [Activating emotions (enjoyment, shame, anxiety) relate positively and boredom negatively t](activating-emotions-political-participation-civic.md) (supports) |
+| [Rosenbach 2022](https://doi.org/10.1002/pits.22513) | q2 · associational · r2 | i? | [Immigration discussion frequency shows no significant association with critical reflection](immigration-discussion-null-critical-consciousness.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 ## Related Claims

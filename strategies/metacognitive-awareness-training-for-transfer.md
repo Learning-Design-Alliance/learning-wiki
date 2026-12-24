@@ -39,7 +39,7 @@ A teaching strategy drawn from the review's treatment of higher order skills: de
 
 ## Claims
 
-- [Most trained participants do not transfer spontaneously, but virtually all solve the transfer problem when explicitly told to think about the training problem](../claims/hinted-analogical-transfer-spontaneous-failure.md) [+M]
+- [In Gick and Holyoak's radiation-problem studies, most trained participants did not transfer a solution without a hint, but virtually all solved the problem once told to use the earlier one](../claims/hinted-analogical-transfer-spontaneous-failure.md) [+M]
 - [Reciprocal Teaching Improves Reading Comprehension](../claims/reciprocal-teaching-improves-reading-comprehension.md) [+W]
 
 ## Related Strategies

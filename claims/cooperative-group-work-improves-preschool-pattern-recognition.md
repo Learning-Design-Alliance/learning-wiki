@@ -47,6 +47,6 @@ Quasi-experimental comparison of two experimental cooperative-learning groups (n
 ## Related Claims
 - [Experimental and control groups of pre-school children did not differ in pattern recognition skills at pre-test](preschool-pattern-groups-equivalent-at-pretest.md) — related
 - [Two pre-school teachers who had doubted group work for young children spoke positively of it after an eight-week cooperative learning programme](teacher-attitudes-toward-cooperative-learning-improve-after-implementation.md) — related
-- [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — a broader claim this one bears on
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — a broader claim this one bears on
 - [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) — a broader claim this one bears on
 - [Teachers observed additional social skill gains from cooperative group work beyond pattern recognition](cooperative-group-work-develops-social-skills-preschoolers.md) — related

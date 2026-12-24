@@ -43,8 +43,9 @@ Pretest-posttest experiment in which 70 first-year prospective physics teachers 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Concept mapping has a moderate overall positive effect on science achievement for elementary and secondary students (g = 0.776)](concept-maps-moderate-overall-science-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Interviews indicated that students whose post-test scores improved showed interest in and understanding of concept mapping, while poor performers did not, though stated usefulness did not always match achievement](interview-attitude-achievement-consistency-concept-mapping.md) — related
 - [Students taught with concept mapping expressed a positive attitude toward concept mapping on a 14-item Likert questionnaire](positive-attitude-toward-concept-mapping-likert.md) — related
 - [SSII students taught trigonometry with concept mapping or cooperative learning achieved significantly higher post-test scores than students taught with conventional methods](concept-mapping-cooperative-learning-beat-conventional-trigonometry.md) — a broader claim this one bears on

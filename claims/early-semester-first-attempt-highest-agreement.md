@@ -48,4 +48,4 @@ Analysis restricted to the first quarter of the semester's homework data. The ar
 ## Related Claims
 - [IRT ability estimates from online homework show correct trends but only moderate agreement with exam-based estimates (cosine similarity 0.64 with all attempts, 0.67 first attempt)](irt-homework-ability-moderate-exam-agreement.md) — related
 - [Choice of attempt threshold N has almost no influence on the quality of homework-based learner ability estimates](ability-estimate-independent-of-attempt-threshold.md) — related
-- [AI-powered predictive analytics improves academic performance by enabling early identification of at-risk students and timely intervention](ai-predictive-analytics-improves-academic-performance.md) — a broader claim this one bears on
+- [AI models can flag at-risk students early, according to a narrative review that does not show whether acting on the flags improves performance](ai-predictive-analytics-improves-academic-performance.md) — a broader claim this one bears on

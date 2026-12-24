@@ -17,6 +17,78 @@
         [
           "kbr-predicts-tutor-posttest-conceptual-procedural",
           "~"
+        ],
+        [
+          "ta-improves-basic-and-added-value-gains-fourth-grade",
+          "+"
+        ],
+        [
+          "tutoring-simstudent-improves-procedural-not-conceptual",
+          "~"
+        ],
+        [
+          "betty-brain-classroom-performance-dichotomy",
+          "~"
+        ],
+        [
+          "basic-llm-tutee-yields-knowledge-telling",
+          "~"
+        ],
+        [
+          "pal-peer-teachers-higher-clinical-exam-marks-paramedic",
+          "+"
+        ],
+        [
+          "assistant-role-no-achievement-effect",
+          "-"
+        ],
+        [
+          "paired-reading-no-impact-overall-reading-ability",
+          "-"
+        ],
+        [
+          "non-interactive-teaching-immediate-knowledge-advantage",
+          "+"
+        ],
+        [
+          "explaining-fictitious-student-beats-restudying",
+          "+"
+        ],
+        [
+          "modality-challenge-oral-written-explanations",
+          "~"
+        ],
+        [
+          "restudy-fosters-surface-level-knowledge",
+          "~"
+        ],
+        [
+          "digital-explaining-superior-or-equivalent-deep-knowledge",
+          "~"
+        ],
+        [
+          "explaining-during-discussion-improves-delayed-recall",
+          "+"
+        ],
+        [
+          "no-immediate-advantage-of-explaining-over-listening",
+          "-"
+        ],
+        [
+          "explaining-teaching-improve-comprehension-over-notetaking",
+          "+"
+        ],
+        [
+          "peer-educator-role-improves-exam-performance",
+          "+"
+        ],
+        [
+          "peer-teaching-benefits-student-teachers",
+          "+"
+        ],
+        [
+          "peer-teacher-slight-nonsignificant-score-advantage",
+          "-"
         ]
       ]
     },
@@ -83,6 +155,10 @@
         [
           "role-design-facilitates-higher-order-behavior-transitions",
           "~"
+        ],
+        [
+          "mcscl-individual-rewards-significant",
+          "~"
         ]
       ]
     },
@@ -105,6 +181,196 @@
         [
           "structured-discussion-methods-improve-comprehension",
           "~"
+        ]
+      ]
+    },
+    {
+      "hub": "jigsaw-overall-positive-effects-vary-by-subject-and-variable",
+      "question": "Does the jigsaw method raise achievement over ordinary or individual teaching?",
+      "members": [
+        [
+          "self-regulated-jigsaw-iv-achievement-gains",
+          "+"
+        ],
+        [
+          "jigsaw-laboratory-higher-science-process-skills",
+          "+"
+        ],
+        [
+          "jigsaw-lab-higher-physics-achievement-than-confirmatory",
+          "+"
+        ],
+        [
+          "jigsaw-higher-achievement-vietnam-mae",
+          "+"
+        ],
+        [
+          "jigsaw-higher-achievement-science-within-time",
+          "+"
+        ],
+        [
+          "jigsaw-tutorial-posttest-achievement-dental",
+          "+"
+        ],
+        [
+          "plm-gain-exceeds-ct-gain",
+          "+"
+        ],
+        [
+          "caj2-achievement-gains-over-ici",
+          "+"
+        ],
+        [
+          "jigsaw-outperforms-traditional-preschool-sense-organs",
+          "+"
+        ],
+        [
+          "jigsaw-interdependence-mental-effort",
+          "+"
+        ],
+        [
+          "internal-meta-analysis-jigsaw-es-zero",
+          "-"
+        ],
+        [
+          "jigsaw-vs-tau-null-semester-e3a",
+          "-"
+        ],
+        [
+          "jigsaw-improves-scientific-concept-acquisition-fourth-grade",
+          "+"
+        ],
+        [
+          "jigsaw-ii-higher-achievement-than-animations-light-unit",
+          "+"
+        ],
+        [
+          "puzzle-higher-quiz-accuracy-than-controls",
+          "+"
+        ],
+        [
+          "jigsaw-higher-learning-scores-than-fc-and-lbt",
+          "+"
+        ],
+        [
+          "jigsaw-beats-student-flashcards-immediate-posttest-mbbs",
+          "+"
+        ],
+        [
+          "jigsaw-design-patterns-outperform-earlier-cohorts",
+          "~"
+        ],
+        [
+          "jigsaw-vs-individualistic-null-math-e1",
+          "-"
+        ],
+        [
+          "jigsaw-core-knowledge-null",
+          "-"
+        ],
+        [
+          "no-knowledge-difference-jigsaw-vs-tt",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "jigsaw-greater-retention-vietnam-mae",
+      "question": "Do students taught with jigsaw still know more weeks or months later?",
+      "members": [
+        [
+          "jigsaw-better-retention-eleven-weeks",
+          "+"
+        ],
+        [
+          "jigsaw-ii-highest-knowledge-retention",
+          "+"
+        ],
+        [
+          "caj2-retention-gains-over-ici",
+          "+"
+        ],
+        [
+          "puzzle-higher-final-exam-accuracy-than-controls",
+          "~"
+        ],
+        [
+          "no-retention-difference-three-methods",
+          "-"
+        ],
+        [
+          "no-knowledge-difference-jigsaw-vs-tt",
+          "-"
+        ],
+        [
+          "jigsaw-followup-decline-no-between-group-difference",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "jigsaw-tutorial-academic-motivation-postintervention",
+      "question": "Does jigsaw raise students' motivation, engagement or attitude to the subject?",
+      "members": [
+        [
+          "ancova-flipped-jigsaw-higher-than-synchronous-online",
+          "+"
+        ],
+        [
+          "jigsaw-srl-raises-learning-engagement",
+          "~"
+        ],
+        [
+          "jigsaw-digital-program-prepost-psychological-gains",
+          "~"
+        ],
+        [
+          "jigsaw-iv-attitude-no-significant-increase",
+          "-"
+        ],
+        [
+          "no-opinion-difference-between-laboratory-approaches",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "student-reported-jigsaw-disadvantages-time-consuming",
+      "question": "What do students find hard or dislike about jigsaw?",
+      "members": [
+        [
+          "jigsaw-group-opinions-expert-roles-and-drawbacks",
+          "+"
+        ],
+        [
+          "permanent-groups-reduce-motivation-rotation-recommended",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "portfolio-principles-higher-conceptual-understanding",
+      "question": "Does having a class review its own shared inquiry deepen what the community and its members learn?",
+      "members": [
+        [
+          "meta-discourse-impact-widened-over-time",
+          "+"
+        ],
+        [
+          "collab-analytics-reflective-assessment-developed-pst-collaborative-inquiry-competencies",
+          "+"
+        ],
+        [
+          "la-reflective-tools-improve-knowledge-building-outcomes",
+          "+"
+        ],
+        [
+          "portfolio-principles-higher-depth-of-inquiry",
+          "+"
+        ],
+        [
+          "portfolio-principles-more-high-level-questions",
+          "+"
         ]
       ]
     }

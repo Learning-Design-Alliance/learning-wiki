@@ -65,7 +65,7 @@ Same conflict SEM. Earlier school stress positively predicted later conflict wit
 
 
 ## Related Claims
-- [Conflict with teachers after the transition directly undermines subsequent academic achievement, and low achievement predicts increased later conflict with teachers](teacher-conflict-undermines-achievement.md) — related
+- [Conflict with teachers after a school transition predicts lower later achievement, and low achievement predicts more later conflict, while closeness to teachers has no unique effect on later achievement or well-being](teacher-conflict-undermines-achievement.md) — related
 - [Higher school satisfaction predicts increased subsequent closeness to parents, friends, and teachers (evocative effect)](school-satisfaction-predicts-relationship-closeness.md) — related
 - [Closeness to parents and school friends before and during the transition predicts higher subsequent school satisfaction and lower school stress](closeness-parents-friends-predict-school-wellbeing.md) — related
 - [School satisfaction indirectly promotes achievement through increased closeness to parents, and school stress indirectly hinders achievement through increased conflict with teachers](wellbeing-promotes-achievement-via-relationships.md) — related

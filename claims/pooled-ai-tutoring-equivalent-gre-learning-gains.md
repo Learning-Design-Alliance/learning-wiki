@@ -44,8 +44,11 @@ Randomized experiment comparing AI tutoring, human tutoring, and control across 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [ITS substitution: meta-analyses find no significant cognitive learning differences between ITS and human tutoring or small-group instruction](its-substitution-equivalent-to-human-tutoring.md) — the general claim this finding bears on, with the studies behind it
+
+- [ITS significantly outperform large-group human instruction, individual computer-based instruction, and textbooks or workbooks, but not small-group or individual human tutoring](its-beats-large-group-cbi-textbooks-not-human-tutoring.md) — the general claim this finding bears on, with the studies behind it
 - [Both AI and human tutoring produce larger GRE learning gains than a no-tutoring control](ai-human-tutoring-beat-control-gre-gains.md) — related
 - [The best AI tutors exceeded human mean learning gains in Quantitative domains while human tutoring led pooled AI means in all Verbal domains](best-ai-tutors-lead-quantitative-not-verbal-domains.md) — related
 - [In Quantitative AI sessions, faster AI replies were associated with more engagement, more correct practice, and larger learning gains; these associations were not significant in Verbal](faster-ai-replies-linked-engagement-practice-gains.md) — related

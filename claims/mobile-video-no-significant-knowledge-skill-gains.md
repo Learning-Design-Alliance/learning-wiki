@@ -43,8 +43,9 @@ In the same RCT, knowledge (13 researcher-developed items) and skill performance
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video-based teaching interventions significantly improved surgical knowledge or skills in 14 of 22 included studies](video-based-surgical-education-improves-skills-14-of-22.md) — the general claim this finding bears on, with the studies behind it
 - [A mobile-based catheterization video clip raises nursing students' learning motivation, confidence in practice, and class satisfaction versus no additional video access](mobile-video-boosts-motivation-confidence-satisfaction-nursing.md) — related
 - [Smartphone-based video feedback showed no significant effect on catheterization and enema assignment scores](video-feedback-no-effect-catheterization-enema.md) — possibly the same claim (merge candidate)
 - [No significant difference between video-based peer feedback and expert feedback for indwelling urinary catheterization or simple interrupted suture](vpf-vef-no-difference-catheterization-suturing.md) — related

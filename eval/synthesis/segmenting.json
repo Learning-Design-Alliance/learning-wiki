@@ -61,6 +61,42 @@
         [
           "segmentation-improves-learning-dynamic-visualizations",
           "+"
+        ],
+        [
+          "shorter-segmented-videos-improve-learning",
+          "+"
+        ],
+        [
+          "signaling-segmenting-positive-effects",
+          "+"
+        ],
+        [
+          "segmented-interactive-video-technical-component-significant",
+          "+"
+        ],
+        [
+          "continuous-beats-segmented-objective-knowledge",
+          "-"
+        ],
+        [
+          "segmented-interactive-video-competence-level-descriptive-advantage",
+          "-"
+        ],
+        [
+          "exp2-part-part-transfer-advantage",
+          "+"
+        ],
+        [
+          "segmentation-effect-cause-unclear",
+          "~"
+        ],
+        [
+          "phased-listening-no-difference-activity1",
+          "-"
+        ],
+        [
+          "system-pacing-beats-self-pacing-with-narration",
+          "~"
         ]
       ]
     },
@@ -151,6 +187,46 @@
         [
           "pacing-calendars-standardized-assessments-impediments",
           "+"
+        ],
+        [
+          "learner-controlled-homework-comparable-exam-performance",
+          "~"
+        ],
+        [
+          "learner-control-improves-transfer-animated-instruction",
+          "+"
+        ],
+        [
+          "pacing-control-video-model-understanding",
+          "+"
+        ],
+        [
+          "learner-control-no-retention-benefit",
+          "~"
+        ],
+        [
+          "learner-control-pace-versus-pedagogical",
+          "~"
+        ],
+        [
+          "participant-computer-controller-no-recall-difference",
+          "~"
+        ],
+        [
+          "design-moderators-unadjusted-only-hypothesis-generating",
+          "~"
+        ],
+        [
+          "guiding-questions-and-video-control-improve-learning",
+          "+"
+        ],
+        [
+          "system-pacing-beats-self-pacing-with-narration",
+          "-"
+        ],
+        [
+          "navigation-features-no-learning-benefit-controlled-time",
+          "~"
         ]
       ]
     },
@@ -187,6 +263,126 @@
         [
           "mooc-engagement-declines-with-video-length",
           "~"
+        ]
+      ]
+    },
+    {
+      "hub": "pretraining-improves-transfer",
+      "question": "Should component knowledge come before the whole task?",
+      "members": [
+        [
+          "part-task-practice-reduces-load-for-novices",
+          "+"
+        ],
+        [
+          "pretraining-principle-mayer-2008",
+          "+"
+        ],
+        [
+          "expertise-reversal-isolated-elements-and-imagination-review",
+          "~"
+        ],
+        [
+          "whole-task-performance-improves-transfer",
+          "~"
+        ],
+        [
+          "skill-develops-through-engagement-not-drill",
+          "-"
+        ],
+        [
+          "pretraining-transfer-benefit-brakes-experiments-1-2",
+          "+"
+        ],
+        [
+          "pretraining-order-effect-pump-transfer",
+          "+"
+        ],
+        [
+          "exp1-part-whole-transfer-advantage",
+          "+"
+        ],
+        [
+          "pretraining-retention-benefit-mixed-across-experiments",
+          "~"
+        ],
+        [
+          "exp1-high-element-interactivity-superiority",
+          "+"
+        ],
+        [
+          "exp3-conceptual-material-phase2-superiority",
+          "~"
+        ],
+        [
+          "exp2-no-performance-benefit-experienced-learners",
+          "~"
+        ],
+        [
+          "exp4-no-benefit-expert-learners",
+          "~"
+        ],
+        [
+          "educational-video-raises-robotic-simulation-overall-score",
+          "+"
+        ],
+        [
+          "web-course-improves-theoretical-knowledge",
+          "+"
+        ],
+        [
+          "web-course-before-cpr-no-skill-gain",
+          "-"
+        ],
+        [
+          "game-preparation-advantage-disappears-after-training",
+          "~"
+        ],
+        [
+          "zone0-iv-cpr-competence-retention-6-months",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "learner-control-pace-versus-pedagogical",
+      "question": "Should learners control the pace of an animation or video, or should it run at a set pace?",
+      "members": [
+        [
+          "learner-control-improves-transfer-animated-instruction",
+          "+"
+        ],
+        [
+          "pacing-control-video-model-understanding",
+          "~"
+        ],
+        [
+          "coherence-segmenting-learner-control-robust-video",
+          "+"
+        ],
+        [
+          "learner-paced-beats-system-paced-complex-material",
+          "~"
+        ],
+        [
+          "strategy-guidance-beats-continuous-presentation-immediate",
+          "~"
+        ],
+        [
+          "strategy-guidance-beats-unguided-learner-control-immediate",
+          "~"
+        ],
+        [
+          "triple-interaction-visual-style-pacing-visualization",
+          "~"
+        ],
+        [
+          "flow-control-unused-no-learning-correlation",
+          "~"
+        ],
+        [
+          "system-pacing-beats-self-pacing-with-narration",
+          "-"
         ]
       ]
     }

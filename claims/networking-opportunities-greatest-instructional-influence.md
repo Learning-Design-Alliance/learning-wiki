@@ -43,8 +43,11 @@ Teacher interview analysis in the Key Learnings section: "20 of the 24 teachers 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teachers prefer professional learning led by their colleagues over training from outside consultants](teachers-prefer-colleague-led-professional-learning.md) — the general claim this finding bears on, with the studies behind it
+
+- [Reviewed studies describe teachers in mathematics learning communities giving students more of the talk and gaining insight into students' mathematical thinking](plc-participation-changes-teacher-norms-understanding-practice.md) — the general claim this finding bears on, with the studies behind it
 - [Teachers reported providing deep-engagement opportunities at levels similar to or greater than student reports, and about 8 in 10 attributed instruction changes to the network](teacher-reported-engagement-opportunities-increased.md) — related
 - [External partners played the central role in forming and running implementation networks, with most principal interaction directed at partners rather than other schools](external-partners-central-to-network-function.md) — related
 - [In selected Chicago schools, external partners sparked documented improvements in instruction, parent involvement, or school climate](partners-sparked-positive-changes-despite-limited-influence.md) — related

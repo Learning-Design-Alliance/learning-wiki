@@ -46,5 +46,5 @@ Posthoc moderator analysis comparing the 7 studies using the Classroom Organizat
 Problems in the article itself, found on checking this page against it: The conclusion that all 12 studies favoured treatment contradicts the printed effect-size range (-0.05 to 1.74). Qbetween = .07 (df 1) is printed with p = .54, the same p as for Q = .38; it would be about .79. In Table 2 the 'Other' SE (.29) does not match its z (6.36).
 
 ## Related Claims
-- [Teachers' universal classroom management practices significantly reduce problem classroom behavior (mean classroom ES = 0.80, ICC=.05)](universal-classroom-management-reduces-problem-behavior.md) — a broader claim this one bears on
+- [Classroom management programmes reduce disruptive behaviour on average, but the size ranges from large in one review to small in randomised trials, and one large trial finds no reliable effect](universal-classroom-management-reduces-problem-behavior.md) — a broader claim this one bears on
 - [Effect sizes across classroom management studies are homogeneous, with no significant moderator variability](homogeneous-effect-sizes-classroom-management.md) — related

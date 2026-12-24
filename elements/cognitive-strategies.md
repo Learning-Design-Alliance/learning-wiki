@@ -89,8 +89,8 @@ Strategy instruction improves learning most when strategies are taught explicitl
 
 ## The evidence by question
 
-- *Does explicitly teaching learners cognitive and self-regulatory strategies (elaboration, organisation, monitoring) improve their achievement, and what kind of training works best?* [Strategy Instruction Improves Academic Performance](../claims/strategy-instruction-improves-academic-performance.md) [+S]
-- *When learners choose their own study strategies, do they choose the ones that work?* [Learners underuse effective learning strategies such as spacing and retrieval practice](../claims/learners-underuse-effective-learning-strategies.md) [+M]
+- *Does explicitly teaching learners cognitive and self-regulatory strategies (elaboration, organisation, monitoring) improve their achievement, and what kind of training works best?* [Training school students in self-regulated learning has a medium average effect across performance, strategy use and motivation combined](../claims/strategy-instruction-improves-academic-performance.md) [+S]
+- *When learners choose their own study strategies, do they choose the ones that work?* [Most surveyed undergraduates say they test themselves, but many also reread and cram, about half do not space their study, and few quiz themselves in order to learn](../claims/learners-underuse-effective-learning-strategies.md) [+M]
 
 ## Related Elements
 - [Think-Aloud](think-aloud.md) — the primary method for making strategies visible during instruction

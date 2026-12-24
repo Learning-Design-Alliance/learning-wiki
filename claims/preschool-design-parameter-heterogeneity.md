@@ -47,4 +47,4 @@ Meta-analytic integration (Stage 2) of design parameters estimated from the Germ
 ## Related Claims
 - [Effects of game-based learning in STEM education vary substantially across studies, with prediction intervals spanning trivial-to-negative through very strong effects](games-stem-substantial-heterogeneity-prediction-intervals.md) — related
 - [Effects of AI literacy interventions vary considerably across contexts, with most variance between studies (71.361%) and a wide prediction interval](ai-literacy-intervention-effects-highly-heterogeneous.md) — related
-- [Annual academic growth varies considerably across domains, grade levels, and school types in Germany, implying the same intervention effect would be judged differently by target outcome and population](german-growth-benchmark-heterogeneity.md) — related
+- [Annual academic growth varies considerably across domains, grade levels, and school types in Germany, implying the same intervention effect would be judged differently by target outcome and population](growth-benchmarks-heterogeneous-across-domains-grades-school-types.md) — related

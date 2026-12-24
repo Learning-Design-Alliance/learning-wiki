@@ -41,8 +41,9 @@ The review's synthesis of intervention studies concludes that "relationship-enha
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students of treatment teachers perceived more positive relationships with their teachers (Cohen's d = 0.82)](spt-induction-raises-student-tsr-positivity.md) — the general claim this finding bears on, with the studies behind it
 - [Students with EBPs perceive positive dyadic TSR dimensions more strongly than their teachers do, and may perceive their relationships as ambivalent](student-teacher-tsr-perception-discrepancies-ebp.md) — related
 - [Teacher support is among the strongest predictors of school belonging](teacher-support-strongest-predictor-school-belonging.md) — related
 - [Social support factors (parent, peer, teacher) are among the themes associated with adolescent school belonging](social-support-themes-school-belonging.md) — related

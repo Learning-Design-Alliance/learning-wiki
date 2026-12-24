@@ -3,13 +3,13 @@ type: claim
 title: In secondary school students, breaks with green views or walks in larger green spaces improve attention performance
 description: In secondary school students, breaks with green views or walks in larger green spaces improve attention performance
 id: green-exposure-secondary-school-attention
+aliases: [green-classroom-views-boost-concentration]
 status: review
 generated:
   by: "process:wiki-ingest"
   at: 2026-10-21
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-11
 sources:
   - id: lucia-mason-2022
     resource: "https://doi.org/10.1007/s10648-021-09631-8"
@@ -27,17 +27,26 @@ sources:
     i: 2
     kind: review
     rigour: 3
+  - id: kuo-m-2019
+    title: Kuo M 2019
+    q: 2
+    i: "?"
+    kind: review
+    rigour: 2
 ---
 
 # In secondary school students, breaks with green views or walks in larger green spaces improve attention performance
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q3` · `i2` medium
-> **Currency** · newest study 2022 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+> **Evidence** · 2 studies (3 entries) · 2 review `r2`–`r3` · `q2`–`q3` · `i2` medium
+> **Currency** · newest study 2022 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
+
 `q3 i?` A review reports that Li and Sullivan (2016) found attentional performance after a break was significantly higher in the classroom with a green window view than in the no-window and built-view conditions combined, which did not differ from each other. [→ Lucia Mason 2022](#lucia-mason-2022)
 `q3 i2` Wallner et al. (2018) found greater d2-R accuracy and time scores after the large urban park than the small park (g = 0.74) and forest (g = 0.90). [→ Lucia Mason 2022 (2)](#lucia-mason-2022-2)
+
+`q2 i?` Students randomly assigned to classrooms with views of greenery perform better on concentration tests than students assigned to built views or windowless classrooms. [→ Kuo M 2019](#kuo-m-2019)
 
 ## Evidence
 
@@ -61,12 +70,23 @@ Within-subjects experiment with N = 64 Austrian students aged 16–18 comparing 
 
 > "Greater scores (accuracy and time) in the d2-R test after returning from the larger park than the small urban park (0.74a) and forest (0.90a)"
 
+### Kuo M 2019
+
+Kuo M, Barnes M and Jordan C (2019) Do Experiences With Nature Promote Learning? Converging Evidence of a Cause-and-Effect Relationship. Front. Psychol. 10:305. https://doi.org/10.3389/fpsyg.2019.00305
+
+`q2 · i?` · `review · r2`
+
+The review reports an experimental study in which random assignment to classroom views was used; students with "views of greenery perform better on concentration tests" than those with built views or no windows. Attributed to Li and Sullivan (2016).
+
+> "Students randomly assigned to classrooms with views of greenery perform better on concentration tests than those assigned to purely "built" views or windowless classrooms (Li and Sullivan, 2016)."
+
 ## Discussion
 
 
+
 ## Related Claims
+
 - [In elementary school students, short-term green breaks restore attention and working memory, but did not improve inhibition in the two studies that measured it](green-breaks-elementary-attention-restoration.md) — related
-- [Classroom views of greenery improve children's concentration compared with built views or windowless classrooms](green-classroom-views-boost-concentration.md) — possibly the same claim (merge candidate)
 - [Research reviewed in a WestEd brief links natural light to better mood, concentration and sleep, and window views of green space to better test performance and faster recovery from stress](daylight-green-views-benefit-students.md) — related
 - [Nature exposure relieves stress in learners, including experimentally demonstrated reductions in heart rate and self-reported stress](nature-exposure-reduces-learner-stress.md) — related
 - [Physical environment elements — sunlight, nature views, temperature, and lighting — affect learning](physical-environment-affects-learning.md) — a broader claim this one bears on
@@ -79,3 +99,4 @@ Within-subjects experiment with N = 64 Austrian students aged 16–18 comparing 
 - [Effects on sustained/selective attention are mixed across studies, with benefits in some green settings but no effect in others regardless of exposure duration](sustained-selective-attention-mixed-nature-effects.md) — related
 - [Classroom physical activity breaks show strong evidence of improving sustained attention in university students](pa-breaks-sustained-attention-university-strong-evidence.md) — related
 - [Cognitive performance on the d2 test does not differ between natural and classroom environments in children](no-cognitive-performance-difference-natural-classroom-d2.md) — reports the opposite
+- [In English primary schools, pupils' yearly progress is associated with the physical features of their classrooms](classroom-design-affects-learning-progress.md) — a broader claim this one bears on

@@ -57,8 +57,9 @@ Theme summary from Section 4.2 of the speed-dating study; teachers reacted negat
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students working with a human partner reported more collaboration and social presence than students working with only an AI partner or alone](human-pairing-highest-collaboration-social-presence.md) — the general claim this finding bears on, with the studies behind it
 - [EdTech messaging about AI over-emphasizes individual, cognitive learning while curricular frameworks emphasize social, contextual learning](edtech-ai-messaging-individual-vs-social-curricula.md) — related
 - [Teachers' engagement growth was negotiated through balancing challenges and cognitive load, with some experiences of strain and isolation](ai-pd-cognitive-strain-isolation.md) — related
 - [Students hesitated to share learning data except with their own teachers, while teachers insisted on data access for instruction and feared selective sharing by low-performing students would undermine the system's usefulness](data-sharing-hesitation-versus-teacher-access.md) — related

@@ -45,6 +45,8 @@ Qualitative classroom-observation finding from the mobile section (section B) re
 Problems in the article itself, found on checking this page against it: Table 5 prints p = 0.017 for total scores 78 (SD 10.5, n = 20) against 84 (SD 9, n = 18); these give t of about 1.88 and a two-sided p of about 0.07 (one-sided 0.03), so the printed p cannot be reproduced.
 
 ## Related Claims
+
+- [Teachers perceive their role shifting from knowledge transmitters to facilitators, co-investigators, and ethical supervisors of AI use](teacher-role-shift-facilitator-ethical-supervisor.md) — the general claim this finding bears on, with the studies behind it
 - [A course section using 3G mobile devices averaged higher total course scores (84 against 78) than a parallel section without them](mobile-3g-use-higher-achievement-scores.md) — related
 - [Students in a course section using 3G mobile devices were observed to be more active and involved than students in a parallel section without them](mobile-use-increases-classroom-engagement.md) — related
 - [Mobile-3G classroom use increased communication between students and between instructor and students, including course-related instant messaging during lectures](mobile-use-increases-student-instructor-interactions.md) — related

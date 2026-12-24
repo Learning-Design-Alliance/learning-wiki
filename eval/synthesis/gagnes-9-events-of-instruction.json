@@ -153,6 +153,102 @@
         [
           "audience-prior-knowledge-determines-information-density",
           "+"
+        ],
+        [
+          "high-prior-knowledge-learners-benefit-from-low-assistance",
+          "+"
+        ],
+        [
+          "expertise-reversal-redundancy-retention",
+          "+"
+        ],
+        [
+          "year6-auditory-only-transfer-advantage-magnetism",
+          "+"
+        ],
+        [
+          "no-expertise-reversal-context",
+          "-"
+        ],
+        [
+          "ivr-signaling-prior-knowledge-cognitive-load-interaction",
+          "+"
+        ],
+        [
+          "full-width-spaces-stronger-facilitation-low-proficiency-readers",
+          "~"
+        ],
+        [
+          "ivr-signaling-interaction-null-motivation-performance",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "behavioural-objectives-prior-presentation-improve-mathematics-performance",
+      "question": "Does telling learners the lesson's objectives beforehand raise their achievement?",
+      "members": [
+        [
+          "prior-objectives-raise-literature-achievement",
+          "+"
+        ],
+        [
+          "bob-pict-similar-achievement",
+          "+"
+        ],
+        [
+          "single-event-removal-no-achievement-effect",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "activation-improves-learning",
+      "question": "Does an activity that surfaces prior knowledge before instruction improve learning compared with starting directly?",
+      "members": [
+        [
+          "prior-knowledge-activation-little-effect-on-retention",
+          "-"
+        ],
+        [
+          "ai-warmups-activate-prior-knowledge-solution-generation",
+          "~"
+        ],
+        [
+          "prior-knowledge-questions-improve-reading-comprehension",
+          "+"
+        ],
+        [
+          "prior-knowledge-activation-raises-english-achievement",
+          "+"
+        ],
+        [
+          "knowledge-relevance-and-level-moderate-activation-effects",
+          "~"
+        ],
+        [
+          "pbl-discussion-prior-to-text-increases-free-recall",
+          "+"
+        ],
+        [
+          "topic-preparation-highest-listening-scores",
+          "~"
+        ],
+        [
+          "activation-techniques-outcome-distribution-88-instances",
+          "~"
+        ],
+        [
+          "openers-benefit-partial-understanding-students",
+          "~"
+        ],
+        [
+          "problem-analysis-facilitates-text-recall",
+          "+"
+        ],
+        [
+          "prior-knowledge-text-connections-related-to-growth",
+          "+"
         ]
       ]
     }

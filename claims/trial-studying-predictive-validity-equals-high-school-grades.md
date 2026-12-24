@@ -44,8 +44,9 @@ Comparison of dependent correlations in the subsample of applicants with Dutch s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [High school GPA predicts four-year college graduation more strongly than achievement test scores among Chicago graduates](hsgpa-predicts-college-graduation-more-than-tests.md) — the general claim this finding bears on, with the studies behind it
 - [High school mean grades uniquely explain more variance in first-year achievement than the trial-studying test, though the two predictors share substantial explained variance](hsmg-larger-unique-contribution-shared-variance-trial-studying.md) — related
 - [In a high-stakes selection procedure, the trial-studying test is the best predictor of first-year academic performance among the admission tests, with moderate to large predictive validity](trial-studying-test-best-predictor-first-year-performance.md) — related
 - [Including MCAT scores in admissions composites does not improve prediction of overall academic performance compared with composites excluding MCAT](mcat-no-incremental-validity-academic-performance.md) — related

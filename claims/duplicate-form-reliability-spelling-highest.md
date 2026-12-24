@@ -44,7 +44,8 @@ Reliability analysis of the main data from 121 pupils tested in duplicate forms 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Alpha of knowledge tests is substantially related to the number of items in the test](knowledge-test-alpha-test-length.md) — the general claim this finding bears on, with the studies behind it
 - [Correlations between two forms of the same test (up to 0.94, averaging 0.83 in Colvin's data) far exceed between-test correlations, casting doubt that different 'general intelligence tests' measure the same element](same-form-correlations-exceed-between-test.md) — a broader claim this one bears on
 - [Test-retest correlations of memory span are low, questioning the validity of a single memory span test](low-memory-span-retest-correlations.md) — related

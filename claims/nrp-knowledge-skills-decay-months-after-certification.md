@@ -62,15 +62,18 @@ In the randomized controlled trial of booster modalities (N = 44 family medicine
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Procedural skill performance declines in nearly all students within 3 to 6 months regardless of teaching method](skill-decline-nearly-all-students.md) — the general claim this finding bears on, with the studies behind it
+
+- [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](substantial-skill-loss-with-nonuse.md) — the general claim this finding bears on, with the studies behind it
 - [Family medicine residents given a supervised hands-on booster made fewer life-supporting skill errors at follow-up than the video-booster and control groups combined](hands-on-booster-fewer-life-supporting-errors.md) — related
 - [There is not enough evidence that e-learning interventions prevent neonatal resuscitation knowledge and performance decay in already-certified providers](insufficient-evidence-elearning-prevents-nrp-decay.md) — related
 - [Just-in-time e-learning boosters immediately before procedures improved neonatal intubation knowledge and some performance measures](jit-elearning-booster-improves-intubation-knowledge-performance.md) — related
 - [Self-reported confidence increased after e-learning boosters but did not relate to knowledge or performance](confidence-increases-unrelated-to-nrp-performance.md) — related
 - [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skill decay was found 4–6 months after training](hbb-simulation-reduced-mortality-skill-decay.md) — related
 - [Frequent brief on-site Helping Babies Breathe simulation training was associated with a significant decrease in 24-hour neonatal mortality in a Tanzanian before–after study](hbb-simulation-training-reduced-24h-neonatal-mortality.md) — related
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md) — related
 - [Airway management skills decay significantly after training in both simulation-based and non-simulation based groups, with between-group differences no longer evident at follow-up](airway-skill-decay-both-training-groups.md) — related
 - [Simulation-based mock code training was associated with increased pediatric resuscitation survival rates, from 33% to 50% within one year](mock-code-training-pediatric-survival-increase.md) — related
 - [Six months after receiving both a lecture and a dramatization on the cardiac cycle, in opposite orders, two groups of medical students showed no significant loss from their immediate posttest scores](dramatization-six-month-retention-equal-groups.md) — related

@@ -44,8 +44,9 @@ Cross-sectional observational study of 310 congress delegates (114 novices, 49 b
 
 ## Discussion
 
-
 ## Related Claims
+
+- [HFPS assessment scores showed moderate-to-strong concurrent criteria validity distinguishing early trainees from faculty, but predictive validity was low and discrimination between training levels was inconsistent](hfps-concurrent-validity-predictive-low.md) — the general claim this finding bears on, with the studies behind it
 - [Simulator completion time correlates negatively with endoscopy experience, supporting criterion validity](endonix-criterion-validity-experience-correlation.md) — related
 - [Perceived task load on the NASA-TLX is higher for novices than beginners and experienced endoscopists](endonix-nasa-tlx-higher-novices.md) — related
 - [A phantom-model test significantly discriminates between novice and experienced colonoscopists, with completion rates varying by case difficulty](phantom-colonoscopy-test-discriminates-experience-groups.md) — related

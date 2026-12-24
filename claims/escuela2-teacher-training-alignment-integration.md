@@ -43,8 +43,9 @@ Second-hand citation from the discussion section; the article reports this findi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teachers receiving 11 or more hours of training on integrating digital content report almost double the reliance on software and the Internet compared with untrained teachers](pd-integration-training-doubles-reliance.md) — the general claim this finding bears on, with the studies behind it
 - [Physicians engage in SDL programs more when they perceive the content as useful and relevant to their clinical practice](perceived-content-relevance-drives-sdl-engagement.md) — a broader claim this one bears on
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Course-integrated implementations of active learning more often reported sustained skill development, while one-off sessions more often reported engagement and perceived relevance gains](course-integrated-vs-one-off-outcome-patterns.md) — related

@@ -62,8 +62,9 @@ Repeated-measures analysis of CMERS oral reading fluency passages administered b
 
 ## Discussion
 
-
 ## Related Claims
+
+- [No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects](tier2-moderators-not-significant.md) — the general claim this finding bears on, with the studies behind it
 - [Tier2 Response Rates No Schedule Differences](tier2-response-rates-no-schedule-differences.md)
 - [All three schedule groups improved significantly in word identification and oral reading fluency over the course of first grade](all-groups-improved-word-reading-orf.md) — related
 - [Extended-schedule students completed significantly more Read Well units but covered significantly fewer units per session than concentrated and distributed groups](extended-schedule-coverage-units-per-session.md) — related

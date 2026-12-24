@@ -62,8 +62,9 @@ Same qualitative theme, instructor sub-theme. Students valued structured pre-sim
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Perceived stress decreases from the first to the second simulation in both groups, while presence remains stable and group-equal](perceived-stress-decreases-across-simulations.md) — the general claim this finding bears on, with the studies behind it
 - [High-fidelity simulation serves as an alternative learning environment for male nursing students with limited hospital access and prepares them for real-world clinical practice](hfs-alternative-learning-environment-limited-clinical-access.md) — related
 - [Male nursing students report that mannequin-based simulation bridges the gap between theoretical knowledge and practical application in maternal-newborn nursing education](hfs-bridges-theory-practice-male-nursing-students.md) — related
 - [Male nursing students report developing proficiency in essential obstetric procedures through high-fidelity simulation](hfs-develops-essential-obstetric-skills.md) — related

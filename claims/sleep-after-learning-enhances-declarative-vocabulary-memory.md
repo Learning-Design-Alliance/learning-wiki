@@ -43,11 +43,12 @@ The article reports two experiments with high school students learning vocabular
 
 ## Discussion
 
-
 ## Learner Variables
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Sleep in the retention interval after learning reduces forgetting of declarative memories compared with wakefulness](sleep-after-learning-reduces-forgetting.md) — the general claim this finding bears on, with the studies behind it
 - [The sleep effect on declarative vocabulary memory is independent of time of day and of interference during retention](sleep-effect-independent-of-time-of-day-and-interference.md) — a broader claim this one bears on
 - [TMR enhances declarative memory after one night of sleep across paradigms, though some recent studies did not replicate the effect](tmr-enhances-declarative-memory.md) — related
 - [A night of sleep improves auditory declarative memory in early adolescents, with a 20.6% advantage in paired-associate recall over an equal interval without sleep](sleep-improves-declarative-memory-adolescents.md) — related

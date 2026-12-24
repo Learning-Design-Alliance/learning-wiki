@@ -62,8 +62,9 @@ LSA of the control class's student-instructor interaction found significant QR->
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students' critical examination of AI-generated outputs increased across learning cycles, though unevenly, with some participants continuing to seek confirmation from AI](critical-evaluation-of-ai-outputs-increased-unevenly.md) — the general claim this finding bears on, with the studies behind it
 - [Students questioning an LLM course agent tended to repeat the same kind of question, and only 3.92% of coded interactions reached higher-order thinking](lower-order-self-transition-lock.md) — related
 - [Only the Collaborator group shows a complete significant sequential metacognitive chain from orientation through elaboration; the Replacement Tool group shows only self-loops](lsa-complete-chain-collaborator-only.md) — related
 - [Transitions among higher-order collaborative behaviors were observed from pre-test to post-test after role design in human-GAI collaboration, among 58 students in 16 teams with no comparison group](role-design-facilitates-higher-order-behavior-transitions.md) — related

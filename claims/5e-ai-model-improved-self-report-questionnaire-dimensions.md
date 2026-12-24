@@ -43,8 +43,9 @@ Self-report questionnaire (10 items, 5-point Likert; Cronbach's α = 0.924, S-CV
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The 5E and related models significantly improve student motivation outcomes (g = 0.24)](5e-model-improves-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students taught with the 5E+AI model scored significantly higher on a medical knowledge test than the previous semester's lecture-taught cohort](5e-ai-model-improved-medical-knowledge-test-scores.md) — related
 - [Medical students taught with the 5E+AI model had significantly higher classroom participation scores than the previous semester's lecture-taught cohort](5e-ai-model-improved-participation-scores-medical-students.md) — related
 - [Medical students taught with the 5E+AI model scored significantly higher on science communication projects than the previous semester's lecture-taught cohort](5e-ai-model-improved-science-communication-project-scores.md) — related

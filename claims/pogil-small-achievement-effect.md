@@ -41,6 +41,18 @@ Random-effects meta-analysis of 20 studies (Npogil = 2599, Ncontrol = 5277) usin
 
 > "POGIL had a small but statistically significant effect on student achievement measures with an overall positive effect size [g+ = 0.29, 95% CI = 0.15 to 0.43, Fig 2]"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does guided-inquiry group work (POGIL) raise achievement and pass rates over lecture?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 quant-synthesis), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Walker L 2017](https://doi.org/10.1371/journal.pone.0186203) | q3 · quant-synthesis · r2 | i1 | this claim; [Students in POGIL classrooms have roughly twice the odds of passing a course as students i](pogil-doubles-course-pass-odds.md) (supports) |
+| Maureen C. Roller 2015 | q2 · causal · r1 | i? | [Final course grades did not differ significantly between POGIL participants and non-partic](pogil-final-course-grade-no-significant-difference.md) (counts against) |
+| [Cheng-Han Yu and Angela Ebeling 2026](https://doi.org/10.48550/arxiv.2606.08660) | q2 · causal · r1 | i? | [POGIL-style and lecture-based instruction produced comparable Bayes' theorem final-exam pe](pogil-lecture-comparable-bayes-exam-performance.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: Some printed statistics cannot be right: the chemistry effect g = 0.22 is given a 95% CI of -0.024 to 0.414 (includes zero) with p = 0.028, probably a sign misprint for 0.024; and Q = 16.32 for six training studies is given df = 15 where 5 is expected.
 

@@ -43,7 +43,8 @@ Item-level analysis of the 13-skill checklist (Table 4) in the randomized trial:
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80 across four studies), with very wide variation between studies](flipped-classroom-procedural-skills-medical-education.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped classroom residents more often recognize acute pulmonary embolism and provide circulatory support with heparin during crisis simulation, with no group differences on the other four checkpoints](fc-crisis-response-checkpoints-partial.md) — a narrower finding that bears on this claim
 - [Hemodialysis nurses trained with a flipped classroom rated their self-directed learning higher than nurses taught by lecture, on self-management, motivation, learning plans and active learning](fc-improves-self-learning-ability-hemodialysis-nurses.md) — related

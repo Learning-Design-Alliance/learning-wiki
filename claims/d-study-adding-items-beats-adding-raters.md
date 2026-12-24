@@ -62,8 +62,9 @@ D Study for the SCI dimension (Figure 10). The article reports absolute reliabil
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Alpha of knowledge tests is substantially related to the number of items in the test](knowledge-test-alpha-test-length.md) — the general claim this finding bears on, with the studies behind it
 - [Standard errors of measurement show precision insufficient for most decisions: SEM Δ for SCI is about 0.35 (95% CI ±0.70), making criterion-referenced SCI decisions very difficult to defend](sem-shows-insufficient-precision-fasci.md) — related
 - [Scores on FASCI, a five-item open-ended scenario measure of STEM teacher strategic knowledge, fall well below the 0.80 reliability target (alpha 0.62 and 0.51), and doubling the items is estimated not to reach it](fasci-cronbach-alpha-below-target.md) — related
 - [In the G Study, most observed-score variance lies in the person-by-item interaction for FA (~60%) and in the items themselves for SCI (42%)](g-study-variance-items-dominate-error.md) — related

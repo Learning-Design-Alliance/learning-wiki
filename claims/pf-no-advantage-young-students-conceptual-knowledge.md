@@ -43,8 +43,9 @@ Two-factor ANOVA in a quasi-experimental classroom study of 228 fifth graders le
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PS-I effects vary by grade level: slightly negative for 2nd–5th graders (g = −0.09) and positive for older groups, though not rising steadily](psi-effect-increases-with-grade-level.md) — the general claim this finding bears on, with the studies behind it
 - [Productive Failure did not beat direct instruction for 10th graders learning social science research methods: direct instruction did better in one quasi-experimental study and the two did not differ in the other](pf-effect-not-replicated-non-stem-research-methods.md) — related
 - [Observing the complete problem-solving-and-failing process (VF-process) was more effective for conceptual knowledge acquisition than generating one's own failed solutions (PF) prior to instruction](vf-process-outperforms-pf-conceptual-knowledge.md) — related
 - [PF students outperformed direct-instruction students on conceptual understanding and transfer without compromising procedural fluency](pf-outperformed-di-variance-conceptual-transfer.md) — reports the opposite

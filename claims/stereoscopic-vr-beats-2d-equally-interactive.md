@@ -41,8 +41,9 @@ Quantitative study (Spring 2020) in which 61 adults were randomly assigned to HM
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — the general claim this finding bears on, with the studies behind it
 - [Background knowledge in biology was associated with greater improvement in cell and translation drawings](background-knowledge-moderates-vr-learning.md) — related
 - [Smartphone stereoscopic VR, video, and static 2D image treatments produce no significantly different pre-post gains on electric field direction questions in freshman electrostatics](no-significant-gain-differences-vr-video-images.md) — related
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related

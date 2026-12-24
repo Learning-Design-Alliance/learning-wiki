@@ -44,8 +44,9 @@ Performance was assessed after training with a video-recorded simulation-based a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual simulations and mannequins or real persons show no significant difference in fostering clinical reasoning, but the evidence is inconclusive](vs-mannequin-rp-no-difference-clinical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Desktop VR and face-to-face simulation produce no significant difference in biophysiological stress responses (systolic blood pressure and heart rate)](desktop-vr-similar-biophysiological-stress-to-face-to-face-simulation.md) — related
 - [Desktop VR and face-to-face simulation produce no significant difference in confidence levels for managing clinical deterioration](desktop-vr-similar-confidence-to-face-to-face-simulation.md) — related
 - [Desktop VR and face-to-face simulation with simulated patients produce no significant difference in psychological stress responses during team training for clinical deterioration](desktop-vr-similar-psychological-stress-to-face-to-face-simulation.md) — related

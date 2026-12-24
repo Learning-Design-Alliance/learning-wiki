@@ -83,7 +83,9 @@ Independent-samples t-test on immediate post-test scores "indicated that the dif
 Problems in the article itself, found on checking this page against it: The paired tests in Tables 3 and 4 are described as the experimental group (n=99) but use all 197 students; t=2.734 (df=196, p<.05) is reported as "not significant" though it is a significant decrease. The pre-test t=.101 is printed with p<.05.
 
 ## Related Claims
-- [Dynamic assessment had a statistically significant immediate effect on EFL reading comprehension, with a large eta squared of 0.215](dynamic-assessment-immediate-effect-large-eta-squared.md) — related
+
+- [G-DA instruction improved L2 writing performance: the experimental group outperformed the control group on the posttest](gda-outperformed-control-writing-posttest.md) — the general claim this finding bears on, with the studies behind it
+- [EFL students' reading comprehension scores rose significantly from before to immediately after dynamic assessment (eta squared 0.215), a gain within one group rather than a comparison with a control group](dynamic-assessment-immediate-effect-large-eta-squared.md) — related
 - [Iranian intermediate EFL learners taught through dynamic assessment outperformed a non-dynamically taught control group on a reading comprehension post-test](da-outperformed-nda-reading-comprehension-posttest.md) — possibly the same claim (merge candidate)
 - [The dynamic assessment group showed a statistically significant pretest-to-posttest gain in reading comprehension with a large effect size](da-group-significant-pretest-posttest-gain-reading.md) — related
 - [Presentation strategy instruction produces significantly higher reading comprehension post-test scores than ordinary strategy-based instruction for Iranian intermediate EFL learners](presentation-strategy-improves-efl-reading-comprehension.md) — related

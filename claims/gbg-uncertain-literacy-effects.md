@@ -44,8 +44,9 @@ WWC synthesis of two studies (Humphrey et al., 2018, Hodder Group Reading Test, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SWPBIS training showed no significant effect on school-level third- and fifth-grade math and reading proficiency gains](swpbis-no-significant-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Dual language programs showed uncertain effects on science achievement](dual-language-programs-uncertain-science-effects.md) — related
 - [Good Behavior Game improves student behavior, with a pooled effect size of 0.91 across 10 studies meeting WWC standards](gbg-improves-student-behavior.md) — related
 - [Good Behavior Game shows uncertain effects on intrapersonal competencies, with a pooled effect size of 0.14 that is not statistically significant](gbg-uncertain-intrapersonal-effects.md) — related

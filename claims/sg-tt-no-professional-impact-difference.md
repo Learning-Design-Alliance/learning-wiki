@@ -45,7 +45,7 @@ Kirkpatrick level 3 self-report outcome of the randomized trial; Table 4 prints 
 
 
 ## Related Claims
-- [Adding instructor-standardized debriefing to a serious-game session did not improve learning efficacy beyond traditional teaching in this trial](sg-debriefing-no-added-efficacy.md) — related
+- [A serious-game session followed by a debriefing gave nursing students learning results similar to traditional teaching; the trial did not test the debriefing separately](sg-debriefing-no-added-efficacy.md) — related
 - [Nursing students report significantly greater satisfaction and motivation after serious-game simulation than after traditional teaching](sg-greater-satisfaction-motivation.md) — related
 - [No significant difference in deterioration-detection clinical reasoning between serious-game and traditional teaching groups persists one month after training](sg-vs-tt-no-one-month-sct-difference.md) — related
 - [No significant Group × Time interaction in theoretical knowledge: knowledge gains occurred similarly in high- and medium-fidelity groups](no-group-time-interaction-knowledge-fidelity.md) — related

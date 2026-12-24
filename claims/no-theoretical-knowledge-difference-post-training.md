@@ -43,8 +43,9 @@ Theoretical-knowledge subscore in the same randomized comparison, one week after
 
 ## Discussion
 
-
 ## Related Claims
+
+- [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](boppps-improves-knowledge-examination-scores-vs-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [BOPPPS-CBL group's theoretical knowledge score was significantly lower than the LBL group's six months after training](boppps-cbl-lower-theoretical-score-six-months.md) — related
 - [No significant difference between CBL-FC and LBL groups in theoretical knowledge after intervention](cbl-fc-no-gain-theoretical-knowledge.md) — related
 - [CBL combined with BOPPPS yields higher theoretical knowledge scores than traditional LBL in oral and maxillofacial surgery master's students](cbl-boppps-higher-theoretical-knowledge-scores.md) — reports the opposite

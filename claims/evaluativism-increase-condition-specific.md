@@ -81,11 +81,12 @@ In the NI condition the evaluativism EMM was "just below the nominal significanc
 
 ## Discussion
 
-
 ## Learner Variables
 - [Epistemic Beliefs](../learner-variables/epistemic-beliefs.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Quasi-experimental and experimental interventions can positively change epistemic cognition, but the theory-of-change remains unidentified](interventions-change-epistemic-cognition.md) — the general claim this finding bears on, with the studies behind it
 - [Presenting resolvable scientific controversies significantly increases absolutism only in the NG condition (no sensitization, general approach) and the SI condition (sensitization, infusion approach), via a disordinal interaction](absolutism-increases-ng-si-conditions.md) — related
 - [Essay argumentation scores rose significantly only in the two infusion-approach conditions, but the four conditions did not differ at posttest](evaluativist-argumentation-infusion-without-sensitization.md) — related
 - [Across all experimental groups, absolutism and multiplism declined while evaluativism increased on both topic-specific and domain-specific measures](within-group-change-toward-advanced-beliefs.md) — a broader claim this one bears on

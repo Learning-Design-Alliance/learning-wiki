@@ -62,8 +62,9 @@ Individual-task contrast from the same models. The article reports the increase 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Both Direct Instruction and Modeling conditions improved reader-based text quality relative to control on the individual writing task, with large effect sizes](di-and-modeling-improve-individual-writing-quality-vs-control.md) — reports the opposite
 - [Collaborative and individual writing tasks showed similar patterns of intervention effects on text quality](collaborative-and-individual-tasks-similar-effects.md) — related
 - [No statistically significant difference between Direct Instruction and Modeling effects on writing quality in either individual or collaborative tasks](direct-instruction-versus-modeling-no-difference-writing-quality.md) — reports the opposite

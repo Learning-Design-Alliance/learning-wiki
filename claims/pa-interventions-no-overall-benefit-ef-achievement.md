@@ -43,11 +43,12 @@ Three-level meta-analysis combining EF sub-domains (127 effect sizes, 45 studies
 
 ## Discussion
 
-
 ## Learner Variables
 - [Executive Function](../learner-variables/executive-function.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Chronic physical activity interventions have a significant small-to-medium pooled positive effect on cognitive function in children and adolescents (ES=0.46), with high heterogeneity](chronic-pa-interventions-positive-cognition-youth-pooled-es.md) — the general claim this finding bears on, with the studies behind it
 - [Executive functions in childhood benefit from moderate-to-vigorous intensity and aerobic physical activity interventions](mvpa-aerobic-pa-benefits-executive-functions.md) — reports the opposite
 - [Physical activity interventions in childhood improve fluid intelligence with a small summary effect, based on moderate-certainty evidence](pa-interventions-improve-fluid-intelligence-childhood.md) — related
 - [Physical activity interventions in childhood improve working memory with a small summary effect, based on very low-certainty evidence](pa-interventions-improve-working-memory-childhood.md) — reports the opposite

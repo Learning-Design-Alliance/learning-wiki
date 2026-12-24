@@ -62,8 +62,9 @@ Experiment 4 (40 Year 8 students, four groups) replicated the similar-problem sp
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Worked examples show positive average effects on learning, but findings about their effects on transfer are mixed and depend on specific instructional practices](worked-example-transfer-effects-inconclusive.md) — the general claim this finding bears on, with the studies behind it
 - [Studying worked examples improves novices' algebra performance on problems with the same structure as the examples](worked-examples-improve-math-performance.md) — possibly the same claim (merge candidate)
 - [Worked examples reduce unnecessary search for novices.](worked-examples-reduce-novice-search.md) — a broader claim this one bears on
 - [Worked example groups made fewer mathematical errors on similar test problems than conventional problem groups](worked-examples-fewer-errors-similar-problems.md) — related

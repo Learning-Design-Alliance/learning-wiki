@@ -43,8 +43,9 @@ Comparison of the basic group (videos only) and the individual group (videos plu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Questions interpolated between video lecture segments improve subsequent test performance and reduce mind wandering](interpolated-questions-improve-video-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Students instructed to prepare in collaborative dyads during the self-study phase of an inverted classroom achieve higher knowledge-test scores than students instructed to prepare individually](dyadic-self-study-beats-individual-inverted-classroom.md) — related
 - [Immediately after zone 1 training, competence did not differ significantly between groups despite 100% vs 84% competence](zone0-iv-cpr-competence-immediate-nonsignificant.md) — related
 - [Higher germane load and lower extraneous load mediate the effect of instructional guidance on conceptual knowledge](cognitive-load-mediates-guidance-effect.md) — related

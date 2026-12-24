@@ -43,8 +43,9 @@ Problem-order analysis in Experiment 1 among the 53 subjects correct on the wate
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Introductory students can reproduce a just-studied solved isomorphic problem yet still fail to transfer that learning to a three-step isomorphic quiz problem](reproduction-does-not-imply-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Accuracy on curvilinear motion predictions showed a gender effect, stronger for the ball problem than for the water problem](gender-effect-curved-tube-predictions.md) — related
 - [Subjects who solved the familiar problems correctly justified their erroneous abstract-problem responses by citing irrelevant dynamic properties such as speed, curvature, and substance](irrelevant-dynamic-justifications-for-impetus-errors.md) — related
 - [Providing two familiar problems (water and curved-barrel rifle) still produced more accurate predictions for familiar than abstract problems but no transfer](two-familiar-exemplars-still-no-transfer.md) — possibly the same claim (merge candidate)

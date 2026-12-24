@@ -82,8 +82,9 @@ The article's summary sentence for the clinical practice quality audit states th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of simulation-based laparoscopic training argues it has the potential to increase patient safety, citing fewer operating-room errors by trained residents](simulation-training-contributes-to-patient-safety.md) — the general claim this finding bears on, with the studies behind it
 - [NAs reported higher teaching satisfaction after DBSS than after traditional teaching](dbss-higher-teaching-satisfaction-than-tt.md) — related
 - [In one group of 43 practicing nurse anesthetists, core anesthesia nursing skill scores were higher after defect-based scenario simulation than after the traditional teaching that preceded it](dbss-improves-na-core-skill-scores.md) — related
 - [A scoping review of 30 studies concludes that simulation-based education improves paediatric undergraduate clinical reasoning, procedural skills and confidence, though it pooled no results and some studies found no advantage over the comparison](sbe-consistently-improved-paediatric-ume-outcomes.md) — a broader claim this one bears on

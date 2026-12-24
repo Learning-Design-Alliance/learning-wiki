@@ -39,7 +39,7 @@ Based on its findings, the review forwards recommendations for future inquiry, "
 ## Claims
 
 - [Across 88 investigated techniques, prior knowledge activation showed positive comprehension outcomes in 51 instances, negative in 15, neutral in 8, and mixed in 8](../claims/activation-techniques-outcome-distribution-88-instances.md) [+W]
-- [The relevance and level of students' knowledge moderates activation effectiveness: mobilizing irrelevant information impaired comprehension, while open-ended mobilization benefited students with lower topic knowledge more](../claims/knowledge-relevance-and-level-moderate-activation-effects.md) [~W]
+- [A review citing one study reports that open-ended mobilization lets students activate loosely connected concepts freely, while perspective taking activates one particular schema](../claims/knowledge-relevance-and-level-moderate-activation-effects.md) [~W]
 - [Misconceptions were addressed in nine reviewed articles, all in science, via augmented activation, refutation texts, or analogical reasoning, though one study found activating inaccurate information may not be detrimental](../claims/misconception-addressing-techniques-science-review.md) [~W]
 - [The effectiveness of open-ended prompts varies by grade level and collaboration, with individual written prompts not supporting fifth and sixth grade comprehension but peer discussion and older students' use showing positive outcomes](../claims/open-ended-prompts-effectiveness-varies-grade-collaboration.md) [~W]
 - [Procedural and strategic supports during reading tended to positively affect comprehension compared to no-treatment controls, with exceptions when compared against mobilization](../claims/procedural-strategic-supports-tended-positive-versus-control.md) [+W]

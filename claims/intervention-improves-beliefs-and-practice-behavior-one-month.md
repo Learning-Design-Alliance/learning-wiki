@@ -81,8 +81,11 @@ Behavioral outcome in Study 4 measured with the Deliberate Practice Task; the ef
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A refutation-plus-metacognitive-prompt intervention significantly increases students' use of interleaved practice in self-organized study tasks, including after a delay](refutation-prompt-intervention-increases-self-organized-interleaving.md) — the general claim this finding bears on, with the studies behind it
+
+- [Short growth mindset interventions raised core grades of lower-achieving U.S. ninth graders and raised challenge-seeking among U.S. and Norwegian students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — the general claim this finding bears on, with the studies behind it
 - [Deliberate practice behavior correlates with practice-specific expectancy-value beliefs but not consistently with non-practice-specific beliefs](dpt-correlates-practice-specific-ev-beliefs.md) — related
 - [Face-to-face RE-SB consultation reduces self-downing attitudes and authoritarian attitudes toward students but not low frustration tolerance or school organization attitudes](face-to-face-consultation-reduces-sda-and-aats.md) — related
 - [The wise deliberate practice intervention improved end-of-semester college grades, driven by lower-achievers](wise-intervention-improves-college-grades-study3.md) — related

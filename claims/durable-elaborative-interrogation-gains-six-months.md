@@ -46,6 +46,6 @@ Experiment 2 follow-up: students completed 75-day and 180-day recognition tests 
 
 ## Related Claims
 
-- [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Asking learners why a stated fact is true helps memory in some studies but not others, and evidence from classrooms is limited](elaborative-interrogation-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Elaborative-interrogation students are less confident in their incorrect recognition selections than reading controls, who express great confidence in erroneous answers](elaborative-interrogation-reduces-confidence-in-errors.md) — related
 - [Elaborative interrogation instructions produce better recall and recognition of science facts than reading-for-understanding instructions](elaborative-interrogation-improves-science-fact-learning.md) — related

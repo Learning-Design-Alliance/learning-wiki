@@ -62,8 +62,9 @@ Same randomised trial, reporting mean training trials to proficiency: 5.92 for f
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A meta-analysis of 12 medical simulation studies found proficiency-based progression training reduces procedural errors by 60%, procedure time by 15%, and increases correctly executed steps by 47% versus conventional simulation](pbp-meta-analysis-errors-time-steps.md) — the general claim this finding bears on, with the studies behind it
 - [Time to reach proficiency rises progressively as training deviates from full PBP methodology](training-time-rises-as-pbp-adherence-declines.md) — related
 - [Total PBP training cost crosses the apprenticeship cost-equivalence point at about 25 trainees and saves 110% at 500 trainees](pbp-total-cost-equivalence-point-25-trainees.md) — related
 - [Full PBP robotic training costs nearly 100% more per trainee than apprenticeship training for 12 trainees but becomes cheaper as cohort size grows](pbp-per-trainee-cost-cohort-size.md) — related

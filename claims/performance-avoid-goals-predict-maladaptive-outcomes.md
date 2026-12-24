@@ -44,11 +44,12 @@ Hierarchical regression results (N = 525) with the three goal orientations enter
 
 ## Discussion
 
-
 ## Learner Variables
 - [Achievement Goal Orientation](../learner-variables/achievement-goal-orientation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Children under salient task goals requested help for more unsolved puzzles than children under salient ego goals](task-goal-prompts-more-help-requests-than-ego-goal.md) — the general claim this finding bears on, with the studies behind it
 - [Performance-approach goals are not the strongest predictor of the studied outcomes; their only significant regression prediction is a weak one for test anxiety](performance-approach-goals-weak-predictor.md) — related
 - [Task goal orientation positively predicts academic efficacy and self-regulated learning and negatively predicts avoiding help-seeking](task-goals-predict-adaptive-outcomes.md) — related
 - [Trait test anxiety predicts performance-based goals, and in a path model state anxiety and worry, but not emotionality, link performance-avoidance goals to lower exam performance](test-anxiety-goal-complex-mediation.md) — related

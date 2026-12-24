@@ -19,6 +19,68 @@
           "+"
         ]
       ]
+    },
+    {
+      "hub": "universal-classroom-management-reduces-problem-behavior",
+      "question": "Does a planned, whole-class management approach reduce disruptive behavior and raise engaged time compared with usual practice?",
+      "members": [
+        [
+          "classroom-management-small-significant-effects-g022",
+          "~"
+        ],
+        [
+          "homogeneous-effect-sizes-classroom-management",
+          "~"
+        ],
+        [
+          "comp-no-different-from-other-classroom-management",
+          "~"
+        ],
+        [
+          "effective-classroom-management-engages-students-over-90-percent-of-time",
+          "+"
+        ],
+        [
+          "clear-behavior-expectations-strong-evidence-14-studies",
+          "+"
+        ],
+        [
+          "off-task-behavior-declines-after-training",
+          "+"
+        ],
+        [
+          "cw-fit-increases-on-task-behavior-wills-2018",
+          "+"
+        ],
+        [
+          "cw-fit-reduces-disruptive-behaviors-wills-2016",
+          "+"
+        ],
+        [
+          "coaching-improves-observed-student-behavior",
+          "+"
+        ],
+        [
+          "i-control-reduces-behavior-problems-high-baseline-risk",
+          "~"
+        ],
+        [
+          "distributional-reanalysis-at-risk-decrease",
+          "~"
+        ],
+        [
+          "iy-tcm-no-effect-disruptive-concentration",
+          "-"
+        ],
+        [
+          "cw-fit-positive-effects-student-behavior",
+          "+"
+        ],
+        [
+          "positive-greetings-at-the-door-improve-engagement",
+          "+"
+        ]
+      ]
     }
   ]
 }

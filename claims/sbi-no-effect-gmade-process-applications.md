@@ -52,6 +52,6 @@ The GMADE Process and Applications subtest (30 multiple-choice items) measured o
 - [Story Friends produced no group differences on distal standardized language measures (PPVT-IV, CELF-P)](no-distal-language-effects-ppvt-celf.md) — related
 - [Schema-based instruction significantly improves seventh-grade students' proportional problem solving at posttest compared with business-as-usual instruction](sbi-improves-proportional-problem-solving-posttest.md) — related
 - [The intervention produced no significant group differences on distal problem-solving measures, as the authors predicted because problem solving was not directly taught](no-problem-solving-transfer-gains.md) — related
-- [SBI significantly improves seventh-grade students' general mathematical problem solving (GMADE) relative to business-as-usual instruction, contrary to prior SBI studies](sbi-improves-gmade-general-problem-solving.md) — reports the opposite
+- [Seventh graders taught with SBI scored higher than business-as-usual peers on a general problem-solving test (GMADE) after adjustment for pretest and other covariates (g = 0.32), though unadjusted posttest means were nearly equal](sbi-improves-gmade-general-problem-solving.md) — reports the opposite
 - [SBI does not significantly improve general mathematical problem solving (GMADE) for students with mathematics difficulties, despite a non-negligible effect size](sbi-md-no-gmade-effect.md) — related
 - [SBI effects did not accrue on the ITBS Problem Solving and Data Interpretation measure](sbi-no-itbs-effect.md) — related

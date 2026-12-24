@@ -47,7 +47,7 @@ From the qualitative questionnaire and interview analysis of the main study, 73,
 
 ## Related Claims
 - [Pre-service and future physics teachers show considerable difficulties with special relativity concepts such as proper time, time dilation, reference frames and events](teacher-alternative-conceptions-special-relativity.md) — related
-- [Students remain confused when changes of referential are needed to understand astronomical phenomena such as moon phases, seasons, eclipses and orbital motion around a common centre of mass](referential-change-difficulty-astronomy-students.md) — related
+- [One article, citing earlier literature, names frames of reference as a main cause of students' difficulty interpreting motions in astronomy](referential-change-difficulty-astronomy-students.md) — related
 - [Students attribute bending of light to classical mechanisms such as an invisible mirror](bending-of-light-attributed-to-invisible-mirror.md) — related
 - [Introductory quantum students have difficulty attributing mass or charge to an electron without also ascribing a localized position (classical attribute inheritance)](classical-attribute-inheritance-electrons.md) — related
 - [Students commonly view time as absolute and unaffected by the inertial observer](time-viewed-as-absolute-by-students.md) — related

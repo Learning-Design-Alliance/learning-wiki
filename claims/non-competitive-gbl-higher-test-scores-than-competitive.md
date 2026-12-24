@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Non-competitive game-based learning yielded higher quiz scores than competitive game-based learning
-description: Non-competitive game-based learning yielded higher quiz scores than competitive game-based learning
+title: "Undergraduates who played a non-competitive game scored higher on a quiz than those who played a different, competitive game, so the gap cannot be put down to competitiveness alone"
+description: "Undergraduates who played a non-competitive game scored higher on a quiz than those who played a different, competitive game, so the gap cannot be put down to competitiveness alone"
 id: non-competitive-gbl-higher-test-scores-than-competitive
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Non-competitive game-based learning yielded higher quiz scores than competitive game-based learning
+# Undergraduates who played a non-competitive game scored higher on a quiz than those who played a different, competitive game, so the gap cannot be put down to competitiveness alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
@@ -45,5 +45,5 @@ Randomized controlled trial of game-based learning for undergraduate psychology 
 Problems in the article itself, found on checking this page against it: The prose reports the competitiveness effect on test scores as F(1,138) = 35.45, p = 0.01; Table 4 shows 35.45 is the sum of squares and F is 8.06.
 
 ## Related Claims
-- [Single noncollaborative, noncompetitive play shows the largest learning effects; single competitive play shows no benefit relative to nongame conditions](single-noncompetitive-play-largest-effects.md) — related
+- [Single noncollaborative, noncompetitive play shows the largest learning effects; single competitive play shows no benefit relative to nongame conditions](single-noncompetitive-play-largest-media-effects.md) — related
 - [The relationship between Kahoot performance and quiz scores differed by competitiveness only on the first quiz, and was not replicated later in the semester](quiz1-kahoot-moderation-competitiveness.md) — related

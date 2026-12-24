@@ -62,8 +62,9 @@ Descriptive item means from the survey's instructor-dimension discussion: timely
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching presence is moderately positively correlated with actual learning in online and blended courses (r = .353)](teaching-presence-moderate-correlation-actual-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Four factors—perceived usefulness, perceived ease of use, system & technical dimension, and instructor characteristics—explain 59.9% of pharmacy students' e-learning satisfaction variance in the Vietnamese COVID-19 survey](four-factors-explain-elearning-satisfaction-vietnam-pharmacy.md) — a broader claim this one bears on
 - [Perceived ease of use significantly predicts e-learning satisfaction (β = 0.350) among Vietnamese pharmacy students](perceived-ease-of-use-predicts-satisfaction.md) — related
 - [System & technical dimension significantly predicts e-learning satisfaction (β = 0.241), with lecture recording and remote access rated low by students](system-technical-dimension-predicts-satisfaction.md) — related

@@ -123,6 +123,10 @@
         [
           "peer-feedback-soft-evaluative-judgement-statistics",
           "~"
+        ],
+        [
+          "graduate-courses-higher-peer-teacher-agreement",
+          "~"
         ]
       ]
     },
@@ -137,6 +141,30 @@
         [
           "proposition-2-mutual-evaluation-improves-judgment",
           "+"
+        ],
+        [
+          "giving-problem-identification-feedback-predicts-assessor-performance",
+          "+"
+        ],
+        [
+          "cognitive-feedback-benefits-assessors-not-assessees",
+          "+"
+        ],
+        [
+          "giver-group-best-fill-in-blank-posttests",
+          "~"
+        ],
+        [
+          "family-experience-by-mode-interaction",
+          "~"
+        ],
+        [
+          "no-significant-giver-receiver-difference-overall",
+          "~"
+        ],
+        [
+          "reviewer-role-gains-exceed-author-role-late-rounds",
+          "~"
         ]
       ]
     }

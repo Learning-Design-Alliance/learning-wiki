@@ -46,6 +46,6 @@ Analysis of the Implementation Three video-recorded discussion (13 students, Fal
 
 ## Related Claims
 - [In an in-class implementation, student-led discussion of a contrastive paper set was community-centered, with students importing ideas from literary analysis such as writing for an audience](implementation-one-community-centered-negotiated-understanding.md) — related
-- [Learning Space Redesign Alone Insufficient](learning-space-redesign-alone-insufficient.md) — a broader claim this one bears on
+- [In one Australian secondary school, two of three mathematics classes taught in redesigned rooms outperformed matched classes and the third did not, a difference the authors link to how far teachers changed their teaching](learning-space-redesign-alone-insufficient.md) — a broader claim this one bears on
 - [Time working within PictoPal explained significant variance in teacher integration and pupil engagement across the eight-week implementation](integration-engagement-increase-over-time.md) — related
 - [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — related

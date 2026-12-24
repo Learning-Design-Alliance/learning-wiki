@@ -47,7 +47,7 @@ A pedagogical experience at the Federal University of Pará in which undergradua
 ## Related Claims
 - [Conventional Gibbs vector calculus hinders students' intuitive understanding of physics because vectors do not integrate with basic algebraic operations](gibbs-vectors-limit-student-intuition.md) — related
 - [Public high-school students used the free CAS Maxima to build small routines, such as a unit-conversion routine, and created, answered and tested questions; the authors again report a successful experience](high-school-maxima-routines-introductory-physics.md) — related
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — related
 - [A GA-based presentation of electromagnetism is more accessible to students because it requires neither vector calculus nor tensor index notation](ga-electromagnetism-accessible-presentation.md) — related
 - [Numerical computation fosters student acceptance that kets are column vectors, bras row vectors, and operators matrices](numerical-computation-builds-ket-matrix-intuition.md) — related
 - [Students' concept images of grad, div and curl focus on evaluation, with few conceptual descriptions and confusion about vector or scalar character](concept-image-focused-on-evaluation.md) — related

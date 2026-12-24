@@ -62,8 +62,9 @@ The same LMM showed perceived learning rose across units only for interleaved pr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [About two thirds of learners judged blocking more effective than interleaving, although blocking gave worse or no better test performance](metacognitive-illusion-blocking-interleaving.md) — the general claim this finding bears on, with the studies behind it
 - [Perceived effort is higher for interleaved than blocked practice and decreases over time for interleaved practice only](perceived-effort-interleaved-decreases-over-time.md) — related
 - [The interleaving benefit is not caused by spacing, and the benefit extends to delayed tests](interleaving-not-spacing-persists-over-delay.md) — related
 - [The share of students choosing interleaved practice rose from 13% to 40% across the session, but the visual feedback prompt did not further increase interleaved practice choices](vfp-did-not-improve-strategy-choices.md) — related

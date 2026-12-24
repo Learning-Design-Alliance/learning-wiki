@@ -43,8 +43,9 @@ Self-administered 14-item five-point Likert questionnaire of the 90 flipped-clas
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Undergraduate health professional students report more positive satisfaction with flipped class learning than with traditional class learning (SMD = 0.48), at low certainty](flipped-classroom-student-satisfaction-positive.md) — the general claim this finding bears on, with the studies behind it
 - [Experimental-group students' approval rates were significantly higher than the control group's for four teaching-effect items, including creating an active classroom atmosphere](higher-approval-teaching-effect-items-blended-group.md) — reports the opposite
 - [In the same RCT, the experimental group reported higher scores than the control group across all five dimensions of teaching satisfaction (all P < 0.05)](pbl-virtual-simulation-satisfaction-all-dimensions-trauma-orthopedics.md) — reports the opposite
 - [Student preference for CBL, PBL or TBL over traditional teaching was reported in 15 of 22 studies (68.1%), but only two studies used a controlled comparison with lecture](preference-over-lecture-15-studies-only-two-controlled.md) — reports the opposite

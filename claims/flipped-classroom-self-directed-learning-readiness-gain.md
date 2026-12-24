@@ -43,8 +43,11 @@ GEE analysis of SDLRS pre/post scores in the same 485-student quasi-experiment; 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a few questionnaire studies, students in problem-based learning rate their attitude, problem solving and self-directed learning higher than lecture students; the difference in collaborative skill is uncertain](pbl-attitude-skills-outcomes-china.md) — the general claim this finding bears on, with the studies behind it
+
+- [Flipped classroom teaching raises nursing students' self-rated self-directed learning compared with traditional teaching](fc-improves-self-directed-learning.md) — the general claim this finding bears on, with the studies behind it
 - [A flipped classroom approach produces greater pre-to-post gains than traditional teaching in overall self-evaluated core nursing competencies in an RN-to-BSN adult-health nursing course](flipped-classroom-greater-secc-gains-adult-health-nursing.md) — related
 - [Nursing students taught with the flipped classroom model improved more in overall self-directed learning readiness than students taught with the conventional teaching method (p=0.030)](fcm-greater-sdlr-gain-than-ctm.md) — a narrower finding that bears on this claim
 - [Subscale SDLR differences between FCM and CTM groups were not statistically significant, with self-control the one subscale where the CTM group was at best](fcm-subscale-differences-nonsignificant-self-control.md) — reports the opposite

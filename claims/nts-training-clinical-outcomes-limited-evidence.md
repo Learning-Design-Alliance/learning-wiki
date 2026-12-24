@@ -58,4 +58,4 @@ The review reports that "evidence for clinical or process outcomes was limited b
 - [Trauma team training consistently shows no statistically significant improvement in patient mortality](ttt-no-patient-mortality-improvement.md) — related
 - [Simulation-trained ED trauma teams achieve faster initiation of hemostasis than traditional practice in grade I trauma patients](simulation-team-training-faster-hemostasis-trauma.md) — a narrower finding that bears on this claim
 - [Strong leadership and teamwork improve processes of care in trauma resuscitation, including completion of primary and secondary surveys](leadership-improves-trauma-resuscitation-processes.md) — related
-- [Four of five studies testing transfer to real-patient procedures reported significant simulation-attributable gains, but transfer evidence is of very-low certainty](ir-simulation-clinical-transfer-limited.md) — related
+- [In a review of image-guided procedure training, simulator or phantom practice carried over to procedures on real patients in the studies described, but most transfer studies were not randomised](ir-simulation-clinical-transfer-limited.md) — related

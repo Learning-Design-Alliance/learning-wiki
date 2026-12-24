@@ -66,6 +66,8 @@ Problems in the article itself, found on checking this page against it: The revi
 
 ## Related Claims
 
+- [Teaching evidence-based practice to postgraduate health professionals has small to moderate effects on skills, behavior and attitudes measured separately](ebp-teaching-small-moderate-effects-skills-behavior-attitudes.md) — the general claim this finding bears on, with the studies behind it
+
 - [A theory-based EBP intervention produced a small significant increase in EBP use but no significant difference in EBP future use](ebp-use-increase-future-use-null.md)
 - [Theory-based EBP teaching produced significant knowledge gains in two nursing studies and one medical-study summative assessment](theory-based-ebp-teaching-knowledge-gains.md) — related
 - [College students' scores on an online source credibility assessment improved significantly after four course-embedded modules in an asynchronous nutrition course](course-embedded-modules-improve-credibility-scores.md) — related

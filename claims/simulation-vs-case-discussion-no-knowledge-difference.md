@@ -43,8 +43,9 @@ Non-randomized controlled crossover study of 108 final-year FMUSP medical studen
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learners taught by simulation outscored problem-based or case-discussion groups on application or simulated-performance tests in three studies, and on a knowledge test in a fourth](simulation-larger-application-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Self-perceived competence is heterogeneous across pediatric scenarios, with high confidence for seizures, anaphylaxis, and hypoglycemia but markedly lower confidence for neonatal care, pediatric polytrauma, and resuscitation](heterogeneous-self-perceived-competence-pediatric-scenarios.md) — related
 - [Simulation-based learning consistently improves nursing students' knowledge and skills acquisition across diverse designs and simulation topics](sbl-improves-nursing-knowledge-skills-acquisition.md) — a broader claim this one bears on
 - [In a review of ultrasound training, practice with simulators, 3D models or cadavers was associated with better retention of scanning (image acquisition) skill, though some studies found the opposite](high-fidelity-simulation-associated-with-superior-acquisition-retention.md) — related

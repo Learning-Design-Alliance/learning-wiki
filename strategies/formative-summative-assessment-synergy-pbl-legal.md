@@ -41,7 +41,7 @@ The review pairs ongoing and terminal evaluation: "formative assessment runs thr
 ## Claims
 
 - [Students want ongoing targeted formative feedback, but faculty time constraints and large class sizes limit providing it](../claims/formative-feedback-constraints-gateway-math.md) [+W]
-- [Effective implementation of formative assessment is hindered by its complexity, summative-assessment pressure, and teachers' negative early experiences](../claims/formative-assessment-implementation-barriers.md) [~W]
+- [Formative assessment is demanding to carry out, and adjusting later teaching from its information is very difficult, one article on secondary mathematics reports](../claims/formative-assessment-implementation-barriers.md) [~W]
 
 ## Related Strategies
 

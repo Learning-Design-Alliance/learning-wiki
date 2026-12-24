@@ -44,8 +44,9 @@ First analysis of a twelve-question astronomy questionnaire given to preservice 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Astronomy misconceptions are numerous and persistent, yet student preconceptions can serve as resources for cognitive growth](astronomy-misconceptions-persistent-yet-productive.md) — the general claim this finding bears on, with the studies behind it
 - [Preservice teachers largely lack correct explanations for astronomical elements of everyday language, such as shooting stars and the lucero (Venus)](daily-language-astronomy-questions-results.md) — a narrower finding that bears on this claim
 - [Many preservice teachers explain the seasons with the proximity theory](proximity-theory-seasons-preservice-teachers.md) — a narrower finding that bears on this claim
 - [Argentine primary and secondary minimum-content curricula include the astronomy topics most associated with alternative conceptions](argentine-curricula-include-conflictive-astronomy-topics.md) — related
@@ -56,7 +57,7 @@ First analysis of a twelve-question astronomy questionnaire given to preservice 
 - [Widespread misconceptions persist among Belgian respondents about seasons, lunar phases, the Moon's light and the Moon's rotation](astronomy-misconceptions-seasons-moon-phases.md) — a narrower finding that bears on this claim
 - [A structured-inquiry remote telescope evaluation showed highly significant gains in astronomical understanding and reduced alternative conceptions, with perception gains varying dramatically between schools](csurtp-eye-observatory-evaluation-gains.md) — related
 - [Many students cannot link an observation such as the new Moon to an explanation of the lunar phases, offering descriptive instead of explanatory answers](students-descriptive-not-explanatory-new-moon.md) — a narrower finding that bears on this claim
-- [Students remain confused when changes of referential are needed to understand astronomical phenomena such as moon phases, seasons, eclipses and orbital motion around a common centre of mass](referential-change-difficulty-astronomy-students.md) — a narrower finding that bears on this claim
+- [One article, citing earlier literature, names frames of reference as a main cause of students' difficulty interpreting motions in astronomy](referential-change-difficulty-astronomy-students.md) — a narrower finding that bears on this claim
 - [Including astronomy topics improves science literacy and specific competencies, with many effect sizes of 0.8 or larger](astronomy-inclusion-improves-science-literacy.md) — related
 - [Duo internships pairing student teachers with astronomy students produced lessons that were scientifically correct and pedagogically sound](duo-internship-teacher-training-pilot.md) — related
 - [Students present serious difficulties and alternative conceptions in learning astronomical subjects, partly linked to traditional teaching distanced from observational and experiential experience](alternative-conceptions-astronomy-traditional-teaching-fragmented-knowledge.md) — a broader claim this one bears on

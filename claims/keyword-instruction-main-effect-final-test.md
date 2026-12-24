@@ -60,10 +60,26 @@ Experiment 3 two-time-practice conditions (116 of the 233 MTurk participants): t
 
 > "The main effect of providing keywords was significant, such that the keyword-present conditions outperformed the keyword-absent conditions, F(1, 112) = 12.06, p <.01,ηp2 = .10."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does linking a new foreign-language word to a keyword or sound-alike help learners remember it better than ordinary study?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (5 causal, 1 review), `q2`–`q3`, 2 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Miyatsu 2019](https://doi.org/10.3758/s13421-019-00936-2) | q3 · causal · r2 | i3; i2 | this claim |
+| Davoudi 2016 | q2 · causal · r1 | i? | [The keyword method group significantly outperformed the traditional group on a delayed rec](keyword-method-delayed-recall-advantage.md) (supports) |
+| [Bozavlı 2017](https://doi.org/10.11114/jets.v5i1.1968) | q2 · causal · r1 | i? | [Turkish 6th graders taught English vocabulary by phonetic association scored higher on a t](phonetic-association-faster-initial-vocabulary-learning.md) (supports); [Turkish 6th graders taught English vocabulary by phonetic association scored higher on a s](phonetic-association-better-retention-week-two.md) (supports) |
+| [Ibrayeva Z 2026](https://doi.org/10.3389/feduc.2026.1849750) | q2 · causal · r2 | i3; i? | [Adolescent EFL learners in classes using a digital mnemonic package retrieved word meaning](digital-mnemonic-package-accuracy-retention.md) (supports) |
+| [Qu Kejia 2024](https://doi.org/10.1016/j.heliyon.2024.e25212) | q3 · causal · r2 | i? | [Both the KimposedTT and KinducedTT keyword-retrieval groups outperformed the SRR restudy a](keyword-retrieval-combination-beats-restudy-retrieval-l2.md) (supports) |
+| [Dunlosky 2013](https://doi.org/10.1177/1529100612453266) | q2 · review · r3 | i? | [Summarization, highlighting, the keyword mnemonic, imagery for text, and rereading receive](five-techniques-low-utility.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Imagery instructions substantially improve paired-associate recall of common concrete nouns relative to standard instructions](imagery-instructions-improve-paired-associate-recall.md) — the general claim this finding bears on, with the studies behind it
 - [The planned catalytic keyword-testing contrast was significant with two rounds of retrieval practice but not with four; at two rounds the overall interaction was only marginal (Experiment 3)](catalytic-interaction-limited-to-low-testing-dose.md) — related
 - [Spontaneous keyword mnemonic use occurred without instruction and was associated with somewhat better final test performance (Experiment 1)](spontaneous-keyword-use-better-learning.md) — related
 - [With a 1-week delay, retrieval practice enhanced recall only when combined with keyword encoding, and the catalytic interaction contrast was significant (Experiment 2)](exp2-catalytic-keyword-testing-interaction.md) — related

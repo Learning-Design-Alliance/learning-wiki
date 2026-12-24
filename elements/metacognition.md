@@ -23,9 +23,9 @@ Metacognition is the element in which learners monitor, explain, and regulate th
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Metacognitive prompts improve learning](../claims/metacognitive-prompts-improve-learning.md) [+W]
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](../claims/metacognitive-prompts-improve-learning.md) [+W]
 - [Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one non-randomised study comprehension-monitoring training raised low achievers' reading scores](../claims/self-monitoring-comprehension-improves-learning.md) [+M]
-- [Metacognitive Strategies Improve Learning](../claims/metacognitive-strategies-improve-learning.md) [+S]
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](../claims/metacognitive-strategies-improve-learning.md) [+S]
 - [Learners misjudge which learning strategies are effective](../claims/learners-misjudge-effective-learning-strategies.md) [+M]
 - [Prior Knowledge Needed For Accurate Self Assessment](../claims/prior-knowledge-needed-for-accurate-self-assessment.md) [+M]
 - [Related decorative pictures improved the accuracy of eighth-graders' confidence judgments for knowledge items but not transfer items (Experiment 2); university students showed no such gain (Experiment 1)](../claims/related-pictures-improve-metacognitive-monitoring-exp2.md) [~W]
@@ -35,9 +35,9 @@ Metacognition is the element in which learners monitor, explain, and regulate th
 - [Metacognitive strategies show a high effect size of ES = 0.69 on student achievement](../claims/metacognitive-strategies-high-effect-size.md) [+W]
 
 ## The evidence by question
-- *Does teaching learners to plan, monitor and evaluate their own learning improve their achievement?* [Metacognitive Strategies Improve Learning](../claims/metacognitive-strategies-improve-learning.md) [+S]
-- *Do planning, monitoring and evaluation prompts help, and which ones?* [Metacognitive prompts improve learning](../claims/metacognitive-prompts-improve-learning.md) [+M]
-- *Can learners' own monitoring be trusted, and can it be trained?* [Self Assessment Accuracy Is Low Without Training](../claims/self-assessment-accuracy-is-low-without-training.md) [~S]
+- *Does teaching learners to plan, monitor and evaluate their own learning improve their achievement?* [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](../claims/metacognitive-strategies-improve-learning.md) [+S]
+- *Do planning, monitoring and evaluation prompts help, and which ones?* [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](../claims/metacognitive-prompts-improve-learning.md) [+M]
+- *Can learners' own monitoring be trusted, and can it be trained?* [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](../claims/self-assessment-accuracy-is-low-without-training.md) [~S]
 
 ## Related Elements
 - [Metacognitive Strategies](metacognitive-strategies.md)

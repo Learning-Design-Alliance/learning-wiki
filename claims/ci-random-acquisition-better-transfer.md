@@ -62,8 +62,9 @@ Transfer ANOVA interaction term: the Acquisition Group X Task interaction reache
 
 ## Discussion
 
-
 ## Related Claims
+
+- [High and low contextual interference (CI) practice do not differ significantly in overall relatively permanent gains (Δ pre-retention) in PE and sports skills](ci-no-long-term-gain-difference.md) — the general claim this finding bears on, with the studies behind it
 - [Interleaved practice produces superior long-term retention and transfer compared with blocked practice, despite blocked practice yielding faster gains during training](interleaving-beats-blocking-long-term.md) — possibly the same claim (merge candidate)
 - [Random (high contextual interference) practice impairs acquisition performance relative to blocked practice, with the interference present from the first trial](ci-random-practice-slows-acquisition.md) — related
 - [Varying conditions of practice can induce more errors during acquisition yet improve long-term retention and transfer of motor and verbal skills](variable-practice-learning-performance-dissociation.md) — related

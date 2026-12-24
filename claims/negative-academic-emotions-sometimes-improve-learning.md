@@ -41,6 +41,21 @@ The review attributes this to two included studies: an intervention study with g
 
 > "Marchand and Gutierrez [59] and Saito et al. [35] found that negatively activating academic emotions (e.g., confusion, anxiety, and anger) had a positive and significant effect on learning effects, but no significant effect on positively activating academic emotions (e.g., happiness) and passively passivating academic emotions (e.g., sadness and depression)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners who are confused while working learn more, or less?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (3 associational, 2 causal, 1 quant-synthesis), `q2`–`q3`, 2 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Tan Jing 2021](https://doi.org/10.3390/ijerph18189678) | q2 · quant-synthesis · r2 | i? | this claim |
+| [Bosch 2017](https://doi.org/10.1007/s40593-015-0069-5) | q2 · associational · r2 | i1 | [After partialling out control variables, boredom and frustration during scaffolded learnin](affect-learning-partial-correlations-programming.md) (qualifies) |
+| [Michelle Taub 2019](https://doi.org/10.1007/s40593-019-00191-1) | q3 · associational · r2 | i? | [Joy during relevant book reading and confusion after positive scans positively predicted o](regression-contextual-emotions-predict-game-score.md) (supports) |
+| Maass 2016 | q2 · causal · r2 | i? | [Higher self-reported confusion predicts a much larger negative effect on future performanc](confusion-amplifies-negative-effect-of-incorrect-trials.md) (counts against) |
+| [Pardos 2014](https://doi.org/10.18608/jla.2014.11.6) | q3 · associational · r? | i? | [Confusion shows a context-dependent pattern unexpectedly similar to boredom during problem](confusion-context-dependent-pattern-assistments.md) (qualifies) |
+| [Sinha 2022](https://doi.org/10.1080/10508406.2021.1964506) | q3 · causal · r? | i1 | [How students' displayed emotions during problem-solving correlate with posttest scores dep](emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

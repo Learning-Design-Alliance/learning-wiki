@@ -1,0 +1,800 @@
+# Park, Varma & Varma (2023): interleaved against blocked order of textbook passages about three
+# kinds of rock, Grade 8 science classes, one middle school.
+#
+# The article calls the design quasi-experimental and says whole classes were randomly assigned to
+# an order; it does not print how many classes, and its tests treat students as independent. 115
+# students were recruited and 94 with complete data analysed. There was no pretest.
+#
+# Both transfer and the blocked group's decline are printed as unsigned d values; each note says
+# which way the difference runs. Two d values in the article need care: 0.39 favours blocked order,
+# and 0.64 is the blocked group's own decline on the true-false test, which the Discussion describes
+# as the size of the interleaving advantage.
+
+schema_version: 2
+
+study:
+  key: park-2023
+  citation: Park, J., Varma, K., & Varma, S. (2023). The role of executive function abilities in interleaved
+    vs. blocked learning of science concepts. Frontiers in Psychology, 14, 1199682.
+  doi: 10.3389/fpsyg.2023.1199682
+  design:
+    family: quasi-experimental
+    design_detail: Quasi-experimental classroom study; classes of 20-25 students were randomly assigned
+      to interleaved-across-concepts or blocked-by-concept order. One instruction session and a retention
+      session two weeks later. Independent-samples t tests, a group by phase repeated-measures ANOVA,
+      and correlations with two executive function measures within each group.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: interleaving-improves-inductive-learning
+    bearing: qualifies
+    anchor: park-et-al-2023
+
+evidence_base:
+  unit: participants
+  size:
+    value: 94
+    unit: participants
+  additional_sizes:
+    - value: 115
+      unit: participants
+      note: eighth graders recruited; those absent in the retention phase were left out
+    - value: 43
+      unit: participants
+      note: interleaved students in the executive function correlations
+    - value: 41
+      unit: participants
+      note: blocked students in the executive function correlations
+  population:
+    description: 'Eighth graders at one middle school in a Midwestern US metropolitan area. School-level
+      figures: 40% Hispanic, 30% Caucasian, 18% African American, 5% Asian, 7% other; 52% female. The
+      teacher verified no prior exposure to the material in their science classes.'
+    age_or_stage: Grade 8
+    age: unreported
+  context:
+    setting: Regular science class; students worked alone and at their own pace through a printed packet,
+      with no lecture, seatwork or homework on the material.
+  arms:
+    - id: interleaved
+      description: 'Interleaved-across-concepts: the nine packet pages ordered by attribute (origin, texture,
+        composition), each page giving that attribute for a different kind of rock.'
+      size:
+        value: 48
+        unit: participants
+      elements:
+        - term: interleaved-across-concepts instruction
+          anchors:
+            - principles/interleaving
+      dose:
+        amount: 9
+        unit: pages
+        detail: one session, 10-15 min
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+    - id: blocked
+      description: 'Blocked-by-concept: the same nine pages ordered by kind of rock (igneous, sedimentary,
+        metamorphic), all attributes of one before the next.'
+      size:
+        value: 46
+        unit: participants
+      dose:
+        amount: 9
+        unit: pages
+        detail: one session, 10-15 min
+      delivery:
+        grouping: individual
+        role: other
+        basis: inferred
+
+comparisons:
+  - id: int-vs-block
+    kind: between-groups
+    index_arm: interleaved
+    reference_arm: blocked
+    description: Interleaved-across-concepts against blocked-by-concept order of the same pages.
+  - id: blocked-over-time
+    kind: within-subject-baseline
+    index_arm: blocked
+    description: Blocked group, two weeks later against the day of instruction.
+  - id: interleaved-over-time
+    kind: within-subject-baseline
+    index_arm: interleaved
+    description: Interleaved group, two weeks later against the day of instruction.
+
+observations:
+  - id: recall-2wk-d
+    sample:
+      value: 94
+      unit: participants
+    comparison_ref: int-vs-block
+    outcome:
+      construct: Recall of studied science facts
+      source_language: memory as measured by the fill-in-the-blank test
+      measure: Nine fill-in-the-blank questions seen earlier at the foot of the packet pages, answered
+        without the packet
+      scale: number correct of 9
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 weeks after instruction
+      offset:
+        value: 2
+        unit: weeks
+        from: instruction session
+    result:
+      measure_type: cohens_d
+      estimate: 0.06
+      statistic: t(92) = 0.30
+      p_value: '0.76'
+      descriptives: interleaved 2.45 (SD 1.64), blocked 2.33 (SD 1.23)
+      interpretation: No significant difference, contrary to the first hypothesis
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Classes were assigned but students were analysed as independent; the number of
+      classes is not printed.
+    source_quote: There was no difference in the performance of the two groups, t(92) = 0.30, p = 0.76,
+      d = 0.06.
+    source_location: Results 3.1.1
+  - id: recognition-group-by-phase
+    sample:
+      value: 94
+      unit: participants
+    comparison_ref: int-vs-block
+    outcome:
+      construct: Recognition of studied science facts
+      source_language: memory as measured by the true-false test
+      measure: Nine true-false statements made from packet sentences
+      scale: number correct of 9
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: change from the day of instruction to 2 weeks later
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.057
+      statistic: F(1, 92) = 5.57
+      p_value: '0.020'
+      model: Repeated-measures ANOVA, group between, phase within
+      interpretation: The interleaved group held steady while the blocked group declined
+      note: 'Main effect of group: F(1, 92) = 0.015, p = 0.90, partial eta squared 0.000. No test of the
+        group difference at two weeks alone is printed.'
+    moderators:
+      reported:
+        - variable: Time of test (same day against two weeks later)
+          relationship: The interleaved group held its true-false score; the blocked group's score fell
+          source_quote: The performance of the interleaved-across-concepts group held steady from the
+            instruction phase to the retention phase (t(47) = 0, p = 1, d = 0). By contrast, the performance
+            of the blocked-by-concept group decreased significantly across this time interval, t(45) =
+            3.42, p < 0.01, d = 0.64.
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: the group × phase interaction was significant, F(1, 92) = 5.57, p = 0.020, ηp2 = 0.057
+    source_location: Results 3.1.1
+  - id: recognition-decline-blocked
+    sample:
+      value: 46
+      unit: participants
+    comparison_ref: blocked-over-time
+    outcome:
+      construct: Recognition of studied science facts
+      source_language: memory as measured by the true-false test
+      measure: Nine true-false statements made from packet sentences
+      scale: number correct of 9
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 weeks after instruction
+      offset:
+        value: 2
+        unit: weeks
+        from: instruction session
+    result:
+      measure_type: cohens_d
+      estimate: 0.64
+      statistic: t(45) = 3.42
+      p_value: <0.01
+      descriptives: 6.13 (SD 1.41) on the day, 5.22 (SD 1.46) two weeks later
+      note: A decline, printed as a positive d. The Discussion calls this value the size of the interleaving
+        advantage; in the Results it is the blocked group's change over time.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: the performance of the blocked-by-concept group decreased significantly across this
+      time interval, t(45) = 3.42, p < 0.01, d = 0.64
+    source_location: Results 3.1.1
+  - id: recognition-change-interleaved
+    sample:
+      value: 48
+      unit: participants
+    comparison_ref: interleaved-over-time
+    outcome:
+      construct: Recognition of studied science facts
+      source_language: memory as measured by the true-false test
+      measure: Nine true-false statements made from packet sentences
+      scale: number correct of 9
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 weeks after instruction
+      offset:
+        value: 2
+        unit: weeks
+        from: instruction session
+    result:
+      measure_type: cohens_d
+      estimate: 0
+      statistic: t(47) = 0
+      p_value: '1'
+      descriptives: 5.65 (SD 1.33) on the day, 5.65 (SD 1.56) two weeks later
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: held steady from the instruction phase to the retention phase (t(47) = 0, p = 1, d =
+      0)
+    source_location: Results 3.1.1
+  - id: transfer-2wk-d
+    sample:
+      value: 94
+      unit: participants
+    comparison_ref: int-vs-block
+    outcome:
+      construct: Transfer of rock concepts to an unstudied attribute
+      source_language: transfer performance
+      measure: Three multiple-choice questions on typical uses of each kind of rock
+      scale: number correct of 3
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 weeks after instruction
+      offset:
+        value: 2
+        unit: weeks
+        from: instruction session
+    result:
+      measure_type: cohens_d
+      estimate: 0.39
+      statistic: t(92) = -1.924
+      p_value: '0.058'
+      descriptives: blocked 1.39 (SD 1.04), interleaved 1.00 (SD 0.92)
+      interpretation: Not statistically significant; the difference favours the BLOCKED group
+      note: d is printed unsigned; the t value is negative (interleaved minus blocked).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: However, this difference not statistically significant, t(92) = −1.924, p = 0.058, d
+      = 0.39.
+    source_location: Results 3.2
+  - id: recall-2wk-mean-interleaved
+    sample:
+      value: 48
+      unit: participants
+    arm_ref: interleaved
+    outcome:
+      construct: Recall of studied science facts
+      source_language: memory as measured by the fill-in-the-blank test
+      measure: Nine fill-in-the-blank questions seen earlier at the foot of the packet pages, answered
+        without the packet
+      scale: number correct of 9
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 weeks after instruction
+      offset:
+        value: 2
+        unit: weeks
+        from: instruction session
+    result:
+      measure_type: mean
+      estimate: 2.45
+      sd: 1.64
+      unit: number correct of 9
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: "Retention phase\t2.45\t1.64\t2.33\t1.23"
+    source_location: Table 2
+  - id: recall-2wk-mean-blocked
+    sample:
+      value: 46
+      unit: participants
+    arm_ref: blocked
+    outcome:
+      construct: Recall of studied science facts
+      source_language: memory as measured by the fill-in-the-blank test
+      measure: Nine fill-in-the-blank questions seen earlier at the foot of the packet pages, answered
+        without the packet
+      scale: number correct of 9
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 weeks after instruction
+      offset:
+        value: 2
+        unit: weeks
+        from: instruction session
+    result:
+      measure_type: mean
+      estimate: 2.33
+      sd: 1.23
+      unit: number correct of 9
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: "Retention phase\t2.45\t1.64\t2.33\t1.23"
+    source_location: Table 2
+  - id: recognition-day0-mean-interleaved
+    sample:
+      value: 48
+      unit: participants
+    arm_ref: interleaved
+    outcome:
+      construct: Recognition of studied science facts
+      source_language: memory as measured by the true-false test
+      measure: Nine true-false statements made from packet sentences
+      scale: number correct of 9
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same day, after a 20-minute distractor task
+      offset:
+        value: 20
+        unit: minutes
+        from: completing the study packet
+    result:
+      measure_type: mean
+      estimate: 5.65
+      sd: 1.33
+      unit: number correct of 9
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: "Instruction phase\t5.65\t1.33\t6.13\t1.41\t ... Retention phase\t5.65\t1.56\t5.22\t\
+      1.46"
+    source_location: Table 2
+  - id: recognition-day0-mean-blocked
+    sample:
+      value: 46
+      unit: participants
+    arm_ref: blocked
+    outcome:
+      construct: Recognition of studied science facts
+      source_language: memory as measured by the true-false test
+      measure: Nine true-false statements made from packet sentences
+      scale: number correct of 9
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: same day, after a 20-minute distractor task
+      offset:
+        value: 20
+        unit: minutes
+        from: completing the study packet
+    result:
+      measure_type: mean
+      estimate: 6.13
+      sd: 1.41
+      unit: number correct of 9
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: "Instruction phase\t5.65\t1.33\t6.13\t1.41\t ... Retention phase\t5.65\t1.56\t5.22\t\
+      1.46"
+    source_location: Table 2
+  - id: recognition-2wk-mean-interleaved
+    sample:
+      value: 48
+      unit: participants
+    arm_ref: interleaved
+    outcome:
+      construct: Recognition of studied science facts
+      source_language: memory as measured by the true-false test
+      measure: Nine true-false statements made from packet sentences
+      scale: number correct of 9
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 weeks after instruction
+      offset:
+        value: 2
+        unit: weeks
+        from: instruction session
+    result:
+      measure_type: mean
+      estimate: 5.65
+      sd: 1.56
+      unit: number correct of 9
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: "Instruction phase\t5.65\t1.33\t6.13\t1.41\t ... Retention phase\t5.65\t1.56\t5.22\t\
+      1.46"
+    source_location: Table 2
+  - id: recognition-2wk-mean-blocked
+    sample:
+      value: 46
+      unit: participants
+    arm_ref: blocked
+    outcome:
+      construct: Recognition of studied science facts
+      source_language: memory as measured by the true-false test
+      measure: Nine true-false statements made from packet sentences
+      scale: number correct of 9
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 weeks after instruction
+      offset:
+        value: 2
+        unit: weeks
+        from: instruction session
+    result:
+      measure_type: mean
+      estimate: 5.22
+      sd: 1.46
+      unit: number correct of 9
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: "Instruction phase\t5.65\t1.33\t6.13\t1.41\t ... Retention phase\t5.65\t1.56\t5.22\t\
+      1.46"
+    source_location: Table 2
+  - id: transfer-2wk-mean-interleaved
+    sample:
+      value: 48
+      unit: participants
+    arm_ref: interleaved
+    outcome:
+      construct: Transfer of rock concepts to an unstudied attribute
+      source_language: transfer performance
+      measure: Three multiple-choice questions on typical uses of each kind of rock
+      scale: number correct of 3
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 weeks after instruction
+      offset:
+        value: 2
+        unit: weeks
+        from: instruction session
+    result:
+      measure_type: mean
+      estimate: 1.0
+      sd: 0.92
+      unit: number correct of 3
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: As predicted, the blocked-by-concept group (M = 1.39, SD = 1.04) scored higher than
+      the interleaved-across-concepts group (M = 1.00, SD = 0.92).
+    source_location: Results 3.2
+  - id: transfer-2wk-mean-blocked
+    sample:
+      value: 46
+      unit: participants
+    arm_ref: blocked
+    outcome:
+      construct: Transfer of rock concepts to an unstudied attribute
+      source_language: transfer performance
+      measure: Three multiple-choice questions on typical uses of each kind of rock
+      scale: number correct of 3
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 weeks after instruction
+      offset:
+        value: 2
+        unit: weeks
+        from: instruction session
+    result:
+      measure_type: mean
+      estimate: 1.39
+      sd: 1.04
+      unit: number correct of 3
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: As predicted, the blocked-by-concept group (M = 1.39, SD = 1.04) scored higher than
+      the interleaved-across-concepts group (M = 1.00, SD = 0.92).
+    source_location: Results 3.2
+  - id: shifting-recall-interleaved
+    sample:
+      value: 43
+      unit: participants
+    arm_ref: interleaved
+    outcome:
+      construct: Recall of studied science facts
+      source_language: memory as measured by the fill-in-the-blank test
+      measure: Nine fill-in-the-blank questions seen earlier at the foot of the packet pages, answered
+        without the packet
+      scale: number correct of 9
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 weeks after instruction
+      offset:
+        value: 2
+        unit: weeks
+        from: instruction session
+    result:
+      measure_type: correlation
+      estimate: 0.408
+      p_value: '0.007'
+      statistic: r(41) = 0.408
+      note: 'Shifting: items completed correctly in 2 minutes on a local-global task. The text prints
+        p < 0.01, Table 4 p = 0.007.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: shifting skills were significantly associated with memory performance, r(41) = 0.408,
+      p < 0.01
+    source_location: Results 3.3, Table 4
+  - id: inhibition-recall-interleaved
+    sample:
+      value: 43
+      unit: participants
+    arm_ref: interleaved
+    outcome:
+      construct: Recall of studied science facts
+      source_language: memory as measured by the fill-in-the-blank test
+      measure: Nine fill-in-the-blank questions seen earlier at the foot of the packet pages, answered
+        without the packet
+      scale: number correct of 9
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 weeks after instruction
+      offset:
+        value: 2
+        unit: weeks
+        from: instruction session
+    result:
+      measure_type: correlation
+      estimate: -0.546
+      p_value: <0.001
+      statistic: r(41) = -0.546
+      note: Inhibition is a completion time on the anti-saccade task, so a negative correlation means
+        better inhibition goes with better performance.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: inhibition skills were also significantly associated with their memory performance,
+      r(41) = −0.546, p < 0.001
+    source_location: Results 3.3, Table 4
+  - id: inhibition-transfer-interleaved
+    sample:
+      value: 43
+      unit: participants
+    arm_ref: interleaved
+    outcome:
+      construct: Transfer of rock concepts to an unstudied attribute
+      source_language: transfer performance
+      measure: Three multiple-choice questions on typical uses of each kind of rock
+      scale: number correct of 3
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 weeks after instruction
+      offset:
+        value: 2
+        unit: weeks
+        from: instruction session
+    result:
+      measure_type: correlation
+      estimate: -0.308
+      p_value: '0.046'
+      statistic: r(41) = -0.308
+      note: Inhibition is a completion time on the anti-saccade task, so a negative correlation means
+        better inhibition goes with better performance. The text prints p = 0.04, Table 4 p = 0.046.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: there was a significant correlation between inhibition ability and performance on the
+      transfer test, r(41) = −0.308, p = 0.04
+    source_location: Results 3.3, Table 4
+  - id: shifting-recall-blocked
+    sample:
+      value: 41
+      unit: participants
+    arm_ref: blocked
+    outcome:
+      construct: Recall of studied science facts
+      source_language: memory as measured by the fill-in-the-blank test
+      measure: Nine fill-in-the-blank questions seen earlier at the foot of the packet pages, answered
+        without the packet
+      scale: number correct of 9
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 weeks after instruction
+      offset:
+        value: 2
+        unit: weeks
+        from: instruction session
+    result:
+      measure_type: correlation
+      estimate: 0.361
+      p_value: '0.021'
+      statistic: r(39) = 0.361
+      note: The text prints p = 0.02, Table 4 p = 0.021. The article does not test whether this correlation
+        differs from the interleaved group's.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: (i.e., the fill-in-the-blank test), r(39) = 0.361, p = 0.02
+    source_location: Results 3.3, Table 4
+  - id: inhibition-recall-blocked
+    sample:
+      value: 41
+      unit: participants
+    arm_ref: blocked
+    outcome:
+      construct: Recall of studied science facts
+      source_language: memory as measured by the fill-in-the-blank test
+      measure: Nine fill-in-the-blank questions seen earlier at the foot of the packet pages, answered
+        without the packet
+      scale: number correct of 9
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: 2 weeks after instruction
+      offset:
+        value: 2
+        unit: weeks
+        from: instruction session
+    result:
+      measure_type: correlation
+      estimate: -0.256
+      p_value: not marked significant in Table 4
+      note: Inhibition is a completion time on the anti-saccade task, so a negative correlation means
+        better inhibition goes with better performance.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: "Retention phase\t0.408 a\t−0.546 b\t0.361 c\t−0.256"
+    source_location: Table 4
+
+not_yet_extracted:
+  - 'Manipulation check during instruction: interleaved 8.52 (SD 1.05), blocked 8.22 (SD 1.55) of 9, t(92)
+    = 1.12, p = 0.27, d = 0.23.'
+  - 'Main effect of phase on the true-false test: F(1, 92) = 5.33, p = 0.023, partial eta squared 0.055.'
+  - 'Executive function descriptives by group (Table 3): shifting 47.70 (SD 11.73) interleaved, 34.68
+    (SD 9.20) blocked; inhibition 35.77 (SD 10.41) and 49.95 (SD 13.71).'
+  - The remaining Table 4 correlations, none marked significant (true-false test at both phases; transfer
+    with shifting; transfer in the blocked group).
+

@@ -43,11 +43,12 @@ Experiment comparing two elementary school sections (Tables 3 and 4 of the artic
 
 ## Discussion
 
-
 ## Learner Variables
 - [Syntax](../learner-variables/syntax.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [IEGI students significantly outperformed DEGI students in oral production of English tenses one week after treatment](iegi-outperforms-degi-oral-production.md) — the general claim this finding bears on, with the studies behind it
 - [Inductive grammar teaching produced significantly higher post-test grammar achievement than deductive teaching among Jordanian university EFL students](inductive-beats-deductive-grammar-university-jordan.md) — related
 - [Grammar consciousness-raising activities produce significantly higher grammar posttest scores than deductive grammar teaching for young EFL learners](gcr-activities-significant-posttest-advantage-young-efl.md) — related
 - [All student groups preferred deductive over inductive grammar instruction](efl-students-prefer-deductive-over-inductive-grammar-instruction.md) — related

@@ -42,8 +42,9 @@ ANOVA comparing post-test binary conversion scores across the three teaching-met
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Single noncollaborative, noncompetitive play shows the largest learning effects, significantly larger than single competitive play](single-noncompetitive-play-largest-media-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Most students in the game-based groups reported the digital game approach was fun, effective, interesting, and confidence-building, with EG2 students citing peer interaction and competition](student-perceptions-dgbl-interviews.md) — related
 - [The structural model differs by group: in the game-only group (EG1) the emotional state–social support path is supported while social support–self-efficacy is not, unlike the other groups](group-differences-sct-paths-eg1.md) — related
 - [The three groups did not differ in prior achievement before the Force and Motion intervention](pretest-homogeneity-writing-groups.md) — related

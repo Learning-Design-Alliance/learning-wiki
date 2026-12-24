@@ -62,8 +62,9 @@ Mid-test after the first two discussion sessions in the same crossover trial, co
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, with exceptions for full-time faculty and expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — the general claim this finding bears on, with the studies behind it
 - [Students who experienced both tutor types in the crossover were never taught solely by near-peer tutors, which the authors state may have led to over-estimation of results](crossover-design-no-near-peer-only-group.md) — related
 - [Student attitudes toward evidence-based practice after the module did not differ significantly between near-peer and staff tutored groups, except on one attitude item](near-peer-staff-comparable-attitudes.md) — related
 - [Near-peer and staff tutoring produced no statistically significant difference in overall Evidence-based Practice Confidence (EPIC) scale scores at the end of the module](near-peer-staff-comparable-epic-confidence.md) — related

@@ -43,8 +43,9 @@ Comparison of preschoolers assigned to role-play or traditional instruction, tes
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that role-playing exercises significantly enhanced students' 21st-century skills including communication, collaboration, and critical thinking](role-play-enhances-21st-century-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Computer assisted vocabulary instruction produces a statistically significant vocabulary gain in preschool EFL children](cavi-significant-vocabulary-gain-preschool.md) — related
 - [Intermediate Iranian EFL learners taught with authentic problem-based vocabulary tasks scored higher on an immediate vocabulary test than learners taught with conventional input-based tasks](pbl-tasks-improve-vocabulary-recall-efl.md) — related
 - [Digital flashcards on mobile devices improve receptive vocabulary knowledge more than paper-based word lists (review citing Rahmani et al., 2022)](digital-flashcards-receptive-vocabulary-rahmani.md) — related

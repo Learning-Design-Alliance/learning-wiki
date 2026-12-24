@@ -44,8 +44,11 @@ Quasi-experimental pretest-posttest control group study with 15 children with mi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mobile device-based interventions are very effective for individuals with intellectual disabilities, with a mean PND of 91.8 across 140 observed cases](mobile-devices-very-effective-id-mean-pnd-91-8.md) — the general claim this finding bears on, with the studies behind it
+
+- [Students taught with digital stories scored higher on achievement measures than students taught with other methods, by an average of 0.75 standard deviations across 45 studies](digital-story-high-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly](ds-followup-maintenance-partial-decline.md) — related
 - [The experimental group's early math performance increased significantly from pre-test to post-test across TEMA-3 and all checklist domains](ds-within-group-gains-significant.md) — related
 - [The experimental group scored significantly higher than the control group on all five early-math checklist domains at post-test](ds-posttest-checklist-skills-higher.md) — related

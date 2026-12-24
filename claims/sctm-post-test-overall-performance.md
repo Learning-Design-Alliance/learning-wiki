@@ -81,8 +81,11 @@ Post hoc pairwise comparisons on the post-test confirmed that "The SCTM group si
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher PD on differentiated instruction produced a small significant positive effect on mathematics achievement growth in Year 1 (β = 0.15, p = .007)](pd-differentiation-year1-positive-growth-effect.md) — the general claim this finding bears on, with the studies behind it
+
+- [The review reports that cognitive apprenticeship instructional methods were significantly more effective than traditional methods for college-level writing skills](ca-methods-more-effective-than-traditional-writing-college.md) — the general claim this finding bears on, with the studies behind it
 - [Students taught with the stratified cognitive apprenticeship module (SCTM) scored highest on applying mathematics to real-life contexts at both test times](sctm-application-performance.md) — related
 - [Students taught with the stratified cognitive apprenticeship module (SCTM) scored highest on mathematical communication, with cognitive apprenticeship alone (CAM) intermediate and conventional instruction (CI) lowest](sctm-communication-performance.md) — related
 - [Students taught with the stratified cognitive apprenticeship module (SCTM) scored highest on a delayed test two weeks after instruction, ahead of the CAM and conventional groups](sctm-delayed-post-test-retention.md) — related

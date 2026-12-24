@@ -43,8 +43,13 @@ Pooled linear regression (Model 2) on the randomized homework study with BAU as 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Algebra assignments pairing worked examples with practice problems showed no reliable overall gain over problem-only assignments, with a non-significant trend toward better procedural scores in high-minority classrooms](example-based-assignments-high-minority-classrooms-procedural-gains.md) — the general claim this finding bears on, with the studies behind it
+
+- [Self-explanation prompts beat unguided studying for equal time, but show no overall advantage over instructional explanations and can be weaker than repeated testing](instructional-explanations-sometimes-equal-or-better-than-self-explanation.md) — the general claim this finding bears on, with the studies behind it
+
+- [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](worked-examples-with-practice-improve-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Fading produced significantly higher posttest math scores than business-as-usual problem solving after controlling for pretest](fading-beats-bau-posttest-geometry.md) — related
 - [Pretest-to-posttest gains were largest for fading (g = 1.08); the gain for fading with self-explanation (g = .93) was not significant, and gains for worked examples (g = .32) and ordinary problem solving (g = .24) were small](fading-largest-prepost-gain-g108.md) — related
 - [Worked examples did not improve application of CDR strategy knowledge relative to problem-solving](worked-examples-no-improvement-knowledge-application.md) — possibly the same claim (merge candidate)

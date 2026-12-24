@@ -43,8 +43,11 @@ Narrative review of studies (e.g. Lester et al. 1997; Atkinson 2002; Baylor & Ry
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Empathic pedagogical conversational agents incorporating affective feedback and personalised, theory-based scenarios tend to improve student motivation and perceived support](empathic-pcas-improve-motivation-support.md) — the general claim this finding bears on, with the studies behind it
+
+- [Learning with multimedia pedagogical agents is more effective than learning without these agents, with a small overall effect (g+ = 0.20)](pedagogical-agents-small-overall-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [APA presentations tend to overload the visual channel, especially with high element interactivity content](apa-visual-channel-overload.md) — related
 - [Agent appearance (iconic vs realistic) shows no significant difference in retention, transfer, or interest](apa-appearance-null-effect.md) — related
 - [Animated personas produce better learning than static ones, and agent voice contributes significantly to learning](animated-persona-and-voice-effects.md) — related

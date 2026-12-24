@@ -46,7 +46,7 @@ Based on process mining graphs constructed from the 'Basic Spanish 1' MOOC event
 
 ## Related Claims
 - [Process mining of MOOC event logs reveals that users who fail or drop out exhibit distinct patterns of intra-session and extra-session procrastination compared to users who pass.](process-mining-reveals-procrastination-patterns-linked-to-mooc-failure.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Users who fail a MOOC tend to combine evaluation tasks with consultation of support materials, suggesting they attempt to answer activities without having absorbed the essential knowledge.](failed-users-combine-evaluation-with-material-consultation.md) — related
 - [Participant-level factors affecting MOOC completion include learners' motivation and engagement, background knowledge and skills, and time-management skills](mooc-participant-level-effectiveness-factors.md) — a broader claim this one bears on
 - [99% of users drop out within 7 active days; all players staying beyond 7 days were voluntarily recruited at public events, and demographics do not predict hero status](heroes-voluntary-recruitment-demographics-null.md) — related

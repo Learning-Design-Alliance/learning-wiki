@@ -62,8 +62,9 @@ Secondary outcome (time to intubate, measured by stopwatch) in Table 2. Mean dur
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](skill-decay-6-months-after-simulation.md) — the general claim this finding bears on, with the studies behind it
 - [No significant difference in acquired or retained intubation skills between residents trained on high- versus low-fidelity mannequins at any assessment point](no-fidelity-difference-intubation-skills.md) — related
 - [Overall ratings of intubation performance rose significantly from baseline to post-training and 6–9-month follow-up within each training arm](overall-intubation-score-gains-within-arms.md) — related
 - [In separate one-group pre-test-to-post-test comparisons, a greater number of junior pediatric residents achieved the required neonatal intubation skills immediately after simulation-based training than at baseline in both the high- and low-fidelity mannequin arms](simulation-training-improves-neonatal-intubation-skills-both-fidelities.md) — related

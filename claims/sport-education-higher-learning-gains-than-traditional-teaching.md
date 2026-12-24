@@ -41,9 +41,22 @@ Systematic review of 28 studies comparing Sport Education (SE) and Traditional T
 
 > "The results portrayed by the abovementioned indicators tend to point out increases in SE and TT, however higher values are observed when SE is implemented."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students learn more in a Sport Education season than in traditionally taught physical education?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (2 quant-synthesis, 1 review, 1 causal), `q2`–`q3`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Bessa et al 2021](https://doi.org/10.52082/jssm.2021.110) | q3 · review · r2 | i? | this claim |
+| [Tang J 2026](https://doi.org/10.3389/fpsyg.2026.1756123) | q2 · causal · r2 | i? | [After 20 lessons, high school students taught table tennis through the Sport Education Mod](sem-table-tennis-posttest-skill-advantage.md) (supports) |
+| [Yao Gege 2025](https://doi.org/10.1371/journal.pone.0331228) | q3 · quant-synthesis · r3 | i3; i?; i1; i2 | [SEM effectiveness is largest for secondary students, non-significant for elementary studen](sem-learning-stage-moderator.md) (qualifies); [In a meta-analysis, the Sport Education Model had its largest pooled effect at two lessons](sem-frequency-moderator.md) (qualifies) |
+| [Tian Qi 2026](https://doi.org/10.3389/fpubh.2026.1905122) | q3 · quant-synthesis · r2 | i3 | [In the under-18 primary network, Hybrid TGfU-SE, Nonlinear, and Functional games are the o](tgfu-se-nonlinear-functional-games-beat-control-under18.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
 ## Related Claims
 - [High school PE students taught a Sport Education season had higher post-test levels than traditionally taught students on four of five sportsmanship orientations, but not on negative approach](se-season-higher-posttest-sportsmanship-than-tt.md) — a narrower finding that bears on this claim
-- [Motivation and autonomy were consistently higher in Sport Education seasons, while discipline-related variables showed no differences between models](se-higher-motivation-autonomy-no-discipline-differences.md) — related
+- [A review finds motivation and autonomy higher in Sport Education seasons than in traditional teaching, while discipline variables show no difference or fall after the season](se-higher-motivation-autonomy-no-discipline-differences.md) — related

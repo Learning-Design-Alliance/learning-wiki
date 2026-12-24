@@ -43,8 +43,9 @@ Randomized between-subjects experiment with 81 fifth-graders (27 per condition) 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Presenting related material contiguously in space and time yields large learning benefits](contiguity-spatial-temporal-large-learning-benefits.md) — the general claim this finding bears on, with the studies behind it
 - [No significant between-condition difference in learning time in the mobile leaf-morphology experiment](no-learning-time-difference-mobile-media-conditions.md) — related
 - [Redundancy effect on comprehension: TP and TO conditions outperformed the TPO condition in a mobile learning experiment](redundancy-effect-comprehension-mobile-learning.md) — related
 - [Split Attention Effect Degrades Learning](split-attention-effect-degrades-learning.md) — a broader claim this one bears on

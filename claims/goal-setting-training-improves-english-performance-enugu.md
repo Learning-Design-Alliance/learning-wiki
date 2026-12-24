@@ -44,10 +44,11 @@ Quasi-experimental pre-test/post-test control group study of 80 Senior Secondary
 
 ## Discussion
 
-
 ## Learner Variables
 - [Oral Language](../learner-variables/oral-language.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Goal setting improves performance](goal-setting-improves-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Female participants exposed to goal-setting training scored significantly higher in English language post-test than male participants](gender-difference-english-posttest-goal-setting.md) — related
 - [Academic goal setting increased for SEE Learning students but not for wait-list controls](see-learning-academic-goal-setting-gain.md) — related

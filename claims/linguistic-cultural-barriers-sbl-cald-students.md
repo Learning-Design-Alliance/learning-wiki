@@ -42,6 +42,18 @@ Thematic synthesis across included studies identified "linguistic and cultural b
 
 > "A range of additional barriers inherent to SBL participation were identified by health professions students from CALD backgrounds, with linguistic and cultural barriers being the most frequently mentioned challenges"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do unfamiliar language and cultural norms get in the way of students from other backgrounds in simulation classes?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **3 distinct studies** (2 qualitative, 1 review), `q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Zhang Luocheng 2025](https://doi.org/10.1007/s10459-024-10384-6) | q2 · review · r3 | i? | this claim; [CALD students negotiate cultural differences in Australian simulation norms while drawing ](cald-cultural-identity-negotiation-sbl.md) (qualifies); [Language barriers impose internal translation, delayed responses and hesitation to speak f](language-barriers-delayed-translation-sbl.md) (supports) |
+| [Maria Dias Jacqueline 2025](https://doi.org/10.12688/f1000research.167350.1) | q2 · qualitative · r3 | i? | [Male nursing students felt anxiety and stress during simulation due to cultural, religious](simulation-anxiety-stress-cultural-evaluative-factors.md) (qualifies) |
+| [Zhang Guoyong 2026](https://doi.org/10.3389/fpubh.2026.1863553) | q2 · qualitative · r2 | i? | [The most frequently reported challenge of virtual simulation teaching is its lack of reali](vs-challenges-realism-and-usability.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

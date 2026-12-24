@@ -43,8 +43,9 @@ Case-study analysis of the French storybook debrief from the second summer PD wi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Following school-wide Double Check professional development, all teachers reported improved culturally responsive teaching self-efficacy, multicultural efficacy, behavior management self-efficacy, and lower stress](double-check-pd-improves-teacher-efficacy-prepost.md) — the general claim this finding bears on, with the studies behind it
 - [Redesigned PD pairing the Language Storybook and Jonathan and the Sun discussion with tailored facilitation shifted the community toward anti-deficit, transformative perspectives](redesigned-pd-shifted-toward-equity-as-transformation.md) — reports the opposite
 - [An initial PD design that did not distinguish equity conceptions reified deficit perspectives of multilingual learners](initial-pd-reified-deficit-perspectives-of-mls.md) — a broader claim this one bears on
 - [An immersive storybook taught entirely in French was designed to help teachers recognize multilingual learners' assets](french-storybook-immersive-multilingual-experience.md) — related

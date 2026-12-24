@@ -43,8 +43,9 @@ ANCOVA on post-game intrinsic motivation for 53 students with pre-game scores as
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Game-based learning in primary and early secondary STEM education shows moderate positive effects on cognition, motivation, and behaviour compared to traditional classrooms](games-stem-moderate-positive-effects-cognition-motivation-behaviour.md) — the general claim this finding bears on, with the studies behind it
 - [Pre-game competence interacts with learning condition in predicting post-game competence](pre-game-competence-condition-interaction.md) — related
 - [Post-game competence, effort, and deep-learning strategy use correlate significantly with pre-game measures, but interest does not](pre-post-motivation-correlations-stability.md) — related
 - [Playing a web-based simulation game produces significantly higher deep-learning strategy use than no-game conventional teaching, controlling for pre-game strategy use](simulation-game-increases-deep-learning-strategy.md) — related

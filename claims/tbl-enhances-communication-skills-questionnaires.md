@@ -49,5 +49,7 @@ Problems in the article itself, found on checking this page against it: The prin
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [In a review of six studies, TBL was favoured over lectures on some competencies in one trial, while results for problem-solving were mixed](tbl-competency-effects-mixed.md) — the general claim this finding bears on, with the studies behind it
 - [More PBL than LBL students report satisfaction with improved communication skills (RR = 1.66)](pbl-satisfaction-communication-skills.md) — related
 - [More TBL than LBL students report that their pedagogy greatly developed their learning enthusiasm](tbl-increases-learning-enthusiasm-questionnaires.md) — related

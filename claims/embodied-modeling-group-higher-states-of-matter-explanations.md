@@ -44,7 +44,10 @@ Non-randomised comparison with a participatory lecture group: "a medium effect s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Embodied learning has a moderately positive effect on students’ learning performance (g = 0.406)](embodied-learning-moderate-positive-effect.md) — the general claim this finding bears on, with the studies behind it
+
+- [The review reports that role-playing exercises significantly enhanced students' 21st-century skills including communication, collaboration, and critical thinking](role-play-enhances-21st-century-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Embodied Modeling Group Higher Astronomy Explanations](embodied-modeling-group-higher-astronomy-explanations.md)
 - [First- and second-graders showed understanding of particle behavior in interviews with props and gestures that the two hardest multiple-choice items did not capture](step-interview-surfaces-micro-micro-understanding.md) — related

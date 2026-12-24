@@ -41,6 +41,21 @@ Second-hand meta-analytic finding reported by the article as background for its 
 
 > "in a meta-analysis of 41 studies involving students with math disabilities, Gersten et al. (2009) reported that explicit instruction had a substantively important positive effect (Hedg- es's g = 1.22) on student mathematics achievement."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does explicit, step-by-step teaching raise mathematics achievement for learners who struggle with it?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (4 causal, 2 quant-synthesis), `q1`–`q3`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Ben Clarke 2014](https://doi.org/10.1080/02796015.2014.12087442) | q2 / q3 · quant-synthesis · r? | i3; i? | this claim; [At-risk first graders receiving Fusion showed significantly greater gains than control pee](fusion-greater-profusion-gains-large-effect.md) (supports); [Fusion produced no statistically significant gains on proximal procedural fluency (EN-CBM)](fusion-no-significant-gains-en-cbm-sat10.md) (counts against) |
+| [Al-Makahleh 2011](https://doi.org/10.5539/ies.v4n4p199) | q3 · causal · r2 | i? | [Direct instruction strategy improves basic mathematics achievement of 4th- and 5th-grade s](direct-instruction-improves-math-achievement-learning-difficulties.md) (supports) |
+| [Ellinor Waaland 2026](https://doi.org/10.1007/s10648-026-10184-x) | q2 · quant-synthesis · r2 | i? | [Effective mathematics interventions for students with co-occurring difficulties commonly i](effective-intervention-characteristics-co-occurring.md) (supports) |
+| Kumar and Raja 2012 | q1 · causal · r1 | i? | [Studies cited in one paper report that targeted teaching, such as calculation intervention](early-explicit-intervention-math-disabilities-review.md) (supports) |
+| Clarke 2014 | q3 · causal · r2 | i3; i? | [At-risk first graders receiving Fusion showed significantly greater gains than control pee](fusion-greater-profusion-gains-large-effect.md) (supports); [Fusion produced no statistically significant gains on proximal procedural fluency (EN-CBM)](fusion-no-significant-gains-en-cbm-sat10.md) (counts against) |
+| [Strand Cary 2017](https://doi.org/10.1177/0731948717714715) | q2 · causal · r1 | i3; i? | [At-risk first graders receiving Fusion showed significantly greater gains than control pee](fusion-greater-profusion-gains-large-effect.md) (supports); [Fusion showed positive but nonsignificant effects on some distal measures and negative non](fusion-nonsignificant-distal-measure-effects.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

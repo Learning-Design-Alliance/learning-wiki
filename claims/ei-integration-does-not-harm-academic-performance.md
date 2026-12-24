@@ -48,7 +48,7 @@ Problems in the article itself, found on checking this page against it: Table 2 
 ## Related Claims
 - [Pre-service teachers who completed a 30-h online emotional intelligence training program achieved significantly higher academic achievement at the end of their bachelor's degree than control students](ei-training-improved-final-academic-achievement.md) — related
 - [Seventh-grade students taught social studies with the ABSL approach scored significantly higher on post-test academic achievement than students in two traditionally taught control groups, with a large effect size](absl-social-studies-posttest-achievement-higher.md) — related
-- [Descriptive post-test means favoured the 5E inquiry group (7.30 vs 6.35) over the traditional group](5e-study-descriptive-posttest-means.md) — related
+- [Descriptive post-test means favoured the 5E inquiry group (7.30 vs 6.35) over the traditional group](5e-inquiry-higher-achievement-than-traditional.md) — related
 - [SS2 students taught set theory with prior presentation of behavioural objectives scored significantly higher on the Mathematics Academic Performance Test than control students taught without them](behavioural-objectives-prior-presentation-improve-mathematics-performance.md) — related
 - [Experimental group also scored higher than control group on post-test academic achievement](experimental-higher-achievement-posttest.md) — related
 - [Teaching 6th-grade social studies through performing arts produces significantly higher academic achievement than current-syllabus teaching](performing-arts-social-studies-achievement-gain.md) — related

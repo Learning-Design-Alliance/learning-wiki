@@ -62,12 +62,13 @@ Topic-level correlation analysis (Table 6) in the same sample; the article state
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student self-assessments correlate moderately with expert ratings, with correlations varying widely across educational contexts](self-assessment-accuracy-correlations-vary-context.md) — the general claim this finding bears on, with the studies behind it
 - [Residents are least confident identifying aberrant ducts, followed by bile duct injuries, on cholangiograms](residents-least-confident-aberrant-ducts-bdi.md) — related
 - [Overall cholangiogram quiz scores and interpretation confidence increase with surgical training level](ioc-quiz-scores-confidence-increase-with-training-level.md) — related
 - [More frequent IOC use correlates with better cholangiogram quiz performance](ioc-use-frequency-correlates-quiz-performance.md) — related
 - [PGY1-3 residents perform worse than attendings on bile duct injury recognition questions](pgy1-3-worse-than-attendings-bdi-recognition.md) — related
 - [Baseline self-confidence in ECG interpretation does not correlate with baseline ECG exam performance](no-correlation-confidence-ecg-exam-score.md) — reports the opposite
 - [Diagnostic confidence correlates positively with diagnostic accuracy in chest X-ray interpretation](cxr-confidence-accuracy-correlation.md) — related
-- [Student confidence ratings strongly predicted exam performance, with higher confidence associated with approximately 6.3% better performance](confidence-ratings-predict-exam-performance.md) — related
+- [Students' confidence ratings predicted their performance on exam questions, with higher confidence associated with about 6.3% better performance](confidence-ratings-predict-exam-performance.md) — related

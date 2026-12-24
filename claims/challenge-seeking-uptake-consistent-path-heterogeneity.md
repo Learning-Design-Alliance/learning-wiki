@@ -62,8 +62,9 @@ Authors' interpretation of their decomposition results in the same weighted medi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Short growth mindset interventions raised core grades of lower-achieving U.S. ninth graders and raised challenge-seeking among U.S. and Norwegian students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — the general claim this finding bears on, with the studies behind it
 - [Challenge Seeking Mediation Medium Achieving Schools](challenge-seeking-mediation-medium-achieving-schools.md)
 - [The indirect effect of the intervention via challenge-seeking was insignificant on average but varied significantly across schools, with no significant treatment-by-mediator interaction](challenge-seeking-indirect-effect-insignificant-heterogeneous.md) — related
 - [The growth mindset intervention did not significantly increase non-low achievers' GPA across schools](no-gpa-effect-non-low-achievers.md) — related

@@ -43,8 +43,9 @@ Quasi-experimental controlled intervention with third-year clinical medicine stu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A scoping review reports that PBL and active learning support self-directed learning while lectures and tests do not, though evidence is inconsistent](pbl-promotes-sdl-lectures-deter.md) — the general claim this finding bears on, with the studies behind it
 - [PBL-FC students achieve higher ophthalmology theoretical examination scores than traditionally taught students](pbl-fc-higher-exam-scores.md) — related
 - [PBL-FC teaching raises all five self-directed learning sub-dimensions (learning awareness, strategies, behavior, evaluation, interpersonal relationships) relative to traditional teaching](pbl-fc-raises-all-sdl-subdimensions.md) — a narrower finding that bears on this claim
 - [Within the PBL-FC group all self-directed learning dimensions improve from pre- to post-class, while the traditional group shows no significant within-group change](pbl-fc-within-group-sdl-gains.md) — related

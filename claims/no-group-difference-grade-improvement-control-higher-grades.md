@@ -75,8 +75,9 @@ For difference scores on 'relevance of the situation', the group comparison was 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback provision support improves quality of feedback provision (g = 0.72) and quality of feedback reception (g = 0.69) but not subject-matter-related knowledge](provision-support-improves-both-process-qualities.md) — the general claim this finding bears on, with the studies behind it
 - [Training Control Group More Correction Justification Feedback](training-control-group-more-correction-justification-feedback.md)
 - [Students' grades improved after peer assessment overall and for the diagram and relevance criteria, but not for the instructions and success criteria](grades-improve-after-peer-assessment-acrobatic-didactics.md) — related
 - [Medical laboratory science students recorded performing histology techniques and reviewing the video with expert feedback achieved significantly higher summative practical examination scores and final grades than control students receiving peer feedback](video-feedback-higher-practical-scores-final-grades.md) — reports the opposite

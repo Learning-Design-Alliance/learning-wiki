@@ -62,11 +62,12 @@ Paired Sample t-test within the experimental group (n=29) on lexical mistakes: p
 
 ## Discussion
 
-
 ## Learner Variables
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Written feedback focused on two uses of English articles has a large positive effect on second-language writers' article accuracy about a month later](focused-feedback-large-beneficial-long-term-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Written corrective feedback reduces grammatical errors in EFL post-test writing](wcf-reduces-grammatical-errors-posttest.md) — related
 - [Written corrective feedback reduces lexical errors in EFL post-test writing](wcf-reduces-lexical-errors-posttest.md) — related
 - [Writing gains from written corrective feedback decline between post-test and delayed post-test](wcf-gains-decline-delayed-posttest.md) — related

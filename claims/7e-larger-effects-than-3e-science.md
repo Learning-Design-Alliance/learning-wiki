@@ -62,8 +62,9 @@ Posthoc comparisons found no significant difference between the 5E model and eit
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The 5E and related instructional models significantly improve pre-K–12 science achievement (g = 0.82)](5e-model-improves-science-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Publication bias does not explain the significant positive outcomes of the 7E learning cycle in this meta-analysis](7e-meta-analysis-no-publication-bias.md) — related
 - [Motivation effects were larger for 7E implementations, for enactments lasting at least one month, and smaller for perceived-cost outcomes](motivation-moderators-5e-model.md) — related
 - [STEM education with 7E instruction, flipped learning, problem-based learning or technology-enhanced learning showed no significant effect on learning achievement](seitla-nonsignificant-approaches.md) — reports the opposite

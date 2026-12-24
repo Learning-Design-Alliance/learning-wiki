@@ -141,6 +141,10 @@
         [
           "agent-enacted-conflict-shifts-design-thinking",
           "-"
+        ],
+        [
+          "diy-digital-learning-hits-wall",
+          "+"
         ]
       ]
     },
@@ -193,6 +197,70 @@
         [
           "example-variability-interaction-with-cognitive-load",
           "~"
+        ],
+        [
+          "comparison-beats-separate-case-study",
+          "+"
+        ],
+        [
+          "schema-induction-facilitates-remote-transfer",
+          "+"
+        ],
+        [
+          "schema-aids-beneficial-with-two-analogs",
+          "+"
+        ],
+        [
+          "comparison-support-dose-response-transfer",
+          "+"
+        ],
+        [
+          "two-models-comparison-far-across-domain-transfer",
+          "+"
+        ],
+        [
+          "self-explanation-analogy-conceptual-gains-classroom-physics",
+          "~"
+        ],
+        [
+          "joint-presentation-alone-partial-effect",
+          "~"
+        ],
+        [
+          "mixed-problem-solving-transfer-worked-example-conditions",
+          "~"
+        ],
+        [
+          "unguided-contrasting-cases-no-learning-effect",
+          "-"
+        ],
+        [
+          "case-comparisons-higher-learning-gain-low-prior-knowledge",
+          "~"
+        ],
+        [
+          "comparison-no-procedural-knowledge-gain-estimation",
+          "-"
+        ],
+        [
+          "simultaneous-improves-interleaved-low-similarity",
+          "~"
+        ],
+        [
+          "contrasting-cases-alone-no-fraction-division-benefit",
+          "-"
+        ],
+        [
+          "comparison-greater-flexibility-estimation",
+          "+"
+        ],
+        [
+          "general-rule-beats-case-by-case-magnitude-midtest",
+          "~"
+        ],
+        [
+          "gr-advantage-persists-after-direct-instruction",
+          "~"
         ]
       ]
     },
@@ -201,7 +269,7 @@
       "question": "Does moving from concrete to iconic to abstract, with explicit links, beat starting abstract or staying concrete?",
       "members": [
         [
-          "fading-condition-outperformed-generic-and-concrete",
+          "concreteness-fading-best-transfer-undergraduates",
           "+"
         ],
         [
@@ -215,6 +283,178 @@
         [
           "cube-reasoning-transfers-to-non-cube-permutation-tasks",
           "+"
+        ],
+        [
+          "fading-order-more-idealized-better-transfer",
+          "+"
+        ],
+        [
+          "fading-progression-beats-single-representation",
+          "~"
+        ],
+        [
+          "math-concreteness-fading-mixed-transfer-results",
+          "~"
+        ],
+        [
+          "physics-concreteness-fading-no-clear-advantage",
+          "-"
+        ],
+        [
+          "chemistry-representation-sequences-no-significant-differences",
+          "-"
+        ],
+        [
+          "concreteness-fading-limited-domain-generalizability",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "cbl-positive-overall-effect-academic-achievement",
+      "question": "Does teaching a topic through a real-life context raise achievement over the usual teaching?",
+      "members": [
+        [
+          "rme-overall-positive-effect-mathematical-ability",
+          "+"
+        ],
+        [
+          "rme-large-positive-effect-mathematical-literacy-indonesia",
+          "+"
+        ],
+        [
+          "rme-effect-smaller-at-university-level",
+          "~"
+        ],
+        [
+          "eai-fractions-computation-posttest-advantage",
+          "+"
+        ],
+        [
+          "context-based-ecosystem-design-higher-achievement",
+          "+"
+        ],
+        [
+          "pmri-fraction-reasoning-better-than-conventional",
+          "+"
+        ],
+        [
+          "pmri-no-difference-intermediate-low-ability",
+          "~"
+        ],
+        [
+          "no-achievement-difference-realistic-context-linear-programming",
+          "~"
+        ],
+        [
+          "situated-instruction-outperformed-abstract-control-causality",
+          "+"
+        ],
+        [
+          "ctca-outperformed-lecture-refractive-indices",
+          "+"
+        ],
+        [
+          "soie-ssi-improves-chemical-literacy",
+          "+"
+        ],
+        [
+          "cbl-positive-overall-effect-learning-retention",
+          "+"
+        ],
+        [
+          "cbl-achievement-moderated-by-group-size",
+          "~"
+        ],
+        [
+          "soccer-context-stem-unit-higher-adjusted-physics-math-scores",
+          "+"
+        ],
+        [
+          "nsp-raise-achievement-over-conventional-tasks",
+          "+"
+        ],
+        [
+          "relevant-context-not-convincingly-better",
+          "-"
+        ],
+        [
+          "authentic-learning-higher-achievement-than-available-program",
+          "+"
+        ],
+        [
+          "cbse-learning-motivation-effect-sizes",
+          "+"
+        ],
+        [
+          "teacher-supported-contextualized-courseware-conceptual-logic",
+          "~"
+        ],
+        [
+          "generic-beats-concrete-immediate-transfer",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "primary-knowledge-framing-efficiency-motivation",
+      "question": "Do learners reason better, or with less effort, when a problem is set in a familiar context than in an unfamiliar or abstract one?",
+      "members": [
+        [
+          "anchoring-helps-working-hurts-school-children",
+          "~"
+        ],
+        [
+          "no-association-familiarity-required-operation",
+          "-"
+        ],
+        [
+          "familiar-context-better-performance",
+          "+"
+        ],
+        [
+          "culturally-familiar-word-problems-higher-math-performance",
+          "+"
+        ],
+        [
+          "familiarity-gradient-market-problems",
+          "+"
+        ],
+        [
+          "sport-c-relevancy-quicker-connections",
+          "+"
+        ],
+        [
+          "isomorphic-problems-equal-astronomy-context-interesting",
+          "~"
+        ],
+        [
+          "problem-type-difficulty-proportional-test",
+          "-"
+        ],
+        [
+          "context-dependence-physics-responses",
+          "-"
+        ],
+        [
+          "hidden-talents-prediction-contradicted-by-item-content-findings",
+          "-"
+        ],
+        [
+          "familiar-contexts-lower-cognitive-load-higher-clarity",
+          "+"
+        ],
+        [
+          "quantification-context-abstraction-paint-doorknob",
+          "+"
+        ],
+        [
+          "lave-grocery-shoppers-situated-vs-paper-math",
+          "+"
+        ],
+        [
+          "physics-context-marginally-stronger-than-everyday-context",
+          "-"
         ]
       ]
     }

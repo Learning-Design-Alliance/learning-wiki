@@ -44,11 +44,11 @@ Post-hoc coding of a representative sample of 602 questions from four introducto
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Can learners write good questions of their own, and what support do they need to?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **8 distinct studies** (4 design, 3 causal, 1 associational), `q1`–`q3`, 0 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Can learners write good questions of their own, and what support do they need to?* This table gathers the studies behind this claim and the 17 narrower claims that bear on it: **14 distinct studies** (6 design, 5 causal, 2 associational, 1 review), `q1`–`q3`, 0 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Bates 2013](https://doi.org/10.48550/arxiv.1308.2202) | q3 · design · r2 | i? | this claim; [Student-authored physics questions mostly require application or analysis, with under 5% a](student-questions-majority-above-recall-bloom.md) (supports) |
+| [Bates 2013](https://doi.org/10.48550/arxiv.1308.2202) | q3 · design · r2 | i? | this claim; [Student-authored physics questions mostly require application or analysis, with under 5% a](student-questions-majority-above-recall-bloom.md) (supports); [Over 95% of student-authored questions included an explanation, mostly of good or excellen](student-explanations-majority-good-or-excellent.md) (supports) |
 | [Iwatani 2020](https://doi.org/10.51388/20.500.12265/93) | q2 · design · r3 | i? | [Teachers reported that trusting students to generate and pursue their own questions worked](teachers-surprised-by-student-questioning-capability.md) (supports) |
 | [Fischer 2021](https://doi.org/10.14434/josotl.v21i1.30564) | q1 · design · r2 | i? | [Students who generate their own research question are apt to be more invested and more eng](ur-student-generated-question-engagement.md) (supports) |
 | [Sora Kang 2026](https://doi.org/10.48550/arxiv.2607.24751) | q1 · causal · r2 | i? | [After an AI questioning tool was removed, actors reported some tendency to recall its ques](questioning-habits-internalized-after-ai-removal.md) (supports) |
@@ -56,6 +56,12 @@ Post-hoc coding of a representative sample of 602 questions from four introducto
 | [Hyoungwook Jin 2026](https://doi.org/10.48550/arxiv.2609.28918) | q2 · causal · r2 | i? | [Students rarely formulated questions specifying both knowledge component and scaffold type](students-rarely-ask-specific-questions.md) (counts against) |
 | [Arifani 2016](https://doi.org/10.5539/ies.v9n2p111) | q1 · design · r3 | i? | [First-cycle underperformance was attributed partly to student-generated questions that lac](question-quality-limited-first-cycle-outcomes.md) (counts against) |
 | [Matin Amoozadeh and Amin Alipour 2026](https://doi.org/10.48550/arxiv.2608.17919) | q2 · associational · r1 | i? | [First-generation students asked fewer questions overall than continuing-generation student](first-generation-students-ask-fewer-ai-questions.md) (qualifies); [Continuing-generation students showed higher usage of procedural and directive question ty](generation-differences-in-question-type-usage.md) (qualifies) |
+| [Touissi Youness 2022](https://doi.org/10.1080/10872981.2021.2005505) | q3 · review · r3 | i? | [Medical students' own multiple-choice questions are mostly reported as good or high qualit](student-mcq-quality-guidance.md) (supports) |
+| [Wagener S 2015](https://doi.org/10.3205/zma000988) | q1 · design · r2 | i? | [Student-generated MCQs written for a competency-based progress test show high quality in p](student-generated-mcq-high-quality-post-review.md) (supports); [Trained students generated 207 reviewed MCQs covering 118 of 144 blueprint items, with sho](students-cover-118-of-144-blueprint-items.md) (qualifies) |
+| [Grainger R 2018](https://doi.org/10.1186/s12909-018-1312-1) | q1 · design · r2 | i? | [Medical students can write cognitively challenging MCQs: 74% of the expert-rated student p](student-mcqs-majority-application-analysis.md) (supports) |
+| [Enrique Abad 2015](https://doi.org/10.48550/arxiv.1501.06439) | q2 · causal · r1 | i? | [Instructor review of student-authored MCQs retained most of them in a repository whose que](student-mcq-repository-quality.md) (supports) |
+| [Guilding C 2021](https://doi.org/10.1002/prp2.833) | q2 · causal · r1 | i? | [Student-authored PeerWise questions spanned all six revised-Bloom cognitive levels, with C](peerwise-question-cognitive-level-distribution.md) (qualifies) |
+| [Walsh Jason L 2018](https://doi.org/10.1136/postgradmedj-2017-135018) | q1 · associational · r2 | i? | [Students valued the curriculum specificity of PeerWise questions and faculty review, but e](student-perceptions-curriculum-specificity-faculty-review.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

@@ -43,7 +43,8 @@ In the 2×2 factorial experiment (132 participants, Italian conjugation task, po
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In two randomized trials, young children taught each level of a mathematics learning trajectory in turn outscored children taught at the target level from the start](teaching-each-trajectory-level-beats-skipping-to-target.md) — the general claim this finding bears on, with the studies behind it
 - [The interaction of complexity and desirable difficulty does not significantly affect posttest performance](complexity-difficulty-interaction-not-significant-performance.md) — related
 - [Constantly high complexity lowers reported intrinsic cognitive load and metacognitive strategy use compared with gradually increasing complexity](high-complexity-lowers-icl-and-metacognitive-strategy-use.md) — related

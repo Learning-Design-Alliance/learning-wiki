@@ -42,6 +42,18 @@ Independent-samples t-test on post-test scores of two intact classes of 35 stude
 
 > "The computed t-value (12.20) exceeded the critical t-table value at the 0.05 level of significance with 68 degrees of freedom. These results indicate a statistically significant difference in speaking performance between the experimental and control groups"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does talking in pairs or small groups raise second-language speaking scores more than conventional teaching?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (3 causal), `q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Rahman et al. 2026](https://doi.org/10.58421/gehu.v5i1.874) | q2 · causal · r2 | i? | this claim |
+| [Hidayati 2023](https://doi.org/10.29333/iji.2023.16350a) | q2 · causal · r1 | i? | [Think Pair Share cooperative learning produced significantly higher speaking-skill scores ](tps-higher-speaking-skill-than-conventional.md) (supports) |
+| [Hsuan-Yu Chen (Jack) & Jaya S. Goswami 2011](https://doi.org/10.5539/elt.v4n3p26) | q2 · causal · r1 | i? | [Cooperative learning and conventional instruction produced no statistically significant di](cl-vs-conventional-no-significant-pronunciation-improvement-difference.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

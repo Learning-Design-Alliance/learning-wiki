@@ -40,8 +40,8 @@ The authors recommend that, pending replication, unfamiliar teams be used strate
 ## Claims
 
 - [Votes given after team discussion were correct more often than individual answers given before it (about 91% vs 80%), in temporary as well as permanent teams](../claims/assembly-bonus-effect-unfamiliar-teams.md) [+W]
-- [Team composition shows no relevant effect on iRAT or tRAT correctness or on iRAT-to-tRAT gain](../claims/team-composition-no-effect-irat-trat-correctness.md) [+W]
-- [In online TBL, temporary teams submit discordant tRAT votes more frequently than permanent teams](../claims/temporary-teams-more-discordant-trat-votes.md) [~W]
+- [Team composition shows no relevant effect on iRAT or tRAT correctness or on iRAT-to-tRAT gain](../claims/assembly-bonus-effect-in-unfamiliar-teams.md) [+W]
+- [In online TBL, temporary teams submit discordant tRAT votes more frequently than permanent teams](../claims/discordant-trat-more-frequent-temporary-teams.md) [~W]
 - [Temporary teams report a poorer learning climate than permanent teams, with intrinsic motivation similar between team types](../claims/temporary-teams-poorer-learning-climate-similar-motivation.md) [~W]
 - [Permanent versus temporary TBL teams did not differ in domain knowledge test scores](../claims/permanent-vs-temporary-teams-no-dktest-difference.md) [+W]
 

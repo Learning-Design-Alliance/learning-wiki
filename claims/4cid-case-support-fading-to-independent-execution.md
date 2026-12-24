@@ -47,5 +47,5 @@ In the Open University information-skills course for pre-master's students (Wope
 
 ## Related Claims
 - [Stepwise task progression was reported in five of ten included studies and identified as important for skills training](stepwise-task-progression-in-dp-sbst.md) — related
-- [Example-first conditions outperformed problem-first conditions on an immediate circuit test](worked-example-problem-sequences.md) — related
+- [Example-first practice beat problem-first practice on an immediate test in one experiment, while another found no overall difference between the orders](worked-example-problem-sequences.md) — related
 - [As high-school novices moved through a scaffolded task progression, their observed reasoning shifted from local completion toward diagnosis and systematic debugging](scaffolded-task-progression-diagnostic-shift.md) — related

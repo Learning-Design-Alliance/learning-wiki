@@ -69,6 +69,62 @@
         [
           "adding-explanation-prompts-to-free-recall-retrieval-has-mixed-effects",
           "~"
+        ],
+        [
+          "self-explanation-and-instruction-improve-procedural-learning",
+          "+"
+        ],
+        [
+          "self-explanation-prompts-improve-conceptual-fraction-division-learning",
+          "+"
+        ],
+        [
+          "answer-items-no-difference-self-explanation-tutor",
+          "~"
+        ],
+        [
+          "self-explanation-prompts-no-added-benefit",
+          "-"
+        ],
+        [
+          "self-explanation-prompts-no-learning-benefit-controlled-time",
+          "-"
+        ],
+        [
+          "self-explanation-no-benefit-over-extra-practice",
+          "-"
+        ],
+        [
+          "learning-phase-accuracy-gains",
+          "+"
+        ],
+        [
+          "self-explanation-prompts-geometry-tutor-robust-learning",
+          "+"
+        ],
+        [
+          "supported-self-explaining-improves-magnitude-comparison-accuracy",
+          "+"
+        ],
+        [
+          "self-explanation-advantage-near-transfer-controlling-levels",
+          "~"
+        ],
+        [
+          "prompted-self-explanation-outperforms-rereading-biology",
+          "+"
+        ],
+        [
+          "self-explanation-mixed-elementary",
+          "~"
+        ],
+        [
+          "neither-manipulation-improved-conceptual-knowledge",
+          "-"
+        ],
+        [
+          "self-explanation-alone-no-comprehension-gain",
+          "-"
         ]
       ]
     },
@@ -225,6 +281,38 @@
         [
           "chatgpt-hint-error-rate-self-consistency",
           "~"
+        ],
+        [
+          "contingency-by-working-time-interaction-achievement",
+          "~"
+        ],
+        [
+          "knowledge-assignment-null-contingency-effects",
+          "-"
+        ],
+        [
+          "adaptive-icap-scaffolding-improves-posttest-logic-tutor",
+          "+"
+        ],
+        [
+          "dynamic-scaffolding-stronger-writing-effects",
+          "+"
+        ],
+        [
+          "adaptive-vs-nonadaptive-scaffolding-no-differences-gbl",
+          "-"
+        ],
+        [
+          "system-control-not-superior-transfer",
+          "-"
+        ],
+        [
+          "contingent-instruction-no-outcome-advantage-replication",
+          "-"
+        ],
+        [
+          "tutor-accuracy-no-posttest-association",
+          "-"
         ]
       ]
     }

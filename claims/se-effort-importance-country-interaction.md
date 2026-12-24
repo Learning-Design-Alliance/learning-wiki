@@ -61,5 +61,5 @@ Follow-up independent t-test found a significant post-test difference between th
 
 ## Related Claims
 - [No significant Country X Group X Time differences emerged between Kuwaiti and American SE groups in interest-enjoyment, perceived competence, or pressure/tension](se-country-comparison-null-three-dimensions.md) — related
-- [Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence and effort/importance, and a significant pressure/tension change that the authors read as decreased tension although the reported scores rose, while the traditional class did not improve and declined significantly in effort/importance and pressure/tension](se-motivation-gains-kuwaiti-students.md) — related
+- [Kuwaiti sixth graders in a Sport Education class gained in interest-enjoyment, perceived competence and effort from before to after, while the traditional class did not improve; their pressure/tension scores rose, which the authors read as decreased tension](se-motivation-gains-kuwaiti-students.md) — related
 - [Kuwaiti and American students perceived SE positively, preferring it to traditional PE across five themes including social aspects and peer tutoring](se-student-perceptions-five-themes.md) — related

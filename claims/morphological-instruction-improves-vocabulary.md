@@ -62,6 +62,21 @@ Bowers, P. N., Kirby, J. R., & Deacon, S. H. (2010). The Effects of Morphologica
 
 Systematic review of 22 peer-reviewed studies of morphological intervention with participants from preschool to grade 8. Instructional effects (Cohen's d) were averaged by linguistic outcome category (morphological sublexical, nonmorphological sublexical, lexical, supralexical) and by comparison group. The review concludes morphological instruction benefits learners overall, brings particular benefit to less-able readers, is no less effective for younger than older students, and is more effective when combined with other literacy instruction than delivered in isolation. Only the abstract was available to this review, so no numeric pooled effect size could be confirmed from primary text; the abstract itself reports no single pooled d.
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching learners to break words into roots, prefixes and suffixes improve their vocabulary?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **6 distinct studies** (4 causal, 2 quant-synthesis), `q2`–`q3`, 2 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Goodwin Ahn 2013](https://doi.org/10.1080/10888438.2012.689791) | q3 · quant-synthesis · r? | i1 · d̄ = 0.34 on vocabulary, which the authors call moderate (overall d̄ = 0.32) | this claim |
+| [Bowers Kirby Deacon 2010](https://doi.org/10.3102/0034654309359353) | q3 · quant-synthesis · r? | i? | this claim |
+| Malik Behlol & Hukam Dad 2010 | q2 · causal · r1 | i? | [Ninth graders taught English vocabulary through prefixes, roots and suffixes scored higher](smtv-outperforms-dmtv-posttest.md) (supports) |
+| [Bubchaiya 2022](https://doi.org/10.5539/jel.v11n5p70) | q2 · causal · r1 | i? | [In a quasi-experiment with one class per condition, Thai sixth graders given word part str](l1tt-posttest-word-part-instruction-effect.md) (supports) |
+| ACT/SAT Test Preparation and Coaching Programs 2016 | q3 · causal · r2 | i2 | [A 6-week computerized Latin and Greek root-word program improved SAT verbal scores (Holmes](root-word-computer-program-improves-sat-verbal-holmes-keffer.md) (supports) |
+| [McCutchen 2014](https://doi.org/10.1177/0022219413509969) | q2 · causal · r2 | i? | [Intervention students used more correctly spelled forms of instructed words in extended wr](morphological-instruction-extended-writing-transfer-limited.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 **Mechanism.** Morphological instruction is hypothesized to work by giving learners a generative system for word analysis: rather than memorizing words one at a time, learners can decompose unfamiliar words into meaningful units and make principled guesses about meaning. This makes the approach attractive precisely because English vocabulary is too large to teach word-by-word, and because morphological awareness is thought to develop with explicit teaching rather than emerging only from reading volume. In cognitive terms, morphemes function as meaningful chunks — see [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) — so analyzing a long word as a small set of units reduces the processing burden relative to treating it as a string of letters or an arbitrary whole.
@@ -77,7 +92,7 @@ Systematic review of 22 peer-reviewed studies of morphological intervention with
 
 ## Related Claims
 
-- [Vocabulary Instruction Improves Comprehension](vocabulary-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
+- [Teaching word meanings improves comprehension of texts that contain those words, with little effect on standardised comprehension tests](vocabulary-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 
 - [Automatic word recognition frees resources for comprehension.](../claims/automatic-word-recognition-frees-resources-for-comprehension.md) — fluent decoding is the prerequisite that lets morphological analysis operate on real text
 - [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) — morphemes function as meaningful chunks, reducing the load of processing long words

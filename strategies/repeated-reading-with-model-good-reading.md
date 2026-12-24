@@ -39,7 +39,7 @@ Using repeated reading with a model (i.e., a tape recording or computer) "seems 
 ## Claims
 
 - [Largest effects on oral and silent reading speed from repeated reading with audiotaped previewing](../claims/largest-effects-oral-silent-reading-speed-audiotaped-previewing.md) [+W]
-- [Fluency outcomes consistently improved following interventions with listening passage previewing](../claims/fluency-outcomes-improved-listening-passage-previewing.md) [+W]
+- [Interventions that include listening passage previewing are followed by improved fluency in secondary struggling readers (grades 6-12)](../claims/fluency-outcomes-improved-listening-passage-previewing.md) [+W]
 
 ## Related Strategies
 

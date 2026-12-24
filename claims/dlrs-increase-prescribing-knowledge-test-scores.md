@@ -44,8 +44,9 @@ Systematic review synthesis of 19 articles using knowledge acquisition as outcom
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Offline digital education produces postintervention knowledge scores similar to traditional learning in medical students (pooled SMD 0.11, low-quality evidence)](offline-digital-education-knowledge-equivalent-traditional.md) — the general claim this finding bears on, with the studies behind it
 
 - [Learner satisfaction with digital learning resources for prescribing is positive but shows no structural differences from traditional teaching](dlr-learner-satisfaction-positive-no-differences.md)
 - [Digital learning resources show no between-group difference compared with clinical practice guidelines in most studies](dlr-versus-guidelines-no-difference.md) — related

@@ -45,6 +45,8 @@ Self-report teaching satisfaction scale completed at the immediate post-interven
 Problems in the article itself, found on checking this page against it: Printed baseline tests do not follow from the printed means and SDs (prior performance 82.5 ± 3.2 vs 81.9 ± 3.5, n = 30 each, gives t of about 0.69, not 0.325; digital literacy gives about 0.66, not 0.512); the outcome statistics are internally consistent.
 
 ## Related Claims
+
+- [Learners hold significantly more positive attitudes toward blended learning than traditional learning with a medium pooled effect size (d = 0.63)](attitudes-more-positive-toward-blended-meta.md) — the general claim this finding bears on, with the studies behind it
 - [Medical imaging interns receiving the SPOC-based blended package achieve higher department-specific end-of-rotation examination scores than controls, with a more modest absolute difference](spoc-blended-package-higher-end-of-rotation-exam.md) — related
 - [Medical imaging interns receiving an integrated SPOC-based blended teaching package report higher perceived job competency than interns receiving conventional teaching at immediate post-intervention](spoc-blended-package-higher-perceived-job-competency.md) — related
 - [Medical imaging interns receiving the SPOC-based blended package report higher self-directed learning ability than controls, with the experimental mean near the scale ceiling](spoc-blended-package-higher-self-directed-learning.md) — related

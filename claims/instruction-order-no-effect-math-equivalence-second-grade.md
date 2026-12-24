@@ -43,8 +43,11 @@ In the randomized experiment (N = 180), the multivariate ANCOVA found no differe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PS-I effects vary by grade level: slightly negative for 2nd–5th graders (g = −0.09) and positive for older groups, though not rising steadily](psi-effect-increases-with-grade-level.md) — the general claim this finding bears on, with the studies behind it
+
+- [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Order of exploration and instruction did not affect procedural knowledge](procedural-knowledge-unaffected-by-order.md) — related
 - [Merely delaying instruction until after problem solving does not improve conceptual understanding when no additional measures trigger knowledge-gap awareness or deep-feature discovery](delaying-instruction-alone-no-conceptual-gain.md) — related
 - [Solving unfamiliar problems before explicit instruction improves children's conceptual knowledge of mathematical equivalence at posttest and 2-week retention](solve-before-instruct-better-conceptual-knowledge.md) — reports the opposite

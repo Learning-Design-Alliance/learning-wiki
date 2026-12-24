@@ -69,6 +69,50 @@
         [
           "combined-srl-training-with-app-diaries-improved-more",
           "~"
+        ],
+        [
+          "quiz-reflection-vs-extended-quiz-unit-exam-no-difference",
+          "-"
+        ],
+        [
+          "critical-reflection-peer-evaluation-no-quiz-gain",
+          "-"
+        ],
+        [
+          "journal-writing-wtl-improves-fourth-grade-science-achievement",
+          "+"
+        ],
+        [
+          "journal-keeping-no-achievement-effect",
+          "-"
+        ],
+        [
+          "retention-very-large-effect-sizes-meta-analysis",
+          "+"
+        ],
+        [
+          "learning-journals-reflection-type-moderates-benefit",
+          "~"
+        ],
+        [
+          "reflective-writing-significant-posttest-gain-chemistry-lab",
+          "+"
+        ],
+        [
+          "blogging-fosters-reflective-practice-learning",
+          "~"
+        ],
+        [
+          "peer-reflection-larger-midterm-to-final-gain",
+          "~"
+        ],
+        [
+          "llm-reflection-exam-no-significant-gain-study1",
+          "-"
+        ],
+        [
+          "no-academic-performance-effect",
+          "-"
         ]
       ]
     },
@@ -159,6 +203,114 @@
         [
           "course-increases-perceived-competence-journaling",
           "+"
+        ]
+      ]
+    },
+    {
+      "hub": "writing-to-learn-improves-understanding",
+      "question": "Does writing about content during instruction improve learning of that content, compared with instruction without the writing?",
+      "members": [
+        [
+          "writing-improves-mathematical-understanding",
+          "+"
+        ],
+        [
+          "writing-uniquely-corresponds-features-successful-learning",
+          "+"
+        ],
+        [
+          "journal-writing-wtl-improves-fourth-grade-science-achievement",
+          "+"
+        ],
+        [
+          "journal-writing-wtl-no-retention-effect",
+          "-"
+        ],
+        [
+          "journal-keeping-no-achievement-effect",
+          "-"
+        ],
+        [
+          "writing-poems-improves-force-motion-achievement",
+          "+"
+        ],
+        [
+          "writing-treatments-higher-exam-essay-than-discussion-only",
+          "+"
+        ],
+        [
+          "letter-writing-no-effect-mc-quiz",
+          "-"
+        ],
+        [
+          "swh-no-effect-science-scores",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "teacher-feedback-and-revision-descriptive-advantage",
+      "question": "When learners keep a journal or reflect on their work, does feedback on what they write add anything?",
+      "members": [
+        [
+          "feedback-integrated-reflection-higher-posttest-mcq",
+          "+"
+        ],
+        [
+          "peer-feedback-journaling-beats-no-feedback-control",
+          "+"
+        ],
+        [
+          "srl-cgf-improves-reflection",
+          "+"
+        ],
+        [
+          "teacher-feedback-journaling-highest-self-efficacy",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "expressive-writing-improves-health-outcomes",
+      "question": "Does writing about emotional experiences improve health and well-being?",
+      "members": [
+        [
+          "ew-no-effect-body-satisfaction",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "expressive-writing-improves-exam-performance",
+      "question": "Does a brief regulation exercise before an evaluation (writing about worries, relabelling the feeling) protect anxious learners' performance?",
+      "members": [
+        [
+          "test-anxiety-negative-exam-performance",
+          "~"
+        ],
+        [
+          "math-anxiety-degrades-performance",
+          "~"
+        ],
+        [
+          "emotion-labeling-improves-regulation",
+          "+"
+        ],
+        [
+          "micro-intervention-targets-cognitive-appraisal-sequence",
+          "~"
+        ],
+        [
+          "pre-exam-emotion-regulation-boosts-lower-income-exam-performance",
+          "~"
+        ],
+        [
+          "test-anxiety-interventions-raise-exam-points-for-all-students",
+          "~"
+        ],
+        [
+          "exam-performance-comparable-three-conditions",
+          "~"
         ]
       ]
     }

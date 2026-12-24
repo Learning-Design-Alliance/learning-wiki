@@ -69,6 +69,50 @@
         [
           "combined-srl-training-with-app-diaries-improved-more",
           "~"
+        ],
+        [
+          "quiz-reflection-vs-extended-quiz-unit-exam-no-difference",
+          "-"
+        ],
+        [
+          "critical-reflection-peer-evaluation-no-quiz-gain",
+          "-"
+        ],
+        [
+          "journal-writing-wtl-improves-fourth-grade-science-achievement",
+          "+"
+        ],
+        [
+          "journal-keeping-no-achievement-effect",
+          "-"
+        ],
+        [
+          "retention-very-large-effect-sizes-meta-analysis",
+          "+"
+        ],
+        [
+          "learning-journals-reflection-type-moderates-benefit",
+          "~"
+        ],
+        [
+          "reflective-writing-significant-posttest-gain-chemistry-lab",
+          "+"
+        ],
+        [
+          "blogging-fosters-reflective-practice-learning",
+          "~"
+        ],
+        [
+          "peer-reflection-larger-midterm-to-final-gain",
+          "~"
+        ],
+        [
+          "llm-reflection-exam-no-significant-gain-study1",
+          "-"
+        ],
+        [
+          "no-academic-performance-effect",
+          "-"
         ]
       ]
     },
@@ -158,6 +202,64 @@
         ],
         [
           "course-increases-perceived-competence-journaling",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "reflection-deepens-over-time-schmidt-brown",
+      "question": "Does learners' reflection get deeper with practice over weeks or months?",
+      "members": [
+        [
+          "guided-reflection-increases-reflective-judgment-sophistication",
+          "+"
+        ],
+        [
+          "borton-morning-report-reflective-thinking-increase",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "both-debriefing-types-effective-and-similar",
+      "question": "After a simulation, does it matter whether an instructor or the learners themselves lead the debrief?",
+      "members": [
+        [
+          "peer-led-debriefing-as-effective-as-instructor-led",
+          "+"
+        ],
+        [
+          "facilitator-debriefing-perceived-more-effective",
+          "~"
+        ],
+        [
+          "peer-led-better-simulation-performance",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "oral-versus-video-debriefing-no-superiority-neonatal-resuscitation",
+      "question": "Does adding video of the performance to a debrief improve what learners gain over talking it through?",
+      "members": [
+        [
+          "personalised-video-feedback-knowledge-not-significant",
+          "+"
+        ],
+        [
+          "video-plus-verbal-feedback-enhances-retention",
+          "~"
+        ],
+        [
+          "video-debriefing-improved-hbb-competence-retention-6-months",
+          "-"
+        ],
+        [
+          "video-debriefing-improved-hbb-competence-attainment",
+          "-"
+        ],
+        [
+          "vad-quantitative-self-assessment-no-difference",
           "+"
         ]
       ]

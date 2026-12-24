@@ -46,6 +46,8 @@ Descriptive percentage growth across the experiment's three assessed fluency dim
 Problems in the article itself, found on checking this page against it: Reporting problems: lexical richness is printed as rising 33% in the control group and 14% in the testing group, against the article's own summary; '85% of participants' is not a whole number of the 30 surveyed; the significance level is printed as p>0,05.
 
 ## Related Claims
+
+- [AI-powered corrective feedback and repeated practice enhance oral language skills (Communicative Capacity Pathway)](ai-improves-speaking-proficiency-feedback-practice.md) — the general claim this finding bears on, with the studies behind it
 - [Grade 9 students' scores for grammatical accuracy and words per sentence in L2 writing rose over four weeks of ChatGPT-assisted learning, while a non-randomised comparison class's scores fell](chatgpt-four-weeks-improves-l2-grammatical-accuracy.md) — related
 - [GAI-assisted academic writing significantly improves the quality of student texts, especially coherence, discursive organization, lexical richness, and argumentation, and strengthens self-editing autonomy](gai-assisted-writing-improves-text-quality-synthesis.md) — related
 - [GPT-assisted writing shows higher lexical diversity, richness, and noun/non-stopword ratios, while independently authored writing shows higher adverb ratio and sentence-length variability](stylometric-feature-differences-gpt-vs-human.md) — related

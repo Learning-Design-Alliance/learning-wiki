@@ -62,8 +62,9 @@ A baseline balance test on the high and low expectation groups (all variables p 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher expectation bias predicted students' later performance in three correlational studies, for up to five years in a Dutch secondary cohort, though not in reading in a United States cohort](teacher-expectation-effects-on-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Teacher expectations correlated positively with academic performance (r = 0.28) and weakly with creativity (r = 0.16)](teacher-expectations-latent-correlations-achievement-creativity.md) — related
 - [Peer relationships are directly and positively associated with academic achievement among junior high school students](peer-relationships-direct-positive-academic-achievement.md) — related
 - [Learning motivation partially mediates the association between peer relationships and academic achievement](learning-motivation-partial-mediation-peer-achievement.md) — related

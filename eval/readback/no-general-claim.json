@@ -1,0 +1,3394 @@
+[
+ {
+  "page": "patterns/5e-instructional-model",
+  "question": "What happens to scores from before to after 5E lessons in a single group?",
+  "members": [
+   [
+    "5e-phase-achievement-pretest-posttest-pasco",
+    "scores on every 5E phase rose, 22 students"
+   ],
+   [
+    "grade-7-motion-problem-solving-scores-rose-pre-post-5e-one-group",
+    "motion problem-solving scores rose, 40 pupils"
+   ],
+   [
+    "ai-supported-5e-blended-course-lower-failure-rate-than-earlier-semesters-remote-sensing",
+    "failure rate fell from 8.1 to 1.44 percent"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/ai-tutoring",
+  "question": "Does adding human tutors to practice software help more than the software alone?",
+  "members": [
+   [
+    "human-ai-tutoring-improves-map-growth-over-ai-only",
+    "more growth near cutoff than earlier AI-only period; not full sample"
+   ],
+   [
+    "hybrid-tutoring-increases-time-spent-site1",
+    "more practice time with human tutors added to the software"
+   ],
+   [
+    "hybrid-tutoring-benefits-lower-pretest",
+    "practice benefits larger for students with lower pretests"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/analog-enactment-game",
+  "question": "Does play teach the formal idea without someone explaining how the game maps onto it?",
+  "members": [
+   [
+    "qubit-touchdown-self-confidence-gains",
+    "confidence rose after play and again after the link was explained"
+   ],
+   [
+    "gui-interpretations-game-science-conceptual-frames",
+    "after play, 11 of 38 could not give a physics meaning for any element"
+   ],
+   [
+    "math-games-no-formal-math-advantage",
+    "game-trained children learned later school maths no better"
+   ],
+   [
+    "moderator-debrief-key-learning-moment-diagnostic-card-game",
+    "observers saw the debrief after each round as the key moment"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/assumption-surfacing-and-revision",
+  "question": "Do open tasks and a second attempt get learners to notice, state and change their assumptions?",
+  "members": [
+   [
+    "ambiguous-tasks-with-revision-help-students-recognize-role-of-assumptions",
+    "both classes came to recognise the role of assumptions"
+   ],
+   [
+    "modeling-revision-prompts-assumption-change",
+    "one student changed an assumption on revisiting; two did not"
+   ],
+   [
+    "photometer-proposals-broader-than-revisions",
+    "students mostly revised only the easiest assumptions"
+   ],
+   [
+    "assumptions-bypassed-with-ready-mathematical-model",
+    "assumptions went unstated until asked when a formula was ready"
+   ],
+   [
+    "student-perceptions-of-generative-task",
+    "students valued the open task but were unused to making assumptions"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/blended-learning",
+  "question": "Which features of the mix make a blended course work better?",
+  "members": [
+   [
+    "online-interaction-pattern-moderates-blended-instruction-effects",
+    "Larger effects with live plus delayed online interaction, smallest with none"
+   ],
+   [
+    "blended-instruction-sequence-moderation-not-significant",
+    "Order of online and classroom teaching made no reliable difference"
+   ],
+   [
+    "exercises-yield-larger-effects",
+    "Courses with exercises not reliably better than those without"
+   ],
+   [
+    "structured-alternating-hands-on-improves-skills",
+    "Alternating short units with practice helped skills, only immediately"
+   ],
+   [
+    "concurrent-hands-on-repeat-no-benefit",
+    "Practising during the online unit gave no reliable benefit"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/case-based-learning",
+  "question": "Does learning through cases last better than a lecture months later?",
+  "members": [
+   [
+    "boppps-cbl-retention-advantage-six-months",
+    "nursing students with BOPPPS and cases still ahead at six months"
+   ],
+   [
+    "cbpd-cm-delayed-retention-topic-specific",
+    "ahead at five months on one topic, not the other"
+   ],
+   [
+    "no-difference-case-method-vs-lectures-copd",
+    "GPs gained the same from cases and lectures at twelve months"
+   ],
+   [
+    "genai-progressive-disclosure-cbl-final-exam",
+    "progressive AI-assisted cases modestly ahead of static cases weeks later"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/case-to-authentic-practice-progression",
+  "question": "Does moving step by step from simple, supported cases to complex, unsupported ones help learners?",
+  "members": [
+   [
+    "stepwise-complexity-similar-reasoning-steps-themes",
+    "students said the build-up in complexity helped transfer"
+   ],
+   [
+    "vp-implementation-six-themes-clerkship",
+    "students asked for rising complexity, ending with real patients"
+   ],
+   [
+    "4cid-case-support-fading-to-independent-execution",
+    "course faded support across five tasks; no comparison"
+   ],
+   [
+    "simulator-task-progression-low-to-high-fidelity",
+    "simulator training runs from easy to higher-fidelity tasks; no outcome"
+   ],
+   [
+    "deliberate-practice-improves-cr-no-plateau",
+    "reasoning kept improving over 20 cases; not randomised"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/constructive-alignment",
+  "question": "Do students learn more when aims, teaching and assessment are aligned?",
+  "members": [
+   [
+    "constructive-alignment-improves-academic-performance-mis",
+    "aligned cohort's grades higher than previous, traditionally taught cohort"
+   ],
+   [
+    "alignment-no-effect-on-critical-thinking-gains",
+    "alignment of objectives and assessment did not explain critical-thinking scores"
+   ],
+   [
+    "alignment-assumption-complicated-by-growth-findings",
+    "students did as well despite mismatch of instruction and test"
+   ],
+   [
+    "no-significant-relationship-teaching-assessment-feedback-alignment-gap-reflection",
+    "no significant relationship with nursing students' clinical competence"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/context-based-learning",
+  "question": "Do real-life contexts raise learners' interest and motivation over plain textbook tasks?",
+  "members": [
+   [
+    "nsp-raise-motivation-over-conventional-tasks",
+    "newspaper story problems beat textbook tasks on motivation, during and after"
+   ],
+   [
+    "isomorphic-problems-equal-astronomy-context-interesting",
+    "most of 16 students found the astronomy version more interesting"
+   ],
+   [
+    "life-science-examples-increase-interest-and-relevance",
+    "9 of 15 interviewed gave correct links to their interests"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/cooperative-learning",
+  "question": "Do learners still know more weeks after cooperative learning than after traditional teaching?",
+  "members": [
+   [
+    "learning-together-greater-knowledge-retention",
+    "retained more than lecture class about a month after teaching ended"
+   ],
+   [
+    "jigsaw-greater-retention-vietnam-mae",
+    "jigsaw class higher on delayed test in week ten"
+   ],
+   [
+    "jigsaw-better-retention-eleven-weeks",
+    "jigsaw class higher on test after 11 weeks"
+   ],
+   [
+    "caj2-retention-gains-over-ici",
+    "computer-assisted jigsaw beat individual computer lessons after four weeks"
+   ],
+   [
+    "no-posttest-difference-between-instructional-approaches",
+    "no difference at once; cooperative class ahead of one comparison four weeks later"
+   ],
+   [
+    "jigsaw-followup-decline-no-between-group-difference",
+    "both classes forgot by one month, at a similar rate"
+   ],
+   [
+    "tgt-gains-not-sustained-after-withdrawal",
+    "lead gone five weeks after the lessons stopped"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/cooperative-learning",
+  "question": "Does cooperative learning raise motivation and liking for the subject?",
+  "members": [
+   [
+    "cooperative-learning-small-effect-attitude-math",
+    "pooled effect on maths attitudes small; interval includes zero"
+   ],
+   [
+    "cooperative-learning-higher-motivation-vietnamese-higher-ed",
+    "higher self-reported motivation than lecture after nine weeks"
+   ],
+   [
+    "cooperative-learning-raises-learning-goals",
+    "higher learning goals than traditional group work"
+   ],
+   [
+    "jigsaw-tutorial-academic-motivation-postintervention",
+    "jigsaw students more motivated than tutorial students"
+   ],
+   [
+    "tai-framing-more-effective-than-traditional-method-attitudes",
+    "team assisted individualisation gave more positive maths attitudes than chalk and talk"
+   ],
+   [
+    "jigsaw-iv-attitude-no-significant-increase",
+    "no reliable rise in attitudes to English"
+   ],
+   [
+    "jigsaw-i-no-attitude-difference-turkish-course",
+    "no difference in attitudes to the Turkish course"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/creative-thinking-development-sequence",
+  "question": "Do people work through a creative or complex problem in a fixed order of steps?",
+  "members": [
+   [
+    "no-consistent-order-expert-decisions",
+    "experts' decision order varied, with repeated iterations"
+   ],
+   [
+    "cps-process-sequences-varied-nonlinear",
+    "only two of 13 fourth graders worked in a linear order"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/cross-disciplinary-contextualization",
+  "question": "Do students still learn the physics when a physics course is built around biology?",
+  "members": [
+   [
+    "ipls-biological-focus-no-fci-decrease",
+    "concept-test gains at least as high as before the change"
+   ],
+   [
+    "ipls-comparable-routine-problem-solving",
+    "no reliable difference on routine problems or calculation"
+   ],
+   [
+    "ipls-flexible-model-building-advantage",
+    "life-science course students combined models better on an unfamiliar task"
+   ],
+   [
+    "ipls1-mechanistic-diffusion-advantage",
+    "scored higher on diffusion content in a later biology course"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/debate",
+  "question": "Does debating an issue change learners' minds, or harden the view they started with?",
+  "members": [
+   [
+    "debate-moves-toward-preexisting-bias",
+    "Men moved toward their prior bias; women's results unclear"
+   ],
+   [
+    "impartial-presentation-moderates-attitudes",
+    "Same experiment: impartial presentation moderated men's attitudes"
+   ],
+   [
+    "debate-viewpoint-change-domain-differentiated",
+    "Views weakened on scientific topics, could polarise on socio-scientific ones"
+   ],
+   [
+    "target-mat-increases-environmental-opinion",
+    "Structured group discussion shifted opinion more than pro-con discussion"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/design-based-learning",
+  "question": "What gets learners to go back and revise a design?",
+  "members": [
+   [
+    "scheduled-cycles-and-peer-review-evoked-iteration-most",
+    "scheduled cycles and peer review prompted most iteration, among eight novices"
+   ],
+   [
+    "claim-user-testing-generative-communicative-designs",
+    "most pairs changed their designs after user testing"
+   ],
+   [
+    "instructors-describe-four-iteration-types-engagement",
+    "instructors described mostly apparatus revisions; prompts not compared"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/develop-understanding",
+  "question": "When should learners be asked to explain: before the step, between study phases, or after studying everything?",
+  "members": [
+   [
+    "in-between-explaining-beats-after-study-explaining-conceptual-knowledge",
+    "explaining between study phases beat explaining after"
+   ],
+   [
+    "self-explanation-prompts-before-instruction-most-effective",
+    "a review favours before; a small trial found no reliable difference"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/develop-understanding",
+  "question": "Does the order of fact and myth in a correction matter?",
+  "members": [
+   [
+    "no-belief-difference-truth-sandwich-vs-refutation-immediate",
+    "no difference between two formats straight after correction"
+   ],
+   [
+    "no-format-difference-belief-after-delay",
+    "no difference between the formats after two weeks"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/dialogic-deliberation-of-authentic-controversial-issues",
+  "question": "Does adding reflection, explicit teaching or a skilled partner to argument practice help more than practice alone?",
+  "members": [
+   [
+    "reflection-boosts-weakening-other-argument-skill",
+    "Added reflection: more evidence used to weaken the other side"
+   ],
+   [
+    "no-direct-instructional-effect-content-learning",
+    "Explicit instruction or a guide: no added content learning"
+   ],
+   [
+    "apprenticeship-partners-advanced-counterarguments",
+    "Skilled adult partners: more advanced counterarguments than same-ability peers"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/differentiated-instruction",
+  "question": "Does differentiated instruction raise students' motivation, interest or attitudes?",
+  "members": [
+   [
+    "di-post-test-empowered-learning-exceeds-control",
+    "self-rated empowerment higher than control, which also started lower"
+   ],
+   [
+    "technology-oriented-di-raises-third-grade-science-motivation",
+    "teacher-rated science motivation higher than a regularly taught group"
+   ],
+   [
+    "gifted-attitude-posttest-no-between-group-difference",
+    "no reliable difference in mathematics attitude, 24 gifted pupils"
+   ],
+   [
+    "heterogeneity-null-differentiated-instruction-german-interaction",
+    "no overall link with interest; link only in mixed German classes"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/game-based-mastery-learning",
+  "question": "Does studying a unit to a higher level before moving on improve later accuracy?",
+  "members": [
+   [
+    "rdd-review-exercises-causal-leveling-up",
+    "learners just past the level cut-off answered more accurately"
+   ],
+   [
+    "ciep-level-progression-outcomes-thirty-students",
+    "one group with no comparison passed its level and scored higher"
+   ],
+   [
+    "infinite-retries-increased-content-learning",
+    "students credited unlimited retries with learning more content"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/generate-compare-revise-cycles",
+  "question": "Does teaching learners to prompt an AI in learning-oriented ways improve their prompts or their learning?",
+  "members": [
+   [
+    "prompting-gains-scale-icap-engagement",
+    "more active prompting lessons gave larger gains, also delayed"
+   ],
+   [
+    "pedagogical-prompting-intervention-improves-prompt-writing",
+    "prompt writing improved in one group of 22 novices"
+   ],
+   [
+    "prompt-revision-engagement-increase",
+    "prompt revisions per session rose over a semester"
+   ],
+   [
+    "structured-prompting-improves-open-ended-ai-learning",
+    "five-step prompting improved open-ended explanations, unprompted use did not"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/guided-inquiry-tutorial-cycle",
+  "question": "Do physics graduate students spot introductory students' common difficulties better in groups than alone?",
+  "members": [
+   [
+    "group-work-improves-gs-pck-tugk",
+    "groups beat the same students working alone just before"
+   ],
+   [
+    "group-discussion-improves-graduate-fci-pck",
+    "groups beat individuals on naming common misconceptions"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/integrated-discipline-project-curriculum",
+  "question": "Do project-based courses that join science, engineering and art raise students' creativity scores?",
+  "members": [
+   [
+    "steam-curriculum-improves-scientific-creativity",
+    "junior high scores rose before to after; no comparison group"
+   ],
+   [
+    "steam-curriculum-improves-scientific-creativity-elementary",
+    "elementary scores rose before to after; no comparison group"
+   ],
+   [
+    "group-time-interaction-creative-potential",
+    "rose more over a year than in a theme-based kindergarten"
+   ],
+   [
+    "ancova-adjusted-posttest-moderate-effects",
+    "same children: no significant difference after adjusting for pre-test"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/integrated-discipline-project-curriculum",
+  "question": "Does joining subjects raise students' interest more than teaching them apart?",
+  "members": [
+   [
+    "integrated-interdisciplinary-pe-art-raised-maintained-si",
+    "well-integrated PE and art raised interest"
+   ],
+   [
+    "integration-degree-moderates-interest-effects",
+    "loosely joined subjects did not raise interest (same study)"
+   ],
+   [
+    "integrated-intervention-higher-achievement-interest-research-skills",
+    "integrated STEM classes reported more interest in physics"
+   ],
+   [
+    "rmep-no-impact-attitudes-stem-interest",
+    "no detectable effect on attitudes or STEM career interest"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/interdisciplinary-theme-integration",
+  "question": "Does teaching across subjects raise students' interest in, or attitudes towards, the subjects?",
+  "members": [
+   [
+    "integrated-interdisciplinary-pe-art-raised-maintained-si",
+    "Well-integrated PE and art sequence raised situational interest"
+   ],
+   [
+    "multidisciplinary-pe-lowered-maintained-si-feelings",
+    "Loosely linked PE and science sequences lowered interest feelings in PE"
+   ],
+   [
+    "collaborative-teaching-improves-pve-attitudes",
+    "Team-taught interdisciplinary subject: better attitudes than one teacher"
+   ],
+   [
+    "interdisciplinary-course-asc-increases-four-domains",
+    "Interdisciplinary course: larger rises in science and technology self-concept"
+   ],
+   [
+    "stem-pjbl-higher-post-beliefs-large-effect",
+    "Integrated STEM projects: stronger physics beliefs than traditional classes"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/just-in-time-teaching-feedback-loop",
+  "question": "Do students actually prepare when questions are set before class?",
+  "members": [
+   [
+    "flip-jitt-83-percent-participation",
+    "83% of graded online warm-ups were done"
+   ],
+   [
+    "jitt-improves-study-habits-self-report",
+    "more reported preparation, except among D and F students"
+   ],
+   [
+    "high-preclass-reading-guide-completion-rates",
+    "about half completed the whole optional guide each day"
+   ],
+   [
+    "quizzes-improve-participation-and-practice-not-attendance-reading",
+    "quizzes did not change reported reading"
+   ],
+   [
+    "fc-student-caveats-preparation-structure",
+    "students name time-consuming preparation and unprepared classmates as problems"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/learner-question-driven-instruction",
+  "question": "What do teachers find when they hand question-asking to learners?",
+  "members": [
+   [
+    "teachers-surprised-by-student-questioning-capability",
+    "worked better than expected; self-directed questioning was still hard"
+   ],
+   [
+    "designing-for-learner-agency-dimension",
+    "teachers reported redesigning lessons around learners forming questions"
+   ],
+   [
+    "spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry",
+    "an unplanned event deepened inquiry more than the designed lesson"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/mentor-support-in-self-paced-online-learning",
+  "question": "Do automated messages or nudges, with no person behind them, raise course performance, completion or persistence?",
+  "members": [
+   [
+    "chatbot-outreach-increases-ab-grades",
+    "chatbot outreach raised A or B grades by four points"
+   ],
+   [
+    "chatbot-no-spillover-medium-term-effects",
+    "no effect on other courses or later enrolment (same trial)"
+   ],
+   [
+    "summer-nudge-campaign-increases-community-college-reenrollment",
+    "summer texts raised fall reenrolment by seven points"
+   ],
+   [
+    "gear-up-text-messaging-no-persistence-impact",
+    "texts did not change college persistence"
+   ],
+   [
+    "encouragement-message-no-exam-grade-effect",
+    "automated encouragement before exams did not change grades"
+   ],
+   [
+    "sms-alone-no-significant-learning-effect",
+    "texts alone did nothing; texts plus phone calls did better"
+   ],
+   [
+    "email-reminders-increase-homework-performance",
+    "email reminders raised homework average by four points"
+   ],
+   [
+    "whatsapp-nudges-increase-etutorial-attendance-odl",
+    "reminded distance learners attended more e-tutorials; groups not random"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/mentor-support-in-self-paced-online-learning",
+  "question": "Does adding a person to a self-paced digital programme improve completion or results over the programme alone?",
+  "members": [
+   [
+    "supported-digital-interventions-more-effective-than-unsupported",
+    "supported mental health programmes work better, not always by much"
+   ],
+   [
+    "remote-support-improves-digital-training-completion",
+    "phone support: 79% finished against 57%; small pilot, no test"
+   ],
+   [
+    "professional-support-features-engagement-mixed",
+    "support helps engagement, but coaching calls raised dropout in one trial"
+   ],
+   [
+    "human-ai-tutoring-improves-map-growth-over-ai-only",
+    "more growth near the cutoff with tutors; full sample not significant"
+   ],
+   [
+    "hybrid-tutoring-increases-time-spent-site1",
+    "tutors raised time spent practising in maths software"
+   ],
+   [
+    "hybrid-tutoring-benefits-lower-pretest",
+    "gains larger for lower-scoring students (same study)"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/mentor-support-in-self-paced-online-learning",
+  "question": "Should a mentor reach out first, or wait for learners to ask?",
+  "members": [
+   [
+    "proactive-tutoring-increases-metacognitive-help-use",
+    "proactive tutors doubled use of metacognitive help"
+   ],
+   [
+    "proactive-tutoring-larger-relative-map-growth",
+    "lower scorers given proactive tutoring grew more; groups not random"
+   ],
+   [
+    "didc-cutoff-null-proactive-benefit-increases-below-cutoff",
+    "no reliable difference at the cutoff (same study)"
+   ],
+   [
+    "descriptive-passing-rate-advising-gap",
+    "only a fifth of at-risk students sought advising themselves"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/mentored-small-group-research-projects",
+  "question": "Do students rate their research skills higher after a mentored research project?",
+  "members": [
+   [
+    "siren-pre-post-skill-gains-large-effects",
+    "self-rated skills rose in all twelve areas, no comparison group"
+   ],
+   [
+    "prise-student-skills-development",
+    "students and teachers named teamwork, research and data analysis skills"
+   ],
+   [
+    "students-positive-learning-research-training-selective02",
+    "most said they enjoyed and understood protocol writing"
+   ],
+   [
+    "research-monitor-involvement-no-theory-benefit",
+    "past monitor work not linked to better science theory scores"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/motivational-scaffolding",
+  "question": "Can teachers be trained to give support that responds to the learner?",
+  "members": [
+   [
+    "scaffolding-intervention-increases-teacher-contingency",
+    "trained teachers' support became far more contingent than untrained teachers'"
+   ],
+   [
+    "group-level-scaffolding-training-increases-teacher-process-support-and-student-participation",
+    "training raised support for group process and student participation"
+   ],
+   [
+    "less-successful-teachers-misconception-prompting-not-scaffolding",
+    "some gave less support, thinking prompting was not scaffolding"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/multi-tier-prevention-with-progress-monitoring",
+  "question": "Does moving pupils into a higher tier at once, rather than after waiting through lower tiers, raise reading scores?",
+  "members": [
+   [
+    "dynamic-rti-beats-typical-rti-spring-reading",
+    "immediate placement beat waiting on spring reading in grade 1"
+   ],
+   [
+    "tier2-eligible-dynamic-outperform-waiting-tier2",
+    "Tier 2-eligible pupils did better without waiting, same trial"
+   ],
+   [
+    "tier3-immediate-higher-brief-reading",
+    "Tier 3-eligible pupils did better without waiting, same trial"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/narrative-based-learning",
+  "question": "Does teaching through stories raise learners' interest and engagement?",
+  "members": [
+   [
+    "odst-engagement-dimensions-gains",
+    "higher behavioural, emotional and cognitive engagement than conventional class"
+   ],
+   [
+    "genai-storytelling-higher-engagement-and-cross-cultural-outcomes",
+    "AI-made digital stories engaged students more than expository text"
+   ],
+   [
+    "robot-storytelling-higher-enjoyment-than-explanation",
+    "class with robot stories enjoyed it more than robot explanation"
+   ],
+   [
+    "storytelling-improved-metabolism-attitudes",
+    "negative feelings about metabolism fell; no comparison group"
+   ],
+   [
+    "stories-increase-interest-non-native-only",
+    "interest rose for non-native speakers, not native speakers"
+   ],
+   [
+    "digital-scifi-story-stable-global-stem-attitudes",
+    "no change in STEM attitudes after a science fiction story"
+   ],
+   [
+    "story-writing-negative-feedback",
+    "physics students disliked writing stories in both semesters"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/online-course-design",
+  "question": "Does teaching built on the community of inquiry model work better than direct instruction or face-to-face teaching?",
+  "members": [
+   [
+    "coi-instruction-higher-teaching-presence",
+    "teaching presence rated higher; departments not randomised"
+   ],
+   [
+    "coi-instruction-no-social-presence-difference",
+    "social presence ratings no different, same study"
+   ],
+   [
+    "coi-blended-learning-higher-vocabulary-scores-vocational-efl",
+    "blended community class beat face-to-face class on vocabulary"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/pair-c-framework",
+  "question": "Do misconceptions come from putting a process in the wrong category, and should teaching correct the category first?",
+  "members": [
+   [
+    "current-as-substance-ontological-obstacle",
+    "students treat current as a substance, said to block voltage"
+   ],
+   [
+    "novices-reason-across-ontological-categories",
+    "novices, like experts, move between categories; argued from examples"
+   ],
+   [
+    "premature-ontology-correction-may-be-detrimental",
+    "authors argue early correction may hold learners back"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/peer-instruction",
+  "question": "Does showing the vote distribution before discussion push students to the most common answer?",
+  "members": [
+   [
+    "pi-bar-graph-consensus-bias",
+    "review: one study found bias, another none"
+   ],
+   [
+    "bar-graph-display-biases-switch-to-most-common-answer",
+    "seeing the graph raised switching to the most common answer"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/practice-with-simulated-people",
+  "question": "Does practice with a simulated person raise learners' confidence more than other training does?",
+  "members": [
+   [
+    "bbn-simulation-training-improves-self-efficacy",
+    "Self-efficacy rose with simulation, not with rotation alone"
+   ],
+   [
+    "vp-simulation-greater-confidence-asking-about-ipv",
+    "Larger confidence gain with a virtual patient added"
+   ],
+   [
+    "simulation-course-posttest-higher-than-control-ancova",
+    "Higher self-rated communication confidence than non-randomised controls"
+   ],
+   [
+    "chatbot-sim-self-efficacy-gain",
+    "Higher teaching self-efficacy than self-selected controls"
+   ],
+   [
+    "vp-simulation-increases-clinical-self-efficacy",
+    "Rose, but no more than after video training"
+   ],
+   [
+    "vp-no-added-effect-general-self-efficacy",
+    "No added gain in general self-efficacy"
+   ],
+   [
+    "no-self-report-perception-differences-vsp",
+    "No difference in self-ratings although measured skill differed"
+   ],
+   [
+    "vr-education-self-efficacy-not-significant",
+    "Pooled effect of VR on self-efficacy not significant"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/practice-with-simulated-people",
+  "question": "Do scores keep rising as learners repeat simulated encounters?",
+  "members": [
+   [
+    "mpathic-vr-repeat-runthrough-improvement",
+    "Better on second run of same scenario after feedback"
+   ],
+   [
+    "session2-3e-scores-higher-uncontrolled",
+    "Higher scores in second AI-patient encounter, no control"
+   ],
+   [
+    "deliberate-practice-improves-cr-no-plateau",
+    "Improved across 20 virtual cases without plateau"
+   ],
+   [
+    "virtual-sp-interview-comprehensiveness-increases-sp1-sp3",
+    "More complete interviews across three cases"
+   ],
+   [
+    "practice-behaviors-not-independent-predictors",
+    "Amount of practice did not predict final scores"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/practice-with-simulated-people",
+  "question": "Is a virtual or AI patient less stressful to practise with than a person?",
+  "members": [
+   [
+    "ai-simulation-anxiety-divergent",
+    "More state anxiety in one trial, less in qualitative studies"
+   ],
+   [
+    "vle-rated-less-realistic-engaging-more-anxiety",
+    "Both simulated placements caused more beforehand anxiety than real residents"
+   ],
+   [
+    "virtual-teacher-oral-rehearsal-higher-self-reported-workload-than-human",
+    "Higher workload with virtual teacher than human teacher"
+   ],
+   [
+    "students-report-more-psychological-safety-presenting-in-vr-than-in-real-lecture",
+    "Felt safer in VR than in remembered real lectures"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/prebrief-enact-debrief-simulation-session",
+  "question": "Does a more structured or enhanced debriefing format beat ordinary debriefing?",
+  "members": [
+   [
+    "rlc-debriefing-higher-reasoning-judgment-critical-thinking",
+    "learner-centred model scored higher on observed reasoning and judgment"
+   ],
+   [
+    "smart-debriefing-more-educational-actions",
+    "adding written goals led to more follow-up learning actions"
+   ],
+   [
+    "etad-no-significant-mai-change",
+    "adding eye-tracking gave no gain in metacognitive awareness"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/prebrief-enact-debrief-simulation-session",
+  "question": "Does preparation before a simulation improve performance in it?",
+  "members": [
+   [
+    "educational-video-raises-robotic-simulation-overall-score",
+    "video beforehand raised simulator scores"
+   ],
+   [
+    "fc-higher-overall-ants-scores-anesthesia-simulation",
+    "flipped preparation beat a lecture on non-technical skills"
+   ],
+   [
+    "death-prebriefing-no-pse-difference",
+    "warning of manikin death did not change self-efficacy"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/problem-based-learning",
+  "question": "Do second-language learners taught through PBL do better than with usual lessons?",
+  "members": [
+   [
+    "pbl-tasks-improve-vocabulary-recall-efl",
+    "47 learners: higher immediate vocabulary scores than input-based tasks"
+   ],
+   [
+    "pbl-cognition-tasks-increase-speaking-proficiency",
+    "48 learners: higher speaking scores than objective-based tasks"
+   ],
+   [
+    "pbl-improves-efl-speaking-proficiency",
+    "Review: speaking gains reported across its included studies"
+   ],
+   [
+    "pbl-improves-subm-sdet-strategies",
+    "Better use of two reading strategies than non-PBL class"
+   ],
+   [
+    "cbi-more-effective-than-pbl-efl-writing",
+    "Content-based instruction beat PBL for writing"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/professional-development",
+  "question": "Do teachers keep using coached practices after the coaching ends?",
+  "members": [
+   [
+    "mqi-coaching-mqi-dimension-effects-followup",
+    "observed instruction still better than control the following year"
+   ],
+   [
+    "best-in-class-within-group-maintenance",
+    "most practices above baseline four weeks later, not opportunities to respond"
+   ],
+   [
+    "pyramid-practice-maintenance-after-coaching-ends",
+    "three preschool teachers kept practices, two with brief reminders"
+   ],
+   [
+    "coaching-maintenance-rarely-measured",
+    "most reviewed coaching studies collected no maintenance data"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/programmed-instruction",
+  "question": "Does programmed instruction in small answered steps beat ordinary teaching?",
+  "members": [
+   [
+    "programmed-instruction-higher-diabetes-knowledge",
+    "nursing students scored higher on knowledge than after lectures; one trial"
+   ],
+   [
+    "programmed-instruction-insulin-injection-skill",
+    "same trial: better injection technique than after ordinary teaching"
+   ],
+   [
+    "practice-presence-raises-cbi-posttest-achievement",
+    "computer lessons with answered practice beat the same lessons without it"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/research-integrated-teaching",
+  "question": "Does teaching research methods through structured, active work raise tested research skill more than lectures?",
+  "members": [
+   [
+    "worked-examples-improve-near-transfer-research-methods",
+    "worked examples beat control on near transfer"
+   ],
+   [
+    "pbl-higher-achievement-research-methods-quasiexperiment",
+    "problem-based class beat lecture class on final exam"
+   ],
+   [
+    "ancova-posttest-instructional-condition-effect",
+    "experimental group ahead after adjusting for pretest"
+   ],
+   [
+    "elective-course-club-raises-final-test-scores",
+    "elective plus club beat control on final test"
+   ],
+   [
+    "4cid-environment-improves-lrst-scores",
+    "whole-task online course: gain, no comparison group"
+   ],
+   [
+    "need-support-no-lrst-effect",
+    "added need support gave no further gain"
+   ],
+   [
+    "traditional-instruction-no-significant-gain",
+    "traditionally taught control group: no significant gain"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/research-integrated-teaching",
+  "question": "Do students say that research elements in an ordinary course gave them insight into, or interest in, research?",
+  "members": [
+   [
+    "interactive-elements-raise-research-interest",
+    "seven students reported more interest"
+   ],
+   [
+    "data-analysis-exercises-insight-actual-research",
+    "67% said it gave insight into actual research"
+   ],
+   [
+    "gtn-interns-interest-grew",
+    "high school interns' interest in science grew"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/season-format-with-persisting-teams-and-culminating-event",
+  "question": "Do teams that stay together learn more than teams that change? (only two papers so far)",
+  "members": [
+   [
+    "permanent-vs-temporary-teams-no-dktest-difference",
+    "no difference in knowledge test scores in a randomised trial"
+   ],
+   [
+    "team-composition-no-effect-irat-trat-correctness",
+    "no difference in individual or team readiness test scores"
+   ],
+   [
+    "temporary-teams-poorer-learning-climate-similar-motivation",
+    "temporary teams rated the climate lower; motivation was similar"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/self-regulated-learning",
+  "question": "Does support for self-regulation raise motivation and self-efficacy?",
+  "members": [
+   [
+    "prompts-increase-self-efficacy-during-learning",
+    "rose within the prompted group; no difference between groups"
+   ],
+   [
+    "srl-reading-education-improves-reading-motivation",
+    "reading motivation higher than under the ordinary programme"
+   ],
+   [
+    "srl-cgf-improves-learning-motivation",
+    "motivation higher with chatbot-guided feedback added"
+   ],
+   [
+    "srsd-self-regulation-greater-self-efficacy-than-strategy-instruction-alone",
+    "writing self-efficacy higher than with strategy teaching alone"
+   ],
+   [
+    "prior-knowledge-moderates-prompt-direction-self-efficacy",
+    "looking-back prompts helped weaker learners; looking-ahead prompts hurt them"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/self-regulated-strategy-development",
+  "question": "Does teaching pupils to write with self-regulation strategies carry over to reading, spelling or grammar?",
+  "members": [
+   [
+    "srsd-no-significant-reading-effect",
+    "No reliable reading difference in a 23-school trial"
+   ],
+   [
+    "srsd-no-significant-spelling-grammar-effect",
+    "No reliable spelling or grammar difference in the same trial"
+   ],
+   [
+    "srsd-integrated-improves-reading-comprehension-sld",
+    "Reading improved when reading strategies were taught alongside writing"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/shared-power-co-creation-of-educational-systems",
+  "question": "Are the people affected by an educational decision usually given a real part in making it?",
+  "members": [
+   [
+    "students-excluded-lms-decision-making",
+    "students typically left out of choosing the learning platform"
+   ],
+   [
+    "states-co-design-voice-counts",
+    "11 of 33 state guidance documents mention co-design or feedback loops"
+   ],
+   [
+    "inclusive-teaching-people-with-id-audit",
+    "most schools involved people with disability, but unevenly"
+   ],
+   [
+    "only-16-percent-interventions-id-as-coteachers",
+    "16% of interventions had people with disability as co-teachers"
+   ],
+   [
+    "research-questions-rarely-designed-with-practitioners",
+    "authors argue research questions are rarely framed with practitioners"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/station-rotation-cycle",
+  "question": "Does rotating roles or group membership improve group work?",
+  "members": [
+   [
+    "rotating-roles-null-effect",
+    "rotating role time did not predict attitudes in three lab courses"
+   ],
+   [
+    "cooperative-groups-three-benefit-more-than-alone",
+    "review recommends threes with rotating roles, no test of rotation"
+   ],
+   [
+    "role-rotation-perspective-taking-and-challenges",
+    "more even participation, but trouble adapting to unfamiliar roles"
+   ],
+   [
+    "group-rotation-reduces-advanced-student-influence",
+    "author credits rotating groups with a partial, unmeasured benefit"
+   ],
+   [
+    "permanent-groups-reduce-motivation-rotation-recommended",
+    "a few students disliked permanent groups; authors suggest rotating"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/station-rotation-cycle",
+  "question": "What do teachers want to spend their own time on while groups work, and what can take the rest off them?",
+  "members": [
+   [
+    "teachers-prefer-one-on-one-support-time",
+    "seven teachers wanted one-on-one help and planning"
+   ],
+   [
+    "guiding-support-more-orchestration-actions-than-mirroring",
+    "guiding dashboards led to more targeted teacher actions"
+   ],
+   [
+    "mirroring-alerting-dashboards-teacher-withitness",
+    "alerting dashboards reduced teacher workload, reported second-hand"
+   ],
+   [
+    "rm-cc5-teacher-role-shift-one-on-one",
+    "software classrooms: teachers did more one-on-one, less whole-group"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/stress-inoculation-training",
+  "question": "Does coping instruction, or practising under added stress, improve performance under pressure?",
+  "members": [
+   [
+    "task-focusing-instruction-no-significant-performance-gain",
+    "CPR hands-on time and start time not significantly better"
+   ],
+   [
+    "vr-stress-retrieval-comparable",
+    "stress-trained firefighters recalled no better, even under stress"
+   ],
+   [
+    "stressful-constraints-vulnerability-under-pressure",
+    "team vulnerability rose in controls, not in pressure-trained footballers"
+   ],
+   [
+    "mental-training-positive-effects-surgical-stress",
+    "review of 13 articles reports better technical performance"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/stress-inoculation-training",
+  "question": "Does a stress-management course lower students' or staff's stress in daily life?",
+  "members": [
+   [
+    "teacher-training-reduces-teacher-perceived-stress",
+    "teachers' stress fell against untrained controls after 14 weeks"
+   ],
+   [
+    "cti-reduces-stress-posttest-adult-education-undergraduates",
+    "critical-thinking course: lower perceived stress than waitlist, 44 students"
+   ],
+   [
+    "computer-smt-no-primary-outcome-effects",
+    "online course: no effect on distress, 12 work units randomised"
+   ],
+   [
+    "dwrt-no-effect-symptoms-full-sample",
+    "disaster workers' workshop: no effect on perceived stress"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/stress-inoculation-training",
+  "question": "Does stress training change which coping strategies people use?",
+  "members": [
+   [
+    "computer-smt-coping-gains-with-sufficient-time",
+    "more problem-solving among those taking 3+ days; not after correction"
+   ],
+   [
+    "coping-strategies-unchanged-overall",
+    "coping unchanged over a resilience course overall"
+   ],
+   [
+    "coping-improved-in-underutilizing-subgroups",
+    "same course: under-users improved, no comparison group"
+   ],
+   [
+    "coping-skills-instrument-divergence",
+    "coping rose on scenario test, not in simulation"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/structured-creative-drama-session-cycle",
+  "question": "Do students feel better about a subject, or more able in it, after learning it through drama?",
+  "members": [
+   [
+    "creative-drama-improves-attitude-towards-social-studies",
+    "more positive attitudes than traditionally taught fourth graders"
+   ],
+   [
+    "drama-teaching-improved-attitudes-towards-science",
+    "seventh graders' science attitudes higher than traditional teaching"
+   ],
+   [
+    "creative-drama-pbl-higher-geometry-self-efficacy-posttest",
+    "drama with problem-based learning: higher geometry self-efficacy than usual curriculum"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/student-owned-open-ended-projects",
+  "question": "Do students need support to choose and manage an open-ended project?",
+  "members": [
+   [
+    "computational-essay-openness-challenging-scaffolds-appreciated",
+    "choosing a topic was hard; starter simulations helped"
+   ],
+   [
+    "flexible-cooperative-courses-demand-uncertainty-tolerance",
+    "the course with most choice settled on projects latest"
+   ],
+   [
+    "student-feedback-am-course-scope-concerns",
+    "some students worried about time and scope"
+   ],
+   [
+    "some-cure-students-struggle-with-discovery-uncertainty",
+    "some felt less capable when results were unknown"
+   ],
+   [
+    "instructors-report-upsides-and-mentoring-difficulty",
+    "students under-analysed data; hard to judge how much to help"
+   ],
+   [
+    "blue-sky-project-ownership",
+    "teams succeeded without set projects despite early self-doubt"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/student-owned-open-ended-projects",
+  "question": "Do students feel more ownership of a project they run than of an ordinary lab?",
+  "members": [
+   [
+    "cure-project-ownership-stronger-than-lab-internship",
+    "research-course students expressed more ownership than lab or internship students"
+   ],
+   [
+    "pos-items-1-10-high-ownership-lasers-course",
+    "high ownership on ten items after a group final project"
+   ],
+   [
+    "pos-emotive-scales-neutral-conflicting",
+    "same course was neutral on the emotion items"
+   ],
+   [
+    "ownership-emotions-fluctuate-struggle-success",
+    "feelings rose and fell with struggle and success"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/team-based-learning",
+  "question": "Do permanent teams do better than teams that change each session?",
+  "members": [
+   [
+    "permanent-vs-temporary-teams-no-dktest-difference",
+    "No difference in knowledge test scores"
+   ],
+   [
+    "temporary-teams-poorer-climate-similar-motivation",
+    "Temporary teams rated climate lower; motivation and test scores similar"
+   ],
+   [
+    "discordant-trat-more-frequent-temporary-teams",
+    "Temporary teams more often submitted votes that disagreed"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/text-set-reading",
+  "question": "Does reading several texts on a topic lead to better writing or understanding than reading one text or the usual text?",
+  "members": [
+   [
+    "multiple-web-sources-transformed-causal-essays",
+    "web sources gave more transformed, causal essays than a textbook chapter"
+   ],
+   [
+    "intertextual-reading-originality-of-ideas",
+    "linking texts gave essays rated more original"
+   ],
+   [
+    "intertextual-reading-vocabulary-richness",
+    "same study: essays rated richer in vocabulary"
+   ],
+   [
+    "curriculum-instruction-no-intertextual-gain",
+    "regular curriculum brought no significant gain in intertextual comprehension"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/think-pair-share",
+  "question": "Does Think-Pair-Share raise achievement over conventional teaching?",
+  "members": [
+   [
+    "tps-android-mlearning-trigonometry-understanding",
+    "about 5 points higher on trigonometry; combined with a phone app"
+   ],
+   [
+    "tps-greater-ct-gain-nursing-students",
+    "larger critical thinking gain over 17 weeks"
+   ],
+   [
+    "tps-improves-efl-speaking-performance-sman5-palu",
+    "higher English speaking scores, two intact classes"
+   ],
+   [
+    "pjbl-tps-fluency-flexibility-elaboration-gains",
+    "higher creativity scores; combined with project-based learning"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/traditional-lecture-based-instruction",
+  "question": "Do learners taught by a non-lecture method remember more weeks or months later than learners taught by lecture?",
+  "members": [
+   [
+    "delayed-posttest-retention-advantage-pbl",
+    "eight weeks later, problem-based groups scored higher overall and on higher-order items"
+   ],
+   [
+    "sdl-four-week-retention-exceeds-didactic-lecture",
+    "four weeks later, self-directed learning scored higher"
+   ],
+   [
+    "jigsaw-greater-retention-vietnam-mae",
+    "jigsaw group scored higher on a delayed test"
+   ],
+   [
+    "self-study-discussion-long-term-retention-transfer",
+    "one week later, self-study before discussion beat lecture before discussion"
+   ],
+   [
+    "gamification-higher-childbirth-knowledge-four-weeks",
+    "four weeks later, gamified teaching scored higher"
+   ],
+   [
+    "learning-cycle-higher-retention-8-months",
+    "eight months later, learning-cycle class scored higher"
+   ],
+   [
+    "anesthesiologist-led-active-learning-12-month-knowledge-retention",
+    "twelve months later, active-learning cohort scored higher; cohorts not randomised"
+   ],
+   [
+    "tbl-improves-ethics-knowledge-retention",
+    "team-based groups scored higher at one and two years"
+   ],
+   [
+    "vp-vs-lecture-similar-long-term-retention",
+    "virtual patient and recorded lecture did not differ after two months"
+   ],
+   [
+    "flipped-classroom-no-long-term-learning-difference",
+    "flipped and lecture groups did not differ at eight months"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/use-modify-create-progression",
+  "question": "Do tasks that start from given code or blocks teach as much as writing from scratch?",
+  "members": [
+   [
+    "proof-blocks-four-times-faster",
+    "arranging given proof lines: equal learning in a quarter of the time"
+   ],
+   [
+    "code-skeleton-accelerates-resolution",
+    "argued, not tested: a skeleton helps novices get started"
+   ],
+   [
+    "creating-computational-literature-develops-computational-literacy",
+    "two pairs extending seed code showed modelling with few code changes"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/video-based-instruction-cycle",
+  "question": "Does an activity after the video (a review, a discussion, working in pairs) add to watching alone?",
+  "members": [
+   [
+    "review-tutorial-outperforms-demonstration-only",
+    "review clip after each demonstration beat demonstrations only, at once and later"
+   ],
+   [
+    "video-discussion-outperforms-collaborative-vr-checklist",
+    "video plus discussion did not differ significantly from video alone"
+   ],
+   [
+    "instructions-outweigh-material-inverted-classroom",
+    "telling students to prepare in pairs raised scores; added questions did not"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/webquest",
+  "question": "Do students taught with a WebQuest learn more than students taught another way?",
+  "members": [
+   [
+    "webquests-no-immediate-achievement-effect",
+    "ninth-grade maths: no significant difference right after teaching"
+   ],
+   [
+    "webquests-improve-math-retention-delayed-posttest",
+    "same classes: WebQuest group higher three months later"
+   ],
+   [
+    "webquest-improves-science-achievement-grade-7",
+    "seventh-grade science: higher post-test than usual teaching"
+   ],
+   [
+    "webquest-outperforms-lecture-pe-teaching-performance",
+    "student teachers rated higher on a taught lesson than lecture group"
+   ],
+   [
+    "webquest-outperformed-tbl-final-scores",
+    "lecture plus WebQuest: higher final scores than team-based learning"
+   ]
+  ]
+ },
+ {
+  "page": "patterns/workshop-model",
+  "question": "Does a writing workshop or process approach make learners more motivated to write or better disposed to writing?",
+  "members": [
+   [
+    "process-writing-improves-writing-quality",
+    "meta-analysis: no significant gain in motivation"
+   ],
+   [
+    "digital-writing-workshop-decreases-writing-motivation",
+    "fourth graders' motivation fell; control unchanged"
+   ],
+   [
+    "process-writing-improves-preservice-teacher-attitude",
+    "preservice teachers' attitudes to writing improved"
+   ],
+   [
+    "process-approach-improves-perceptions-writing-process",
+    "perceptions of the writing process improved, not in control"
+   ],
+   [
+    "writers-workshop-writing-attitudes-ell",
+    "first graders described good writing by strategies, not mechanics"
+   ]
+  ]
+ },
+ {
+  "page": "principles/active-learning",
+  "question": "Weeks or months later, do learners taught with active methods still know more than those taught by lecture?",
+  "members": [
+   [
+    "tbl-improves-ethics-knowledge-retention",
+    "Team-based groups ahead at one and two years"
+   ],
+   [
+    "active-learning-permanence-effect-my-town-unit",
+    "Still ahead four weeks after the post-test"
+   ],
+   [
+    "anesthesiologist-led-active-learning-12-month-knowledge-retention",
+    "Higher basic knowledge 12 months later than previous lecture cohort"
+   ],
+   [
+    "3dp-pbl-higher-delayed-4-week-test-scores",
+    "Printed-model problem-based group ahead at four weeks"
+   ],
+   [
+    "pbl-delayed-delayed-posttest-outperformance",
+    "Problem-based EFL group recalled more vocabulary in week 12"
+   ],
+   [
+    "jigsaw-better-retention-eleven-weeks",
+    "Jigsaw class ahead after 11 weeks"
+   ],
+   [
+    "no-retention-difference-three-methods",
+    "No difference between flipped, jigsaw and lecture at six weeks"
+   ],
+   [
+    "flipped-classroom-no-long-term-learning-difference",
+    "No significant difference at eight months"
+   ],
+   [
+    "pbl-lecture-equal-retention-basic-science-nepal",
+    "Same scores on problem-based and lecture-taught topics"
+   ]
+  ]
+ },
+ {
+  "page": "principles/active-learning",
+  "question": "Does active learning raise critical-thinking test scores more than lecture?",
+  "members": [
+   [
+    "active-learning-no-significant-critical-thinking-gain",
+    "No significant improvement over the lecture-style group"
+   ],
+   [
+    "4c-model-higher-critical-thinking-philosophy-of-science",
+    "4C class scored higher than lecture class on essay test"
+   ],
+   [
+    "pogil-raises-posttest-critical-thinking-preservice-elementary-teachers",
+    "Guided-inquiry group scored higher than lecture group"
+   ],
+   [
+    "flipped-active-learning-cat-gains-upper-level",
+    "Scores rose in upper-level flipped courses, no comparison group"
+   ]
+  ]
+ },
+ {
+  "page": "principles/active-learning",
+  "question": "Does the jigsaw method raise knowledge scores over traditional teaching?",
+  "members": [
+   [
+    "jigsaw-higher-learning-scores-than-fc-and-lbt",
+    "Nursing jigsaw cohort scored higher than flipped and lecture cohorts"
+   ],
+   [
+    "jigsaw-core-knowledge-null",
+    "No significant gain in diabetic foot knowledge, randomised trial"
+   ],
+   [
+    "no-knowledge-difference-jigsaw-vs-tt",
+    "No difference in anatomy knowledge, randomised trial"
+   ],
+   [
+    "jigsaw-higher-achievement-science-within-time",
+    "Seventh graders scored higher than traditionally taught class"
+   ],
+   [
+    "jigsaw-improves-scientific-concept-acquisition-fourth-grade",
+    "Fourth graders acquired more science concepts"
+   ]
+  ]
+ },
+ {
+  "page": "principles/always-report-interpret-effect-sizes",
+  "question": "Does a positive average effect mean the next setting will benefit, or do prediction intervals include no benefit?",
+  "members": [
+   [
+    "genai-writing-effect-robustness-checks",
+    "interval runs from -0.59 to 2.19"
+   ],
+   [
+    "5e-science-effect-heterogeneity",
+    "interval runs from -0.38 to 1.92 for science"
+   ],
+   [
+    "blended-learning-performance-heterogeneity-prediction-interval",
+    "interval crosses no effect"
+   ],
+   [
+    "vr-prediction-intervals-cross-zero",
+    "both intervals extend below zero"
+   ],
+   [
+    "noncognitive-effects-heterogeneous-prediction-intervals",
+    "interval runs from -0.13 to 0.79"
+   ],
+   [
+    "heterogeneity-math-interventions-co-occurring",
+    "interval spans large negative to large positive"
+   ],
+   [
+    "games-stem-substantial-heterogeneity-prediction-intervals",
+    "motivation -0.11 to 1.12; behaviour stays above zero"
+   ]
+  ]
+ },
+ {
+  "page": "principles/assessment-for-learning",
+  "question": "Do students learn more from an exam when they are rewarded for correcting their mistakes?",
+  "members": [
+   [
+    "grade-incentives-to-correct-mistakes-improve-final-exam-performance",
+    "classes rewarded for corrections scored higher on repeated problems"
+   ],
+   [
+    "ilm-correctors-outperform-non-correctors-final-exam",
+    "students who chose to correct later scored higher; not a fair comparison"
+   ],
+   [
+    "advanced-students-do-not-automatically-learn-from-mistakes",
+    "solutions alone, without a reward, brought no gain"
+   ]
+  ]
+ },
+ {
+  "page": "principles/autonomy",
+  "question": "Does controlling teaching go with frustrated needs, stress and disengagement?",
+  "members": [
+   [
+    "teacher-control-indirect-disengagement-pathways",
+    "psychological control linked to disengagement through frustrated needs"
+   ],
+   [
+    "high-control-predicts-need-frustration-despite-autonomy-support",
+    "reports control goes with frustration even alongside autonomy support"
+   ],
+   [
+    "teacher-psychological-control-positively-predicts-academic-stress",
+    "more perceived control went with more academic stress"
+   ],
+   [
+    "controlling-teaching-negatively-predicts-agentic-engagement",
+    "negative direct path, small positive path through performance goals"
+   ],
+   [
+    "as-positive-cs-negative-predict-bpn-satisfaction-pe",
+    "controlling style predicted lower need satisfaction in PE"
+   ],
+   [
+    "junior-high-teachers-more-controlling-motivation-declines",
+    "more controlling maths teachers, larger motivation losses"
+   ],
+   [
+    "demanding-subarea-ambiguous-correlates",
+    "demanding control near zero; only domineering control clearly harmful"
+   ]
+  ]
+ },
+ {
+  "page": "principles/chunking",
+  "question": "Does marking phrase or word boundaries in printed text help people read it?",
+  "members": [
+   [
+    "text-segmentation-improves-comprehension",
+    "Phrase-segmented passages beat prose on comprehension, grades 4 and 7"
+   ],
+   [
+    "segmentation-facilitative-all-readers",
+    "Same study: no interaction with grade, reading level or difficulty"
+   ],
+   [
+    "segmentation-effect-maintained-repeated-readings",
+    "Same study: advantage held across repeated readings"
+   ],
+   [
+    "word-spaced-text-easiest-csl-eye-movements",
+    "Second-language Chinese readers: not reliably easier than normal unspaced text"
+   ],
+   [
+    "comprehension-null-across-spacing-conditions",
+    "Same Chinese study: comprehension did not differ by spacing"
+   ],
+   [
+    "native-speakers-unaffected-by-spacing-except-skip-rate",
+    "Same Chinese study: spacing barely changed native readers' eye movements"
+   ],
+   [
+    "spacing-facilitates-tibetan-reading-increasing-with-size",
+    "Tibetan: shorter fixations with wide spaces, total reading time unchanged"
+   ],
+   [
+    "full-width-spaces-stronger-facilitation-low-proficiency-readers",
+    "Same Tibetan study: spacing helped low-proficiency readers more"
+   ]
+  ]
+ },
+ {
+  "page": "principles/chunking",
+  "question": "Do short microlearning units teach more than the usual longer format?",
+  "members": [
+   [
+    "microlearning-higher-cognitive-achievement-note-taking",
+    "Higher knowledge post-test than traditional teaching, college students"
+   ],
+   [
+    "microlearning-more-durable-knowledge-than-webinar-emts",
+    "Higher one-month knowledge than webinars or routine training"
+   ],
+   [
+    "gamified-microlearning-exam-only",
+    "Higher written exam scores, no difference in clinical performance"
+   ],
+   [
+    "ml-tbl-knowledge-gain-otolaryngology-clerkship",
+    "Combined with task-based learning, knowledge scores differed from routine teaching"
+   ]
+  ]
+ },
+ {
+  "page": "principles/classroom-space-and-procedural-design",
+  "question": "Do predictable routines and clear structure make a class run better for learners?",
+  "members": [
+   [
+    "students-report-routines-help-and-rushed-pacing-hurts",
+    "students said knowing the weekly routine made learning easier"
+   ],
+   [
+    "expert-teachers-use-routines-for-fluid-performance",
+    "an expert's practised routines kept homework review brief and controlled"
+   ],
+   [
+    "inclusive-environment-time-space-peer-inclusion",
+    "teachers used clear routines and quiet zones to include learners with disabilities"
+   ],
+   [
+    "nd-comfort-highest-fully-structured-assignments",
+    "neurodivergent students were most comfortable with fully structured assignments"
+   ]
+  ]
+ },
+ {
+  "page": "principles/classroom-space-and-procedural-design",
+  "question": "Does flexible seating improve pupils' wellbeing and mental health?",
+  "members": [
+   [
+    "flexible-seating-no-overall-group-difference",
+    "no overall difference between fixed and flexible classrooms"
+   ],
+   [
+    "flexible-seating-better-girls-wellbeing",
+    "girls reported higher wellbeing in flexible classrooms"
+   ],
+   [
+    "fixed-seating-better-boys-mental-health",
+    "boys reported fewer internalizing problems in fixed classrooms"
+   ],
+   [
+    "alc-mental-health-sex-differences",
+    "a review found gains in girls only"
+   ]
+  ]
+ },
+ {
+  "page": "principles/co-presence-of-text",
+  "question": "Does writing an argument from several sources build better understanding than writing a narrative, summary or essay?",
+  "members": [
+   [
+    "argument-writing-task-better-understanding-electronic-text",
+    "two experiments: argument writers did better on all three measures"
+   ],
+   [
+    "argument-writing-transformed-causal-essays",
+    "argument writers transformed more and made more causal links"
+   ],
+   [
+    "argument-web-sources-inference-verification",
+    "argument writers did best on inferences when reading web sources"
+   ],
+   [
+    "argument-advantage-single-argument-source",
+    "the advantage held with one source text"
+   ],
+   [
+    "two-window-argument-science-window-effect-mixed",
+    "two windows plus argument beat essay groups; window effect itself unclear"
+   ]
+  ]
+ },
+ {
+  "page": "principles/co-presence-of-text",
+  "question": "How well do learners integrate several texts unaided, and what helps?",
+  "members": [
+   [
+    "poor-integration-quality-sixth-graders-written-products",
+    "45% of sixth graders showed limited integration"
+   ],
+   [
+    "snippet-selection-predicts-integration-above-reading-skills",
+    "selecting relevant snippets predicted integration beyond reading skill"
+   ],
+   [
+    "integrative-prompts-improve-quantity-of-integration",
+    "prompts to integrate raised the share of cross-text links"
+   ],
+   [
+    "two-window-browser-instructions-history-not-science",
+    "two windows with instructions helped in history, not clearly in science"
+   ],
+   [
+    "students-argumentation-lacks-counterarguments",
+    "history texts had hardly any counterarguments and no weighing"
+   ]
+  ]
+ },
+ {
+  "page": "principles/cognitive-activation",
+  "question": "Do classes rated as more cognitively activating achieve more?",
+  "members": [
+   [
+    "instructional-quality-positive-achievement-everyday-classrooms",
+    "small positive class-level link with maths scores"
+   ],
+   [
+    "teaching-quality-dimension-specific-outcome-links",
+    "unexpected negative link with reading comprehension"
+   ]
+  ]
+ },
+ {
+  "page": "principles/cognitive-load-management",
+  "question": "Does a virtual-reality lesson put more or less load on learners than a screen, text or ordinary lesson?",
+  "members": [
+   [
+    "immersive-vr-higher-cognitive-load-than-desktop",
+    "Slightly higher load in immersive than in desktop VR"
+   ],
+   [
+    "vr-video-comparable-cognitive-load",
+    "No significant difference from video in an anatomy lesson"
+   ],
+   [
+    "vr-dgbl-lower-cognitive-load-than-web",
+    "Lower effort and load in VR game than web version"
+   ],
+   [
+    "ivr-lower-cognitive-load-social-studies",
+    "Lower load than conventional social studies classes"
+   ],
+   [
+    "vr-relativity-lower-cognitive-load",
+    "Lower load than textbook study of special relativity"
+   ]
+  ]
+ },
+ {
+  "page": "principles/cognitive-load-management",
+  "question": "Should learners build up from a simpler version of a task or meet its full complexity from the start?",
+  "members": [
+   [
+    "high-complexity-faster-immediate-performance",
+    "Full complexity faster next round, no difference two days later"
+   ],
+   [
+    "constantly-high-complexity-improves-posttest-performance",
+    "Constant high complexity gave better performance two days later"
+   ],
+   [
+    "exp1-high-element-interactivity-superiority",
+    "Isolated elements first gave novices higher scores"
+   ],
+   [
+    "exp2-no-performance-benefit-experienced-learners",
+    "No performance benefit of isolated elements for experienced learners"
+   ]
+  ]
+ },
+ {
+  "page": "principles/communities-of-practice",
+  "question": "Do newcomers to a community move from the edge to a contributing, central role?",
+  "members": [
+   [
+    "cop-participation-peripheral-to-central-shift",
+    "one physics teacher moved from seeking support to leading"
+   ],
+   [
+    "teacher-participation-leadership-increased",
+    "teachers came to start more threads and set more agenda items"
+   ],
+   [
+    "sally-moratorium-to-achieved",
+    "one student committed to physics through research-group participation"
+   ],
+   [
+    "embii-engineer-vs-technician-participation-learning",
+    "only the student participating as engineer learned the physics"
+   ],
+   [
+    "cop-nonparticipation-invalidates-learner-identities",
+    "argues those who do not progress are left at the fringe"
+   ]
+  ]
+ },
+ {
+  "page": "principles/community-based-learning",
+  "question": "Does service learning build the skills and awareness students need for the job they are training for?",
+  "members": [
+   [
+    "sl-improves-professional-learning-pete",
+    "self-rated professional learning rose on four of six dimensions"
+   ],
+   [
+    "slp-coihps-higher-scientific-awareness",
+    "nursing postgraduates rated scientific awareness above matched controls"
+   ],
+   [
+    "sl-sec-significant-prepost-gains-both-groups",
+    "entrepreneurship competency rose in both service-learning groups, no untreated group"
+   ],
+   [
+    "service-learning-increases-self-efficacy-asd-oral-health",
+    "dental students' self-efficacy rose, no comparison group"
+   ],
+   [
+    "sl-academic-self-efficacy-no-significant-change",
+    "no reliable change in academic self-efficacy"
+   ]
+  ]
+ },
+ {
+  "page": "principles/community-based-learning",
+  "question": "What helps or hinders students' contact with a local community?",
+  "members": [
+   [
+    "pratham-language-barrier-limited-time",
+    "not speaking the language and short time were main barriers"
+   ],
+   [
+    "pratham-community-positive-perceptions",
+    "people valued friendliness, the local language and listening (same study)"
+   ],
+   [
+    "sl-duration-and-mentor-moderators",
+    "short placements left little time to build trust"
+   ],
+   [
+    "csl-co-planning-gives-community-partners-voice-in-project",
+    "co-planning gave the community a voice in the project"
+   ]
+  ]
+ },
+ {
+  "page": "principles/competency-based-assessment",
+  "question": "Can a written knowledge test stand in for watching the learner perform the skill?",
+  "members": [
+   [
+    "indirect-assessment-does-not-substitute-bhit-observation",
+    "test scores moderately related to observed skill, video interpretation not"
+   ],
+   [
+    "written-exam-scores-correlate-final-osce",
+    "written and clinical exam scores moderately correlated, 286 students"
+   ],
+   [
+    "exam-no-group-differences-no-osce-correlation",
+    "exam questions and clinical exam uncorrelated (r = .03)"
+   ],
+   [
+    "sbml-mcq-knowledge-no-rubric-correlation",
+    "knowledge test unrelated to surgical rubric score, 20 residents"
+   ],
+   [
+    "oral-exam-distinct-validity-correlations",
+    "oral exams only modestly related to written and clinical exams"
+   ],
+   [
+    "assessments-predictive-validity-later-clinical-performance",
+    "review: written tests also predict later clinical performance"
+   ]
+  ]
+ },
+ {
+  "page": "principles/debriefing",
+  "question": "Does the model or tool used to structure a debrief change what learners gain?",
+  "members": [
+   [
+    "rlc-debriefing-higher-reasoning-judgment-critical-thinking",
+    "one model beat another on observed reasoning"
+   ],
+   [
+    "smart-debriefing-more-educational-actions",
+    "goal-setting step led to more follow-up actions"
+   ],
+   [
+    "smart-debriefing-no-more-learning-goals",
+    "goal-setting step did not raise goals recalled"
+   ],
+   [
+    "affiliation-declines-medical-debriefing-unchanged-teamgains",
+    "teamwork attitude fell in one group only; groups not compared"
+   ],
+   [
+    "no-significant-difference-pcp-discern-ease-comfort",
+    "two tools rated alike on ease and comfort"
+   ],
+   [
+    "debriefing-patterns-block-interprofessional-reflection",
+    "neither structure nor its absence raised teamwork talk"
+   ]
+  ]
+ },
+ {
+  "page": "principles/deliberate-practice",
+  "question": "Does repeated practice keep improving performance, or does it level off after a few attempts?",
+  "members": [
+   [
+    "deliberate-practice-improves-cr-no-plateau",
+    "20 virtual cases with feedback: improvement without plateau"
+   ],
+   [
+    "ivr-learning-curve-no-plateau",
+    "no average plateau over three assessments"
+   ],
+   [
+    "novice-mastoidectomy-learning-plateau-below-competency",
+    "plateau near two thirds of maximum score"
+   ],
+   [
+    "vr-suture-practice-plateau",
+    "plateau after 2 to 4 practices"
+   ],
+   [
+    "dvss-learning-curve-plateau-fifth-attempt",
+    "plateau by the fifth attempt"
+   ],
+   [
+    "vr-hysterectomy-module-learning-curve-plateau-third-session",
+    "plateau after the third session"
+   ],
+   [
+    "plateau-reached-in-only-two-of-nine-tasks-fixed-repetitions-insufficient",
+    "five repetitions: plateau in only two of nine tasks"
+   ],
+   [
+    "rostrac-learning-curve-suturing-plateau",
+    "plateau after about 11 repetitions"
+   ],
+   [
+    "checklist-scores-improve-plateau-steps-mastered",
+    "checklist scores rose over six sessions, then levelled"
+   ],
+   [
+    "dp-sbst-control-groups-plateau-earlier-lower",
+    "some comparison groups levelled earlier and lower"
+   ],
+   [
+    "practice-opportunities-needed-after-verbal-instruction",
+    "about seven opportunities per component to reach 80%"
+   ]
+  ]
+ },
+ {
+  "page": "principles/developing-your-cultural-awareness",
+  "question": "Do adults' biases, rather than students' behaviour or attainment, account for racial gaps in discipline and course access?",
+  "members": [
+   [
+    "suspension-disparities-reflect-policies-and-adult-biases",
+    "guide says suspension gaps reflect policies and adult bias"
+   ],
+   [
+    "county-teacher-bias-ap-enrollment-disparities",
+    "counties with more teacher bias had wider AP enrolment gaps"
+   ],
+   [
+    "county-teacher-bias-not-associated-exam-outcomes",
+    "county teacher bias generally unrelated to exam taking or passing gaps"
+   ],
+   [
+    "brief-intervention-empathic-discipline-cuts-suspensions",
+    "empathy exercise halved suspensions once; replication effect small, gaps narrowed"
+   ]
+  ]
+ },
+ {
+  "page": "principles/direct-instruction",
+  "question": "Does a detailed explicit protocol beat minimal instructions for learning a hands-on procedure that must hold up under multitasking?",
+  "members": [
+   [
+    "equal-retention-transfer-after-three-sessions",
+    "no significant difference in retention or multitasking transfer after three sessions"
+   ],
+   [
+    "implicit-group-consistency-pressure-range-study3",
+    "minimally instructed cohort kept more consistent pressure while multitasking"
+   ],
+   [
+    "prior-evidence-exploratory-beats-proceduralized",
+    "exploratory learning beat step-by-step instruction for software training (second-hand)"
+   ]
+  ]
+ },
+ {
+  "page": "principles/evidence-based-teaching-and-scientific-reasoning",
+  "question": "Does helping schools engage with research evidence raise pupils' results?",
+  "members": [
+   [
+    "literacy-octopus-no-ks2-impact",
+    "no reliable difference for any of nine light-touch approaches"
+   ],
+   [
+    "rlc-no-impact-ks2-reading",
+    "no reliable reading difference after two years of workshops"
+   ],
+   [
+    "teacher-disposition-pupil-outcome-link",
+    "keener teachers' pupils scored slightly higher in grammar; an association"
+   ]
+  ]
+ },
+ {
+  "page": "principles/evidence-based-teaching-and-scientific-reasoning",
+  "question": "Do schools that adopt programmes with a stronger research base gain more?",
+  "members": [
+   [
+    "low-performing-elementary-csr-math-gains-research-models",
+    "low-performing primary schools gained in maths with rated models"
+   ],
+   [
+    "elementary-reading-no-relationship-research-model",
+    "no relationship with primary reading gains"
+   ],
+   [
+    "middle-school-csr-limited-research-base-gains",
+    "middle schools gained only with limited-base models"
+   ]
+  ]
+ },
+ {
+  "page": "principles/experiential-learning",
+  "question": "Does supervision or feedback decide whether an experience teaches?",
+  "members": [
+   [
+    "ece-effectiveness-depends-on-supervision-quality",
+    "trainees said early clinical experience depends on supervision quality"
+   ],
+   [
+    "clinical-feedback-predicts-tpa-passing-preservice-only",
+    "more clinical feedback went with passing, for preservice candidates only"
+   ],
+   [
+    "real-patient-and-video-feedback-methods-highest-success",
+    "curricula with real patients or video feedback had highest success rate"
+   ],
+   [
+    "expert-supervision-interpreted-as-key-factor",
+    "authors credit supervision; their uncontrolled design does not test it"
+   ],
+   [
+    "second-go-feedback-iteration-simulation",
+    "one small uncontrolled study noted improvement on repeated simulation after feedback"
+   ]
+  ]
+ },
+ {
+  "page": "principles/explicit-instruction-computer-basics",
+  "question": "Does structured training in digital tools raise learners' own ratings of their skill or comfort with them?",
+  "members": [
+   [
+    "quasi-experimental-dc-gains-eta2-046",
+    "self-rated digital competence rose more than in a comparison group over 14 weeks"
+   ],
+   [
+    "learning-studios-student-technology-comfort-increase",
+    "students reported more comfort with the technologies; no comparison group"
+   ],
+   [
+    "sanics-practical-skill-factors-unchanged",
+    "self-rated basic computer skills did not change after an online course"
+   ]
+  ]
+ },
+ {
+  "page": "principles/explicit-instruction-vocabulary",
+  "question": "Should a new second-language word be explained in the learner's first language or in the new language?",
+  "members": [
+   [
+    "l1-translation-boosts-free-active-vocabulary",
+    "translations beat second-language definitions on a timed picture test"
+   ],
+   [
+    "proficiency-moderates-gloss-vocabulary-effects",
+    "intermediate learners gained more from first-language glosses, advanced from second-language"
+   ],
+   [
+    "yoshii-text-picture-definition-supply-only",
+    "no reliable difference between first- and second-language glosses"
+   ]
+  ]
+ },
+ {
+  "page": "principles/exploration-tools-fast-hypothesis-testing",
+  "question": "Does having the computer collect and graph the data live, instead of by hand, help students understand it?",
+  "members": [
+   [
+    "real-time-data-collection-increases-modeling-physics-learning",
+    "Technology class beat the previous year's class on the FCI"
+   ],
+   [
+    "robot-kinematic-activity-no-tug-k-effect",
+    "One real-time graphing session: no significant gain on motion graphs"
+   ],
+   [
+    "manual-graphing-outperformed-computer-constructed-graphs",
+    "Two reviewed studies: graphing by hand did better"
+   ],
+   [
+    "ar-realtime-measurement-aids-conceptual-knowledge-physics",
+    "Live readings shown on circuits helped conceptual knowledge, reported second-hand"
+   ]
+  ]
+ },
+ {
+  "page": "principles/feedback-loops",
+  "question": "Does AI feedback on code get learners to a correct solution sooner?",
+  "members": [
+   [
+    "llm-feedback-faster-time-to-solution",
+    "all three feedback types went with faster solutions than compiler errors only"
+   ],
+   [
+    "llm-feedback-fewer-attempts",
+    "fewer attempts under all three feedback types, same study"
+   ],
+   [
+    "nl-feedback-faster-convergence-correctness",
+    "natural-language feedback went with slightly faster convergence"
+   ],
+   [
+    "valid-test-cases-not-fewer-submissions",
+    "valid test cases: higher pass rates, not fewer submissions"
+   ],
+   [
+    "feedback-type-no-effect-solution-rates",
+    "about 98 to 99% solved the task whatever the feedback"
+   ]
+  ]
+ },
+ {
+  "page": "principles/feedback-loops",
+  "question": "Does a dashboard of learners' progress change what teachers do in class?",
+  "members": [
+   [
+    "dashboard-conditions-increase-teacher-awareness-and-interventions",
+    "more awareness and targeted interventions, six teachers"
+   ],
+   [
+    "guiding-support-more-orchestration-actions-than-mirroring",
+    "guiding dashboards led to more actions than mirroring ones"
+   ],
+   [
+    "infrequent-oua-access-by-teachers",
+    "59 teachers opened the dashboard rarely and irregularly"
+   ]
+  ]
+ },
+ {
+  "page": "principles/flipped-learning",
+  "question": "How many students actually do the pre-class work, and does it hold up over the term?",
+  "members": [
+   [
+    "flip-jitt-83-percent-participation",
+    "83% of graded online warm-ups were done"
+   ],
+   [
+    "flipped-assignment-completion-buy-in",
+    "about 78% completed, with a mid-semester dip"
+   ],
+   [
+    "fccl-high-pre-class-video-engagement",
+    "2.8 of 3 weekly videos viewed on average"
+   ],
+   [
+    "low-baseline-pre-lecture-quiz-engagement",
+    "6.9% of pre-lecture quizzes done in advance"
+   ],
+   [
+    "mbfl-participation-videos-vs-exercises",
+    "videos above 60%; all exercises fell from 33 students to 11"
+   ],
+   [
+    "lecture-use-high-reading-use-low",
+    "online lectures used far more than assigned readings"
+   ],
+   [
+    "grade-incentives-needed-online-activities",
+    "without grade incentives, students stopped completing the work"
+   ]
+  ]
+ },
+ {
+  "page": "principles/formative-assessment",
+  "question": "Does re-teaching what a test showed was missed add to feedback alone?",
+  "members": [
+   [
+    "feedback-remediation-outperforms-feedback-only-math-jss",
+    "feedback plus remediation highest, but one school per condition"
+   ],
+   [
+    "dqest-feedback-remediation-achievement-effect",
+    "feedback plus remediation highest; one school per condition"
+   ],
+   [
+    "post-remediation-gains-sustained-third-fa-to-sa",
+    "weak students' marks rose after remedial classes; no comparison group"
+   ]
+  ]
+ },
+ {
+  "page": "principles/formative-assessment",
+  "question": "Does formative assessment raise exam scores in health professions courses?",
+  "members": [
+   [
+    "relevant-fa-improves-course-script-knowledge",
+    "topic-relevant test beat an irrelevant one, d = 0.68 at end"
+   ],
+   [
+    "formative-osce-higher-summative-osce-ra",
+    "formative OSCE beat lecture training in a randomised trial"
+   ],
+   [
+    "formative-evaluation-improved-ed-intern-exam-scores",
+    "nurses given formative evaluation scored higher in theory and skills"
+   ],
+   [
+    "formative-supplements-no-posttest-difference-clerkship",
+    "extra formative materials made no reliable difference; few used them"
+   ],
+   [
+    "online-formative-no-summative-difference",
+    "three online tests no better than one paper test with feedback"
+   ]
+  ]
+ },
+ {
+  "page": "principles/formative-assessment",
+  "question": "Does dynamic assessment (testing with graded hints) raise second-language test scores over ordinary lessons?",
+  "members": [
+   [
+    "da-outperformed-nda-reading-comprehension-posttest",
+    "small randomised study: higher reading scores"
+   ],
+   [
+    "dynamic-assessment-outperforms-non-dynamic-reading-posttest",
+    "higher reading scores, no random assignment"
+   ],
+   [
+    "dynamic-assessment-outperforms-static-syntactic-development",
+    "higher grammar scores than deductive rule teaching"
+   ],
+   [
+    "gda-pretest-posttest-gain-experimental",
+    "whole-class graded prompts: higher essay scores after 12 weeks"
+   ],
+   [
+    "integrated-dynamic-standardized-assessment-improves-post-cra",
+    "higher speaking test score than the previous year's class"
+   ]
+  ]
+ },
+ {
+  "page": "principles/gamification",
+  "question": "Which game elements carry the learning gain: points, badges, rankings or the combination?",
+  "members": [
+   [
+    "gamification-all-elements-learning-performance-gain",
+    "points, badges and challenges together beat control; single elements did not"
+   ],
+   [
+    "badges-gamified-crs-higher-final-exam-grades",
+    "cohort with badges had higher final grades than cohorts without"
+   ],
+   [
+    "gamified-crs-higher-mcq-scores",
+    "both gamified systems beat none; adding badges made no difference"
+   ],
+   [
+    "badges-strongest-predictor-hijaiyah-outcomes",
+    "badges earned predicted outcomes more than rank or points, no comparison group"
+   ]
+  ]
+ },
+ {
+  "page": "principles/handoutsonline-guidesvisual-reading-aids",
+  "question": "Does a summary teach the facts better than the full text?",
+  "members": [
+   [
+    "summary-study-beats-full-text-fact-questions",
+    "75.2% correct after summaries, 65.3% after full text, equal time"
+   ],
+   [
+    "no-text-retention-advantage-over-summaries",
+    "full text not retained better; summary advantage gone by 6 to 12 months"
+   ],
+   [
+    "genai-summary-materials-raise-post-reading-scores",
+    "AI summaries added to the text raised scores, 24 readers"
+   ]
+  ]
+ },
+ {
+  "page": "principles/handoutsonline-guidesvisual-reading-aids",
+  "question": "Is an exam aid sheet more useful when students make it themselves?",
+  "members": [
+   [
+    "student-prepared-aids-beat-instructor-aids-and-open-textbook",
+    "own sheets beat instructor sheets and an open textbook"
+   ],
+   [
+    "cheatsheet-type-no-significant-performance-difference",
+    "no significant difference between own and instructor sheets"
+   ]
+  ]
+ },
+ {
+  "page": "principles/handoutsonline-guidesvisual-reading-aids",
+  "question": "Does giving students the full slides before class help or hurt?",
+  "members": [
+   [
+    "slide-provision-lowers-exam-performance",
+    "exam scores lower on topics with slides provided"
+   ],
+   [
+    "guided-notes-vs-note-type-moderator",
+    "guided notes still beat full instructor notes, by less"
+   ]
+  ]
+ },
+ {
+  "page": "principles/harmonize-opposites-in-educational-change",
+  "question": "Does teaching with AI under a teacher's guidance beat leaving learners to use the AI alone?",
+  "members": [
+   [
+    "faculty-guided-ai-outperformed-ai-only-ultrasonography",
+    "AI plus faculty guidance beat AI alone and traditional teaching"
+   ],
+   [
+    "teacher-guided-genai-higher-literacy",
+    "teacher-guided class scored above self-directed and traditional classes"
+   ]
+  ]
+ },
+ {
+  "page": "principles/heritage-language-maintenance",
+  "question": "Do heritage learners need different listening work from other learners in the same class?",
+  "members": [
+   [
+    "hll-nhll-listening-scores-not-significant",
+    "no reliable score difference between 12 heritage and 11 other learners"
+   ],
+   [
+    "hlls-rate-listening-easiest-nhlls-challenging",
+    "heritage learners rated listening easiest; others found it as hard"
+   ],
+   [
+    "strategy-use-not-group-status-explains-listening-success",
+    "authors tie success to strategies, not heritage status"
+   ]
+  ]
+ },
+ {
+  "page": "principles/include-caregivers-as-self-regulation-coaches",
+  "question": "Does training or coaching teachers in classroom support improve children's self-regulation?",
+  "members": [
+   [
+    "csrp-improved-attention-impulse-control-and-ef-not-ec",
+    "improved attention and executive function, not effortful control"
+   ],
+   [
+    "iy-tcm-reduced-emotional-dysregulation",
+    "teachers rated emotional dysregulation slightly lower (d = -0.14)"
+   ],
+   [
+    "pyramid-model-teacher-supports-no-significant-child-outcomes",
+    "no significant effect on self-regulation or behaviour problems"
+   ],
+   [
+    "iytcm-no-effect-disruptive-concentration",
+    "no reliable difference in disruptive behaviour or concentration"
+   ],
+   [
+    "co-regulation-supports-climate-and-youth-emotion-regulation",
+    "youth and facilitators reported help managing emotions; no comparison"
+   ]
+  ]
+ },
+ {
+  "page": "principles/instructor-accessibility",
+  "question": "When help is open to all, do learners come forward without being invited?",
+  "members": [
+   [
+    "faculty-rely-on-student-initiated-communication",
+    "faculty waited for students to raise struggles; few did"
+   ],
+   [
+    "uncoordinated-contact-hour-low-attendance",
+    "under 1% attended the general hour; 15-20% the teacher's own"
+   ],
+   [
+    "stereotype-threat-women-physics-help-seeking",
+    "women physics majors hesitated to ask for help"
+   ],
+   [
+    "students-recommend-office-hours-over-llms",
+    "students advised later students to use office hours"
+   ]
+  ]
+ },
+ {
+  "page": "principles/motivation",
+  "question": "Does a harder task, or one labelled as hard, lower learners' confidence and interest?",
+  "members": [
+   [
+    "difficult-math-tasks-impair-motivation-engagement",
+    "harder exercises lowered fourth graders' interest and felt competence"
+   ],
+   [
+    "difficult-marking-lowers-math-self-efficacy",
+    "labelling the same tasks as difficult lowered self-efficacy"
+   ],
+   [
+    "no-effect-easy-medium-marking-math-self-efficacy",
+    "easy and medium labels made no detected difference"
+   ],
+   [
+    "complexity-and-difficulty-no-effect-self-task-perception",
+    "complexity and desirable difficulty changed neither interest nor expectancy"
+   ]
+  ]
+ },
+ {
+  "page": "principles/multimedia-learning",
+  "question": "Does a course taught with a multimedia package beat the same course taught by lecture?",
+  "members": [
+   [
+    "mbio-higher-achievement-than-tcbio",
+    "Grade 12 biology: multimedia group scored higher"
+   ],
+   [
+    "multimedia-lessons-higher-regular-polyhedra-scores",
+    "Randomised groups: animated lessons beat lectures on geometry test"
+   ],
+   [
+    "multimedia-7e-posttest-advantage",
+    "Fifth-grade science: multimedia 7E group scored higher"
+   ],
+   [
+    "cami-superior-traditional-narrative-chinese-instruments",
+    "Six classes: software group scored slightly higher"
+   ],
+   [
+    "ppt-dmr-infinite-series-conceptual-gains",
+    "Grade 11: linked slide representations beat traditional teaching"
+   ],
+   [
+    "cal-checklist-scores-superior-printed-text",
+    "Medical students: software beat printed text on surgical checklist"
+   ],
+   [
+    "eav-biology-website-improved-knowledge-high-achievers",
+    "Video website group higher, but started somewhat higher"
+   ],
+   [
+    "mmls-outperformed-conventional-efl",
+    "Mobile multimedia group beat conventional EFL group"
+   ],
+   [
+    "multimedia-package-higher-posttest-mathematics-prospective-teachers",
+    "Slide package group scored higher; allocation unclear"
+   ],
+   [
+    "multimedia-advantage-concentrated-visual-spatial-tasks",
+    "Advantage mainly on spatial tasks"
+   ],
+   [
+    "at-cai-not-significant-vs-lecture",
+    "Animation with text did not beat lecture"
+   ],
+   [
+    "multimedia-no-score-advantage-college-english",
+    "College English: no difference in final exam scores"
+   ]
+  ]
+ },
+ {
+  "page": "principles/multimodal-instruction",
+  "question": "Does teaching reading, spelling or vocabulary through several senses at once beat ordinary teaching?",
+  "members": [
+   [
+    "multisensory-instruction-no-differential-effect",
+    "no detected difference in dyslexia programmes; few were multisensory"
+   ],
+   [
+    "mslt-improves-post-test-reading-achievement",
+    "multisensory class read better than the coursebook class"
+   ],
+   [
+    "msia-most-effective-overall-vocabulary",
+    "multisensory group scored highest of four schools"
+   ],
+   [
+    "combined-spelling-superiority-ages-8-11-same-school",
+    "hearing, saying and seeing words beat a mainly visual method"
+   ]
+  ]
+ },
+ {
+  "page": "principles/note-taking",
+  "question": "Do learners who take notes do better on later tests than those who do not?",
+  "members": [
+   [
+    "notetaking-retention-associated-knowledge",
+    "residents who took notes knew more a month later (association)"
+   ],
+   [
+    "note-taking-associated-higher-final-grades-hybrid",
+    "students with notes had higher final grades (association)"
+   ],
+   [
+    "notetaking-higher-average-midterm-score-physics",
+    "sections taught notetaking, notes allowed in exam, averaged 10 points higher"
+   ],
+   [
+    "lecture-speed-spaced-note-taking-aiken",
+    "notes taken in lecture breaks beat no notes"
+   ],
+   [
+    "laptop-note-taking-null-exam-correlation",
+    "time spent on laptop notes unrelated to exam scores"
+   ]
+  ]
+ },
+ {
+  "page": "principles/note-taking",
+  "question": "Do notes beat another study activity on the same material?",
+  "members": [
+   [
+    "nt-vs-mcq-no-exam-performance-difference",
+    "notes and writing multiple-choice questions gave similar exam scores"
+   ],
+   [
+    "mind-mapping-not-superior-short-term-recall-medical-students",
+    "mind maps and standard notes gave similar recall"
+   ],
+   [
+    "free-recall-benefits-classroom-single-study",
+    "free recall beat note-taking after one week"
+   ]
+  ]
+ },
+ {
+  "page": "principles/observationshadowing",
+  "question": "Does giving observers a structure or guide make watching teach more?",
+  "members": [
+   [
+    "structured-observation-greater-awareness-knowledge-gains",
+    "guided theatre observation gained more on a short knowledge test"
+   ],
+   [
+    "observer-tool-no-secondary-outcome-differences",
+    "an observer tool changed neither team performance nor satisfaction"
+   ]
+  ]
+ },
+ {
+  "page": "principles/observationshadowing",
+  "question": "Does practising teaching make trainee teachers more confident that they can teach?",
+  "members": [
+   [
+    "practice-opportunities-develop-teacher-self-efficacy",
+    "recommends practice, citing earlier studies"
+   ],
+   [
+    "mastery-experiences-not-optimal-initially-preservice-efficacy",
+    "early field experience was not related to teaching efficacy"
+   ],
+   [
+    "efficacy-dips-midpoint-student-teaching",
+    "efficacy fell mid-placement, then rose to its highest"
+   ]
+  ]
+ },
+ {
+  "page": "principles/phonics",
+  "question": "Should young children be taught letter names and letter sounds together or one at a time?",
+  "members": [
+   [
+    "combined-lnls-letter-sound-gains-over-control",
+    "names plus sounds beat number instruction; only a trend over sounds alone"
+   ],
+   [
+    "combined-lnls-beats-ls-letter-name-production-gains",
+    "names plus sounds beat sounds alone on naming letters"
+   ],
+   [
+    "single-focus-content-greater-growth",
+    "teaching one at a time gave faster growth on the taught content"
+   ],
+   [
+    "experimental-lnls-beats-typical-lnls",
+    "a designed combined programme beat typical combined teaching"
+   ]
+  ]
+ },
+ {
+  "page": "principles/positive-self-talk",
+  "question": "Does self-talk training help people manage their emotions under pressure?",
+  "members": [
+   [
+    "brief-self-talk-training-improves-emotion-regulation",
+    "one-hour training: better self-rated regulation a month later, no untreated group"
+   ],
+   [
+    "combined-breathing-self-talk-athletes-self-rated-coping-adversity-pressure",
+    "breathing plus self-talk: athletes rated coping with adversity higher"
+   ],
+   [
+    "breathing-self-talk-no-difference-freedom-from-worry-coachability-athletes",
+    "same training: no reliable difference in freedom from worry"
+   ]
+  ]
+ },
+ {
+  "page": "principles/pre-reading-questioning",
+  "question": "Do questions work better before or after the reading?",
+  "members": [
+   [
+    "quiz-position-post-beats-pre-latimier",
+    "the same questions after reading beat before reading"
+   ],
+   [
+    "postquestions-beat-prequestions-cued-recall-children",
+    "questions after reading beat before on cued recall"
+   ],
+   [
+    "prequestions-postquestions-equivalent-multiple-choice",
+    "no difference before versus after on multiple choice"
+   ]
+  ]
+ },
+ {
+  "page": "principles/problem-based-learning",
+  "question": "What do PBL groups spend their discussion on, and does it stay productive?",
+  "members": [
+   [
+    "pbl-discussion-mainly-theory-building",
+    "mostly theory building, less data exploration and meta-reasoning"
+   ],
+   [
+    "pbl-group-sequence-derails-to-social",
+    "longest online discussions drift into social talk, with less arguing"
+   ],
+   [
+    "stable-early-regulatory-patterns-limited-change",
+    "groups settle into a regulation pattern early and rarely change"
+   ],
+   [
+    "year2-pbl-networks-denser-more-transitive-shorter-paths",
+    "second-year groups' networks were denser than first-year groups'"
+   ]
+  ]
+ },
+ {
+  "page": "principles/procedural-learning",
+  "question": "Does it matter who gives the feedback on a practised procedure (expert, peer, self, live or on video)?",
+  "members": [
+   [
+    "vpf-vef-no-difference-catheterization-suturing",
+    "peer and expert video feedback scored alike on two tasks"
+   ],
+   [
+    "vpf-superior-wound-dressing-change",
+    "peer video feedback beat expert video feedback on one task"
+   ],
+   [
+    "feedback-modality-no-significant-difference",
+    "self, peer and instructor feedback did not differ"
+   ],
+   [
+    "feedback-modalities-improve-interdental-ligature-performance",
+    "expert and two video formats did not differ after training"
+   ],
+   [
+    "feedback-groups-retain-suturing-skill-at-retention",
+    "face-to-face and video feedback groups scored alike"
+   ]
+  ]
+ },
+ {
+  "page": "principles/procedural-learning",
+  "question": "How many supervised attempts does a learner need before a procedure is reliable?",
+  "members": [
+   [
+    "learning-curve-attempts-neuraxial-competency",
+    "about 45 to 90 attempts for spinal or epidural blocks"
+   ],
+   [
+    "steep-learning-curve-usg-pvc-nurses-attempts",
+    "over 70% success after four to nine attempts"
+   ],
+   [
+    "supervised-resident-training-reduces-operative-time-30-50-cases",
+    "thyroidectomy time neared seniors after 30 to 50 cases"
+   ],
+   [
+    "skill-transfer-prior-experience-versius",
+    "23 cases with robotic experience, 37 with only laparoscopic experience"
+   ],
+   [
+    "fibroscan-learning-curve-first-10-scans",
+    "most improvement within the first ten scans"
+   ]
+  ]
+ },
+ {
+  "page": "principles/reflection",
+  "question": "Does looking back at video or at colleagues' decisions improve teachers' reflection or teaching?",
+  "members": [
+   [
+    "lmm-corroborates-annotation-trend-advantage",
+    "annotated video no reliably better than text-only reflection"
+   ],
+   [
+    "mentored-vsm-training-greatest-improvement",
+    "video review with a mentor beat video review alone; six teachers"
+   ],
+   [
+    "video-comparative-reflection-response-modification",
+    "most changed their response after comparing it with others"
+   ]
+  ]
+ },
+ {
+  "page": "principles/responsive-teaching",
+  "question": "Do learners do better when the teacher or tutor takes up and responds to their ideas?",
+  "members": [
+   [
+    "teacher-responsiveness-predicts-substantive-quality",
+    "responsive first-grade teachers had pupils who wrote better content"
+   ],
+   [
+    "revoicing-predictive-low-mastery-students",
+    "more revoicing went with higher scores among low-mastery pupils"
+   ],
+   [
+    "dialogic-moves-correlate-value-added",
+    "uptake and focusing questions went with higher teacher value-added"
+   ]
+  ]
+ },
+ {
+  "page": "principles/rhetorical-skill-development",
+  "question": "Does putting writers in the reader's place improve how they revise?",
+  "members": [
+   [
+    "reading-as-the-reader-improves-revision-and-drafting",
+    "5th and 9th graders improved when reading as the reader"
+   ],
+   [
+    "duplicating-reader-experiences-meets-informational-needs",
+    "same study: helped revise for readers' information needs"
+   ],
+   [
+    "skilled-writers-audience-awareness",
+    "skilled EFL writers say they keep readers in mind"
+   ]
+  ]
+ },
+ {
+  "page": "principles/scaffolding",
+  "question": "Does support while drawing make drawing a better way to learn?",
+  "members": [
+   [
+    "drawing-improves-learning",
+    "meta-analysis: drawing helped; added support saved time, not more learning"
+   ],
+   [
+    "sixth-grade-supported-drawing-problem-solving-advantage",
+    "sixth graders: most supported drawing beat unsupported drawing"
+   ],
+   [
+    "fourth-grade-no-drawing-condition-effect-problem-solving",
+    "fourth graders: no reliable difference with or without support"
+   ],
+   [
+    "drawing-support-did-not-increase-quality",
+    "support did not improve drawings; local support made them worse"
+   ]
+  ]
+ },
+ {
+  "page": "principles/self-regulated-learning",
+  "question": "Does training teachers in self-regulated learning change how much they teach it in class?",
+  "members": [
+   [
+    "iself-pdp-increases-explicit-srl-instruction",
+    "trained primary teachers observed teaching strategies explicitly more often"
+   ],
+   [
+    "srl-aide-greater-gains-explicitness-duration",
+    "trained elementary teachers gained more in explicitness and duration on video"
+   ],
+   [
+    "teacher-training-improves-srl-promotion-practices",
+    "self-selected university teachers reported a larger increase than matched non-attenders"
+   ],
+   [
+    "explicit-srl-instruction-rare-primary-teachers-both-conditions",
+    "explicit teaching stayed rare even in the trained group"
+   ]
+  ]
+ },
+ {
+  "page": "principles/sequencing",
+  "question": "Does the order of topics or lessons change what students know at the end of a course or unit?",
+  "members": [
+   [
+    "topic-order-no-final-exam-difference-intro-psych",
+    "two topic orders, same cumulative exam score"
+   ],
+   [
+    "ideas-first-sequencing-final-exam-advantage",
+    "ideas before calculations: higher final exam, same instructor"
+   ],
+   [
+    "iterative-condition-greater-gain-scores",
+    "alternating concepts and procedures gained more than concepts first"
+   ],
+   [
+    "experiment-sequence-no-effect-remote-inquiry",
+    "video or virtual experiment first made no difference"
+   ]
+  ]
+ },
+ {
+  "page": "principles/sequencing",
+  "question": "Should learners start with the easier task and move to the harder one?",
+  "members": [
+   [
+    "simple-first-training-order-better-grammar-learning",
+    "simple rule first helped, but only on the simple rule"
+   ],
+   [
+    "activity-order-influences-strategy-adoption",
+    "easier lab first: more learners became systematic; no significance test"
+   ],
+   [
+    "order-effects-small-and-nonreplicating",
+    "task order effects small, short-lived, not replicated"
+   ]
+  ]
+ },
+ {
+  "page": "principles/skills-sprint",
+  "question": "Do refresher sessions after a short course keep the skill?",
+  "members": [
+   [
+    "reinforcement-associated-with-retention",
+    "refreshers, practice and longitudinal training went with better retention"
+   ],
+   [
+    "refresher-training-not-associated-retention",
+    "refresher training not significantly associated with retained skill"
+   ],
+   [
+    "set-cpr-booster-post-test-retention",
+    "booster workshop group still ahead five months later"
+   ]
+  ]
+ },
+ {
+  "page": "principles/social-interdependence",
+  "question": "Does making each member's part necessary stop one member dominating or others riding free?",
+  "members": [
+   [
+    "jigsaw-reduces-dominator-reporting",
+    "dominator reports less likely in jigsaw than one-group activity"
+   ],
+   [
+    "forced-collaboration-prevents-free-riding",
+    "students said a game needing everyone prevented loafing"
+   ],
+   [
+    "positive-interdependence-responsibility-no-free-riding",
+    "nine focus groups felt interdependence and saw no free riders"
+   ],
+   [
+    "phase2-interdependence-raises-engagement",
+    "more time engaged in group work once tasks were interdependent"
+   ],
+   [
+    "fixed-roles-created-disengagement",
+    "roles fixed by tool left one player idle 26% of session"
+   ],
+   [
+    "conjunctive-group-work-lower-procrastination",
+    "mixed evidence of less procrastination than working alone"
+   ]
+  ]
+ },
+ {
+  "page": "principles/spaced-learning",
+  "question": "Does spreading mathematics practice over days or weeks beat doing it in one session, on a later test?",
+  "members": [
+   [
+    "spacing-effect-non-rote-math-four-week-retention",
+    "Two sessions beat one at four weeks"
+   ],
+   [
+    "no-spacing-effect-one-week-retention-math",
+    "Same experiment: no reliable difference at one week"
+   ],
+   [
+    "spaced-math-practice-raises-scores-and-calibration",
+    "Weekly practice raised Year 7 scores a month later"
+   ],
+   [
+    "distributed-math-practice-grade3-grade7-classroom",
+    "Helped grade 7 throughout, grade 3 only at one week"
+   ],
+   [
+    "exp2-spacing-effect-equations-posttest-null-digits",
+    "Spaced algebra practice gave higher Year 5 post-test scores"
+   ],
+   [
+    "spacing-increases-calculus-retention",
+    "Spaced quizzes raised end-of-semester calculus scores"
+   ],
+   [
+    "spacing-retrieval-practice-within-semester-precalc",
+    "More spacing raised precalculus final-exam scores"
+   ],
+   [
+    "eight-week-delay-evidence-mixed",
+    "No lasting gain from spacing long multiplication in grade 4"
+   ]
+  ]
+ },
+ {
+  "page": "principles/strengths-based-approach",
+  "question": "Can professional learning move teachers from a deficit view of learners to an asset view?",
+  "members": [
+   [
+    "redesigned-pd-shifted-toward-equity-as-transformation",
+    "redesigned sessions brought more anti-deficit talk in one case study"
+   ],
+   [
+    "initial-pd-reified-deficit-perspectives-of-mls",
+    "the first design left a deficit view of multilingual learners unchallenged"
+   ],
+   [
+    "survey-definite-growth-rethinking-disability",
+    "17 of 33 respondents described moving away from deficit thinking"
+   ],
+   [
+    "complex-texts-unit-changed-teacher-beliefs",
+    "developer reports teachers came to see learners as more capable"
+   ],
+   [
+    "deficit-narratives-arise-from-vulnerability-under-emotional-regimes",
+    "asset-oriented teachers still used deficit accounts when feeling exposed"
+   ]
+  ]
+ },
+ {
+  "page": "principles/strengths-based-approach",
+  "question": "Does building tasks on what learners know from home or another subject bring out more of their ability or interest?",
+  "members": [
+   [
+    "funds-of-knowledge-tasks-reveal-computational-thinking",
+    "family-based tasks drew out computational thinking; no comparison task"
+   ],
+   [
+    "leveraging-biology-identity-engages-physics",
+    "one biology major engaged more with physics tied to biology"
+   ],
+   [
+    "moll-greenberg-culture-laden-evaluative-mediation",
+    "students judged deficient at school did complex tasks at home"
+   ]
+  ]
+ },
+ {
+  "page": "principles/summative-assessment",
+  "question": "Does repeating a grade make learners more likely to drop out?",
+  "members": [
+   [
+    "early-retention-increases-dropout-odds",
+    "retained in grades 1-5: higher dropout odds after propensity weighting"
+   ],
+   [
+    "gate-retention-increased-dropout-likelihood",
+    "retained at Chicago's eighth-grade gate: dropout about 8 points higher by age 17"
+   ]
+  ]
+ },
+ {
+  "page": "principles/supporting-gifted-and-talented-students",
+  "question": "Does moving gifted learners ahead (acceleration) harm their well-being later?",
+  "members": [
+   [
+    "acceleration-no-age50-wellbeing-decrement-study1",
+    "no meaningful link with well-being at 50, 1,636 participants"
+   ],
+   [
+    "stem-graduates-acceleration-wellbeing-replication",
+    "small positive link if any, 478 STEM graduates (same paper)"
+   ]
+  ]
+ },
+ {
+  "page": "principles/systemic-understanding-guides-change-efforts",
+  "question": "Does sending schools research evidence, or training them to use it, raise pupils' results?",
+  "members": [
+   [
+    "literacy-octopus-no-ks2-impact",
+    "nine light-touch ways of sharing research: no reliable difference"
+   ],
+   [
+    "passive-dissemination-no-ks2-english-impact",
+    "sending materials to 10,000 schools: no reliable difference"
+   ],
+   [
+    "rlc-no-impact-ks2-reading",
+    "two years of research-use workshops: no reliable reading difference"
+   ],
+   [
+    "communicating-evidence-alone-insufficient",
+    "authors conclude communicating evidence alone is not enough"
+   ]
+  ]
+ },
+ {
+  "page": "principles/talking-and-writing-means-to-learning",
+  "question": "Does practice in speaking raise second-language speaking scores over a class with less of it?",
+  "members": [
+   [
+    "whatsapp-voice-chat-improves-speaking-proficiency",
+    "voice chat group gained more than a non-randomised class"
+   ],
+   [
+    "whatsapp-voice-messages-outperform-text-verbal-interaction",
+    "voice messages beat text messages on an oral post-test"
+   ],
+   [
+    "oct-post-task-outperformed-control",
+    "oral communicative tasks beat control on all speaking components"
+   ]
+  ]
+ },
+ {
+  "page": "principles/teach-conceptual-underpinnings-of-l2-forms",
+  "question": "Do second-language learners' errors come from their first language?",
+  "members": [
+   [
+    "l1-interference-errors-fossilization-risk",
+    "one advanced learner traced most of his errors to Chinese"
+   ],
+   [
+    "thai-overuse-because-l1-influence",
+    "Thai writers overused because; author attributes this to Thai"
+   ],
+   [
+    "no-l1-transfer-manner-adverb-positions",
+    "ten Chinese learners showed no transfer in adverb placement"
+   ],
+   [
+    "error-sources-interlingual-intralingual-cultural",
+    "theory: transfer dominates early, overgeneralising later"
+   ],
+   [
+    "l1-transfer-moderates-ffi-effectiveness",
+    "best teaching type may depend on similarity to Persian"
+   ]
+  ]
+ },
+ {
+  "page": "principles/teacher-as-mediator-not-content-disseminator",
+  "question": "Does teaching with AI under a teacher's guidance beat leaving learners to use the AI alone?",
+  "members": [
+   [
+    "teacher-guided-genai-higher-literacy",
+    "teacher-guided class scored above self-directed and traditional classes"
+   ],
+   [
+    "faculty-guided-ai-outperformed-ai-only-ultrasonography",
+    "AI plus faculty guidance beat AI alone and traditional teaching"
+   ]
+  ]
+ },
+ {
+  "page": "principles/teacher-parent-solidarity-over-remote-sanctions",
+  "question": "Do teachers need explicit guidance or practice to work well with parents?",
+  "members": [
+   [
+    "educators-insufficient-guidance-family-communication",
+    "teachers and caregivers asked for more guidance on communicating"
+   ],
+   [
+    "explicit-family-direction-needed",
+    "implicit direction to consider parents did not produce substantive interaction"
+   ],
+   [
+    "family-school-partnerships-need-staff-capacity",
+    "field guide argues partnership fails without staff training; not tested"
+   ]
+  ]
+ },
+ {
+  "page": "principles/technology-augments-not-supplants-processes",
+  "question": "Does adding virtual or simulator practice to ordinary training raise performance over ordinary training alone?",
+  "members": [
+   [
+    "vp-blended-knowledge-advantage",
+    "two meta-analyses: virtual patients plus usual teaching raised knowledge more"
+   ],
+   [
+    "virtual-simulation-raises-microbiology-lab-test-scores-rct",
+    "large trial: simulation before the lab raised test scores"
+   ],
+   [
+    "vr-plus-wetlab-higher-ico-oscar-phaco-scores",
+    "VR plus wet lab beat wet lab alone in surgery"
+   ],
+   [
+    "vrnet-higher-npe-score-vs-conventional-sp",
+    "VR examination cases beside a standardised patient raised exam scores"
+   ],
+   [
+    "vr-simulation-higher-theoretical-assessment-reserve-nurses",
+    "VR plus skills training beat conventional training on theory"
+   ],
+   [
+    "combined-simulation-laboratory-beats-either-alone-electricity",
+    "simulation then real kits beat kits alone"
+   ],
+   [
+    "ci-vr-training-no-significant-cadaver-transfer",
+    "added implant VR gave no significant gain on cadavers"
+   ],
+   [
+    "combined-training-no-benefit-simulator-alone-sufficient",
+    "combined training no better than either training alone"
+   ],
+   [
+    "virtual-dissection-pass-likelihood-or-3-75",
+    "virtual dissection before the lab: no significant gain, small trial"
+   ]
+  ]
+ },
+ {
+  "page": "principles/technology-augments-not-supplants-processes",
+  "question": "Does AI or automated feedback teach more when it is combined with feedback or thinking from people?",
+  "members": [
+   [
+    "awe-more-effective-with-teacher-feedback",
+    "two reviews: automated writing feedback works better with teacher feedback"
+   ],
+   [
+    "hybrid-feedback-conceptual-learning-advantage",
+    "hybrid feedback slightly beat direct AI feedback on conceptual learning"
+   ],
+   [
+    "ai-peer-feedback-writing-gains-differential",
+    "AI plus peer feedback beat peer feedback alone in writing"
+   ]
+  ]
+ },
+ {
+  "page": "principles/text-chats",
+  "question": "Do learners who take more part in live text chat do better in, or stay longer on, a course?",
+  "members": [
+   [
+    "chat-engagement-predicts-test-scores",
+    "more and longer messages went with higher module test scores"
+   ],
+   [
+    "chat-participation-halves-dropout-risk",
+    "chat participants had about half the risk of dropping out"
+   ]
+  ]
+ },
+ {
+  "page": "principles/universal-design-for-learning",
+  "question": "Do students learn or take part more in lessons designed with Universal Design for Learning than in lessons without it?",
+  "members": [
+   [
+    "online-depth-vocabulary-intervention-improved-standardized-vocabulary",
+    "fifth graders gained more on a standardized vocabulary measure than controls"
+   ],
+   [
+    "udl-increases-active-engagement-doubles-active-time",
+    "more observed active engagement; teachers chose to take part"
+   ],
+   [
+    "udl-increases-peer-and-adult-interaction",
+    "more observed peer interaction; same non-randomised study"
+   ],
+   [
+    "udl-instruction-alone-raises-inclusivity-autonomy-not-climate",
+    "slightly more inclusiveness and autonomy, no reliable difference in climate"
+   ],
+   [
+    "udl-environment-no-outperformance-epistemic-beliefs",
+    "no advantage over a multiple-representations version on beliefs about knowledge"
+   ]
+  ]
+ },
+ {
+  "page": "principles/user-centered-design-for-learning",
+  "question": "Do the features users ask for, or say they like, match what they then use or need?",
+  "members": [
+   [
+    "note-taking-feature-underused-mismatch",
+    "requested note-taking feature used by only three students"
+   ],
+   [
+    "nng4-tutorial-hint-largely-unused-preferred-difficulty",
+    "no interviewed student used the hint option; two of six the tutorial"
+   ],
+   [
+    "user-goals-contradict-educational-objectives",
+    "argues user goals such as avoiding effort can contradict educational aims"
+   ],
+   [
+    "students-prefer-low-scaffolded-strategy-free-tutor",
+    "students rated the less scaffolded tutor more usable and liked it more"
+   ]
+  ]
+ },
+ {
+  "page": "principles/validity-reliability-and-bias-in-classroom-assessment",
+  "question": "Does penalising wrong answers or offering a 'don't know' option (formula scoring) give more reliable or valid scores than counting right answers?",
+  "members": [
+   [
+    "number-right-higher-person-reliability-rasch",
+    "number-right scoring more reliable than formula scoring in a crossover"
+   ],
+   [
+    "nr-scoring-lower-reliability-than-fs-progress-tests",
+    "number-right scoring less reliable: mean alpha 0.62 against 0.74"
+   ],
+   [
+    "fs-dko-construct-irrelevant-variance-progress-tests",
+    "don't-know option added variance unrelated to knowledge"
+   ]
+  ]
+ }
+]

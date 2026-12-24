@@ -45,5 +45,9 @@ Appendix analysis comparing unaggregated peer grades with staff grades in the on
 
 ## Related Claims
 
+- [Increasing the number of peer reviews per submission generally enhances grading accuracy, but returns diminish beyond roughly five to six reviewers](more-reviewers-improve-accuracy-with-diminishing-returns.md) — the general claim this finding bears on, with the studies behind it
+
+- [Peer marks and grades show acceptably high reliability with teachers' marks in most comparison studies, but a substantial minority report low reliability](peer-assessment-adequate-reliability-most-studies.md) — the general claim this finding bears on, with the studies behind it
+
 - [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) — the general claim this finding bears on, with the studies behind it
 - [In a large online class, peer grades correlated highly with staff-assigned grades; in the second iteration 42.9% of students' grades were within 5% and 65.5% within 10% of the staff grade](peer-grades-correlate-highly-with-staff-grades-mooc.md) — related

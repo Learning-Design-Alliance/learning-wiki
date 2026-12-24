@@ -65,6 +65,88 @@
           "~"
         ]
       ]
+    },
+    {
+      "hub": "tapp-strengthens-parent-teacher-relationships",
+      "question": "Do structured family-school programmes strengthen the relationship between parents and teachers?",
+      "members": [
+        [
+          "getting-ready-replication-relationships",
+          "+"
+        ],
+        [
+          "parentcorps-pd-schools-family-engagement-impact",
+          "+"
+        ],
+        [
+          "parentcorps-pd-centers-family-engagement-impact",
+          "~"
+        ],
+        [
+          "fss-improves-parent-teacher-relationship-followup",
+          "~"
+        ],
+        [
+          "iy-tcm-increases-adaptive-parent-involvement-profiles",
+          "+"
+        ],
+        [
+          "family-collaboration-project-higher-ptrs-joining",
+          "+"
+        ],
+        [
+          "fast-rct-no-meaningful-enduring-effects",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "teacher-parent-communication-increases-credit-earning",
+      "question": "Do messages or calls from school to parents raise how well students do?",
+      "members": [
+        [
+          "outreach-increases-homework-submissions",
+          "+"
+        ],
+        [
+          "parent-text-alerts-incomplete-homework-raise-performance",
+          "+"
+        ],
+        [
+          "needs-improvement-messages-drive-credit-effect",
+          "~"
+        ],
+        [
+          "pep-texting-small-maths-attainment-gain",
+          "~"
+        ],
+        [
+          "pep-no-science-attainment-impact",
+          "-"
+        ],
+        [
+          "teacher-and-combined-nudge-arms-no-learning-impacts",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "relational-trust-predicts-learning-gains-chicago-elementary",
+      "question": "Do students do better where the adults around them, teachers and parents included, trust one another?",
+      "members": [
+        [
+          "high-school-attendance-strong-5essentials-measures",
+          "+"
+        ],
+        [
+          "teacher-parent-relationship-partially-mediate-cbc-effects",
+          "+"
+        ],
+        [
+          "low-contact-alone-not-a-risk-high-comfort-favorable",
+          "+"
+        ]
+      ]
     }
   ]
 }

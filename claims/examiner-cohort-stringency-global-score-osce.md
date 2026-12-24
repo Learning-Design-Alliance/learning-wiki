@@ -44,8 +44,9 @@ Many-facet Rasch modelling of 116 students' global scores across eight examiner 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Raters differed significantly in severity/leniency in the MFRM analysis](raters-differed-severity-mfrm.md) — the general claim this finding bears on, with the studies behind it
 - [Examiner cohort explained 5.7% of total percentage score variance in a fully nested OSCE, with a maximal cohort adjustment difference of 5.7% (Cohen's d = 1.06) for the same student ability](examiner-cohort-effect-total-percentage-lmm.md) — related
 - [Adjusting OSCE scores for examiner-cohort effects changed the pass/fail classification of 6.0% of students on both global and total percentage scores around the study's cut-scores](vesca-adjustment-reclassifies-six-percent-students.md) — related
 - [Less experienced OSCE raters judge more stringently and adhere rigidly to instructions, while experienced raters deviate and rely on gestalt](rater-experience-stringency-and-deviation.md) — related

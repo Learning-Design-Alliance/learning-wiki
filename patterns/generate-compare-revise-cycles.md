@@ -14,7 +14,7 @@ grain_size: lesson
 # Generate-Compare-Revise Cycles
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (10 for, 14 mixed, 4 against) · 25 studies (12 causal, 8 design, 2 qualitative, 2 theoretical, 1 review), `q1`–`q4` · 3 of 25 report an effect size · 27 claims rest on one study
+> **Evidence** · 29 claims (11 for, 14 mixed, 4 against) · 26 studies (13 causal, 8 design, 2 qualitative, 2 theoretical, 1 review), `q1`–`q4` · 4 of 26 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -87,6 +87,14 @@ Ask for three facts when the brief omits them: **what the external candidate is 
 | The class is `online-instructor-led` | Use breakout pairs with a shared document, where the commit is saved before the candidate is posted and the critique is written | untested proposal |
 | The work is graded | Give credit for the iteration itself (the changes made and the reasons for them), not only for the final artifact | [Graded comparison cycles in a physics lab](../claims/comparison-cycles-sustained-method-changes.md) [+M], which graded iterating to improve measurements; grading a revision log is an extension of it, not what was studied |
 | A group product is shared, or the aim is to know what each learner can do alone | Add an individual re-attempt on a new prompt with no candidate available, and grade it separately from the group product | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does having an AI critique and rework its own output make the materials better?* [Iterative generate-then-refine with multi-axis critiques raises the share of generated simulations that pass all of the system's own critiques from 3.5% after first generation to 69.3% after 10 improvement rounds](../claims/generate-then-refine-raises-usable-simulations-3-5-to-69-3.md) [~M]
+- *Do students examine what an AI gives them, rather than take it as it comes?* [Students' critical examination of AI-generated outputs increased across learning cycles, though unevenly, with some participants continuing to seek confirmation from AI](../claims/critical-evaluation-of-ai-outputs-increased-unevenly.md) [~M]
+- *Does working through cycles of attempt, feedback and revision improve the quality of learners' work?* [Students' argumentative essay quality improves substantially from initial to revised drafts regardless of feedback source](../claims/essay-quality-improves-from-initial-to-revised.md) [+M]
 
 ## Elements and limits
 

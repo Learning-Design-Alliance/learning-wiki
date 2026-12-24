@@ -43,8 +43,9 @@ In a trial of 31 Florida schools assigned at random, trained observers visited t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reviewed studies describe teachers in mathematics learning communities giving students more of the talk and gaining insight into students' mathematical thinking](plc-participation-changes-teacher-norms-understanding-practice.md) — the general claim this finding bears on, with the studies behind it
 - [First graders in schools given formative assessment tasks, rubrics and weekly teacher team meetings scored 0.24 standard deviations higher in mathematics than first graders in control schools](mfas-grade1-student-effect-024.md) — related
 - [Kindergartners in schools given formative assessment tasks, rubrics and weekly teacher team meetings scored 0.20 standard deviations higher in mathematics than kindergartners in control schools](mfas-kindergarten-student-effect-020.md) — related
 - [Kindergarten and first-grade teachers given a formative assessment system with online modules and weekly team meetings scored 0.26 standard deviations higher on mathematics knowledge for teaching than control teachers](mfas-teacher-mkt-effect-026.md) — related

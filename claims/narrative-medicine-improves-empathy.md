@@ -41,6 +41,21 @@ Random-effects meta-analysis of 14 randomized controlled studies (408 vs 410 res
 
 > "empathy ability (14 studies with 408 residents in narrative medicine group and 410 in LBL group, SMD = 1.51, 95% CI 0.76 to 2.26, P < 0.001; I2 = 88.9%)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does reading and writing patients' stories raise health students' empathy?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (2 quant-synthesis, 2 causal, 2 review), `q2`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Dai Dongjun 2026](https://doi.org/10.1038/s41598-026-53552-x) | q3 · quant-synthesis · r3 | i3 | this claim |
+| [Yang Ningxi 2018](https://doi.org/10.1177/0300060518781476) | q3 · causal · r2 | i? | [Nursing students who received narrative medicine education combining theory with clinical ](narrative-medicine-theory-practice-higher-empathy.md) (supports) |
+| [Ahmadpour N 2025](https://doi.org/10.1186/s12909-024-06593-7) | q2 · causal · r2 | i? | [After the intervention, the intervention group scored significantly higher than the contro](post-intervention-between-group-differences-empathy-communication.md) (supports); [Narrative writing based on Gibbs’ reflective model significantly increased nursing student](gibbs-narrative-writing-empathy-increase.md) (supports) |
+| [Remein Christy DiFrances C 2020](https://doi.org/10.1136/bmjopen-2019-031568) | q3 · review · r3 | i? | [Among well-described quantitative NM programme evaluations, statistically significant impa](nm-significant-gains-empathy-perspective-taking.md) (qualifies) |
+| [Konstantinos C. Fragkos 2016](https://doi.org/10.3390/educsci6030027) | q2 · quant-synthesis · r2 | i? | [Reflective writing interventions significantly changed student empathy in all analysed stu](reflective-writing-empathy-change.md) (supports) |
+| [Zagalo Daniela Mariana 2026](https://doi.org/10.1186/s12909-026-09059-0) | q2 · review · r2 | i? | [Empathy and communication interventions show short-term gains but evidence on persistence ](soft-skills-intervention-gains-not-sustained.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

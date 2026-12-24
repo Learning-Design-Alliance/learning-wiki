@@ -43,8 +43,9 @@ Discussion statement in a narrative review of 20 studies, 16 of them uncontrolle
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Combining teaching methods (PBL + WeChat, CBL + WeChat, PBL + CBL) achieves better academic performance than single methods in Chinese resident training](combined-methods-better-academic-performance-residents.md) — the general claim this finding bears on, with the studies behind it
 - [The duration of EBP interventions, varying from some hours to even months, was not related to students' EBP competence](intervention-duration-not-related-to-ebp-competence.md) — related
 - [A multifaceted EBP course for nursing students significantly improved competence, attitudes, knowledge, and skills versus baseline at two months after a 15-week intervention](nursing-ebp-course-improved-competence-2-months.md) — a narrower finding that bears on this claim
 - [An EBP curriculum culture intervention at a dental college increased students' journal reading, research-report evaluation confidence, and evidence-use experience](dental-ebp-culture-gains.md) — a narrower finding that bears on this claim

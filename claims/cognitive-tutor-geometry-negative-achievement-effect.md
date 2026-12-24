@@ -43,8 +43,9 @@ Randomized, controlled cross-over trial in eight high schools in Baltimore Count
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Intelligent tutoring raised test scores by a median of 0.66 standard deviations over conventional instruction across 50 controlled evaluations](its-meta-analysis-median-es-066-sd.md) — the general claim this finding bears on, with the studies behind it
 - [The negative treatment effect persisted on posttest subsets aligned with the Cognitive Tutor curriculum, arguing against test-curriculum misalignment as the explanation](alignment-subset-analyses-negative-effect-persists.md) — related
 - [Materials Fidelity showed a positive but non-significant association with achievement in treatment classrooms, while classroom-level software usage was unrelated and individual skill mastery was strongly related to posttest scores](fidelity-and-software-usage-achievement-relationships.md) — related
 - [The Cognitive Tutor Geometry curriculum showed no statistically significant effects on students' confidence in mathematics, perceived utility of mathematics, or attitudes toward technology](cognitive-tutor-geometry-no-attitude-effects.md) — related

@@ -44,8 +44,9 @@ Pre-test comparison of 70 life science university teachers (22 prospective, 48 c
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Expert teachers interpret complex classroom phenomena more accurately and fluidly than novices and postulants](expert-teachers-interpret-classroom-phenomena-better.md) — the general claim this finding bears on, with the studies behind it
 - [After training, prospective teachers caught up with current faculty in reasoning but still had lower noticing scores](posttest-group-differences-reasoning-noticing.md) — related
 - [Prospective teachers notice fewer pedagogically significant incidents than current faculty teachers before training](prospective-teachers-notice-fewer-incidents-pretest.md) — related
 - [Prospective teachers hold more misconceptions about teaching and learning than current faculty both before and after training, and misconceptions decreased only among current faculty](prospective-teachers-more-misconceptions.md) — related

@@ -42,6 +42,19 @@ Multilevel logistic regression (model 4) adding the 7-item school climate measur
 
 > "School climate was a significant independent predictor of bullying behaviour, such that less positive perceptions of school climate was associated with greater self-reported bullying behaviour."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Is there less bullying where school climate and relationships with teachers are better?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 associational, 1 quant-synthesis), `q2`–`q4`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Fink 2017](https://doi.org/10.1037/edu0000204) | q3 · associational · r2 | i? | this claim |
+| Kiguel 2023 | q2 · associational · r2 | i? | [Schools with higher 5Essentials Survey scores, especially more Supportive Environments, ar](supportive-environment-predicts-bullying-fear-reduction.md) (supports) |
+| [Montero-Carretero C. 2020](https://doi.org/10.3390/ijerph17010087) | q2 · associational · r1 | i? | [Autonomy support has indirect negative effects and controlling style indirect positive eff](indirect-teaching-style-effects-bullying.md) (supports) |
+| [Emslander 2025](https://doi.org/10.1037/bul0000461) | q4 · quant-synthesis · r3 | i? | [The second-order meta-analytic link between teacher-student relationships and bullying is ](tsr-bullying-link-marginally-significant.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

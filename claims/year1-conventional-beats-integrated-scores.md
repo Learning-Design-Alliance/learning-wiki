@@ -45,4 +45,6 @@ Comparison of mean scores of first-year medical students (n=43) from two integra
 Problems in the article itself, found on checking this page against it: The year 3 cardiovascular exam SD is printed as 0.34 (n = 25) against 6.9 to 14.5 in the other groups; probably a misprint, and the p < .05 for that exam depends on it. The year 3 questionnaire n is also given as 25 in the text and 29 in Table 3.
 
 ## Related Claims
+
+- [Multidisciplinary integration of basic science courses improved pharmacology understanding, retention and performance](multidisciplinary-integration-pharmacology-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [Year 3 medical students achieved significantly better exam scores than year 1 students in both integrated cardiovascular and respiratory courses](year3-integrated-course-exam-scores-beat-year1.md) — related

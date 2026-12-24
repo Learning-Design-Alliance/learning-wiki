@@ -44,8 +44,9 @@ In the same one-group pre-test–post-test quasi-experiment, the Wilcoxon test s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Pre-service primary teachers who took an interdisciplinary science-and-technology course showed significant short- and long-term content knowledge gains, while a non-randomised group that did not take it showed no significant change](interdisciplinary-course-significant-ck-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Mathematical knowledge on the geometry ethnomathematical task did not increase significantly after the intervention](pbedm-geometry-task-no-significant-gain.md) — possibly the same claim (merge candidate)
 - [Didactic knowledge showed the largest pre-to-post gain, moving from the poor to the good category](pbedm-didactic-knowledge-highest-gain.md) — related
 - [The ratio task was the most challenging ethnomathematical task, with average scores below 25% correct at both test points](pbedm-ratio-task-additive-reasoning.md) — related

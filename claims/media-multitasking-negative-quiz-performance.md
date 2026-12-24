@@ -62,11 +62,12 @@ In Study 2, media multitasking was again negatively associated with quiz perform
 
 ## Discussion
 
-
 ## Learner Variables
 - [Attention](../learner-variables/attention.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Off-task laptop use during lecture is negatively correlated with university exam scores, accounting for 4.8% of variance beyond standardized test scores](off-task-laptop-use-negative-exam-correlation.md) — the general claim this finding bears on, with the studies behind it
 - [Grit is negatively associated with media multitasking during lectures](grit-negative-media-multitasking.md) — related
 - [Media multitasking rates increase over time during live university lectures](media-multitasking-increases-over-lecture-time.md) — related
 - [Media multitasking is more detrimental to quiz performance than mind wandering](multitasking-worse-than-mind-wandering.md) — related

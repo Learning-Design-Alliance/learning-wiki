@@ -46,7 +46,7 @@ Mixed-design ANOVA on video cognitive load found no significant main effects, in
 
 ## Related Claims
 - [Mismatch between recording angle and expected angle increases cognitive load both during video observation and during task execution](expectation-mismatch-increases-cognitive-load.md) — reports the opposite
-- [First-person video modeling examples yield better task performance than third-person videos regardless of expected or task angle, supporting the Embodied Resonance Hypothesis](first-person-recording-angle-performance-advantage.md) — related
+- [In one experiment, undergraduates recreated circuits slightly better after first-person than third-person demonstration videos](first-person-recording-angle-performance-advantage.md) — related
 - [Participants informed in advance about a misaligned task angle performed worse and reported higher video cognitive load than those surprised by the misalignment](informed-misalignment-worse-performance.md) — related
 - [Mental rotation ability moderates the alignment benefit: higher-ability participants benefit more from recording–expected angle alignment](mental-rotation-moderates-alignment-benefit.md) — related
 - [Task difficulty (easy vs difficult simultaneous-equation problems) has significant main effects on intrinsic and extraneous cognitive load, but not on germane load](task-difficulty-raises-intrinsic-and-extraneous-but-not-germane-load-in-algebra.md) — related

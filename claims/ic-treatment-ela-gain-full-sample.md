@@ -43,8 +43,9 @@ Cluster randomised trial in 12 Georgia school districts: teachers were randomly 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Dialogic Teaching showed a small gain in Year 5 science, and no reliable difference in English or maths](dialogic-teaching-two-months-english-science-one-month-maths.md) — the general claim this finding bears on, with the studies behind it
 - [English language learners whose teachers were randomly assigned (students were placed with them by principals, in ways that varied by school) to Instructional Conversation scored 0.25 standard deviations higher in English Language Arts than control learners, in an analysis that ignored classroom clustering](ic-ell-ela-outperformance.md) — a narrower finding that bears on this claim
 - [No reliable difference was detected in any tested subject between non-ELL students of teachers randomly assigned to Instructional Conversation and non-ELL control students](ic-no-effect-non-ell-students.md) — related
 - [English language learners given Instructional Conversations and Literature Logs scored higher on factual (0.82) and interpretive (0.80) story comprehension, with only the factual result confirmed as significant in the WWC's text](ic-ll-significant-story-comprehension-rct.md) — related

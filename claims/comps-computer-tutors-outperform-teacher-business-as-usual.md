@@ -62,8 +62,9 @@ The review reports a second study it attributes to Xin et al. (2023a), on additi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Intelligent tutoring raised test scores by a median of 0.66 standard deviations over conventional instruction across 50 controlled evaluations](its-meta-analysis-median-es-066-sd.md) — the general claim this finding bears on, with the studies behind it
 - [Comps Group Studies Positive Effects Math Word Problems](comps-group-studies-positive-effects-math-word-problems.md)
 - [Schema-broadening tutoring with mathematical equations improves word-problem outcomes for students at-risk for or with LD](schema-broadening-equations-tutoring.md) — related
 - [Schema-broadening instruction with algebraic equations improved second graders' word-problem skill relative to business-as-usual instruction](sbi-second-grade-word-problem-superior-vsp.md) — related

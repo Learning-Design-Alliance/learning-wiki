@@ -192,12 +192,12 @@ Experiment 1 of the article; numbers read from the authors' accepted manuscript.
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does comparing analogous cases improve transfer more than studying cases one at a time?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **9 distinct studies** (5 causal, 2 quant-synthesis, 2 review), `q2`–`q4`, 3 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does comparing analogous cases improve transfer more than studying cases one at a time?* This table gathers the studies behind this claim and the 21 narrower claims that bear on it: **21 distinct studies** (15 causal, 2 quant-synthesis, 2 review, 1 theoretical, 1 associational), `q2`–`q4`, 9 of 21 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Alfieri et al. 2013](https://doi.org/10.1080/00461520.2013.775712) | q4 · quant-synthesis · r? | i2 · medium effect, d=0.50, 95% CI [.44, .56]; i2 · medium effect, d = .50, 95% CI [.44, .56] | this claim; [Presenting multiple cases from different perspectives supports transfer in ill-structured ](cognitive-flexibility-theory-multiple-cases.md) (qualifies) |
-| [Gentner et al. 2003](https://doi.org/10.1037/0022-0663.95.2.393) | q3 · causal · r? | i? | this claim |
+| [Gentner et al. 2003](https://doi.org/10.1037/0022-0663.95.2.393) | q2 / q3 · causal · r? | i? | this claim; [Comparing two cases yields a marked advantage over studying the same two cases separately ](comparison-beats-separate-case-study.md) (supports); [Increasing the degree of comparison support increases the rate of transfer in a face-to-fa](comparison-support-dose-response-transfer.md) (supports) |
 | [Ziegler & Stern 2016](https://doi.org/10.1016/j.learninstruc.2015.09.006) | q3 · causal · r2 | i3 · large effect, d = 1.21 at one day, 0.94 at ten weeks | this claim |
 | [Rittle-Johnson & Star 2007](https://doi.org/10.1037/0022-0663.99.3.561) | q3 · causal · r? | i? | this claim |
 | [Ziegler & Stern 2014](https://doi.org/10.1016/j.learninstruc.2014.04.006) | q3 · causal · r2 | i2 · medium effect, d = 0.46 to 0.76 on transformation tests; i2 · medium effect, d = 0.53 at one week | this claim |
@@ -205,6 +205,18 @@ Experiment 1 of the article; numbers read from the authors' accepted manuscript.
 | [Şenel Elaldı 2016](https://doi.org/10.11114/jets.v4i1.1097) | q2 · quant-synthesis · r2 | i? | [Individually analyzed method and approach studies show widely varying effects, with analog](method-approach-effect-sizes-vary-analogy-largest.md) (supports) |
 | Shavelson 1986 | q2 · review · r2 | i? | [Encoding variability across varied example contexts produces decontextualization supportin](encoding-variability-decontextualization-transfer.md) (supports) |
 | [Atkinson 2000](https://doi.org/10.3102/00346543070002181) | q2 · review · r3 | i? | [Providing both a simple and a complex example facilitates transfer better than a single ex](multiple-examples-per-problem-type.md) (supports); [Lesson variability benefits transfer only in combination with worked-example instruction, ](example-variability-interaction-with-cognitive-load.md) (qualifies) |
+| Hummel and & Holyoak 1997 | q2 · theoretical · r3 | i? | [Comparing multiple remote analogs under questions highlighting abstract structural commona](schema-induction-facilitates-remote-transfer.md) (supports) |
+| [Gick 1983](<https://doi.org/10.1016/0010-0285(83)90002-6>) | q2 · causal · r? | i? | [Verbal statements and diagrams that failed with one analog proved highly beneficial when p](schema-aids-beneficial-with-two-analogs.md) (supports) |
+| [Jacobson 2020](https://doi.org/10.1016/j.learninstruc.2019.101222) | q3 · causal · r2 | i2 | [Students who compared a climate model with non-climate analog models during productive fai](two-models-comparison-far-across-domain-transfer.md) (supports) |
+| [Nokes and VanLehn 2008](https://doi.org/10.22318/icls2008.3.100) | q3 · causal · r2 | i2 | [Among the upper half of learners in each condition, prompted self-explanation and analogic](self-explanation-analogy-conceptual-gains-classroom-physics.md) (qualifies) |
+| [Mason 2016](https://doi.org/10.1080/01443410.2014.953038) | q3 · causal · r2 | i? | [Joint presentation alone, without explicit comparison instructions, still showed some pote](joint-presentation-alone-partial-effect.md) (qualifies) |
+| Nokes and VanLehn 2003 | q3 · causal · r2 | i2; i3 | [Among the upper half of learners in each condition, problem-solving transfer was mixed: th](mixed-problem-solving-transfer-worked-example-conditions.md) (qualifies) |
+| [Loibl 2020](https://doi.org/10.1007/s11251-020-09504-7) | q3 · causal · r2 | i? | [Contrasting cases without explicit guidance on their use showed no significant effect on c](unguided-contrasting-cases-no-learning-effect.md) (counts against) |
+| [Sidney et al. 2015](https://doi.org/10.1016/j.learninstruc.2015.07.006) | q3 · causal · r2 | i? | [Contrasting cases without explicit guidance on their use showed no significant effect on c](unguided-contrasting-cases-no-learning-effect.md) (counts against); [Contrasting cases instruction without self-explanation prompts did not improve conceptual ](contrasting-cases-alone-no-fraction-division-benefit.md) (counts against) |
+| [Martin 2025](https://doi.org/10.1007/s40593-024-00440-y) | q2 / q3 · associational · r2 | i?; i2 | [An unpublished study (Kranz et al., under review) is reported to have found higher learnin](case-comparisons-higher-learning-gain-low-prior-knowledge.md) (qualifies) |
+| [Star 2009](https://doi.org/10.1016/j.jecp.2008.11.004) | q3 · causal · r2 | i?; i2 | [Comparing solution strategies did not improve accuracy of computational estimates relative](comparison-no-procedural-knowledge-gain-estimation.md) (counts against); [Comparing alternative solution strategies yields greater procedural flexibility than seque](comparison-greater-flexibility-estimation.md) (supports) |
+| [Carvalho 2014](https://doi.org/10.3758/s13421-013-0371-0) | q3 · causal · r2 | i2 | [Simultaneous presentation slightly improved test performance after interleaved study of lo](simultaneous-improves-interleaved-low-similarity.md) (qualifies) |
+| [Kuo 2015](https://doi.org/10.1103/physrevstper.11.020133) | q3 · causal · r1 | i? | [General Rule analogical instruction outperforms Case-by-Case instruction on the magnitude ](general-rule-beats-case-by-case-magnitude-midtest.md) (qualifies); [The GR advantage persists at a reduced level after subsequent direct instruction, being ne](gr-advantage-persists-after-direct-instruction.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -264,7 +276,7 @@ Experiment 1 of the article; numbers read from the authors' accepted manuscript.
 
 - [Strategy Instruction Needs Conditional Knowledge](strategy-instruction-needs-conditional-knowledge.md) — the general claim this finding bears on, with the studies behind it
 
-- [Erroneous examples improve conceptual understanding by forcing comparison with correct models.](erroneous-examples-build-conceptual-knowledge.md) — the general claim this finding bears on, with the studies behind it
+- [Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals](erroneous-examples-build-conceptual-knowledge.md) — the general claim this finding bears on, with the studies behind it
 
 - [Cognitive flexibility theory: multiple cases support transfer.](cognitive-flexibility-theory-multiple-cases.md) — multiple varied cases are the raw material for flexible knowledge
 - [Case-based learning improves exam performance.](case-based-learning-improves-exam-performance.md) — cases as instructional units, of which contrasting cases are a structured variant

@@ -85,7 +85,7 @@ In three experiments, 120 and 155 undergraduates and 87 high school students rea
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Which questions to discuss: recall-level or higher-order?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 associational), `q1`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Which questions to discuss: recall-level or higher-order?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (3 causal, 1 associational, 1 review), `q1`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -93,6 +93,7 @@ In three experiments, 120 and 155 undergraduates and 87 high school students rea
 | Woods & Andre 1978 | q3 · causal · r2 | i? | this claim |
 | Andre et al. 1978 | q3 · causal · r2 | i? | this claim |
 | [Moore 2011](https://doi.org/10.48550/arxiv.1110.2764) | q1 · associational · r1 | i? | [In physics-based courses for non-science majors taught with active-engagement pedagogy, no](reformed-pedagogy-content-gains-but-no-reasoning-gains.md) (qualifies) |
+| [Vickrey T. 2015](https://doi.org/10.1187/cbe.14-11-0198) | q2 · review · r2 | i? | [Students gain the most from peer instruction when questions are difficult and higher-order](pi-difficult-questions-greatest-gains.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -105,7 +106,7 @@ The results do not agree. In Anderson and colleagues' course, units taught with 
 
 - [The classroom testing effect transfers to mismatched test formats, but consistent quiz–exam formats yield a significantly larger effect (g = 0.531 vs. g = 0.399).](format-consistency-moderates-classroom-testing-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — a broader claim this one bears on
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — a broader claim this one bears on
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — a broader claim this one bears on
 - [Students perceive LOCS and HOCS clicker questions as equally helpful, despite exam performance differences](students-perceive-clicker-levels-equally-helpful.md) — related
 - [Students perform better overall on LOCS exam questions than on HOCS exam questions](locs-exam-questions-outperform-hocs.md) — related
 - [Among group-work subtypes, only the presence of worksheets showed a clear effect on learning gains; clicker questions showed a very weak effect](worksheets-clear-effect-clickers-weak.md) — related

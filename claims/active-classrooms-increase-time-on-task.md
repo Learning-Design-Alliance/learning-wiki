@@ -43,11 +43,12 @@ Meta-analysis of seven studies (n = 541) measuring attention as time on task via
 
 ## Discussion
 
-
 ## Learner Variables
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — the general claim this finding bears on, with the studies behind it
 
 - [Students report higher enjoyment of active classrooms than of traditional classrooms](active-classrooms-higher-enjoyment.md)
 - [Effects of active classrooms on academic subjects vary, with language showing a clear increase and math and reading showing small imprecise effects](active-classrooms-subject-subgroups.md)

@@ -44,12 +44,13 @@ Paired samples t-test on pretest and posttest scores of the 20-student TPR group
 
 ## Discussion
 
-
 ## Learner Variables
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: instruction changes it
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Embodied learning significantly improves vocabulary learning outcomes compared with non-embodied conditions in between-subject designs (Hedges' g = 0.65)](embodied-learning-between-subject-vocabulary-g-0-65.md) — the general claim this finding bears on, with the studies behind it
 - [EFL young learners' L2 vocabulary knowledge scores rose significantly from pretest to posttest after Direct Method instruction, in one uncontrolled pre-post study](direct-method-improves-efl-childrens-vocabulary.md) — related
 - [TPR leads to significantly better L2 vocabulary learning than the Direct Method in young EFL learners after adjusting for pretest scores](tpr-outperforms-direct-method-vocabulary-ancova.md) — related
 - [Experimental-group learners' vocabulary knowledge rose significantly from pretest to posttest after storytelling instruction, measured within the experimental group](storytelling-experimental-group-prepost-vocabulary-gain.md) — related

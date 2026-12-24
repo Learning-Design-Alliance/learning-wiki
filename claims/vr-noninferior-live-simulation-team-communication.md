@@ -64,9 +64,9 @@ The review attributes this to Liaw et al.'s 2020 integration of computer-based V
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Virtual simulations and real persons show no significant difference in enhancing communication skills](vs-rp-no-difference-communication-skills.md) — the general claim this finding bears on, with the studies behind it
 
 - [Simulation increases participants' empathy, communication and interpersonal skills and decreases anxiety](simulation-increases-empathy-communication-skills.md) — related
 - [VR simulation shows signals of benefit for communication training in undergraduate nursing students, especially for self-reported knowledge, self-efficacy, attitudes and confidence](vr-communication-training-nursing-benefit-signals.md) — related

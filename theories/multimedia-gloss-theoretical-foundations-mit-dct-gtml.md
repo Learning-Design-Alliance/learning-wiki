@@ -40,7 +40,7 @@ The article grounds multimedia glosses in three frameworks. Gardner's MIT differ
 
 - [Multimedia Glosses Improve Efl Vocabulary Acquisition](../claims/multimedia-glosses-improve-efl-vocabulary-acquisition.md) [+M]
 - [Combining textual and pictorial glosses improves incidental vocabulary learning more than single-mode glosses](../claims/multimodal-glosses-improve-incidental-vocabulary-learning.md) [+W]
-- [Multimedia Principle Improves Learning](../claims/multimedia-principle-improves-learning.md) [+M]
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](../claims/multimedia-principle-improves-learning.md) [+M]
 - [Adding relevant pictures or graphics to text improves learning from it, with a small pooled effect on reading comprehension, though whether dual coding explains the benefit is disputed](../claims/dual-coding-improves-learning.md) [+M]
 
 ## Related Theories

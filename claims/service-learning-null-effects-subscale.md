@@ -43,8 +43,13 @@ In the RCT's repeated-measures analysis of positive attitudes (Table 2), no sign
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experiential learning significantly improves healthcare students' attitudes towards dementia (WMD = 9.46 on the DAS)](experiential-learning-improves-dementia-attitudes.md) — the general claim this finding bears on, with the studies behind it
+
+- [In 11 of 12 studies synthesised, preservice teachers showed greater awareness of diverse learners after service-learning placements with ELLs](sl-with-ells-heightens-pst-awareness.md) — the general claim this finding bears on, with the studies behind it
+
+- [Undergraduates in service-learning courses had better learning outcomes than comparison students across 11 quasi-experimental studies (d = .332)](service-learning-positive-effect-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Service learning with older adult mentors improves students' understanding of older adults' mental health needs, and this improvement continues 1 month after the activities end](service-learning-mental-health-knowledge-gains.md) — related
 - [A 10-week service learning project with older adult mentors increases medical and nursing students' overall knowledge of aging more than self-directed online learning, with the advantage persisting 1 month later](service-learning-increases-knowledge-of-aging.md) — related
 - [Service learning with older adult mentors reduces medical and nursing students' negative attitudes toward older adults in the short term, but the reduction fades within 1 month](service-learning-reduces-negative-attitudes-short-term.md) — related

@@ -44,8 +44,9 @@ Simulation-based evaluation on 30 held-out seed questions in a four-turn LLM-sim
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A general-purpose LLM used as a tutor without pedagogical prompting overwhelmingly provides high assistance, with more than 95% of responses classified as Explaining or Solving](default-llm-tutoring-high-assistance-concentration.md) — the general claim this finding bears on, with the studies behind it
 - [Using the directness penalty Rdir as a GRPO reward is counterproductive: it lowers SE by 0.200 and raises leakage by 10 percentage points relative to omitting it](directness-penalty-harmful-as-grpo-reward.md) — related
 - [A 7B tutor model fine-tuned with GRPO guided simulated students to the concept more often than a prompt-engineered larger model (0.633 vs 0.400), but leaked key terms more often (13.3% vs 6.7%)](grpo-parameter-training-beats-prompt-engineering-socratic.md) — related
 - [The best GRPO variant also achieves the highest Conversation Depth (0.722), suggesting stronger scaffolding accompanies deeper semantic progression](grpo-without-directness-highest-conversation-depth.md) — related

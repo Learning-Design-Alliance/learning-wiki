@@ -43,8 +43,9 @@ Quasi-experimental comparison of 173 trainee teachers in control (n=86) and expe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching with STEM practices raised academic achievement compared with traditional teaching in a meta-analysis (mean effect 0.44), with results varying widely between studies](stem-practices-moderate-academic-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Control-group gains in optics knowledge after expository teaching are not maintained over time, with scores decreasing significantly between post-test I and post-test II](expository-teaching-optics-gains-not-maintained.md) — related
 - [The didactic interventions on light and color produce a positive evolution in trainee teachers' teaching self-efficacy, with large increases in the percentage of students reporting competent levels](optics-interventions-increase-teacher-self-efficacy.md) — related
 - [Trainee teachers taught with hyper-realistic simulations and STEM experiences achieve significantly higher long-term optics knowledge than the academic-expository group months after instruction](stem-simulations-long-term-optics-knowledge-advantage.md) — related

@@ -49,7 +49,7 @@ Pairwise correlations from descriptive statistics of the longitudinal cohort (Ta
 - [Fall RRRP predicted spring reading outcomes, with Part 1 predicting decoding and comprehension and Part 2 predicting vocabulary and gains in comprehension and vocabulary](rrrp-parts-differentially-predict-reading-outcomes.md) — related
 - [Six component reading skills show strong average relationships with reading comprehension in struggling adult readers (rs ≥ .50)](six-strong-component-skills-adult-reading-comprehension.md) — related
 - [Grade 1 and Grade 2 domain-specific vocabulary knowledge explained 69% of the MORE intervention's treatment effect on Grade 2 domain-specific reading comprehension](vocabulary-mediation-69-percent-treatment-effect.md) — related
-- [Vocabulary Instruction Improves Comprehension](vocabulary-instruction-improves-comprehension.md) — related
+- [Teaching word meanings improves comprehension of texts that contain those words, with little effect on standardised comprehension tests](vocabulary-instruction-improves-comprehension.md) — related
 - [Transfer effects on Grade 2 science reading comprehension varied by passage-item type defined by exposure to taught vocabulary networks](more-transfer-varied-by-passage-type.md) — related
 - [Mindfulness correlates with far transfer performance but not near transfer performance](mindfulness-correlates-far-transfer-only.md) — related
 - [The short-term intervention significantly improves spelling growth, representing far transfer to untaught words](short-term-intervention-spelling-far-transfer-growth.md) — related

@@ -84,9 +84,11 @@ Evaluation 1, an online between-subject user study with four conditions (reading
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [AutoTutor yields average learning gains of 0.3 to 0.8 sigma compared to reading text for an equivalent amount of time](autotutor-learning-gains-0-3-to-0-8-sigma-vs-reading.md) — the general claim this finding bears on, with the studies behind it
+
+- [Across 133 studies, mostly in higher education and with ChatGPT, learners who use a language model score higher on knowledge and skill outcomes than those who do not (g = 0.75), with widely varying results](qualification-moderators-role-duration.md) — the general claim this finding bears on, with the studies behind it
 
 - [Log analysis: R&R learners used different teaching strategies, requested little help, and conversational learning took longer than reading](rr-log-analysis-strategies-help-time.md) — related
 - [Ruffle&Riley produced a significantly more coherent conversation than the LLM QA chatbot and more enjoyment than both QA chatbots](rr-coherence-enjoyment-advantage.md) — related

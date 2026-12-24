@@ -44,12 +44,13 @@ The review's synthesis of studies on generative activities (e.g., solving isomor
 
 ## Discussion
 
-
 ## Learner Variables
 - [Metacognition](../learner-variables/metacognition.md) — outcome: instruction changes it
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [A self-explanation instruction during rereading improves monitoring accuracy for all readers above mere rereading (Experiment 2)](self-explanation-improves-metacomprehension-accuracy.md) — the general claim this finding bears on, with the studies behind it
 - [Informing learners about the to-be-monitored cue before the problem-solving phase improves self-assessment accuracy compared with informing them only afterwards](inform-learners-before-problem-solving-improves-accuracy.md) — related
 - [Solving an isomorphic practice problem after studying a worked example improves prospective monitoring accuracy, with mixed effects on regulation accuracy](practice-problem-after-example-improves-monitoring.md) — related
 - [Prompting learners to infer self-assessments from performance-based cues yields better self-assessment accuracy than prompting explanation-based cues in the initial problem-solving phase](performance-based-cues-better-self-assessment-accuracy.md) — related

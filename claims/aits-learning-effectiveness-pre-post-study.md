@@ -43,5 +43,6 @@ Pre-test/post-test comparison of two successive year groups in an undergraduate 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Intelligent tutoring raised test scores by a median of 0.66 standard deviations over conventional instruction across 50 controlled evaluations](its-meta-analysis-median-es-066-sd.md) — the general claim this finding bears on, with the studies behind it

@@ -43,8 +43,9 @@ The paper's review of the GPS Advising deployment, which tracks more than 40,000
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AI models can flag at-risk students early, according to a narrative review that does not show whether acting on the flags improves performance](ai-predictive-analytics-improves-academic-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Risk-ranked alerts picked out persistent programming failures more precisely than alerting on every failure, but at a 20% alert budget a simple count of consecutive failures caught more](sequential-risk-policy-concentrates-failures.md) — related
 - [Graduation rates improved for all racial, ethnic, and economic groups, but racial and ethnic gaps increased while gender, poverty, and disability gaps declined](graduation-gaps-racial-widened-others-narrowed.md) — related
 - [Gains in sophomore performance were unequal: about one in five Latino and Black young men were off-track at the end of sophomore year](sophomore-gains-unequal-by-race-gender.md) — related

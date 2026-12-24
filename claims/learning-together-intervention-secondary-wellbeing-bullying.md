@@ -43,8 +43,11 @@ Cluster randomized trial (Bonell 2018, as reported in the review's Appendix A) o
 
 ## Discussion
 
-
 ## Related Claims
+
+- [School-based anti-bullying programs reduce bullying perpetration and victimization globally](anti-bullying-programs-reduce-perpetration-and-victimization-globally.md) — the general claim this finding bears on, with the studies behind it
+
+- [SWPBIS reduces the rate of increase in teacher-reported bullying perpetration over elementary school](swpbis-reduces-growth-teacher-reported-bullying.md) — the general claim this finding bears on, with the studies behind it
 - [The Restorative Whole-School Approach reduces bullying and increases empathy and self-esteem in secondary schools (SIGN grade B)](restorative-whole-school-approach-bullying-empathy.md) — related
 - [Cooperative learning significantly reduced bullying among marginalized (low-engagement) middle school students in a cluster randomized trial](cooperative-learning-reduces-bullying-marginalized-students.md) — related
 - [Effects on secondary behavioural outcomes (conduct problems, delinquency, substance use) are negligible or non-significant](secondary-behavioural-outcomes-negligible-nonsignificant.md) — related

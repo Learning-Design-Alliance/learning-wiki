@@ -96,7 +96,7 @@ The report cites a 2011 meta-analysis of 213 SEL programs reporting positive eff
 - [Social and emotional learning programs promote competencies, reduce behavior problems, and improve engagement and achievement, with sustained longer-term benefits](sel-programs-improve-behavior-engagement-achievement.md) — a broader claim this one bears on
 - [A review of meta-analyses links socio-emotional learning interventions with better attitudes, behaviour and academic performance, with effects from near zero to large](sel-interventions-improve-school-outcomes.md) — related
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — related
-- [SEL programs reduce disruptive behavior problems and emotional distress and foster prosocial behavior](sel-programs-reduce-behavior-problems-distress.md) — related
+- [SEL programs reduce conduct problems and emotional distress by small amounts](sel-programs-reduce-behavior-problems-distress.md) — related
 - [SEL programs implemented well show positive impacts on targeted skills and academic outcomes, including meta-analytic support](sel-programs-academic-outcomes.md) — a broader claim this one bears on
 - [In a scoping review of active learning classrooms, all five studies measuring learning engagement reported it was higher, mostly by student questionnaire, while the two measuring academic performance gave mixed results](alc-engagement-increased.md) — related
 - [Students in universal school-based SEL programs had significantly better social-emotional and related outcomes than non-participants, per two comprehensive meta-analyses that included non-randomised studies](sel-meta-analyses-significant-positive-effects.md) — a broader claim this one bears on

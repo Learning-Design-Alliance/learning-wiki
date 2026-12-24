@@ -44,8 +44,11 @@ Experiment with random assignment, audio-recorded interview test scored by two e
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AI-powered corrective feedback and repeated practice enhance oral language skills (Communicative Capacity Pathway)](ai-improves-speaking-proficiency-feedback-practice.md) — the general claim this finding bears on, with the studies behind it
+
+- [Across 133 studies, mostly in higher education and with ChatGPT, learners who use a language model score higher on knowledge and skill outcomes than those who do not (g = 0.75), with widely varying results](qualification-moderators-role-duration.md) — the general claim this finding bears on, with the studies behind it
 - [Chatbot Speaking Practice Larger Differences Interaction Pronunciation Than Grammar Accuracy](chatbot-speaking-practice-larger-differences-interaction-pronunciation-than-grammar-accuracy.md)
 - [Speaking Anxiety Ratings Fall Over Twelve Weeks Of Chatbot Practice No Comparison Reported](speaking-anxiety-ratings-fall-over-twelve-weeks-of-chatbot-practice-no-comparison-reported.md)
 - [Three weeks of chatbot-assisted practice produced a statistically significant pre-to-post score gain in the experimental group](chatbot-practice-significant-gain-experimental-group.md) — related

@@ -47,4 +47,4 @@ Correlation analysis of gender against the TAM variables (Table 5) with 75 parti
 ## Related Claims
 - [Computer self-efficacy is positively correlated with all TAM variables in students' use of Zoom for language learning](computer-self-efficacy-positive-correlation-tam-zoom.md) — related
 - [Students' experience with technology is positively correlated with their acceptance of Zoom, and experience significantly predicts perceived usefulness](experience-positive-correlation-tam-zoom.md) — related
-- [Teachers' technology acceptance follows the TAM: perceived usefulness, perceived ease of use, and attitude toward technology predict technology integration, moderated by organizational, technological, and individual factors](tam-predicts-teacher-technology-integration.md) — related
+- [Reviews of teachers' technology acceptance name attitude towards technology most often, and perceived usefulness and ease of use less often](tam-predicts-teacher-technology-integration.md) — related

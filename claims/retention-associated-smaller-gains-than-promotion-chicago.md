@@ -41,6 +41,20 @@ Quasi-experimental comparison of equated ITBS gain scores (1987-1992, ~one milli
 
 > "Comparing gains made by the students who were retained with those who were not retained shows that in almost all cases, students who were retained made smaller gains than students who were promoted."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does holding back learners who miss a test cutoff help them catch up?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 theoretical), `q1`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Stuart Luppescu 1995 | q2 · causal · r2 | i? | this claim |
+| Roderick 2000 | q2 · causal · r1 | i? | [Retained students showed smaller three-year achievement gains than previously socially pro](retained-students-smaller-gains-than-social-promotes.md) (qualifies) |
+| Nagaoka 2004 | q3 · causal · r2 | i? | [Retained sixth graders had lower achievement growth than promoted low-achieving counterpar](sixth-grade-retention-lowered-achievement-growth.md) (supports); [Third-grade retention under the Chicago policy produced no sustained academic benefits or ](third-grade-retention-no-sustained-benefit.md) (qualifies) |
+| [Brian A. Jacob; Lars Lefgren 2001](https://doi.org/10.1162/003465304323023778) | q2 · causal · r2 | i? | [For sixth-grade students, the net effect of summer school and grade retention is essential](summer-school-retention-net-effect-sixth-grade.md) (qualifies) |
+| Comprehensive Early Literacy Policy: Fundamental Principles 2024 | q1 · theoretical · r1 | i? | [A policy toolkit, citing one study, reports that 3rd graders retained under Mississippi's ](mississippi-retention-sustained-ela-gains.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

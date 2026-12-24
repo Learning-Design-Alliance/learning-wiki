@@ -44,6 +44,7 @@ Correlational analysis by ACCESS score level in Chicago K-2 data. For students s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Greater linguistic complexity increases the difficulty of English-language math items for ELLs compared to non-ELLs of equivalent math proficiency](linguistic-complexity-increases-ell-math-item-difficulty.md) — the general claim this finding bears on, with the studies behind it
 - [One-to-one correspondence between ITBS national quartiles and ISAT performance categories breaks down at the first and fourth quartiles](quartile-category-correspondence-breaks-extremes.md) — related

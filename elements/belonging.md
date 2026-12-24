@@ -100,7 +100,7 @@ Belonging uncertainty — doubt about whether one fits in a setting — dispropo
 - [Most students in Facebook-supported English classes said conversations with classmates on Facebook made them feel connected with the university](../claims/facebook-course-engagement-perceptions.md) [+W]
 
 ## The evidence by question
-- *Do brief interventions that address belonging uncertainty improve achievement and persistence, and for whom?* [Belonging Interventions Improve Outcomes](../claims/belonging-interventions-improve-outcomes.md) [+S]
+- *Do brief interventions that address belonging uncertainty improve achievement and persistence, and for whom?* [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](../claims/belonging-interventions-improve-outcomes.md) [+S]
 - *Does a learner's sense of belonging predict motivation, engagement, persistence and achievement?* [Belongingness is among the factors that most strongly and reliably affect learners' academic motivation and achievement](../claims/belongingness-strongly-affects-motivation-achievement.md) [+M]
 - *What in a school or course goes with a stronger sense of belonging?* [Teacher support is among the strongest predictors of school belonging](../claims/teacher-support-strongest-predictor-school-belonging.md) [+M]
 

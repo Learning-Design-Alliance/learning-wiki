@@ -64,6 +64,8 @@ Tukey post-hoc pairwise contrasts in the randomized experiment showed "the GenAI
 Problems in the article itself, found on checking this page against it: The engagement F values do not fit Table 4: means 4.02, 4.61, 5.18 with SDs near 0.8 and about 92 per group imply F ≈ 49, printed 24.37 (η2p 0.151); the three engagement sub-scales are low in the same way. The learning, quiz and transfer rows are close to consistent, and the direction is unaffected.
 
 ## Related Claims
+
+- [Students taught with digital stories scored higher on achievement measures than students taught with other methods, by an average of 0.75 standard deviations across 45 studies](digital-story-high-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Learning engagement partially mediated the effect of GenAI-based digital storytelling on cross-cultural learning outcomes in the randomized experiment](engagement-partially-mediate-genai-storytelling-effect-study1.md) — related
 - [The GenAI storytelling advantage held for objective quiz and transfer scores separately and across language, international-background, and prior-familiarity subgroups](genai-advantage-robust-quiz-transfer-subgroups.md) — a narrower finding that bears on this claim
 - [In a cross-sectional survey, perceived GenAI storytelling quality predicted engagement (β = 0.61), engagement predicted students' perceived learning gains (β = 0.47), and engagement mediated the association (β = 0.29)](sem-engagement-pathway-genai-quality-to-outcomes.md) — related

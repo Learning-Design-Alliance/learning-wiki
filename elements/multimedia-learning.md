@@ -37,7 +37,7 @@ Multimedia learning is the element in which learners engage with coordinated com
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Multimedia Principle Improves Learning](../claims/multimedia-principle-improves-learning.md) [+S]
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](../claims/multimedia-principle-improves-learning.md) [+S]
 - [Audio narration with finger-tracking animation directs bilingual preschoolers' attention to the target-language print in dual-language e-books, including the nondominant language](../claims/enhancing-features-direct-attention-dual-language-e-books.md) [+W]
 - [Split Attention Effect Degrades Learning](../claims/split-attention-effect-degrades-learning.md) [+M]
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](../claims/modality-effect-narration-over-text.md) [+M]
@@ -123,7 +123,7 @@ Multimedia learning is the element in which learners engage with coordinated com
 
 ## The evidence by question
 
-- *Do words with a relevant picture beat words alone?* [Multimedia Principle Improves Learning](../claims/multimedia-principle-improves-learning.md) [+S]
+- *Do words with a relevant picture beat words alone?* [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](../claims/multimedia-principle-improves-learning.md) [+S]
 - *Should words sit next to, and arrive with, the picture they describe?* [Split Attention Effect Degrades Learning](../claims/split-attention-effect-degrades-learning.md) [+M]
 - *Should the words be spoken or printed?* [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](../claims/modality-effect-narration-over-text.md) [+S]
 - *Should continuous presentations be segmented, and does learner control of pace help?* [Segmenting Improves Multimedia Learning](../claims/segmenting-improves-multimedia-learning.md) [+M]

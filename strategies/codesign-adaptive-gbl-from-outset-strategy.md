@@ -39,7 +39,7 @@ Based on their findings, the authors recommend that when designing an adaptive G
 
 ## Claims
 
-- [Adaptive scaffolding did not significantly predict gameplay learning performance, cognitive load, or self-regulation compared with nonadaptive scaffolding in a medical emergency game](../claims/adaptive-scaffolding-no-gameplay-differences-yoked-rct.md) [~M]
+- [Adaptive scaffolding did not significantly predict gameplay learning performance, cognitive load, or self-regulation compared with nonadaptive scaffolding in a medical emergency game](../claims/adaptive-vs-nonadaptive-scaffolding-no-differences-gbl.md) [~M]
 - [Coincidental tailored scaffolding occurred in 64.9% of nonadaptive-group scenarios, attenuating the yoked-control comparison](../claims/coincidental-tailored-scaffolding-64-9-percent.md) [~M]
 - [No differences between adaptive and nonadaptive conditions in transfer test performance or game engagement](../claims/no-transfer-engagement-differences-adaptive-scaffolding.md) [~M]
 - [In an exploratory analysis of a medical simulation game, having an extended checklist went with more self-monitoring whether or not it was tailored, and tailored procedural information went with less help-seeking](../claims/tailored-scaffolding-self-regulation-effects.md) [~W]

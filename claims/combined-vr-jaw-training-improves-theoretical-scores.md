@@ -43,8 +43,9 @@ Randomized four-group experiment (60 students, n=15 per group) comparing VR, jaw
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A narrative review reports that combining real and virtual experiments beats real experiments alone, with one study of 202 secondary students as its quoted example](combined-real-virtual-labs-outperform-single-modes.md) — the general claim this finding bears on, with the studies behind it
 - [Combined virtual-jaw training produces higher supragingival scaling operation process scores than jaw-model or virtual-reality training alone](combined-training-higher-operation-process-scores.md) — related
 - [Students in combined virtual-jaw training groups report higher satisfaction across questionnaire items than single-method groups](combined-training-higher-student-satisfaction.md) — related
 - [Combined virtual-simulation and jaw-model training yields higher second theoretical examination scores than either method alone, with Group V-J best](combined-training-higher-second-theoretical-scores.md) — possibly the same claim (merge candidate)

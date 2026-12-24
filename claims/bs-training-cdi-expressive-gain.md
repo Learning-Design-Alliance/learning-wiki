@@ -44,11 +44,12 @@ In the same RCT, the CDI expressive vocabulary inventory (mean scores of 26.04, 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Dialogic Reading Improves Language Outcomes](dialogic-reading-improves-language-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Dialogic book-sharing training produces significantly greater gains in infant receptive vocabulary (words understood) than no intervention, as measured by carer report on the CDI](bs-training-cdi-comprehension-gain.md) — related
 - [Amount of child-directed speech at 19 months predicts expressive vocabulary size at 24 months in low-SES Spanish-learning infants](child-directed-speech-predicts-vocabulary-low-ses.md) — related
 - [Improvements in book-sharing carer behaviour, not toy-play behaviour, mediate intervention effects on infant language and attention](book-sharing-interactions-mediate-cognitive-gains.md) — related

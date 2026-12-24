@@ -62,6 +62,7 @@ The review reports Davis and Chan's Experiment 4, which separated the interim te
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Retrieval practice boosts learning, and the testing effect generalizes to the acquisition of entirely new material (forward testing effect)](testing-effect-backward-and-forward.md) — the general claim this finding bears on, with the studies behind it
 - [In paired-associate learning, interim testing about doubles recall of new face-name and foreign-translation pairs relative to a distractor control](forward-testing-paired-associates.md) — reports the opposite

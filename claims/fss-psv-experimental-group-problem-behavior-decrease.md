@@ -43,8 +43,9 @@ Paired-samples t-tests on the 11 experimental-group children's PKBS problem beha
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Tertiary First Step reduces teacher- and parent-rated problem behavior relative to a comparison group](tertiary-first-step-reduces-problem-behavior.md) — the general claim this finding bears on, with the studies behind it
 - [FSS-PSV significantly decreased externalized problem behaviors of experimental-group children, its basic aim](fss-psv-decreases-externalized-problem-behaviors.md) — related
 - [FSS-PSV reduced total problem behaviors of preschoolers at risk of antisocial behaviors, with a significant group × measurement-time interaction](fss-psv-reduces-problem-behaviors-interaction.md) — related
 - [Within the experimental group, social skill scores increased significantly from pretest to posttest and follow-up](fss-psv-experimental-group-social-skill-increase.md) — related

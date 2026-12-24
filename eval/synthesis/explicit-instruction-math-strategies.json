@@ -39,6 +39,116 @@
         [
           "formatted-problem-solving-plan-posttest-advantage",
           "+"
+        ],
+        [
+          "strategy-teaching-improves-proportional-reasoning-posttest",
+          "-"
+        ],
+        [
+          "problem-solving-approach-beats-expository-secondary-math",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "sbi-improves-proportional-problem-solving-posttest",
+      "question": "Does teaching students to recognise the type of word problem and its structure (schema-based instruction) improve how well they solve word problems?",
+      "members": [
+        [
+          "sbi-second-grade-word-problem-superior-vsp",
+          "+"
+        ],
+        [
+          "pirate-math-improves-word-problems-and-foundational-skills",
+          "+"
+        ],
+        [
+          "word-problem-intervention-improves-fraction-word-problems",
+          "+"
+        ],
+        [
+          "multiplicative-word-problem-broader-transfer",
+          "+"
+        ],
+        [
+          "schema-broadening-equations-tutoring",
+          "+"
+        ],
+        [
+          "schema-broadening-transfer-features",
+          "+"
+        ],
+        [
+          "pp-approach-grade2-posttest-significant",
+          "+"
+        ],
+        [
+          "pp-approach-grade3-posttest-significant",
+          "+"
+        ],
+        [
+          "comps-meets-evidence-based-practice-criteria-single-case",
+          "+"
+        ],
+        [
+          "sbi-improves-pps-posttest-mdps",
+          "+"
+        ],
+        [
+          "sbi-improves-gmade-general-problem-solving",
+          "+"
+        ],
+        [
+          "schema-based-instruction-outperforms-general-strategy",
+          "~"
+        ],
+        [
+          "sbi-md-no-gmade-effect",
+          "~"
+        ],
+        [
+          "sbi-did-not-moderate-growth-over-time",
+          "~"
+        ],
+        [
+          "sbi-no-itbs-effect",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "alternative-strategies-most-effective-for-procedural-flexibility",
+      "question": "Does working with several solution methods make students more flexible and accurate in mathematics?",
+      "members": [
+        [
+          "comparison-greater-flexibility-estimation",
+          "+"
+        ],
+        [
+          "comparison-no-procedural-knowledge-gain-estimation",
+          "~"
+        ],
+        [
+          "strategy-teaching-increases-strategy-use-reduces-errors",
+          "~"
+        ],
+        [
+          "comparing-contrasting-cases-improves-learning",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "explicit-instruction-beats-constructivist-for-ld",
+      "question": "Do students learn more mathematics when methods are taught explicitly, or when they work them out themselves?",
+      "members": [
+        [
+          "constructive-method-failure-rate-lower-performers",
+          "~"
+        ],
+        [
+          "psblw-improves-math-problem-solving-ability",
+          "-"
         ]
       ]
     }

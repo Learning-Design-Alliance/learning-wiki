@@ -44,8 +44,9 @@ From the multiple-indicator, multilevel growth model fit to the three-year rando
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Tier 2 type reading interventions in grades K-3 show a moderate positive effect on standardized measures of foundational reading skills (mean ES = 0.49)](tier2-standardized-foundational-skills-effect.md) — the general claim this finding bears on, with the studies behind it
 - [The multi-component intervention produced statistically significant advantages over business-as-usual on one decoding measure (ES = 0.58) and one fluency measure (ES = 0.46), but not on reading comprehension](intervention-gains-decoding-fluency-not-comprehension.md) — related
 - [Treatment students' reading growth slope exceeded that of both BaU students and typical readers over the three years](treatment-slope-exceeded-bau-and-typical-readers.md) — related
 - [The intervention produced no statistically significant effects on standardized measures of reading comprehension](no-transfer-to-standardized-reading-comprehension.md) — related

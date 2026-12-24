@@ -64,7 +64,7 @@ The article reports that domain expertise, not personal interest, consistently t
 ## Related Claims
 
 - [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) — the general claim this finding bears on, with the studies behind it
-- [Most participants described interest-personalized GenAI analogies as more engaging or memorable than generic technical explanations](personalized-analogies-more-engaging-memorable.md) — related
+- [In interviews with ten computing students, some say a personalised analogy that fits makes a concept more memorable or intuitive](personalized-analogies-more-engaging-memorable.md) — related
 - [Students describe concrete verification behaviors for GenAI explanations, treating evaluation as an iterative filter rather than a single accept-or-reject judgment](iterative-verification-of-genai-explanations.md) — related
 - [Undergraduate computing students evaluate GenAI analogies by structural correspondence between source and target domain, flagging specific mapping breakdowns rather than judging holistically](students-audit-genai-analogy-structural-correspondence.md) — related
 - [Students evaluate GenAI explanations for assumed background and audience, reading unfamiliar cultural references and excessive scaffolding as signals about who the explanation was written for](assumed-background-audience-signals.md) — related

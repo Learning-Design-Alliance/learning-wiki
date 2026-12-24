@@ -38,7 +38,7 @@ Worksheets are "written materials containing explanations that provide guidance 
 
 ### Claims
 - [Mi Worksheets Higher Fractions Posttest](../claims/mi-worksheets-higher-fractions-posttest.md) [+M]
-- [Students Report Worksheets Ease Learning](../claims/students-report-worksheets-ease-learning.md) [+M]
+- [Students Report Worksheets Ease Learning](../claims/students-report-worksheets-ease-learning.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

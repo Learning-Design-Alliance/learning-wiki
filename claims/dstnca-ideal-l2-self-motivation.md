@@ -46,6 +46,8 @@ Quasi-experimental between-group comparison of questionnaire ratings after the i
 Problems in the article itself, found on checking this page against it: Table 4's between-group effect sizes do not fit its own mean differences: +0.10 with d = 0.45 and p = .034, +0.08 with d = 0.39, +0.04 with d = 0.42 (p < .001), where Table 3 implies SDs of roughly 0.7 to 1.0 and so d of about 0.05 to 0.1. The i codes resting on these d values (i2, i1, i2) are doubtful; the conclusion also says Ought-to Self fell, against its own p = 0.922.
 
 ## Related Claims
+
+- [Grade 7 EFL learners in an online digital storytelling class reported higher behavioral, emotional and cognitive engagement than a class given conventional instruction](odst-engagement-dimensions-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Students taught with DSTNCA reported slightly more positive native-cultural attitude and awareness afterwards than conventionally taught classes](dstnca-nca-attitude-awareness-gains.md) — related
 - [Interviewed students described active participation, peer-supported confidence and, for some, a wish to act as cultural ambassadors after DSTNCA digital storytelling](dstnca-qualitative-confidence-identity.md) — related
 - [Ought-to L2 Self motivation did not change significantly in the DSTNCA group](dstnca-ought-to-self-no-change.md) — related

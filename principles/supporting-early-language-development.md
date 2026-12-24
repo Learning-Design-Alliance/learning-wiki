@@ -19,7 +19,7 @@ sources:
 # Support Early Language Development
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 36 claims (27 for, 6 mixed, 3 against) · 35 studies (12 causal, 10 quant-synthesis, 6 review, 5 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 13 of 35 report an effect size · 30 claims rest on one study
+> **Evidence** · 37 claims (28 for, 6 mixed, 3 against) · 36 studies (12 causal, 11 quant-synthesis, 6 review, 5 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 14 of 36 report an effect size · 31 claims rest on one study
 
 ## Conditional relationship
 
@@ -109,14 +109,20 @@ Learners, outcomes and comparisons differ across these claims (expressive vocabu
 ## The evidence by question
 
 - *Does interactive, dialogic shared reading raise young children's oral language more than ordinary shared reading or no extra reading?* [Dialogic Reading Improves Language Outcomes](../claims/dialogic-reading-improves-language-outcomes.md) [+S]
+- *Is it how much adults talk to young children, or how they talk with them, that goes with language growth?* [The number of conversational turns is more closely associated with children's language skills and language-related brain function than the raw number of words heard, regardless of family income or education.](../claims/conversational-turns-predict-language-development.md) [+M]
+- *Does training parents and carers to read and talk with their child raise the child's language?* [Caregiver-directed shared book-reading interventions have a small positive effect on child receptive language (d=0.26)](../claims/book-sharing-receptive-language-small-effect.md) [+M]
+- *Do preschool language and vocabulary programmes raise children's vocabulary beyond the words they teach?* [Linguistic comprehension programs raise children's general vocabulary only slightly (g = 0.13), probably too little to close the vocabulary gap](../claims/vocabulary-programs-insufficient-to-close-vocabulary-gap.md) [~M]
+- *Do text messages to parents raise children's attainment?* [Parent-delivered READY4K! text messages improve preschool children's early literacy performance](../claims/ready4k-texts-improve-preschool-literacy.md) [+M]
+- *Does a play-based self-regulation curriculum such as Tools of the Mind improve young children's executive function and learning?* [Tools of the Mind effects are mixed across randomised evaluations: none in a larger prekindergarten trial, substantial in high-poverty kindergarten schools](../claims/tools-of-the-mind-mixed-evaluation-results.md) [~W]
+- *Does training executive function or theory of mind in early childhood improve language and literacy?* [False-belief training improved preschoolers' theory of mind scores but not their language skills, according to one study cited in the article](../claims/false-belief-training-no-language-effect.md) [~W]
 
 ## Further evidence, not yet read against this model
 
 Claims bearing on the page that were read but not used as core evidence above.
 
 - [Joint Book Reading Predicts Literacy Success](../claims/joint-book-reading-predicts-literacy-success.md) [+M]: how often parents read to preschoolers is associated with language growth and later reading (three meta-analyses, mostly correlational); bears on the value of shared reading, not on its interactive form.
-- [Parent Implemented Intervention Improves Outcomes](../claims/parent-implemented-intervention-improves-outcomes.md) [+M]: parent-mediated interventions for children with autism, small effects for ages 1–6 including communication-language; bears on delivery through parents for children with disabilities.
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M]: school-age tutoring evidence for adjusting support to the learner's last response; bears on expansion and recasting only by analogy. Owned by [Scaffolding and Fading](scaffolding-and-fading.md).
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](../claims/parent-implemented-intervention-improves-outcomes.md) [+M]: parent-mediated interventions for children with autism, small effects for ages 1–6 including communication-language; bears on delivery through parents for children with disabilities.
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+M]: school-age tutoring evidence for adjusting support to the learner's last response; bears on expansion and recasting only by analogy. Owned by [Scaffolding and Fading](scaffolding-and-fading.md).
 - [Parent-delivered READY4K! text messages improve preschool children's early literacy performance](../claims/ready4k-texts-improve-preschool-literacy.md) [+M]: small effect on an early-literacy screen from weekly texts to parents; used above for phone-only delivery, not an oral-language outcome.
 - [Linguistic comprehension programs raise children's general vocabulary only slightly (g = 0.13), probably too little to close the vocabulary gap](../claims/vocabulary-programs-insufficient-to-close-vocabulary-gap.md) [~M]: school-age linguistic comprehension programmes; a limit on what any vocabulary programme should promise.
 - [The paper argues experiential training of early childhood workers is likely to produce reflective, creative caregivers and children who learn better](../claims/experiential-training-ecd-workers-better-child-outcomes.md) [+W]: an argument with no data; bears on how staff are trained.

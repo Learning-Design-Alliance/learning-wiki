@@ -44,12 +44,13 @@ In the same RCT, the observational expressive vocabulary measure (NDW, number of
 
 ## Discussion
 
-
 ## Learner Variables
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: measured as an outcome of the instruction studied
 - [Oral Language](../learner-variables/oral-language.md) — outcome: measured as an outcome of the instruction studied
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Caregiver-directed shared book-reading interventions have a small positive effect on child receptive language (d=0.26)](book-sharing-receptive-language-small-effect.md) — the general claim this finding bears on, with the studies behind it
 - [A 3-month caregiver-implemented intervention improved receptive language in toddlers with language delays (adjusted mean difference 5.3 on PLS-4, effect size 0.27)](caregiver-emt-improves-receptive-language-toddlers.md) — related
 - [The caregiver-implemented intervention produced no improvement in broad-based expressive language (adjusted mean difference 0.37, P = .88)](caregiver-emt-no-broad-expressive-language-effect.md) — related

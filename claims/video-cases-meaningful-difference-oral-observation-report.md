@@ -43,7 +43,8 @@ Oral observation report data: the experimental group's mean number of design pat
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Preservice teachers who used a video-based virtual learning environment gained more in multiperspective professional vision of classroom management and instructional support than a non-randomised, untreated control group](vle-improves-multiperspective-professional-vision.md) — the general claim this finding bears on, with the studies behind it
 - [Pre-service teachers in a course with video cases mentioned more design patterns in written advice after it than before, while those without video cases did not, in a small trial with heavy dropout](video-cases-increase-pattern-language-teaching.md) — related
 - [Video cases in a classroom management course do not increase the number of educational purposes linked to a case by pre-service teachers.](video-cases-no-increase-educational-purposes.md) — related

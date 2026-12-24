@@ -46,6 +46,6 @@ Mixed ANOVA in a web-based randomized-controlled experiment with N = 338 eighth-
 
 ## Related Claims
 - [Developmental writing students' drafts scored higher after teacher feedback, with no significant difference between oral, written and combined feedback](drafts-improved-significantly-raters-scores.md) — possibly the same claim (merge candidate)
-- [In a six-class writing study, open AI collaboration went with the highest supported writing quality and bounded AI support with the highest independent no-AI performance in Week 8](genai-supported-performance-independent-divergence.md) — related
+- [Open AI use gives as good or better supported work, while limits on the AI improve later unaided work in some studies and not in others](genai-supported-performance-independent-divergence.md) — related
 - [No differential effect of feedback condition on writing performance: no significant time*group interaction](no-differential-feedback-type-effects-on-writing-performance.md) — possibly the same claim (merge candidate)
 - [Oral, written and combined teacher feedback produced no reliable difference in how much developmental writing students' revised drafts improved](feedback-method-no-difference-rubric-revisions.md) — related

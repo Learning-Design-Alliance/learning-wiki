@@ -41,6 +41,20 @@ Two sections of one online course were compared, without random assignment. Post
 
 > "The result revealed an overall effect of group ( p < .05, power  = .817), and the follow -up tests of between -subject effects suggested a statistically significant increase in Phase I ( p < .05, power  = .682) and Phase II ( p < .05, power = .508)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can prompts, labels or feedback move online discussion past sharing ideas to building and resolving them?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (3 causal, 1 associational, 1 design), `q2`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Fei Gao 2013 | q2 · causal · r1 | i? | this claim |
+| [Mohammed Saqr 2023](https://doi.org/10.1007/s11412-023-09385-1) | q2 · associational · r2 | i? | [Online PBL groups follow the scripted sequence at first, but the longest discussions drift](pbl-group-sequence-derails-to-social.md) (qualifies) |
+| [Dornauer 2024](https://doi.org/10.1007/s40593-023-00335-4) | q2 · design · r2 | i? | [In an online course whose assignments pushed students to integrate and resolve ideas, 29% ](phase-distribution-skew.md) (qualifies) |
+| [Yao Lu 2024](https://doi.org/10.1186/s41239-024-00486-x) | q3 · causal · r2 | i? | [Social comparison feedback groups reached significantly higher knowledge construction leve](scf-raises-knowledge-construction-level.md) (counts against) |
+| [Wenge Guo 2014](https://doi.org/10.3390/educsci4020193) | q3 · causal · r1 | i? | [Facilitating feedback produced significantly higher cognitive engagement levels in origina](facilitating-feedback-higher-cognitive-engagement-original-postings.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

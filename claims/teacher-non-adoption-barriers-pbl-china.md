@@ -41,8 +41,9 @@ Randomized questionnaire survey of 50 full-time Hunan University of Technology f
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL implementation challenges include increased workload, larger-than-recommended group sizes, and need for specialized training (review-reported)](pbl-implementation-challenges-workload-group-size.md) — the general claim this finding bears on, with the studies behind it
 - [Key barriers to SBE implementation are lack of knowledge or training, lack of awareness of resources, limited time and resources, and limited institutional support](sbe-barriers-knowledge-time-institutional-support.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [Applying PBL widely in Chinese pediatric medical education is constrained by time demands, student knowledge-structure difficulties, and faculty and financial resources](pbl-adoption-barriers-chinese-pediatric-education.md) — related

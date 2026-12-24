@@ -50,7 +50,7 @@ Study of a chemistry chapter with approximately 200 tenth graders across three s
 
 ## Related Claims
 
-- [Vocabulary Instruction Improves Comprehension](vocabulary-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
+- [Teaching word meanings improves comprehension of texts that contain those words, with little effect on standardised comprehension tests](vocabulary-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Tenth graders found embedded text aids easy to use and rated summaries, vocabulary help and notes highly, but gave low ratings to cloze-like deletions and research ideas](embedded-aids-are-acceptable-to-students-and-teachers.md) — related
 - [Verbal-protocol-guided revisions of functional documents improved comprehension, with error rates falling from 50% to 22% despite longer texts](protocol-guided-revision-improves-comprehension.md) — related
 - [Co-constructing visual-textual representations without timeline integration did not significantly raise post-test scores over textual representations](visual-textual-no-significant-gain-over-text.md) — related

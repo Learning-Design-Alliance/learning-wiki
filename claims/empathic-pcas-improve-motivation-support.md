@@ -41,6 +41,19 @@ The review reports, citing Ortega-Ochoa et al. (2024), a systematic literature r
 
 > "They find that empathic agents , those that incorporate affective feedback, interpersonal communication strategies, rich media and personalised, theory-based learning scenarios, tend to improve student motivation, perceived support and, in many cases, learning outcomes."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do software agents that encourage or show empathy raise learners' motivation or confidence?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (4 review), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Milan Husár 2025](https://doi.org/10.61544/mnk/zibd9196) | q2 · review · r2 | i? | this claim |
+| [Kim 2015](https://doi.org/10.1007/s40593-015-0055-y) | q3 · review · r1 | i? | [Motivational agent roles (Motivator and Mentor) were perceived as more human-like and impr](motivational-agents-improved-self-efficacy.md) (supports) |
+| [Vassileva 2015](https://doi.org/10.1007/s40593-015-0073-9) | q2 · review · r2 | i? | [Emotional feedback from an animated pedagogical agent produced no significant learning per](emotional-feedback-engaging-not-performance.md) (supports) |
+| [Woo 2009](https://doi.org/10.1111/j.1365-2729.2008.00299.x) | q2 · review · r2 | i? | [APAs produce more definitive results for affective gain and group learning than for cognit](apa-affective-gain-stronger-than-cognitive.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

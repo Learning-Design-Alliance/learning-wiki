@@ -17,7 +17,7 @@ sources:
 # Use full-text captions on graded films in EFL listening instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 4 studies (2 causal, 2 quant-synthesis), `q2`–`q3` · 2 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 4 studies (2 causal, 2 quant-synthesis), `q2`–`q3` · 2 of 4 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends teaching listening through captioned films, with full captions as the most effective mode. In the study, 176 minutes of two animated films were divided into 15 sessions of 10-15 minutes shown at the end of class, with preview information, note-taking, dictionary consultation, and content questions. The authors state that "providing captions for films, regardless of the type of captions, was effective in developing general listening comprehension of EFL students", with full captions producing the largest gains.
@@ -43,10 +43,9 @@ The article recommends teaching listening through captioned films, with full cap
 ## Claims
 
 - [Captioning mode significantly affected listening comprehension, with full captions outperforming keyword captions and both outperforming no captions](../claims/caption-mode-anova-full-beats-keyword-beats-none.md) [+W]
-- [Providing captions of any type improved general listening comprehension of EFL students compared with no captions](../claims/captions-any-type-effective-listening.md) [+W]
 - [Full captions significantly improved EFL learners' general listening comprehension from pre-test to post-test](../claims/full-captions-improve-listening-comprehension.md) [+W]
 - [Keyword captions significantly improved EFL learners' general listening comprehension from pre-test to post-test](../claims/keyword-captions-improve-listening-comprehension.md) [+W]
-- [Captioning second-language videos produces large benefits for comprehension and vocabulary acquisition](../claims/captioning-second-language-videos-large-benefits.md) [+M]
+- [Captions improve second-language learners' comprehension and vocabulary from video, by a large amount on average but with wide variation between studies](../claims/captioning-second-language-videos-large-benefits.md) [+M]
 
 ## Related Patterns
 - [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): carries out the whole pattern

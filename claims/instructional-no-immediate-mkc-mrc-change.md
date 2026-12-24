@@ -49,7 +49,7 @@ Within-group paired analysis of the instructional group (n1 = 61) at T0 to T1 in
 
 ## Related Claims
 
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Students in a hands-on session reported larger immediate gains in AI engagement and metacognitive knowledge of cognition than students given a lecture](experiential-beats-instructional-immediate-aie-mkc.md) — related
 - [The experiential group showed a delayed, continued within-group increase in regulation of cognition that the instructional group did not show](experiential-delayed-mrc-increase.md) — related
 - [Immediate advantages of a hands-on session in self-reported knowledge of cognition and AI engagement were no longer significant after five weeks](five-week-convergence-aie-mkc.md) — related

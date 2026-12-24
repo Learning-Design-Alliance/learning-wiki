@@ -44,8 +44,9 @@ Meta-analysis of all 12 included RCTs (509 PBL and 494 LBL students) using a ran
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Four meta-analyses, all carried out in China, found PBL more effective than lecture-based learning for knowledge and other skills](chinese-meta-analyses-favor-pbl.md) — the general claim this finding bears on, with the studies behind it
 - [PBL is associated with higher student ratings of the medical educational environment (DREEM) than LBL across six Chinese trials, three of them not properly randomised](pbl-higher-dreem-than-lbl.md) — related
 - [Chinese radiology students taught with PBL score higher on theoretical knowledge tests than traditionally taught students (pooled SMD = 1.20, non-randomised studies)](pbl-higher-theoretical-scores-chinese-radiology.md) — related
 - [PBL significantly increases case analysis scores compared with LBL in Chinese pediatric medical education (SMD 1.54)](pbl-increases-case-analysis-scores-pediatric-china.md) — related

@@ -43,8 +43,9 @@ Repeated measures ANOVA in a two-arm pragmatic controlled trial (143 parents ass
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Behavioral parent training improves parenting behaviors, by more in parents' own ratings (SMD 0.70) than in observations (0.41)](behavioral-parent-training-parenting-behaviors-smd-070.md) — the general claim this finding bears on, with the studies behind it
 - [Two months after the workshop, parents reported applying PLAYshop concepts at home, most commonly manipulative skill activities, and all interviewed parents intended to continue](playshop-concepts-applied-at-home.md) — related
 - [PLAYshop improved the theoretical mechanisms of perceived barriers and perceived availability of resources, but not beliefs or outcome expectations](playshop-mechanisms-barriers-resources-improved.md) — related
 - [Time was a key parental barrier to implementing physical literacy activities at home, with facilitators including simple, inclusive activities and minimal equipment](playshop-home-implementation-barriers-facilitators.md) — related

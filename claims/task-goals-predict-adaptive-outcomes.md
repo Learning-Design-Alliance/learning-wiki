@@ -43,11 +43,12 @@ Hierarchical regressions on the N = 525 sample predicting four outcomes; goal or
 
 ## Discussion
 
-
 ## Learner Variables
 - [Achievement Goal Orientation](../learner-variables/achievement-goal-orientation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Children under salient task goals requested help for more unsolved puzzles than children under salient ego goals](task-goal-prompts-more-help-requests-than-ego-goal.md) — the general claim this finding bears on, with the studies behind it
 - [Performance-avoid goals negatively predict academic efficacy and positively predict avoiding help-seeking and test anxiety, but do not significantly predict self-regulated learning](performance-avoid-goals-predict-maladaptive-outcomes.md) — related
 - [Performance-approach goals are not the strongest predictor of the studied outcomes; their only significant regression prediction is a weak one for test anxiety](performance-approach-goals-weak-predictor.md) — related
 - [Adaptive help seeking is a self-regulatory behavioral strategy, distinct from dependent help seeking](adaptive-versus-dependent-help-seeking.md) — related

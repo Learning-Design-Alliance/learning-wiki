@@ -44,8 +44,9 @@ Authors' conclusion from the quasi-experimental study and mental-model change an
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that simulation games support near transfer of knowledge but evidence for long-term or far transfer is less robust](simulation-near-transfer-robust-far-transfer-weak.md) — the general claim this finding bears on, with the studies behind it
 - [Young primary school students can act as successful tutors of a teachable agent](young-students-successful-agent-tutors.md) — a narrower finding that bears on this claim
 - [Fourth-graders whose teachers chose to add a teachable agent to the standard science curriculum gained more on curriculum tests and on hierarchical reasoning tests than students taught with the curriculum alone](ta-improves-basic-and-added-value-gains-fourth-grade.md) — a narrower finding that bears on this claim
 - [The authors concluded transfer of motivational engagement from entertainment gaming to educational contexts was unlikely](gaming-engagement-transfer-to-classroom-unlikely.md) — related

@@ -41,8 +41,9 @@ Post hoc ANOVA within the same online experiment compared conditions among parti
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Perceived fixed-ability and stereotyping messages interacted to lower women's sense of belonging, an effect not found for men](entity-stereotyping-erode-women-belonging.md) — the general claim this finding bears on, with the studies behind it
 - [Females from negatively stereotyped ethnic minority groups, who do not match the gifted prototype, anticipated higher belonging in the malleable-excellence organization than in the fixed-excellence organization](minority-females-lower-belonging-fixed-excellence.md) — related
 - [Students with a mixed prototype match (White/Asian females and males from stereotyped ethnic minority groups) showed no significant belonging difference between fixed and malleable excellence conditions](mixed-prototype-match-no-belonging-condition-effect.md) — related
 - [Prototype match shows a significant main effect on anticipated belonging, with mixed-match students reporting lower belonging than full-match and no-match students](prototype-match-main-effect-belonging-mixed-lowest.md) — related

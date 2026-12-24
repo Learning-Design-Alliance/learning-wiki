@@ -45,6 +45,8 @@ Independent sample t-test analysis (Table 1) in respect of research question 1, 
 Problems in the article itself, found on checking this page against it: Group sizes conflict in the article: the text gives the experimental class as 60 students (29 females and 41 males, which is 70) and the control class as 50, while Table 1 gives control 70 and experimental 50.
 
 ## Related Claims
+
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Gender did not significantly influence the achievement of Nigerian SS1 students taught the mole concept with mastery learning instructional strategy.](mastery-learning-gender-no-significant-effect-mole-concept.md) — related
 - [Senior school classes taught circle geometry with mastery learning scored much higher on the posttest than classes taught conventionally](mastery-learning-improves-circle-geometry-achievement.md) — related
 - [The literary sociology learning model with CSQ approach yields higher post-test achievement than the conventional learning model](csq-model-more-effective-than-conventional.md) — related

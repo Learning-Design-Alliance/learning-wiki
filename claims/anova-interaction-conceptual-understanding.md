@@ -43,8 +43,9 @@ Two-way repeated measures ANOVA on conceptual understanding. Both groups started
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Immersive virtual reality environments had a positive, medium effect (d = 0.526) on students' academic achievement](immersive-vr-medium-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Two-way repeated measures ANOVA showed a significant method-by-time interaction for learning motivation favouring the VR group](anova-interaction-learning-motivation.md) — related
 - [A VR tour of renewable energy installations produced significantly larger conceptual-understanding gains than conventional lecture-based instruction](vr-tour-improves-renewable-energy-conceptual-understanding.md) — related
 - [VR tennis training produces larger pre-to-post gains in intention to use than traditional training (g = 0.61)](vr-tennis-training-greater-intention-to-use-gains.md) — related

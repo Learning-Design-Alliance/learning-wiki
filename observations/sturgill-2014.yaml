@@ -1,0 +1,684 @@
+# Sturgill & Motley (2014): paragraphs of written reflection from four sections of a
+# one-month international service-learning course, compared by whether reflection
+# was guided or free, dialogic or expressive, and public or private.
+#
+# Each section had one combination of the three dimensions, so the arms are the four
+# sections and each contrast is a different grouping of the same four. The authors
+# say the effects of the single characteristics cannot be separated. Dialogic is one
+# section (Beta) and public is one section (Alpha).
+#
+# The percentages are shares of coded paragraphs, not of students, printed with no
+# test and no interval. They are recorded one per side, as printed. The article calls
+# no design by name beyond comparing cases; `family: observational` follows its own
+# statement that it lacks experimental control.
+#
+# The PDF text breaks some words ("pub lic"); the source_quotes keep it as it is.
+
+schema_version: 2
+
+study:
+  key: sturgill-2014
+  citation: 'Sturgill, A., & Motley, P. (2014). Methods of reflection about service learning: Guided vs.
+    free, dialogic vs. expressive, and public vs. private. Teaching & Learning Inquiry, 2(1), 81–93.'
+  doi: 10.20343/teachlearninqu.2.1.81
+  design:
+    family: observational
+    design_detail: Comparison of the reflections written in four existing course sections whose instructors
+      required different types of reflection. Paragraphs were coded and the percentages compared; an interpretivist
+      analysis with no experimental control. The authors taught two of the sections.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: guided-reflection-produces-longer-reflections
+    bearing: supports
+    anchor: sturgill-2014
+  - claim: guided-reflection-yields-more-higher-order-paragraphs-than-free
+    bearing: supports
+    anchor: sturgill-2014
+  - claim: public-vs-private-reflection-mixed
+    bearing: supports
+    anchor: sturgill-2014
+
+evidence_base:
+  unit: other
+  size:
+    value: 1404
+    unit: other
+  additional_sizes:
+    - value: 1404
+      unit: other
+      note: paragraphs of journal and blog writing, the unit coded and compared
+    - value: 34
+      unit: participants
+      note: students in the cohort, in sections of seven to nine
+    - value: 4
+      unit: classes
+      note: course sections, each with its own instructor and community partner
+  population:
+    description: Students in a professional master's programme in communications at a medium-sized liberal
+      arts university in the southern United States.
+    age_or_stage: Master's students
+    age: unreported
+  context:
+    setting: A required one-month international service-learning course in interactive media. Each group
+      made a CD-ROM or website for a community partner in a Latin American country.
+  arms:
+    - id: alpha
+      description: 'Public, expressive, free reflection: individual posts to a group public blog, on which
+        no one commented.'
+      size:
+        value: 1
+        unit: classes
+      elements:
+        - term: written reflection on service learning
+          anchors:
+            - elements/reflection
+    - id: beta
+      description: 'Private, dialogic, guided reflection: paper journals with daily prompts, collected
+        twice, with written comments from the instructor and some discussion.'
+      size:
+        value: 1
+        unit: classes
+      elements:
+        - term: written reflection on service learning
+          anchors:
+            - elements/reflection
+    - id: gamma
+      description: 'Private, expressive, guided reflection: paper journals with daily prompts and a daily
+        question of the instructor''s choosing, not read until the end of the course.'
+      size:
+        value: 1
+        unit: classes
+      elements:
+        - term: written reflection on service learning
+          anchors:
+            - elements/reflection
+    - id: delta
+      description: 'Private, expressive, free reflection: paper journals with no rules on content, not
+        read until the end of the course.'
+      size:
+        value: 1
+        unit: classes
+      elements:
+        - term: written reflection on service learning
+          anchors:
+            - elements/reflection
+
+comparisons:
+  - id: guided-vs-free
+    kind: between-groups
+    index_arm:
+      - beta
+      - gamma
+    reference_arm:
+      - alpha
+      - delta
+    description: The two sections given prompts against the two that were not.
+  - id: dialogic-vs-expressive
+    kind: between-groups
+    index_arm: beta
+    reference_arm:
+      - alpha
+      - gamma
+      - delta
+    description: The section with instructor comments during the course against the three with feedback
+      at the end or not at all.
+  - id: public-vs-private
+    kind: between-groups
+    index_arm: alpha
+    reference_arm:
+      - beta
+      - gamma
+      - delta
+    description: The section that blogged publicly against the three that kept private journals.
+
+observations:
+  - id: guided-paragraph-count
+    sample:
+      value: 2
+      unit: classes
+    arm_ref:
+      - beta
+      - gamma
+    outcome:
+      construct: Amount of reflection written
+      source_language: longer reflections
+      measure: Number of paragraphs in the journals and blogs of the two sections
+      scale: paragraphs
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the one-month course; journals and blogs analysed afterwards
+    result:
+      measure_type: count
+      estimate: 926
+      unit: paragraphs from two sections
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of students in each section is given only as seven to nine, so paragraphs
+      per student cannot be read off.
+    source_quote: There were two sections each given guided and free journal assignments. The guided journals
+      yielded 926 paragraphs; the free journals, 478.
+    source_location: Results, Guided vs. free
+  - id: free-paragraph-count
+    sample:
+      value: 2
+      unit: classes
+    arm_ref:
+      - alpha
+      - delta
+    outcome:
+      construct: Amount of reflection written
+      source_language: longer reflections
+      measure: Number of paragraphs in the journals and blogs of the two sections
+      scale: paragraphs
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the one-month course; journals and blogs analysed afterwards
+    result:
+      measure_type: count
+      estimate: 478
+      unit: paragraphs from two sections
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The number of students in each section is given only as seven to nine, so paragraphs
+      per student cannot be read off.
+    source_quote: There were two sections each given guided and free journal assignments. The guided journals
+      yielded 926 paragraphs; the free journals, 478.
+    source_location: Results, Guided vs. free
+  - id: guided-analytic
+    sample:
+      value: 926
+      unit: other
+    arm_ref:
+      - beta
+      - gamma
+    outcome:
+      construct: Reflection at the analytic level
+      source_language: analytic paragraphs
+      measure: Each journal or blog paragraph coded by two coders to consensus as descriptive, analytical,
+        integrative or off-topic, by the highest level it showed (rubric adapted from Bradley, 1995)
+      scale: percent of paragraphs
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the one-month course; journals and blogs analysed afterwards
+    result:
+      measure_type: probability
+      estimate: 47
+      unit: percent of coded paragraphs
+      descriptives: 431 of 926 paragraphs
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The sample is coded paragraphs, not students; paragraphs by one student are not
+      independent. No significance test is reported.
+    source_quote: Guided 230 (25%) 431 (47%) 251 (27%) 14 (2%) 926
+    source_location: Table 1; Results, Guided vs. free
+  - id: free-analytic
+    sample:
+      value: 478
+      unit: other
+    arm_ref:
+      - alpha
+      - delta
+    outcome:
+      construct: Reflection at the analytic level
+      source_language: analytic paragraphs
+      measure: Each journal or blog paragraph coded by two coders to consensus as descriptive, analytical,
+        integrative or off-topic, by the highest level it showed (rubric adapted from Bradley, 1995)
+      scale: percent of paragraphs
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the one-month course; journals and blogs analysed afterwards
+    result:
+      measure_type: probability
+      estimate: 11
+      unit: percent of coded paragraphs
+      descriptives: 51 of 478 paragraphs
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The sample is coded paragraphs, not students; paragraphs by one student are not
+      independent. No significance test is reported.
+    source_quote: Free 269 (56%) 51 (11%) 105 (22%) 53 (11%) 478
+    source_location: Table 1; Results, Guided vs. free
+  - id: guided-integrative
+    sample:
+      value: 926
+      unit: other
+    arm_ref:
+      - beta
+      - gamma
+    outcome:
+      construct: Reflection at the integrative level
+      source_language: integrative paragraphs
+      measure: Each journal or blog paragraph coded by two coders to consensus as descriptive, analytical,
+        integrative or off-topic, by the highest level it showed (rubric adapted from Bradley, 1995)
+      scale: percent of paragraphs
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the one-month course; journals and blogs analysed afterwards
+    result:
+      measure_type: probability
+      estimate: 27
+      unit: percent of coded paragraphs
+      descriptives: 251 of 926 paragraphs
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The sample is coded paragraphs, not students; paragraphs by one student are not
+      independent. No significance test is reported.
+    source_quote: Guided 230 (25%) 431 (47%) 251 (27%) 14 (2%) 926
+    source_location: Table 1; Results, Guided vs. free
+  - id: free-integrative
+    sample:
+      value: 478
+      unit: other
+    arm_ref:
+      - alpha
+      - delta
+    outcome:
+      construct: Reflection at the integrative level
+      source_language: integrative paragraphs
+      measure: Each journal or blog paragraph coded by two coders to consensus as descriptive, analytical,
+        integrative or off-topic, by the highest level it showed (rubric adapted from Bradley, 1995)
+      scale: percent of paragraphs
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the one-month course; journals and blogs analysed afterwards
+    result:
+      measure_type: probability
+      estimate: 22
+      unit: percent of coded paragraphs
+      descriptives: 105 of 478 paragraphs
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The sample is coded paragraphs, not students; paragraphs by one student are not
+      independent. No significance test is reported.
+    source_quote: Free 269 (56%) 51 (11%) 105 (22%) 53 (11%) 478
+    source_location: Table 1; Results, Guided vs. free
+  - id: guided-descriptive
+    sample:
+      value: 926
+      unit: other
+    arm_ref:
+      - beta
+      - gamma
+    outcome:
+      construct: Reflection that only describes
+      source_language: descriptive only
+      measure: Each journal or blog paragraph coded by two coders to consensus as descriptive, analytical,
+        integrative or off-topic, by the highest level it showed (rubric adapted from Bradley, 1995)
+      scale: percent of paragraphs
+      direction: lower-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the one-month course; journals and blogs analysed afterwards
+    result:
+      measure_type: probability
+      estimate: 25
+      unit: percent of coded paragraphs
+      descriptives: 230 of 926 paragraphs
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The sample is coded paragraphs, not students; paragraphs by one student are not
+      independent. No significance test is reported.
+    source_quote: Guided 230 (25%) 431 (47%) 251 (27%) 14 (2%) 926
+    source_location: Table 1; Results, Guided vs. free
+  - id: free-descriptive
+    sample:
+      value: 478
+      unit: other
+    arm_ref:
+      - alpha
+      - delta
+    outcome:
+      construct: Reflection that only describes
+      source_language: descriptive only
+      measure: Each journal or blog paragraph coded by two coders to consensus as descriptive, analytical,
+        integrative or off-topic, by the highest level it showed (rubric adapted from Bradley, 1995)
+      scale: percent of paragraphs
+      direction: lower-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the one-month course; journals and blogs analysed afterwards
+    result:
+      measure_type: probability
+      estimate: 56
+      unit: percent of coded paragraphs
+      descriptives: 269 of 478 paragraphs; a further 53 (11%) were off-topic, against 14 (2%) of guided
+        paragraphs
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The sample is coded paragraphs, not students; paragraphs by one student are not
+      independent. No significance test is reported.
+    source_quote: Free 269 (56%) 51 (11%) 105 (22%) 53 (11%) 478
+    source_location: Table 1; Results, Guided vs. free
+  - id: dialogic-analytic-or-integrative
+    sample:
+      value: 386
+      unit: other
+    arm_ref: beta
+    outcome:
+      construct: Reflection at the analytic or integrative level
+      source_language: higher-level thought
+      measure: Each journal or blog paragraph coded by two coders to consensus as descriptive, analytical,
+        integrative or off-topic, by the highest level it showed (rubric adapted from Bradley, 1995)
+      scale: percent of paragraphs
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the one-month course; journals and blogs analysed afterwards
+    result:
+      measure_type: probability
+      estimate: 74
+      unit: percent of coded paragraphs
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The sample is coded paragraphs, not students; paragraphs by one student are not
+      independent. No significance test is reported.
+    source_quote: the dialogic model seemed to produce higher- level thought, with 74 percent of paragraphs
+      falling in ... the analytic or integrative level
+    source_location: Table 2; Results, Dialogic vs. expressive
+  - id: dialogic-integrative
+    sample:
+      value: 386
+      unit: other
+    arm_ref: beta
+    outcome:
+      construct: Reflection at the integrative level
+      source_language: integrative paragraphs
+      measure: Each journal or blog paragraph coded by two coders to consensus as descriptive, analytical,
+        integrative or off-topic, by the highest level it showed (rubric adapted from Bradley, 1995)
+      scale: percent of paragraphs
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the one-month course; journals and blogs analysed afterwards
+    result:
+      measure_type: probability
+      estimate: 22
+      unit: percent of coded paragraphs
+      descriptives: 86 of 386 paragraphs
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The sample is coded paragraphs, not students; paragraphs by one student are not
+      independent. No significance test is reported.
+    source_quote: Dialogic 93 (24%) 202 (52%) 86 (22%) 5 (1%) 386
+    source_location: Table 2; Results, Dialogic vs. expressive
+  - id: expressive-integrative
+    sample:
+      value: 1018
+      unit: other
+    arm_ref:
+      - alpha
+      - gamma
+      - delta
+    outcome:
+      construct: Reflection at the integrative level
+      source_language: integrative paragraphs
+      measure: Each journal or blog paragraph coded by two coders to consensus as descriptive, analytical,
+        integrative or off-topic, by the highest level it showed (rubric adapted from Bradley, 1995)
+      scale: percent of paragraphs
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the one-month course; journals and blogs analysed afterwards
+    result:
+      measure_type: probability
+      estimate: 27
+      unit: percent of coded paragraphs
+      descriptives: 270 of 1,018 paragraphs
+      note: The text says "nearly 30 percent" for this figure; the table prints 27%.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The sample is coded paragraphs, not students; paragraphs by one student are not
+      independent. No significance test is reported.
+    source_quote: Expressive 406 (40%) 280 (28%) 270 (27%) 62 (6%) 1,018
+    source_location: Table 2; Results, Dialogic vs. expressive
+  - id: private-analytic-or-integrative
+    sample:
+      value: 1128
+      unit: other
+    arm_ref:
+      - beta
+      - gamma
+      - delta
+    outcome:
+      construct: Reflection at the analytic or integrative level
+      source_language: higher-level thought
+      measure: Each journal or blog paragraph coded by two coders to consensus as descriptive, analytical,
+        integrative or off-topic, by the highest level it showed (rubric adapted from Bradley, 1995)
+      scale: percent of paragraphs
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the one-month course; journals and blogs analysed afterwards
+    result:
+      measure_type: probability
+      estimate: 64
+      unit: percent of coded paragraphs
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The sample is coded paragraphs, not students; paragraphs by one student are not
+      independent. No significance test is reported.
+    source_quote: private journal paragraphs were more likely to be analytic or integrative—64 per- cent,
+      compared with 41 percent of the pub lic journals
+    source_location: Table 3; Results, Public vs. private
+  - id: public-analytic-or-integrative
+    sample:
+      value: 276
+      unit: other
+    arm_ref: alpha
+    outcome:
+      construct: Reflection at the analytic or integrative level
+      source_language: higher-level thought
+      measure: Each journal or blog paragraph coded by two coders to consensus as descriptive, analytical,
+        integrative or off-topic, by the highest level it showed (rubric adapted from Bradley, 1995)
+      scale: percent of paragraphs
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the one-month course; journals and blogs analysed afterwards
+    result:
+      measure_type: probability
+      estimate: 41
+      unit: percent of coded paragraphs
+      note: Table 3 prints 9% analytical and 31% integrative for public paragraphs, which add to 40.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The sample is coded paragraphs, not students; paragraphs by one student are not
+      independent. No significance test is reported.
+    source_quote: private journal paragraphs were more likely to be analytic or integrative—64 per- cent,
+      compared with 41 percent of the pub lic journals
+    source_location: Table 3; Results, Public vs. private
+  - id: private-integrative
+    sample:
+      value: 1128
+      unit: other
+    arm_ref:
+      - beta
+      - gamma
+      - delta
+    outcome:
+      construct: Reflection at the integrative level
+      source_language: integrative paragraphs
+      measure: Each journal or blog paragraph coded by two coders to consensus as descriptive, analytical,
+        integrative or off-topic, by the highest level it showed (rubric adapted from Bradley, 1995)
+      scale: percent of paragraphs
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the one-month course; journals and blogs analysed afterwards
+    result:
+      measure_type: probability
+      estimate: 24
+      unit: percent of coded paragraphs
+      descriptives: 271 of 1,128 paragraphs
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The sample is coded paragraphs, not students; paragraphs by one student are not
+      independent. No significance test is reported.
+    source_quote: Private 359 (32%) 456 (40%) 271 (24%) 42 (4%) 1,128
+    source_location: Table 3; Results, Public vs. private
+  - id: public-integrative
+    sample:
+      value: 276
+      unit: other
+    arm_ref: alpha
+    outcome:
+      construct: Reflection at the integrative level
+      source_language: integrative paragraphs
+      measure: Each journal or blog paragraph coded by two coders to consensus as descriptive, analytical,
+        integrative or off-topic, by the highest level it showed (rubric adapted from Bradley, 1995)
+      scale: percent of paragraphs
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During the one-month course; journals and blogs analysed afterwards
+    result:
+      measure_type: probability
+      estimate: 31
+      unit: percent of coded paragraphs
+      descriptives: 85 of 276 paragraphs; 140 (51%) were descriptive
+      interpretation: The authors call the result for public against private reflection mixed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The sample is coded paragraphs, not students; paragraphs by one student are not
+      independent. No significance test is reported.
+    source_quote: Public 140 (51%) 26 (9%) 85 (31%) 25 (9%) 276
+    source_location: Table 3; Results, Public vs. private
+
+not_yet_extracted:
+  - Expressive paragraphs at the descriptive, analytic and off-topic levels (Table 2)
+  - Quoted examples of reflection from each type

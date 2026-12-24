@@ -65,5 +65,5 @@ The same LPA sample's exploratory ANOVA on SES by profile printed F(2, 198) = 41
 
 ## Related Claims
 - [The two unfavorable profiles differ significantly only in sustained attention, while both differ from the favorable profile in prior and post-test fraction knowledge](unfavorable-profiles-differ-attention-only.md) — related
-- [Adaptive task difficulty significantly improved fraction knowledge for students in the inattentive unfavorable (lower-SES-associated) profile compared to no scaffolding](adaptive-task-difficulty-benefits-unfavorable-profile.md) — related
+- [Adaptive task difficulty had no significant main effect on students' fraction knowledge, but students in the inattentive unfavorable profile did better with it than in the control condition](adaptive-task-difficulty-benefits-unfavorable-profile.md) — related
 - [Latent profile analysis of nine cognitive and motivational-affective characteristics identifies three learner profiles (inattentive unfavorable, attentive unfavorable, favorable)](three-profiles-cognitive-motivational-lpa.md) — related

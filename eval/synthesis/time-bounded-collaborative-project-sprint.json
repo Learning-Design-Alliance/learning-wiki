@@ -1,0 +1,74 @@
+{
+  "principle": "patterns/time-bounded-collaborative-project-sprint",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "hackathon-self-reported-gains-and-adoption",
+      "question": "Do participants gain skills and confidence from a hackathon or game jam?",
+      "members": [
+        [
+          "hackathon-interventions-perceived-learning-teamwork",
+          "+"
+        ],
+        [
+          "quantum-hackathon-familiarity-gain",
+          "~"
+        ],
+        [
+          "quantum-hackathon-opinion-shifts",
+          "~"
+        ],
+        [
+          "game-jams-develop-4c-skills",
+          "+"
+        ],
+        [
+          "game-jam-higher-transcultural-self-efficacy-immediately",
+          "~"
+        ],
+        [
+          "ctf-exercise-higher-team-collaboration-ratings",
+          "+"
+        ],
+        [
+          "both-training-forms-improved-cultural-safety-outcomes",
+          "~"
+        ],
+        [
+          "game-jam-not-superior-cultural-safety-intentions",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "hackathon-teamwork-challenges-sixteen-general-seven-types",
+      "question": "Do teams in short, intensive projects run into difficulties that hamper their work together?",
+      "members": [
+        [
+          "game-jam-challenges-4c-affected",
+          "+"
+        ],
+        [
+          "pf-course-reported-difficulties-ambiguity-team-balance-duration",
+          "+"
+        ],
+        [
+          "interdisciplinary-collab-challenges-workload-vocabulary-feedback",
+          "+"
+        ],
+        [
+          "time-conflicts-hindered-collaborative-protocol-writing",
+          "+"
+        ],
+        [
+          "project-team-dynamics-functional",
+          "-"
+        ],
+        [
+          "team-property-trends-across-hackathon-events",
+          "~"
+        ]
+      ]
+    }
+  ]
+}

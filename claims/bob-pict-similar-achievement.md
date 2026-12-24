@@ -43,8 +43,9 @@ Eight secondary schools in Mumias Sub County, Kenya, took part, two for each met
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SS2 students taught set theory with prior presentation of behavioural objectives scored significantly higher on the Mathematics Academic Performance Test than control students taught without them](behavioural-objectives-prior-presentation-improve-mathematics-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Junior secondary students taught Basic Science with a self-regulated learning approach scored higher than conventionally taught students in another school, with no reliable difference in the advantage between boys and girls](no-method-gender-interaction-basic-science.md) — related
 - [Nigerian secondary students given each lesson's topic and objectives a day ahead, and told to study them, scored higher in Literature-in-English than students taught conventionally](prior-objectives-raise-literature-achievement.md) — related
 - [Secondary students taught economics concepts through demonstrations they took part in scored higher on a multiple-choice test than students taught the same topics by lecture](demonstration-more-effective-than-lecture-economics-borno.md) — related

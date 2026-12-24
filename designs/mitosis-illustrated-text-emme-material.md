@@ -38,7 +38,7 @@ The study's learning material is an expository illustrated text on mitosis distr
 
 ### Claims
 
-- [Multimedia Principle Improves Learning](../claims/multimedia-principle-improves-learning.md) [+M]
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](../claims/multimedia-principle-improves-learning.md) [+M]
 - [Learners score higher when words come with pictures than with words alone, as Dual Coding Theory predicts, though one experiment found no gain for older adults](../claims/media-combinations-affect-recall-and-retention.md) [+W]
 
 ## Patterns Used

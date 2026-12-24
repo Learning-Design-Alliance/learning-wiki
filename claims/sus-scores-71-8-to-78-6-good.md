@@ -46,8 +46,9 @@ Descriptive analysis of SUS data collected from ten participants across the two 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students rated a user-centred redesign prototype of a university information system about 6 points more usable than the current system, though still below the acceptable level](ucd-redesign-significant-sus-improvement-ais.md) — the general claim this finding bears on, with the studies behind it
 - [Task success in a walkthrough of an English learning app was 89.23% on the first prototype and 96.92% after clearer prompts, navigation and buttons were added](cw-success-rate-89-23-to-96-92.md) — related
 - [Users rated the Open Library Telkom University interface prototype as more usable after a User-Centered Design redesign (SUS 79.5, Good) than the original interface (47.5, Poor)](open-library-sus-79-5-good-after-ucd-redesign.md) — related
 - [Parents and teachers rated a children's learning website at SUS 65.75 before a user-centred redesign and 83.47 on a partial prototype after it](pintara-sus-score-65-75-to-83-47.md) — related

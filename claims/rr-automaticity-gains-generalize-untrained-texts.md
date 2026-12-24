@@ -49,6 +49,6 @@ Generalization-phase measures on five untrained texts (three immediately after i
 - [Reading Fluency](../learner-variables/reading-fluency.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Reading automaticity (CWPM) rose from pre-test to post-test on trained texts after an adapted repeated reading intervention in one group of adolescents with intellectual disability without a comparison group](rr-intervention-increases-cwpm-trained-texts-id.md) — related
+- [Three adolescents with mild intellectual disability read trained texts more automatically (more correct words per minute) during a repeated reading intervention than in baseline, in a multiple-baseline single-case study](rr-intervention-increases-cwpm-trained-texts-id.md) — related
 - [Errors per minute fell moderately during repeated reading in adolescents with intellectual disability but returned toward baseline on untrained texts](rr-epm-accuracy-small-or-null-generalization.md) — related
 - [Easier-level text and more repeated readings are associated with greater fluency gains, with stated limits on generalization; a performance criterion is recommended on thin evidence](rr-moderators-criterion-text-difficulty.md) — related

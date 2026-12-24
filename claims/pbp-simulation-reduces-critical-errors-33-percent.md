@@ -43,8 +43,9 @@ Prospective, randomized and blinded trial of 12 utility workers stratified-pair 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [PBP training did not significantly change the number of procedure steps completed compared with standard training](pbp-procedure-steps-not-significant.md) — related
 - [Company-wide PBP rollout was associated with a statistically significant 61% reduction in utility strikes per 10,000 hours worked versus 2017, but the 28% reduction versus 2016 was not significant](pbp-rollout-reduces-utility-strikes.md) — related
 - [Proficiency-based progression simulation training produces superior objectively assessed surgical performance in novice CIED implanters than traditional simulation training](pbp-superior-surgical-performance-novel-cied-implanters.md) — related

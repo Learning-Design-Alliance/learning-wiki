@@ -43,8 +43,9 @@ A quasi-experimental study with 40 adult intermediate EFL learners in Tehran com
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Explicit reduced-forms instruction increases the number of reduced forms EFL learners produce in a short recorded speaking task, while regular instruction alone does not](reduced-forms-instruction-improves-production.md) — the general claim this finding bears on, with the studies behind it
 - [Song intervention significantly improves connected speech in speaking mode](songs-improve-speaking-connected-speech.md) — a narrower finding that bears on this claim
 - [Song intervention significantly improves connected speech in reading-aloud mode](songs-improve-reading-aloud-connected-speech.md) — a narrower finding that bears on this claim
 - [English verbal songs show no significant difference in effect between reading-aloud and speaking modes of speech production](songs-equal-effect-reading-aloud-speaking.md) — related

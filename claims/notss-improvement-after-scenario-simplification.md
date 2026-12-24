@@ -44,8 +44,9 @@ Uncontrolled comparison of NOTSS ratings across different yearly boot camp cohor
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Simulation-based training is associated with communication and teamwork gains of approximately 2–3 points and NOTSS domain means of 2.8–3.5 on 4-point scales](simulation-communication-teamwork-gains-notss.md) — related
 - [Some nontechnical skill behaviors remain unimproved or below average after the educational intervention](some-behaviors-unimproved-after-educational-intervention.md) — related
 - [Interrater reliability of NOTSS ratings was low with 3 raters and improved with 2 raters](notss-interrater-reliability-low-three-raters-improved-two.md) — related

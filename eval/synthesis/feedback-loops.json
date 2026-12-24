@@ -235,6 +235,38 @@
         [
           "chatgpt-hint-error-rate-self-consistency",
           "~"
+        ],
+        [
+          "contingency-by-working-time-interaction-achievement",
+          "~"
+        ],
+        [
+          "knowledge-assignment-null-contingency-effects",
+          "-"
+        ],
+        [
+          "adaptive-icap-scaffolding-improves-posttest-logic-tutor",
+          "+"
+        ],
+        [
+          "dynamic-scaffolding-stronger-writing-effects",
+          "+"
+        ],
+        [
+          "adaptive-vs-nonadaptive-scaffolding-no-differences-gbl",
+          "-"
+        ],
+        [
+          "system-control-not-superior-transfer",
+          "-"
+        ],
+        [
+          "contingent-instruction-no-outcome-advantage-replication",
+          "-"
+        ],
+        [
+          "tutor-accuracy-no-posttest-association",
+          "-"
         ]
       ]
     },
@@ -268,6 +300,228 @@
         ],
         [
           "mastery-learning-effects-larger-for-lower-aptitude-students",
+          "~"
+        ],
+        [
+          "mastery-learning-improves-circle-geometry-achievement",
+          "+"
+        ],
+        [
+          "mastery-learning-better-mole-concept-achievement-nigeria",
+          "+"
+        ],
+        [
+          "mathematics-mastery-year1-small-nonsignificant-positive-effect",
+          "-"
+        ],
+        [
+          "maths-mastery-secondary-itt-effect-non-significant",
+          "-"
+        ],
+        [
+          "mastery-learning-effect-size-levels",
+          "+"
+        ],
+        [
+          "mastery-benefit-near-transfer-only",
+          "~"
+        ],
+        [
+          "no-difference-calculus-friction-trial",
+          "-"
+        ],
+        [
+          "no-difference-newtons-laws-trial",
+          "-"
+        ],
+        [
+          "mastery-learning-higher-quantitative-chemistry-posttest",
+          "+"
+        ],
+        [
+          "mastery-learning-raises-chapter-achievement-sailing-seventh-grade",
+          "+"
+        ],
+        [
+          "u-pace-greater-final-grades-ab-than-face-to-face",
+          "~"
+        ],
+        [
+          "mathematics-mastery-combined-meta-analysis-one-month",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "feedback-quality-only-predictor-of-uptake",
+      "question": "What makes learners act on the feedback they are given?",
+      "members": [
+        [
+          "concrete-suggestions-linked-successful-uptake-peer-feedback",
+          "+"
+        ],
+        [
+          "comments-scaffolding-applied-affective-ignored",
+          "+"
+        ],
+        [
+          "enacted-feedback-higher-uptake-than-directed-self-directed",
+          "~"
+        ],
+        [
+          "msf-feedback-specificity-enhances-usefulness",
+          "~"
+        ],
+        [
+          "feedback-quality-predicts-revision-only-in-teacher-condition",
+          "~"
+        ],
+        [
+          "feedback-use-expertise-varies-by-student-group",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "low-use-declining-usefulness-blueprinted-feedback",
+      "question": "How often do learners use the feedback or progress report they get?",
+      "members": [
+        [
+          "low-uptake-ai-assistance-peer-feedback",
+          "+"
+        ],
+        [
+          "enacted-feedback-higher-uptake-than-directed-self-directed",
+          "~"
+        ],
+        [
+          "dashboard-usage-79-positive-25-never-used",
+          "~"
+        ],
+        [
+          "penny-feedback-successful-uptake",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "teacher-feedback-and-revision-descriptive-advantage",
+      "question": "When learners keep a journal or reflect on their work, does feedback on what they write add anything?",
+      "members": [
+        [
+          "feedback-integrated-reflection-higher-posttest-mcq",
+          "+"
+        ],
+        [
+          "peer-feedback-journaling-beats-no-feedback-control",
+          "+"
+        ],
+        [
+          "srl-cgf-improves-reflection",
+          "+"
+        ],
+        [
+          "teacher-feedback-journaling-highest-self-efficacy",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "tutor-feedback-raises-eliciting-uptake-reasoning",
+      "question": "Does giving teachers and tutors feedback on their own lessons change how they teach?",
+      "members": [
+        [
+          "uptake-gains-driven-by-questioning-not-repetition",
+          "+"
+        ],
+        [
+          "mqi-coaching-randomized-trial-improved-instruction",
+          "+"
+        ],
+        [
+          "tutor-feedback-no-talk-time-change",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "anet-no-overall-achievement-impact-two-years",
+      "question": "Do regular interim tests and coaching teachers to use the data raise state test scores?",
+      "members": [
+        [
+          "cbm-progress-monitoring-improves-outcomes",
+          "-"
+        ],
+        [
+          "acuity-grades-3-8-significant-math-effects-uniform",
+          "-"
+        ],
+        [
+          "random-assignment-study-data-use-coaching-effects",
+          "+"
+        ],
+        [
+          "reading-10th-percentile-significant-differential-effect",
+          "+"
+        ],
+        [
+          "anet-impacts-vary-by-school-readiness",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "intraoperative-feedback-improves-surgical-performance",
+      "question": "Does feedback on real or simulated clinical performance improve the clinician's later performance?",
+      "members": [
+        [
+          "smartcoach-improves-lcrf-performance",
+          "+"
+        ],
+        [
+          "cvs-annotation-increases-cvs-achievement",
+          "+"
+        ],
+        [
+          "msf-improves-tutor-rated-consultation-skills",
+          "+"
+        ],
+        [
+          "realtime-feedback-better-compression-depth-one-month",
+          "+"
+        ],
+        [
+          "endo-adm-feedback-withdrawal-time-not-cir",
+          "~"
+        ],
+        [
+          "af-improves-compliance-when-how-unclear",
+          "~"
+        ],
+        [
+          "written-feedback-no-satisfaction-difference",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "high-confidence-errors-improve-retention",
+      "question": "After corrective feedback, are errors learners were sure of more likely to be put right than ones they were unsure of?",
+      "members": [
+        [
+          "hypercorrection-effect-high-confidence-errors-true-feedback",
+          "+"
+        ],
+        [
+          "hypercorrection-effect-persists-one-week",
+          "+"
+        ],
+        [
+          "grade-3-6-children-hypercorrect-high-confidence-errors",
+          "+"
+        ],
+        [
+          "high-confidence-errors-reproduced-after-delay",
           "~"
         ]
       ]

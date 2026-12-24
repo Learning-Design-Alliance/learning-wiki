@@ -62,7 +62,8 @@ Student P584's reflection reported in Section 4.2.1, illustrating that coding ta
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In interviews with ten computing students, some say a personalised analogy that fits makes a concept more memorable or intuitive](personalized-analogies-more-engaging-memorable.md) — the general claim this finding bears on, with the studies behind it
 - [First-year computing students were overwhelmingly positive about generating recursion analogies with ChatGPT, with only 5.3% of coded reflections purely or partly negative](students-positive-sentiment-llm-analogy-activity.md) — related
 - [Students perceive interactive virtual exploration of a case family as deepening understanding and aiding retention compared with traditional teaching](vr-exploration-deeper-understanding-retention.md) — related

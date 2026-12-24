@@ -46,6 +46,10 @@ Randomized controlled study; students receiving emergency patients were observed
 Problems in the article itself, found on checking this page against it: Table 2 p values do not follow from its t values (t = 12.438 with p = 0.021; t = 2.3335 with p = 0.002, where about 0.02 is expected), and a paired t test is named for independent groups.
 
 ## Related Claims
+
+- [CBL improves medical students' case analysis ability more than LBL (pooled SMD 1.29, 3 RCTs)](cbl-improves-case-analysis-smd-1-29.md) — the general claim this finding bears on, with the studies behind it
+
+- [BOPPPS shows no significant improvement in problem-solving or critical thinking skills compared with traditional teaching](boppps-no-gain-problem-solving-critical-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [AI-assisted CBL+FC residents show superior overall clinical competence on Mini-CEX compared with lecture controls](ai-assisted-cbl-fc-minicex-overall-competence.md) — related
 - [Students who practised with an AI simulated patient scored higher than those who practised with an instructor-played patient on Mini-CEX interviewing and organization, with no significant difference detected in the other domains](ai-simulated-patient-minicex-domains-gynecology.md) — related
 - [BOPPPS-CBL raises Mini-CEX clinical competence scores in six of seven dimensions but not physical examination skills](boppps-cbl-mini-cex-six-dimensions-higher.md) — related

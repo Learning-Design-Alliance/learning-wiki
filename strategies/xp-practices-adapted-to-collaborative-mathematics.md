@@ -38,7 +38,7 @@ The article describes other agile practices suitable for the educational process
 
 ## Claims
 
-- [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](../claims/collaborative-situations-often-fail-productive.md) [~W]
+- [One presentation asserts, without data, that collaborative situations often fail to be productive](../claims/collaborative-situations-often-fail-productive.md) [~W]
 - [The SCRUM pilot group achieved better results (higher average rating, higher median values) and lower variability of results (lower coefficients of variation) than the traditional groups in each monitored assessment.](../claims/scrum-pilot-better-averages-lower-variability-mathematics-1.md) [+W]
 - [Students in the SCRUM-taught pilot group of Mathematics 1 completed the course more successfully (91.7%) than students in the traditionally taught groups (61.7%) in winter 2019/20.](../claims/scrum-pilot-group-higher-success-rate-mathematics-1.md) [+W]
 - [Prevailing opinion among SCRUM pilot-group respondents was that communication skills (82%), teamwork skills (77%) and presentation skills (73%) improved after completing the course.](../claims/scrum-pilot-perceived-soft-skill-improvements.md) [+W]

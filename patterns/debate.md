@@ -29,7 +29,7 @@ sources:
 # Debate
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (10 for, 17 mixed, 3 against) · 35 studies (16 causal, 7 review, 5 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 5 of 35 report an effect size · 23 claims rest on one study
+> **Evidence** · 30 claims (11 for, 17 mixed, 2 against) · 34 studies (15 causal, 7 review, 5 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 5 of 34 report an effect size · 23 claims rest on one study
 
 ## Description and scope
 
@@ -98,7 +98,9 @@ No claim in the wiki tests classroom debate itself, so most rows carry evidence 
 
 ## The evidence by question
 
-- *Does structured argument with peers improve learners' individual argument and content learning?* [Argumentation Improves Reasoning](../claims/argumentation-improves-reasoning.md) [~M]
+- *Does structured argument with peers improve learners' individual argument and content learning?* [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](../claims/argumentation-improves-reasoning.md) [~M]
+- *Does debating or discussing controversial issues build critical thinking more than lectures or ordinary lessons?* [Instructing critical thinking through debate significantly improves EFL learners' critical thinking skills compared to lecturing](../claims/debate-improves-efl-critical-thinking-skills.md) [+M]
+- *Does debating make second-language learners speak better, or more willingly?* [Tenth-grade EFL students taught with WSDC debate had higher rated speaking skill at posttest than a comparison group given no treatment](../claims/wsdc-debate-improves-efl-speaking-skill.md) [+W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -115,7 +117,7 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 
 - [In one informal tournament survey, coaches and students listed partly different strengths and weaknesses of parliamentary debate](../claims/survey-identifies-perceived-strengths-weaknesses-of-parliamentary-debate.md) [~W] — not yet checked against its sources
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [~S] — not settled: the text available could not confirm the entries (abstract)
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M] — not settled: the text available could not confirm the entries (abstract)
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M] — not settled: the text available could not confirm the entries (abstract)
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M] — not settled: the text available could not confirm the entries (abstract)
 - [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](../claims/specific-difficult-goals-lead-to-higher-performance.md) [~M] — not yet checked against its sources
 - [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [+M] — novice debaters benefit from explicit routines for claim-evidence-reasoning rather than only being told to "argue well"
@@ -148,7 +150,6 @@ This pattern is scoped to structured adversarial argument on a question that adm
 - [In debate situations subjects move toward their pre-existing bias](../claims/debate-moves-toward-preexisting-bias.md) [-W]
 - [In one course's three online debates, the interaction networks of the asynchronous and quasi-synchronous debates were more alike than either was to the synchronous debate](../claims/async-quasi-sync-behaviorally-alike.md) [~W]
 - [In one course's three online debates, statements answering the prompt clustered at the start of the quasi-synchronous (Discord) debate but were spread more evenly in the forum and Zoom debates](../claims/quasi-sync-unique-dialectical-structure.md) [~W]
-- [The difference in argumentative representation competence between the experimental and control classes was not significant](../claims/argumentative-difference-not-significant.md) [-W]
 - [Most EFL learners taught through debate said it helped them increase their critical thinking skills](../claims/students-perceive-debate-effective-for-ct.md) [+W]
 
 ## Examples
@@ -192,7 +193,7 @@ Debate is the short-form canonical pattern for structured instructional argument
 - [Parliamentary rules ban published evidence and omit cross examination, which the author argues undermines argumentation training](../claims/parliamentary-rules-ban-evidence-and-omit-cross-examination.md) [-W]
 - [One debate educator argues that unregulated topic writing lets frivolous resolutions into parliamentary debate and perpetuates non-argumentative practices](../claims/unconstrained-topic-writing-yields-frivolous-resolutions.md) [~W]
 - [Self-explanation improves conceptual understanding and problem-solving performance.](../claims/self-explanation-improves-conceptual-understanding.md) [~S]
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M]
 - [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [~M]
 - [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](../claims/specific-difficult-goals-lead-to-higher-performance.md) [~M]
 -->
@@ -248,7 +249,7 @@ The pattern can take many forms, but the core features are role clarity, timed t
 ### Claims
 #### Supporting
 - [Self-explanation improves conceptual understanding and problem-solving performance.](../claims/self-explanation-improves-conceptual-understanding.md) [~S]
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M]
 - [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [~M]
 #### Contradicting
 
@@ -311,7 +312,7 @@ The pattern can take many forms, but the core features are role clarity, timed t
 Debate structures learning around the preparation, presentation, and critique of competing arguments. When designed well, it pushes learners to research evidence, understand multiple perspectives, justify claims publicly, and respond under challenge. The value is not argument for its own sake; it is disciplined reasoning made visible through structured speaking and rebuttal.
 
 ## Implications
-Debate improves learning when it requires learners to justify positions with evidence, anticipate counterarguments, and revise claims under challenge. Those demands make reasoning visible in ways that simple opinion sharing does not, which is why debate can deepen conceptual understanding when learners must explain and defend their thinking explicitly [Self-explanation improves conceptual understanding and problem-solving performance.](../claims/self-explanation-improves-conceptual-understanding.md) [+S]. The design caution is that debate can easily reward confidence over thinking, so novices need explicit claim-evidence-reasoning routines [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [+M], clear quality criteria [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](../claims/specific-difficult-goals-lead-to-higher-performance.md) [+M], and facilitator support that keeps the exchange focused on evidence and reasoning rather than mere performance [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M].
+Debate improves learning when it requires learners to justify positions with evidence, anticipate counterarguments, and revise claims under challenge. Those demands make reasoning visible in ways that simple opinion sharing does not, which is why debate can deepen conceptual understanding when learners must explain and defend their thinking explicitly [Self-explanation improves conceptual understanding and problem-solving performance.](../claims/self-explanation-improves-conceptual-understanding.md) [+S]. The design caution is that debate can easily reward confidence over thinking, so novices need explicit claim-evidence-reasoning routines [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [+M], clear quality criteria [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](../claims/specific-difficult-goals-lead-to-higher-performance.md) [+M], and facilitator support that keeps the exchange focused on evidence and reasoning rather than mere performance [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+M].
 
 ### Context
 #### Requirements
@@ -352,7 +353,7 @@ Debate improves learning when it requires learners to justify positions with evi
 
 ### Claims
 - [Self-explanation improves conceptual understanding and problem-solving performance.](../claims/self-explanation-improves-conceptual-understanding.md) [+S] — debate requires learners to explain and justify ideas rather than only recognize them
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M] — facilitator prompts and structured rebuttal coaching improve transfer from speaking to reasoning
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+M] — facilitator prompts and structured rebuttal coaching improve transfer from speaking to reasoning
 - [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [+M] — novice debaters benefit from explicit routines for claim-evidence-reasoning rather than only being told to "argue well"
 - [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](../claims/specific-difficult-goals-lead-to-higher-performance.md) [+M] — debates are more educative when quality criteria for evidence, rebuttal, and participation are explicit
 

@@ -63,8 +63,9 @@ Analysis of self-reported schooling time for 121 pupils grouped by retardation o
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review reports that teachers' grades correlate moderately with test scores, at about r = .30 to .60](grades-correlate-external-measures-review.md) — the general claim this finding bears on, with the studies behind it
 - [Intelligence-test scores overlap substantially across non-consecutive grades, with some fourth graders scoring above the fifth-grade norm](grade-overlapping-of-point-scale-scores.md) — related
 - [First-year and sixth-year GPA were very highly correlated (r=0.745)](first-year-and-sixth-year-gpa-highly-correlated.md) — related
 - [Long-term pass rates of remediated medical students correlate strongly with teacher context experience (r = 0.81) and total teaching experience (r = 0.72)](teacher-experience-correlates-remediation-outcomes.md) — related

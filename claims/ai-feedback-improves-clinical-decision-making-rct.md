@@ -64,6 +64,22 @@ Double-blind randomized controlled trial in which 21 medical students completed 
 
 > "After four scenarios, participants in the feedback group (M = 3.604 ± 0.130; 95% CI: 3.331, 3.878) outperformed the control group (M = 3.017 ± 0.118; 95% CI: 2.770, 3.264), in CDM, F(1,20) = 4.436, p = .049, with a strong effect size, partial η2 = 0.198."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does feedback after a simulated conversation add to what the conversation alone teaches?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **7 distinct studies** (5 causal, 2 review), `q2`–`q3`, 3 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Jiang Juming 2026](https://doi.org/10.2196/82756) | q2 · review · r3 | i? | this claim |
+| [Brügge Emilia 2024](https://doi.org/10.1186/s12909-024-06399-7) | q2 · causal · r2 | i3 | this claim |
+| [Alexander Borg 2026](https://doi.org/10.2196/90368) | q2 · causal · r2 | i2 | [Medical students given AI-generated feedback after social robotic virtual patient interact](ai-feedback-sari-improves-total-osce.md) (supports) |
+| [Qureshi Ayesha Aleem 2020](https://doi.org/10.1186/s12909-019-1914-2) | q2 · causal · r2 | i3 | [Verbal feedback from trained simulated patients significantly improves the OSCE communicat](sp-feedback-improves-clerkship-communication-skills.md) (supports) |
+| [Anqi Li 2026](https://doi.org/10.48550/arxiv.2602.21638) | q3 · causal · r1 | i? | [AI-generated feedback significantly improves counselors' responses to client resistance in](ai-feedback-improves-counselor-responses-experiment.md) (supports) |
+| [Gilbert Valentin 2026](https://doi.org/10.1186/s12909-026-08804-9) | q3 · review · r3 | i? | [Feedback in AI-VP training shows a differential corrective effect for learners with low ba](adaptive-feedback-low-baseline-empathy.md) (qualifies) |
+| [Phillips Anna C. 2017](https://doi.org/10.1186/s12909-017-0973-5) | q2 · causal · r1 | i? | [Optional video feedback added no apparent benefit to satisfaction, confidence, preparednes](optional-video-feedback-no-added-benefit.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

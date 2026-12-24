@@ -22,7 +22,7 @@ sources:
 # Self-Regulated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 362 claims (185 for, 162 mixed, 15 against) · 273 studies (90 causal, 79 associational, 34 review, 24 quant-synthesis, 18 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 68 of 273 report an effect size · 338 claims rest on one study
+> **Evidence** · 362 claims (185 for, 162 mixed, 15 against) · 274 studies (91 causal, 79 associational, 34 review, 24 quant-synthesis, 18 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 68 of 274 report an effect size · 337 claims rest on one study
 
 ## Description
 Self-Regulated Learning (SRL) explains learning as a cyclical process in which learners set goals, choose strategies, monitor progress, and reflect on outcomes in order to improve later performance. Rather than treating learning as passive reception, SRL emphasizes that effective learners actively manage attention, effort, strategy use, and feedback across time.
@@ -251,7 +251,7 @@ A second, complementary formulation comes from clinical and addiction-behavior r
 - [Perceived mental effort serves as a cue for monitoring judgments, which mediate the effort–outcome relation (David et al., 2024 meta-analysis)](../claims/david-2024-effort-cue-monitoring-meta-analysis.md) [+W] — attached 2026-10-21 from de Bruin et al. (2025), which proposed "The Effort Monitoring and Regulation (EMR) model integrates self-regulated learning and cognitive load theory".
 - [Negative performance feedback raises expected future mental effort and affects perceived effort and willingness to invest effort via challenge and threat (van Gog et al., 2024)](../claims/feedback-valence-affects-effort-via-challenge-threat.md) [+W] — attached 2026-10-21 from de Bruin et al. (2025), which proposed "The Effort Monitoring and Regulation (EMR) model integrates self-regulated learning and cognitive load theory".
 - [Process mining shows VM conditions exhibit unique reasoning–self-regulation sequences and self-loops absent in the control condition](../claims/process-mining-vm-sequences-selfloops.md) [~W]
-- [Training a cognitive learning strategy together with metacognitive regulation gives preliminary evidence of far transfer to effort regulation (Wirth et al., 2025)](../claims/far-metacognitive-transfer-effort-regulation.md) [+W]
+- [Training a cognitive learning strategy together with metacognitive regulation gives preliminary evidence of far transfer to effort regulation (Wirth et al., 2025)](../claims/far-transfer-metacognitive-regulation-mental-effort.md) [+W]
 - [General pre-warnings mostly show null effects, but monitoring with susceptibility feedback reduces susceptibility](../claims/pre-warnings-null-effects-susceptibility-feedback-effective.md) [+W]
 - [EF explains substantial achievement variance (about 20–60% in school children) while SRL shows positive but low-effect-size relations to achievement](../claims/ef-achievement-variance-srl-low-effect.md) [~W]
 - [EF longitudinally predicts later SRL in children, supporting the notion that EF predicts SRL but not vice versa](../claims/ef-predicts-srl-longitudinally.md) [~W]

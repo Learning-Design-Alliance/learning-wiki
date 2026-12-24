@@ -44,7 +44,7 @@ The article's synthesis of research on dual coding theory in education reports t
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does having learners form mental images of the material (imagery for text, the keyword mnemonic) improve learning, for whom, and how does it compare with other study techniques?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **9 distinct studies** (5 review, 3 causal, 1 quant-synthesis), `q2`–`q3`, 3 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does having learners form mental images of the material (imagery for text, the keyword mnemonic) improve learning, for whom, and how does it compare with other study techniques?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **11 distinct studies** (5 review, 5 causal, 1 quant-synthesis), `q2`–`q3`, 4 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -57,6 +57,8 @@ The article's synthesis of research on dual coding theory in education reports t
 | [Jaeger et al. 2024](https://doi.org/10.3758/s13421-024-01671-z) | q3 · causal · r2 | i3 · large effect in favour of imagery, d = 0.89 on associative memory in Experiment 1 | [Retrieval practice beat concept mapping and imagery strategies in experiments one review r](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) (counts against) |
 | [Kalyuga 2003](https://doi.org/10.1207/s15326985ep3801_4) | q2 · review · r2 | i? | [The review reports that the isolated-elements mixed instructional method benefits novices ](expertise-reversal-isolated-elements-and-imagination-review.md) (qualifies) |
 | darch-simpson-1990 | q3 · causal · r2 | i3 | [Spelling Mastery produced statistically significant positive effects on all three writing ](spelling-mastery-significant-vs-visual-imagery.md) (counts against) |
+| [Richardson 1998](https://doi.org/10.3758/bf03208837) | q3 · causal · r1 | i? | [Imagery instructions substantially improve paired-associate recall of common concrete noun](imagery-instructions-improve-paired-associate-recall.md) (supports) |
+| [von der Linden et al. 2015](https://doi.org/10.14786/flr.v3i4.196) | q3 · causal · r2 | i2 | [A short visual-imagery strategy training improves paired-associate recognition performance](strategy-training-improves-recognition-performance.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -64,7 +66,7 @@ The article's synthesis of research on dual coding theory in education reports t
 
 ## Related Claims
 - [Adding relevant pictures or graphics to text improves learning from it, with a small pooled effect on reading comprehension, though whether dual coding explains the benefit is disputed](dual-coding-improves-learning.md) — a narrower finding that bears on this claim
-- [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — a narrower finding that bears on this claim
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — a narrower finding that bears on this claim
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — a narrower finding that bears on this claim
 - [Concept mapping improves learning over most comparison conditions by a moderate average amount, but not over time-matched retrieval practice](concept-mapping-improves-learning.md) — related
 - [Mnemonic Instruction Improves Recall For Students With Disabilities](mnemonic-instruction-improves-recall-for-students-with-disabilities.md) — a narrower finding that bears on this claim

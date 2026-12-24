@@ -17,7 +17,7 @@ sources:
 # Decision-tree chatbot 'Cell' built on the Chatfuel platform for structured quiz reminders and guided practice
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A rule-based educational chatbot deployed on Facebook Messenger via the no-code platform Chatfuel, used with experimental cohorts from 2019 to 2022. It "presents predefined options, automates reminders, and guides learners through fixed interaction flows", including a humorous character named "Cell" with memes, persuasive notifications, a scoring gamification element, and multimedia content. Weekly it sent reminders for a voluntary ten-question quiz reviewing the prior week's topic.
@@ -37,7 +37,7 @@ A rule-based educational chatbot deployed on Facebook Messenger via the no-code 
 - reinforcing Excel data-processing knowledge through structured quizzes and practice
 
 ### Claims
-- [Decision Tree Chatbot No Significant Achievement Gain](../claims/decision-tree-chatbot-no-significant-achievement-gain.md) [+M]
+- [Decision Tree Chatbot No Significant Achievement Gain](../claims/decision-tree-chatbot-no-significant-achievement-difference.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

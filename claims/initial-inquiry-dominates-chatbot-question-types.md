@@ -61,6 +61,23 @@ Within the Follow-Up Inquiry macro-category (26.4%, n = 746), the most common be
 
 > "Behaviors reflecting explicit self-correction or critique, such as Doubt (3.4%, n = 97) and Extend (3.8%, n = 106), were considerably less frequent."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Left to themselves, do students mostly paste in questions and take the first answer rather than refine and check?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (3 causal, 2 associational, 2 qualitative, 1 design), `q1`–`q3`, 0 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Yuan-Hsuan Lee and Jiun-Yu Wu 2026](https://doi.org/10.1186/s41239-026-00615-8) | q2 · associational · r2 | i? | this claim |
+| [Alexandre Clin Deffarges 2026](https://doi.org/10.48550/arxiv.2609.00584) | q2 · causal · r2 | i? | [Most unrestricted-mode interactions were direct answer retrieval: 52.9% of exercise intera](unrestricted-mode-answer-retrieval-copy-paste.md) (supports) |
+| [Lars Krupp 2024](https://doi.org/10.3233/faia240195) | q1 · causal · r1 | i? | [Copy & paste was the most used interaction strategy with ChatGPT, and 62% of final answers](copy-paste-dominant-chatgpt-strategy.md) (supports) |
+| [Bastani Hamsa 2025](https://doi.org/10.1073/pnas.2422633122) | q2 / q3 · causal · r3 | i? | [Students mostly asked standard GPT-4 for answers rather than engaging with the material, w](gpt-base-crutch-mechanism.md) (supports) |
+| [Saadet Korucu-Kış 2026](https://doi.org/10.1007/s11251-026-09783-6) | q1 · qualitative · r2 | i? | [Four of eleven pre-service EFL teachers described refining their ChatGPT prompts over time](chatgpt-inquiry-based-learning-pattern.md) (supports) |
+| [Taylor A. W. R. 2026](https://doi.org/10.1111/tct.70360) | q2 · qualitative · r3 | i? | [Students rarely cross-check ChatGPT outputs, and use it most on topics where they have lea](students-rarely-cross-check-chatgpt-errors.md) (supports) |
+| [Kenzhebayeva Z 2026](https://doi.org/10.3389/feduc.2026.1905781) | q2 · design · r2 | i? | [Students' critical examination of AI-generated outputs increased across learning cycles, t](critical-evaluation-of-ai-outputs-increased-unevenly.md) (qualifies) |
+| [Youjie Chen 2026](https://doi.org/10.48550/arxiv.2602.00447) | q2 · associational · r2 | i? | [Shallow, copy-pasting engagement occurred but was not the dominant mode of GenAI Tutor use](shallow-engagement-not-dominant-mode.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

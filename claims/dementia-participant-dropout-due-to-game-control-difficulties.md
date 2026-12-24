@@ -43,8 +43,9 @@ Sample description from the Method section of this pretest–posttest pilot stud
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Hardware and software problems including small screens and system crashes hinder mLearning](hardware-software-problems-hinder-mlearning.md) — the general claim this finding bears on, with the studies behind it
 - [Significant multivariate pre-post changes occurred only in participants without dementia; in the dementia group changes were not significant, though observed power was low and the effect size was high](multivariate-changes-only-in-healthy-group.md) — related
 - [Older adults with mild dementia showed worse baseline cognitive performance than healthy older adults on most measures, though two d2 attention indices were significantly better in the dementia group](mild-dementia-worse-baseline-cognition-two-d2-indices-better.md) — related
 - [Nearly half of enrolled adolescents did not engage with the game, mainly because of technical problems, and dropouts were older and less skilled at recognizing automatic thoughts](silver-nonengagement-technical-problems.md) — a narrower finding that bears on this claim

@@ -62,8 +62,9 @@ In the same case study, the comparison groups' paired-problem performance is rep
 
 ## Discussion
 
-
 ## Related Claims
+
+- [All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations](tutorials-beat-traditional-recitations.md) — the general claim this finding bears on, with the studies behind it
 - [In the interview study, it was common for students unable to solve a symbolic problem to find their earlier mistakes and easily reach the correct answer when given the numeric version immediately afterward](symbolic-failure-numeric-success-interviews.md) — related
 - [Think-aloud interviews show students superficially map principles from the solved problem to the quiz problem without checking the governing conditions or planning a solution](superficial-mapping-without-applicability-conditions.md) — related
 - [After working through a video tutorial, all eight interviewed students set up a similar three-box problem correctly, though some still doubted that the boxes push on each other equally](post-tutorial-near-far-transfer-success.md) — related

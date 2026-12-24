@@ -43,8 +43,9 @@ Experiment 2 randomly assigned 100 undergraduates to Hi Massers (9 problems) or 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one 1929 experiment described in a review, learners given extra study trials after mastery recalled more after a delay, and more so with more extra trials](overlearning-improves-long-term-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Spacers and Massers show no reliable difference on a mathematics test one week after learning](no-spacing-effect-one-week-retention-math.md) — related
 - [Test scores decline between one and four weeks regardless of practice amount in Experiment 2](retention-interval-decline-exp2.md) — related
 - [Doubling the number of same-kind problems worked in one practice session did not raise one-week test scores on a newly learned mathematics procedure](extra-massed-math-practice-no-test-benefit.md) — possibly the same claim (merge candidate)

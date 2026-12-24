@@ -63,8 +63,9 @@ Descriptive analysis of receptive form posttest percentages: version 1 learned 2
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learners pick up a small share of unknown words from reading, and words met more often tend to be learned more often](vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts.md) — the general claim this finding bears on, with the studies behind it
 - [Collocations can be learned incidentally through reading while listening to a graded reader, with significant pretest-to-posttest gains in receptive knowledge of form](collocations-learned-incidentally-reading-while-listening.md) — a narrower finding that bears on this claim
 - [The number of encounters with collocations has a positive effect on incidental learning, with version 15 significantly higher than all other versions on all four posttests](encounter-frequency-positive-effect-collocation-learning.md) — a narrower finding that bears on this claim
 - [Productive knowledge of collocation form is harder to gain than receptive knowledge, and greater than 15 encounters may often be necessary for effective productive form learning](productive-collocation-form-harder-than-receptive.md) — related

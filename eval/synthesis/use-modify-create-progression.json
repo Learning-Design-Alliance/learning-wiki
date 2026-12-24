@@ -1,0 +1,66 @@
+{
+  "principle": "patterns/use-modify-create-progression",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "teaching-each-trajectory-level-beats-skipping-to-target",
+      "question": "Should learners work up through easier versions of a task, or start at full complexity?",
+      "members": [
+        [
+          "trajectory-order-beats-reverse-order-length-kindergarten",
+          "+"
+        ],
+        [
+          "progressive-learning-improves-endoscopy-simulation-skills",
+          "+"
+        ],
+        [
+          "model-progression-complexity-boundary",
+          "~"
+        ],
+        [
+          "high-complexity-faster-immediate-performance",
+          "-"
+        ],
+        [
+          "constantly-high-complexity-improves-posttest-performance",
+          "-"
+        ],
+        [
+          "prerequisite-practice-helps-only-pc-order",
+          "~"
+        ],
+        [
+          "rigorous-sequence-studies-support-hierarchies",
+          "+"
+        ],
+        [
+          "prerequisite-before-criterion-order-advantage",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "problem-posing-positive-effect-skill-based",
+      "question": "Does having learners make or change problems themselves improve their problem solving?",
+      "members": [
+        [
+          "problem-posing-better-than-conventional",
+          "+"
+        ],
+        [
+          "comps-problem-posing-improves-solving-and-posing-learning-disabilities",
+          "+"
+        ],
+        [
+          "problem-modders-outperform-on-student-sourced-exam",
+          "~"
+        ],
+        [
+          "pp-model-no-significant-achievement-effect",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

@@ -45,6 +45,8 @@ Randomized interventional cadaveric study of 24 Internal Medicine and Family Med
 Problems in the article itself, found on checking this page against it: Counts of injection outcomes in the results text (11 accurate, 9 bordering, 13 complete misses) add to 33, not 24; Table 2 percentages imply 8 complete misses.
 
 ## Related Claims
+
+- [In one experiment with 18 class sections (256 undergraduates), computer-based lesson versions that included practice with feedback produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Simulation training raises primary care physicians' post-testing self-confidence in subacromial injection more than lecture and video alone](simulation-training-raises-injection-self-confidence.md) — related
 - [Simulated cadaver practice does not significantly improve observed injection technique scores over lecture and video alone](no-technique-score-difference-simulation.md) — related
 - [Clinician training level shows no clear correlation with subacromial injection accuracy](training-level-no-accuracy-correlation.md) — related

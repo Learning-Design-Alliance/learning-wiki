@@ -43,8 +43,9 @@ Performance and BW-action analysis of the 168 completers showed the BWE-only gro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Worked examples benefit learning even compared to tutored problem solving with on-demand guidance, indicating the effect is not an artefact of weak control conditions](worked-examples-beat-tutored-problem-solving.md) — the general claim this finding bears on, with the studies behind it
 - [Students trained with both backward worked examples and backward problem solving significantly outperformed control and BWE-only students on posttest problem scores](bwe-bps-training-improves-posttest-problem-scores.md) — related
 - [The BWE+BPS group constructed significantly shorter solutions than the other groups in only two posttest problems](bwe-bps-shorter-solutions-problem-dependent.md) — related
 - [Training-level test problem scores were only marginally associated with training treatment (p=0.0563), with the BWE+BPS group scoring lower early in training](training-level-score-association-marginal.md) — related

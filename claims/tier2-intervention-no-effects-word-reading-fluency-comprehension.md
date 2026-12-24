@@ -43,11 +43,12 @@ Random effects ANCOVA models on six pre-post measures (TOWRE SWE and PDE, WJ III
 
 ## Discussion
 
-
 ## Learner Variables
 - [Decoding](../learner-variables/decoding.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Tier 2 type reading interventions in grades K-3 show a moderate positive effect on standardized measures of foundational reading skills (mean ES = 0.49)](tier2-standardized-foundational-skills-effect.md) — the general claim this finding bears on, with the studies behind it
 - [No statistically significant treatment differences on the other measured reading outcomes (Word Attack, TOSREC, TOWRE sight words, WJ-III Passage Comprehension, AIMSweb Mazes); the TOWRE Phonemic Decoding advantage did not survive multiple-comparison correction](grade8-reading-no-significant-differences-other-outcomes.md) — possibly the same claim (merge candidate)
 - [Treated inadequate responders also outperform comparison students on standardized word identification (Hedge's g = 0.49)](grade8-intensive-reading-word-identification-gain.md) — reports the opposite
 - [No statistically significant group differences on untimed word reading, word attack, or passage comprehension measures, though a small effect favored treatment on passage comprehension](no-significant-untimed-reading-measure-differences.md) — a narrower finding that bears on this claim

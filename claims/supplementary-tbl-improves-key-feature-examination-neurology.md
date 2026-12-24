@@ -47,7 +47,7 @@ Static-group comparison in one neurology course: 11 voluntary TBL participants v
 
 ## Related Claims
 - [Participants of a voluntary key-feature examination did not differ significantly in course-examination performance from the rest of the cohort](kfp-participants-mcq-performance-comparable-to-cohort.md) — related
-- [Effects of TBL on clinical decision-making and clinical reasoning are mixed across studies and seminar topics](tbl-clinical-decision-making-mixed-effects.md) — possibly the same claim (merge candidate)
+- [In one study, team-based learning improves neurological clinical reasoning more than interactive lectures in one seminar but not in another](tbl-clinical-decision-making-mixed-effects.md) — possibly the same claim (merge candidate)
 - [A supplementary TBL class produced no significant difference in multiple-choice examination scores of factual and conceptual knowledge](supplementary-tbl-no-mcq-knowledge-difference.md) — related
 - [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — a broader claim this one bears on
 - [Script concordance test performance rose significantly from pre-test to post-test in fourth-year medical students in one uncontrolled pre-post study of a team-based learning course on clinical symptoms](sct-performance-improves-after-tbl-clinical-reasoning.md) — related

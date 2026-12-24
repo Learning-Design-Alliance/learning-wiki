@@ -62,11 +62,12 @@ Same coded-comment analysis; externalisations also showed a significant differen
 
 ## Discussion
 
-
 ## Learner Variables
 - [Collaboration](../learner-variables/collaboration.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [CSCL scripts have a medium significant positive effect on collaboration skills compared to unstructured collaborative learning](cscl-scripts-medium-positive-collaboration-skills-effect.md) — the general claim this finding bears on, with the studies behind it
 - [A collaboration script increases references to CRM heuristics in collaborative elaboration during simulation-based training](collaboration-script-increases-collaborative-crm-content.md) — related
 - [A collaboration script during observational phases of simulation-based training increases medical students' individual elaboration of CRM heuristics](collaboration-script-increases-individual-crm-elaboration.md) — related
 - [An individual preparation phase yields significantly more integration-oriented and conflict-oriented consensus building and less externalisation and non-task talk in the social dimension](wip-more-integration-conflict-consensus.md) — related

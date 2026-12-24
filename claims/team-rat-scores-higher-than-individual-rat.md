@@ -45,7 +45,7 @@ Within-student comparison, with no control group, in two sections of a junior/se
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does the team readiness test raise scores above the individual one?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 causal, 1 design, 1 associational), `q1`–`q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does the team readiness test raise scores above the individual one?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **13 distinct studies** (7 causal, 3 design, 1 associational, 1 quant-synthesis, 1 review), `q1`–`q3`, 2 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -53,6 +53,15 @@ Within-student comparison, with no control group, in two sections of a junior/se
 | [Cynthia J. Miller 2015](https://doi.org/10.5430/wje.v5n4p1) | q2 · causal · r1 | i? | [In both TBL formats, tRAT and iSAT scores significantly improve over preceding iRAT scores](tbl-trat-isat-improve-over-irat.md) (supports) |
 | [Bell 2022](https://doi.org/10.29333/iji.2022.15142a) | q1 · associational · r1 | i? | [Students' IRAT scores were consistently poorer than their TRAT scores, suggesting team col](trat-scores-exceed-irat-scores.md) (supports) |
 | [Ngoc Lan Duong Thi 2025](https://doi.org/10.1371/journal.pone.0323656) | q2 · causal · r1 | i? | [Students' IRAT scores were consistently poorer than their TRAT scores, suggesting team col](trat-scores-exceed-irat-scores.md) (supports) |
+| [Ngoc Phan Nguyen 2020](https://doi.org/10.1186/s12909-020-02139-9) | q3 · quant-synthesis · r2 | i3 | [Students in healthcare-professions TBL achieve significantly higher GRAT scores than IRAT ](grat-scores-higher-than-irat-tbl-meta-analysis.md) (supports) |
+| [Sheader Elizabeth 2026](https://doi.org/10.1186/s12909-026-09612-x) | q3 · causal · r1 | i? | [Students consistently scored higher on the tRAT than on the iRAT across all themes, reflec](tbl-trat-exceeds-irat-across-themes.md) (supports) |
+| [Hassan Ahmed Nour Eldin 2026](https://doi.org/10.1186/s12909-026-09732-4) | q3 · causal · r1 | i? | [Team-based readiness assurance test scores significantly exceeded individual readiness ass](t-rat-exceeds-i-rat-interdisciplinary-tbl.md) (supports) |
+| [Tan Nigel CK 2011](https://doi.org/10.1186/1472-6920-11-91) | q1 · causal · r2 | i? | [Team-based readiness assurance test scores significantly exceeded individual readiness ass](t-rat-exceeds-i-rat-interdisciplinary-tbl.md) (supports) |
+| [Alizadeh Maryam 2025](https://doi.org/10.1186/s12910-025-01329-8) | q3 · review · r2 | i? | [In TBL ethics courses, teams scored higher on group readiness assurance tests than individ](tbl-grat-outperforms-irat.md) (supports) |
+| [Donkin Rebecca 2026](https://doi.org/10.1186/s12909-026-10391-8) | q2 · design · r2 | i? | [Team readiness assurance test scores significantly exceed individual readiness assurance t](trat-significantly-higher-than-irat.md) (supports) |
+| [Burgess A 2020](https://doi.org/10.1186/s12909-020-02024-5) | q3 · design · r2 | i? | [Team readiness assurance test (TRAT) scores are significantly higher than individual readi](tbl-trat-scores-significantly-higher-than-irat.md) (supports) |
+| [Wagner-Menghin M. 2026](https://doi.org/10.1080/10872981.2026.2694189) | q2 · causal · r2 | i? | [Team composition does not affect knowledge gain from iRAT to tRAT; the assembly bonus effe](assembly-bonus-effect-in-unfamiliar-teams.md) (supports) |
+| [Kwan Connie Ching-Yin 2025](https://doi.org/10.1186/s12909-025-07721-7) | q1 · causal · r1 | i3 | [Final-year SLP students scored higher on a six-item infant feeding observation quiz when t](tbl-sbl-clinic-knowledge-gain-whole-class.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

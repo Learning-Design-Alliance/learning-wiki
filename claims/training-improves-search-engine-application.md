@@ -43,7 +43,8 @@ Paired samples test on the 90-student cohort showed search and meta-search engin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a randomised experiment with 90 undergraduates, post-test scores on library searching differed among a tutorial, a screencast and a no-instruction control group](online-tutorials-outperform-control-database-searching.md) — the general claim this finding bears on, with the studies behind it
 - [Students' competency scores concerning search strategy design and conducting a search rose from pre-test to post-test in one uncontrolled pre-post study](training-improves-search-strategy-design.md) — related
 - [CHW trainees rated their confidence in applying MI skills higher after a one-day MI lecture and simulation training than before it (single group, no comparison)](simulation-mi-training-increases-chw-confidence-applying-mi-skills.md) — related

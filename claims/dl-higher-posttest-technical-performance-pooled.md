@@ -60,10 +60,31 @@ Ratio-of-means analysis as an alternative effect size for the same pooled compar
 
 > "A complementary ROM analysis (Fig. 2B) yielded an overall ROM of 0.96 (95% CI 0.93 to 1.00), indicating approximately 4% higher technical performance scores in the DL group."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does practice on a physical model or box trainer build more hands-on skill than practice on a virtual reality simulator?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **11 distinct studies** (6 causal, 3 quant-synthesis, 2 review), `q1`–`q3`, 2 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Castillo-Flores Samy 2026](https://doi.org/10.1007/s00464-026-13459-0) | q3 · quant-synthesis · r3 | i? | this claim |
+| [EL-Andari R 2023](https://doi.org/10.1503/cjs.017921) | q2 · review · r2 | i? | [In a randomized trial of robotic mitral annuloplasty training, wet-laboratory, dry-laborat](valdis-robotic-sbt-group-differences.md) (supports) |
+| [Hottmann NM  2025](https://doi.org/10.1111/vsu.14201) | q3 · causal · r1 | i? | [In a small trial, box-trained students matched VR-trained students on three of four VR tas](box-skills-transferred-to-vr-not-vice-versa.md) (supports) |
+| [Barlocco De La Vega S 2025](https://doi.org/10.3352/jeehp.2025.22.15) | q3 · causal · r2 | i? | [Manikin-based training produced greater and more guideline-aligned chest compression depth](manikin-greater-compression-depth-than-mr.md) (supports) |
+| [Jiang N 2024](https://doi.org/10.2196/56195) | q3 · quant-synthesis · r3 | i2 | [Virtual simulations are less effective than mannequins or real persons for procedural skil](vs-less-effective-procedural-skills-nursing.md) (qualifies) |
+| [Shakir T 2026](https://doi.org/10.1007/s11701-026-03633-w) | q2 · review · r3 | i? | [VR-enhanced basic robotic skills training sometimes required more training repetitions tha](vr-training-more-repetitions-to-proficiency.md) (supports) |
+| Abeer William 2016 | q1 · causal · r1 | i? | [Prior studies cited in the article report mixed results on virtual reality simulators for ](mixed-prior-evidence-vrs-versus-traditional-training.md) (qualifies) |
+| [Humm Gemma; Mohan Helen Peter; Fleming Christina; Harries Rhiannon; Wood Christopher; Dawas Khaled; Stoyanov Danail; Lovat Laurence B 2022](https://doi.org/10.1093/bjsopen/zrac086) | q3 · quant-synthesis · r3 | i? | [No significant differences found between virtual reality training and simulation training ](vrt-versus-st-no-significant-difference.md) (counts against) |
+| [Han Shaoyu 2026](https://doi.org/10.1186/s12909-026-09801-8) | q3 · causal · r2 | i3 | [VR-based training leads to significantly higher final thoracentesis procedural scores than](vr-training-improves-thoracentesis-final-scores.md) (counts against) |
+| [Zhang Yunyun 2026](https://doi.org/10.1186/s12909-026-09576-y) | q3 · causal · r2 | i? | [VR-based training yields higher objective structured endoscopic skills scores than model s](vr-training-higher-endoscopic-skills-scores.md) (counts against) |
+| [Kermanian Fatemeh 2026](https://doi.org/10.1186/s12909-026-09854-9) | q3 · causal · r2 | i? | [VR simulation training produces higher DOPS procedural skill scores than real-patient or m](vr-training-higher-dops-ecg-lead-placement.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
 - [RCTs show no significant VR versus dry lab difference in post-test technical performance, while NRCTs favor dry lab](vr-dl-technical-performance-rct-nrct-subgroups.md) — related
 - [Task completion time is similar between VR- and dry lab-trained participants](vr-dl-similar-task-completion-time.md) — related
 - [Studies not poolable in the meta-analysis showed broadly similar VR–DL improvement on kinematic indicators, but one reported substantially higher performance after physical simulation](vr-dl-qualitative-synthesis-choksi-romano.md) — related

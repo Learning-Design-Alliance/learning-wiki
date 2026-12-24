@@ -44,8 +44,9 @@ The review reports, citing one included study, that high achievers benefited fro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [CPS benefited low-achievers significantly more than IPS on problem-solving, closing the gap with high-achievers, while high-achievers gained equally from both](cps-benefits-low-achievers-closing-gap.md) — reports the opposite
 - [CPS and IPS raised electromagnetism concept-test performance equally, so CPS's advantage was specific to problem-solving performance](cps-ips-equal-concept-test-gains.md) — related
 - [Eighth graders in a CPS group outperformed those in an IPS group on physics problem solving, with CPS narrowing high–low achievement gaps](cps-outperformed-ips-problem-solving-gap.md) — reports the opposite

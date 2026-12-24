@@ -43,8 +43,9 @@ Regression models of the exam scores of 134 students across three semesters, wit
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Both preclass (g = 0.186) and postclass (g = 0.536) quizzes enhance learning, with postclass quizzes more effective; benefits increase with treatment duration.](postclass-quizzes-and-longer-duration-larger-gains.md) — the general claim this finding bears on, with the studies behind it
 - [IRAT performance shows a stronger association with final exam performance than TRAT performance does](irat-stronger-final-exam-association-than-trat.md) — related
 - [IRAT scores correlate low-to-moderately and significantly with pharmacy calculations lecture assessment scores](irat-low-moderate-correlation-lecture-assessments.md) — related
 - [TRAT scores mostly correlate weakly with lecture assessment scores, with significant correlations for only two of the eight topics](trat-weak-correlation-lecture-assessments.md) — related

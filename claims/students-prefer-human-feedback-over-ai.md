@@ -42,6 +42,22 @@ This is the article's background summary of earlier studies, not a finding from 
 
 > "Across various contexts, students perceive feedback from instructors as significantly more useful, helpful, trustworthy, and genuine than feedback from AI (Er et al., 2024; Henderson et al., 2025; Le et al., 2025)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners rate feedback from an AI as highly as feedback from a person?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (3 associational, 3 causal, 1 review), `q2`–`q3`, 1 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Pozdniakov 2026](https://doi.org/10.1016/j.compedu.2026.105591) | q2 · associational · r2 | i? | this claim |
+| [Winstone 2026](https://doi.org/10.1080/02602938.2026.2643333) | q2 · review · r2 | i? | [Students rate human-generated feedback as superior to AI-generated feedback in quality, he](human-feedback-rated-superior-to-ai-feedback.md) (supports) |
+| [Er 2024](https://doi.org/10.1111/bjet.13558) | q3 · causal · r1 | i? | [Students perceived instructor feedback as significantly more useful than AI-generated feed](instructor-feedback-perceived-more-useful-than-ai-feedback.md) (supports) |
+| [Jacobsen 2025](https://doi.org/10.48550/arxiv.2507.16013) | q3 · causal · r2 | i? | [LLM-generated feedback was rated as fairer, more useful and more acceptable when perceived](llm-feedback-rated-higher-when-ascribed-human.md) (supports) |
+| [Reza Farzi 2026](https://doi.org/10.18192/olbij.v15i1.7773) | q2 · associational · r1 | i? | [First-year EAP students prefer a hybrid feedback model combining AI-generated comments wit](students-prefer-hybrid-ai-instructor-feedback.md) (qualifies) |
+| [Alpay Suha 2025](https://doi.org/10.1186/s12909-025-08358-2) | q2 · associational · r1 | i? | [Students rated expert feedback higher than AI feedback on educational contribution, clinic](students-rate-expert-feedback-higher-not-significant.md) (qualifies) |
+| [Yilmaz 2026](https://doi.org/10.1186/s41239-026-00592-y) | q3 · causal · r2 | i2 | [Under blind conditions, students rated GenAI feedback more positively than tutor-generated](genai-feedback-rated-higher-genuineness-blind.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

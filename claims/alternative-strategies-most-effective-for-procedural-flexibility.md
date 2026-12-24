@@ -43,6 +43,23 @@ The guide's own synthesis of the studies supporting Recommendation 3, stated in 
 
 > "most of the supporting evidence for Recom- mendation 3 suggested that the practices in this recommendation are most effective in improving procedural flexibility. The evidence linking Recommendation 3 to improvement in conceptual knowledge and procedural knowledge was not as strong."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does working with several solution methods make students more flexible and accurate in mathematics?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **8 distinct studies** (6 causal, 1 review, 1 quant-synthesis), `q2`–`q4`, 4 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Star 2015 | q2 · review · r3 | i? | this claim |
+| [Star 2009](https://doi.org/10.1016/j.jecp.2008.11.004) | q3 · causal · r2 | i2; i? | [Comparing alternative solution strategies yields greater procedural flexibility than seque](comparison-greater-flexibility-estimation.md) (supports); [Comparing solution strategies did not improve accuracy of computational estimates relative](comparison-no-procedural-knowledge-gain-estimation.md) (qualifies) |
+| Şen 2017 | q2 · causal · r1 | i? | [After being taught ratio problem strategies, sixth graders used a valid strategy in 81% of](strategy-teaching-increases-strategy-use-reduces-errors.md) (qualifies) |
+| [Alfieri et al. 2013](https://doi.org/10.1080/00461520.2013.775712) | q4 · quant-synthesis · r? | i2 · medium effect, d=0.50, 95% CI [.44, .56] | [Comparing cases side by side improves learning and transfer by a moderate average amount, ](comparing-contrasting-cases-improves-learning.md) (qualifies) |
+| [Gentner et al. 2003](https://doi.org/10.1037/0022-0663.95.2.393) | q3 · causal · r? | i? | [Comparing cases side by side improves learning and transfer by a moderate average amount, ](comparing-contrasting-cases-improves-learning.md) (qualifies) |
+| [Ziegler & Stern 2016](https://doi.org/10.1016/j.learninstruc.2015.09.006) | q3 · causal · r2 | i3 · large effect, d = 1.21 at one day, 0.94 at ten weeks | [Comparing cases side by side improves learning and transfer by a moderate average amount, ](comparing-contrasting-cases-improves-learning.md) (qualifies) |
+| [Rittle-Johnson & Star 2007](https://doi.org/10.1037/0022-0663.99.3.561) | q3 · causal · r? | i? | [Comparing cases side by side improves learning and transfer by a moderate average amount, ](comparing-contrasting-cases-improves-learning.md) (qualifies) |
+| [Ziegler & Stern 2014](https://doi.org/10.1016/j.learninstruc.2014.04.006) | q3 · causal · r2 | i2 · medium effect, d = 0.46 to 0.76 on transformation tests; i2 · medium effect, d = 0.53 at one week | [Comparing cases side by side improves learning and transfer by a moderate average amount, ](comparing-contrasting-cases-improves-learning.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 ## Learner Variables

@@ -44,7 +44,8 @@ Second matched study using propensity score matching to create a well-matched co
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher coaching raises student achievement on standardized tests by a pooled 0.18 SD across 31 causal studies](coaching-pooled-achievement-effect-0-18-sd.md) — the general claim this finding bears on, with the studies behind it
 - [Students of engage2learn teachers scored significantly higher on NWEA MAP than students of non-e2L teachers in the same schools and in comparison schools](e2l-teachers-students-higher-nwea-map.md) — related
 - [With ASSISTments, 6th graders scored slightly higher than matched comparison students (effect size 0.07), while 7th and 8th graders showed no significant difference](assistments-grade-6-differential-impact.md) — related

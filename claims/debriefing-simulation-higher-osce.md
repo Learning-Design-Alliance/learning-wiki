@@ -43,8 +43,9 @@ Post-course objective structured clinical examination comparison in the randomiz
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Debriefing-based scenario simulation produces higher practical skills scores in bone marrow aspiration training than traditional teaching](debriefing-simulation-higher-practical-skills.md) — related
 - [Debriefing-based scenario simulation produces higher posttest theoretical knowledge scores in bone marrow aspiration training than traditional teaching](debriefing-simulation-higher-theoretical-posttest.md) — related
 - [Theoretical knowledge and practical skills scores rose from pretest to posttest under both traditional teaching and debriefing-based simulation in bone marrow aspiration training](both-methods-improve-pre-post-bone-marrow.md) — related

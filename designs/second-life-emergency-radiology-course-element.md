@@ -37,7 +37,7 @@ A structured basic radiology course for Family Medicine residents delivered on a
 - Requesting and interpreting basic emergency radiographs (chest, abdominal, musculoskeletal) and imaging-based clinical decision-making
 
 ### Claims
-- [Second Life Radiology Course Knowledge Gains](../claims/second-life-radiology-course-knowledge-gains.md) [+M]
+- [Second Life Radiology Course Knowledge Gains](../claims/second-life-radiology-course-knowledge-gains.md) [+W]
 - Second Life Radiology Course Satisfaction [+M]
 
 ## Sequence

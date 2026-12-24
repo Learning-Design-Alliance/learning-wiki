@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learners with lower own confidence are more inclined to change their assumption in the face of disagreement
-description: Learners with lower own confidence are more inclined to change their assumption in the face of disagreement
+title: "When others disagreed, learners were more likely to change the answers they were less confident in"
+description: "When others disagreed, learners were more likely to change the answers they were less confident in"
 id: low-own-confidence-drives-assumption-change
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Learners with lower own confidence are more inclined to change their assumption in the face of disagreement
+# When others disagreed, learners were more likely to change the answers they were less confident in
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -53,4 +53,4 @@ Within-subject experiment testing hypothesis 1b with point-biserial rank correla
 - [Partner confidence does not significantly affect whether learners change their assumption in the face of disagreement](partner-confidence-no-effect-on-change.md) — related
 - [The more confident a learning partner's answers, the more competent the partner is perceived](partner-confidence-raises-perceived-competence.md) — related
 - [Perceived partner competence does not predict how often learners change the direction of their assumptions](perceived-competence-no-impact-on-adjustment.md) — related
-- [Answer switching during peer disagreement is driven by both one's own confidence and the partner's confidence](confidence-predicts-answer-switching.md) — a broader claim this one bears on
+- [When peers disagree, students are more likely to keep their answer when it is correct, when they are more confident and when their partner is less confident](confidence-predicts-answer-switching.md) — a broader claim this one bears on

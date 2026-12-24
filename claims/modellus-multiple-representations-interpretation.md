@@ -47,7 +47,7 @@ Reported classroom observation in the section on motion and parametric equations
 
 ## Related Claims
 - [Modellus activities surfaced specific student difficulties, such as defining direction angles in the navigation convention and choosing appropriate time steps](modellus-activity-identified-student-difficulties.md) — a broader claim this one bears on
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — a broader claim this one bears on
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — a broader claim this one bears on
 - [Students showed difficulties distinguishing vectors from their magnitudes and with radian-degree conversion during the circular motion modelling activities](student-difficulties-vector-magnitude-radian-conversion.md) — related
 - [Sensorimotor action supports learning when it makes concept-relevant relations easier to process](action-helps-when-concept-relevant-relations-easier.md) — a broader claim this one bears on
 - [The Reading in Four Voices task is designed to have students connect story values to a distance–time graph through both literacy and oracy](reading-four-voices-connects-story-and-graph.md) — related

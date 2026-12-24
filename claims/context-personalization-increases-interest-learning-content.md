@@ -65,6 +65,8 @@ Problems in the article itself, found on checking this page against it: Table 8 
 - [Motivation](../learner-variables/motivation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](personalized-problem-contexts-boost-engagement-grades-4-8.md) — the general claim this finding bears on, with the studies behind it
 - [Personalized math problems increase effort and performance, with the largest benefits for struggling students and those low in individual interest](personalized-math-problems-improve-performance.md) — related
 - [Free choice of activities increases performance, task interest, and persistence across ages and settings](montessori-free-choice-benefits-learning.md) — related
 - [UVIs are more effective when students generate their own examples of utility, invest more engagement, and are given choices](uvi-generated-examples-choice-moderators.md) — related

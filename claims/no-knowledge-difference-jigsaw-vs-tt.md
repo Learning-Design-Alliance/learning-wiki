@@ -43,8 +43,13 @@ In the randomised controlled trial (n = 47), the longitudinal regression model a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Jigsaw cooperative learning produces greater knowledge retention than lecture-based teaching in delayed testing](jigsaw-greater-retention-vietnam-mae.md) — the general claim this finding bears on, with the studies behind it
+
+- [The jigsaw classroom overall leads to positive effects, but findings vary depending on the academic subjects and psychosocial variables measured](jigsaw-overall-positive-effects-vary-by-subject-and-variable.md) — the general claim this finding bears on, with the studies behind it
+
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Both Jigsaw and traditional teaching significantly improve anatomy and physiology knowledge from baseline to post-intervention in higher-education nursing students](jigsaw-and-tt-improve-knowledge-post-intervention.md) — related
 - [Jigsaw students more often report the activity provided useful practice in oral presentation and communication](jigsaw-perceived-oral-presentation-practice.md) — related
 - [Knowledge gains from both Jigsaw and traditional teaching persist to three months, with a small decline from post-intervention](knowledge-retention-three-months-both-methods.md) — related

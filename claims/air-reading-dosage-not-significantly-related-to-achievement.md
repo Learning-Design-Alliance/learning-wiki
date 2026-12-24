@@ -48,6 +48,8 @@ Problems in the article itself, found on checking this page against it: The repo
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Tier 2 dosage and scheduling findings are mixed: more frequent kindergarten sessions helped, but first-grade studies found no outcome differences across 16-hour and 32-hour schedules](tier2-dosage-scheduling-mixed-findings.md) — the general claim this finding bears on, with the studies behind it
 - [Air Reading students outscored controls whether they attended 56 or more tutoring sessions (ES = +0.32) or fewer (ES = +0.26)](air-reading-dosage-related-to-gains.md) — related
 - [Students who received at least 24 hours of Air Tutors tutoring grew more on district benchmark tests than matched untutored students (effect sizes 0.13 and 0.33) but did not differ significantly on state tests](air-tutors-24-hour-dosage-benchmark-gains.md) — related
 - [In the prior 2025 evaluation, Air Tutors showed positive short-term benchmark gains at sufficient dosage but negative short-term statewide effects in the full sample](air-tutors-short-term-effects-varied-by-measure.md) — related

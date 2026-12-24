@@ -48,4 +48,4 @@ The review's qualitative synthesis of its cognitive-mechanisms topic concludes t
 - [A meta-analysis found a large pooled effect of the method of loci on immediate serial recall compared with rehearsal in adults (d = 0.88), but with strong publication bias and small-study effects](mol-large-effect-immediate-serial-recall-adults.md) — related
 - [The review concludes that effects of technology-enhanced learning are mediated by the learning activity facilitated by technology, via two mechanisms: enhancing the ICAP level and providing cognitive support](tel-effects-mediated-by-learning-activity.md) — related
 - [Procedural knowledge engaged through applying tasks is hypothesized to function as a cognitive bridge between domain-specific reasoning processes, pending empirical validation](procedural-knowledge-bridge-hypothesis.md) — related
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — related

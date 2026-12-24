@@ -1,0 +1,697 @@
+# Paas (1992): training with conventional, worked-out or completion problems in
+# basic statistics. One three-group randomised experiment, Dutch technical school.
+#
+# No standardised effect size and no SD is printed; the ANOVA results are recorded
+# with their F and MSe, and `effect_size` is unreported.
+#
+# The text layer garbles two things. "MSe" appears as "MSC", "MS," or "MSe" and is
+# written MSe in `statistic`. Table 2 (mean scores) runs apart: its rows read
+# "9.33.1", "11.1 7.7", "10.1 6.0", after the row labels Conventional, Worked,
+# Completion. They are read as near / far (9.3 / 3.1, 11.1 / 7.7, 10.1 / 6.0), which
+# agrees with the post hoc results in the text (worked best on near transfer,
+# conventional lowest on far). Tables 1 and 3 cannot be read with certainty and
+# their means are left out.
+
+schema_version: 2
+
+study:
+  key: paas-1992
+  citation: 'Paas, F. G. W. C. (1992). Training strategies for attaining transfer of problem-solving skill
+    in statistics: A cognitive-load approach. Journal of Educational Psychology, 84(4), 429–434.'
+  doi: 10.1037/0022-0663.84.4.429
+  design:
+    family: randomized-controlled-trial
+    design_detail: Three-group between-subjects experiment. Subjects were randomly assigned to one of
+      three computer-based training conditions and all were tested at the same time in one session. One-way
+      ANOVAs with Fisher post hoc comparisons at p < .05.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+- claim: conventional-lowest-transfer-scores-statistics
+  bearing: supports
+  anchor: paas-1992
+- claim: lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples
+  bearing: qualifies
+  anchor: paas-1992
+- claim: worked-examples-reduce-novice-search
+  bearing: qualifies
+  anchor: paas-1992
+
+evidence_base:
+  unit: participants
+  size:
+    value: 42
+    unit: participants
+  additional_sizes:
+  - value: 46
+    unit: participants
+    note: students who took part (45 male, 1 female), before 4 with incomplete computer records were left
+      out
+  population:
+    description: Students from two second-year classes of a secondary technical school (Middelbaar Technische
+      School) in Enschede, the Netherlands, taking part within a business administration course.
+    age_or_stage: 16-18 years of age
+    age:
+      unit: years
+      min: 16
+      max: 18
+  context:
+    setting: Computer-based training and test on MS-DOS computers in two adjoining classrooms, one computer
+      per student, in one session.
+    stakes: The transfer test was considered a formal school examination by the students.
+    content: 'Basic statistics: arithmetic mean, median and mode.'
+  arms:
+  - id: conventional
+    description: 'Conventional strategy: all 12 training problems had to be solved, including the 8 that
+      differed between conditions.'
+    size:
+      value: 13
+      unit: participants
+    elements:
+    - term: conventional problems
+    dose:
+      amount: 12
+      unit: training problems
+      detail: Four subsets of 3, each preceded by theory and an illustrative worked example; 8 condition-dependent
+        and 4 conventional problems
+    delivery:
+      grouping: individual
+      basis: stated
+  - id: worked
+    description: 'Worked strategy: the 8 condition-dependent problems were worked-out problems to study;
+      every third problem was conventional and had to be solved.'
+    size:
+      value: 14
+      unit: participants
+    elements:
+    - term: worked-out problems
+    dose:
+      amount: 12
+      unit: training problems
+      detail: 8 worked-out problems to study and 4 conventional problems to solve
+    delivery:
+      grouping: individual
+      basis: stated
+  - id: completion
+    description: 'Completion strategy: the 8 condition-dependent problems were partly worked-out problems
+      to complete; every third problem was conventional and had to be solved.'
+    size:
+      value: 15
+      unit: participants
+    elements:
+    - term: completion problems
+    dose:
+      amount: 12
+      unit: training problems
+      detail: 8 completion problems and 4 conventional problems to solve
+    delivery:
+      grouping: individual
+      basis: stated
+
+comparisons:
+- id: alternatives-vs-conventional
+  kind: between-groups
+  index_arm:
+  - worked
+  - completion
+  reference_arm: conventional
+  description: Omnibus one-way comparison of the three conditions, with Fisher post hoc comparisons between
+    pairs; worked and completion are the two alternatives to the conventional strategy.
+- id: completion-vs-conventional
+  kind: between-groups
+  index_arm: completion
+  reference_arm: conventional
+  description: Completion against conventional training; used where the worked condition could not make
+    the errors counted.
+- id: effort-scale
+  kind: none
+  description: A property of the mental-effort rating scale, not a contrast.
+
+observations:
+- id: transfer-total
+  sample:
+    value: 42
+    unit: participants
+  comparison_ref: alternatives-vs-conventional
+  outcome:
+    construct: Transfer of statistical problem-solving
+    source_language: the total number of problems answered correctly
+    measure: '24-problem test on arithmetic mean, median and mode: 12 near-transfer and 12 far-transfer
+      problems, 40 minutes at most, no feedback'
+    scale: number of problems correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: test immediately after the computer-based training, in the same session
+  result:
+    measure_type: other
+    statistic: F(2, 39) = 13.55, MSe = 10.57
+    p_value: <.001
+    model: One-way ANOVA over the three conditions
+    interpretation: 'Post hoc: the conventional condition scored lowest; worked and completion were at
+      the same high level.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The ANOVA performed on the transfer- test scores showed that the total number of problems
+    answered correctly differed across conditions, F(2, 39) = 13.55, p \< .001, MSC = 10.57. Multiple
+    comparisons showed that the ... conventional condition yielded the lowest scores.
+  source_location: Results, pp. 432-433
+- id: near-transfer
+  sample:
+    value: 42
+    unit: participants
+  comparison_ref: alternatives-vs-conventional
+  outcome:
+    construct: Near transfer of statistical problem-solving
+    source_language: near-transfer performance
+    measure: 12 near-transfer problems, which resembled the conventional training problems except for
+      specific values
+    scale: number correct, 0 to 12
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: test immediately after the computer-based training, in the same session
+  result:
+    measure_type: other
+    statistic: F(2, 39) = 6.17, MSe = 1.85
+    p_value: <.01
+    model: One-way ANOVA over the three conditions
+    interpretation: 'Post hoc: the worked condition was superior; conventional and completion did not
+      differ.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the near-transfer problems, F(2, 39) = 6.17, p \< .01, MSe = 1.85 ... Multiple comparisons
+    revealed superior near-transfer performance in the worked condition. Near-transfer performance in
+    the con- ventional and completion conditions did not differ.
+  source_location: Results, p. 433
+- id: far-transfer
+  sample:
+    value: 42
+    unit: participants
+  comparison_ref: alternatives-vs-conventional
+  outcome:
+    construct: Far transfer of statistical problem-solving
+    source_language: far-transfer performance
+    measure: 12 far-transfer problems with presentation formats unlike those in training, unstructured
+      data and different combinations of strategies
+    scale: number correct, 0 to 12
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: test immediately after the computer-based training, in the same session
+  result:
+    measure_type: other
+    statistic: F(2, 39) = 8.32, MSe = 8.87
+    p_value: <.001
+    model: One-way ANOVA over the three conditions
+    interpretation: 'Post hoc: conventional scored lower than worked and completion, which were at the
+      same high level.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the far-transfer problems, F(2, 39) = 8.32, p \< .001, MS, = 8.87. ... the scores in the
+    conven- tional condition were lower than the scores in the worked and completion conditions, which
+    were at the same high level.
+  source_location: Results, p. 433
+- id: mean-near-conventional
+  sample:
+    value: 13
+    unit: participants
+  arm_ref: conventional
+  outcome:
+    construct: Near transfer of statistical problem-solving
+    source_language: near-transfer performance
+    measure: 12 near-transfer problems, which resembled the conventional training problems except for
+      specific values
+    scale: number correct, 0 to 12
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: test immediately after the computer-based training, in the same session
+  result:
+    measure_type: mean
+    estimate: 9.3
+    unit: near-transfer problems correct, of 12
+    note: No SD is printed for this mean.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: Table 2 is split in the text layer; see the comment at the top of the file for
+    how its cells were assigned.
+  source_quote: 9.33.1 ... 11.1 7.7 ... 10.1 6.0
+  source_location: Table 2, p. 433
+- id: mean-far-conventional
+  sample:
+    value: 13
+    unit: participants
+  arm_ref: conventional
+  outcome:
+    construct: Far transfer of statistical problem-solving
+    source_language: far-transfer performance
+    measure: 12 far-transfer problems with presentation formats unlike those in training, unstructured
+      data and different combinations of strategies
+    scale: number correct, 0 to 12
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: test immediately after the computer-based training, in the same session
+  result:
+    measure_type: mean
+    estimate: 3.1
+    unit: far-transfer problems correct, of 12
+    note: No SD is printed for this mean.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: Table 2 is split in the text layer; see the comment at the top of the file for
+    how its cells were assigned.
+  source_quote: 9.33.1 ... 11.1 7.7 ... 10.1 6.0
+  source_location: Table 2, p. 433
+- id: mean-near-worked
+  sample:
+    value: 14
+    unit: participants
+  arm_ref: worked
+  outcome:
+    construct: Near transfer of statistical problem-solving
+    source_language: near-transfer performance
+    measure: 12 near-transfer problems, which resembled the conventional training problems except for
+      specific values
+    scale: number correct, 0 to 12
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: test immediately after the computer-based training, in the same session
+  result:
+    measure_type: mean
+    estimate: 11.1
+    unit: near-transfer problems correct, of 12
+    note: No SD is printed for this mean.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: Table 2 is split in the text layer; see the comment at the top of the file for
+    how its cells were assigned.
+  source_quote: 9.33.1 ... 11.1 7.7 ... 10.1 6.0
+  source_location: Table 2, p. 433
+- id: mean-far-worked
+  sample:
+    value: 14
+    unit: participants
+  arm_ref: worked
+  outcome:
+    construct: Far transfer of statistical problem-solving
+    source_language: far-transfer performance
+    measure: 12 far-transfer problems with presentation formats unlike those in training, unstructured
+      data and different combinations of strategies
+    scale: number correct, 0 to 12
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: test immediately after the computer-based training, in the same session
+  result:
+    measure_type: mean
+    estimate: 7.7
+    unit: far-transfer problems correct, of 12
+    note: No SD is printed for this mean.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: Table 2 is split in the text layer; see the comment at the top of the file for
+    how its cells were assigned.
+  source_quote: 9.33.1 ... 11.1 7.7 ... 10.1 6.0
+  source_location: Table 2, p. 433
+- id: mean-near-completion
+  sample:
+    value: 15
+    unit: participants
+  arm_ref: completion
+  outcome:
+    construct: Near transfer of statistical problem-solving
+    source_language: near-transfer performance
+    measure: 12 near-transfer problems, which resembled the conventional training problems except for
+      specific values
+    scale: number correct, 0 to 12
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: test immediately after the computer-based training, in the same session
+  result:
+    measure_type: mean
+    estimate: 10.1
+    unit: near-transfer problems correct, of 12
+    note: No SD is printed for this mean.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: Table 2 is split in the text layer; see the comment at the top of the file for
+    how its cells were assigned.
+  source_quote: 9.33.1 ... 11.1 7.7 ... 10.1 6.0
+  source_location: Table 2, p. 433
+- id: mean-far-completion
+  sample:
+    value: 15
+    unit: participants
+  arm_ref: completion
+  outcome:
+    construct: Far transfer of statistical problem-solving
+    source_language: far-transfer performance
+    measure: 12 far-transfer problems with presentation formats unlike those in training, unstructured
+      data and different combinations of strategies
+    scale: number correct, 0 to 12
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: test immediately after the computer-based training, in the same session
+  result:
+    measure_type: mean
+    estimate: 6.0
+    unit: far-transfer problems correct, of 12
+    note: No SD is printed for this mean.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: Table 2 is split in the text layer; see the comment at the top of the file for
+    how its cells were assigned.
+  source_quote: 9.33.1 ... 11.1 7.7 ... 10.1 6.0
+  source_location: Table 2, p. 433
+- id: training-errors-condition-dependent
+  sample:
+    value: 28
+    unit: participants
+  comparison_ref: completion-vs-conventional
+  outcome:
+    construct: Incorrect solutions generated in training
+    source_language: initially generated incorrect solutions
+    measure: Computer-recorded incorrect solutions on the 8 condition-dependent training problems
+    scale: mean number of incorrect solutions
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during training (specific instruction)
+  result:
+    measure_type: other
+    statistic: t(26) = 5.95
+    p_value: <.001
+    descriptives: conventional 0.98 vs completion 0.07
+    interpretation: More incorrect solutions in the conventional condition.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: 'Not a like-for-like measure: in the completion condition only calculation errors
+    could be made, in the conventional condition both calculation and procedural errors, and in the worked
+    condition none.'
+  source_quote: the conventional and completion conditions were 0.98 and 0.07, respectively. Students
+    in the conventional condition generated significantly more incorrect solutions than students in the
+    completion condition, t(26) = 5.95, p \< .001.
+  source_location: Results, p. 432
+- id: training-errors-common-problems
+  sample:
+    value: 42
+    unit: participants
+  comparison_ref: alternatives-vs-conventional
+  outcome:
+    construct: Incorrect solutions generated in training
+    source_language: initially generated incorrect solutions
+    measure: Computer-recorded incorrect solutions on the 4 condition-independent (conventional) training
+      problems
+    scale: mean number of incorrect solutions
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during training (specific instruction)
+  result:
+    measure_type: other
+    statistic: F(2, 39) = 1.28
+    model: One-way ANOVA over the three conditions
+    descriptives: conventional 0.80, worked 0.46, completion 0.41
+    interpretation: Not statistically significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: conventional, worked, and completion conditions were 0.80, 0.46, and 0.41, respectively.
+    An ANOVA showed that these means did not significantly differ, ,F(2, 39) = 1.28.
+  source_location: Results, p. 432
+- id: training-time
+  sample:
+    value: 42
+    unit: participants
+  comparison_ref: alternatives-vs-conventional
+  outcome:
+    construct: Time on training
+    source_language: time spent on specific instruction
+    measure: Problem-solving and study time registered by the computer
+    scale: minutes
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during training (specific instruction)
+  result:
+    measure_type: other
+    statistic: F(2, 39) = 6.86, MSe = 55.54
+    p_value: <.01
+    model: One-way ANOVA over the three conditions
+    interpretation: Less time in the worked condition than in the conventional or completion condition,
+      which did not differ.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The time spent on specific instruction differed across the three conditions, F(2, 39)
+    = 6.86, p \< .01, MS, = 55.54. Students spent less time on the worked instruction problems than on
+  source_location: Results, p. 432
+- id: training-mental-effort
+  sample:
+    value: 42
+    unit: participants
+  comparison_ref: alternatives-vs-conventional
+  outcome:
+    construct: Mental effort invested in training
+    source_language: perceived mental effort
+    measure: Self-rated effort after each of the 12 training problems
+    scale: 9-point rating, 1 very, very low to 9 very, very high mental effort
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during training (specific instruction)
+  result:
+    measure_type: other
+    statistic: F(2, 39) = 0.74
+    model: One-way ANOVA over the three conditions
+    interpretation: The author reports the same amount of mental effort in all conditions.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Apparently the processes required to work during specific instruction demanded the same
+    amount of mental effort in all conditions, F(2, 39) = 0.74.
+  source_location: Results, p. 433
+- id: test-mental-effort
+  sample:
+    value: 42
+    unit: participants
+  comparison_ref: alternatives-vs-conventional
+  outcome:
+    construct: Mental effort invested in the transfer test
+    source_language: perceived amount of mental effort invested during the transfer test
+    measure: Self-rated effort during the 24-problem test
+    scale: 9-point rating, 1 very, very low to 9 very, very high mental effort
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: test immediately after the computer-based training, in the same session
+  result:
+    measure_type: other
+    statistic: F(2, 39) = 17.79, MSe = 0.67
+    p_value: <.001
+    model: One-way ANOVA over the three conditions
+    interpretation: 'Post hoc: higher in the conventional condition than in the worked and completion
+      conditions; the same tendency for near and for far transfer separately.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The perceived amount of mental effort invested during the transfer test differed across
+    conditions, F(2, 39) = 17.79, p \< .001, MSe = 0.67. Post hoc tests showed that the perceived amount
+    of mental effort invested in the conventional condi- tion was higher than that invested in the worked
+    and comple- tion conditions.
+  source_location: Results, p. 433
+- id: test-time
+  sample:
+    value: 42
+    unit: participants
+  comparison_ref: alternatives-vs-conventional
+  outcome:
+    construct: Time on the transfer test
+    source_language: time spent on the transfer test
+    measure: Problem-solving time registered by the computer
+    scale: minutes
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: test immediately after the computer-based training, in the same session
+  result:
+    measure_type: other
+    statistic: F(2, 39) = 2.08
+    model: One-way ANOVA over the three conditions
+    interpretation: No difference across conditions, nor for near- or far-transfer problems separately.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The time spent on the transfer test was the same for all conditions, F(2, 39) = 2.08.
+  source_location: Results, p. 432
+- id: effort-scale-alpha
+  sample:
+    value: 42
+    unit: participants
+  comparison_ref: effort-scale
+  outcome:
+    construct: Reliability of the mental-effort rating scale
+    source_language: the reliability of the scale
+    measure: Ratings on the condition-independent training problems and the test problems
+    scale: Cronbach's alpha
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: training and test
+  result:
+    measure_type: reliability
+    estimate: 0.9
+    reliability:
+      statistic: cronbach_alpha
+      over: items
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The article does not say whether alpha was computed on the 42 analysed or on all
+    46 students; the analysed sample is recorded.
+  source_quote: the reliability of the scale was estimated with Cronbach's coefficient alpha. ... a coefficient
+    of reliability (a) of .90 was obtained.
+  source_location: Method, pp. 430-432
+
+not_yet_extracted:
+- 'Mean times on task (Table 1) and mean effort ratings (Table 3): the cells run together in the text
+  layer and cannot be assigned to rows with certainty.'
+- Per-problem F tests on the four condition-independent training problems for time (all non-significant)
+  and effort (all non-significant).
+- Effort during near-transfer, F(2, 39) = 9.14, p < .001, and far-transfer problems, F(2, 39) = 14.97,
+  p < .001.

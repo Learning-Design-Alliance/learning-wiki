@@ -43,8 +43,9 @@ Random-effects meta-analysis of 106 experimental and quasi-experimental studies 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Online teaching proportion significantly moderates effects, with 50% online composition yielding the largest effect (SMD = 0.792) and both extremes the smallest](fifty-percent-online-proportion-largest-blended-effect.md) — a narrower finding that bears on this claim
 - [Teaching period significantly moderates blended instruction effects, with one to three months producing the largest effect (SMD = 0.845)](teaching-period-moderates-blended-instruction-effects.md) — a narrower finding that bears on this claim
 - [Virtual patients blended with traditional education improve knowledge more than traditional education alone (pooled SMD 0.73 in Kononowicz et al. 2019, 0.62 in Vallée et al. 2020)](vp-blended-knowledge-advantage.md) — related

@@ -62,8 +62,9 @@ Same GEE analysis of the trial's longitudinal data; the compression-rate effect 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Training with corrective feedback devices improves retention of chest compression depth at 3 months, with a pooled mean difference of 17.99% in depth score](cpr-feedback-devices-retention-3-months.md) — the general claim this finding bears on, with the studies behind it
 - [Among fifth- and sixth-year medical students, overall CPR performance, compression depth, and compression rate were higher after practice with a feedback-equipped CPR simulator than at baseline practice without feedback, with change measured within one group from pre-test to post-test](feedback-cpr-simulator-improves-performance-baseline.md) — related
 - [Compression depth and ventilated volume declined over twelve months in nursing students without monthly VAM practice, and differed from those who practised monthly](monthly-practice-depth-volume-decline.md) — related
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — a broader claim this one bears on

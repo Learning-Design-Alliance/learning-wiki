@@ -14,7 +14,7 @@ grain_size: course
 # Guided-Inquiry Tutorial Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (17 for, 11 mixed, 1 against) · 25 studies (15 causal, 8 design, 2 qualitative), `q1`–`q3` · 2 of 25 report an effect size · 29 claims rest on one study
+> **Evidence** · 29 claims (18 for, 10 mixed, 1 against) · 26 studies (15 causal, 8 design, 2 qualitative, 1 associational), `q1`–`q3` · 2 of 26 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -85,6 +85,13 @@ Ask for three facts when the brief omits them: **whether a documented difficulty
 | The class runs `online-instructor-led` | Use breakout groups with a shared worksheet, a facilitator moving between rooms, and a written checkout | untested proposal |
 | The brief asks to grade the pretest or tutorial for credit | Keep the pretest ungraded or low-stakes so it observes thinking; give any credit for effort or for the homework revisit | untested proposal |
 
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do students who work through guided-inquiry tutorials understand physics better than students taught by lecture or ordinary recitation?* [All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations](../claims/tutorials-beat-traditional-recitations.md) [+W]
+- *Do scores rise from before to after a tutorial, in classes with no comparison group?* [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no comparison group for these gains)](../claims/electrostatics-tutorials-pre-post-gains.md) [+W]
+
 ## Elements and limits
 
 Phase elements: [Misconception Probes](../elements/misconception-probes.md), [Guided Inquiry](../elements/guided-inquiry.md), [Formative Assessment](../elements/formative-assessment.md) and [Practice](../elements/practice.md). Supporting elements: [Socratic Questioning](../elements/socratic-questioning.md), [Scaffolded Inquiry](../elements/scaffolded-inquiry.md), [Team-Based Inquiry](../elements/team-based-inquiry.md), [Individual Response](../elements/individual-response.md) and [Provide guidance](../elements/provide-guidance.md). Principles the cycle draws on: [Peer Discussion](../principles/peer-discussion.md) and [Inquiry-based Learning](../principles/inquiry-based-learning.md).
@@ -101,8 +108,7 @@ This pattern is scoped to topics where a documented difficulty exists and worksh
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [After an inquiry-based tutorial on the method of images, upper-level physics students did better than after lecture alone on some questions, but gains differed between classes](../claims/pretest-posttest-gains-moi-tutorial.md) [+M]
-- [Graduate students' identification of introductory students' alternate conceptions on the FCI rose from the individual task to group discussion in one group with no comparison group](../claims/group-discussion-improves-pck.md) [~W]
-- [Graduate TAs identified students' common physics misconceptions better in groups than they had alone, and disagreements usually settled on the more common misconception](../claims/group-discussion-improves-graduate-fci-pck.md) [~M]
+- [Graduate students' identification of introductory students' alternate conceptions on the FCI rose from the individual task to group discussion in one group with no comparison group](../claims/group-discussion-improves-pck.md) [~M]
 - [Intervention 2 (solve the target problem first, then learn from the analogical solved problem) was among the most effective scaffolds in both courses, while intervention 1 was among the least effective](../claims/intervention-2-most-effective-scaffold.md) [~M]
 - [Rewriting activities rated low on an inquiry rubric raised the share of points for guided or open inquiry in three geology laboratory classes](../claims/rubric-guided-revision-shifts-inquiry-proportions.md) [~W]
 - [After repeatedly instructed and graded comparison cycles in an introductory physics lab, over half of students kept proposing or making changes to their experimental methods once instructions were removed, against almost none in the previous year's cohort](../claims/comparison-cycles-sustained-method-changes.md) [~M]

@@ -65,5 +65,5 @@ Follow-up written and interview responses about the reading play; "5 out of 11 s
 
 ## Related Claims
 - [Nine of eleven follow-up participants said the primary Einsteinian physics intervention prepared them for future science learning](intervention-prepared-future-science-learning.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
 - [In a case study of seven dyads in one class, collaborative learning with simulation programs was followed by conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) — related

@@ -42,6 +42,18 @@ A quasi-experimental study of 2,222 undergraduates at a selective technical univ
 
 > "Murphy et al. (2010) reported that postsecondary graduation rates were significantly higher for students in the intervention group, compared to those in the comparison group (70% vs 67%). The WWC characterizes this finding as a potentially positive effect."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do bridge programmes before college help underprepared students stay and finish?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 design), `q1`–`q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Summer Bridge Programs 2016 | q2 · causal · r2 | i? | this claim; [The evidence base for summer bridge programs on postsecondary outcomes is small: only one ](summer-bridge-evidence-base-small-one-study.md) (qualifies) |
+| Hyslop 2008 | q1 · design · r2 | i? | [In one NVCC summer bridge cohort, 100 percent of students who completed the program were r](nvcc-bridge-program-full-retention.md) (supports) |
+| [Gonzalez Quiroz 2018](https://doi.org/10.1177/1538192717753988) | q2 · causal · r1 | i? | [Fall-to-fall retention was significantly higher for the 2015 Summer Bridge cohort than for](summer-bridge-fall-to-fall-retention-cohort-2015.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

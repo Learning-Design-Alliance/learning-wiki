@@ -48,7 +48,7 @@ Reported in the abstract and conclusions for the E&M response curve: after the w
 - [Correct responses to Newton's Third Law questions rose while forces were taught, peaked at the end of that instruction and fell back toward chance by the end of the quarter](instruction-positive-effect-peaks-then-diminishes.md) — related
 - [Instruction on scalar electric potential produces a pronounced dip in correct vector-based Newton's Third Law responses in E&M](scalar-instruction-interferes-with-vector-responses.md) — related
 - [Current instruction affects previously learned knowledge (interference), calling into question the accuracy of any single assessment](interference-questions-single-assessment-accuracy.md) — a broader claim this one bears on
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — related
 - [Students enter E&M with a higher initial Newton's Third Law response (66%) than they exited Mechanics, most likely due to a winnowing effect](winnowing-effect-raises-em-entry-response.md) — related
 - [Correctness of field vectors decreases by about 20% and direction errors more than double from the electric field quiz to the magnetic field quiz](correctness-drop-direction-errors-double-magnetic.md) — related
 - [Students commonly analyze magnetic fields with electric-like mental models, and traditional vector instruction is associated with confusion about both fields (author reports cited literature)](electric-like-mental-models-magnetic-fields.md) — related

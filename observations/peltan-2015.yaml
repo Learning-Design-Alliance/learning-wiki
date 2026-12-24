@@ -1,0 +1,662 @@
+# Peltan, Shiga, Gordon & Currier (2015): simulation-based mastery training added to
+# standard training for central venous catheter (CVC) placement. One single-blind
+# randomised trial, first-year internal medicine residents, one hospital.
+#
+# Interns were randomised one by one; what was observed is catheter placements on
+# patients, 87 of them by 51 interns, analysed with generalised estimating equations for
+# placements clustered within intern. The evidence base is therefore counted in interns,
+# and each result's `sample` in placements (unit `other`).
+#
+# The abstract says 52 interns placed a catheter, the Results say fifty-one; 51 is used.
+# The text prints the interval for "control of their sharps" as 3%-69%, the same as the
+# item before it; Table 4 prints 1.02-1.35, which is recorded.
+#
+# Read from the PMC author manuscript (PMC4591105).
+
+schema_version: 2
+
+study:
+  key: peltan-2015
+  citation: 'Peltan, I. D., Shiga, T., Gordon, J. A., & Currier, P. F. (2015). Simulation improves
+    procedural protocol adherence during central venous catheter placement: A randomized controlled
+    trial. Simulation in Healthcare, 10(5), 270–276.'
+  doi: 10.1097/sih.0000000000000096
+  design:
+    family: randomized-controlled-trial
+    design_detail: Single-blind, parallel-group randomised controlled trial; stratified block randomisation
+      of interns by ICU rotation period, from a computer-generated sequence. Analysis by randomisation
+      group regardless of training received (one intern assigned to simulation did not receive it).
+      Outcomes are clustered within interns and modelled with generalised estimating equations.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+
+appears_in:
+  - claim: simulation-based-education-with-deliberate-practice-improves-clinical-outcomes
+    bearing: qualifies
+    anchor: peltan-et-al-2015
+  - claim: simulation-mastery-training-improves-cvc-protocol-adherence
+    bearing: supports
+    anchor: peltan-ithan-d-2015
+  - claim: simulation-mastery-training-improves-cvc-protocol-adherence
+    bearing: qualifies
+    anchor: peltan-ithan-d-2015-2
+
+evidence_base:
+  unit: participants
+  size:
+    value: 51
+    unit: participants
+  additional_sizes:
+    - value: 73
+      unit: participants
+      note: interns who consented and were randomised (37 standard training only, 36 simulation plus
+        standard training, Table 2)
+    - value: 87
+      unit: other
+      note: 'observed catheter placements on patients: 49 by simulation-trained interns, 38 by the
+        standard training only group'
+    - value: 50
+      unit: participants
+      note: supervising physicians who rated placements; 45 nurses also rated
+  population:
+    description: Internal medicine residents beginning their first year of post-graduate training,
+      recruited at orientation in June 2010. Standard-only group 43.2% female, simulation group 52.8%.
+      The 30% of interns with no observed placement contribute no outcome.
+    age_or_stage: First-year residents (interns); mean age 28.6 (standard training only) and 28.4
+      (simulation), as printed per group in Table 2.
+  context:
+    setting: Medical intensive care unit of a large quaternary hospital (Massachusetts General Hospital),
+      July 2010 to June 2011, where ultrasound guidance and maximal sterile barrier precautions were
+      already standard of care. Internal jugular site only.
+    geography: Boston, Massachusetts, USA
+  arms:
+    - id: simulation-plus-standard
+      description: 'Standard training plus individual instruction and supervised deliberate practice
+        on a venous access simulator, stepwise with active feedback, repeated until the intern passed
+        a mastery test: cannulation on the first or second needle pass with 100% adherence to seven
+        key indicators.'
+      size:
+        value: 36
+        unit: participants
+      elements:
+        - term: simulation-based mastery training
+          anchors:
+            - elements/simulation
+            - principles/mastery-learning
+        - term: supervised deliberate practice
+          anchors:
+            - principles/deliberate-practice
+      dose:
+        amount: 1–2
+        unit: hours of individualised instruction and supervised practice
+        detail: In the two weeks before the ICU rotation, or as soon as possible after it began
+      delivery:
+        grouping: individual
+        role: add-on
+        basis: stated
+      implementation_notes:
+        - Taught by experienced pulmonary and critical care or emergency medicine attending physicians
+          on a Blue Phantom simulator
+        - One intern assigned to this arm did not receive the training because of scheduling conflicts
+    - id: standard-only
+      description: 'Standard training alone: a 45–60 minute lecture, an online module around an 18-minute
+        video, familiarisation with the hospital CVC checklist, and instruction by the supervising
+        physician during actual procedures.'
+      size:
+        value: 37
+        unit: participants
+
+comparisons:
+  - id: simulation-vs-standard
+    kind: between-groups
+    index_arm: simulation-plus-standard
+    reference_arm: standard-only
+    description: Randomised contrast. The simulation arm also had more training time; the authors
+      note that added time alone might have improved adherence.
+  - id: rater-agreement
+    kind: none
+    description: Agreement between the two raters of one placement; no contrast between arms.
+
+observations:
+  - id: first-attempt-cannulation
+    sample:
+      value: 87
+      unit: other
+    comparison_ref: simulation-vs-standard
+    outcome:
+      construct: First-attempt venous cannulation success
+      source_language: First-attempt cannulation
+      measure: Recorded on a standard instrument by the supervising physician and the nurse, both
+        blinded to training assignment
+      scale: proportion of placements; relative risk, simulation over standard training
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Actual catheter placements on patients during the MICU rotation; simulation training
+        took place in the two weeks before it or as soon as possible after it began
+    result:
+      measure_type: risk_ratio
+      estimate: 1.0
+      ci_lower: 0.75
+      ci_upper: 1.34
+      interval_type: confidence
+      p_value: '0.99'
+      model: Generalized estimating equations, robust standard errors, exchangeable working correlation,
+        placements clustered within trainees; relative risk regression
+      descriptives: 23 (60.5%) of 38 standard training only; 29 (59.2%) of 49 simulation plus standard
+        training
+      power:
+        value: 0.8
+        kind: a-priori
+        test: two-fold increase (30% control vs 60% intervention) in first-pass cannulation, planned
+          on 49 placements per group
+      interpretation: The primary outcome. No difference; the authors call the study underpowered
+        for it, with fewer than the planned 96 placements and clustering left out of the power calculation.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The sample is 87 catheter placements (49 simulation, 38 standard training
+      only) by 51 interns; the unit "other" means placements.
+    source_quote: First-attempt cannulation 23 (60.5) 29 (59.2) 1.00 (0.75 – 1.34) 0.99
+    source_location: Table 3
+  - id: overall-cannulation
+    sample:
+      value: 87
+      unit: other
+    comparison_ref: simulation-vs-standard
+    outcome:
+      construct: Overall venous cannulation success
+      source_language: Overall cannulation success
+      measure: Recorded by the supervising physician and the nurse, blinded to training assignment
+      scale: proportion of placements; relative risk, simulation over standard training
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Actual catheter placements on patients during the MICU rotation; simulation training
+        took place in the two weeks before it or as soon as possible after it began
+    result:
+      measure_type: risk_ratio
+      estimate: 1.02
+      ci_lower: 0.88
+      ci_upper: 1.18
+      interval_type: confidence
+      p_value: '0.84'
+      model: Generalized estimating equations, robust standard errors, exchangeable working correlation,
+        placements clustered within trainees; relative risk regression
+      descriptives: 34 (89.5%) of 38 standard; 45 (91.8%) of 49 simulation
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The sample is 87 catheter placements (49 simulation, 38 standard training
+      only) by 51 interns; the unit "other" means placements.
+    source_quote: Overall cannulation success 34 (89.5) 45 (91.8) 1.02 (0.88 – 1.18) 0.84
+    source_location: Table 3
+  - id: needle-passes
+    sample:
+      value: 87
+      unit: other
+    comparison_ref: simulation-vs-standard
+    outcome:
+      construct: Needle passes needed for cannulation
+      source_language: Mean needles passes
+      measure: Number of skin punctures required, recorded by the raters
+      scale: count of needle passes
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Actual catheter placements on patients during the MICU rotation; simulation training
+        took place in the two weeks before it or as soon as possible after it began
+    result:
+      measure_type: mean_difference
+      estimate: -0.13
+      unit: needle passes, simulation minus standard
+      ci_lower: -0.54
+      ci_upper: 0.28
+      interval_type: confidence
+      p_value: '0.54'
+      model: Generalized estimating equations, robust standard errors, exchangeable working correlation,
+        placements clustered within trainees; linear regression
+      descriptives: standard 1.64 (SD 1.11); simulation 1.57 (SD 1.02)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The sample is 87 catheter placements (49 simulation, 38 standard training
+      only) by 51 interns; the unit "other" means placements.
+    source_quote: Mean needles passes (SD) 1.64 (1.11) 1.57 (1.02) −0.13 (−0.54 – 0.28) 0.54
+    source_location: Table 3
+  - id: global-assessment
+    sample:
+      value: 87
+      unit: other
+    comparison_ref: simulation-vs-standard
+    outcome:
+      construct: Global procedural performance
+      source_language: Mean global assessment score
+      measure: Global performance score adapted by the investigators from a previously validated
+        instrument
+      scale: 1 to 5; 1 = needs step-by-step guidance, 5 = unassisted without technical lapses
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Actual catheter placements on patients during the MICU rotation; simulation training
+        took place in the two weeks before it or as soon as possible after it began
+    result:
+      measure_type: mean_difference
+      estimate: 0.2
+      unit: points on the 1-5 scale, simulation minus standard
+      ci_lower: -0.29
+      ci_upper: 0.69
+      interval_type: confidence
+      p_value: '0.43'
+      model: Generalized estimating equations, robust standard errors, exchangeable working correlation,
+        placements clustered within trainees; linear regression
+      descriptives: standard 2.9 (SD 1.1); simulation 3.1 (SD 1.1)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The sample is 87 catheter placements (49 simulation, 38 standard training
+      only) by 51 interns; the unit "other" means placements.
+    source_quote: Mean global assessment score (SD) 2.9 (1.1) 3.1 (1.1) 0.20 (−0.29 – 0.69) 0.43
+    source_location: Table 3
+  - id: any-complication
+    sample:
+      value: 87
+      unit: other
+    comparison_ref: simulation-vs-standard
+    outcome:
+      construct: Procedural complications
+      source_language: Total CVC attempts with ≥1 complication
+      measure: Hematoma and arterial puncture recorded at the bedside; malposition, pneumothorax
+        and catheter infection from chart review and surveillance
+      scale: proportion of placements; relative risk, simulation over standard training
+      direction: lower-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Actual catheter placements on patients during the MICU rotation; simulation training
+        took place in the two weeks before it or as soon as possible after it began
+    result:
+      measure_type: risk_ratio
+      estimate: 1.7
+      ci_lower: 0.6
+      ci_upper: 4.78
+      interval_type: confidence
+      p_value: '0.32'
+      model: Generalized estimating equations, robust standard errors, exchangeable working correlation,
+        placements clustered within trainees; relative risk regression
+      descriptives: 5 (13.9%) standard; 11 (22.9%) simulation
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The sample is 87 catheter placements (49 simulation, 38 standard training
+      only) by 51 interns; the unit "other" means placements.
+    source_quote: Total CVC attempts with ≥1 complication† 5 (13.9) 11 (22.9) 1.70 (0.60 – 4.78)
+      0.32
+    source_location: Table 3
+  - id: protocol-adherence-difference
+    sample:
+      value: 87
+      unit: other
+    comparison_ref: simulation-vs-standard
+    outcome:
+      construct: Procedural protocol adherence
+      source_language: composite index of procedural technique
+      measure: 'Technical proficiency score: share of eligible items on a seven-item key-indicator
+        checklist (Table 1) performed correctly; physician-nurse disagreements scored as incorrect'
+      scale: percent of key procedural indicators performed correctly
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Actual catheter placements on patients during the MICU rotation; simulation training
+        took place in the two weeks before it or as soon as possible after it began
+    result:
+      measure_type: mean_difference
+      estimate: 11
+      unit: percent, as printed ("11% (1–20%) higher")
+      ci_lower: 1
+      ci_upper: 20
+      interval_type: confidence
+      p_value: '0.024'
+      model: Generalized estimating equations, robust standard errors, exchangeable working correlation,
+        placements clustered within trainees; linear regression
+      descriptives: simulation 93% (90%-97%); standard training alone 82% (74%-91%)
+      note: A secondary outcome.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The sample is 87 catheter placements (49 simulation, 38 standard training
+      only) by 51 interns; the unit "other" means placements.
+    source_quote: the average proportion of key procedural indicators (Table 1) performed correctly
+      by simulation plus standard training group was 93% (90%–97%), 11% (1–20%) higher than the standard
+      training alone group (82% [74%–91%], p=0.024).
+    source_location: Results, Procedural protocol
+  - id: protocol-adherence-mean-simulation
+    sample:
+      value: 49
+      unit: other
+    arm_ref: simulation-plus-standard
+    outcome:
+      construct: Procedural protocol adherence
+      source_language: composite index of procedural technique
+      measure: 'Technical proficiency score: share of eligible items on a seven-item key-indicator
+        checklist (Table 1) performed correctly; physician-nurse disagreements scored as incorrect'
+      scale: percent of key procedural indicators performed correctly
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Actual catheter placements on patients during the MICU rotation; simulation training
+        took place in the two weeks before it or as soon as possible after it began
+    result:
+      measure_type: mean
+      estimate: 93
+      unit: percent of key procedural indicators performed correctly
+      ci_lower: 90
+      ci_upper: 97
+      interval_type: confidence
+      model: Generalized estimating equations, robust standard errors, exchangeable working correlation,
+        placements clustered within trainees; adjusted for clustering
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The sample counts catheter placements. No SD is printed.
+    source_quote: the average proportion of key procedural indicators (Table 1) performed correctly
+      by simulation plus standard training group was 93% (90%–97%), 11% (1–20%) higher than the standard
+      training alone group (82% [74%–91%], p=0.024).
+    source_location: Results, Procedural protocol
+  - id: protocol-adherence-mean-standard
+    sample:
+      value: 38
+      unit: other
+    arm_ref: standard-only
+    outcome:
+      construct: Procedural protocol adherence
+      source_language: composite index of procedural technique
+      measure: 'Technical proficiency score: share of eligible items on a seven-item key-indicator
+        checklist (Table 1) performed correctly; physician-nurse disagreements scored as incorrect'
+      scale: percent of key procedural indicators performed correctly
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Actual catheter placements on patients during the MICU rotation; simulation training
+        took place in the two weeks before it or as soon as possible after it began
+    result:
+      measure_type: mean
+      estimate: 82
+      unit: percent of key procedural indicators performed correctly
+      ci_lower: 74
+      ci_upper: 91
+      interval_type: confidence
+      model: Generalized estimating equations, robust standard errors, exchangeable working correlation,
+        placements clustered within trainees; adjusted for clustering
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The sample counts catheter placements. No SD is printed.
+    source_quote: the average proportion of key procedural indicators (Table 1) performed correctly
+      by simulation plus standard training group was 93% (90%–97%), 11% (1–20%) higher than the standard
+      training alone group (82% [74%–91%], p=0.024).
+    source_location: Results, Procedural protocol
+  - id: perfect-adherence
+    sample:
+      value: 87
+      unit: other
+    comparison_ref: simulation-vs-standard
+    outcome:
+      construct: Perfect procedural protocol adherence
+      source_language: perfect adherence to procedural indicators
+      measure: All eligible items of the seven-item checklist performed correctly
+      scale: proportion of placements; relative risk, simulation over standard training
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Actual catheter placements on patients during the MICU rotation; simulation training
+        took place in the two weeks before it or as soon as possible after it began
+    result:
+      measure_type: risk_ratio
+      estimate: 1.2
+      ci_lower: 0.91
+      ci_upper: 1.59
+      interval_type: confidence
+      p_value: '0.19'
+      model: Generalized estimating equations, robust standard errors, exchangeable working correlation,
+        placements clustered within trainees; relative risk regression
+      descriptives: 71% of placements by simulation-trained interns; 55% by interns with standard
+        training alone
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The sample is 87 catheter placements (49 simulation, 38 standard training
+      only) by 51 interns; the unit "other" means placements.
+    source_quote: 71% of CVC placements exhibited perfect adherence to procedural indicators compared
+      to 55% among interns who received standard training alone (RR 1.20, 95% CI 0.91–1.59, p=0.19).
+    source_location: Results, Procedural protocol
+  - id: sterile-technique
+    sample:
+      value: 87
+      unit: other
+    comparison_ref: simulation-vs-standard
+    outcome:
+      construct: Sterile technique observed
+      source_language: Sterile technique
+      measure: Single checklist item; exploratory, no correction for multiple comparisons
+      scale: proportion of placements; relative risk, simulation over standard training
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Actual catheter placements on patients during the MICU rotation; simulation training
+        took place in the two weeks before it or as soon as possible after it began
+    result:
+      measure_type: risk_ratio
+      estimate: 1.13
+      ci_lower: 1.0
+      ci_upper: 1.28
+      interval_type: confidence
+      p_value: '0.055'
+      model: Generalized estimating equations, robust standard errors, exchangeable working correlation,
+        placements clustered within trainees; relative risk regression
+      descriptives: 32 (86.5%) standard; 47 (97.9%) simulation
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The sample is 87 catheter placements (49 simulation, 38 standard training
+      only) by 51 interns; the unit "other" means placements.
+    source_quote: Sterile technique 32 (86.5) 47 (97.9) 1.13 (1.00 – 1.28) 0.055
+    source_location: Table 4
+  - id: venipuncture-confirmed
+    sample:
+      value: 87
+      unit: other
+    comparison_ref: simulation-vs-standard
+    outcome:
+      construct: Venous placement confirmed by ultrasound or manometry
+      source_language: Venipuncture confirmed
+      measure: Single checklist item; exploratory, no correction for multiple comparisons
+      scale: proportion of placements; relative risk, simulation over standard training
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Actual catheter placements on patients during the MICU rotation; simulation training
+        took place in the two weeks before it or as soon as possible after it began
+    result:
+      measure_type: risk_ratio
+      estimate: 1.32
+      ci_lower: 1.03
+      ci_upper: 1.69
+      interval_type: confidence
+      p_value: '0.026'
+      model: Generalized estimating equations, robust standard errors, exchangeable working correlation,
+        placements clustered within trainees; relative risk regression
+      descriptives: 24 (70.6%) standard; 42 (93.3%) simulation
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The sample is 87 catheter placements (49 simulation, 38 standard training
+      only) by 51 interns; the unit "other" means placements.
+    source_quote: Venipuncture confirmed 24 (70.6) 42 (93.3) 1.32 (1.03 – 1.69) 0.026
+    source_location: Table 4
+  - id: sharps-controlled
+    sample:
+      value: 87
+      unit: other
+    comparison_ref: simulation-vs-standard
+    outcome:
+      construct: Control of sharps
+      source_language: Sharps controlled
+      measure: Single checklist item; exploratory, no correction for multiple comparisons
+      scale: proportion of placements; relative risk, simulation over standard training
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Actual catheter placements on patients during the MICU rotation; simulation training
+        took place in the two weeks before it or as soon as possible after it began
+    result:
+      measure_type: risk_ratio
+      estimate: 1.17
+      ci_lower: 1.02
+      ci_upper: 1.35
+      interval_type: confidence
+      p_value: '0.026'
+      model: Generalized estimating equations, robust standard errors, exchangeable working correlation,
+        placements clustered within trainees; relative risk regression
+      descriptives: 29 (80.6%) standard; 45 (91.8%) simulation
+      note: The text prints this interval as "17% (3%–69%)", which repeats the interval of the venipuncture
+        item; the table's 1.02 to 1.35 is recorded.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The sample is 87 catheter placements (49 simulation, 38 standard training
+      only) by 51 interns; the unit "other" means placements.
+    source_quote: Sharps controlled 29 (80.6) 45 (91.8) 1.17 (1.02 – 1.35) 0.026
+    source_location: Table 4
+  - id: first-pass-interrater-kappa
+    comparison_ref: rater-agreement
+    outcome:
+      construct: Scoring consistency for first-pass cannulation
+      source_language: Interrater agreement
+      measure: Supervising physician and patient's nurse rating the same placement
+      scale: kappa
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Actual catheter placements on patients during the MICU rotation; simulation training
+        took place in the two weeks before it or as soon as possible after it began
+    result:
+      measure_type: reliability
+      estimate: 0.88
+      ci_lower: 0.74
+      ci_upper: 1.0
+      interval_type: confidence
+      reliability:
+        statistic: other
+        over: raters
+        form: printed only as "kappa statistic"; which kappa is not said
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: How many of the placements had two raters is not stated.
+    source_quote: Interrater agreement was very good for first-pass cannulation success (kappa statistic
+      0.88 [0.74–1.00]).
+    source_location: Results, Study population
+
+not_yet_extracted:
+  - 'Individual complications (arterial puncture, hematoma, malposition, catheter-associated infection)
+    from Table 3: none differed significantly'
+  - 'Table 4 items: time out, continuous aspiration, guidewire control (not significant); vein visualised
+    with ultrasound, 13% (1%–25%) more placements in a sensitivity analysis, p=0.032'

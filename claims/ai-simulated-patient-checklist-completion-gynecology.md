@@ -43,8 +43,11 @@ Randomized controlled trial of 40 fourth-year medical students in a gynecology c
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Clinical reasoning and history-taking performance shows the most consistent favorable direction, with 7 of 8 studies (88%) favoring AI-enhanced virtual patients](ai-vp-history-taking-performance-favor-ai.md) — the general claim this finding bears on, with the studies behind it
+
+- [Virtual simulations and real persons show no significant difference in enhancing communication skills](vs-rp-no-difference-communication-skills.md) — the general claim this finding bears on, with the studies behind it
 - [AI-group students achieve significantly higher total OSCE scores than control-group students](ai-simulated-patient-osce-scores-gynecology.md) — related
 - [In one randomised trial, multi-agent AI standardized patient training gave higher final OSCE-aligned examination scores than a structured non-LLM control condition](ma-scaffolding-improves-osce-exam-score.md) — related
 - [The largest checklist-item gain from multi-agent scaffolding was in observable empathic expression, with additional gains in selected history-taking items](empathy-checklist-item-largest-gain.md) — related

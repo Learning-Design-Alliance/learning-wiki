@@ -45,6 +45,8 @@ Moderator analysis by publication type across the 55 datasets (random effects mo
 Problems in the article itself, found on checking this page against it: Text and tables disagree: conference papers called 'significant and in the negative direction' though the 95% CI is -0.533 to 0.261; educational level given as p > 0.5 in the text and 0.346 in Table 6; science subject Q is 0.263 in the text and 0.233 in Table 5; middle and high school values are swapped in the text.
 
 ## Related Claims
+
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 - [Publication type (article vs. thesis) does not significantly moderate the effect of formative assessment on student learning](publication-type-no-moderation-formative-assessment.md) — related
 - [PBL has a high positive effect on science academic achievement compared to traditional instruction (random-effects g = 1.009)](pbl-high-effect-science-achievement-meta-analysis.md) — related
 - [Effectiveness of refutation text varies significantly by publication type, with conference proceedings showing the largest effects and dissertations the smallest](refutation-text-publication-type-moderates.md) — related

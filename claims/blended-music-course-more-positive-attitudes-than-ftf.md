@@ -43,8 +43,9 @@ Post-test comparison on a 40-item four-point Likert attitude scale (reliability 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learners hold significantly more positive attitudes toward blended learning than traditional learning with a medium pooled effect size (d = 0.63)](attitudes-more-positive-toward-blended-meta.md) — the general claim this finding bears on, with the studies behind it
 - [Students in a blended university elective music course scored higher on the course achievement test than students taught face to face](blended-music-course-higher-achievement-than-ftf.md) — related
 - [Students showed a very positive attitude toward the exergame, driven by novelty, fun, music and their affinity with technology](student-positive-attitude-exergame-affinity.md) — related
 - [Post-test blended-learning students scored significantly higher than face-to-face students on intrinsic motivation, attitudes towards English, and satisfaction with the learning climate](blended-learning-higher-motivation-attitudes-satisfaction.md) — related

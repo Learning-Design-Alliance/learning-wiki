@@ -43,11 +43,12 @@ Null result on the inhibitory-control measure in the RCT: both groups improved w
 
 ## Discussion
 
-
 ## Learner Variables
 - [Executive Function](../learner-variables/executive-function.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Most studies of mindfulness activities with preschool children report some gain in self-regulation or executive function, though about a third of the outcomes tested show none](mindfulness-preschool-sr-ef-efficacy.md) — the general claim this finding bears on, with the studies behind it
 - [Effect sizes favored the Kindness Curriculum group on delay of gratification and post-switch cognitive flexibility despite non-significant omnibus tests](kc-effect-sizes-delay-gratification-cognitive-flexibility.md) — related
 - [A 12-week mindfulness-based Kindness Curriculum produced greater gains in teacher-rated social competence than a wait-list control in preschool children](kc-greater-gains-teacher-rated-social-competence.md) — related
 - [Children using cycling desks showed improved inhibitory control and selective attention on some tasks](cycling-desks-improve-inhibitory-control-attention.md) — related

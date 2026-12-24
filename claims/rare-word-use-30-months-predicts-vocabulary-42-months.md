@@ -43,8 +43,9 @@ Multiple regression analysis (Model 6) predicting PPVT at 42 months. "when the n
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The number of conversational turns is more closely associated with children's language skills and language-related brain function than the raw number of words heard, regardless of family income or education.](conversational-turns-predict-language-development.md) — the general claim this finding bears on, with the studies behind it
 - [Parent explanations at 42 months are marginally related to child PPVT at 54 months with controls](explanations-42-months-marginally-predict-vocabulary-54-months.md) — related
 - [Parent education relates to input quantity and quality but not to narrative utterances](parent-education-relates-to-input-quantity-quality-not-narratives.md) — related
 - [Parent vocabulary diversity at 30 months predicts child PPVT at 42 months with quantity, SES, and prior vocabulary controlled](vocabulary-diversity-30-months-predicts-vocabulary-42-months.md) — possibly the same claim (merge candidate)

@@ -63,8 +63,9 @@ LSD post-hoc comparison of the 5E-STEM class (6A4) and the conventional class (6
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The 5E and related models significantly improve student motivation outcomes (g = 0.24)](5e-model-improves-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [A sixth-grade class taught with the A-5E-STEM model scored higher on a science unit posttest than classes taught with 5E-STEM or conventional didactic methods](a5e-stem-greater-achievement-than-5e-stem-and-didactic.md) — related
 - [A class taught with A-5E-STEM reported greater learning attention than a 5E-STEM class, which reported more than a conventional didactic class](a5e-stem-greater-learning-attention.md) — related
 - [A class taught with A-5E-STEM reported greater learning interest than classes taught with 5E-STEM and conventional didactic methods across cognitive attention, learning emotion, and thinking activity](a5e-stem-greater-learning-interest.md) — related

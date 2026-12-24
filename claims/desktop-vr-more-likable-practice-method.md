@@ -43,8 +43,9 @@ Self-perceived experience outcome from the online questionnaire in the same RCT:
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students report greater satisfaction with VR-based anatomy learning than with conventional or 2D methods](vr-anatomy-satisfaction-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Self-practicing ISBAR in desktop VR produced a superior learning outcome on sorting patient information compared with traditional paper-based simulation](desktop-vr-isbar-superior-sorting-outcome.md) — related
 - [Nursing students practicing ISBAR in desktop VR completed more complete runs of the practice than the paper-based group](desktop-vr-more-complete-practice-runs.md) — related
 - [Self-perceived confidence communicating with ISBAR did not differ significantly between the VR and paper-based groups](vr-confidence-gain-not-significant.md) — related

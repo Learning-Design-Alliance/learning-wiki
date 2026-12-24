@@ -42,6 +42,22 @@ Descriptive direction-of-effect synthesis across haptic simulator RCTs; the revi
 
 > "Studies incorporating force-feedback and structured, real-time guidance more frequently reported improvements in accuracy and learning efficiency [29, 30, 42], whereas several trials observed no statistically significant difference between haptic VR and traditional phantom-head training"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does adding touch feedback to a visual simulation improve what learners can do or understand?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (4 causal, 1 quant-synthesis, 1 design, 1 review), `q2`–`q3`, 1 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Maes M 2026](https://doi.org/10.1186/s12909-025-08561-1) | q2 · quant-synthesis · r2 | i? | this claim |
+| [Purigay 2025](https://doi.org/10.25304/rlt.v33.3587) | q2 · causal · r2 | i? | [Secondary students learning thermodynamics with haptic-plus-visual immersive simulations o](hvis-outperforms-vois-thermodynamics-posttests.md) (supports) |
+| [Flavien Lebrun 2025](https://doi.org/10.1109/tvcg.2025.3549547) | q3 · causal · r1 | i? | [Adding haptic feedback to visual feedback does not significantly improve VR skill learning](haptic-adds-no-learning-benefit-over-visual.md) (counts against) |
+| [Mori Takashi 2022](https://doi.org/10.1186/s12893-021-01441-7) | q2 · design · r2 | i? | [The article reports, citing prior systematic review evidence, that haptic-enhanced VR simu](haptic-enhanced-vr-more-effective-skill-training.md) (supports) |
+| [Amine Chellali 2011](https://doi.org/10.1016/j.intcom.2011.05.002) | q3 · causal · r2 | i? | [Visual-haptic (WYFIWIF) training improves dyadic needle manipulation performance compared ](vh-training-improves-needle-manipulation-performance.md) (supports) |
+| [Sayed Azher 2024](https://doi.org/10.1177/15533506241238263) | q2 · review · r3 | i? | [Skills trained in a haptic simulator were not transferable to a non-haptic simulator in on](haptic-trained-skills-not-transferable-non-haptic-simulator.md) (qualifies) |
+| [Cherif 2026](https://doi.org/10.1007/s11042-026-21703-x) | q3 · causal · r2 | i3; i? | [Novices training in VR without haptic feedback outperform the haptic-feedback group on com](vr-training-nc-outperforms-hc-all-sessions.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

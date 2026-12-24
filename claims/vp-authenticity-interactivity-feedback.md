@@ -45,8 +45,7 @@ Qualitative content analysis of VP descriptions. The Interactivity & feedback su
 
 
 ## Related Claims
-- [Evidence comparing virtual patient design variants is too sparse to give clear recommendations, with only isolated significant design effects](vp-design-variants-insufficient-evidence.md) — related
-- [Virtual patient design variants rarely differed in knowledge outcomes (1 of 8 studies), while 3 of 4 studies found a design difference in skills outcomes](vp-design-variants-mostly-null.md) — related
+- [Evidence comparing virtual patient design variants is too sparse to give clear recommendations, with only isolated significant design effects](vp-design-variants-mostly-null.md) — related
 - [Allowing procedural constructs (branches, rules, loops, recursion) in an authoring tool dramatically raises authoring complexity and demands debugging support](procedural-authoring-constructs-raise-complexity.md) — related
 - [Standardization of learner activity is described as opposing learner-centeredness in virtual patient use](vp-standardization-versus-learner-centeredness-tension.md) — related
 - [Virtual patients are learner-centered and adaptable, but their degree of learner-centeredness is limited because VPs are often used to standardize teaching and assessment](vp-learner-centeredness-limited-by-standardization.md) — related

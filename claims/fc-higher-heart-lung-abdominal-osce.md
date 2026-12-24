@@ -45,8 +45,9 @@ Two independent sample t-tests on OSCE station scores from the randomized study 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80 across four studies), with very wide variation between studies](flipped-classroom-procedural-skills-medical-education.md) — the general claim this finding bears on, with the studies behind it
 - [Clinical interns taught with a flipped classroom score higher on the overall OSCE average than interns taught with a traditional classroom](fc-interns-higher-osce-average-score.md) — a broader claim this one bears on
 - [No significant difference between flipped and traditional classroom interns in neurological physical examination or CPR OSCE scores](fc-tc-no-difference-neuro-cpr-osce.md) — related
 - [AI-assisted CBL+FC residents achieve higher OSCE total scores than lecture controls, driven by history collection and physical examination stations](ai-assisted-cbl-fc-osce-total-scores.md) — related

@@ -59,6 +59,25 @@ Narrative review of historical retention studies: the review reports Rosa Heine'
 
 > "Rosa Heine (528, 1046) was the first to show in a more systematic study (in 6 subjects) that learning in the evening before sleep resulted in less forgetting 24 h later than learning before a daytime retention interval of wakefulness."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners remember more when they sleep soon after studying than when they stay awake?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **10 distinct studies** (9 causal, 1 review), `q2`–`q3`, 1 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Rasch and & Born 2013](https://doi.org/10.1152/physrev.00032.2012) | q2 · review · r3 | i? | this claim |
+| [Ellenbogen Jeffrey M. 2009](https://doi.org/10.1371/journal.pone.0004117) | q3 · causal · r2 | i? | [Recall of verbal paired associates is greater after a 12-hour retention interval containin](sleep-better-recall-than-wake-12h.md) (supports) |
+| [Backhaus et al. 2008](https://doi.org/10.1016/j.nlm.2007.08.010) | q3 · causal · r2 | i? | [Children retain significantly more learned word pairs after a retention interval containin](sleep-interval-enhances-word-pair-retention-children.md) (supports) |
+| [Potkin KT 2012](https://doi.org/10.1371/journal.pone.0042191) | q3 · causal · r2 | i? | [A night of sleep improves auditory declarative memory in early adolescents, with a 20.6% a](sleep-improves-declarative-memory-adolescents.md) (supports) |
+| [Talamini and Takashima 2008](https://doi.org/10.1101/lm.771608) | q3 · causal · r2 | i? | [Cued recall of face–location associations shows significantly less forgetting over a 12-h ](sleep-12h-less-forgetting-face-location.md) (supports); [Retention over 24 h is significantly better when sleep follows learning directly (sleep–wa](sleep-wake-order-24h-retention.md) (supports) |
+| [Payne JD 2012](https://doi.org/10.1371/journal.pone.0033079) | q3 · causal · r2 | i? | [Retention over 24 h is significantly better when sleep follows learning directly (sleep–wa](sleep-wake-order-24h-retention.md) (supports); [At 12 hr retest, word pair recall is superior after a night of sleep than after a day of w](sleep-vs-wake-12hr-word-pair-recall.md) (qualifies) |
+| [Gais 2006](https://doi.org/10.1101/lm.132106) | q3 · causal · r? | i? | [Sleep following learning within a few hours enhances hippocampus-dependent declarative voc](sleep-after-learning-enhances-declarative-vocabulary-memory.md) (supports) |
+| [Drosopoulos 2007](https://doi.org/10.1037/0096-3445.136.2.169) | q3 · causal · r2 | i3; i? | [Sleep after learning provides recovery from retroactive interference, preferentially impro](sleep-recovery-retroactive-interference-ab-list.md) (supports); [With weak encoding and no retroactive interference (A-B, C-D), sleep enhanced retention of](sleep-benefit-weak-encoding-ab-cd.md) (qualifies); [Retention of a single noninterfering word-pair list was high and did not differ between sl](single-list-retention-ceiling-sleep-wake.md) (counts against) |
+| [van Dongen Eelco V. 2012](https://doi.org/10.1371/journal.pone.0043426) | q3 · causal · r1 | i? | [Sleep benefited retention only for associations of future relevance: the SLEEP group retai](sleep-benefits-only-relevant-associations.md) (qualifies) |
+| [Bailes Carrie 2020](https://doi.org/10.1371/journal.pone.0220419) | q3 · causal · r2 | i? | [Sleep does not protect word-pair memories against retroactive interference: the detrimenta](sleep-fails-to-protect-against-interference-replication.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

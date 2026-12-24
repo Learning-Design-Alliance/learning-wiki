@@ -83,6 +83,30 @@
         [
           "ai-use-positively-associated-critical-thinking-medical-students",
           "-"
+        ],
+        [
+          "cross-sectional-dependence-scores-correlate-fatigue-critical-thinking-wellbeing",
+          "+"
+        ],
+        [
+          "unstructured-chatgpt-use-risks-programming-education",
+          "+"
+        ],
+        [
+          "genai-dependence-negative-both-outcomes",
+          "+"
+        ],
+        [
+          "ai-dependence-critical-thinking-negative",
+          "+"
+        ],
+        [
+          "genai-use-positive-association-critical-thinking-total-effect",
+          "-"
+        ],
+        [
+          "sem-genai-dependence-positive-paths-creativity",
+          "-"
         ]
       ]
     },
@@ -121,6 +145,22 @@
         [
           "online-tpack-program-shift-student-centered-strategies",
           "+"
+        ],
+        [
+          "supplement-teachers-increased-technology-math-teaching",
+          "+"
+        ],
+        [
+          "escuela2-teacher-training-alignment-integration",
+          "~"
+        ],
+        [
+          "coaching-increases-technology-use-frequency",
+          "+"
+        ],
+        [
+          "coaching-no-direct-impact-tech-integration",
+          "-"
         ]
       ]
     }

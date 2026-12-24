@@ -14,7 +14,7 @@ grain_size: unit
 # Use-Modify-Create Progression
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 20 claims (10 for, 9 mixed, 1 against) · 18 studies (8 design, 4 causal, 3 qualitative, 2 review, 1 theoretical), `q1`–`q2` · 1 of 18 report an effect size · 20 claims rest on one study
+> **Evidence** · 22 claims (12 for, 9 mixed, 1 against) · 22 studies (8 design, 7 causal, 3 qualitative, 2 review, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 4 of 22 report an effect size · 21 claims rest on one study
 
 ## Description and scope
 
@@ -82,6 +82,13 @@ Ask for three facts when the brief omits them: **what the learners can already d
 | Only one or two sessions | Run Use and Modify, and make Create a small variation, not a new build | untested proposal |
 | Stakes are high or the Create product is graded | Keep a task alone, without the tool, with a trace or explanation, and do not grade on a final working artifact alone | [Incomplete traces on an unplugged worksheet](../claims/worksheet-correct-path-incomplete-traces.md) [~W] |
 | Pairs or small groups build together | Require each learner to give an individual explanation or trace of the group's artifact | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Should learners work up through easier versions of a task, or start at full complexity?* [In two randomized trials, young children taught each level of a mathematics learning trajectory in turn outscored children taught at the target level from the start](../claims/teaching-each-trajectory-level-beats-skipping-to-target.md) [+M]
+- *Does having learners make or change problems themselves improve their problem solving?* [Problem posing interventions show a large positive effect on problem-solving skill outcomes (mean Hedges' g = 0.83)](../claims/problem-posing-positive-effect-skill-based.md) [+M]
 
 ## Elements and limits
 

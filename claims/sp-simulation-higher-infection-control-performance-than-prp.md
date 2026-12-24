@@ -43,8 +43,9 @@ In this nonequivalent control group pretest-posttest study of 62 third-year nurs
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Post-intervention OSCE scores and smoking-knowledge scores do not differ significantly between the SP module and the peer role-play module](no-difference-between-sp-and-role-play-osce-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Awareness of standard precautions increased significantly in both education groups, with no statistically significant difference between the simulation and peer role-play methods.](awareness-standard-precautions-increased-both-groups.md) — related
 - [Both standardized-patient simulation and peer role-play education significantly increased knowledge of standard precautions within groups, with no statistically significant difference between the two methods.](both-methods-increase-standard-precaution-knowledge.md) — related
 - [Infection-related anxiety did not differ significantly between the standardized-patient simulation and peer role-play groups, although the SP group's mean anxiety rose while the PRP group's fell.](infection-anxiety-no-between-group-difference.md) — related

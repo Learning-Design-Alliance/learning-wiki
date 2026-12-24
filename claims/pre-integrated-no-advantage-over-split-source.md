@@ -43,7 +43,8 @@ Experiment 2 post-test comparison between the integrated-information and split-s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Presenting related material contiguously in space and time yields large learning benefits](contiguity-spatial-temporal-large-learning-benefits.md) — the general claim this finding bears on, with the studies behind it
 - [Actively integrating symbolic and pictorial representations in the external environment improved learning in Experiment 2](active-integration-improves-learning-exp2.md) — related
 - [An integrated format facilitated understanding more than a split-source format in Experiment 1](integrated-format-beats-split-source-exp1.md) — reports the opposite

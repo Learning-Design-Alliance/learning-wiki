@@ -43,8 +43,9 @@ In the linear mixed model on log-transformed post-test fractions knowledge (fina
 
 ## Discussion
 
-
 ## Related Claims
-- [Adaptive task difficulty significantly improved fraction knowledge for students in the inattentive unfavorable (lower-SES-associated) profile compared to no scaffolding](adaptive-task-difficulty-benefits-unfavorable-profile.md) — related
+
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Adaptive task difficulty had no significant main effect on students' fraction knowledge, but students in the inattentive unfavorable profile did better with it than in the control condition](adaptive-task-difficulty-benefits-unfavorable-profile.md) — related
 - [Adaptive task difficulty compensates low interest but not low self-concept among vocational-school students during repeated practice](adaptive-task-difficulty-compensates-low-interest-vs-students.md) — related
 - [SES differs significantly between school tracks, and academic-track attendance relates to better fraction performance](school-track-ses-and-performance.md) — related

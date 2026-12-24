@@ -68,4 +68,4 @@ The essay's 'Learning Motivation' section reports, citing Deci, Koestner & Ryan 
 - [Overreliance on extrinsic rewards may diminish intrinsic interest, known as the overjustification effect](overreliance-extrinsic-rewards-undermines-intrinsic-motivation.md) — possibly the same claim (merge candidate)
 - [Gamification may backfire when competition or rewards shift attention and motivation away from the learning task](gamification-attention-shift-overjustification-caution.md) — a narrower finding that bears on this claim
 - [Functionally superfluous extrinsic incentives undermine later interest in activities of initial intrinsic interest](superfluous-extrinsic-incentives-undermine-later-interest.md) — a narrower finding that bears on this claim
-- [The novelty effect produces short-term motivational gains from gamification that decline with further exposure](gamification-novelty-effect-short-term-gains.md) — a narrower finding that bears on this claim
+- [In longitudinal studies, activity in gamified settings is high at first and drops once the novelty wears off](gamification-novelty-effect-short-term-gains.md) — a narrower finding that bears on this claim

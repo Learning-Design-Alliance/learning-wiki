@@ -44,8 +44,9 @@ Coded utterance-level observations of the Train Track Task using the C.Ind.Le sc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-regulated learning (SRL) interventions have medium-sized positive effects on both SRL activity and achievement in higher education](srl-interventions-improve-activity-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Musical play intervention significantly increased children's metacognitive knowledge of strategies at interview](musical-play-intervention-metacognitive-knowledge-of-strategies-gains.md) — related
 - [Musical play intervention produced a significantly greater increase in teacher-reported self-regulation than usual music lessons in 6-year-olds](musical-play-intervention-teacher-reported-self-regulation-gains.md) — related
 - [Musical play intervention significantly increased children's metacognitive knowledge at interview compared with controls](musical-play-intervention-metacognitive-knowledge-interview-gains.md) — related

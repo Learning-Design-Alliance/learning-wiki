@@ -43,6 +43,8 @@ Post-test independent-samples t-test on the Environmental Knowledge Test (25 mar
 Problems in the article itself, found on checking this page against it: Printed statistics for knowledge and behaviour do not follow from the printed means and SDs (n = 125 per group): overall knowledge 23.25±1.85 vs 15.84±2.21 gives t≈28.7, not 10.54 (eta squared≈.77, not .31); overall behaviour 81.40±5.60 vs 64.90±6.40 gives t≈21.7, not 9.85, and its multilevel estimate is 6.85 against a raw difference of 16.5. The affect table is consistent. Direction is unaffected.
 
 ## Related Claims
+
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Environmental approach-based learning produced significantly higher science process skills post-test scores than conventional teaching in a quasi-experimental comparison of children](environmental-approach-improves-science-process-skills.md) — related
 - [Post-test environmental attitudes did not differ significantly between experimental and control groups in the ANCOVA](posttest-eas-ancova-no-significant-difference.md) — related
 - [In interviews, most kindergarten children who took part in project-based environmental STEM learning described caring about the environment and everyday sustainable practices](interviews-internalized-environmental-values.md) — related

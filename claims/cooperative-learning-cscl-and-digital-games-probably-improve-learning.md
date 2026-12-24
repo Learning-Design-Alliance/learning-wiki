@@ -43,13 +43,14 @@ The overview authors prepared plain language summaries for 37 teaching strategie
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Game-structured forced collaboration prevented free riding and made continuous information sharing the most important learning outcome](forced-collaboration-prevents-free-riding.md) — related
 - [Gamers' collaboration skills are specialized to the game environment and do not straightforwardly transfer to school learning](gamer-skills-not-transferable-to-school-learning.md) — related
 - [Digital game-based learning supports long-term retention of second-language vocabulary](dgbl-long-term-vocabulary-retention.md) — a narrower finding that bears on this claim
 - [A game-based collaboration script with assigned in-game roles shifted elementary students' attitudes towards collaboration](game-script-shifted-collaboration-attitudes.md) — related
 - [Joy was the predominant emotion in compulsory primary education PE, linked to diverse content, cooperative games, absence of competitiveness and cathartic release](joy-predominant-cpe-pe.md) — related
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](cooperative-learning-group-rewards-and-individual-accountability.md) — a narrower finding that bears on this claim
-- [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — a narrower finding that bears on this claim
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — a narrower finding that bears on this claim
 - [Evidence-based digital learning games for computer science in primary education are rare, with only two low-quality studies identified in a systematic review](dgbl-primary-computer-science-rare.md) — a narrower finding that bears on this claim

@@ -44,8 +44,9 @@ Single-centre simulation training study of 24 third-year medical students with n
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Proficiency-based training, including mastery learning, is effective for achieving competence in neuraxial access](proficiency-based-training-effective-neuraxial-competence.md) — the general claim this finding bears on, with the studies behind it
 - [The median expert-benchmarked mastery level was 85% of the maximum simulator score, and learning curves showed a plateau correlating with the mastery level](expert-median-85-percent-mastery-standard-plateau.md) — related
 - [The direct cost of training one trainee to the abdominal ultrasound mastery level was estimated at USD 638 using micro-costing](simulation-mastery-abdominal-us-cost-638-per-trainee.md) — related
 - [Final simulator performances of mastery-attaining trainees differed significantly from the expert pretest benchmark (Mann-Whitney U tests)](trainee-final-scores-differ-from-expert-pretest-mann-whitney.md) — related

@@ -62,8 +62,9 @@ Krajcik et al. (2022) randomized comparison of elementary project-based arrangem
 
 ## Discussion
 
-
 ## Related Claims
-- [Well-controlled comparison studies show clear advantages of inquiry-based instruction over direct instruction for science conceptual learning](controlled-studies-advantage-guided-inquiry-over-direct-instruction.md) — related
+
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
+- [In one research synthesis, 55% of 42 science studies comparing levels of inquiry found a significant advantage for more inquiry-based instruction, and one (2%) favoured less](controlled-studies-advantage-guided-inquiry-over-direct-instruction.md) — related
 - [Hake's survey found interactive-engagement courses achieved average normalized gains about two standard deviations greater than traditional courses, with overall gain–pretest correlation of +0.02](hake-ie-gains-two-sd-greater.md) — related
 - [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](clasp-fci-normalized-gain.md) — related

@@ -62,8 +62,9 @@ User experience questionnaire, pragmatic quality scale, in the same study: "The 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Technology acceptance was high for both VR variants, with the simpler controller-based VRlow rated significantly easier and more enjoyable than the hand-tracking VRhigh](vrlow-higher-technology-acceptance-than-vrhigh.md) — the general claim this finding bears on, with the studies behind it
 - [Touching items on a wall chart by hand in VR takes students more training time than either floor-chart variant](touching-wall-chart-by-hand-in-vr-needs-more-training-time-than-floor-variants.md) — related
 - [Selecting items by walking on a floor chart in VR takes students longer than using a controller or a wall chart](walking-on-floor-chart-in-vr-takes-longer-than-controller-or-wall.md) — related
 - [Mouse-controlled movement in 3D virtual environments is faster than keyboard-controlled movement for acquired brain injury patients, with no difference in wall collisions](mouse-faster-than-keyboard-navigation-abi.md) — related

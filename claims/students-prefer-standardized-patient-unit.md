@@ -43,8 +43,9 @@ Semi-structured interviews with 43 students (17 speakers, 26 observers) comparin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Medical students perceive standardized patients as more authentic than virtual patients across realness, involvement, and spatial presence in performance-based assessment](sps-higher-perceived-authenticity-than-vps.md) — the general claim this finding bears on, with the studies behind it
 - [Students reported significantly more empathy toward standardized patients than virtual patients, on both affective and cognitive subscales](sp-higher-empathy-than-virtual-patients.md) — related
 - [Medical students rated the standardized patient unit significantly higher than the VR unit on estimated learning success](sp-unit-higher-estimated-learning-success-than-vr.md) — related
 - [Students reported significantly higher motivation during the standardized patient unit than during the VR unit](sp-unit-higher-motivation-than-vr.md) — related

@@ -46,4 +46,4 @@ Post-test (final written questionnaire identical to the initial one) after the s
 
 ## Related Claims
 - [Before the STS/African-history intervention, students showed minimal knowledge of African science and no references to African physicists](pretest-minimal-knowledge-african-science.md) — related
-- [Effects of TBL on clinical decision-making and clinical reasoning are mixed across studies and seminar topics](tbl-clinical-decision-making-mixed-effects.md) — related
+- [In one study, team-based learning improves neurological clinical reasoning more than interactive lectures in one seminar but not in another](tbl-clinical-decision-making-mixed-effects.md) — related

@@ -42,12 +42,13 @@ The article reports behavioral-level evidence from Kuo and Hou's (2025) GBL coll
 
 ## Discussion
 
-
 ## Learner Variables
 - [Collaboration](../learner-variables/collaboration.md) — outcome: measured as an outcome of the instruction studied
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [In a meta-analysis, studies using multiple kinds of SRL scaffolds showed larger effects on academic performance than studies using a single scaffold](multiple-scaffolds-outperform-unique.md) — the general claim this finding bears on, with the studies behind it
 - [Combining metacognitive (reflection-promoting) scaffolding with procedural (demonstration) scaffolding enhances learning outcomes (reported by Chernikova et al., 2020)](chernikova-2020-metacognitive-procedural-scaffolding-synergy.md) — related
 - [AI benefits higher-order learning only within metacognitively scaffolded pedagogy; without scaffolds students use AI passively](ai-benefits-require-metacognitive-scaffolding.md) — related
 - [Instruction about collaboration rules alone has limited utility; explicit scaffolding via joint reflection tools during collaboration adds unique value](instruction-alone-limited-joint-reflection-tool-values.md) — related

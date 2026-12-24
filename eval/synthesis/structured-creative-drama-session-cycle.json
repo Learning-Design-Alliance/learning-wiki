@@ -1,0 +1,192 @@
+{
+  "principle": "patterns/structured-creative-drama-session-cycle",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "creative-drama-positive-effect-academic-achievement",
+      "question": "Do students taught a subject through creative drama learn more of it than students taught the usual way?",
+      "members": [
+        [
+          "drama-approach-strong-positive-effect-social-studies-achievement",
+          "+"
+        ],
+        [
+          "creative-drama-large-positive-effect-social-studies-achievement",
+          "+"
+        ],
+        [
+          "creative-drama-large-effect-turkish",
+          "+"
+        ],
+        [
+          "creative-drama-higher-it-achievement-than-computer-based",
+          "+"
+        ],
+        [
+          "creative-drama-improves-social-studies-achievement",
+          "+"
+        ],
+        [
+          "drama-teaching-improved-scientific-concept-understanding",
+          "+"
+        ],
+        [
+          "creative-drama-no-significant-retention-effect",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "creative-drama-large-effect-skills",
+      "question": "Does drama build speaking, writing and social skills better than other teaching?",
+      "members": [
+        [
+          "drama-large-positive-effect-social-communication-skills",
+          "+"
+        ],
+        [
+          "drama-instruction-beats-conventional-turkish-verbal-skills",
+          "+"
+        ],
+        [
+          "drama-texts-increase-speaking-fluency",
+          "+"
+        ],
+        [
+          "drama-texts-no-accuracy-gain",
+          "-"
+        ],
+        [
+          "improv-games-increase-writing-fluency",
+          "+"
+        ],
+        [
+          "drama-inclusive-literature-raises-overall-empathic-tendency",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "creative-drama-effect-no-implementation-period-difference",
+      "question": "Does a longer run of drama lessons work better than a short one?",
+      "members": [
+        [
+          "drama-effect-no-duration-difference",
+          "+"
+        ],
+        [
+          "drama-effect-differs-implementation-period",
+          "-"
+        ],
+        [
+          "creative-drama-duration-moderator",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "creative-drama-effect-no-grade-level-difference",
+      "question": "Does drama work equally well at every age?",
+      "members": [
+        [
+          "drama-effect-no-grade-level-difference",
+          "+"
+        ],
+        [
+          "creative-drama-effect-varies-by-grade-level",
+          "~"
+        ],
+        [
+          "creative-drama-schooling-level-moderator",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "role-play-enhances-21st-century-skills",
+      "question": "Does acting out content (role-play, or embodying a concept with movement) improve understanding and skill more than describing or discussing it?",
+      "members": [
+        [
+          "kinesthetic-experience-enhances-understanding-physics-of-dance",
+          "+"
+        ],
+        [
+          "embodied-dance-improvisation-supports-physics-engagement-and-sensemaking",
+          "+"
+        ],
+        [
+          "owl-game-body-based-experience-needed-for-solids",
+          "+"
+        ],
+        [
+          "embodied-collaborative-construction-can-build-shared-geometric-reasoning",
+          "+"
+        ],
+        [
+          "role-play-transformative-consent-clarity-confidence",
+          "+"
+        ],
+        [
+          "readers-theater-alone-no-unique-eb-gains-evidence",
+          "-"
+        ],
+        [
+          "embodied-modeling-group-higher-states-of-matter-explanations",
+          "+"
+        ],
+        [
+          "embodied-choreography-deepened-science-concept-understanding",
+          "+"
+        ],
+        [
+          "bodily-activation-deepened-physics-understanding-digital-performance",
+          "+"
+        ],
+        [
+          "alignment-concept-emerged-from-learners-overtaking",
+          "~"
+        ],
+        [
+          "some-science-students-no-benefit-from-movement",
+          "-"
+        ],
+        [
+          "role-play-higher-sp-history-taking-test-score",
+          "+"
+        ],
+        [
+          "role-playing-larger-triage-performance-gains-than-lecture",
+          "+"
+        ],
+        [
+          "role-playing-improves-triage-performance-ability",
+          "+"
+        ],
+        [
+          "role-playing-no-overall-triage-competency-gain",
+          "~"
+        ],
+        [
+          "role-play-posttest-scores-exceeded-control",
+          "+"
+        ],
+        [
+          "peer-roleplay-improves-nontechnical-clinical-competencies",
+          "+"
+        ],
+        [
+          "role-play-no-significant-theory-exam-difference",
+          "-"
+        ],
+        [
+          "structured-role-play-vs-flashcards-preschool-vocabulary-scores",
+          "+"
+        ],
+        [
+          "role-play-most-effective-idiom-teaching-mode",
+          "+"
+        ]
+      ]
+    }
+  ]
+}

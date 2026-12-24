@@ -62,8 +62,9 @@ Transcribed discussion of the Social Group G's beach ball data, which occurred w
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students frequently reject anomalous data on methodological grounds even when the data are correct](students-reject-anomalous-data-methodological-error.md) — the general claim this finding bears on, with the studies behind it
 - [Most lab groups ignored the TA's data-collection instructions, which the authors read as evidence of agency that two non-problematizing groups did not take up](data-collection-agency-ignored-ta-instructions.md) — related
 - [TA interactions showed no clear pattern distinguishing lab groups that problematized the designed inconsistency from those that did not](minor-differences-ta-interactions-problematizing.md) — related
 - [Only the two non-problematizing Groups F and G had off-topic conversations exceeding one minute in the middle of the lab period](off-topic-conversations-timing-non-problematizing.md) — related

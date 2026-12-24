@@ -43,8 +43,9 @@ Randomized cross-over trial (IDOSP) with 128 participants (49 medical students, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [3D stereoscopic vision yields better laparoscopic task performance than 2D for novices on operative time, path length, and technical errors](3d-laparoscopy-better-performance-novices.md) — the general claim this finding bears on, with the studies behind it
 - [Sequence order affected performance time and mistakes: later runs were faster, and switching to 3D reduced mistakes in the 4K-first sequence](sequence-order-effects-parkour-performance.md) — related
 - [3D display reduces the overall number of mistakes compared to 4K, with the effect less pronounced for more experienced surgeons](3d-display-fewer-mistakes-than-4k-experience-dependent.md) — related
 - [Performance improved across repetitions with a training effect, and participants switching to 3D reached their shortest times at the end](training-effect-display-switch-parkour-course.md) — related

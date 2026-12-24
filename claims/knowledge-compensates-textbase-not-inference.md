@@ -58,12 +58,13 @@ Review synthesis: compensatory effect of knowledge on inference generation is we
 
 ## Discussion
 
-
 ## Learner Variables
 - [Inferencing](../learner-variables/inferencing.md) — outcome: instruction changes it
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Subjects with a more developed schema for a body of knowledge show higher recall for materials related to that knowledge](developed-schema-higher-recall.md) — the general claim this finding bears on, with the studies behind it
 - [Higher background knowledge enables better reading comprehension for both skilled and low-skilled primary readers](background-knowledge-improves-comprehension-primary.md) — a broader claim this one bears on
 - [When explicitly required by direct questions, less skilled comprehenders' inference performance improves greatly while skilled comprehenders perform at ceiling](direct-questions-boost-poor-comprehenders-inferences.md) — related
 - [Less skilled comprehenders make fewer knowledge-based coherence and elaborative inferences than skilled comprehenders even when the relevant knowledge is equally available](poor-comprehenders-fewer-inferences-equal-knowledge.md) — related

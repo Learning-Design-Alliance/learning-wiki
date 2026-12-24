@@ -63,8 +63,9 @@ Same usage analysis: questions answered "had a stronger correlation than the num
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Questions interpolated between video lecture segments improve subsequent test performance and reduce mind wandering](interpolated-questions-improve-video-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Platform usage metrics showed a positive correlation with final grades, with quiz questions answered showing a moderate significant correlation (r = 0.279)](osmosis-usage-correlates-with-grades.md) — related
 - [A podiatric medical cohort assigned audiovisual mnemonic videos with quizzes before infectious disease lectures had higher final grades than the previous cohort without them](audiovisual-mnemonic-videos-podiatric-infectious-disease-grades.md) — related
 - [The exam advantage of a cohort using audiovisual mnemonic videos shrinks across an infectious disease course and reverses on the fourth exam](audiovisual-mnemonic-cohort-exam-advantage-reversed-fourth-exam.md) — related

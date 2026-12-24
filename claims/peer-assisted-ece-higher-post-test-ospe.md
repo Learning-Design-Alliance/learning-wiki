@@ -43,12 +43,13 @@ The review reports, citing Hande et al., that the peer-assisted group "had highe
 
 ## Discussion
 
-
 ## Related Claims
-- [Near-peer-led and instructor-led documentation workshops produced equivalent H&P and OSCE HPI scores](near-peer-vs-instructor-workshop-equivalent-outcomes.md) — related
+
+- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, with exceptions for full-time faculty and expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — the general claim this finding bears on, with the studies behind it
+- [In one randomised trial reported in a review, students in documentation workshops led by residents and by faculty did not differ in written H&P or OSCE HPI scores](near-peer-vs-instructor-workshop-equivalent-outcomes.md) — related
 - [Medical students given early clinical exposure scored higher on clinical skills tests than traditionally taught students in two studies in India](ece-improves-clinical-skills.md) — a broader claim this one bears on
 - [Peer-assisted ultrasound instruction is comparably effective to faculty-led instruction in most comparative studies](peer-teaching-ultrasound-comparable-to-faculty.md) — related
 - [The near-peer bootcamp was feasible to coordinate as an alternative to faculty-led teaching](near-peer-bootcamp-feasibility.md) — related
 - [Peer-assisted simulation workshops significantly improve immediate workshop-specific knowledge test scores in undergraduate medical students](peer-simulation-workshops-immediate-knowledge-gain.md) — related
 - [Near-peer teaching is experienced as relatable and lowers the barrier to asking questions compared with faculty-led sessions](near-peer-relatability-comfort-asking-questions.md) — related
-- [Medical students' non-technical skills in simulated crises rose after both peer-led and instructor-led debriefing, with no significant difference between them](peer-led-debriefing-as-effective-as-instructor-led.md) — related
+- [Medical students' performance in simulated crises does not differ significantly between peer-led and instructor-led debriefing](peer-led-debriefing-as-effective-as-instructor-led.md) — related

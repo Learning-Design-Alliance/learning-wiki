@@ -1,0 +1,740 @@
+# Malikova et al. (2026): systematic review of 11 empirical studies of AI in
+# university physics education, synthesised narratively.
+# 
+# The review pools nothing. It prints statistics of its included studies, and the
+# wiki's claims rest on those, so each such figure is recorded here as this review
+# prints it, named by its study, with k = 1 study. They are second-hand: the
+# primary studies are the better source for any of them, and a consumer counting
+# evidence must not count both. Ranges (for example "d = 0.495–1.892") are kept in
+# `statistic`, because the review does not say how many effects they span.
+
+schema_version: 2
+study:
+  key: malikova-2026
+  citation: 'Malikova, Z., Ualikhanova, B., Turmambekov, T., Rakhashev, B., & Berdaliyev, D. (2026).
+    Artificial intelligence in university physics education: a systematic review of empirical studies.
+    Frontiers in Education, 11, 1964629.'
+  doi: 10.3389/feduc.2026.1964629
+  design:
+    family: systematic-review
+    design_detail: Systematic review of 11 empirical studies, synthesised narratively. The authors
+      judged a meta-analysis inappropriate and report each study's statistics as printed in the originals,
+      without recalculation or pooling.
+    preregistration:
+      status: unreported
+  synthesis:
+    model: Narrative synthesis; no statistical pooling
+    quality_tool: Mixed Methods Appraisal Tool (MMAT), version 2018
+    reporting_guideline: PRISMA 2020
+    search:
+      databases:
+      - SpringerLink
+      - Scopus
+      - Web of Science
+      - ScienceDirect
+      - Google Scholar (first 300 results)
+      - ERIC
+      date_range: 2015 to September 2026
+      records_screened: 701 unique records, of 1,402 retrieved
+      records_included: 11 studies
+    inclusion:
+    - University students in physics-related higher education, including pre-service physics teachers
+    - AI used for a pedagogical purpose
+    - Empirical educational outcomes; quantitative or mixed-methods designs
+    exclusion:
+    - School-only samples, or teachers and instructors only
+    - AI used only for data analysis, classification or forecasting
+    - Reviews, conference papers, opinion papers and non-English publications
+    data_handling:
+    - Quantitative results reported as presented in the original studies, not recalculated or pooled
+    - Two reviewers screened and appraised independently; disagreements resolved by discussion
+    attempted_but_precluded:
+    - analysis: Meta-analysis (considered, not run)
+      reason: The included studies differed substantially in design, AI application, context, outcome
+        measures and statistical analysis.
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: ai-hints-aligned-exam-performance-only
+  bearing: supports
+  anchor: malikova-z-2026
+- claim: ai-university-physics-six-pedagogical-functions
+  bearing: supports
+  anchor: malikova-z-2026
+- claim: chatgpt-ar-lab-feedback-improves-outcomes
+  bearing: supports
+  anchor: malikova-z-2026
+- claim: simulation-advantage-immediate-not-sustained
+  bearing: supports
+  anchor: malikova-z-2026
+- claim: trust-not-equivalent-to-ai-accuracy
+  bearing: supports
+  anchor: malikova-z-2026
+evidence_base:
+  unit: studies
+  size:
+    value: 11
+    unit: studies
+  additional_sizes:
+  - value: 80
+    unit: reports
+    note: full-text reports assessed for eligibility; 69 were excluded
+  population:
+    description: University students in physics courses or physics-related activities, including
+      physics majors, students of other programmes and pre-service physics teachers.
+    age_or_stage: Higher education
+    age: unreported
+  context:
+    setting: University physics courses, laboratories, homework and physics teacher preparation in
+      six countries; ChatGPT and other generative AI systems, and purpose-built AI learning environments.
+  variation:
+  - dimension: Country
+    distribution: Four studies in the United States, three in Germany, one each in Kazakhstan, South
+      Korea, Indonesia and China
+  - dimension: Study design
+    distribution: Two randomised controlled, four quantitative non-randomised, two quantitative descriptive,
+      three mixed-methods
+  - dimension: Methodological quality (MMAT)
+    distribution: Of 55 criterion judgments, 45 (81.8%) Yes, 8 (14.5%) Can't tell, 2 (3.6%) No
+  arms:
+  - id: ai-supported
+    description: University physics activities supported by AI, across the 11 studies.
+  - id: non-ai-comparison
+    description: 'Whatever the included studies compared AI with: usual teaching, human support,
+      other AI conditions, or nothing (single-group studies were eligible).'
+  - id: ai-hint-users
+    description: 'Lu et al. (2025): use of optional AI-generated hints in online mechanics homework,
+      without complete solutions.'
+  - id: ar-lab-chatgpt-feedback
+    description: 'Coban et al. (2025): personalised ChatGPT-supported feedback in an augmented-reality
+      quantum physics laboratory.'
+  - id: ar-lab-comparison
+    description: 'Coban et al. (2025): the other student groups; the review does not describe their
+      condition.'
+  - id: simulation-labs
+    description: 'Ben-Zion et al. (2026): two conditions, simulations of electric potential made
+      with generative AI, and prebuilt simulations.'
+    elements:
+    - term: AI-generated and prebuilt simulations
+      anchors:
+      - elements/simulation
+  - id: physical-lab
+    description: 'Ben-Zion et al. (2026): the physical laboratory.'
+  - id: chatgpt-tutor
+    description: 'Ding et al. (2023): ChatGPT as a virtual tutor in an introductory physics course.'
+  - id: high-trust-students
+    description: 'Ding et al. (2023): students in the high-trust group.'
+  - id: other-trust-students
+    description: 'Ding et al. (2023): students outside the high-trust group; the review does not describe how they were grouped.'
+  - id: stronger-physics-knowledge
+    description: 'Dahlkemper et al. (2023): students with stronger physics knowledge.'
+  - id: weaker-physics-knowledge
+    description: 'Dahlkemper et al. (2023): students with weaker physics knowledge.'
+  - id: chatgpt-tasks
+    description: 'Küchemann et al. (2023): prospective teachers writing physics tasks with ChatGPT
+      3.5.'
+  - id: textbook-tasks
+    description: 'Küchemann et al. (2023): prospective teachers writing physics tasks with a textbook.'
+  - id: structured-access
+    description: 'Jang (2025): two conditions with structured access to a ChatGPT-based physics chatbot
+      in team problem solving.'
+  - id: unlimited-access
+    description: 'Jang (2025): unlimited individual access to the chatbot.'
+  - id: no-chatgpt
+    description: 'Jang (2025): control condition.'
+  - id: gpt-feedback-messages
+    description: 'Wan & Chen (2024): GPT-3.5 feedback on 85 written answers to a conceptual physics
+      question.'
+  - id: gpt-design-feedback
+    description: 'Jiang et al. (2026): 36 pre-service physics teachers given GPT feedback on instructional
+      designs.'
+  - id: human-design-feedback
+    description: 'Jiang et al. (2026): expert (37) or teaching-assistant (37) feedback.'
+comparisons:
+- id: ai-vs-comparison
+  kind: other
+  index_arm: ai-supported
+  reference_arm: non-ai-comparison
+  description: The review's overall question, across designs with and without a comparison group.
+- id: ai-hint-use
+  kind: none
+  index_arm: ai-hint-users
+  description: Association of the amount of hint use with exam scores among students in two course
+    sections; not a contrast of assigned groups.
+- id: ar-lab-ai-feedback
+  kind: between-groups
+  index_arm: ar-lab-chatgpt-feedback
+  reference_arm: ar-lab-comparison
+  description: Student groups with ChatGPT feedback against the other groups.
+- id: simulation-vs-physical-lab
+  kind: between-groups
+  index_arm: simulation-labs
+  reference_arm: physical-lab
+  description: AI-generated and prebuilt simulation conditions against the physical laboratory.
+- id: trust-groups
+  kind: other
+  index_arm: high-trust-students
+  reference_arm: other-trust-students
+  description: Students grouped by their trust in ChatGPT; the review names only the high-trust group.
+- id: prior-knowledge
+  kind: between-groups
+  index_arm: stronger-physics-knowledge
+  reference_arm: weaker-physics-knowledge
+  description: Students with stronger against weaker physics knowledge; not assigned.
+- id: chatgpt-vs-textbook-tasks
+  kind: between-groups
+  index_arm: chatgpt-tasks
+  reference_arm: textbook-tasks
+  description: Tasks written with ChatGPT against tasks written with a textbook.
+- id: structured-vs-other-access
+  kind: other
+  index_arm: structured-access
+  reference_arm:
+  - no-chatgpt
+  - unlimited-access
+  description: Structured access against the control and unlimited-access conditions; the review
+    does not say whether teams were assigned.
+- id: ai-design-support
+  kind: between-groups
+  index_arm: gpt-design-feedback
+  reference_arm: human-design-feedback
+  description: GPT feedback against expert or teaching-assistant feedback on instructional designs.
+observations:
+- id: pedagogical-functions
+  sample:
+    value: 11
+    unit: studies
+  arm_ref: ai-supported
+  outcome:
+    construct: Pedagogical functions of AI in university physics
+    source_language: pedagogical applications of artificial intelligence
+    measure: Narrative synthesis of the 11 included studies
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Studies published 2023 to 2026
+  result:
+    measure_type: qualitative
+    finding: AI was used for tutoring and explanations, formative feedback and scaffolding, collaborative
+      problem solving, simulation and modeling, instructional design, and developing AI literacy.
+    perspective: researcher
+    collection_method: Narrative synthesis of extracted study characteristics
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: unreported
+  source_quote: Across the included studies, AI was used for tutoring and explanations, formative
+    feedback and scaffolding, collaborative problem solving, simulation and modeling, instructional
+    design, and developing AI literacy.
+  source_location: Abstract; Section 3.3
+- id: overall-outcomes-mixed
+  sample:
+    value: 11
+    unit: studies
+  comparison_ref: ai-vs-comparison
+  outcome:
+    construct: Learning and pedagogical outcomes of AI support
+    source_language: Reported learning and pedagogical outcomes
+    measure: Narrative synthesis of the 11 included studies
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Mostly short-term outcomes, as reported in the included studies
+  result:
+    measure_type: qualitative
+    finding: 'Outcomes were mixed and context-dependent: some favourable short-term or task-specific
+      results, and limits in transfer to independent performance. The review does not support a general
+      conclusion that AI is uniformly effective.'
+    perspective: researcher
+    collection_method: Narrative synthesis; no meta-analysis
+  moderators:
+    reported: []
+    candidate:
+    - Instructional structure, alignment of AI-supported activity with the assessment, prior knowledge
+      and chances to evaluate AI output (cross-study tendencies, not tested)
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: unreported
+  source_quote: The findings therefore do not support a general conclusion that AI is uniformly effective
+    in university physics education.
+  source_location: Section 3.4
+- id: lu-2025-hints-aligned-exam
+  sample:
+    value: 382
+    unit: participants
+  comparison_ref: ai-hint-use
+  outcome:
+    construct: Physics exam performance
+    source_language: Exam performance, AI-hint use
+    measure: Examination scores in calculus-based introductory mechanics
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Examination after homework with AI hints
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.4
+    p_value: '.004'
+    k:
+      value: 1
+      unit: studies
+    interpretation: A positive association with exam scores where the exam closely matched the homework.
+    note: One included study (Lu et al., 2025), non-randomised. The review does not say what units
+      b is in.
+  moderators:
+    reported:
+    - variable: match between exam questions and homework content
+      relationship: The association was significant only for exam questions closely matching the
+        homework.
+      source_quote: the association was statistically significant only when the examination questions
+        closely matched the homework content
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+  source_quote: AI hints were positively associated with aligned exam performance. b = 0.40, p =
+    .004
+  source_location: Table 5; Section 3.4
+- id: lu-2025-hints-other-exam-items
+  sample:
+    value: 382
+    unit: participants
+  comparison_ref: ai-hint-use
+  outcome:
+    construct: Physics exam performance
+    source_language: other examination items
+    measure: Examination questions not closely matched to the homework
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Examination after homework with AI hints
+  result:
+    measure_type: other
+    interpretation: No significant association; no statistic is printed for it.
+    note: One included study (Lu et al., 2025).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: unreported
+  source_quote: no significant association was observed for other examination items
+  source_location: Section 3.4
+- id: coban-2025-ar-lab-feedback
+  sample:
+    value: 21
+    unit: other
+  comparison_ref: ar-lab-ai-feedback
+  outcome:
+    construct: Learning outcomes and visual attention in a quantum physics laboratory
+    source_language: Learning outcomes, eye-tracking
+    measure: Not described in the review
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: After the laboratory activity; timing not stated
+  result:
+    measure_type: cohens_d
+    statistic: d = 0.495–1.892
+    k:
+      value: 1
+      unit: studies
+    interpretation: ChatGPT feedback improved several learning outcomes and directed visual attention.
+    note: The review prints a range over several effects and does not say how many or which outcome
+      each belongs to, so no single estimate is recorded. One included study (Coban et al., 2025),
+      a randomised controlled trial of 21 groups (11 and 10).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: partial
+  observability_notes: The sample is 21 student groups, not 21 students; what the comparison group
+    received is not described.
+  source_quote: ChatGPT feedback improved several learning outcomes and directed visual attention.
+    d = 0.495–1.892
+  source_location: Table 5; Section 3.4
+- id: ben-zion-2026-immediate-concepts
+  comparison_ref: simulation-vs-physical-lab
+  outcome:
+    construct: Conceptual understanding of electric potential
+    source_language: Conceptual learning
+    measure: Immediate conceptual assessment
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after the laboratory
+  result:
+    measure_type: eta_squared
+    estimate: 0.359
+    k:
+      value: 1
+      unit: studies
+    interpretation: Higher immediate scores in the AI-generated and prebuilt simulation conditions
+      than in the physical laboratory.
+    note: One included study (Ben-Zion et al., 2026), quasi-experimental, three conditions.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 187 is the initial course enrolment; the number analysed is not given.
+  source_quote: AI-generated and prebuilt simulations produced higher immediate conceptual-learning
+    scores than the physical-laboratory condition; the advantage did not persist in later examinations.
+    η2 = 0.359
+  source_location: Table 5; Section 3.4
+- id: ben-zion-2026-later-exams
+  comparison_ref: simulation-vs-physical-lab
+  outcome:
+    construct: Later physics exam performance
+    source_language: midterm and final examinations
+    measure: Midterm and final examinations
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Midterm and final examinations; delay not stated
+  result:
+    measure_type: other
+    interpretation: The immediate advantage of the simulation conditions did not persist; no statistic
+      is printed.
+    note: One included study (Ben-Zion et al., 2026).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: unreported
+  source_quote: these differences did not persist in the midterm and final examinations
+  source_location: Section 3.4
+- id: ding-2023-chatgpt-accuracy
+  sample:
+    value: 362
+    unit: items
+  arm_ref: chatgpt-tutor
+  outcome:
+    construct: Accuracy of ChatGPT's physics answers
+    source_language: overall accuracy
+    measure: Answers to physics questions judged for accuracy
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: During use of ChatGPT as a tutor
+  result:
+    measure_type: other
+    estimate: 85
+    unit: percent of answers accurate
+    note: One included study (Ding et al., 2023).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Across 362 questions, ChatGPT achieved an overall accuracy of 85%.
+  source_location: Section 3.4
+- id: ding-2023-high-trust-accuracy
+  arm_ref: high-trust-students
+  outcome:
+    construct: Accuracy of ChatGPT's physics answers
+    source_language: mean accuracy of ChatGPT responses
+    measure: Answers given to students in the high-trust group
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: During use of ChatGPT as a tutor
+  result:
+    measure_type: other
+    estimate: 82
+    unit: percent of answers accurate
+    note: One included study (Ding et al., 2023); the size of the high-trust group is not given.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Among students in the high-trust group, the mean accuracy of ChatGPT responses was
+    82%
+  source_location: Section 3.4
+- id: ding-2023-high-trust-agreement
+  arm_ref: high-trust-students
+  outcome:
+    construct: Agreement with ChatGPT's answers
+    source_language: agreed with the responses
+    measure: Share of ChatGPT responses the student agreed with
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: During use of ChatGPT as a tutor
+  result:
+    measure_type: other
+    estimate: 100
+    unit: percent of responses agreed with
+    interpretation: Students who trusted ChatGPT most agreed with every answer, including the inaccurate
+      ones.
+    note: One included study (Ding et al., 2023).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: participants agreed with the responses 100% of the time
+  source_location: Section 3.4
+- id: ding-2023-trust-anova
+  sample:
+    value: 40
+    unit: participants
+  comparison_ref: trust-groups
+  outcome:
+    construct: Outcome of the trust-group ANOVA
+    source_language: Accuracy, trust, usefulness, ease of use
+    measure: Not said which of the listed measures the ANOVA tested
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Not reported in the review
+  result:
+    measure_type: eta_squared
+    estimate: 0.257
+    p_value: '.004'
+    statistic: F(2,37) = 6.383
+    k:
+      value: 1
+      unit: studies
+    note: The review prints this beside four outcome measures and does not say which one it tests.
+      It also prints a MANOVA, F(6,70) = 2.478, p = .031, η2 = .175. That the groups are trust levels
+      is read from Section 3.4.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: 'ANOVA: F(2,37) = 6.383, p = .004, η2 = .257; MANOVA: F(6,70) = 2.478, p = .031,
+    η2 = .175.'
+  source_location: Table 5
+- id: dahlkemper-2023-knowledge-evaluation
+  sample:
+    value: 102
+    unit: participants
+  comparison_ref: prior-knowledge
+  outcome:
+    construct: Critical evaluation of ChatGPT's physics answers
+    source_language: Accuracy and linguistic quality
+    measure: Students' ratings of the scientific accuracy and linguistic quality of responses
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Not reported in the review
+  result:
+    measure_type: eta_squared
+    statistic: η2 = 0.26–0.57
+    k:
+      value: 1
+      unit: studies
+    interpretation: Students with stronger physics knowledge evaluated ChatGPT responses more critically.
+    note: The review prints a range over several effects and does not say how many or which outcome
+      each belongs to, so no single estimate is recorded. One included study (Dahlkemper et al.,
+      2023).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: partial
+  source_quote: Students with stronger physics knowledge evaluated ChatGPT responses more critically.
+    η2 = 0.26–0.57
+  source_location: Table 5
+- id: kuchemann-2023-task-quality
+  sample:
+    value: 26
+    unit: participants
+  comparison_ref: chatgpt-vs-textbook-tasks
+  outcome:
+    construct: Quality of physics tasks written by prospective teachers
+    source_language: Task quality
+    measure: Clarity and contextualisation of developed tasks
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Not reported in the review
+  result:
+    measure_type: cohens_d
+    statistic: d = 0.38–1.04
+    k:
+      value: 1
+      unit: studies
+    interpretation: 'The advantage was the TEXTBOOK''s: textbook-supported tasks were clearer and
+      more contextualised than ChatGPT-supported ones.'
+    note: The review prints a range over several effects and does not say how many or which outcome
+      each belongs to, so no single estimate is recorded. One included study (Küchemann et al., 2023),
+      a randomised controlled trial with 103 developed tasks.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: partial
+  source_quote: Textbook-supported tasks were clearer and more contextualized. d = 0.38–1.04
+  source_location: Table 5
+- id: jang-2025-team-growth
+  sample:
+    value: 14
+    unit: participants
+  comparison_ref: structured-vs-other-access
+  outcome:
+    construct: Team problem-solving growth
+    source_language: team-reported growth
+    measure: Growth in team reports across access conditions
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Not reported in the review
+  result:
+    measure_type: other
+    descriptives: Average growth 8% control, 17% unlimited individual access, 34% and 31% in the
+      two structured-access conditions
+    interpretation: Structured access to ChatGPT showed more growth than control or unrestricted
+      access.
+    note: One included study (Jang, 2025) of 14 students. The review also prints r = 0.82–0.86 without
+      saying what was correlated.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: partial
+  source_quote: Average growth was 8% in the control condition, 17% in the unlimited individual-access
+    condition, and 34% and 31% in the two structured-access conditions.
+  source_location: Section 3.4
+- id: wan-2024-instructor-rating
+  arm_ref: gpt-feedback-messages
+  outcome:
+    construct: Quality of GPT-generated feedback
+    source_language: mean instructor rating
+    measure: Instructors' rating of how much revision each message needed
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Rated after generation; not a learning outcome
+  result:
+    measure_type: mean
+    estimate: 2.06
+    unit: points on a 0–3 scale
+    descriptives: 68%–78% of messages required only minor or no modification
+    note: 'One included study (Wan & Chen, 2024): 85 student responses, four instructors. Student
+      learning was not assessed.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the mean instructor rating was 2.06 on a 0–3 scale, corresponding on average to minor
+    revision
+  source_location: Section 3.4
+- id: jiang-2026-independent-task
+  sample:
+    value: 110
+    unit: participants
+  comparison_ref: ai-design-support
+  outcome:
+    construct: Instructional design without AI support
+    source_language: subsequent independent paper-and-pencil task
+    measure: Paper-and-pencil instructional design task
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Independent task after the AI-supported design work
+  result:
+    measure_type: other
+    interpretation: Several components scored higher in AI-supported design work, but there was no
+      comparable improvement on the later independent task.
+    note: One included study (Jiang et al., 2026). The review prints W = 0.34–0.57 for the study
+      without tying it to an outcome.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: unreported
+  source_quote: they did not observe comparable improvement on the subsequent independent paper-
+    and-pencil task
+  source_location: Section 3.4
+not_yet_extracted:
+- 'Abdulayeva et al. (2025): post-training gains in AI literacy and intention, b = 0.202–0.348, with
+  no outcome named for each value'
+- 'Wibowo et al. (2025): highly positive student responses, no statistic'
+- 'Wan & Chen (2024): student raters'' comparison with human feedback, identification rate 0.10–0.60'

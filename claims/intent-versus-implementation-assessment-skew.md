@@ -62,8 +62,9 @@ Semi-structured interviews with seven physics faculty; instructors explained tha
 
 ## Discussion
 
-
 ## Related Claims
+
+- [When high-stakes exams did not change along with a communicative English curriculum, teachers reported teaching towards the exams instead](macro-testing-policy-misalignment-hinders-adoption.md) — the general claim this finding bears on, with the studies behind it
 - [Graduate students perceive the physics core courses as focused exclusively on quantitative problem solving with little focus on concepts](grads-perceive-core-courses-exclusively-quantitative.md) — possibly the same claim (merge candidate)
 - [Even students with all prerequisite knowledge often did not use the equations, and most who attempted them made mistakes](prerequisite-knowledge-insufficient-equation-use.md) — related
 - [Introductory students consistently define conceptual problem-solving as understanding underlying principles without relying solely on equations, and quantitative problem-solving as applying formulas and numerical reasoning](student-definitions-conceptual-quantitative.md) — related

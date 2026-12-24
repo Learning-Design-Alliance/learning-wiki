@@ -42,8 +42,9 @@ Quasi-experimental pretest–posttest study with two intact classes (experimenta
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching with STEM practices raised academic achievement compared with traditional teaching in a meta-analysis (mean effect 0.44), with results varying widely between studies](stem-practices-moderate-academic-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Descriptive perception-scale results indicated more favorable student engagement in the PBL–STEAM–UDL condition across emotional engagement, cognitive persistence, and emotional regulation](descriptive-engagement-favorable-pbl-steam-udl.md) — related
 - [PBL students gained more from pre- to post-test in conceptual understanding and problem-solving than lecture-taught controls (19.9 versus 6.6 points)](pbl-physics-large-gains-conceptual-problem-solving.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related

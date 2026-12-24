@@ -43,8 +43,9 @@ Two-way ANOVA of Experiment 1 post-test scores on tire-pump materials; the forma
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Presenting related material contiguously in space and time yields large learning benefits](contiguity-spatial-temporal-large-learning-benefits.md) — the general claim this finding bears on, with the studies behind it
 - [Pre-integrated representations did not yield significantly more learning than split-source formats in Experiment 2](pre-integrated-no-advantage-over-split-source.md) — reports the opposite
 - [Children studying integrated worked examples outperformed those studying split-source examples on acquisition and delayed similar-problem tests](integrated-beats-split-source-compare-problems.md) — possibly the same claim (merge candidate)
 - [Integrated worked examples elicited more correct inferences and more solution-linked rereads than split-source examples](integrated-examples-inference-making-rereads.md) — related

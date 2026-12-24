@@ -43,8 +43,9 @@ Independent t-tests comparing each treatment group with the control group on the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Explicit pronunciation instruction improves controlled production of targeted sounds and prosody, with smaller and less certain gains in spontaneous speech](explicit-communicative-pronunciation-instruction-works.md) — the general claim this finding bears on, with the studies behind it
 - [Explicit instruction of English consonant clusters outperformed implicit instruction for Iranian intermediate EFL learners on a read-aloud post-test](explicit-beats-implicit-consonant-cluster-instruction.md) — related
 - [Consonant clusters were not acquired without instruction, possibly because they are not salient in English phonology](consonant-clusters-not-acquired-without-instruction.md) — related
 - [Post-test ANOVA showed a significant difference among the three instruction groups after ten sessions](anova-posttest-significant-group-differences.md) — related

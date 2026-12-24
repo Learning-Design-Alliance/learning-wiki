@@ -41,12 +41,24 @@ Random-effects meta-analysis of seven studies comparing synchronous with asynchr
 
 > "The results of the weighted average applying a random model revealed a statistically significant effect size (g = 0.37, p = .02), with a 95% confidence interval of 0.055 to 0.679, indicating that SOL significantly and positively impacted students’ cognitive outcomes."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners in live online sessions learn more than learners who study online in their own time?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 quant-synthesis), `q3`, 3 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Martin et al. 2021](https://doi.org/10.19173/irrodl.v22i3.5263) | q3 · quant-synthesis · r2 | i1 | this claim |
+| [Battista Simone 2023](https://doi.org/10.1186/s12909-023-04528-2) | q3 · causal · r2 | i0 | [Asynchronous and synchronous e-learning produce no difference in total clinical record wri](async-sync-no-difference-cr-total-score.md) (counts against) |
+| [Zsifkovits Monika 2025](https://doi.org/10.1186/s12909-025-07481-4) | q3 · causal · r2 | i?; i0 | [Asynchronous and synchronous online formats produce equal post-training knowledge in a two](equal-knowledge-async-sync-online-formats.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
 ## Related Claims
 - [Synchronous online learning does not significantly improve affective outcomes compared with asynchronous online learning (g = 0.32, p = .051)](sol-asynchronous-affective-null.md) — related
-- [Students communicate more frequently but with lower-quality content in the synchronous chat room than in the asynchronous discussion forum](synchronous-vs-asynchronous-communication-quality.md) — related
+- [In one cohort of 164 students, chat messages differ slightly from forum posts in their share of social and cognitive process words, but not in affective words](synchronous-vs-asynchronous-communication-quality.md) — related
 - [Synchronous online discussions produce higher behavioral, emotional, and cognitive engagement than asynchronous online discussions in online math courses](synchronous-discussion-increases-engagement.md) — related
 - [Non-random assignment studies show larger synchronous learning effects than random-assignment studies](student-equivalence-moderates-sol-effects.md) — related
 - [Interactive lessons yield larger synchronous-versus-asynchronous affective effects than lectures (Q = 10.756, p = .001)](instructional-method-moderates-sol-affective.md) — related

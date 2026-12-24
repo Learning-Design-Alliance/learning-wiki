@@ -44,11 +44,12 @@ In the two-group randomized pretest-posttest ANCOVA study of 47 preschoolers (24
 
 ## Discussion
 
-
 ## Learner Variables
 - [Oral Language](../learner-variables/oral-language.md) — outcome: measured as an outcome of the instruction studied
 - [Syntax](../learner-variables/syntax.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [In two small studies, third- and fourth-graders answered comprehension questions or identified story elements more accurately after story-map instruction](story-mapping-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Intervention students developed more complex oral narrative episodes, including more settings, problems, sequences, plans/attempts, and consequences](visual-narrative-intervention-episode-complexity.md) — related
 - [Group differences in character inclusion and story endings did not reach the corrected significance threshold, and emotion was excluded because of a persistent floor effect](visual-narrative-intervention-null-components.md) — related

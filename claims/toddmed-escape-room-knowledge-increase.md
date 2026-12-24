@@ -44,8 +44,9 @@ Quasi-experimental single-group pretest–posttest component of a mixed-methods 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reviewed studies, most of them single-group, report higher engagement, motivation, knowledge and confidence among medical students after educational escape rooms](er-engagement-motivation-knowledge-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Item-level gains after the escape room were significant only for some items (developmentally appropriate communication, medication safety, ibuprofen calculation), not all](toddmed-item-level-improvements.md) — related
 - [Students experienced the escape room as knowledge reinforcement, emotional engagement, and realistic clinical role experience, while reporting dose-calculation difficulty and technical problems](toddmed-qualitative-four-themes.md) — related
 - [The proportion of students scoring 9–10 rose from 41.25% at pretest to 71.25% at posttest](toddmed-high-scorer-proportion-increase.md) — related

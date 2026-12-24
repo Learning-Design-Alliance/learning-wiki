@@ -44,8 +44,9 @@ Experiment 2: 15 students in the part-part (PP) group and 14 in the whole-whole 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Segmenting Improves Multimedia Learning](segmenting-improves-multimedia-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Learner-paced part-before-whole presentation yielded better transfer than whole-before-part presentation in Experiment 1](exp1-part-whole-transfer-advantage.md) — related
 - [Segmenting principle: learner-paced segments of narrated animation improve transfer over continuous presentation](segmenting-principle-mayer-2008.md) — a broader claim this one bears on
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — a broader claim this one bears on

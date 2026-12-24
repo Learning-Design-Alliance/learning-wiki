@@ -46,7 +46,7 @@ Interview evidence from Watkins and Elby's study of life science students in int
 
 ## Related Claims
 - [Biology students' resistance to using mathematics in biology is context-dependent, improving when they perceive the activity as doing work for them](biology-students-math-attitudes-context-dependent.md) — possibly the same claim (merge candidate)
-- [Life science students accept and engage enthusiastically with physics and mathematical modeling when applications are perceived as biologically authentic, and resist when they perceive them as irrelevant to biology.](authentic-relevance-drives-life-science-student-engagement.md) — a broader claim this one bears on
+- [Interviewed biology students at one university welcomed physics and mathematics applications when they saw them as relevant to biology, and some resisted when they did not](authentic-relevance-drives-life-science-student-engagement.md) — a broader claim this one bears on
 - [One student reported that biologically authentic instruction changed how she saw physics and math in biology, while another still saw equations as separate from biology](student-epistemology-shifts-interdisciplinary-biology.md) — related
 - [Student resistance to computation differs from general resistance to research-based methods: students reject learning something new and activities they see as not belonging in physics class](student-resistance-computation-different-form.md) — related
 - [Some students hold robust expectations about learning biology that impede the implementation of even well-orchestrated reforms](sticky-expectations-impede-reform.md) — related

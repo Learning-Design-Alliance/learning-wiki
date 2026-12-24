@@ -43,8 +43,9 @@ Quasi-experiment with 291 students aged 14 to 15 in three Malaysian schools, eac
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding on-screen text that repeats the narration of a visualization can impair learning, though results are mixed, while written text added to narration alone helped in most studies](redundancy-principle.md) — the general claim this finding bears on, with the studies behind it
 - [Students using the Graphic novel and Narration (GN) mode performed significantly better on critical thinking posttest scores than those in the Graphic novel and Text (GT) mode and the Graphic novel, Text and Narration (GTN) mode.](gn-mode-significantly-outperforms-gt-and-gtn-modes.md) — related
 - [Students who perceive assessment demands as assessing deep, higher-level cognitive processing employ deep approaches, while those perceiving rote-recall demands employ surface approaches](perceived-assessment-demands-approaches.md) — related
 - [Modality principle: graphics with spoken text beat graphics with printed text for transfer](modality-principle-mayer-2008.md) — related

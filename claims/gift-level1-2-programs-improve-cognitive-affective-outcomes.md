@@ -84,5 +84,5 @@ ANCOVA post hoc comparisons on multiple intelligences and well-being subscales a
 
 
 ## Related Claims
-- [Combined experimental students had higher academic performance, autonomy, and personal growth than controls, with low-to-medium effect sizes](gift-combined-experimental-vs-control.md) — possibly the same claim (merge candidate)
+- [Students in the Level 1 and 2 programs scored somewhat higher in academic performance than controls (d = 0.38), with negligible differences in autonomy and personal growth](gift-combined-experimental-vs-control.md) — possibly the same claim (merge candidate)
 - [Omnibus ANCOVAs revealed significant differences among the Level 1, Level 1+2, and control groups on nine outcome variables](gift-omnibus-ancova-nine-outcomes.md) — related

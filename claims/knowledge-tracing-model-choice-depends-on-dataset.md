@@ -50,6 +50,24 @@ Gervet, T., Koedinger, K., Schneider, J., & Mitchell, T. (2020). When is deep le
 
 The authors compared Markov-process models (Bayesian Knowledge Tracing and a variant), logistic regression models (item response theory, performance factors analysis, DAS3H and their own feature sets) and deep learning models (DKT, SAKT, feedforward networks) on nine datasets from tutoring systems and online practice: three ASSISTments datasets plus ASSISTments 2015, the two KDD Cup 2010 datasets, an engineering statics course, a middle-school mathematics tutor (Squirrel AI) and a Spanish vocabulary course, ranging from 189,297 to 6,003,641 interactions and from 182 to 29,018 learners. Models were trained and tested with five-fold cross-validation across learners, with hyper-parameters chosen by grid search. The authors note that they did not cross-validate across items, so the results show how models generalise to new learners but not to new items, and that this setup does not do justice to item response theory, whose learner ability parameter is never fitted. They conclude that in their view the weakest links of tutoring systems today are often the adaptive instructional policy and the knowledge-component model rather than the performance prediction model.
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Is one kind of learner model best at predicting a learner's next answers, or does it depend on the data?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **9 distinct studies** (8 design, 1 review), `q2`, 0 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Gervet et al. 2020](https://doi.org/10.5281/zenodo.4143614) | q2 · design · r2 | i? | this claim |
+| [Liu et al. 2022](https://doi.org/10.52202/068431-1347) | q2 · design · r2 | i? | [Under one standardised evaluation, most deep knowledge-tracing models published after the ](newer-deep-kt-models-rarely-beat-dkt-standard-protocol.md) (qualifies) |
+| [Shuanghong Shen 2021](https://doi.org/10.48550/arxiv.2105.15106) | q2 · review · r? | i? | [The survey reports, citing Pavlik et al., that no single knowledge tracing model was alway](no-single-knowledge-tracing-model-is-always-best.md) (supports) |
+| [Shuyan Huang 2026](https://doi.org/10.48550/arxiv.2605.01097) | q2 · design · r2 | i? | [Among deep learning KT models, simpler DKT performs comparably to complex architectures un](dkt-comparable-to-complex-kt-architectures.md) (qualifies) |
+| Piech et al. 2015 | q2 · design · r2 | i? | [LSTM-based Deep Knowledge Tracing reached AUC 0.85 on Khan Academy eighth-grade math data,](dkt-lstm-auc-0-85-khan-math.md) (supports) |
+| [Jia Nan 2026](https://doi.org/10.1038/s41598-026-50711-y) | q2 · design · r2 | i? | [Adaptive G-UKT had the highest AUC of the knowledge tracing models compared on four benchm](adaptive-g-ukt-competitive-performance-sparse-regimes.md) (qualifies) |
+| Khajah 2024 | q2 · design · r2 | i? | [Bayesian knowledge tracing extended with problem difficulty, student ability or skill disc](bkt-extensions-close-to-state-of-art-auc.md) (qualifies) |
+| Badrinath 2023 | q2 · design · r2 | i? | [A transformer that generates Bayesian Knowledge Tracing parameters predicted students' ans](bktransformer-rivals-deep-kt-auc.md) (qualifies) |
+| [Zhang et al. 2017](https://doi.org/10.1145/3038912.3052580) | q2 · design · r2 | i? | [DKVMN consistently outperforms BKT, DKT and a MANN baseline in knowledge-tracing predictio](dkvmn-outperforms-dkt-mann-bkt-auc.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 The study compares prediction accuracy only; it does not test whether a more accurate learner model produces more learning when it drives an adaptive system. The datasets were chosen to cover a range of properties, and the dataset characteristics the authors link to each model's lead (learners per item, sequential progression, history length) were identified across nine datasets, with the size explanation tested by subsampling one of them.

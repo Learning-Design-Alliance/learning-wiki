@@ -25,6 +25,14 @@
         [
           "underlining-plus-postquestions-most-depress-detail-recall",
           "-"
+        ],
+        [
+          "annotation-engagement-no-comprehension-effect",
+          "+"
+        ],
+        [
+          "explicit-annotations-correlate-achievement",
+          "~"
         ]
       ]
     },
@@ -93,6 +101,26 @@
         [
           "questioning-strategies-improve-learning",
           "+"
+        ],
+        [
+          "question-generation-improves-male-efl-reading-comprehension",
+          "+"
+        ],
+        [
+          "self-questioning-support-beats-no-support-scientific-literacy",
+          "+"
+        ],
+        [
+          "question-generation-ineffective-young",
+          "~"
+        ],
+        [
+          "vocabulary-moderates-science-learning-equalizing",
+          "~"
+        ],
+        [
+          "wkebook-no-strategy-version-effect",
+          "-"
         ]
       ]
     },
@@ -103,6 +131,74 @@
         [
           "handwritten-notes-higher-achievement-than-typing",
           "+"
+        ],
+        [
+          "laptop-longhand-divergent-effects",
+          "+"
+        ],
+        [
+          "note-taking-medium-no-difference-individual-tests-online-module",
+          "+"
+        ],
+        [
+          "test-format-timing-moderate-note-taking-effects",
+          "~"
+        ],
+        [
+          "handwritten-notes-superior-laptop-notes",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "annotation-tool-effect-only-with-sharing",
+      "question": "Do learners do better when they annotate together or can see each other's annotations than when they annotate alone?",
+      "members": [
+        [
+          "collaborative-wsi-annotation-superior-senior-students",
+          "~"
+        ],
+        [
+          "collaborative-wsi-annotation-equivalent-junior-students",
+          "-"
+        ],
+        [
+          "tablet-annotation-higher-procedural-performance",
+          "+"
+        ],
+        [
+          "tablet-annotation-lower-theoretical-performance",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "note-quality-quantity-verbatim-overlap-effects",
+      "question": "Do learners who write more notes, or notes in their own words, learn more than those who write few or copy the text?",
+      "members": [
+        [
+          "explicit-annotations-correlate-achievement",
+          "~"
+        ],
+        [
+          "copy-paste-notes-greater-one-week-free-response-forgetting",
+          "+"
+        ],
+        [
+          "paste-most-learning-efficient-note-tool",
+          "~"
+        ],
+        [
+          "laptop-notes-verbatim-shallower",
+          "~"
+        ],
+        [
+          "idea-in-notes-predicts-item-correctness",
+          "+"
+        ],
+        [
+          "note-structure-transcribe-organise-format-dependent",
+          "~"
         ]
       ]
     }

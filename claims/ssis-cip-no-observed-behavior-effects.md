@@ -44,11 +44,12 @@ CLOCK structured observations (12-minute observations, paired raters, agreement 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — the general claim this finding bears on, with the studies behind it
 - [A 10-week classwide social skills program (SSIS-CIP) raised teachers' ratings of primary students' academic motivation (.34) and engagement (.29)](ssis-cip-academic-motivation-engagement-effects.md) — related
 - [A classwide social skills program (SSIS-CIP) improved teacher-rated social skills and engagement more in primary classes that started with lower average ratings](ssis-cip-class-pretest-moderation.md) — related
 - [SSIS-CIP produces small-to-medium positive effects on teacher-rated social skills in primary-grade classrooms](ssis-cip-teacher-rated-social-skills-effects.md) — related

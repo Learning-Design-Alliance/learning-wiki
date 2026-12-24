@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Few students who enter kindergarten in the bottom fifth in reading or math reach proficiency by third grade (about 14% in reading and 10% in math), and the odds fall further by the end of first grade"
-description: "Few students who enter kindergarten in the bottom fifth in reading or math reach proficiency by third grade (about 14% in reading and 10% in math), and the odds fall further by the end of first grade"
+title: "Nearly half of US children who start kindergarten in the bottom fifth in reading or maths are still there in third grade, and more than half of those who start in the top fifth stay there"
+description: "Nearly half of US children who start kindergarten in the bottom fifth in reading or maths are still there in third grade, and more than half of those who start in the top fifth stay there"
 id: kindergarten-scores-predict-third-grade-trajectories
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: "?"
 ---
 
-# Few students who enter kindergarten in the bottom fifth in reading or math reach proficiency by third grade (about 14% in reading and 10% in math), and the odds fall further by the end of first grade
+# Nearly half of US children who start kindergarten in the bottom fifth in reading or maths are still there in third grade, and more than half of those who start in the top fifth stay there
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
@@ -42,10 +42,30 @@ The brief follows more than 400,000 students who entered kindergarten in 2021-22
 
 > "NWEA research brief examining Kindergarten test scores from more than 400,000 U.S. students and noting patterns that can predict academic success or identify students at risk of falling further behind."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do the skills children bring to school predict how well they do in later grades?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **10 distinct studies** (8 associational, 2 review), `q2`–`q3`, 1 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Megan Kuhfeld 2026 | q2 · associational · r? | i? | this claim |
+| Jessica F. Harding 2019 | q2 · associational · r1 | i? | [Kindergarten entry scores predict grade 3 reading proficiency: Philadelphia kindergartener](higher-kei-scores-predict-higher-grade3-ela-pssa.md) (supports) |
+| Lisa Dragoset 2019 | q2 · associational · r? | i? | [The overall Kindergarten Readiness Assessment score predicts grade 3 achievement about as ](kra-overall-score-predicts-grade3-as-well-as-subscores.md) (supports) |
+| [Allensworth 2026](https://doi.org/10.1080/19345747.2026.2636957) | q2 · associational · r2 | i? | [Combined latent scores are highly predictive of third grade assessment scores in pre-pande](latent-scores-predict-third-grade-assessment-scores.md) (supports) |
+| [Mercader J 2018](https://doi.org/10.3389/fpsyg.2017.02375) | q3 · associational · r2 | i? | [Executive functioning and early numeracy skills assessed in kindergarten directly predict ](ef-and-early-numeracy-directly-predict-grade-2-math.md) (supports) |
+| [Malone 2020](https://doi.org/10.1037/edu0000426) | q3 · associational · r2 | i? | [Number knowledge and numerosity discrimination are unique longitudinal predictors of arith](number-knowledge-numerosity-unique-predictors-arithmetic-growth.md) (supports) |
+| [Pamela Davis-Kean 2021](https://doi.org/10.1002/icd.2281) | q2 · associational · r? | i? | [Early numeracy mastery at 54 months predicts high school math course-taking](early-numeracy-mastery-predicts-hs-math-course-taking.md) (supports) |
+| [Hoff 2013](https://doi.org/10.1037/a0027238) | q2 · review · r3 | i? | [Oral language skill at kindergarten entry explained most of the effect of SES on elementar](oral-language-mediation-ses-achievement.md) (supports) |
+| Diamond 2013 | q2 · review · r2 | i? | [Children enrolled in early education settings show great variability in skills and risk fa](preschool-at-risk-children-heterogeneous-literacy-profiles.md) (supports) |
+| [Psyridou 2024](https://doi.org/10.1037/edu0000835) | q3 · associational · r2 | i3 | [Kindergarten counting, arithmetic, and letter-knowledge measures correlate with Grade 6 ar](kindergarten-measures-correlate-grade6-math.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Most students identified as significantly below benchmark on early literacy screeners remain significantly below benchmark 1 and 2 years later](significantly-below-benchmark-persists-across-years.md) — the general claim this finding bears on, with the studies behind it
 - [Kindergarten test scores from more than 400,000 U.S. students contain patterns that can predict academic success or identify students at risk of falling further behind by third grade](kindergarten-scores-predict-third-grade-trajectories-400000-students.md) — possibly the same claim (merge candidate)
 - [Neither promotion nor retention significantly closed the achievement gap of low-achieving students close to the cutoff, and the lowest achievers deteriorated further](retention-social-promotion-no-gap-closing.md) — related
 - [Rural students start kindergarten slightly ahead of nonrural students but fall behind by middle school](rural-students-start-ahead-fall-behind-middle-school.md) — related

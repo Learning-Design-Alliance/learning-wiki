@@ -44,8 +44,9 @@ Quasi-experimental posttest-only study with control group; 18 sections cluster-r
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching problem-solving strategies shows positive effects, with larger ranges for reflection on problem solving than for multiple-strategy instruction](problem-solving-strategies-positive-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Academic achievement in the CP course did not correlate with problem-solving perceptions](achievement-uncorrelated-with-psi.md) — related
 - [Well-structured PS instruction improved learners' PS perceptions on PSI total, Problem Solving Confidence and Approach-Avoidance Style, but not Personal Control](ps-instruction-improved-psi-perceptions.md) — related
 - [Undergraduates taught with tablets and mobile access to course materials scored higher on a course achievement test than those taught by lectures with computer access to the materials](mobile-learning-improves-achievement-quasi-experiment.md) — a broader claim this one bears on

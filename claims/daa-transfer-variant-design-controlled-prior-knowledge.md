@@ -62,8 +62,9 @@ Only students who picked out the spring in the parts-and-functions question, ans
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [First-year engineering students who took a camera apart and those who had a lecture on it showed no reliable difference in diagnosing camera faults overall, though the hands-on group scored slightly higher on explaining the faults](daa-camera-doctor-description-advantage.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — a broader claim this one bears on
 - [Invention Tasks Prepare Future Learning](invention-tasks-prepare-future-learning.md) — a broader claim this one bears on

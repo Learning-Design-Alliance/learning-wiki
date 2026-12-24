@@ -43,8 +43,9 @@ Moderator analysis of the 11 pooled studies by scientific discipline. The articl
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL effect sizes do not differ significantly by grade, intervention duration, session length, or weekly frequency.](pbl-moderators-no-significant-differences.md) — the general claim this finding bears on, with the studies behind it
 - [PBL effect sizes on science achievement do not differ significantly across physics, chemistry, and biology](pbl-effect-similar-across-science-subjects.md) — a narrower finding that bears on this claim
 - [Science-related subject areas (mathematics, science, medical science) show larger effects than programming technology and other fields](subject-area-moderates-cps-critical-thinking-effects.md) — related
 - [Grade level (JHS vs SHS) does not significantly moderate PBL’s effect on science achievement, though the SHS effect size is descriptively larger](pbl-grade-level-moderator-no-significant-difference.md) — related

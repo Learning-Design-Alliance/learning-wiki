@@ -46,7 +46,5 @@ Post hoc matched-pair analysis of 25 pairs of children with preschool CARS score
 
 ## Related Claims
 - [Adult family members of included children from the 25 matched pairs reported changed expectations, more family activities, and 71% reported their child had best friends they played and visited with regularly](family-quality-of-life-inclusive-placement.md) — related
-- [Among CARS-matched pairs, autism symptom scores 4 years post favored the included member of each pair (d = .68), and prosocial skills favored included children (d = .48)](inclusive-placement-autism-symptoms-prosocial.md) — related
-- [Among CARS-matched pairs, children placed in inclusive kindergartens significantly outperformed peers in segregated settings on achievement, language, cognition, adaptive behavior, autism symptoms, and prosocial skills four years later](cars-matched-pairs-inclusive-outperform-segregated.md) — possibly the same claim (merge candidate)
-- [Initial kindergarten placement was driven by district-level policy rather than children's developmental level, with no correspondence between preschool outcome quartile and placement](placement-driven-by-district-policy-not-child-progress.md) — related
-- [Classroom placement was highly stable across K–3, with no children moving between autism-labeled and inclusive settings, and initial placement was driven by district policy rather than child characteristics](placement-stability-district-policy-driven.md) — related
+- [Among CARS-matched pairs, autism symptom scores 4 years post favored the included member of each pair (d = .68), and prosocial skills favored included children (d = .48)](cars-matched-pairs-inclusive-outperform-segregated.md) — related
+- [Initial kindergarten placement was driven by district-level policy rather than children's developmental level, with no correspondence between preschool outcome quartile and placement](placement-stability-district-policy-driven.md) — related

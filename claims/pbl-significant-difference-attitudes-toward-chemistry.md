@@ -44,8 +44,9 @@ Same two-class comparison of 83 third-year science teaching students over 14 cla
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student-centered, problem-driven learning has a small, positive, heterogeneous effect on students' motivation compared to teacher-centered instruction (d = 0.498)](problem-driven-learning-small-positive-effect-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Prospective science teachers taught solids through problem-based learning scored higher on a concept test than a traditionally taught class](pbl-more-effective-solids-concepts-prospective-teachers.md) — related
 - [PBL instruction produced no significant difference in students' motivation or attitudes towards chemistry compared with the control group](pbl-no-motivation-attitude-difference.md) — reports the opposite
 - [Prospective science teachers taught through problem-based learning scored slightly higher on a science process skills test than a traditionally taught class](pbl-significant-difference-science-process-skills.md) — related

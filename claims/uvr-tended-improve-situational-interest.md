@@ -43,11 +43,12 @@ Linear mixed model of situational interest across four experimental periods in a
 
 ## Discussion
 
-
 ## Learner Variables
 - [Interest](../learner-variables/interest.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [A classroom-delivered relevance intervention raised ninth-graders' utility value at 3-month follow-up in both delivery conditions, despite an average decline in self-reported utility value](moma-utility-value-effectiveness-scale.md) — the general claim this finding bears on, with the studies behind it
 - [Neither interest variables nor the intervention predicted course performance in the introductory animal science course](no-interest-intervention-effect-on-course-performance.md) — related
 - [The intervention effect interacted with pretest individual interest but not with experimental period](uvr-by-pretest-interest-interaction-tendency.md) — related
 - [Utility-value reflections improved situational interest only for students with low pretest individual interest](uvr-gains-limited-to-low-pretest-interest.md) — a narrower finding that bears on this claim

@@ -65,7 +65,7 @@ Pajares reviews the empirical literature on academic self-efficacy, documenting 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a learner's belief that they can succeed at a task predict whether they start and persist, and which goals and feedback raise it?* This table gathers the studies behind this claim and the 21 narrower claims that bear on it: **22 distinct studies** (8 associational, 7 review, 5 causal, 2 theoretical), `q1`–`q3`, 0 of 22 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a learner's belief that they can succeed at a task predict whether they start and persist, and which goals and feedback raise it?* This table gathers the studies behind this claim and the 23 narrower claims that bear on it: **24 distinct studies** (9 associational, 7 review, 5 causal, 2 theoretical, 1 quant-synthesis), `q1`–`q3`, 2 of 24 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -91,6 +91,8 @@ Pajares reviews the empirical literature on academic self-efficacy, documenting 
 | [Zimmerman 2000](https://doi.org/10.1016/b978-012109890-2/50031-7) | q3 · theoretical · r? | i? | [Process goals lead to better skill acquisition for novices than outcome goals.](process-goals-outperform-outcome-goals-for-novices.md) (supports) |
 | Schunk 1996 | q2 · review · r2 | i? | [Proximal goals and ability attributional feedback for early learning raise self-efficacy m](proximal-goals-feedback-peer-models-build-learning-efficacy.md) (supports); [Self-efficacy judgments correspond less well to behavior in learning settings than in perf](self-efficacy-accuracy-lower-in-learning-settings.md) (qualifies) |
 | Jain et al. 2007 | q3 · causal · r2 | i? | [Proximal goals and ability attributional feedback for early learning raise self-efficacy m](proximal-goals-feedback-peer-models-build-learning-efficacy.md) (supports) |
+| [Fatimah 2024](https://doi.org/10.29333/iji.2024.17115a) | q3 · quant-synthesis · r3 | i2; i? | [Academic self-efficacy has a moderate positive pooled association with academic engagement](se-academic-engagement-moderate-pooled-effect.md) (supports) |
+| [Gladstone 2026](https://doi.org/10.1007/s41979-026-00193-4) | q2 · associational · r2 | i1 | [Competence-related beliefs prospectively predict cognitive and emotional engagement, but n](competence-beliefs-cognitive-emotional-engagement-stem.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -105,7 +107,7 @@ The key constraint is specificity: telling learners they are "smart" or "good at
 
 ## Related Claims
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — SDT's competence need is closely related: autonomy works motivationally when learners believe they can succeed
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — expectancy-value theory explicitly pairs self-efficacy (expectancy component) with task value; both are needed to predict effort investment
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — expectancy-value theory explicitly pairs self-efficacy (expectancy component) with task value; both are needed to predict effort investment
 - [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](specific-difficult-goals-lead-to-higher-performance.md) — goal commitment (a prerequisite for goal-setting effects) depends on efficacy: learners do not commit to challenging goals if they doubt their capability
 - [Process goals lead to better skill acquisition for novices than outcome goals.](process-goals-outperform-outcome-goals-for-novices.md) — process goals partly work by raising efficacy: progress on manageable sub-goals accumulates into mastery experiences
 - [Lack of confidence and inappropriate language use were observed obstacles to students' mathematical communication during the experiment](confidence-obstacles-math-communication.md) — a narrower finding that bears on this claim

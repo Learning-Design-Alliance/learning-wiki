@@ -65,6 +65,54 @@
         [
           "instructional-no-immediate-mkc-mrc-change",
           "+"
+        ],
+        [
+          "discussion-method-beats-lecture-chemistry-achievement",
+          "+"
+        ],
+        [
+          "active-learning-exam-advantage-varies-by-exam",
+          "~"
+        ],
+        [
+          "pogil-confirms-freeman-meta-analysis",
+          "+"
+        ],
+        [
+          "ie-courses-double-normalized-gain-of-traditional",
+          "+"
+        ],
+        [
+          "pi-larger-normalized-learning-gains-than-lecture",
+          "+"
+        ],
+        [
+          "active-learning-no-consistent-shelf-improvement",
+          "-"
+        ],
+        [
+          "reflective-learning-higher-conceptual-understanding-gains",
+          "+"
+        ],
+        [
+          "prescribed-active-learning-higher-exam-scores",
+          "+"
+        ],
+        [
+          "prescribed-active-learning-lower-failure-rate-biology",
+          "~"
+        ],
+        [
+          "active-gains-exceed-passive-short-term",
+          "+"
+        ],
+        [
+          "active-learning-humanities-kozamitis-moderators",
+          "+"
+        ],
+        [
+          "active-learning-higher-posttest-achievement-my-town-unit",
+          "+"
         ]
       ]
     },
@@ -181,6 +229,14 @@
         [
           "high-intensity-active-learning-narrows-gaps",
           "~"
+        ],
+        [
+          "active-learning-closes-urm-performance-gap",
+          "+"
+        ],
+        [
+          "interactive-engagement-narrows-gender-gap",
+          "+"
         ]
       ]
     },
@@ -379,6 +435,10 @@
         [
           "agent-enacted-conflict-shifts-design-thinking",
           "-"
+        ],
+        [
+          "diy-digital-learning-hits-wall",
+          "+"
         ]
       ]
     },
@@ -393,6 +453,276 @@
         [
           "time-on-task-unequal-in-active-learning-comparisons",
           "+"
+        ]
+      ]
+    },
+    {
+      "hub": "ie-courses-double-normalized-gain-of-traditional",
+      "question": "In physics, do interactive-engagement courses raise conceptual understanding more than traditional lecture courses?",
+      "members": [
+        [
+          "ie-higher-gains-than-lecture-physics-50k",
+          "+"
+        ],
+        [
+          "interactive-engagement-fci-gains-exceed-lecture",
+          "+"
+        ],
+        [
+          "traditional-low-gain-versus-pe-45-percent",
+          "+"
+        ],
+        [
+          "jitt-newtons-third-law-question-gains",
+          "+"
+        ],
+        [
+          "p3-fmce-normalized-gain-060",
+          "+"
+        ],
+        [
+          "clasp-fci-normalized-gain",
+          "+"
+        ],
+        [
+          "combined-rt-labs-perl-lecture-ie-region-fci",
+          "~"
+        ],
+        [
+          "non-mlm-group-below-national-average-gain",
+          "~"
+        ],
+        [
+          "cbcmp-fci-normalised-gain-018",
+          "-"
+        ],
+        [
+          "fci-gain-22-percent-traditional-instruction",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "new-methods-outperform-lbl-theoretical-scores",
+      "question": "In health professions education, do problem-, case- and team-based classes raise knowledge scores over lectures?",
+      "members": [
+        [
+          "nma-modern-methods-beat-lbl-theoretical-neurology",
+          "+"
+        ],
+        [
+          "tbl-superior-lecture-short-term-cognitive",
+          "+"
+        ],
+        [
+          "pbl-small-significant-advantage-dental",
+          "+"
+        ],
+        [
+          "active-learning-superior-lectures-dental-classroom",
+          "+"
+        ],
+        [
+          "rain-classroom-cbl-higher-subjective-scores",
+          "+"
+        ],
+        [
+          "pbl-final-exam-rct-vs-meta-analysis-discrepancy",
+          "~"
+        ],
+        [
+          "pbl-null-basic-knowledge-positive-transfer",
+          "~"
+        ],
+        [
+          "pbl-no-significant-objective-knowledge-gains-pgme",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "pogil-small-achievement-effect",
+      "question": "Does guided-inquiry group work (POGIL) raise achievement and pass rates over lecture?",
+      "members": [
+        [
+          "pogil-doubles-course-pass-odds",
+          "+"
+        ],
+        [
+          "pogil-final-course-grade-no-significant-difference",
+          "-"
+        ],
+        [
+          "pogil-lecture-comparable-bayes-exam-performance",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "experiential-learning-engagement-skills-ethical-reasoning",
+      "question": "Does learning from an experience the learner acts in (a simulation, a hands-on task, a practical activity) improve outcomes over being told the same content?",
+      "members": [
+        [
+          "experiential-beats-instructional-immediate-aie-mkc",
+          "+"
+        ],
+        [
+          "experiential-delayed-mrc-increase",
+          "+"
+        ],
+        [
+          "five-week-convergence-aie-mkc",
+          "~"
+        ],
+        [
+          "simulation-based-education-with-deliberate-practice-improves-clinical-outcomes",
+          "+"
+        ],
+        [
+          "manipulatives-improve-math-learning",
+          "+"
+        ],
+        [
+          "physical-experience-enhances-science-learning",
+          "~"
+        ],
+        [
+          "ela-higher-mathematical-creativity-than-ctm",
+          "+"
+        ],
+        [
+          "experiential-learning-beats-direct-instruction-problem-solving",
+          "+"
+        ],
+        [
+          "vr-experiential-simulation-improves-dka-problem-solving",
+          "+"
+        ],
+        [
+          "pacs-experiential-higher-diagnosis-scores",
+          "~"
+        ],
+        [
+          "ltc-training-no-clinical-skills-difference",
+          "-"
+        ],
+        [
+          "experiential-vs-direct-instruction-no-motivation-difference",
+          "-"
+        ],
+        [
+          "gram-stain-workshop-higher-quiz-score",
+          "+"
+        ],
+        [
+          "inguinal-model-mean-errors-lower",
+          "+"
+        ],
+        [
+          "interactive-conditions-outperform-lecture-only",
+          "+"
+        ],
+        [
+          "intensive-practical-work-beats-conventional-physics-teaching",
+          "+"
+        ],
+        [
+          "demonstration-more-effective-than-lecture-economics-borno",
+          "+"
+        ],
+        [
+          "daa-transfer-variant-design-controlled-prior-knowledge",
+          "+"
+        ],
+        [
+          "daa-camera-doctor-description-advantage",
+          "~"
+        ],
+        [
+          "vr-no-medium-knowledge-gain",
+          "-"
+        ],
+        [
+          "ivr-elm-higher-retention-creativity-engagement",
+          "+"
+        ],
+        [
+          "operational-exercise-program-increased-disaster-competence",
+          "+"
+        ],
+        [
+          "four-stage-model-final-exam-advantage",
+          "+"
+        ],
+        [
+          "rcr-experiential-emphasis-best-predictor",
+          "+"
+        ],
+        [
+          "field-trips-small-positive-science-score-effects",
+          "+"
+        ],
+        [
+          "el-better-hygiene-than-tl-at-6-months",
+          "~"
+        ],
+        [
+          "thesis-gain-only-with-practice-component",
+          "~"
+        ],
+        [
+          "both-el-and-tl-improved-knowledge",
+          "-"
+        ],
+        [
+          "one-exposure-didactic-outperformed-flipped-rotation",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "classroom-quizzing-improves-exam-performance-across-grades-and-content",
+      "question": "How much comes from answering the question at all, before any discussion?",
+      "members": [
+        [
+          "any-clicker-pattern-beats-absence-except-lowest-quartile",
+          "~"
+        ],
+        [
+          "clicker-participation-and-homework-completion-predict-exam-performance",
+          "+"
+        ],
+        [
+          "clicker-presence-predicts-homework-explanation-quality",
+          "+"
+        ],
+        [
+          "classroom-pretesting-exam-gains",
+          "+"
+        ],
+        [
+          "format-consistency-moderates-classroom-testing-effect",
+          "~"
+        ],
+        [
+          "hocs-clickers-improve-locs-exam-performance",
+          "~"
+        ],
+        [
+          "cps-higher-lecture-exam-improvement",
+          "~"
+        ],
+        [
+          "evs-small-significant-retention-problem-solving",
+          "+"
+        ],
+        [
+          "no-mcq-difference-evs-vs-traditional-lectures",
+          "-"
+        ],
+        [
+          "clickers-raise-attendance-not-scores-astronomy",
+          "-"
         ]
       ]
     }

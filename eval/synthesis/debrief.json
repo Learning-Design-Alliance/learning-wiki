@@ -29,6 +29,38 @@
         [
           "debriefing-psychometric-instruction-valued",
           "+"
+        ],
+        [
+          "reflection-phases-no-added-benefit-virtual-patients",
+          "-"
+        ],
+        [
+          "prior-knowledge-moderates-scaffolding-effectiveness",
+          "~"
+        ],
+        [
+          "debriefing-positive-effect-on-nts-ability",
+          "+"
+        ],
+        [
+          "debriefing-moderates-ivr-behavior-not-knowledge",
+          "~"
+        ],
+        [
+          "ivr-debriefing-knowledge-subgroup-trend",
+          "~"
+        ],
+        [
+          "video-debriefing-improved-hbb-competence-retention-6-months",
+          "+"
+        ],
+        [
+          "optional-video-feedback-no-added-benefit",
+          "-"
+        ],
+        [
+          "scaffolding-added-value-partly-supported",
+          "-"
         ]
       ]
     },

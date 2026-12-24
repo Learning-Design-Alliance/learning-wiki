@@ -62,8 +62,9 @@ Item-level analysis of the 10-question meiosis assessment found the module group
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Offline digital education produces postintervention knowledge scores similar to traditional learning in medical students (pooled SMD 0.11, low-quality evidence)](offline-digital-education-knowledge-equivalent-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [Both treatment groups scored below 50% on two posttest items addressing DNA amount through the stages of meiosis, a known common misconception](dna-amount-misconception-persists-both-treatments.md) — related
 - [Module benefit held for underclassmen (d = 0.33) but showed no significant difference for upperclassmen, whose sample was small (n = 32)](module-benefit-underclassmen-only.md) — a narrower finding that bears on this claim
 - [Module benefit held for students who strongly preferred multimedia learning (d = 0.39) but showed no significant difference for students strongly opposed to multimedia learning; no treatment × preference interaction](multimedia-preference-modulates-module-benefit.md) — a narrower finding that bears on this claim

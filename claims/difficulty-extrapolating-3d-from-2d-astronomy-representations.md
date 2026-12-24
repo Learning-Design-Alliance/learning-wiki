@@ -63,8 +63,9 @@ The article's review of astronomy education research states that E3D from one- o
 
 ## Discussion
 
-
 ## Related Claims
+
+- [One article, citing earlier literature, names frames of reference as a main cause of students' difficulty interpreting motions in astronomy](referential-change-difficulty-astronomy-students.md) — the general claim this finding bears on, with the studies behind it
 - [The activity failed to convey the three-dimensional structure of constellations and created a new misunderstanding about the distance over which constellation shapes change](constellation-activity-fails-3d-structure.md) — related
 - [Students commonly misplace stars within the solar system and misinterpret parallax and stellar distances, including trainee science teachers](stars-placed-within-solar-system-misconception.md) — related
 - [Motion parallax in simulations cues the ability to extrapolate three-dimensionality](motion-parallax-cues-e3d-in-simulations.md) — a broader claim this one bears on

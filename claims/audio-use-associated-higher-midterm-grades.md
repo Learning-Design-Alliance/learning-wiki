@@ -46,4 +46,4 @@ Anonymous midterm survey of the hybrid section (65% response rate; 61% answered 
 
 ## Related Claims
 - [Students in the hybrid section scored significantly lower than students in the traditional section on all midterm and final exams in introductory microbiology](hybrid-section-lower-exam-scores-microbiology.md) — related
-- [Audio-visual lecture clips produce better comprehension than audio-only clips, with no significant interaction between format and playback speed (1x or 2x)](audio-visual-outperforms-audio-only-at-speed.md) — related
+- [Undergraduates understand lecture clips with slides and the instructor's image better than audio-only clips](audio-visual-outperforms-audio-only-at-speed.md) — related

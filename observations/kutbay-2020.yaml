@@ -1,0 +1,1570 @@
+# Kutbay & Akpinar (2020): ten versions of a 6-minute animated electricity
+# lesson (five ways of giving the words, each with abstract or concrete animation)
+# in four Turkish public middle schools. Pre-test and post-test quasi-experiment.
+#
+# Things to know about how it was recorded:
+# - "Achievement" is the article's word for post-test minus pre-test, so every
+#   contrast between conditions is a contrast of GAINS. Condition means are
+#   recorded as those gains with their SDs (Table 3); each condition's pre-post d
+#   sits in the same row and is kept in `descriptives`.
+# - No untaught group. Pre-post gains are not effects of the lesson against a
+#   control.
+# - Some printed figures do not agree with each other, and are kept as printed:
+#   the signaling test with abstract animation has t(184) where Table 3's paired-test
+#   df (86 and 79) would give fewer; t(178) = .47 is printed with p = .967; and
+#   the modality test with concrete animation, t(148) = 2.49, carries the same
+#   d = .35 as the abstract one, t(171) = 2.31. The article gives 826 pupils
+#   analysed, while Table 2's total df is 824.
+# - No n per condition is printed ("almost the same"), so `sample` is left out of
+#   the per-condition results; the paired-test df is in `statistic`.
+# - Intact classes were assigned to conditions; the analyses treat pupils as
+#   independent and the article does not discuss the clustering.
+
+schema_version: 2
+study:
+  key: kutbay-2020
+  citation: Kutbay, E., & Akpınar, Y. (2020). Investigating modality, redundancy and signaling principles
+    with abstract and concrete representation. International Journal of Education in Mathematics, Science
+    and Technology, 8(2), 131-145.
+  doi: 10.46328/ijemst.v8i2.710
+  design:
+    family: quasi-experimental
+    design_detail: Pre-test and post-test quasi-experimental design with ten multimedia conditions, by
+      convenience sampling. Treatment groups were assigned to conditions randomly and followed the existing
+      classes. No condition without the lesson. Independent-samples t tests on gains, reported as confirming
+      Bonferroni-corrected post hoc tests, and a 2 x 2 x 10 ANOVA.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: abstract-concrete-representation-no-difference
+  bearing: supports
+  anchor: kutbay-2020
+- claim: all-treatments-produced-significant-gains
+  bearing: supports
+  anchor: kutbay-2020
+- claim: modality-effect-holds-middle-school-electricity
+  bearing: supports
+  anchor: kutbay-2020
+- claim: modality-effect-holds-middle-school-electricity
+  bearing: supports
+  anchor: kutbay-2020-2
+- claim: redundancy-effect-not-significant-middle-school
+  bearing: supports
+  anchor: kutbay-2020
+- claim: redundancy-effect-not-significant-middle-school
+  bearing: supports
+  anchor: kutbay-2020-2
+- claim: redundancy-principle-mayer-2008
+  bearing: qualifies
+  anchor: kutbay-akpınar-2020
+- claim: signaling-effect-abstract-only
+  bearing: supports
+  anchor: kutbay-2020
+- claim: signaling-effect-abstract-only
+  bearing: supports
+  anchor: kutbay-2020-2
+- claim: spoken-versus-signaled-written-null
+  bearing: supports
+  anchor: kutbay-2020
+- claim: spoken-versus-signaled-written-null
+  bearing: supports
+  anchor: kutbay-2020-2
+- claim: treatment-science-pretest-independent-effects
+  bearing: supports
+  anchor: kutbay-2020
+evidence_base:
+  unit: participants
+  size:
+    value: 826
+    unit: participants
+  additional_sizes:
+  - value: 855
+    unit: participants
+    note: took part; 29 without a pre-test or post-test score were dropped
+  - value: 34
+    unit: classes
+    note: the classes the pupils came from; treatment groups followed existing classes
+  - value: 4
+    unit: schools
+    note: public middle schools in Balıkesir, Batman, Mersin and Van
+  population:
+    description: Fifth and sixth graders in Turkish public middle schools who had not yet studied the
+      electricity unit; the abstract describes low prior electricity knowledge.
+    age_or_stage: Grades 5 and 6
+    age:
+      unit: years
+      min: 11
+      max: 12
+      note: The ages of the target population; the article prints no ages for the sample.
+  context:
+    setting: School computer sessions supervised by the class's computer teacher, one pupil to a lesson
+    content: Middle school electricity unit, authored in Articulate Storyline
+    language: Turkish
+  arms:
+  - id: written-abstract
+    description: 'W-A: abstract animation of electric circuits with on-screen written text.'
+    dose:
+      amount: 25
+      unit: minutes
+      detail: One session of about 25 minutes at a computer; words 82 sentences, 715 words, 6 minutes
+        7 seconds in every version; 15 segments, each seen once
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: written-concrete
+    description: 'W-C: concrete animation of electric circuits with on-screen written text.'
+    dose:
+      amount: 25
+      unit: minutes
+      detail: One session of about 25 minutes at a computer; words 82 sentences, 715 words, 6 minutes
+        7 seconds in every version; 15 segments, each seen once
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: signaled-abstract
+    description: 'Sg-A: abstract animation of electric circuits with on-screen written text with the important
+      concepts highlighted (signaled).'
+    elements:
+    - term: signaling
+      anchors:
+      - principles/signaling
+    dose:
+      amount: 25
+      unit: minutes
+      detail: One session of about 25 minutes at a computer; words 82 sentences, 715 words, 6 minutes
+        7 seconds in every version; 15 segments, each seen once
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: signaled-concrete
+    description: 'Sg-C: concrete animation of electric circuits with on-screen written text with the important
+      concepts highlighted (signaled).'
+    dose:
+      amount: 25
+      unit: minutes
+      detail: One session of about 25 minutes at a computer; words 82 sentences, 715 words, 6 minutes
+        7 seconds in every version; 15 segments, each seen once
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: spoken-abstract
+    description: 'Sp-A: abstract animation of electric circuits with spoken text (narration).'
+    elements:
+    - term: modality
+      anchors:
+      - principles/modality
+    dose:
+      amount: 25
+      unit: minutes
+      detail: One session of about 25 minutes at a computer; words 82 sentences, 715 words, 6 minutes
+        7 seconds in every version; 15 segments, each seen once
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: spoken-concrete
+    description: 'Sp-C: concrete animation of electric circuits with spoken text (narration).'
+    dose:
+      amount: 25
+      unit: minutes
+      detail: One session of about 25 minutes at a computer; words 82 sentences, 715 words, 6 minutes
+        7 seconds in every version; 15 segments, each seen once
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: written-spoken-abstract
+    description: 'W+Sp-A: abstract animation of electric circuits with the same words both written on
+      screen and spoken.'
+    elements:
+    - term: redundant written and spoken text
+      anchors:
+      - principles/redundancy
+    dose:
+      amount: 25
+      unit: minutes
+      detail: One session of about 25 minutes at a computer; words 82 sentences, 715 words, 6 minutes
+        7 seconds in every version; 15 segments, each seen once
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: written-spoken-concrete
+    description: 'W+Sp-C: concrete animation of electric circuits with the same words both written on
+      screen and spoken.'
+    dose:
+      amount: 25
+      unit: minutes
+      detail: One session of about 25 minutes at a computer; words 82 sentences, 715 words, 6 minutes
+        7 seconds in every version; 15 segments, each seen once
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: signaled-spoken-abstract
+    description: 'Sg+Sp-A: abstract animation of electric circuits with signaled written text together
+      with the same words spoken.'
+    dose:
+      amount: 25
+      unit: minutes
+      detail: One session of about 25 minutes at a computer; words 82 sentences, 715 words, 6 minutes
+        7 seconds in every version; 15 segments, each seen once
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: signaled-spoken-concrete
+    description: 'Sg+Sp-C: concrete animation of electric circuits with signaled written text together
+      with the same words spoken.'
+    dose:
+      amount: 25
+      unit: minutes
+      detail: One session of about 25 minutes at a computer; words 82 sentences, 715 words, 6 minutes
+        7 seconds in every version; 15 segments, each seen once
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+comparisons:
+- id: modality-abstract
+  kind: between-groups
+  index_arm: spoken-abstract
+  reference_arm: written-abstract
+  description: 'Sp-A against W-A: gains compared by an independent-samples t test.'
+- id: modality-concrete
+  kind: between-groups
+  index_arm: spoken-concrete
+  reference_arm: written-concrete
+  description: 'Sp-C against W-C: gains compared by an independent-samples t test.'
+- id: signaling-abstract
+  kind: between-groups
+  index_arm: signaled-abstract
+  reference_arm: written-abstract
+  description: 'Sg-A against W-A: gains compared by an independent-samples t test.'
+- id: signaling-concrete
+  kind: between-groups
+  index_arm: signaled-concrete
+  reference_arm: written-concrete
+  description: 'Sg-C against W-C: gains compared by an independent-samples t test.'
+- id: redundancy-abstract
+  kind: between-groups
+  index_arm: spoken-abstract
+  reference_arm: written-spoken-abstract
+  description: 'Sp-A against W+Sp-A: gains compared by an independent-samples t test.'
+- id: redundancy-concrete
+  kind: between-groups
+  index_arm: spoken-concrete
+  reference_arm: written-spoken-concrete
+  description: 'Sp-C against W+Sp-C: gains compared by an independent-samples t test.'
+- id: spoken-vs-signaled-abstract
+  kind: between-groups
+  index_arm: spoken-abstract
+  reference_arm: signaled-abstract
+  description: 'Sp-A against Sg-A: gains compared by an independent-samples t test.'
+- id: spoken-vs-signaled-concrete
+  kind: between-groups
+  index_arm: spoken-concrete
+  reference_arm: signaled-concrete
+  description: 'Sp-C against Sg-C: gains compared by an independent-samples t test.'
+- id: spoken-vs-signaled-spoken-abstract
+  kind: between-groups
+  index_arm: spoken-abstract
+  reference_arm: signaled-spoken-abstract
+  description: 'Sp-A against Sg+Sp-A: gains compared by an independent-samples t test.'
+- id: spoken-vs-signaled-spoken-concrete
+  kind: between-groups
+  index_arm: spoken-concrete
+  reference_arm: signaled-spoken-concrete
+  description: 'Sp-C against Sg+Sp-C: gains compared by an independent-samples t test.'
+- id: signaled-spoken-vs-written-spoken-abstract
+  kind: between-groups
+  index_arm: signaled-spoken-abstract
+  reference_arm: written-spoken-abstract
+  description: 'Sg+Sp-A against W+Sp-A: gains compared by an independent-samples t test.'
+- id: signaled-spoken-vs-written-spoken-concrete
+  kind: between-groups
+  index_arm: signaled-spoken-concrete
+  reference_arm: written-spoken-concrete
+  description: 'Sg+Sp-C against W+Sp-C: gains compared by an independent-samples t test.'
+- id: abstract-vs-concrete-written
+  kind: between-groups
+  index_arm: written-abstract
+  reference_arm: written-concrete
+  description: 'W-A against W-C: gains compared by an independent-samples t test.'
+- id: abstract-vs-concrete-signaled
+  kind: between-groups
+  index_arm: signaled-abstract
+  reference_arm: signaled-concrete
+  description: 'Sg-A against Sg-C: gains compared by an independent-samples t test.'
+- id: abstract-vs-concrete-spoken
+  kind: between-groups
+  index_arm: spoken-abstract
+  reference_arm: spoken-concrete
+  description: 'Sp-A against Sp-C: gains compared by an independent-samples t test.'
+- id: abstract-vs-concrete-written-spoken
+  kind: between-groups
+  index_arm: written-spoken-abstract
+  reference_arm: written-spoken-concrete
+  description: 'W+Sp-A against W+Sp-C: gains compared by an independent-samples t test.'
+- id: abstract-vs-concrete-signaled-spoken
+  kind: between-groups
+  index_arm: signaled-spoken-abstract
+  reference_arm: signaled-spoken-concrete
+  description: 'Sg+Sp-A against Sg+Sp-C: gains compared by an independent-samples t test.'
+- id: ten-conditions
+  kind: between-groups
+  index_arm:
+  - signaled-abstract
+  - signaled-concrete
+  - spoken-abstract
+  - spoken-concrete
+  - written-spoken-abstract
+  - written-spoken-concrete
+  - signaled-spoken-abstract
+  - signaled-spoken-concrete
+  reference_arm:
+  - written-abstract
+  - written-concrete
+  description: All ten versions compared in one 2 x 2 x 10 analysis; the article names no reference condition,
+    and the written-only groups are placed on the reference side here only to fill the field.
+- id: pupil-level-factors
+  kind: none
+  description: Prior science grade level and unit pre-test level as factors in the same analysis; measured,
+    not assigned.
+observations:
+- id: gain-written-abstract
+  arm_ref: written-abstract
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: mean
+    estimate: 1.05
+    sd: 3.08
+    unit: questions gained of 20
+    statistic: t(79) = 3.04, paired
+    p_value: '.003'
+    descriptives: pre-test 4.36 (SD 2.70), post-test 5.41 (SD 2.33); pre-post Cohen's d .41 as printed
+    interpretation: Gain within the group; no untaught group.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The number of pupils in the group is not printed; the effect size is the within-group
+    d.
+  source_quote: 4.36 2.70 5.41 2.33 1.05 3.08 3.04 79 .003 .41
+  source_location: Table 3
+- id: gain-written-concrete
+  arm_ref: written-concrete
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: mean
+    estimate: 0.84
+    sd: 2.67
+    unit: questions gained of 20
+    statistic: t(73) = 2.69, paired
+    p_value: '.009'
+    descriptives: pre-test 4.58 (SD 2.25), post-test 5.42 (SD 2.63); pre-post Cohen's d .34 as printed
+    interpretation: Gain within the group; no untaught group.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The number of pupils in the group is not printed; the effect size is the within-group
+    d.
+  source_quote: 4.58 2.25 5.42 2.63 .84 2.67 2.69 73 .009 .34
+  source_location: Table 3
+- id: gain-signaled-abstract
+  arm_ref: signaled-abstract
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: mean
+    estimate: 2.18
+    sd: 3.21
+    unit: questions gained of 20
+    statistic: t(86) = 6.34, paired
+    p_value: .000 as printed
+    descriptives: pre-test 3.97 (SD 2.11), post-test 6.15 (SD 2.89); pre-post Cohen's d .86 as printed
+    interpretation: Gain within the group; no untaught group.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The number of pupils in the group is not printed; the effect size is the within-group
+    d.
+  source_quote: 3.97 2.11 6.15 2.89 2.18 3.21 6.34 86 .000 .86
+  source_location: Table 3
+- id: gain-signaled-concrete
+  arm_ref: signaled-concrete
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: mean
+    estimate: 1.67
+    sd: 3.1
+    unit: questions gained of 20
+    statistic: t(84) = 4.96, paired
+    p_value: .000 as printed
+    descriptives: pre-test 3.99 (SD 2.23), post-test 5.66 (SD 2.75); pre-post Cohen's d .66 as printed
+    interpretation: Gain within the group; no untaught group.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The number of pupils in the group is not printed; the effect size is the within-group
+    d.
+  source_quote: 3.99 2.23 5.66 2.75 1.67 3.10 4.96 84 .000 .66
+  source_location: Table 3
+- id: gain-spoken-abstract
+  arm_ref: spoken-abstract
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: mean
+    estimate: 2.2
+    sd: 3.43
+    unit: questions gained of 20
+    statistic: t(92) = 6.19, paired
+    p_value: .000 as printed
+    descriptives: pre-test 4.43 (SD 2.32), post-test 6.63 (SD 3.01); pre-post Cohen's d .81 as printed
+    interpretation: Gain within the group; no untaught group.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The number of pupils in the group is not printed; the effect size is the within-group
+    d.
+  source_quote: 4.43 2.32 6.63 3.01 2.20 3.43 6.19 92 .000 .81
+  source_location: Table 3
+- id: gain-spoken-concrete
+  arm_ref: spoken-concrete
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: mean
+    estimate: 2.13
+    sd: 3.61
+    unit: questions gained of 20
+    statistic: t(75) = 5.13, paired
+    p_value: .000 as printed
+    descriptives: pre-test 4.20 (SD 2.43), post-test 6.33 (SD 3.54); pre-post Cohen's d .70 as printed
+    interpretation: Gain within the group; no untaught group.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The number of pupils in the group is not printed; the effect size is the within-group
+    d.
+  source_quote: 4.20 2.43 6.33 3.54 2.13 3.61 5.13 75 .000 .70
+  source_location: Table 3
+- id: gain-written-spoken-abstract
+  arm_ref: written-spoken-abstract
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: mean
+    estimate: 2.02
+    sd: 3.52
+    unit: questions gained of 20
+    statistic: t(92) = 5.53, paired
+    p_value: .000 as printed
+    descriptives: pre-test 4.63 (SD 2.62), post-test 6.66 (SD 3.19); pre-post Cohen's d .69 as printed
+    interpretation: Gain within the group; no untaught group.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The number of pupils in the group is not printed; the effect size is the within-group
+    d.
+  source_quote: 4.63 2.62 6.66 3.19 2.02 3.52 5.53 92 .000 .69
+  source_location: Table 3
+- id: gain-written-spoken-concrete
+  arm_ref: written-spoken-concrete
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: mean
+    estimate: 1.65
+    sd: 3.39
+    unit: questions gained of 20
+    statistic: t(93) = 4.71, paired
+    p_value: .000 as printed
+    descriptives: pre-test 5.05 (SD 2.29), post-test 6.70 (SD 3.25); pre-post Cohen's d .58 as printed
+    interpretation: Gain within the group; no untaught group.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The number of pupils in the group is not printed; the effect size is the within-group
+    d.
+  source_quote: 5.05 2.29 6.70 3.25 1.65 3.39 4.71 93 .000 .58
+  source_location: Table 3
+- id: gain-signaled-spoken-abstract
+  arm_ref: signaled-spoken-abstract
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: mean
+    estimate: 2.46
+    sd: 3.65
+    unit: questions gained of 20
+    statistic: t(66) = 5.51, paired
+    p_value: .000 as printed
+    descriptives: pre-test 4.73 (SD 2.77), post-test 7.19 (SD 3.71); pre-post Cohen's d .75 as printed
+    interpretation: Gain within the group; no untaught group.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The number of pupils in the group is not printed; the effect size is the within-group
+    d.
+  source_quote: 4.73 2.77 7.19 3.71 2.46 3.65 5.51 66 .000 .75
+  source_location: Table 3
+- id: gain-signaled-spoken-concrete
+  arm_ref: signaled-spoken-concrete
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: mean
+    estimate: 1.71
+    sd: 3.25
+    unit: questions gained of 20
+    statistic: t(74) = 4.54, paired
+    p_value: .000 as printed
+    descriptives: pre-test 4.92 (SD 2.50), post-test 6.63 (SD 2.94); pre-post Cohen's d .62 as printed
+    interpretation: Gain within the group; no untaught group.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The number of pupils in the group is not printed; the effect size is the within-group
+    d.
+  source_quote: 4.92 2.50 6.63 2.94 1.71 3.25 4.54 74 .000 .62
+  source_location: Table 3
+- id: modality-abstract
+  comparison_ref: modality-abstract
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: cohens_d
+    estimate: 0.35
+    p_value: '.022'
+    statistic: t(171) = 2.31
+    descriptives: gain Sp-A 2.20 (SD 3.43) vs W-A 1.05 (SD 3.08)
+    interpretation: Spoken text ahead of written text.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: mean achievement scores of the Sp-A group and of the W-A group; t (171) = 2.31, p = .022;
+    d = .35
+  source_location: Results, The Modality Effect
+- id: modality-concrete
+  comparison_ref: modality-concrete
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: cohens_d
+    estimate: 0.35
+    p_value: '.014'
+    statistic: t(148) = 2.49
+    descriptives: gain Sp-C 2.13 (SD 3.61) vs W-C .84 (SD 2.67)
+    interpretation: Spoken text ahead of written text.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the Sp-C group and of the W-C group; t (148) = 2.49, p = .014; d = .35
+  source_location: Results, The Modality Effect
+- id: signaling-abstract
+  comparison_ref: signaling-abstract
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: cohens_d
+    estimate: 0.35
+    p_value: '.021'
+    statistic: t(184) = 2.32
+    descriptives: gain Sg-A 2.18 (SD 3.21) vs W-A 1.05 (SD 3.08)
+    interpretation: Signaled written text ahead of plain written text.
+    note: The printed df of 184 is larger than the two groups' paired-test df (86 and 79) allow; kept
+      as printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Sg-A group and of the W-A group; t (184) = 2.32, p = .021; d = .35
+  source_location: Results, The Signaled Effect
+- id: signaling-concrete
+  comparison_ref: signaling-concrete
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: other
+    p_value: '.074'
+    statistic: t(157) = 1.79
+    descriptives: gain Sg-C 1.67 (SD 3.10) vs W-C .84 (SD 2.67)
+    interpretation: Not statistically significant; equivalence was not tested.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Sg-C group and of the W-C group; t (157) = 1.79, p = .074
+  source_location: Results, The Signaled Effect
+- id: redundancy-abstract
+  comparison_ref: redundancy-abstract
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: other
+    p_value: '.720'
+    statistic: t(184) = .35
+    descriptives: gain Sp-A 2.20 (SD 3.43) vs W+Sp-A 2.02 (SD 3.52)
+    interpretation: Not statistically significant; equivalence was not tested.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Sp-A group and of the W+Sp-A group; t (184) = .35, p = .720
+  source_location: Results, The Redundancy Effect
+- id: redundancy-concrete
+  comparison_ref: redundancy-concrete
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: other
+    p_value: '.372'
+    statistic: t(168) = .89
+    descriptives: gain Sp-C 2.13 (SD 3.61) vs W+Sp-C 1.65 (SD 3.39)
+    interpretation: Not statistically significant; equivalence was not tested.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Sp-C group and of the W+Sp-C group; t (168) = .89, p = .372
+  source_location: Results, The Redundancy Effect
+- id: spoken-vs-signaled-abstract
+  comparison_ref: spoken-vs-signaled-abstract
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: other
+    p_value: '.967'
+    statistic: t(178) = .47
+    descriptives: gain Sp-A 2.20 (SD 3.43) vs Sg-A 2.18 (SD 3.21)
+    interpretation: Not statistically significant; equivalence was not tested.
+    note: The printed t and p do not match each other; kept as printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Sp-A group and of the Sg-A group; t (178) = .47, p = .967
+  source_location: Results, Spoken Text Modality or Signaled Written Text Modality
+- id: spoken-vs-signaled-concrete
+  comparison_ref: spoken-vs-signaled-concrete
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: other
+    p_value: '.385'
+    statistic: t(159) = .87
+    descriptives: gain Sp-C 2.13 (SD 3.61) vs Sg-C 1.67 (SD 3.10)
+    interpretation: Not statistically significant; equivalence was not tested.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Sp-C group and of the Sg-C group; t (159) = .87, p = .385
+  source_location: Results, Spoken Text Modality or Signaled Written Text Modality
+- id: spoken-vs-signaled-spoken-abstract
+  comparison_ref: spoken-vs-signaled-spoken-abstract
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: cohens_d
+    estimate: 0.07
+    p_value: '.648'
+    statistic: t(158) = -.45
+    descriptives: gain Sp-A 2.20 (SD 3.43) vs Sg+Sp-A 2.46 (SD 3.65)
+    interpretation: Not statistically significant; the group with signaled written and spoken text gained
+      more. d is printed unsigned.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Sg+Sp-A group; t (158) = -.45, p = .648 ... but the difference was not significant (d
+    = .07)
+  source_location: Results, Spoken Text Modality or Signaled Written Text and Spoken Text Modality; d
+    from the Discussion, The Redundancy Effect
+- id: spoken-vs-signaled-spoken-concrete
+  comparison_ref: spoken-vs-signaled-spoken-concrete
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: cohens_d
+    estimate: 0.12
+    p_value: '.449'
+    statistic: t(149) = .759
+    descriptives: gain Sp-C 2.13 (SD 3.61) vs Sg+Sp-C 1.71 (SD 3.25)
+    interpretation: Not statistically significant; the spoken-only group gained more.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: group; t (149) = .759, p = .449 ... but the difference was not significant (d = .12)
+  source_location: Results, Spoken Text Modality or Signaled Written Text and Spoken Text Modality; d
+    from the Discussion, The Redundancy Effect
+- id: signaled-spoken-vs-written-spoken-abstract
+  comparison_ref: signaled-spoken-vs-written-spoken-abstract
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: other
+    p_value: '.441'
+    statistic: t(158) = .76
+    descriptives: gain Sg+Sp-A 2.46 (SD 3.65) vs W+Sp-A 2.02 (SD 3.52)
+    interpretation: Not statistically significant; equivalence was not tested.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the W+Sp-A group; t (158) = .76, p = .441
+  source_location: Results, Written Text and Spoken Text Modality or Signaled Written Text and Spoken
+    Text Modality
+- id: signaled-spoken-vs-written-spoken-concrete
+  comparison_ref: signaled-spoken-vs-written-spoken-concrete
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: other
+    p_value: '.911'
+    statistic: t(167) = .11
+    descriptives: gain Sg+Sp-C 1.71 (SD 3.25) vs W+Sp-C 1.65 (SD 3.39)
+    interpretation: Not statistically significant; equivalence was not tested.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: W+Sp-C group; t (167) = .11, p = .911
+  source_location: Results, Written Text and Spoken Text Modality or Signaled Written Text and Spoken
+    Text Modality
+- id: abstract-vs-concrete-written
+  comparison_ref: abstract-vs-concrete-written
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: other
+    p_value: '.650'
+    statistic: t(152) = .45
+    descriptives: gain W-A 1.05 (SD 3.08) vs W-C .84 (SD 2.67)
+    interpretation: Not statistically significant; equivalence was not tested.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: there is not a significant difference between abstract or concrete representation of animations
+    ... written text (t (152) = .45, p = .650)
+  source_location: Results, Abstract and Concrete Representation of Animation
+- id: abstract-vs-concrete-signaled
+  comparison_ref: abstract-vs-concrete-signaled
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: other
+    p_value: '.288'
+    statistic: t(170) = 1.06
+    descriptives: gain Sg-A 2.18 (SD 3.21) vs Sg-C 1.67 (SD 3.10)
+    interpretation: Not statistically significant; equivalence was not tested.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: there is not a significant difference between abstract or concrete representation of animations
+    ... signaled written text (t (170) = 1.06, p = .288)
+  source_location: Results, Abstract and Concrete Representation of Animation
+- id: abstract-vs-concrete-spoken
+  comparison_ref: abstract-vs-concrete-spoken
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: other
+    p_value: '.894'
+    statistic: t(167) = .13
+    descriptives: gain Sp-A 2.20 (SD 3.43) vs Sp-C 2.13 (SD 3.61)
+    interpretation: Not statistically significant; equivalence was not tested.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: there is not a significant difference between abstract or concrete representation of animations
+    ... spoken text (t (167) = .13, p = .894)
+  source_location: Results, Abstract and Concrete Representation of Animation
+- id: abstract-vs-concrete-written-spoken
+  comparison_ref: abstract-vs-concrete-written-spoken
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: other
+    p_value: '.462'
+    statistic: t(185) = .73
+    descriptives: gain W+Sp-A 2.02 (SD 3.52) vs W+Sp-C 1.65 (SD 3.39)
+    interpretation: Not statistically significant; equivalence was not tested.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: there is not a significant difference between abstract or concrete representation of animations
+    ... written text and spoken text (t (185) = .73, p = .462)
+  source_location: Results, Abstract and Concrete Representation of Animation
+- id: abstract-vs-concrete-signaled-spoken
+  comparison_ref: abstract-vs-concrete-signaled-spoken
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: other
+    p_value: '.194'
+    statistic: t(140) = 1.30
+    descriptives: gain Sg+Sp-A 2.46 (SD 3.65) vs Sg+Sp-C 1.71 (SD 3.25)
+    interpretation: Not statistically significant; equivalence was not tested.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: there is not a significant difference between abstract or concrete representation of animations
+    ... signaled written text and spoken text (t (140) = 1.30, p = .194)
+  source_location: Results, Abstract and Concrete Representation of Animation
+- id: anova-treatment
+  sample:
+    value: 826
+    unit: participants
+  comparison_ref: ten-conditions
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.03
+    p_value: '.005'
+    statistic: F(9, 784) = 2.674
+    model: 'General linear model 2 x 2 x 10 ANOVA: science grade level, unit pre-test level, multimedia
+      condition'
+    interpretation: Gains differed among the ten versions.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Treatment 204.348 9 22.705 2.674 .005 .030
+  source_location: Table 2
+- id: anova-science-level
+  sample:
+    value: 826
+    unit: participants
+  comparison_ref: pupil-level-factors
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.1
+    p_value: .000 in the table, .0001 in the text
+    statistic: F(1, 784) = 87.031
+    model: 'General linear model 2 x 2 x 10 ANOVA: science grade level, unit pre-test level, multimedia
+      condition'
+    interpretation: Gains differed by prior science level; the article prints no means by level.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: 738.979 1 738.979 87.031 .000 .100
+  source_location: Table 2
+- id: anova-pretest-level
+  sample:
+    value: 826
+    unit: participants
+  comparison_ref: pupil-level-factors
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.178
+    p_value: .000 in the table, .0001 in the text
+    statistic: F(1, 784) = 169.914
+    model: 'General linear model 2 x 2 x 10 ANOVA: science grade level, unit pre-test level, multimedia
+      condition'
+    interpretation: Gains differed by pre-test level. The outcome is a gain score, so it contains the
+      pre-test. No means by level are printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: 1442.737 1 1442.737 169.914 .000 .178
+  source_location: Table 2
+- id: anova-treatment-by-science
+  sample:
+    value: 826
+    unit: participants
+  comparison_ref: ten-conditions
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.013
+    p_value: '.318'
+    statistic: F(9, 784) = 1.159
+    model: 'General linear model 2 x 2 x 10 ANOVA: science grade level, unit pre-test level, multimedia
+      condition'
+    interpretation: No significant interaction of version with prior science level.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: 88.586 9 9.843 1.159 .318 .013
+  source_location: Table 2
+- id: anova-treatment-by-pretest
+  sample:
+    value: 826
+    unit: participants
+  comparison_ref: ten-conditions
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.009
+    p_value: '.665'
+    statistic: F(9, 784) = .748
+    model: 'General linear model 2 x 2 x 10 ANOVA: science grade level, unit pre-test level, multimedia
+      condition'
+    interpretation: No significant interaction of version with pre-test level.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: 57.162 9 6.351 .748 .665 .009
+  source_location: Table 2
+- id: anova-three-way
+  sample:
+    value: 826
+    unit: participants
+  comparison_ref: ten-conditions
+  outcome:
+    construct: Electricity knowledge gain
+    source_language: achievement scores
+    measure: 20 four-option multiple-choice questions, 9 conceptual and 11 procedural; post-test score
+      minus pre-test score
+    scale: questions correct (0 to 20), gain
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test about 20 minutes after the lesson, minus pre-test a week earlier
+    offset:
+      value: 20
+      unit: minutes
+      from: end of the lesson session
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.009
+    p_value: '.636'
+    statistic: F(9, 784) = .779
+    model: 'General linear model 2 x 2 x 10 ANOVA: science grade level, unit pre-test level, multimedia
+      condition'
+    interpretation: No significant three-way interaction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: 59.514 9 6.613 .779 .636 .009
+  source_location: Table 2
+not_yet_extracted:
+- 'Science level by pre-test level interaction: F(1, 784) = 1.027, p = .311, partial eta squared .001.'
+- Participant numbers by city, grade and gender (Table 1).

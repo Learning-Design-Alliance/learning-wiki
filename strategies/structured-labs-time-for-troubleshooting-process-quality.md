@@ -43,7 +43,7 @@ From their data, the authors identify two small manipulations that might allow s
 - [Having time to reflect and fix or revise, and having a sense of autonomy, were repeatedly cited as key enablers of URE benefits](../claims/reflection-and-autonomy-enable-ure-benefits.md) [+W]
 - [Time and content knowledge were the primary barriers to engaging in cognitive tasks during UREs](../claims/time-and-content-knowledge-barriers-ure.md) [+W]
 - [Troubleshooting was a significant part of UREs, often cited as where the most learning occurred, and the most common response for needed preparation](../claims/troubleshooting-central-ure-learning.md) [+W]
-- [Troubleshooting in the lab can become rapid model-based reasoning cycles of qualitative prediction and test](../claims/model-based-troubleshooting-episodes.md) [+W]
+- [In think-aloud interviews, some physics students' troubleshooting in the lab took the form of rapid cycles of qualitative prediction and measurement](../claims/model-based-troubleshooting-episodes.md) [+W]
 - [Structured lab courses did not allow autonomy: students saw no decisions to make and simply followed provided instructions](../claims/structured-labs-no-autonomy-follow-instructions.md) [~W]
 
 ## Related Strategies

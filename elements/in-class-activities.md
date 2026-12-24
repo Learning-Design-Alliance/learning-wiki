@@ -61,7 +61,7 @@ Structured in-class activities improve exam performance and reduce failure rates
 
 ## The evidence by question
 
-- *Does replacing part of lecture with active learning raise exam scores and pass rates?* [Active Learning Improves Exam Performance](../claims/active-learning-improves-exam-performance.md) [+S]
+- *Does replacing part of lecture with active learning raise exam scores and pass rates?* [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](../claims/active-learning-improves-exam-performance.md) [+S]
 - *Which kind of activity: manipulating material, generating beyond it, or building on a partner's ideas?* [Constructive learning beats active and passive learning](../claims/constructive-learning-beats-active-passive.md) [+M]
 - *Will learners recognise that they learn more from in-class activities than from a fluent lecture?* [Students in active classrooms reported lower feeling of learning than students in passive lectures (0.56 SD lower, P < 0.001)](../claims/active-learning-lower-feeling-of-learning.md) [~M]
 

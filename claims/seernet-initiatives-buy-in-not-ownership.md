@@ -43,8 +43,11 @@ Authors' self-reflective interpretation (type e) drawing on Attygalle's (2017) T
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Staff and students in three California schools describe collaboration among leaders, teachers and students as improving buy-in and creating student leadership opportunities](collaboration-buy-in-student-leadership.md) — the general claim this finding bears on, with the studies behind it
+
+- [In one participatory budgeting case, Latino immigrant participation lapsed under outreach with interpretation and was sustained only after the activity structure was redesigned](resolving-participation-double-bind-requires-redesigned-activity-structures.md) — the general claim this finding bears on, with the studies behind it
 - [Deeper co-leadership emerges when staff support lets partners progressively take on responsibility, but recedes when staff carry the process](calibrated-support-co-leadership.md) — related
 - [The article argues the durability of the WSS co-design approach depends on institutionalizing authentic engagement as core practice, not a one-time initiative](wss-sustainability-requires-institutionalization.md) — related
 - [Lack of teacher involvement in the initial design negatively affected the learning process, in the authors' interpretation](teacher-codesign-absence-hindered-path.md) — related

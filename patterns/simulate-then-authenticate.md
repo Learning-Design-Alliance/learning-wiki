@@ -14,7 +14,7 @@ grain_size: course
 # Simulate-Then-Authenticate
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (16 for, 14 mixed) · 22 studies (12 causal, 6 design, 2 qualitative, 1 quant-synthesis, 1 review), `q1`–`q3` · 6 of 22 report an effect size · 28 claims rest on one study
+> **Evidence** · 34 claims (19 for, 15 mixed) · 27 studies (15 causal, 6 design, 3 review, 2 qualitative, 1 quant-synthesis), `q1`–`q3` · 6 of 27 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -88,6 +88,15 @@ Ask for three facts when the brief omits them: **what the learners should be abl
 | Learners tend to trust the simulation over the real data, or the simulation is very clean | Add messy-data runs and a reconcile task that names the model's omissions | [Messy data and clarified differences](../claims/ve-acceptance-messy-data.md) [~W]; [trust in simulated pendulums](../claims/student-trust-and-experience-survey-findings.md) [~M] |
 | The main goal is lab skills, not concepts | Give the real phase more time. Instructors' simulation use was higher in concept-focused courses; the claim records usage, not effectiveness | [PhET use by learning goal](../claims/phet-use-higher-concept-focused-courses.md) [~M] |
 | A large class has few remote-lab slots | Rotate small groups through the real slot, with each learner submitting an individual reconcile write-up | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does using a simulation together with the real equipment beat using only one of them?* [A narrative review reports that combining real and virtual experiments beats real experiments alone, with one study of 202 secondary students as its quoted example](../claims/combined-real-virtual-labs-outperform-single-modes.md) [+M]
+- *Should the simulation come before the real or hands-on task, or after it?* [Students trained with simulated patients before bedside teaching scored significantly better on the final practical examination than students trained in reverse order](../claims/simulation-first-better-final-exam-pain-medicine.md) [+W]
+- *Does practice in a simulator carry over to performance in the real task?* [In a review of image-guided procedure training, simulator or phantom practice carried over to procedures on real patients in the studies described, but most transfer studies were not randomised](../claims/ir-simulation-clinical-transfer-limited.md) [+W]
+- *Can a virtual simulation stand in for physical materials or authentic situations, and what does each format do better?* [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](../claims/physical-experience-enhances-science-learning.md) [~M]
 
 ## Elements and limits
 

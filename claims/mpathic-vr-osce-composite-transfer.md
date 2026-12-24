@@ -3,13 +3,13 @@ type: claim
 title: MPathic-VR-trained students achieve significantly higher composite scores than computer-based learning students on a subsequent advanced communication OSCE, several days later
 description: MPathic-VR-trained students achieve significantly higher composite scores than computer-based learning students on a subsequent advanced communication OSCE, several days later
 id: mpathic-vr-osce-composite-transfer
+aliases: [mpathic-vr-improves-osce-communication-scores]
 status: review
 generated:
   by: "process:wiki-ingest"
   at: 2026-10-17
 evidence_strength: moderate
-newest_evidence: 2017
-source_checked: 2026-12-05
+newest_evidence: 2019
 sources:
   - id: kron-frederick-w-md-2017
     resource: "https://doi.org/10.1016/j.pec.2016.10.024"
@@ -19,16 +19,27 @@ sources:
     i: 1
     kind: causal
     rigour: 2
+  - id: timothy-c-guetterman-2019
+    resource: "https://doi.org/10.2196/15459"
+    title: "Timothy C Guetterman, Rae Sakakibara, Srikar Baireddy, Frederick W Kron, Mark W Scerbo, James F Cleary, Michael D Fetters. (2019). Medical Students' Experiences and Outcomes Using a Virtual Human Simulation to Improve Communication Skills: Mixed Methods Study. Journal of Medical Internet Research. https://doi.org/10.2196/15459"
+    author: Timothy C Guetterman, Rae Sakakibara, Srikar Baireddy, Frederick W Kron, Mark W Scerbo, James F Cleary, Michael D Fetters
+    q: 3
+    i: "?"
+    kind: causal
+    rigour: 2
 ---
 
 # MPathic-VR-trained students achieve significantly higher composite scores than computer-based learning students on a subsequent advanced communication OSCE, several days later
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i1` small
+> **Currency** · newest study 2019 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
+
 `q3 i1` On the global composite of four OSCE rating scales, MPathic-VR students (M=.806) were rated significantly higher than CBL students (M=.752), η2 = 0.0145. [→ Kron Frederick W. MD 2017](#kron-frederick-w-md-2017)
+
+`q3 i?` OSCE scores were significantly improved for learners in the intervention group compared with the control group (F1,414=6.09; P=.01). [→ Timothy C Guetterman 2019](#timothy-c-guetterman-2019)
 
 ## Evidence
 
@@ -42,13 +53,26 @@ ANOVA on the global composite of four OSCE rating items (coefficient alpha = 0.8
 
 > "This analysis indicated a main effect for module, F(1, 414)=6.09, p=.0140, η2 =0.0145. Thus, OSCE evaluators rated the communication skills of MPathic-VR-trained students significantly higher (M=.806, SD=.201), than CBL students (M=.752, SD=.198)."
 
+### Timothy C Guetterman 2019
+
+Timothy C Guetterman, Rae Sakakibara, Srikar Baireddy, Frederick W Kron, Mark W Scerbo, James F Cleary, Michael D Fetters. (2019). Medical Students' Experiences and Outcomes Using a Virtual Human Simulation to Improve Communication Skills: Mixed Methods Study. Journal of Medical Internet Research. https://doi.org/10.2196/15459
+
+`q3 · i?` · `causal · r2`
+
+Randomized controlled trial across 3 US medical schools comparing MPathic-VR intervention with a computer-based learning control; the intervention group's OSCE mean of 0.806 exceeded the control mean of 0.752, a statistically significant "F1,414=6.09; P=.01" difference. No effect size printed.
+
+> "OSCE scores were significantly improved for learners in the intervention group (mean 0.806, SD 0.201) compared with the control group (mean 0.752, SD 0.198; F1,414=6.09; P=.01)."
+
 ## Discussion
 
-
 ## Learner Variables
+
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — the general claim this finding bears on, with the studies behind it
+
 - [Students trained with MPathic-VR report significantly more positive attitudes toward their learning experience than computer-based learning students](mpathic-vr-more-positive-attitudes.md) — related
 - [MPathic-VR training produces a significant advantage on the OSCE nonverbal communication scale, suggesting particular value for acquiring nonverbal skills](mpathic-vr-nonverbal-osce-advantage.md) — related
 - [Qualitative reflections indicate MPathic-VR students valued immediate feedback, nonverbal skill teaching, and preparation for emotion-charged encounters, while CBL students reported lack of interactivity and information overload](mpathic-vr-qualitative-experience-themes.md) — related
@@ -59,4 +83,5 @@ ANOVA on the global composite of four OSCE rating items (coefficient alpha = 0.8
 - [Second-year medical students scored better on their second run-through of each MPathic-VR communication scenario than on their first, after personalised feedback, with no comparison group repeating the scenarios](mpathic-vr-repeat-runthrough-improvement.md) — related
 - [No longitudinal studies or RCTs demonstrate that AI-acquired skills transfer to the operating room](no-longitudinal-evidence-ai-skill-transfer-or.md) — reports the opposite
 - [Faculty and standardized patient evaluations of student professionalism differed significantly in relationship-building and information-sharing domains](faculty-sp-professionalism-score-discrepancies.md) — related
-- [Medical students who trained with the MPathic-VR virtual human simulation scored significantly higher on an OSCE than control students](mpathic-vr-improves-osce-communication-scores.md) — related
+- [MPathic scores improved significantly from the first to the second run-through of each scenario after automated feedback](mpathic-scores-improve-after-feedback-repeat.md) — related
+- [Students rated learning satisfaction and self-evaluation significantly higher after VR-based training than after conventional training, which all of them completed first](vr-training-higher-satisfaction-self-evaluation.md) — related

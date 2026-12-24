@@ -62,8 +62,9 @@ Review synthesis of the eight non-confounded studies using assessment and confli
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Single noncollaborative, noncompetitive play shows the largest learning effects, significantly larger than single competitive play](single-noncompetitive-play-largest-media-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [Gamified educational robots increase all four learning-motivation dimensions (attention, relevance, self-confidence, satisfaction) in a STEM curriculum](gamified-robots-increase-stem-motivation.md) — related
 - [Assessment attributes were the most common game attributes used, most often combined with conflict/challenge](assessment-conflict-challenge-most-common-attributes.md) — related

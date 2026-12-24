@@ -43,8 +43,9 @@ In the same RCT's performance analyses, the choice contrast compared the choice 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Perceived control and choice benefit motivation and simple-fact learning, but most students do not manage their learning effectively when given choice](choice-benefits-motivation-but-learners-manage-poorly.md) — the general claim this finding bears on, with the studies behind it
 - [Choice increased task engagement and end-of-semester interest, and task engagement mediated the effect of choice on course performance](uv-choice-engagement-mediation.md) — a broader claim this one bears on
 - [In a college biology course, students assigned a variety of self- and other-focused utility-value assignments earned higher course grades than students who wrote the same assignment type three times](uv-variety-structure-higher-grades.md) — related
 - [Students in the self-first variety condition articulated higher utility value than students in the other-first variety condition, indicating quality of utility connections depends on assignment sequence rather than type](uv-self-first-higher-articulated-utility.md) — related
@@ -52,7 +53,7 @@ In the same RCT's performance analyses, the choice contrast compared the choice 
 - [Among students with low performance expectations, self-first variety (a self-focused essay followed by other-focused letters) produced higher grades than other-first variety](uv-self-first-variety-low-expectations.md) — related
 - [In replication analyses, the variety conditions were particularly beneficial for students with low prior GPAs, while the same-type-only conditions had negligible effect sizes](uv-variety-benefits-low-prior-gpa.md) — related
 - [The overall intervention contrast comparing all UV conditions to control was not significant, and no individual UV condition significantly outperformed control in the dummy-coded model](uv-no-overall-effect-versus-control.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Choice-based personalization did not affect assignment submission likelihood, essay length, or self-reported time-on-task](choice-personalization-no-assignment-effort-effect.md) — related
 - [The utility-value intervention produced a small significant improvement in course grade for all students on average (d = 0.06)](uv-intervention-small-main-effect-course-grade.md) — related
 - [Students who perceive high utility value in giving peer feedback may give better feedback (authors' expectancy-value interpretation)](utility-value-better-peer-feedback.md) — related

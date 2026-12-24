@@ -46,5 +46,5 @@ Review authors' stated limitation in the Discussion: "not able to conclude wheth
 
 ## Related Claims
 - [Neither self-report nor eye tracking can reliably distinguish strategic from habituated behavior in empirical practice](measurement-cannot-separate-strategic-from-habituated.md) — related
-- [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — related
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — related
 - [The authors report no obvious effect of personalizing adaptive e-learning for learning styles on students' metacognitive growth, but print no test of that growth](learning-style-personalization-no-metacognitive-growth.md) — related

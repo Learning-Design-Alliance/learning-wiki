@@ -41,7 +41,7 @@ The learning factory is a concept, coined at Penn State University, that brings 
 - understanding industrial processes
 
 ### Claims
-- [Student Feedback Learning Factory Mixed Eye Tracker](../claims/student-feedback-learning-factory-mixed-eye-tracker.md) [+M]
+- [Student Feedback Learning Factory Mixed Eye Tracker](../claims/student-feedback-learning-factory-mixed-eye-tracker.md) [+W]
 
 ## Related Designs
 - 

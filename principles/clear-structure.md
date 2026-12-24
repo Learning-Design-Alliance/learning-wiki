@@ -31,7 +31,7 @@ sources:
 # Clear Structure
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 42 claims (28 for, 13 mixed, 1 against) · 50 studies (19 causal, 10 quant-synthesis, 8 review, 6 qualitative, 4 theoretical, 2 associational, 1 design), `q1`–`q4` · 12 of 50 report an effect size · 30 claims rest on one study
+> **Evidence** · 43 claims (29 for, 13 mixed, 1 against) · 50 studies (19 causal, 10 quant-synthesis, 8 review, 6 qualitative, 4 theoretical, 2 associational, 1 design), `q1`–`q4` · 13 of 50 report an effect size · 31 claims rest on one study
 
 ## Conditional relationship
 
@@ -86,9 +86,11 @@ Keep the treatment and comparator when carrying these findings over: signals ver
 
 Each question below links a general claim that gathers the studies behind it into one table, one row per distinct study, with each study's design and effect as recorded and no averaged verdict (`eval/synthesis/clear-structure.json`, `scripts/synthesize_claim.py`). The count is of distinct studies across the claim and the narrower claims that bear on it.
 
-- Does making the material's organization explicit with signals improve learning? [Clear Structure Improves Learning](../claims/clear-structure-improves-learning.md) [+S]: 11 distinct studies.
+- Does making the material's organization explicit with signals improve learning? [Signals that mark how a material is organised give a small average learning gain in multimedia lessons, while in text they mainly change what is recalled and not how much](../claims/clear-structure-improves-learning.md) [+S]: 11 distinct studies.
 - Do organizers given before or alongside the material help, and for whom? [Advance organizers produce a small average learning benefit, larger for high-ability than for low-ability learners](../claims/advance-organizers-improve-learning.md) [~S]: 8 distinct studies.
 - Does a clearly presented lesson beat an unclear one, and when does clarity matter most? [A clear variable coordinate lesson produced higher achievement than an unclear lesson with the same concept structure on all five measures](../claims/clear-variable-coordinate-beats-unclear.md) [+M]: 3 distinct studies.
+- *Does a teacher who provides structure (clear expectations, guidance, feedback) raise achievement and engagement?* [Classroom structure interventions produce significant positive average effects on achievement and engagement and reduce disengagement, with a non-significant effect on competence beliefs](../claims/classroom-structure-intervention-average-effects.md) [+M]
+- *Is a well-organized, coherent text understood and remembered better than a poorly organized one?* [Organized texts are better remembered when readers are aware of their structure, and high-level information is more likely to be recalled than details](../claims/organized-text-high-structure-recall-advantage.md) [+W]
 
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-02 (maintainer's decision): claims this page cited before the 2026-10-02 rewrite. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
@@ -97,7 +99,7 @@ Claims this page cited before it was rewritten as a conditional model. Each was 
 - [Worked examples reduce unnecessary search for novices.](../claims/worked-examples-reduce-novice-search.md) [~M] — not settled: the text available could not confirm the entries (abstract); read 2026-10-15: compares studying worked examples with solving problems; it is not a test of making organization explicit, and bears only by analogy (less search for novices).
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M] — not settled: the text available could not confirm the entries (abstract); read 2026-10-15: syntheses of self-regulation theory with no comparison of visible versus absent progress markers; bears only on the untested course-navigation row.
 - [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](../claims/specific-difficult-goals-lead-to-higher-performance.md) [+M] — not yet checked against its sources; read 2026-10-15: goal-setting, not the organization of material; one narrative review.
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M] — not settled: the text available could not confirm the entries (abstract); read 2026-10-15: adaptive tutoring support, not explicit organization; bears only loosely, through the idea that support should follow what the learner already knows.
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+M] — not settled: the text available could not confirm the entries (abstract); read 2026-10-15: adaptive tutoring support, not explicit organization; bears only loosely, through the idea that support should follow what the learner already knows.
 - [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [+M] — not settled: the text available could not confirm the entries (abstract); read 2026-10-15: what a goal names (the process or the result), not how material is organized.
 - [A teacher's appropriation of the engineering design process reframed restrictive STEM narratives in her teaching and personal life](../claims/teacher-appropriation-of-edp-reframes-restrictive-stem-narratives.md) [+W]
 - [Instructional Clarity Main Effect Concept Achievement](../claims/instructional-clarity-main-effect-concept-achievement.md) [+M]
@@ -127,7 +129,7 @@ A gain on an immediate test, a change in what is recalled, delayed retention, tr
 - [Students responded most positively to projects that felt authentic and were organized in a clear sequence with manageable milestones](../claims/student-engagement-authenticity-clear-sequence.md) [+W]
 - [Under unclear presentation, a more complex concept structure lessens students' ability to identify concepts](../claims/unclear-presentation-complex-structure-penalty.md) [+W]
 - [Maker Education Assessment Principles Practices Framework](../theories/maker-education-assessment-principles-practices-framework.md) [+M]
-- [Well-organized texts following rhetorical schemata are better remembered than disorganized texts, and high-structure information is more likely to be recalled](../claims/organized-text-high-structure-recall-advantage.md) [+W]
+- [Organized texts are better remembered when readers are aware of their structure, and high-level information is more likely to be recalled than details](../claims/organized-text-high-structure-recall-advantage.md) [+W]
 - [Structural signals show no consistent recall benefits but can aid deeper understanding measured by problem-solving tests](../claims/structural-signals-aid-problem-solving-not-recall.md) [~W]
 - [Orienting charts can be learned with unusual ease and without deliberate memorization while performing learning tasks](../claims/orienting-charts-ease-of-learning.md) [~W]
 - [DHH students' feedback suggests the signaling principle may be a valuable design consideration](../claims/dhh-signaling-principle-valuable.md) [+W]
@@ -241,7 +243,7 @@ Clear structure matters when learners need to orient themselves quickly, underst
 - [Worked examples reduce unnecessary search for novices.](../claims/worked-examples-reduce-novice-search.md) [~M] — novices benefit when instructional structure reduces unnecessary search
 - [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [~M] — structure is stronger when goals and progress markers are visible enough for learners to monitor against
 - [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](../claims/specific-difficult-goals-lead-to-higher-performance.md) [+M] — clear goals and criteria improve focus and task commitment
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M] — structure is strongest when instructors also respond to actual learner confusion during delivery
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+M] — structure is strongest when instructors also respond to actual learner confusion during delivery
 - [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [+M] — novices benefit when presentations make the process and sequence of success visible, not only the final objective
 -->
 
@@ -298,7 +300,7 @@ Clear structure and presentation matter because learners often waste effort tryi
 ### Claims
 - [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [+S] — structured presentation helps learners process fewer, more meaningful units at once
 - [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](../claims/specific-difficult-goals-lead-to-higher-performance.md) [+M] — clear goals and criteria improve focus and task commitment
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M] — structure is strongest when instructors also respond to actual learner confusion during delivery
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+M] — structure is strongest when instructors also respond to actual learner confusion during delivery
 - [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [+M] — novices benefit when presentations make the process and sequence of success visible, not only the final objective
 
 ## Related Principles

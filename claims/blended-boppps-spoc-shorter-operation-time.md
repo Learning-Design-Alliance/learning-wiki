@@ -44,8 +44,9 @@ In the same randomized study, operation durations required to locate positions i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across trials of community nurse training, hybrid programmes show a larger effect on nurses' skills than onsite programmes, each compared with its own control group](hybrid-training-larger-skill-effects-than-onsite.md) — the general claim this finding bears on, with the studies behind it
 - [Blended BOPPPS–SPOC training yielded higher post-training theoretical scores than traditional teaching for attending anesthesiologists](blended-boppps-spoc-higher-theoretical-scores.md) — related
 - [Debridement operation time was significantly shorter for students taught with the virtual simulation platform than with a MOOC](virtual-simulation-shorter-debridement-operation-time.md) — related
 - [BOPPPS with virtual simulation yields significantly higher total internship performance scores than traditional teaching (d = 3.12)](boppps-virtual-simulation-higher-internship-performance.md) — related

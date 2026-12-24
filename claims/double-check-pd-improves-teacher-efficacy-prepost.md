@@ -60,6 +60,22 @@ Three-level HLM nonexperimental pre–post analysis of the full sample (N = 158)
 > "significant improvements at posttest on culturally responsive teaching self-efficacy (β = 0.26, p < .001; d = 0.48), multicultural efficacy (β = 0.15, p < .001; d = 0.32), classroom behavior management self-efficacy (β = 0.18, p < .001; d = 0.26)"
 -->
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does training change how educators see cultural difference and how confident they feel teaching across it?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **7 distinct studies** (3 causal, 2 review, 1 kind not coded, 1 qualitative), `q1`–`q3`, 3 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Bradshaw 2018](https://doi.org/10.17105/spr-2017-0119.v47-2) | q2 / q3 | i2; i? | this claim; [Coaching produced no additional experimental gains on teacher self-reported efficacy or st](no-coaching-effect-on-teacher-self-reports.md) (qualifies) |
+| [Brady Laura M. 2024](https://doi.org/10.1073/pnas.2322872121) | q2 · causal · r2 | i? | [Leadership-level culture cycle training decreased school-wide endorsement of color blindne](elt-training-decreased-school-wide-colorblindness.md) (supports); [Leadership-level training increased school-wide endorsement of multiculturalism, more stro](elt-training-increased-multiculturalism-diverse-schools.md) (qualifies) |
+| [Darling-Hammond 2022](https://doi.org/10.54300/641.201) | q2 · review · r3 | i? | [Equity-oriented leadership preparation through applied and reflective learning can deepen ](equity-oriented-principal-preparation.md) (supports) |
+| Toronyi 2020 | q2 · review · r2 | i? | [In several qualitative studies, many preservice teachers moved away from deficit thinking ](sl-shifts-psts-away-from-deficit-thinking.md) (qualifies) |
+| [Ashlyn Pierson 2024](https://doi.org/10.1007/s11251-024-09674-8) | q1 · qualitative · r2 | i? | [Teachers persisted in treating academic English as the endpoint of science learning during](first-storybook-iteration-reified-academic-language-goals.md) (qualifies) |
+| [King 2026](https://doi.org/10.3390/educsci16101629) | q3 · causal · r2 | i3; i2 | [Pre-service teachers' self-rated culturally responsive teaching self-efficacy rose over a ](clr-mi-module-significant-crtse-gains-both-waves.md) (qualifies); [At the matched time point, the between-group difference in culturally responsive teaching ](crtse-between-group-not-significant.md) (qualifies) |
+| [Pololi LH 2024](https://doi.org/10.1371/journal.pone.0300043) | q3 · causal · r2 | i3 | [Group peer mentoring improved mentoring self-efficacy, cognitive empathy, and anti-sexism/](peer-mentoring-improved-secondary-cross-cultural-outcomes.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -69,8 +85,7 @@ Three-level HLM nonexperimental pre–post analysis of the full sample (N = 158)
 
 ## Related Claims
 
-- [Coaching produced no significant additional gains on teacher self-reported efficacy or stress beyond the school-wide professional development](coaching-no-additional-selfreport-gains.md) — related
-- [Coaching produced no additional experimental gains on teacher self-reported efficacy or stress, and no significant pre-post ODR changes appeared in the full sample](no-coaching-effect-on-teacher-self-reports.md) — related
+- [Coaching produced no significant additional gains on teacher self-reported efficacy or stress beyond the school-wide professional development](no-coaching-effect-on-teacher-self-reports.md) — related
 - [No significant pre–post changes in office discipline referrals occurred in the full sample following school-wide professional development](no-prepost-odr-change-full-sample.md) — related
 - [Coached teachers were observed to use significantly more proactive behavior management and greater anticipation of and responsiveness to student problems than comparison teachers](coaching-improves-observed-proactive-management.md) — related
 - [Studies of emotional training of aspiring and practicing teachers report positive outcomes for dealing with emotions and reducing stress and burnout](teacher-emotional-training-studies-positive-outcomes.md) — a broader claim this one bears on

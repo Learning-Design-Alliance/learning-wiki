@@ -23,7 +23,7 @@ A researcher-developed post-test validated by Chesimet et al. with university ex
 
 ### Claims
 
-- [Post-test MCT mean scores were higher for the two ELA groups (35.53 and 32.79) than for the two CTM groups (25.83 and 24.98)](../claims/ela-post-test-mct-means-higher.md) [+M]
+- [Post-test MCT mean scores were higher for the two ELA groups (35.53 and 32.79) than for the two CTM groups (25.83 and 24.98)](../claims/ela-higher-mathematical-creativity-than-ctm.md) [+M]
 
 ## Related Products and Programmes
 -

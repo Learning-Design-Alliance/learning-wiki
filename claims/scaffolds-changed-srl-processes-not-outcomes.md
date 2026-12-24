@@ -42,6 +42,19 @@ Summary of the previous analyses (Lim et al., 2023) re-analyzed in this study, r
 
 > "Learning outcomes did not differ, but frequencies of two SRL processes did. The personalized condition showed more high cognition and monitoring than the control condition, but there was no effect on the temporal structure of the overall SRL process."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do adaptive or personalized prompts change how learners study without changing what they learn?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (4 causal), `q2`–`q4`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Joep van der Graaf 2023](https://doi.org/10.1007/s11409-023-09361-y) | q2 · causal · r? | i? | this claim |
+| [Inge Molenaar & Sanna Järvelä 2014](https://doi.org/10.1007/s11409-014-9114-2) | q2 · causal · r1 | i? | [Scaffolded conditions in Betty's Brain showed scaffolding-induced strategy use within the ](scaffolding-alters-strategy-use-not-learning-gains.md) (supports) |
+| [Faber 2024](https://doi.org/10.1186/s12909-024-05698-3) | q4 · causal · r2 | i? | [Adaptive scaffolding did not significantly change accuracy, scenario completion time, syst](adaptive-vs-nonadaptive-scaffolding-no-differences-gbl.md) (qualifies) |
+| [Tithi 2026](https://doi.org/10.48550/arxiv.2602.07308) | q3 · causal · r2 | i? | [Adaptive scaffolding policies (BKT and DRL) significantly improve posttest performance ove](adaptive-icap-scaffolding-improves-posttest-logic-tutor.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

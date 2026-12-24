@@ -43,8 +43,9 @@ Twenty-eight undergraduates in a circuit theory course in Pakistan answered one 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A relatively high percentage of correct-choice-incorrect-explanation (CI) answers appeared across many problems, revealing false positives invisible to answer-only scoring](high-percentage-ci-answers-free-response.md) — the general claim this finding bears on, with the studies behind it
 - [Students performed best on the binary question and worst on the descriptive question in a resistor-network exam](binary-best-descriptive-worst-resistor-networks.md) — related
 - [Binary and computational questions on resistor networks were nearly uncorrelated, suggesting they do not test the same construct](binary-computational-uncorrelated-constructs.md) — related
 - [Success on the descriptive question guaranteed success on binary and computational questions, but the converse did not hold](descriptive-success-predicts-other-types.md) — possibly the same claim (merge candidate)

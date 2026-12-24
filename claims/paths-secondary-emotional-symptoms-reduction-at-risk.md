@@ -43,8 +43,9 @@ Subgroup analysis of teacher-rated SDQ Emotional Symptoms among at-risk children
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SEL program effects vary by student risk level, sometimes larger for those least at risk and sometimes larger for those most at risk](sel-effects-vary-by-risk-level.md) — the general claim this finding bears on, with the studies behind it
 - [Paths Secondary Sel Gains At Risk Children](paths-secondary-sel-gains-at-risk-children.md)
 - [Usual school provision outperformed PATHS on the primary outcomes of teacher-rated peer problems and emotional symptoms](paths-primary-effects-favoring-usual-provision.md) — related
 - [Usual school provision outperformed PATHS on cooperation and conduct problems among children classified as at-risk at baseline](paths-secondary-effects-favoring-usual-provision-at-risk.md) — related

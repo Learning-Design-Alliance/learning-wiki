@@ -47,7 +47,7 @@ The review reports the eye-tracking study by Park et al. (2023) comparing tracin
 ## Related Claims
 - [In a three-group eye-tracking experiment, the pointing group significantly outperformed both the tracing group and the no-touch group on comprehension performance](pointing-outperforms-tracing-and-no-touch-comprehension.md) — possibly the same claim (merge candidate)
 - [Tracing and pointing during a paper-based multimedia lesson improves comprehension test performance in Chinese-speaking adults](tracing-pointing-improve-comprehension-chinese-sample.md) — related
-- [The reviewed tracing studies consistently confirm learning benefits of tracing across retention, comprehension, and transfer measures, though cognitive-load hypotheses were not confirmed in all studies](tracing-review-consistent-benefits-mixed-load.md) — a broader claim this one bears on
+- [The authors of a narrative review conclude that tracing while studying benefits retention, comprehension and transfer, though cognitive-load hypotheses were not confirmed in all studies](tracing-review-consistent-benefits-mixed-load.md) — a broader claim this one bears on
 - [Pointing and tracing gestures improved retention and comprehension over no gesturing (review attributes this to Macken & Ginns, 2014)](pointing-tracing-gestures-improve-retention-comprehension.md) — related
 - [Mimicking tracing and pointing gestures on a touchscreen during timed multimedia worked examples hindered adolescent learners' geometry learning](touchscreen-tracing-hinders-timed-worked-examples.md) — related
 - [Pointing outperformed tracing on the terminology test, while neither touch-based group differed significantly from the no-touch group on terminology](pointing-beats-tracing-terminology-only.md) — related

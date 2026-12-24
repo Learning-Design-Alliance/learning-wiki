@@ -65,13 +65,16 @@ A direct replication of Mueller and Oppenheimer (2014) that added an eWriter gro
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does the medium of the notes (handwritten or typed) change what is learned?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 theoretical), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does the medium of the notes (handwritten or typed) change what is learned?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (4 causal, 1 theoretical, 1 review), `q2`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Mueller Oppenheimer 2014](https://doi.org/10.1177/0956797614524581) | q3 · causal · r? | i? | this claim |
 | [Morehead Dunlosky Rawson 2019](https://doi.org/10.1007/s10648-019-09468-2) | q3 · causal · r? | i? | this claim |
 | [Craig Wright 2026](https://doi.org/10.1007/s40979-026-00234-w) | q2 · theoretical · r3 | i1 | [Taking and reviewing handwritten notes yields slightly higher achievement than typing note](handwritten-notes-higher-achievement-than-typing.md) (supports) |
+| [Jansen 2017](https://doi.org/10.1016/j.edurev.2017.10.001) | q2 · review · r3 | i? | [Laptop versus longhand note-taking effects are mixed: typing benefited memory in some stud](laptop-longhand-divergent-effects.md) (supports); [Test format and timing moderate note-taking effects: congruent note-taking and testing mod](test-format-timing-moderate-note-taking-effects.md) (qualifies) |
+| [Bauer 2006](https://doi.org/10.1109/icalt.2006.1652559) | q3 · causal · r1 | i? | [Paper, a typed note tool and a typed tool with copy-paste do not differ significantly on a](note-taking-medium-no-difference-individual-tests-online-module.md) (supports) |
+| [T. P. Reber and N. Rothen 2018](https://doi.org/10.1038/s41539-018-0039-4) | q2 · causal · r? | i? | [Taking notes by hand is reported as superior to using laptops for learning](handwritten-notes-superior-laptop-notes.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -97,7 +100,7 @@ A direct replication of Mueller and Oppenheimer (2014) that added an eWriter gro
 - [Better note quality and quantity relate to better memory, verbatim overlap relates negatively, and noted propositions are far more likely to be recalled](note-quality-quantity-verbatim-overlap-effects.md) — related
 - [Writing teaching scripts or textbook explanations improves university students' create-level research question generation more than writing study notes for their own learning](generating-for-others-beats-notetaking-question-generation.md) — related
 - [Taking notes by hand is reported as superior to using laptops for learning](handwritten-notes-superior-laptop-notes.md) — a narrower finding that bears on this claim
-- [Students performed significantly better on comprehension questions after live lecture than after pre-recorded lecture](live-lecture-better-comprehension-questions.md) — related
+- [Students performed significantly better on comprehension questions after live lecture than after pre-recorded lecture](classroom-learning-more-comprehensive-than-recorded-video.md) — related
 - [Laptop note-taking duration shows no reliable correlation with exam scores in a lecture course](laptop-note-taking-null-exam-correlation.md) — related
 - [Students become passive note-takers when multimedia courseware dominates college English classes](multimedia-courseware-passive-students.md) — related
 - [University students typing under free-writing conditions type in shorter bursts with longer pauses, more slowly, and with more revisions than when transcribing](free-writing-keystroke-patterns-differ-from-transcription.md) — related

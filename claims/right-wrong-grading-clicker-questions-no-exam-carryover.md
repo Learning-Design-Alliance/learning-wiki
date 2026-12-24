@@ -61,10 +61,24 @@ Fall 2005 ANCOVA on common exam questions (335 of 400 points) with predicted gra
 
 > "A one-way ANCOVA showed no difference in common exam points between sections, when all students were considered."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Should a check count towards the grade, or does it teach as much ungraded or for taking part?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 causal, 1 review, 1 design), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Freeman S. 2007](https://doi.org/10.1187/cbe.06-09-0194) | q3 · causal · r2 | i? | this claim |
+| [Stead 2005](https://doi.org/10.1177/1469787405054237) | q2 · review · r2 | i? | [Grading one-minute papers is associated with worse subsequent test performance, so non-gra](grading-omp-worsens-performance.md) (supports) |
+| [Palmer Edward 2014](https://doi.org/10.1186/1472-6920-14-8) | q2 · causal · r1 | i? | [A student cohort whose online formative cases came with mandatory graded mini-tests improv](summative-component-doubles-improvement-scores.md) (counts against) |
+| [VanLehn 2005](<https://doi.org/10.3233/irg-2005-15(3)02>) | q2 · design · r3 | i? | [Answer-only web-based homework produced gains comparable to fully graded pencil-and-paper ](wbh-versus-pph-learning-gains-comparisons.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Students whose ECG examination was summative had about five times the odds of correctly identifying at least three of five diagnoses as students in other cohorts whose examination was formative](summative-assessment-increases-ecg-diagnosis-odds.md) — the general claim this finding bears on, with the studies behind it
 - [The four spring 2005 course designs (clickers/cards × online/study-group practice) worked equally well overall, with a low-risk advantage for cards and a non-significant high-risk trend favoring clickers](four-course-designs-equally-effective.md) — related
 - [Attendance was higher in a section with graded clicker questions than in one with ungraded cards, and attendance predicted final course grade](graded-clickers-attendance-predicts-grade.md) — related
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — reports the opposite

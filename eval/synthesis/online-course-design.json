@@ -33,6 +33,58 @@
         [
           "dissatisfaction-not-primary-drop-reason",
           "~"
+        ],
+        [
+          "online-course-taking-reduces-college-success",
+          "+"
+        ],
+        [
+          "web-f2f-comparable-learning-outcomes-rct",
+          "-"
+        ],
+        [
+          "online-cohort-equivalent-or-better-a-grades-16-of-17",
+          "-"
+        ],
+        [
+          "online-pbl-mark-lower-2015-mixed-afterwards",
+          "~"
+        ],
+        [
+          "online-intro-physics-higher-withdrawal",
+          "+"
+        ],
+        [
+          "online-anatomy-teaching-no-performance-difference",
+          "-"
+        ],
+        [
+          "distance-learning-knowledge-null-physiotherapy",
+          "-"
+        ],
+        [
+          "asynchronous-discussion-online-sections-higher-exam-scores",
+          "-"
+        ],
+        [
+          "online-pbl-higher-final-achievement-2018-2019",
+          "-"
+        ],
+        [
+          "traditional-classroom-outperformed-online-listening-post-test",
+          "+"
+        ],
+        [
+          "online-lower-learning-performance-hybrid",
+          "+"
+        ],
+        [
+          "virtual-flipped-neurology-clerkship-shelf-scores-comparable",
+          "-"
+        ],
+        [
+          "time-on-task-moderates-online-advantage",
+          "-"
         ]
       ]
     },
@@ -47,6 +99,70 @@
         [
           "srl-interventions-improve-activity-achievement",
           "+"
+        ],
+        [
+          "planning-prompts-increase-mooc-completion",
+          "+"
+        ],
+        [
+          "epsrl-higher-course-completion-deadline-rate",
+          "~"
+        ],
+        [
+          "commitment-devices-mixed-effectiveness-education",
+          "~"
+        ],
+        [
+          "srl-interventions-raised-exit-quiz-scores-mooc",
+          "+"
+        ],
+        [
+          "personalized-srl-interventions-raised-srl-scores-mooc",
+          "~"
+        ],
+        [
+          "regulatory-support-no-increase-srl-aptitude",
+          "~"
+        ],
+        [
+          "srl-scaffolds-positive-effect-academic-performance",
+          "+"
+        ],
+        [
+          "srl-ivr-posttest-outperformed-nsrl",
+          "+"
+        ],
+        [
+          "srl-cgf-improves-multimedia-knowledge-performance",
+          "+"
+        ],
+        [
+          "mrs-strategy-increased-exam-scores",
+          "~"
+        ],
+        [
+          "yoon-2021-srl-modules-fc-benefits",
+          "+"
+        ],
+        [
+          "multiple-scaffolds-dls-achievement-srl",
+          "~"
+        ],
+        [
+          "srl-interventions-math-overall-score-marginal-focus-score-significant-online-prep-course",
+          "~"
+        ],
+        [
+          "metacognitive-prompts-no-added-benefit-video-modeling",
+          "-"
+        ],
+        [
+          "fcs-vs-fcn-significant-learning-gain",
+          "~"
+        ],
+        [
+          "learning-diary-alone-no-significant-srl-gains-online-math-prep-course",
+          "-"
         ]
       ]
     },
@@ -68,6 +184,142 @@
         ],
         [
           "web-conferences-support-online-community",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "interaction-quantity-correlates-posttest-online-groups",
+      "question": "Do learners who post and interact more in an online course's discussions get better grades?",
+      "members": [
+        [
+          "message-frequency-correlates-grades",
+          "+"
+        ],
+        [
+          "exam-correlations-discussion-and-other-activities",
+          "+"
+        ],
+        [
+          "sna-centrality-correlates-with-pbl-performance",
+          "+"
+        ],
+        [
+          "forum-node-degree-positive-gpa-effect",
+          "+"
+        ],
+        [
+          "in-degree-centrality-moderately-correlated-final-grade",
+          "~"
+        ],
+        [
+          "post-count-grade-correlation-only-semester3",
+          "~"
+        ],
+        [
+          "interaction-assumed-important-online-course-questions-remain",
+          "~"
+        ],
+        [
+          "reputation-system-responses-not-grades",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "learner-to-instructor-strategies-most-valued-online",
+      "question": "Which kind of interaction do online learners value most: with the teacher, with the content or with each other?",
+      "members": [
+        [
+          "three-shared-valuable-online-efl-elements",
+          "+"
+        ],
+        [
+          "interaction-priority-f2f-teacher-online-content",
+          "-"
+        ],
+        [
+          "learner-content-interaction-perceived-more-helpful-for-learning",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "social-presence-learning-correlates",
+      "question": "Does feeling that other people are present in an online course go with satisfaction and learning?",
+      "members": [
+        [
+          "social-presence-positive-e-learning-satisfaction",
+          "+"
+        ],
+        [
+          "presences-correlations-satisfaction",
+          "+"
+        ],
+        [
+          "cognitive-presence-strongest-perceived-learning",
+          "~"
+        ],
+        [
+          "three-presences-predict-performance-blended",
+          "+"
+        ],
+        [
+          "human-embodiment-video-presence-effects",
+          "~"
+        ],
+        [
+          "cognitive-social-presence-small-correlation-actual-learning",
+          "+"
+        ],
+        [
+          "prior-meta-analyses-social-teaching-presence-outcomes",
+          "+"
+        ],
+        [
+          "social-presence-learning-outcomes-mixed",
+          "~"
+        ],
+        [
+          "social-presence-mediation-fidelity-communication-satisfaction",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "online-communities-must-be-designed-and-scaffolded",
+      "question": "Does community in an online course have to be designed for, and which moves are reported to build it?",
+      "members": [
+        [
+          "online-community-requires-conscious-effort",
+          "+"
+        ],
+        [
+          "web-conferences-support-online-community",
+          "+"
+        ],
+        [
+          "virtual-communities-counter-supervision-isolation",
+          "+"
+        ],
+        [
+          "spice-learners-report-reduced-isolation",
+          "+"
+        ],
+        [
+          "microblogging-promotes-interaction-community-language-learners",
+          "+"
+        ],
+        [
+          "no-task-courses-low-posting-activity",
+          "+"
+        ],
+        [
+          "identity-presence-deeper-discussion-threads",
+          "~"
+        ],
+        [
+          "online-forum-implementation-no-interaction-assessment-centered",
           "~"
         ]
       ]

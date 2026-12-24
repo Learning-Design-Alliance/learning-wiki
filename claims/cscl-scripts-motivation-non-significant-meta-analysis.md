@@ -73,7 +73,7 @@ Random-effects synthesis of 33 motivation effect sizes (9 independent) from a me
 - [CSCL scripts have a small significant positive effect on domain learning compared to unstructured collaborative learning](cscl-scripts-small-positive-domain-learning-effect.md)
 - [CSCL scripts have a medium significant positive effect on collaboration skills compared to unstructured collaborative learning](cscl-scripts-medium-positive-collaboration-skills-effect.md)
 - [Learning with CSCL scripts yields a large positive effect on collaboration skills compared to unstructured CSCL](cscl-scripts-large-effect-collaboration-skills.md) — related
-- [CSCL collaboration scripts substantially improve domain-specific and collaborative-skill outcomes compared with unstructured CSCL](cscl-scripts-improve-learning-outcomes.md) — related
+- [A theoretical article reports, citing one meta-analysis, that CSCL collaboration scripts improve domain-specific and collaborative-skill outcomes compared with unstructured CSCL](cscl-scripts-improve-learning-outcomes.md) — related
 - [The effectiveness of CSCL scripts for domain learning does not significantly depend on the number of different collaborative activities prompted](cscl-effectiveness-independent-of-number-of-activity-prompts.md) — related
 - [The degree of additional content-related support does not significantly moderate CSCL script effects on either outcome](content-support-moderator-not-significant.md) — related
 - [Relatively slight differences in framing prompts drastically changed the technology's effectiveness, with the same technology used in both experimental conditions](slight-framing-differences-drastic-effects.md) — a narrower finding that bears on this claim

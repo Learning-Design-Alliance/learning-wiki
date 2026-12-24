@@ -123,6 +123,42 @@
         [
           "split-attention-effect-in-worked-examples",
           "~"
+        ],
+        [
+          "worked-examples-classroom-exp1-main-effect",
+          "+"
+        ],
+        [
+          "worked-examples-improve-near-transfer-research-methods",
+          "+"
+        ],
+        [
+          "worked-example-textbook-improves-probability-learning",
+          "~"
+        ],
+        [
+          "worked-examples-no-improvement-knowledge-application",
+          "-"
+        ],
+        [
+          "practice-format-no-difference-near-transfer-probability",
+          "-"
+        ],
+        [
+          "we-self-explanation-no-advantage-over-bau",
+          "-"
+        ],
+        [
+          "example-based-assignments-high-minority-classrooms-procedural-gains",
+          "-"
+        ],
+        [
+          "low-prior-knowledge-worked-examples-best-conceptual-understanding",
+          "+"
+        ],
+        [
+          "no-condition-differences-ct-practice-formats",
+          "-"
         ]
       ]
     },
@@ -277,6 +313,34 @@
         [
           "audience-prior-knowledge-determines-information-density",
           "+"
+        ],
+        [
+          "high-prior-knowledge-learners-benefit-from-low-assistance",
+          "+"
+        ],
+        [
+          "expertise-reversal-redundancy-retention",
+          "+"
+        ],
+        [
+          "year6-auditory-only-transfer-advantage-magnetism",
+          "+"
+        ],
+        [
+          "no-expertise-reversal-context",
+          "-"
+        ],
+        [
+          "ivr-signaling-prior-knowledge-cognitive-load-interaction",
+          "+"
+        ],
+        [
+          "full-width-spaces-stronger-facilitation-low-proficiency-readers",
+          "~"
+        ],
+        [
+          "ivr-signaling-interaction-null-motivation-performance",
+          "-"
         ]
       ]
     },
@@ -339,6 +403,42 @@
         [
           "segmentation-improves-learning-dynamic-visualizations",
           "+"
+        ],
+        [
+          "shorter-segmented-videos-improve-learning",
+          "+"
+        ],
+        [
+          "signaling-segmenting-positive-effects",
+          "+"
+        ],
+        [
+          "segmented-interactive-video-technical-component-significant",
+          "+"
+        ],
+        [
+          "continuous-beats-segmented-objective-knowledge",
+          "-"
+        ],
+        [
+          "segmented-interactive-video-competence-level-descriptive-advantage",
+          "-"
+        ],
+        [
+          "exp2-part-part-transfer-advantage",
+          "+"
+        ],
+        [
+          "segmentation-effect-cause-unclear",
+          "~"
+        ],
+        [
+          "phased-listening-no-difference-activity1",
+          "-"
+        ],
+        [
+          "system-pacing-beats-self-pacing-with-narration",
+          "~"
         ]
       ]
     }

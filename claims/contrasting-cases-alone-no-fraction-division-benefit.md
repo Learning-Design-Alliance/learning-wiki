@@ -43,8 +43,9 @@ ANCOVA on conceptual posttest scores (controlling for pretest) in the 81-undergr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](comparing-contrasting-cases-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Self-explanation prompts improve undergraduates' conceptual learning of fraction division from worked examples](self-explanation-prompts-improve-conceptual-fraction-division-learning.md) — related
 - [Self-explanation prompts increased monitoring statements but did not affect access of prior knowledge during study](self-explanation-increases-monitoring-not-knowledge-access.md) — related
 - [Self-explanation prompts led students to notice more similarities and differences between contrasting cases](self-explanation-improves-comparison-noticing.md) — related

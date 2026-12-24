@@ -41,6 +41,20 @@ Qualitative casebook finding from the Lessons Learned chapter, based on intervie
 
 > "When ILC workshops are contrasted with traditional professional development offered by outside consultants, teachers prefer learning from and with their colleagues."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do teachers value learning with colleagues more than formal training days?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (2 design, 1 qualitative, 1 review, 1 associational), `q1`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Lotan 2019 | q2 · qualitative · r? | i? | this claim |
+| Smith 2021 | q1 · design · r3 | i? | [20 of 24 interviewed teachers in a math teaching network said networking opportunities pla](networking-opportunities-greatest-instructional-influence.md) (supports) |
+| [Christina Luke and Viki M. Young 2020](https://doi.org/10.51388/20.500.12265/103) | q2 · design · r2 | i? | [Collaborative planning time with colleagues was the top support cited by teachers earning ](collaborative-planning-time-top-micro-credential-support.md) (supports) |
+| [Brouhier 2026](https://doi.org/10.1016/j.edurev.2025.100757) | q3 · review · r? | i? | [Late-career teachers prefer socially embedded and collaborative learning opportunities suc](late-career-teachers-prefer-socially-embedded-learning.md) (supports) |
+| Barnett Berry and Karen Cator 2016 | q2 · associational · r? | i? | [Most teachers participate in informal professional development activities, which generate ](informal-pd-more-satisfying-than-in-service.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 ## Related Claims

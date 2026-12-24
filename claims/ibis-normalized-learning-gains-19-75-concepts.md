@@ -46,7 +46,7 @@ Four-year pre/post concept assessment of 724 enrolled students (542 matched pre-
 
 ## Related Claims
 - [Student buy-in to the IBIS curriculum increased with each successive cohort, with students increasingly reporting instructional methods as responsible for large learning gains](ibis-buy-in-increased-across-cohorts.md) — related
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — a broader claim this one bears on
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — a broader claim this one bears on
 - [Active learning gains are larger on concept inventories than on instructor-written course examinations](active-learning-gains-larger-concept-inventories.md) — a broader claim this one bears on
 - [Test questions reinforced by Warm Up questions or Cooperative Learning activities showed higher average normalized gains (~52%, ~60%) than questions discussed in class only (~15%)](jitt-higher-normalized-gains-reinforced-questions.md) — related
 - [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](clasp-fci-normalized-gain.md) — related

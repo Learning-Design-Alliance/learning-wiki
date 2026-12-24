@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.
+title: "Learners who see a task as interesting, important or useful are more likely to choose it and engage with it"
 status: review
 generated:
   by: "process:wiki-ingest"
@@ -29,7 +29,7 @@ evidence_strength: strong
 newest_evidence: 2010
 ---
 
-# Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.
+# Learners who see a task as interesting, important or useful are more likely to choose it and engage with it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 review `r?` · `q2`–`q3`
@@ -66,7 +66,7 @@ Wigfield and Cambria synthesize research on achievement values, goal orientation
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does seeing a task as interesting, important or useful raise the effort learners invest in it?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **13 distinct studies** (4 review, 4 associational, 2 causal, 2 qualitative, 1 design), `q1`–`q3`, 4 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does seeing a task as interesting, important or useful raise the effort learners invest in it?* This table gathers the studies behind this claim and the 21 narrower claims that bear on it: **18 distinct studies** (6 review, 6 associational, 2 causal, 2 qualitative, 1 design, 1 theoretical), `q1`–`q3`, 5 of 18 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -83,6 +83,11 @@ Wigfield and Cambria synthesize research on achievement values, goal orientation
 | [Hilppö & Stevens 2024](https://doi.org/10.1080/07370008.2024.2386956) | q2 · qualitative · r3 | i? | [In one extreme case, two sixth-graders with a choice-rich, ungraded STEAM infrastructure e](choice-rich-infrastructure-supports-productive-deviation-and-learning.md) (supports) |
 | [Guo 2026](https://doi.org/10.31234/osf.io/srxga_v1) | q2 / q3 · causal · r1 | i2; i?; i0 · negligible (η² = .003) | [A collective generative AI relevance intervention significantly improved high school stude](collective-ai-intervention-improves-relevance-identification-math.md) (supports); [The generative AI relevance intervention did not significantly increase students' interest](ai-relevance-intervention-no-interest-effect.md) (qualifies) |
 | [Peters 2022](https://doi.org/10.51388/20.500.12265/162) | q2 · design · r2 | i? | [A general chemistry utility-value and growth mindset intervention showed statistically sig](usf-chemistry-mindset-utility-value-mixed-subgroup-effects.md) (qualifies) |
+| [Xin Xia 2026](https://doi.org/10.1007/s11251-026-09800-8) | q2 · associational · r2 | i? | [Students' perception of science instruction as interesting is positively associated with t](interesting-science-instruction-associated-emotional-engagement.md) (supports); [The association between perceiving science instruction as interesting and emotional engage](grade-moderates-interesting-instruction-engagement-link.md) (qualifies) |
+| [Gladstone 2026](https://doi.org/10.1007/s41979-026-00193-4) | q2 · associational · r2 | i3; i1 | [Intrinsic value shows the most consistent associations with self-reported engagement: beha](intrinsic-value-predicts-four-engagement-dimensions.md) (qualifies); [Utility value is associated with cognitive engagement only among the five engagement dimen](utility-value-cognitive-engagement-only.md) (qualifies) |
+| [Belland Brian R. 2013](https://doi.org/10.1080/00461520.2013.838920) | q1 · theoretical · r3 | i? | [Students perceiving high task value exert greater effort and achieve more than students pe](high-task-value-effort-achievement.md) (supports) |
+| Phalet 2004 | q2 · review · r2 | i? | [Students with positive perceptions of the instrumentality of schoolwork for future goals a](positive-instrumentality-enhances-motivation-learning.md) (supports); [In one study of Grade 11 and 12 students, seeing schoolwork as important for the future we](instrumentality-future-attitude-interaction.md) (qualifies) |
+| [Carol Sansone 2026](https://doi.org/10.1007/s10648-026-10142-7) | q2 · review · r2 | i? | [College students who put a motivation problem down to lack of value and interest report lo](value-interest-attributions-predict-attrition-intention.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -132,7 +137,7 @@ Intrinsic interest is less reliably shapeable in the short term than utility val
 - [Project-based and experiential learning approaches are reported as most effective for AI literacy education, and early exposure enhances learners' self-efficacy](early-exposure-enhances-ai-self-efficacy.md) — related
 - [A CCSR research review concludes that four academic mindsets (belonging, growth beliefs, self-efficacy and value) increase perseverance and improve academic behaviors](four-academic-mindsets-increase-perseverance-and-behaviors.md) — related
 - [The review reports that connecting possible selves to concrete strategies is an essential precursor to positive behavior, beyond merely holding possible selves](possible-selves-require-concrete-strategies-for-behavior.md) — related
-- [Authentic, challenging projects in the Learning Studio developed students' self-efficacy for future careers](authentic-projects-build-career-self-efficacy.md) — a narrower finding that bears on this claim
+- [Authors of a project report say that one student's podcasting project in the Learning Studio helped develop her self-efficacy and her belief that she could succeed as a podcaster](authentic-projects-build-career-self-efficacy.md) — a narrower finding that bears on this claim
 - [Students and faculty value real-world examples in gateway math, but limited resources and training often lead to procedural instruction](real-world-relevance-gateway-math-procedural-instruction.md) — a narrower finding that bears on this claim
 - [AI agents designed for specific educational purposes can support joyful assessment by creating low-stakes opportunities for practice, feedback, reflection, personalization, and multimodal demonstration of learning](ai-agents-support-joyful-assessment.md) — related
 - [AI availability led some students to question the long-term value of programming skills, while others saw programming as equally or more valuable](ai-availability-questions-programming-skill-utility.md) — a narrower finding that bears on this claim

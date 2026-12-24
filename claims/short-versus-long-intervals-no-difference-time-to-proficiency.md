@@ -44,8 +44,11 @@ Single-center randomized superiority trial; 39 medical students randomized 1:1 t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Distributed (spaced) practice retains surgical skills better than massed practice, though no optimal gap has been identified](distributed-practice-retains-surgical-skills-better-than-massed.md) — the general claim this finding bears on, with the studies behind it
+
+- [The optimal interstudy interval increases as the retention interval increases](optimal-isi-increases-with-retention-interval.md) — the general claim this finding bears on, with the studies behind it
 - [Retention after 3–5 weeks does not differ between short-interval and long-interval proficiency-based simulator training schedules](interval-length-no-difference-retention-test-time.md) — related
 - [Both schedule groups reached proficiency significantly faster at the retention test than during initial training, with no between-group difference in retention level](retention-test-faster-than-initial-training-no-group-effect.md) — related
 - [Spaced trainees completed endoscopic exercises 18.7% faster than massed trainees in Verdaasdonk et al.](verdaasdonk-spaced-18-7-percent-faster-endoscopic.md) — related

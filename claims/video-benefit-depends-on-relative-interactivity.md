@@ -41,6 +41,20 @@ Moderation analysis of relative interactivity across replacement studies. The re
 
 > "The relative interactivity was a significant moderator of effects (R22 = 0.01, R32 = 0.12, p = 0.04). There was no benefit to video when the control condition was afforded more interactivity (g = -0.07, 95% CI [-0.38, 0.25], n = 32, k = 16)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a video lose its advantage when the alternative lets learners do more?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 quant-synthesis), `q3`–`q4`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Noetel 2021](https://doi.org/10.3102/0034654321990713) | q3 · quant-synthesis · r3 | i0 | this claim |
+| [Cahill Naomi 2025](https://doi.org/10.2196/63136) | q4 · causal · r2 | i? | [Previously NIHSS-trained health care professionals who followed an interactive e-learning ](elearning-beats-video-nihss-acquisition.md) (supports) |
+| [Koka A 2020](https://doi.org/10.2196/18358) | q3 · causal · r2 | i? | [Paramedics taught the NIHSS with an interactive e-learning module achieved better overall ](elearning-module-better-nihss-quiz-scores-paramedics.md) (supports) |
+| [Francois St-Hilaire 2021](https://doi.org/10.48550/arxiv.2104.07763) | q3 · causal · r2 | i? | [Participants on the AI-tutored problem-solving platform (Platform B) achieved raw learning](platform-b-higher-raw-learning-gains.md) (supports) |
+| [Korntreff et al. 2026](https://doi.org/10.1007/s10758-026-09973-8) | q3 · causal · r2 | i? | [Interactive algebra videos outperformed written materials only for students who used more ](video-beats-control-when-engagement-accounted.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 ## Related Claims

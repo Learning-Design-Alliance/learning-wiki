@@ -43,8 +43,9 @@ Mixed ANOVA in a two-group RCT of Grade 3 at-risk readers (intervention vs delay
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Tier 2 type reading interventions in grades K-3 show a moderate positive effect on standardized measures of foundational reading skills (mean ES = 0.49)](tier2-standardized-foundational-skills-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Among at-risk readers, gains in reading fluency correlated with gains in word reading accuracy, and motivational gains correlated with each other](gains-reading-fluency-correlate-gains-word-reading-accuracy.md) — related
 - [The intervention narrowed the word reading accuracy gap between at-risk readers and typically reading peers](tier2-intervention-accuracy-gap-narrowed-typical-readers.md) — related
 - [The Tier-2 intervention produced a small improvement in reading fluency relative to delayed intervention control in Grade 3 at-risk readers](tier2-intervention-small-reading-fluency-gain-grade3.md) — related

@@ -47,5 +47,5 @@ Narrative review attributing this finding to a meta-analysis by the U.S. Departm
 ## Related Claims
 - [Blended teaching (recalling plus lecturing) leads to better learning outcomes than lecturing alone in real classroom teaching](blended-teaching-better-outcomes-than-lecturing-alone.md) — related
 - [Students in online learning conditions performed better on average than those receiving face-to-face instruction (mean effect size +0.24, p < .01, across 51 contrasts).](online-outperforms-face-to-face-meta-analysis.md) — related
-- [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — related
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — related
 - [Pure online teaching shows no effect compared with face-to-face teaching in half of the reviewed meta-analyses, with mostly small effects in the other half](online-vs-presence-half-no-effect.md) — related

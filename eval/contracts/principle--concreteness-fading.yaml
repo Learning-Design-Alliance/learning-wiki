@@ -223,7 +223,7 @@ actions:
       quote: beginning with a concrete model of the structure (objects to handle, or a familiar situation), moving to an iconic
         version of the same model (a drawing, a diagram, a schematic), and ending with the abstract notation
     evidence:
-    - claim: fading-condition-outperformed-generic-and-concrete
+    - claim: concreteness-fading-best-transfer-undergraduates
       marker: +W
       anchor: Default design, while the dose is untested
       contrast: descriptive

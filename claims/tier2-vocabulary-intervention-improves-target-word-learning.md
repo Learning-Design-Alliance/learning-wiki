@@ -43,10 +43,11 @@ Multilevel analysis of the efficacy and replication studies comparing at-risk tr
 
 ## Discussion
 
-
 ## Learner Variables
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Academic vocabulary instruction improves linguistically diverse sixth graders' knowledge of the academic words taught](alias-academic-vocabulary-improves-word-level-vocabulary.md) — the general claim this finding bears on, with the studies behind it
 - [Initial receptive vocabulary knowledge predicted response to universal Tier-1 vocabulary instruction for students receiving only classroom instruction](initial-vocabulary-predicts-tier1-response.md) — related
 - [Combining whole-class schema-broadening instruction with small-group tutoring yields better outcomes than either tier alone](two-tier-schema-instruction-combination.md) — related

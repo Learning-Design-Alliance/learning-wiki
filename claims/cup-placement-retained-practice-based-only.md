@@ -45,6 +45,6 @@ Long-term analysis of the RCT comparing baseline to second post-training test: p
 
 
 ## Related Claims
-- [Skill retention 4–8 weeks after VAD training is superior after practice-based training: theory-trained participants deteriorated significantly while practice-trained participants remained stable](practice-based-vad-training-superior-retention.md) — possibly the same claim (merge candidate)
+- [Maternity staff whose hands-on vacuum-delivery practice was instructed one-to-one kept their skills 4-8 weeks later, while those who practised on their own after the same presentation deteriorated significantly](practice-based-vad-training-superior-retention.md) — possibly the same claim (merge candidate)
 - [Procedure-specific skill decay after 4–8 weeks differs by training type: theory-based training lost cup placement, traction direction, examination and oxytocin-assessment skills, while practice-based training lost only perineum protection](procedure-specific-skill-decay-pattern.md) — a narrower finding that bears on this claim
 - [Most vacuum errors occur at the cup-placement step, suggesting case-specific cup adjustment drives the learnability gap](vacuum-step3-cup-placement-errors.md) — related

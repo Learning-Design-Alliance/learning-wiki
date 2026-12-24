@@ -44,8 +44,9 @@ Pretest-posttest control-group experiment in which participants were randomly di
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Grade 7 EFL learners in an online digital storytelling class reported higher behavioral, emotional and cognitive engagement than a class given conventional instruction](odst-engagement-dimensions-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Digital-poster production improved EFL college students' reading comprehension more than regular instruction over 12 weeks](digital-posters-improve-efl-reading-comprehension.md) — related
 - [Students taught with narrative theory scored higher on overall public welfare poster design than a matched group taught by the case method over 4 weeks](narrative-theory-instruction-improved-total-poster-design-score.md) — related
 - [Children learning water-safety content via 360° VR videos, traditional video, or posters show similar learning gains, with 95% improving knowledge and retaining it at one and eight weeks](360-vr-water-safety-learning-gains-retention.md) — related

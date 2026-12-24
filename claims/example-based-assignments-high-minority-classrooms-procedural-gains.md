@@ -60,10 +60,27 @@ Follow-up tests of that non-significant interaction found that procedural scores
 
 > "Follow-up examination of simple slopes indicated that there was an effect of minority percentage in the control group (higher minority classes improved less than lower minority classes; t = -2.50, p = .01), but in the example-based group, students in both high and low-minority classes learned equally (t = -0.68, p = .50)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*In ordinary lessons and homework over weeks, do worked-example assignments raise scores over the usual problem sets?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (7 causal), `q2`–`q3`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Paré-Blagoev 2013 | q3 · causal · r2 | i? | this claim |
+| Star 2013 | q3 · causal · r2 | i? | [Giving Algebra I teachers supplemental worked-example pairs to compare produced no reliabl](comparison-curriculum-negligible-impact-algebra-i.md) (supports) |
+| [Miller‐Cotto 2026](https://doi.org/10.1111/bjep.12781) | q3 · causal · r2 | i? | [Worked examples with self-explanation prompts did not significantly outperform business-as](we-self-explanation-no-advantage-over-bau.md) (supports) |
+| [Booth 2015](https://doi.org/10.1080/19345747.2015.1055636) | q3 · causal · r2 | i2 | [In a randomized classroom experiment on linear equations, students using worked-example as](worked-examples-classroom-exp1-main-effect.md) (counts against) |
+| [Loretan 2024](https://doi.org/10.48550/arxiv.2405.16480) | q2 · causal · r? | i? | [A worked-example intervention in regular high-school science classrooms yields significant](worked-examples-improve-uss-omr-knowledge.md) (counts against) |
+| [Windia Hadi 2026](https://doi.org/10.3390/educsci16040608) | q2 · causal · r1 | i3 | [ANCOVA shows a significant posttest advantage in algebra problem-solving for the visualiza](visualization-worked-examples-ancova-algebra-effect.md) (counts against) |
+| Zhu and Simon 1987 | q2 · causal · r? | i? | [Across exponent and geometry tasks, example-learning groups scored as well as or better th](example-learning-exponent-geometry-less-time-equal-or-better.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](worked-examples-with-practice-improve-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [In the larger Experiment 2, worked-example assignments showed no significant main effect on algebra posttest scores overall](exp2-no-main-effect-of-condition.md) — reports the opposite
 - [In a randomized classroom experiment on linear equations, students using worked-example assignments outscored control students on the unit posttest](worked-examples-classroom-exp1-main-effect.md) — related
 - [In Experiment 1, the effect of worked-example assignments did not differ between low and high prior knowledge students](exp1-no-prior-knowledge-interaction.md) — related
@@ -74,5 +91,5 @@ Follow-up tests of that non-significant interaction found that procedural scores
 - [On difficult algebra tasks, lower-prior-knowledge learners scored higher on a posttest after full-worked than completion-worked examples (p = .05), while higher-prior-knowledge learners' non-significant advantage ran the other way](lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples.md) — related
 - [For more knowledgeable learners, problem solving showed only a non-significant trend over worked examples (f = 0.36)](problem-solving-trend-experts-not-significant.md) — related
 - [Studying worked examples improves novices' algebra performance on problems with the same structure as the examples](worked-examples-improve-math-performance.md) — related
-- [Adaptive fading of worked examples based on current skill level produced better learning outcomes than fixed fading or tutored problem solving](adaptive-fading-worked-examples-benefits.md) — related
+- [In two experiments with high school geometry students, adaptively faded worked examples lead to better delayed test scores than fixed fading or tutored problem solving, though not on the classroom study's immediate test](adaptive-fading-worked-examples-benefits.md) — related
 - [Order of worked examples and problem solving had no significant effect on application and transfer scores in experimental design or graphing](we-ps-sequence-no-effect-inquiry-competencies.md) — related

@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q2 i?` In problem P3 the graph raised correctness from 0.25 to 0.70; in P4 it lowered it from 0.38 to 0.10, and helpful graphs were selected, integrated and used to build mental models more actively. [→ Ögren 2017](#ogren-2017)
-`q2 i?` With a graph present, participants used less prior knowledge and integrated information less with input and statement, and evaluated their own knowledge more positively — consistent with a picture bias. [→ Ögren 2017 (2)](#ogren-2017-2)
+`q2 i?` With a graph present, participants used less prior knowledge and integrated the input with the statement less often, and evaluated their own knowledge more positively — consistent with a picture bias. [→ Ögren 2017 (2)](#ogren-2017-2)
 
 ## Evidence
 
@@ -57,14 +57,15 @@ Qualitative and coded-verbal comparison of the two most extreme problems. In P3 
 
 `q2 · i?` · `causal · r2`
 
-Normalized verbal-code differences across P3 and P4 show that with a graph, participants selected more graph information (1.25) and built more graph-based mental models (0.65), but used less prior knowledge and integrated less across sources — the authors call the latter a probable negative effect of the graph.
+Normalized verbal-code differences across P3 and P4 show that with a graph, participants selected more graph information (1.25) and built more graph-based mental models (0.65), and integrated the graph more with the statement (0.50) and with the input (0.90), but used less prior knowledge (-1.09) and integrated the input with the statement less often (-0.50) — the authors call the latter a probable negative effect of the graph.
 
 > "they used less prior knowledge ( -1.09) and they integrated information with the input and the statement less frequently ( -0.50)"
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Representational pictures relate to better word problem-solving performance only with relatively simple tasks, with the largest effects for first-position-of-the-unknown problems](representational-pictures-help-simple-word-problems.md) — the general claim this finding bears on, with the studies behind it
 - [No overall multimedia effect on problem-solving performance in vector calculus: graphs did not significantly improve correctness](no-overall-multimedia-effect-vector-calculus.md) — related
 - [Students solving problems with graphs were silent slightly more of the time while thinking aloud, but the difference was not significant (p = .07)](graphs-increase-mental-effort-silence.md) — related
 - [Picture bias: graphs made students more likely to confirm problem statements, irrespective of whether the statements were true](picture-bias-graphs-confirm-statements.md) — related

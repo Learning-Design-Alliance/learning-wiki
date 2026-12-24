@@ -43,11 +43,12 @@ Small randomised trial. Students were 17-18 years old, at one Italian high schoo
 
 ## Discussion
 
-
 ## Learner Variables
 - [Decoding](../learner-variables/decoding.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Explicit pronunciation instruction improves controlled production of targeted sounds and prosody, with smaller and less certain gains in spontaneous speech](explicit-communicative-pronunciation-instruction-works.md) — the general claim this finding bears on, with the studies behind it
 - [Italian high school students given a 20-hour English phonics course reduced their spelling errors more than students given exam practice, mainly on long vowels and digraphs](phonics-more-efficient-than-exam-practice-control.md) — a broader claim this one bears on
 - [Italian high school students given a 20-hour English phonics course improved more on a short speaking interview than students given exam practice, with no reliable difference in grammar](phonics-prosody-course-improves-interview-skills.md) — related
 - [Automatization of the phonological component through pronunciation practice improves ESP students' reading comprehension more than traditional translation-based instruction](phonological-automatization-improves-esp-reading-comprehension.md) — related

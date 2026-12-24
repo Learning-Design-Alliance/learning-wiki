@@ -50,5 +50,5 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [Primary students taught with worked examples gained more in evidence skills for scientific argumentation than a class taught with question prompts](worked-examples-beat-question-prompts-evidence-skills.md) — related
 - [With worked examples, primary students with low prior knowledge gained more in evidence skills than those with high prior knowledge, but not in claim or reasoning skills](worked-examples-advantage-low-prior-knowledge-students.md) — related
 - [Primary students taught with worked examples reported lower extraneous cognitive load than a class taught with question prompts, with no significant difference in intrinsic load](worked-examples-lower-extraneous-cognitive-load.md) — related
-- [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — a broader claim this one bears on
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — a broader claim this one bears on
 - [Video modeling and prompts do not improve scientific reasoning ability as measured by a multiple-choice posttest](no-effect-scientific-reasoning-ability-posttest.md) — related

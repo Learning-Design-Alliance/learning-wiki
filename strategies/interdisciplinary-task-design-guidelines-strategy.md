@@ -43,7 +43,7 @@ The article's research-and-design cycle includes explicit guidelines for constru
 - [Interviewed students spontaneously sought interdisciplinary coherence beyond course prompts, using physics to reconcile contradictions between chemistry and biology.](../claims/interview-students-spontaneous-interdisciplinary-coherence.md) [+W]
 - [An interviewed student held the pictures that bond breaking in ATP releases energy and that bond forming releases energy simultaneously, and had not fully reconciled them](../claims/wylie-holds-conflicting-bond-energy-pictures-simultaneously.md) [+W]
 - [Biology and physics faculty tend to hold dramatically different epistemological views of introductory knowledge, with biology favoring realistic systems and physics favoring idealized toy models.](../claims/physics-biology-epistemological-style-differences.md) [+W]
-- [Life science students accept and engage enthusiastically with physics and mathematical modeling when applications are perceived as biologically authentic, and resist when they perceive them as irrelevant to biology.](../claims/authentic-relevance-drives-life-science-student-engagement.md) [+W]
+- [Interviewed biology students at one university welcomed physics and mathematics applications when they saw them as relevant to biology, and some resisted when they did not](../claims/authentic-relevance-drives-life-science-student-engagement.md) [+W]
 
 ## Related Strategies
 

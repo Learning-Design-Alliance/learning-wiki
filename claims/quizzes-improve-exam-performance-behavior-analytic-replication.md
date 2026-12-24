@@ -63,8 +63,9 @@ Subset analyses comparing pairs of exams (Exams 1 and 2, 1 and 3, 2 and 3) were 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom testing (quizzing) significantly boosts student academic achievement to a medium extent (g = 0.499).](classroom-quizzing-medium-effect-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — a broader claim this one bears on
 - [Exam scores after five-question and ten-question quizzes did not differ significantly in one small college course](quiz-question-number-does-not-moderate-testing-effect.md) — a narrower finding that bears on this claim
 - [Performance on quizzes is strongly correlated with later academic performance (r = .57)](quiz-performance-predicts-exam-performance.md) — related

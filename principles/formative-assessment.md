@@ -44,7 +44,7 @@ sources:
 # Formative Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 92 claims (62 for, 30 mixed) · 100 studies (46 causal, 15 quant-synthesis, 15 review, 8 design, 7 associational, 7 theoretical, 2 qualitative), `q1`–`q4` · 30 of 100 report an effect size · 73 claims rest on one study
+> **Evidence** · 97 claims (65 for, 32 mixed) · 105 studies (48 causal, 17 quant-synthesis, 16 review, 8 design, 7 associational, 7 theoretical, 2 qualitative), `q1`–`q4` · 33 of 105 report an effect size · 78 claims rest on one study
 
 ## Description
 
@@ -88,10 +88,16 @@ Each question below links a general claim that gathers the studies behind it int
 
 - Does using assessment evidence during instruction raise achievement compared with the usual teaching? [Assessment for learning improves achievement](../claims/assessment-for-learning-improves-achievement.md) [~S]: 10 distinct studies.
 - What should the feedback after a check say, and who or what should give it? [Feedback improves learning by a medium amount on average, but its effect varies widely with the information it carries, and a substantial share of feedback effects are negative](../claims/feedback-improves-learning.md) [~S]: 7 distinct studies.
-- Should learners assess their own work, and can their self-ratings be trusted? [Self Assessment Improves Self Regulated Learning](../claims/self-assessment-improves-self-regulated-learning.md) [~M]: 13 distinct studies.
+- Should learners assess their own work, and can their self-ratings be trusted? [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](../claims/self-assessment-improves-self-regulated-learning.md) [~M]: 13 distinct studies.
 - Should learners assess each other's work, and does it need a rubric or script? [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](../claims/peer-assessment-improves-performance.md) [~M]: 2 distinct studies.
-- Does adjusting instruction to each response help, and what do teachers do with the evidence? [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+S]: 20 distinct studies.
-- What stops formative assessment working in practice: stakes, grading, time and class size? [Effective implementation of formative assessment is hindered by its complexity, summative-assessment pressure, and teachers' negative early experiences](../claims/formative-assessment-implementation-barriers.md) [~M]: 7 distinct studies.
+- Does adjusting instruction to each response help, and what do teachers do with the evidence? [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+S]: 20 distinct studies.
+- What stops formative assessment working in practice: stakes, grading, time and class size? [Formative assessment is demanding to carry out, and adjusting later teaching from its information is very difficult, one article on secondary mathematics reports](../claims/formative-assessment-implementation-barriers.md) [~M]: 7 distinct studies.
+- *In real courses, do quizzes raise achievement, and when, how often and with what questions should they be given?* [Classroom testing (quizzing) significantly boosts student academic achievement to a medium extent (g = 0.499).](../claims/classroom-quizzing-medium-effect-achievement.md) [+M]
+- *Does checking understanding with clickers or phone polling raise exam scores over the same teaching without it?* [Students taught with audience response systems (ARS) score slightly higher on examinations than control groups (pooled g = 0.29)](../claims/ars-positive-moderate-small-pooled-effect-exam-scores.md) [+M]
+- *Do regular interim tests and coaching teachers to use the data raise state test scores?* [No reliable difference in state math or reading scores was detected after two years of a programme of interim assessments and data coaching (ANet), compared with schools using their districts' own assessments](../claims/anet-no-overall-achievement-impact-two-years.md) [~M]
+- *Does formative assessment help learners regulate their own learning?* [Sixth graders given formative self- or peer-assessment reported better self-regulation at posttest, and the gains persisted after the transition to secondary education](../claims/formative-assessment-self-regulation-gains-persist-transition.md) [+W]
+- *Does formative assessment raise learners' motivation and belief that they can succeed?* [A review chapter reports, citing a few studies, that formative assessment can raise students' self-efficacy and motivation](../claims/formative-assessment-self-efficacy-low-achievers.md) [+W]
+- *Should a check count towards the grade, or does it teach as much ungraded or for taking part?* [Students whose clicker questions were graded for right/wrong answers did better on those questions than students graded for participation, but no better on written exams](../claims/right-wrong-grading-clicker-questions-no-exam-carryover.md) [~W]
 
 ## Fitting the design to a situation
 
@@ -115,7 +121,7 @@ Ask for three facts when the brief omits them: **what decision each check is mea
 <!-- Restored 2026-10-01 (maintainer's decision): claims this page cited before the 2026-09-30 rewrite, which kept only claims whose sources it had re-read. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.
 
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M] — not settled: the abstract available could not confirm the entries
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+M] — not settled: the abstract available could not confirm the entries
 - [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [+M] — not settled: the abstract available could not confirm the entries
 - [High-confidence errors are more likely than low-confidence errors to be corrected on a later test after feedback.](../claims/high-confidence-errors-improve-retention.md) [+M] — a narrative review and one memory experiment; the difference is much smaller in older adults
 - [Llmkt Outperforms Existing Kt Methods On Tutoring Dialogues](../claims/llmkt-outperforms-existing-kt-methods-on-tutoring-dialogues.md) [~W]

@@ -43,8 +43,9 @@ Binary logistic regression on course records from the same randomized experiment
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Utility-value interventions improve grades, with the largest gains for first-generation and underrepresented minority students, and can improve STEM persistence years later](utility-value-interventions-improve-grades-and-persistence.md) — the general claim this finding bears on, with the studies behind it
 - [Biology course grade partially mediates the UV intervention's effects on course continuation and STEM major persistence](grades-mediate-uv-retention-effects.md) — a narrower finding that bears on this claim
 - [A UV essay in the final unit of the course promotes enrollment in the second biology course, especially for high-performing students](uv-third-essay-promotes-continuation-for-high-performers.md) — a narrower finding that bears on this claim
 - [UV dosage shows a nonmonotonic pattern: one or three UV essays outperform two for grades and continuation](uv-dosage-one-or-three-doses-effective.md) — related

@@ -41,6 +41,19 @@ Delayed post-test 2 weeks after the three weekly sessions in the same RCT. The f
 
 > "Two weeks after course completion, the effect of the teaching format was still found in a delayed knowledge application post-test, F(2,87)=30.91, p<0.001, partial η2=0.415. Both Live-CCD (M=13.36; SD=3.23) and Video-CCD (M=11.84; SD=2.92) outperformed the Paper-Cases group (M=7.89; SD=2.41)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do cases seen live or on video teach reasoning better than cases on paper?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **4 distinct studies** (4 causal), `q2`–`q3`, 3 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Weidenbusch M 2019](https://doi.org/10.1136/bmjopen-2018-025973) | q3 · causal · r2 | i3 | this claim; [Live clinical case discussions outperform video-recorded and printed case formats on an im](live-ccd-beats-video-and-paper-immediate-post-test.md) (supports) |
+| [Ludwig Sascha 2018](https://doi.org/10.1186/s12916-018-1090-y) | q3 · causal · r2 | i? | [Repeated video-based key feature testing yields higher short-term clinical reasoning perfo](video-key-feature-testing-superior-short-term.md) (supports); [Long-term advantage of video-based over text-based key feature testing is statistically no](video-testing-retention-weak-evidence.md) (qualifies) |
+| [Geerts 2018](https://doi.org/10.5539/ies.v11n1p64) | q2 · causal · r1 | i3 | [Pre-service teachers whose course used video cases gained more on the design pattern 'Deal](video-cases-increase-design-pattern-dealing-with-disorder.md) (qualifies) |
+| [Rodríguez-Bailón 2021](https://doi.org/10.3390/ijerph18189671) | q3 · causal · r2 | i0 | [Grades on the clinical reasoning case exercise do not differ significantly between video a](no-grade-difference-video-paper-case-formats.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

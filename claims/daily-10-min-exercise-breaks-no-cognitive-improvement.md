@@ -41,8 +41,11 @@ Cluster-RCT of 512 children aged 9–12 in 21 classes of eight Dutch primary sch
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In-classroom physical activity breaks show no significant pooled gains in children's executive function or attention](icpab-no-effect-cognition.md) — the general claim this finding bears on, with the studies behind it
+
+- [Chronic physical activity interventions have a significant small-to-medium pooled positive effect on cognitive function in children and adolescents (ES=0.46), with high heterogeneity](chronic-pa-interventions-positive-cognition-youth-pooled-es.md) — the general claim this finding bears on, with the studies behind it
 - [Daily 10-min classroom exercise breaks for 9 weeks had no effect on children's aerobic fitness](exercise-breaks-no-fitness-effect.md) — related
 - [Dose-response evidence suggests 10-minute active breaks, moderate intensity, and twice-daily frequency favour academic-related outcomes](active-break-dose-response-academic-outcomes.md) — related
 - [Daily 10-min classroom exercise breaks are feasible to implement in school practice, with a median implementation of 4.4 breaks per week](classroom-exercise-breaks-feasible-implementation.md) — related

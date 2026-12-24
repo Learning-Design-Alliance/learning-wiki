@@ -62,8 +62,9 @@ Objective outcome measure: pairs of trained, condition-blind raters visited clas
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [An autonomy-supportive teaching intervention decreased students' autonomy dissatisfaction and frustration and increased autonomy satisfaction, while control-group dissatisfaction rose over the semester](asip-changed-three-need-states.md) — related
 - [The autonomy-supportive intervention program successfully changed teachers' instructional behavior, confirmed by both rater-scored and student-perceived manipulation checks](asip-manipulation-checks-teacher-behavior.md) — related
 - [Intervention-enabled decreases in autonomy dissatisfaction uniquely predicted decreased end-of-semester disengagement after controlling for autonomy satisfaction and frustration](dissatisfaction-unique-predictor-disengagement.md) — related

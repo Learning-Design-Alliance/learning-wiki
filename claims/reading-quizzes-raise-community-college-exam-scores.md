@@ -43,8 +43,9 @@ Longitudinal quasi-experiment comparing three control terms (2009-2011) with thr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Both preclass (g = 0.186) and postclass (g = 0.536) quizzes enhance learning, with postclass quizzes more effective; benefits increase with treatment duration.](postclass-quizzes-and-longer-duration-larger-gains.md) — the general claim this finding bears on, with the studies behind it
 - [The final regression model predicting exam points included non-biology GPA, ethnicity/nationality, and treatment, explaining roughly 44% of adjusted variance](regression-model-exam-points-gpa-ethnicity-treatment.md) — related
 - [Exam cognitive level, question type, and content coverage were similar across control and reading-quiz terms, ruling out reduced exam rigor](exam-rigor-similar-across-quiz-and-control-terms.md) — related
 - [Implementing the full high-structure format with reading-based preparation (experiment 2) produced no change in exam performance or DFW rates relative to lecturing](exp2-full-high-structure-no-change.md) — related

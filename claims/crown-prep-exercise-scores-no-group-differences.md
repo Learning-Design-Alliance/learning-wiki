@@ -43,8 +43,9 @@ Paired t-tests on exercise scores from a randomized controlled trial of 96 final
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Meta-analysis of seven dental-education trials finds psychomotor skills scores significantly improved following video demonstrations compared to live demonstrations (Cohen's d = 0.68), with high heterogeneity driven by one study](video-demonstration-psychomotor-skills-dental-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 - [Perceptions show no significant differences between the hybrid group and either the video or live-demonstration groups](hybrid-perceptions-no-significant-differences.md) — related
 - [Live-demonstration and video groups did not differ on perceived stress, ease, satisfaction, helpfulness, adequacy, preference, or need for improvement](no-group-differences-other-questionnaire-statements.md) — related
 - [Live-demonstration students reported lower stress and greater adequacy of preclinical training than video-only students](live-demo-lower-stress-adequacy-vs-video.md) — related

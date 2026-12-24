@@ -62,8 +62,9 @@ Interrater reliability check (Kendall's tau, Type b) on the two raters' scores. 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Relevance instructions and guiding questions both improve pre-service teachers' first-order knowledge integration in a reading- and writing-based learning setting with three domain-specific texts](prompts-improve-first-order-knowledge-integration.md) — the general claim this finding bears on, with the studies behind it
 - [The three prompting conditions did not differ on control variables (separative/integrative learning, metacognition, epistemological beliefs, self-efficacy, motivation, text-material perception)](no-group-differences-control-variables.md) — related
 - [Cluster membership showed a strong multivariate effect on standard text-similarity metrics (Pillai's trace = 0.85, F(12, 248) = 15.31, p < 0.001)](manova-cluster-effect-text-metrics.md) — related
 - [Prompting ChatGPT 3.5 with detailed IELTS band descriptors achieves moderate interrater agreement and good interrater consistency with official examiner grades](llm-detailed-criteria-prompt-moderate-agreement-good-consistency.md) — related

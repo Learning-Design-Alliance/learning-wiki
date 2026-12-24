@@ -44,5 +44,5 @@ Moderation models 2.1–2.3 (72 classes) testing classroom-level moderation of t
 
 ## Related Claims
 - [In everyday German eighth-grade mathematics classrooms, more frequent everyday digital tool use is associated with lower post-test mathematics achievement, controlling for prior achievement](everyday-digital-tool-use-negative-achievement-association.md) — related
-- [Perceived instructional quality (classroom management, cognitive activation, student support) is positively associated with mathematics post-test achievement in everyday classrooms](instructional-quality-positive-achievement-everyday-classrooms.md) — related
+- [Students who rated classroom management, cognitive activation or student support higher scored higher in mathematics, but between classes the association was not significant for classroom management](instructional-quality-positive-achievement-everyday-classrooms.md) — related
 - [At the class level, everyday digital tool use frequency is not positively correlated with instructional quality, providing no support for the instructional quality enhancement mechanism (M1)](no-class-level-digital-tool-use-instructional-quality-correlation.md) — related

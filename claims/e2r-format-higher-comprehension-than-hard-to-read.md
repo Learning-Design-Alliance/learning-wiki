@@ -43,8 +43,9 @@ Binomial GLMM pairwise comparison from a within-subject eye-tracking experiment 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prior meta-analytic and experimental evidence reports positive effects of linguistic simplification on learning outcomes, attributed by the review literature cited in this article](linguistic-simplification-positive-learning-outcomes-prior-evidence.md) — the general claim this finding bears on, with the studies behind it
 - [Easy-to-Read format produces larger average saccade amplitudes than both control and hard-to-read formats](e2r-larger-saccade-amplitudes.md) — related
 - [Reading time does not differ significantly between the Easy-to-Read format and the other text formats](e2r-reading-time-null.md) — related
 - [Easy-to-Read format produces shorter average fixation durations than both control and hard-to-read formats](e2r-shorter-fixation-durations.md) — related

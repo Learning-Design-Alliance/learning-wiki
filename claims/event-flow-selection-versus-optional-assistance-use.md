@@ -43,8 +43,9 @@ First-order Markov model analysis of event-flow transitions from the relevant fe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Only a minority of adult learners voluntarily adopt optional tutors, with 14.81% using them at least once](low-voluntary-tutor-adult-adoption-rate.md) — the general claim this finding bears on, with the studies behind it
 - [Students edited their work after AI-generated feedback more often in a semester using an Enacted Feedback workflow than in earlier semesters using Directed or Self-Directed workflows](enacted-feedback-higher-uptake-than-directed-self-directed.md) — related
 - [Enacted Feedback produces more post-workflow revisions per resource than the comparison workflows](enacted-feedback-more-revisions-per-resource.md) — related
 - [TAs adapt rather than copy AI feedback drafts, with moderate draft–final overlap (ROUGE-L F1 = 0.60)](tas-adapt-rather-than-copy-ai-drafts.md) — related

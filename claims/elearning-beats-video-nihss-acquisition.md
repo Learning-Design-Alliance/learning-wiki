@@ -43,8 +43,9 @@ Web-based randomized controlled trial in 3 Swiss university hospitals; 43 e-lear
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video benefits learning only when its interactivity matches or exceeds the comparison condition](video-benefit-depends-on-relative-interactivity.md) — the general claim this finding bears on, with the studies behind it
 - [Both the e-learning module and the didactic video significantly improved NIHSS knowledge in previously trained health care professionals](both-methods-improve-nihss-knowledge.md) — related
 - [Knowledge retention at 1 month was higher after the interactive e-learning module than after the didactic video](elearning-nihss-retention-one-month.md) — related
 - [NIHSS certification is associated with higher stroke knowledge scores among nurses and with staying current with best practices, per the review's cited evidence](nihss-certification-enhances-nursing-practice.md) — related

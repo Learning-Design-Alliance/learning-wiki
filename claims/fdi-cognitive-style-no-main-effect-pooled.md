@@ -43,13 +43,14 @@ The MANOVA main effect of cognitive style (field-dependent, intermediate, field-
 
 ## Discussion
 
-
 ## Learner Variables
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — predictor: learners reporting different styles differed here; not a test of matching instruction to style
 
 ## Related Claims
+
+- [Field-independent students show higher problem-solving ability than field-dependent students in junior high social studies](field-independent-higher-problem-solving-than-field-dependent.md) — the general claim this finding bears on, with the studies behind it
 - [Without scaffolding, field-independent students outperform field-dependent students in learning achievement](control-group-field-independent-outperform-field-dependent.md) — related
-- [With motivational scaffolding, students of different FDI cognitive styles achieve equivalent learning](scaffolding-equalizes-achievement-across-cognitive-styles.md) — related
+- [Among 31 students who received motivational scaffolding, no significant difference in learning achievement was found between field-dependent, intermediate and field-independent students](scaffolding-equalizes-achievement-across-cognitive-styles.md) — related
 - [Motivational scaffolding in an e-learning environment produces a large main effect on academic self-efficacy in higher education students](motivational-scaffolding-raises-academic-self-efficacy-elearning.md) — related
 - [In a study of 27 undergraduates, no effect of visual or verbal learning style was detected on post-test scores or self-rated pleasure with either infographics or graphics plus text](learning-styles-no-effect-scores-or-pleasure.md) — related
 - [Scaffolding improves learners' self-efficacy after learning](scaffolding-improves-self-efficacy.md) — related

@@ -43,6 +43,7 @@ Narrative review evidence: the article reports Limón's (2001) review of the cog
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](cognitive-disequilibrium-motivates-conceptual-change.md) — the general claim this finding bears on, with the studies behind it
 -

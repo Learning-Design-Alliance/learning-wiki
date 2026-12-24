@@ -43,11 +43,12 @@ Chi-square tests on two collaboration interview items in the 176-child compariso
 
 ## Discussion
 
-
 ## Learner Variables
 - [Collaboration](../learner-variables/collaboration.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [IT students randomly assigned to project-based learning in role-balanced teams placed themselves at higher teamwork levels on a Q-sort than traditionally taught students (Cramér's V 0.385–0.430)](pjbl-teamwork-skills-significant-it-students.md) — the general claim this finding bears on, with the studies behind it
 - [An inquiry-based final project does not measurably change first graders' self-perception of their building abilities](inquiry-final-project-building-confidence-null.md) — related
 - [An inquiry-based final project does not produce a statistically reliable increase in first graders' future interest in robotics or STEM](inquiry-final-project-future-stem-interest-null.md) — related
 - [First graders who complete an inquiry-based final robotics project report significantly higher problem-solving self-efficacy than controls](inquiry-final-project-problem-solving-self-efficacy.md) — related

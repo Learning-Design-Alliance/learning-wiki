@@ -41,10 +41,23 @@ Three-arm equivalence trial (n = 427) in which groups of 12 first-year health st
 
 > "This refutes the assumption that promoting errors as an essential part of the learning process can result in learners making more errors. Instead, our results show that in the context of medical education, performance is comparable when explicitly encouraged to try out and make errors compared to avoiding errors or receiving no specific error-related instructions."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners perform better after training when they are told that errors are welcome, or when they are told to avoid them?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Schmidt Michelle 2024](https://doi.org/10.1080/07853890.2024.2408458) | q3 · causal · r2 | i? | this claim |
+| [Recker F 2024](https://doi.org/10.1186/s12909-024-06092-9) | q2 · review · r2 | i? | [Encouraging mistakes during simulation-based obstetric ultrasound training produced better](encouraged-mistakes-better-simulation-transfer.md) (supports) |
+| [Aliaga L 2024](https://doi.org/10.1001/jamanetworkopen.2024.31600) | q3 · causal · r2 | i3; i2 | [Difficult error management training improves adaptive expertise on novel head CT cases amo](difficult-emt-improves-adaptive-expertise-head-ct.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Both errorful learning methods (self- and other-generated invalid designs) improve near transfer of experimental design principles more than errorless practice, and self-generated deliberate errors yield the best near transfer](deliberate-erring-improves-near-transfer-experimental-design.md) — the general claim this finding bears on, with the studies behind it
 - [Compression-rate performance is significantly equivalent across EM, EA, and no-instruction control arms after BLS training](cr-significant-equivalence-all-arms.md) — a narrower finding that bears on this claim
 - [Error Management framing during BLS training yields compression-depth performance statistically equivalent to Error Avoidance, with a trend toward EM superiority](em-framing-cd-equivalence-trend-superiority.md) — related
 - [Encouraging mistakes during simulation-based obstetric ultrasound training produced better performance scores and improved transfer to clinical settings than error avoidance](encouraged-mistakes-better-simulation-transfer.md) — related

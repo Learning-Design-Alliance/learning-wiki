@@ -175,6 +175,10 @@
         [
           "agent-enacted-conflict-shifts-design-thinking",
           "-"
+        ],
+        [
+          "diy-digital-learning-hits-wall",
+          "+"
         ]
       ]
     },
@@ -216,6 +220,34 @@
         ],
         [
           "environmental-context-variability-improves-recall",
+          "+"
+        ],
+        [
+          "variable-practice-higher-transfer-procedural-task",
+          "+"
+        ],
+        [
+          "variable-practice-learning-performance-dissociation",
+          "+"
+        ],
+        [
+          "high-variability-germane-load-post-hoc",
+          "+"
+        ],
+        [
+          "learning-conditions-that-promote-transfer",
+          "+"
+        ],
+        [
+          "variability-no-main-effect-on-generalization",
+          "-"
+        ],
+        [
+          "unique-questions-better-generalization-than-repeated",
+          "+"
+        ],
+        [
+          "structure-emphasizing-cover-stories-categorization",
           "+"
         ]
       ]

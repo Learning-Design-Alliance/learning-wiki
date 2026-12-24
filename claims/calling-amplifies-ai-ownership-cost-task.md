@@ -67,6 +67,8 @@ Problems in the article itself, found on checking this page against it: Study 2'
 - [Achievement Emotions](../learner-variables/achievement-emotions.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Any AI writing support decreases feelings of ownership compared to no AI support, with ownership following a gradient by stage (highest with no AI, then planning, revision, and AI-generated draft lowest).](ai-support-any-stage-decreases-ownership.md) — the general claim this finding bears on, with the studies behind it
 - [Habitual AI involvement is indirectly associated with lower work meaningfulness through lower psychological ownership (time-lagged)](ai-involvement-lower-work-meaningfulness.md) — related
 - [Revising an AI-generated draft lowers teachers' state pride, partially through reduced psychological ownership](ai-revision-lowers-state-pride-mediated.md) — related
 - [Revising an AI-generated draft causally lowers teachers' psychological ownership of the instructional product compared with independent creation](ai-revision-lowers-ownership-experiment.md) — related

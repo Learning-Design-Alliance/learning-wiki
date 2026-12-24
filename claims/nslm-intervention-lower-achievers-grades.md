@@ -65,7 +65,7 @@ Exploratory course-taking outcome of the NSLM, later replicated in the Norway U-
 
 ## Related Claims
 - [The growth mindset intervention significantly increased low-achieving 9th graders' GPA by 0.213 grade points in the population of schools, with significant between-school variation in the impact](nslm-gpa-gain-low-achievers-0-213.md) — related
-- [Short growth mindset interventions improved grades, challenge-seeking, and advanced math course-taking for U.S. and Norwegian high school students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — a broader claim this one bears on
+- [Short growth mindset interventions raised core grades of lower-achieving U.S. ninth graders and raised challenge-seeking among U.S. and Norwegian students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — a broader claim this one bears on
 - [The growth mindset intervention increased tenth-grade advanced mathematics course enrolment overall, with larger gains in the highest-achieving schools](growth-mindset-increases-advanced-math-enrolment.md) — related
 - [A short online growth mindset intervention improved ninth-grade core-course GPAs among lower-achieving students in a nationally representative US sample](growth-mindset-raises-lower-achiever-gpas-national-experiment.md) — possibly the same claim (merge candidate)
 - [GPA treatment effects among lower-achieving students were smaller in higher-achieving schools (moderation by school achievement level)](mindset-gpa-effects-smaller-high-achieving-schools.md) — related

@@ -43,7 +43,7 @@ This strategy embeds a speech-generating device inside the naturalistic JASP+EMT
 - [Adding an SGD only after slow response to JASP+EMT did not significantly outperform intensifying JASP+EMT for slow responders](../claims/late-sgd-augmentation-not-superior-intensification.md) [~W]
 - [Treatment effects favoring the SGD-start intervention peaked at week 12 for novel words and comments and at week 24 for utterances, with only comments maintained at week 36](../claims/sgd-effects-time-course-outcomes.md) [+W]
 - [Beginning with the speech-generating device also increased novel word roots and comments at week 24](../claims/sgd-first-greater-novel-words-comments.md) [+W]
-- [Beginning treatment with a speech-generating device within blended JASP+EMT produced more spontaneous communicative utterances than beginning with spoken intervention alone](../claims/sgd-first-greater-tscu-week-24.md) [+W]
+- [The week-24 advantage in spontaneous communicative utterances from beginning blended JASP+EMT with a speech-generating device shrank but remained significant when only spoken utterances were counted for that group (effect size 0.51)](../claims/sgd-first-greater-tscu-week-24.md) [+W]
 - [Initial SGD assignment produced a higher but statistically non-significant early-response rate at week 12](../claims/sgd-start-higher-early-response-rate-nonsignificant.md) [~W]
 
 ## Related Strategies

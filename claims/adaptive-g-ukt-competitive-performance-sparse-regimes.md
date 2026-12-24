@@ -44,8 +44,9 @@ Benchmark comparison with eight earlier knowledge tracing models on four dataset
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Which knowledge-tracing model predicts learner performance best depends on the data, with logistic regression leading on smaller datasets and very long learner histories and deep knowledge tracing on large or sequential ones](knowledge-tracing-model-choice-depends-on-dataset.md) — the general claim this finding bears on, with the studies behind it
 - [Visualization analysis indicates the learned graph topology recovers interpretable relational structures such as modular node clusters and directed dependency hierarchies](adaptive-g-ukt-learned-topology-interpretable.md) — related
 - [The authors of one knowledge tracing model argue that most deep sequential models treat concepts as isolated and give point estimates, which limits them when data are sparse or noisy](kt-encoders-entity-isolated-deterministic-limits.md) — related
 - [Maintenance and generalization evidence is sparse: five of nine studies had no maintenance data, and only one study reported generalization results](tcsm-sparse-maintenance-generalization.md) — related

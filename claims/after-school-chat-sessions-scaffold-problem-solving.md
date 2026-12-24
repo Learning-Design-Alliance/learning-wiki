@@ -46,6 +46,6 @@ Qualitative analysis of one chat transcript: "In the five minute segment  (from 
 
 
 ## Related Claims
-- [Scheduled design cycles and peer review most successfully evoked iteration; the resources message and chat sessions were less successful](scheduled-cycles-and-peer-review-evoked-iteration-most.md) — related
+- [In one simulated design task, scheduled design phases prompted more iteration than later e-mails and chat sessions](scheduled-cycles-and-peer-review-evoked-iteration-most.md) — related
 - [Adolescent students' stated pre-chat intentions with an AI math tutor tilt strongly toward scaffolded support rather than answer offloading](forethought-intentions-learning-oriented-genai-tutor.md) — related
 - [Learning-oriented intentions did not significantly predict enacted in-chat behavior; only selecting final solutions predicted executive and answer-seeking requests](intent-enactment-gap-genai-help-seeking.md) — related

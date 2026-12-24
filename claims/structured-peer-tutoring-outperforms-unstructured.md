@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Structured Peer Tutoring Outperforms Unstructured
+title: "School tutoring programmes that are more structured tend to show larger achievement effects than less structured ones"
 status: review
 generated:
   by: claude/unspecified
@@ -29,7 +29,7 @@ sources:
     rigour: "?"
 ---
 
-# Structured Peer Tutoring Outperforms Unstructured
+# School tutoring programmes that are more structured tend to show larger achievement effects than less structured ones
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r?` · `q3`
@@ -61,6 +61,20 @@ Ginsburg-Block, M. D., Rohrbeck, C. A., & Fantuzzo, J. W. (2006). A meta-analyti
 
 A meta-analysis of 36 elementary-school peer-assisted-learning studies examined social, self-concept, and behavioral (not just achievement) outcomes. Program components including student autonomy, individualized (ipsative) evaluation, structured student roles, interdependent group rewards, and same-gender grouping were each related to the size of these effects. This is consistent with Cohen et al.'s finding for achievement outcomes, but only the abstract was available, and it says only that these components "were related to effect sizes": it does not state the direction or magnitude of the relationship for "structured roles", so it cannot show that structured tutoring outperformed unstructured tutoring on these outcomes.
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does structuring the session and preparing the tutors make peer teaching work better than leaving pairs to themselves?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **5 distinct studies** (2 quant-synthesis, 2 causal, 1 design), `q1`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Cohen et al. 1982](https://doi.org/10.3102/00028312019002237) | q3 · quant-synthesis · r? | i? | this claim |
+| [Ginsburg-Block et al. 2006](https://doi.org/10.1037/0022-0663.98.4.732) | q3 · quant-synthesis · r? | i? | this claim |
+| [Zhang D 2025](https://doi.org/10.3389/fpsyg.2025.1710203) | q3 · causal · r2 | i? | [Intervention-group tutors scored significantly higher than control tutors on post-test per](pal-fa-tutor-performance-measures-post-test.md) (supports) |
+| [Lenat 2014](https://doi.org/10.1007/s40593-014-0016-x) | q1 · design · r1 | i? | [Sixth graders acting as peer tutors tended to take over problems and provide inaccurate fe](sixth-graders-poor-peer-tutors.md) (supports) |
+| Leidig 2018 | q1 · causal · r1 | i3 | [Struggling fourth graders' reading comprehension scores rose over four weeks of peer-tutor](rap-peer-tutoring-motivational-system-significant-gains.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 **What "structured" means here.** Structure in peer tutoring typically includes: (a) explicit tutor training before tutoring begins, (b) clear role differentiation (tutor/tutee, sometimes alternating), (c) scripted or semi-scripted interaction routines — e.g., prompting, questioning, and feedback protocols rather than answer-giving, and (d) ongoing teacher monitoring and feedback on tutoring quality. Unstructured arrangements lack these supports and tend to drift toward answer-sharing or off-task talk.
@@ -77,7 +91,7 @@ A meta-analysis of 36 elementary-school peer-assisted-learning studies examined 
 
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](cooperative-learning-group-rewards-and-individual-accountability.md) — the general claim this finding bears on, with the studies behind it
 
-- [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](collaborative-situations-often-fail-productive.md) — the general claim this finding bears on, with the studies behind it
+- [One presentation asserts, without data, that collaborative situations often fail to be productive](collaborative-situations-often-fail-productive.md) — the general claim this finding bears on, with the studies behind it
 
 - [Collaborative learning improves outcomes.](collaborative-learning-improves-outcomes.md) — peer tutoring is a structured form of collaborative learning; conditions for effective collaboration apply here
 - [Active learning improves exam performance.](active-learning-improves-exam-performance.md) — peer tutoring is one active-learning structure whose benefits depend on how interaction is organized

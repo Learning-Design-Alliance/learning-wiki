@@ -47,4 +47,4 @@ MANCOVA (boot-strapped with 1000 replications) on self-reported learning mechani
 ## Related Claims
 - [Affect, motivation, and cognitive load did not mediate the relationship between error condition and CVS learning](no-mediation-affect-motivation-cognitive-load.md) — related
 - [Cognitive load and positive/negative activating emotions did not differ among feedback conditions, but instructor-led debriefing produced stronger positive deactivating emotions (relief/relaxation)](affective-cognitive-load-equivalence-instructor-relief.md) — related
-- [Neither learning activity sequence was superior for post-intervention isomorphic, near transfer, or far transfer CK and CRS outcomes](no-sequence-superior-post-intervention.md) — related
+- [In one randomised study, doing the simulation before or after instruction made no detectable difference to knowledge or near-transfer clinical reasoning scores](no-sequence-superior-post-intervention.md) — related

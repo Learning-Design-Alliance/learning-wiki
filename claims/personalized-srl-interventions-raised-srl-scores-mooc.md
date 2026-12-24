@@ -45,6 +45,10 @@ ANCOVA on post-course SRL scores controlling for pre-course SRL, N = 277 exit-qu
 Problems in the article itself, found on checking this page against it: Printed exit-quiz statistics do not agree with each other: group means 8.46, 11.46 and 11.71 give differences of 3.00 and 3.25, but the Tukey differences are printed as 3.74 and 3.72, and those means and SDs with n=120 a group give F of about 8.2, not the printed 13.65. The ANOVA also counts all 360 students although 84 dropped out.
 
 ## Related Claims
+
+- [Self-regulated learning (SRL) interventions have medium-sized positive effects on both SRL activity and achievement in higher education](srl-interventions-improve-activity-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — the general claim this finding bears on, with the studies behind it
 - [Both SRL intervention modes produced higher course exit quiz scores than control in a programming MOOC](srl-interventions-raised-exit-quiz-scores-mooc.md) — related
 - [Both general and personalized SRL interventions increased students' participation in chat-based collaborative activities compared to control](srl-interventions-increased-chat-activity-participation.md) — related
 - [SRL intervention groups had significantly lower dropout than control in a MOOC, with no difference between the two intervention modes](srl-interventions-reduced-mooc-dropout.md) — related

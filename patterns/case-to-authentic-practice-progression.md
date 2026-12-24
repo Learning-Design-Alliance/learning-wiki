@@ -14,7 +14,7 @@ grain_size: unit
 # Case-to-Authentic-Practice Progression
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (18 for, 9 mixed, 2 against) · 27 studies (14 causal, 8 qualitative, 2 associational, 2 design, 1 review), `q1`–`q4` · 4 of 27 report an effect size · 28 claims rest on one study
+> **Evidence** · 32 claims (20 for, 10 mixed, 2 against) · 29 studies (16 causal, 7 qualitative, 2 review, 2 associational, 2 design), `q1`–`q4` · 5 of 29 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -83,6 +83,15 @@ Ask for three facts when the brief omits them: **what the unit must produce** (a
 | The unit spans a year or more of a curriculum | Introduce simulations early at low complexity and delay complex hands-on application to a later year, with scenarios spread across semesters | [Experts recommended year-one introduction and year-two hands-on work](../claims/year1-intro-year2-hands-on-scaffolding.md) [~W]; spreading scenarios across semesters is an untested proposal |
 | The stage-four task is assessed for high stakes | Assess the judgement the task requires (creating and critiquing a plan) rather than every step; keep earlier stages low-stakes | [Experts favored plan evaluation over completing all steps](../claims/assessment-focus-plan-evaluation.md) [~W] |
 | Large cohort with few supervisors | Run stage four in rotating small groups and extend stage three so that each learner reaches a stated simulated standard first | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does it matter whether learners meet the simulation before or after the teaching that goes with it?* [In one randomised study, doing the simulation before or after instruction made no detectable difference to knowledge or near-transfer clinical reasoning scores](../claims/no-sequence-superior-post-intervention.md) [~M]
+- *Does combining cases with simulated practice build clinical skill better than conventional teaching?* [Situational simulation with CBL produces higher hands-on CPR skill scores than traditional teaching in pediatric interns](../claims/simulation-cbl-higher-hands-on-cpr-scores-pediatric-interns.md) [+M]
+- *Does teaching through cases joined to simulation or clinical pathways raise written exam scores over conventional teaching?* [Case-based scenario simulation teaching produced higher theoretical CPR exam scores than conventional lecture-based instruction in medical and nursing interns](../claims/case-scenario-simulation-higher-cpr-theoretical-scores.md) [+M]
+- *Does adding other teaching to simulation practice beat simulation alone?* [Adding simulation to online patient-safety training improved nursing students' patient safety competency, but adding classroom teaching to clinical simulation did not further improve teamwork attitudes](../claims/blended-simulation-versus-simulation-alone-mixed.md) [~W]
 
 ## Elements and limits
 

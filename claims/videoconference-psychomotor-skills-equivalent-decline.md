@@ -47,7 +47,7 @@ The review reports this from Weeks & Molsberry (2008), a randomized controlled t
 ## Related Claims
 - [One reviewed study reported an increase in knowledge with videoconference-based education when delivered using a theoretical framework and engagement model](seibert-knowledge-increase-engagement-model.md) — related
 - [Supervision training produced significant, sustained self-rated gains in confidence and knowledge from baseline to 3-month follow-up in all four delivery modes](significant-sustained-knowledge-confidence-gains-supervision-training.md) — related
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md) — related
 - [After retraining nine months after first training, theoretical knowledge and practical skills declined less over nine months than after first training among nursing professionals, in a single-group pre-post study](cpr-retraining-greater-retention-than-first-training.md) — related
 - [One year after training, psychomotor CPR component skills (hand placement, rate/depth, chest recoil, activating emergency response) show significant decreases in students performing them sufficiently, while some skills do not](dops-component-skills-differential-decay-one-year.md) — related
 - [BLS knowledge and practical skills are not maintained 2 years after initial training in dental students](bls-skills-decay-two-years-without-retraining.md) — related

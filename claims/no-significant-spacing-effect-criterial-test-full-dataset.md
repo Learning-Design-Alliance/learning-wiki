@@ -43,8 +43,9 @@ Paired-samples t tests on criterial-test proportion correct (12 spaced vs. 12 ma
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Weekly spaced recall quizzes on fundamental concepts significantly improve 6-month retention of those concepts in a precalculus course](spaced-recall-quizzes-improve-long-term-retention-fundamental-math-concepts.md) — the general claim this finding bears on, with the studies behind it
 - [Single-paper meta-analysis of eight courses showed no significant spacing effect on criterial-test performance (full dataset)](meta-analysis-eight-courses-no-significant-spacing-effect.md) — related
 - [Single-paper meta-analysis of nine courses (including calculus) showed a significant positive spacing effect on criterial-test performance](meta-analysis-nine-courses-significant-spacing-effect.md) — related
 - [No course replicated the calculus pattern of significantly lower practice performance alongside significantly higher criterial-test performance under spacing](no-course-replicated-calculus-desirable-difficulty-pattern.md) — related

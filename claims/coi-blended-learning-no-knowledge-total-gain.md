@@ -43,8 +43,9 @@ Independent-samples t test on the 43-item SPD knowledge test in the two-group qu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [CoI-based blended learning students outperformed controls on application and analysis level knowledge items, though not on knowledge and understanding items](coi-blended-learning-application-analysis-knowledge.md) — related
 - [CoI-based blended learning produced higher perceived learning gains than face-to-face teaching in developing understanding, attitudes changing and integration of learning](coi-blended-learning-gains-subscale-improvement.md) — reports the opposite
 - [CoI-based blended learning improved nursing students' total practical ability score for managing sudden patient deterioration more than face-to-face teaching](coi-blended-learning-practical-ability-total.md) — related

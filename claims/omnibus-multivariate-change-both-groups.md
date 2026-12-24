@@ -62,8 +62,9 @@ Omnibus repeated-measures MANOVA over the four phases for the low skill-level gr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching Games for Understanding improves tactical decision-making more than traditional physical education instruction.](teaching-games-for-understanding-improves-tactical-decision-making.md) — the general claim this finding bears on, with the studies behind it
 - [Low skill-level youth footballers improved only in pass execution, and only between the first and last phases, after both interventions](low-skill-group-delayed-execution-only-gain.md) — related
 - [A small-sided games program with numerical equality produces no significant improvement in decision-making or pass execution in either skill-level group](numerical-equality-no-improvement-tactical.md) — reports the opposite
 - [Pass decision-making and execution differed from Pre-intervention 1 to Intervention 1 in average skill-level youth footballers during a small-sided games program with numerical superiority in attack (single-group pre-post observation)](numerical-superiority-improves-tactical-behaviour-average-skill.md) — related

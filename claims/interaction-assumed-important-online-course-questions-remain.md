@@ -43,6 +43,7 @@ The article's framing statement about the state of the research literature: it r
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In asynchronous online courses, students who interacted more often had higher posttest scores or grades, though not in every case](interaction-quantity-correlates-posttest-online-groups.md) — the general claim this finding bears on, with the studies behind it
 - [Coached teachers rated one-to-one meetings and classroom visits as among their most valuable interactions with a coach, and more often than non-coached peers said they had time to try and evaluate new ideas](job-embedded-coaching-active-learning.md) — related

@@ -44,8 +44,9 @@ Across interviews in seven CHSRI schools, teachers attributed the rarity of deve
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Time constraints are among the most frequently cited barriers to CPD implementation](cpd-time-constraints-barrier.md) — the general claim this finding bears on, with the studies behind it
 - [Teacher activities in CHSRI small schools' professional communities were primarily oriented toward supportive rather than developmental practices](chrsi-teachers-oriented-toward-supportive-practices.md) — related
 - [Professional development from CHSRI and CPS is valued by some small-school staff but viewed by others as irrelevant, hard to schedule, and poorly connected to school needs](chsri-professional-development-mixed-reception.md) — related
 - [Competing priorities for instructional time (environmental context) was the most salient barrier to teachers' implementation of a supplemental language curriculum](competing-time-priorities-dominant-barrier-language-curriculum.md) — possibly the same claim (merge candidate)

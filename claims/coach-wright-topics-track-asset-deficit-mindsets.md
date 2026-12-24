@@ -64,6 +64,8 @@ Secondary qualitative finding from the Coach Wright topic analysis: responses in
 
 ## Related Claims
 
+- [Teachers with more positive multicultural attitudes and higher perspective taking abilities report engaging more frequently in both culturally and socially sensitive teaching](teacher-attitudes-perspective-taking-linked-crt.md) — the general claim this finding bears on, with the studies behind it
+
 - [Teacher expectation bias predicted students' later performance in three correlational studies, for up to five years in a Dutch secondary cohort, though not in reading in a United States cohort](teacher-expectation-effects-on-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [In the Jeremy's Journal simulation, Equality-mindset participants more often cited school policy while Equity-mindset participants prioritized the student's health](jeremy-journal-topics-track-equality-equity-mindsets.md) — related
 - [In Layers, Context-Centered-mindset participants drew on students' communities and home lives while Context-Neutral-mindset participants adapted content without students' out-of-school experiences](layers-topics-track-context-centered-mindsets.md) — related

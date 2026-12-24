@@ -43,8 +43,9 @@ Retention analysis of the Lumosity data (Fig. 6) comparing first and second game
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](substantial-skill-loss-with-nonuse.md) — the general claim this finding bears on, with the studies behind it
 - [In self-scheduled play of two cognitive training games, first-gameplay performance was about 20% lower after a 100-day break and 50% lower after a 400-day break](delay-dependent-forgetting-naturalistic-practice.md) — related
 - [The interactive two-timescale model (M4) provides the most general account of naturalistic learning, though the additive-forgetting model (M3) fits better at six of eight interval subsets](interactive-model-best-general-account.md) — related
 - [Repeated retrieval practice alters the rate at which learned items are forgotten, according to learn-to-criterion studies and forgetting-curve analyses the chapter reviews](repeated-retrieval-alters-the-rate-of-forgetting.md) — a broader claim this one bears on

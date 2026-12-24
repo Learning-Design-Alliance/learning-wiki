@@ -45,6 +45,10 @@ Two-way ANOVA in a quasi-experiment with 62 eighth-grade students (31 per learni
 Problems in the article itself, found on checking this page against it: printed statistics do not agree with each other: the means and SDs give t of about 8.9 overall and 8.6 for spatial intelligence, against the printed 3.45 and 5.03, and the ANOVA error variance (65.3) exceeds every cell variance; the direction of the means is the same throughout
 
 ## Related Claims
+
+- [PBL has a high positive effect on science academic achievement compared to traditional instruction (random-effects g = 1.009)](pbl-high-effect-science-achievement-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
+
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 - [Students with mathematical logic intelligence taught with the PBL model achieved significantly higher mathematics achievement than those taught with the direct learning model](logic-intelligence-pbl-beats-direct.md) — a narrower finding that bears on this claim
 - [Students with spatial intelligence taught with the PBL model achieved significantly higher mathematics achievement than those taught with the direct learning model](spatial-intelligence-pbl-beats-direct.md) — related
 - [In a comparison of two college mathematics classes, the class taught with STAD cooperative learning scored higher on problem solving after the course than the class taught with problem-based learning](stad-cooperative-learning-higher-problem-solving-than-pbl.md) — related

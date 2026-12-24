@@ -42,8 +42,9 @@ Pearson correlation analysis on VR-condition data (immersive presence adapted fr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [High-authenticity simulations show larger average effects than low-authenticity ones across studies, but direct trials of realistic against simple manikins give mixed results](high-authenticity-simulations-higher-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Embodied VR yields a larger attitude improvement toward Qiang culture than a content-equivalent slideshow](embodied-vr-cultural-attitude-interaction.md) — related
 - [Self-rated intrinsic motivation scores rose from pretest to posttest after VR training in one uncontrolled pre-post study (d=0.61), and presence correlated strongly with posttraining intrinsic motivation (r=.62)](vr-training-increased-intrinsic-motivation.md) — related
 - [Presence correlates significantly with several TEI subscales (subjective enjoyment, perceived usefulness, attitude towards training) but not perceived difficulty](presence-tei-subscales-correlations.md) — related

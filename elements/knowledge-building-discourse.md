@@ -73,7 +73,7 @@ Structured discourse deepens conceptual understanding because articulating and d
 ## The evidence by question
 
 - *Which discussion structures and facilitation make open discussion produce learning, rather than just more talk?* [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](../claims/structured-discussion-methods-improve-comprehension.md) [+S]
-- *Does structured argument with peers improve learners' individual argument and content learning?* [Argumentation Improves Reasoning](../claims/argumentation-improves-reasoning.md) [+S]
+- *Does structured argument with peers improve learners' individual argument and content learning?* [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](../claims/argumentation-improves-reasoning.md) [+S]
 - *Who contributes to knowledge building, and do a learner's knowledge-building contributions predict what that learner learns?* [Tutors' proportion of knowledge-building responses to an agent's adaptive follow-up questions predicts conceptual and procedural post-test scores](../claims/kbr-predicts-tutor-posttest-conceptual-procedural.md) [+M]
 
 ## Related Elements

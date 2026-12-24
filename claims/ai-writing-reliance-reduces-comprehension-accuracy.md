@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Complete reliance on generative AI for summary-writing tasks reduces reading-comprehension accuracy by 25.1% relative to manual writing, after adjusting for background knowledge and demographics"
-description: "Complete reliance on generative AI for summary-writing tasks reduces reading-comprehension accuracy by 25.1% relative to manual writing, after adjusting for background knowledge and demographics"
+title: "In a pilot with 32 college-educated adults, reading-comprehension accuracy was lower when AI wrote the summary than when participants wrote it themselves (25.1% lower after adjustment)"
+description: "In a pilot with 32 college-educated adults, reading-comprehension accuracy was lower when AI wrote the summary than when participants wrote it themselves (25.1% lower after adjustment)"
 id: ai-writing-reliance-reduces-comprehension-accuracy
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Complete reliance on generative AI for summary-writing tasks reduces reading-comprehension accuracy by 25.1% relative to manual writing, after adjusting for background knowledge and demographics
+# In a pilot with 32 college-educated adults, reading-comprehension accuracy was lower when AI wrote the summary than when participants wrote it themselves (25.1% lower after adjustment)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -45,6 +45,8 @@ Pilot experiment with 32 college-educated Prolific participants, each of whom re
 Problems in the article itself, found on checking this page against it: Its sample figures disagree: 32 participants with three tasks each gives 96 results, but Table 2 counts 135, and the demographic percentages in Table 1 fit 45 people.
 
 ## Related Claims
+
+- [Persistence and performance costs concentrate among participants who used the AI to obtain direct solutions, while hint-users resemble controls](persistence-costs-concentrated-among-direct-solution-users.md) — the general claim this finding bears on, with the studies behind it
 - [AI-assisted guided active reading lowers comprehension accuracy by 12% on average relative to manual writing, with the most variable (bimodal) outcomes across participants](ai-assisted-reading-accuracy-decline-bimodal.md) — related
 - [Using generative AI for summary writing increases writing quality and productivity relative to unassisted manual writing](ai-writing-quality-productivity-gains.md) — related
 - [Participants with stronger prior knowledge and writing skill benefit most from AI-assisted active reading, while reading outside one's best field lowers accuracy](prior-knowledge-moderates-ai-learning-benefit.md) — related

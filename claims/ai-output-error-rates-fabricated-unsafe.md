@@ -44,8 +44,9 @@ The paper cites two audits as evidence that AI errors exist in research and ever
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Unverified AI-generated text contains significant rates of hallucinated or inaccurate references and confidently declared errors](unverified-ai-text-hallucinated-references.md) — the general claim this finding bears on, with the studies behind it
 - [Students' top two concerns about educational LLM use are output quality (fabricated or misleading content, 53 mentions) and the verification burden (34 mentions)](students-top-concerns-output-quality-verification-burden.md) — related
 - [Cognitive Overload is the most frequently reported dimension of AI fatigue, driven by output volume and repeated verification](cognitive-overload-most-reported-ai-fatigue-dimension.md) — related
 - [Passive engagement within correctly classified Aid tasks is a detection-resistant mis-skilling pathway requiring expert epistemic auditing](passive-engagement-aid-subzone-mis-skilling.md) — related

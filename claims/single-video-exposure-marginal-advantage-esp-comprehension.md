@@ -64,6 +64,8 @@ Descriptive comparison of average words per answer across four comprehension ite
 Problems in the article itself, found on checking this page against it: Table 2 does not support its own t-test: means 5.73 (SD 1.88, n=27) and 5.29 (SD 1.14, n=26) give t of about 1.0, p of about .3, not p<0.1. Its score bands also sum to 26 and 27 rather than 27 and 26, and disagree with Table 4 (19 and 24 below the pass mark against 18 and 25).
 
 ## Related Claims
+
+- [Replacing existing teaching with video produces small improvements in student learning in higher education (g = 0.28)](video-replacement-small-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Video-enhanced analytic rubrics did not significantly outperform text-based analytic rubrics on oral presentation performance, though a marginal trend favored video-enhanced rubrics](video-enhanced-no-significant-advantage-over-text-rubrics.md) — related
 - [Incidental vocabulary exposure produces reliable learning, but learners pick up only a small share of the unknown words they meet](incidental-vocabulary-exposure-limited.md) — related
 - [Earlier meta-analyses, as reported second-hand, find that glosses improve L2 vocabulary learning and that text-and-picture glosses outperform single-mode glosses](glossing-medium-large-effects-l2-vocabulary.md) — related

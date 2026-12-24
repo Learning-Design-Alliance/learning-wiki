@@ -64,7 +64,7 @@ The authors predicted that fading would beat example–problem pairs. Totals for
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How should learners move from studying examples to solving problems alone?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **8 distinct studies** (6 causal, 2 review), `q2`–`q3`, 1 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How should learners move from studying examples to solving problems alone?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **9 distinct studies** (7 causal, 2 review), `q2`–`q3`, 2 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -72,10 +72,11 @@ The authors predicted that fading would beat example–problem pairs. Totals for
 | [Reisslein et al. 2006](https://doi.org/10.1016/j.learninstruc.2006.02.008) | q3 · causal · r2 | i? | this claim |
 | [Atkinson, Renkl & Merrill 2003](https://doi.org/10.1037/0022-0663.95.4.774) | q3 · causal · r? | i? | [In one study, backward fading and principle prompts each improved transfer in probability ](fading-and-principle-prompts-improve-probability-transfer.md) (supports) |
 | [Große 2015](https://doi.org/10.30935/scimath/9444) | q3 · causal · r2 | i2 · medium, partial eta squared .060 for the difference among the four conditions on translating situations into mathematics | [In one study, backward fading and principle prompts each improved transfer in probability ](fading-and-principle-prompts-improve-probability-transfer.md) (supports) |
-| [Miller-Cotto & Medrano 2026](https://doi.org/10.1111/bjep.12781) | q3 · causal · r2 | i? | [In one study, backward fading and principle prompts each improved transfer in probability ](fading-and-principle-prompts-improve-probability-transfer.md) (supports) |
-| [van de Pol et al. 2010](https://doi.org/10.1007/s10648-010-9127-6) | q3 · review · r2 | i? | [Fading support promotes the transfer of responsibility from instructor to learner.](fading-support-promotes-transfer-of-responsibility.md) (supports) |
-| [Renkl et al. 2002](https://doi.org/10.1080/00220970209599510) | q3 · causal · r? | i? | [Fading support promotes the transfer of responsibility from instructor to learner.](fading-support-promotes-transfer-of-responsibility.md) (supports) |
-| [Slava Kalyuga 2010](https://doi.org/10.1007/s11251-009-9102-0) | q2 · review · r1 | i? | [Adaptive fading of worked examples based on current skill level produced better learning o](adaptive-fading-worked-examples-benefits.md) (supports) |
+| [Miller-Cotto & Medrano 2026](https://doi.org/10.1111/bjep.12781) | q3 · causal · r2 | i?; i3 | [In one study, backward fading and principle prompts each improved transfer in probability ](fading-and-principle-prompts-improve-probability-transfer.md) (supports); [Pretest-to-posttest gains were largest for fading (g = 1.08); the gain for fading with sel](fading-largest-prepost-gain-g108.md) (supports) |
+| [van de Pol et al. 2010](https://doi.org/10.1007/s10648-010-9127-6) | q3 · review · r2 | i? | [Fading worked steps improves near transfer over fixed example-problem pairs, while the ide](fading-support-promotes-transfer-of-responsibility.md) (supports) |
+| [Renkl et al. 2002](https://doi.org/10.1080/00220970209599510) | q3 · causal · r? | i? | [Fading worked steps improves near transfer over fixed example-problem pairs, while the ide](fading-support-promotes-transfer-of-responsibility.md) (supports) |
+| [Slava Kalyuga 2010](https://doi.org/10.1007/s11251-009-9102-0) | q2 · review · r1 | i? | [In two experiments with high school geometry students, adaptively faded worked examples le](adaptive-fading-worked-examples-benefits.md) (supports) |
+| [Reisslein et al. 2007](https://doi.org/10.1002/j.2168-9830.2007.tb00914.x) | q3 · causal · r2 | i? | [In one circuit-analysis lesson, learners with low prior knowledge did better on same-struc](fading-pace-effect-depends-on-prior-knowledge.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -85,11 +86,11 @@ Problems in the article itself, found on checking this page against it: abstract
 
 ## Related Claims
 - [In one study, backward fading and principle prompts each improved transfer in probability learning; in two later studies in other topics, backward fading was not reliably better than studying worked examples](fading-and-principle-prompts-improve-probability-transfer.md) — a narrower finding that bears on this claim
-- [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](worked-examples-with-practice-improve-transfer.md) — related
-- [Fading support promotes the transfer of responsibility from instructor to learner.](fading-support-promotes-transfer-of-responsibility.md) — a broader claim this one bears on
+- [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](worked-examples-with-practice-improve-transfer.md) — related
+- [Fading worked steps improves near transfer over fixed example-problem pairs, while the idea that fading hands responsibility to the learner is a concept that studies have not isolated](fading-support-promotes-transfer-of-responsibility.md) — a broader claim this one bears on
 - [Worked examples reduce unnecessary search for novices.](worked-examples-reduce-novice-search.md) — related
 - [Example–problem pairs and examples-only are more effective than problem–example pairs for novices, with no significant difference between the first two](example-problem-ordering-novices.md) — related
-- [Adaptive fading of worked examples based on current skill level produced better learning outcomes than fixed fading or tutored problem solving](adaptive-fading-worked-examples-benefits.md) — related
+- [In two experiments with high school geometry students, adaptively faded worked examples lead to better delayed test scores than fixed fading or tutored problem solving, though not on the classroom study's immediate test](adaptive-fading-worked-examples-benefits.md) — related
 - [Learners learned most about those principles that were faded](learners-learn-most-about-faded-principles.md) — a narrower finding that bears on this claim
 - [The position of faded worked solution steps did not influence learning outcomes in Experiment 1](faded-step-position-no-learning-outcome-effect.md) — related
 - [Fading-out prompts yield more cognitive strategy use and higher learning outcomes than permanent prompts](fading-out-prompts-beat-permanent-prompts.md) — related

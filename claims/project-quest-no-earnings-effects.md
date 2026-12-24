@@ -43,8 +43,9 @@ WWC review of the Elliott & Roder (2017) RCT (n = 410 for earnings outcomes). Ta
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An adult-education market report asserts, quoting earlier research it does not detail, that adult training yields better results the more closely it relates to a real job or occupation](employer-relevant-training-improves-adult-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Project QUEST may increase credit accumulation (improvement index +14, one study, 958 students)](project-quest-credit-accumulation.md) — related
 - [Project QUEST shows no discernible effects on short-term and medium-term employment](project-quest-no-employment-effects.md) — related
 - [Project QUEST may decrease postsecondary degree attainment (improvement index -3, two studies, 1,301 students)](project-quest-potentially-negative-degree-attainment.md) — related

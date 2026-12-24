@@ -50,6 +50,6 @@ Real-life randomized between-groups experiment (gamified n=39, nongamified n=36)
 - [The effect of gamification on involvement and flow was mediated by specific positive emotions (interest, enthusiasm, inspiration, attentiveness)](positive-emotions-mediate-gamification-engagement.md) — related
 - [Gamification increased the specific positive emotions interest and inspiration but not positive affect overall](gamification-increases-interest-inspiration.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
-- [Multi-session game conditions outperform nongame conditions while single-session games do not, though total play duration shows no association with effect size](multiple-sessions-benefit-single-session-null.md) — related
+- [Multi-session game conditions outperform nongame conditions while single-session games do not, though total play duration shows no association with effect size](multiple-sessions-moderator-games.md) — related
 - [The laboratory pilot experiment showed no significant differences between the gamified and nongamified conditions, likely a power issue](pilot-experiment-no-gamification-differences.md) — related
 - [Gamification boosts participant motivation and engagement, and gamelike training tasks can increase training trial completion and accuracy in children with ADHD](gamification-increases-motivation-and-engagement.md) — related

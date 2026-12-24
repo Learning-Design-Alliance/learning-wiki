@@ -44,8 +44,9 @@ Post-test-only comparison of two groups of two sixth-grade students each, random
 
 ## Discussion
 
-
 ## Related Claims
-- [Story Mapping Improves Comprehension](story-mapping-improves-comprehension.md) — related
+
+- [Graphic organizers such as concept maps improve comprehension and retention with a medium average effect; that novices benefit more rests on a few small subgroups](graphic-organizers-support-novice-comprehension.md) — the general claim this finding bears on, with the studies behind it
+- [In two small studies, third- and fourth-graders answered comprehension questions or identified story elements more accurately after story-map instruction](story-mapping-improves-comprehension.md) — related
 - [Review evidence cited in the article indicates filling in a story map after reading a text is more effective than providing it before reading](story-map-after-reading-more-effective.md) — related
 - [The authors' own experience indicates students who received extra help after a concept test did better than those who did not](concept-test-early-intervention-authors-experience.md) — related

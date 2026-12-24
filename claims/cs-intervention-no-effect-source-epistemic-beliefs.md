@@ -43,11 +43,12 @@ In the preregistered multisite RCT (N = 98), the multiple regression model predi
 
 ## Discussion
 
-
 ## Learner Variables
 - [Epistemic Beliefs](../learner-variables/epistemic-beliefs.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Quasi-experimental and experimental interventions can positively change epistemic cognition, but the theory-of-change remains unidentified](interventions-change-epistemic-cognition.md) — the general claim this finding bears on, with the studies behind it
 - [A 10-week inquiry-based science intervention improved elementary school children's certainty, development, and justification of knowledge beliefs versus a treated control group](science-intervention-improves-three-eb-dimensions.md) — related
 - [The intervention increased elementary students' content knowledge about soil](cs-intervention-increases-soil-content-knowledge.md) — related
 - [The intervention increased children's epistemic curiosity relative to the control group](science-intervention-increases-epistemic-curiosity.md) — related

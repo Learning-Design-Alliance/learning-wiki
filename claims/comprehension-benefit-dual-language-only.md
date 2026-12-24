@@ -62,8 +62,9 @@ Study 2 comprehension analysis of single-language books found "no significant ma
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Technology-enhanced stories yield a small but significant additional benefit over traditional story presentations for story comprehension and expressive vocabulary in young children](technology-enhanced-stories-small-benefit-comprehension-expressive-vocabulary.md) — the general claim this finding bears on, with the studies behind it
 - [Audio narration with finger-tracking animation directs bilingual preschoolers' attention to the target-language print in dual-language e-books, including the nondominant language](enhancing-features-direct-attention-dual-language-e-books.md) — related
 - [Preschoolers looked longer at pages of single-language e-books with narration and finger-tracking animation than at silent ones, in both English and Mandarin](enhancing-features-increase-attention-single-language-e-books.md) — related
 - [The attention-guiding effect of narration-plus-animation is phase-dependent: children look more at the other language's text once the animation ends, though the target text still draws more looking](animation-phase-dependent-attention-to-print.md) — related

@@ -44,8 +44,9 @@ Narrative review reporting a qualitative interview study of 28 general practitio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Coded feedback quality was the only significant predictor of feedback uptake, while perceived source, recognition accuracy and perceptions were unrelated to uptake](feedback-quality-only-predictor-of-uptake.md) — the general claim this finding bears on, with the studies behind it
 - [Feedback-oriented and interactive instructional methods are associated with improvements in clinical reasoning, procedural skills, and learner confidence in orthodontic postgraduate education](feedback-oriented-interactive-methods-improve-orthodontic-clinical-competence.md) — related
 - [Structured clinical assessments such as Mini-CEX and OSCE improve diagnostic accuracy, patient communication, and procedural skills in orthodontic postgraduate education](structured-assessments-mini-cex-osce-improve-orthodontic-competencies.md) — related
 - [In a 5-year longitudinal MSF study, all ratings increased between assessments, though the increase for patient ratings was not significant and changes were small-to-moderate](msf-five-year-ratings-increased-small-moderate.md) — related

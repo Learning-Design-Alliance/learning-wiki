@@ -72,7 +72,7 @@ Follow-up comparisons of the estimated trajectories in Fig. 1 showed the growth-
 - [Students with stronger growth mindsets show better overall academic performance at university](growth-mindset-better-overall-performance.md) — related
 - [The mindset-performance relationship is U-shaped and non-monotonic: the strongest growth- and strongest fixed-mindset students outperform those with moderate or slightly fixed mindsets](u-shaped-nonlinear-mindset-performance-relation.md) — related
 - [Common and exceptional problems elicit distinct speed-accuracy profiles: curvilinear for common problems versus linear for exceptional problems, converging in older and higher-achieving students](speed-accuracy-profiles-differ-by-problem-type.md) — related
-- [Direct instruction's advantages do not persist over the longer term](direct-instruction-advantages-vanish-long-term.md) — a broader claim this one bears on
+- [Direct instruction is neither necessary nor sufficient for lasting learning, and problem-based learning does better on long-term retention, in the studies one article reports](direct-instruction-advantages-vanish-long-term.md) — a broader claim this one bears on
 - [Growth mindsets associate with higher US mathematics scores but slightly lower Chinese mathematics scores (country × mindset interaction)](mindset-math-association-reversed-china-us.md) — related
 - [Growth mindset is associated with better PISA performance across SES levels, but appears less beneficial at low SES and advantaged students still achieve better outcomes](mindset-benefit-weaker-at-low-ses.md) — related
 - [Personal growth initiative moderates the growth mindset–academic performance link, with a steeper slope at high PGI](pgi-moderation-growth-mindset-performance.md) — related

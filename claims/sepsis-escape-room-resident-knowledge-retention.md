@@ -41,10 +41,23 @@ The review reports a prospective observational investigation of 48 pediatric nur
 
 > "Pre- and post-escape room knowledge tests revealed considerable amelioration in scores (7.85 to 8.75/9), with sustained retention (8.30/9) after 3 months."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does what students learn in an escape room last for weeks or months?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 review, 1 causal), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Rafi Alireza 2025](https://doi.org/10.1186/s12909-025-07367-5) | q2 · review · r2 | i? | this claim |
+| [Nowbuth 2024](https://doi.org/10.1186/s12909-024-06512-w) | q2 · review · r2 | i? | [Paediatric radiology escape room knowledge gains were sustained at a two-week follow-up in](liu-pediatric-radiology-sustained-retention.md) (supports) |
+| [Xuanru Cheng 2025](https://doi.org/10.1109/tvcg.2025.3616752) | q3 · causal · r1 | i3; i? | [MetaRoundWorm participants maintained significantly higher knowledge-retention scores at o](vr-escape-room-higher-one-week-retention-than-slides.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
-- [EM residents' knowledge rose after a virtual escape room but not significantly after a lecture on the same topics, and motivation favoured the escape room at only one of two sites](virtual-escape-room-versus-lecture-resident-knowledge.md) — related
+
+- [Reviewed studies, most of them single-group, report higher engagement, motivation, knowledge and confidence among medical students after educational escape rooms](er-engagement-motivation-knowledge-gains.md) — the general claim this finding bears on, with the studies behind it
+- [EM residents' knowledge rose after a virtual escape room but not significantly after a lecture on the same topics, and motivation favoured the escape room at only one of two sites](virtual-escape-room-knowledge-gains-over-lecture.md) — related
 - [Undergraduate medical students scored higher on a knowledge test after an interdisciplinary escape room than before it (Cohen's d = 1.29, one group, no comparison group)](escape-room-knowledge-gain-medical.md) — related
 - [Paediatric radiology escape room knowledge gains were sustained at a two-week follow-up in the review's included study](liu-pediatric-radiology-sustained-retention.md) — related

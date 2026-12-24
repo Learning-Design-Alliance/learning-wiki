@@ -80,8 +80,9 @@ A second meta-analysis reported in the same section found introjected and extern
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reciprocal motivation–achievement effects are confined to self-belief constructs; non-self-belief motivation shows no motivation-to-achievement effect](self-belief-constructs-stronger-reciprocity.md) — the general claim this finding bears on, with the studies behind it
 - [Promoting autonomous motivation was linked to higher motivation, lower experienced cognitive load, and higher achievement, but causality cannot be interpreted](autonomous-motivation-lower-load-higher-achievement-cross-sectional.md) — related
 - [Autonomous regulation correlates positively with self-efficacy, learning strategies, and behavioral engagement, while controlled regulation shows no significant linear relations with these outcomes](autonomous-regulation-correlations-outcomes.md) — related
 - [Adult learners' self-reported self-efficacy, learning strategies and engagement differ by motivational profile: the good-quality group outscores both low-autonomy groups on all three, the high-quantity group on strategies and engagement only](profiles-predict-self-efficacy-strategies-engagement.md) — related

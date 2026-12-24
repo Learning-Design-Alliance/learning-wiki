@@ -60,6 +60,19 @@ Narrative background: the article reports that Tippe et al. systematically varie
 
 > "They found that students who listened to the simplified oral explana - tion achieved significantly higher test scores"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does easier wording in what learners read or hear improve what they understand?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 causal, 1 design, 1 review), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Lina Wirth 2026](https://doi.org/10.1007/s11251-026-09799-y) | q2 · causal · r2 | i? | this claim |
+| [Sergio Navas-León and Jon Andoni Duñabeitia 2026](https://doi.org/10.3390/bs16061041) | q3 · causal · r2 | i1 | [Easy-to-Read text format yields higher reading comprehension than hard-to-read format in u](e2r-format-higher-comprehension-than-hard-to-read.md) (supports) |
+| [Neil M. Zimmerman and David B. Newell 2016](https://doi.org/10.48550/arxiv.1611.05313) | q2 · design · r2 | i? | [Substantially shortening and simplifying Proposal C signiﬁcantly improved students' unders](simplifying-proposal-c-improved-wording-understanding.md) (supports) |
+| [Mary H. Sawyer 1991](https://doi.org/10.1080/10862969109547744) | q2 · review · r3 | i? | [Revising texts to improve readability-formula scores often produces nonexistent or insigni](readability-revision-gains-nonexistent-insignificant.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -65,5 +65,5 @@ Holistic coding of experiment 2 screencasts. The article reports that "high-qual
 
 ## Related Claims
 - [Network metrics of representational transitions correlate significantly with holistic explanatory quality, from moderate to very strong](network-metrics-correlate-explanatory-level.md) — reports the opposite
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — related
 - [After controlling for highest level completed, students in the self-explanation condition scored higher on near-transfer post-test items than students in the explanatory feedback condition](self-explanation-advantage-near-transfer-controlling-levels.md) — related

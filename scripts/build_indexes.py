@@ -270,6 +270,10 @@ def build_root_index(counts: dict) -> str:
         "A persistent, LLM-maintained knowledge base for learning design. "
         "Read [CLAUDE.md](CLAUDE.md) for the schema, page templates, and agent operating instructions.",
         "",
+        "**New here?** [Common questions](https://wiki.learningdesignalliance.org/questions/) answers what teachers, trainers "
+        "and parents ask most, in plain words, with the research behind each answer. "
+        "[Where studies disagree](disagreements.md) lists the questions research has not settled.",
+        "",
         "## Read this first",
         "",
         "- **Models wrote this wiki, and no person has yet checked any page.** Every page's "
@@ -438,6 +442,7 @@ def main():
     # "Design for a situation" pages.
     # checks.md is the fifth: how claims are checked and how far each check has reached.
     # pooled-estimates.md: published meta-analyses' own pooled effects, side by side.
+    # disagreements.md: the questions on which the studies in the study tables point different ways.
     # claim-index/ is the sixth: each claim's coded scope and printed effect sizes, per finding.
     # None reads another's output, so they run together, three at a time (each holds up to ~2 GB).
     # check=True: a generator that crashes must stop the run, not leave last
@@ -451,7 +456,7 @@ def main():
     with ThreadPoolExecutor(3) as pool:
         for out in pool.map(generate, ("build_claim_index.py", "build_reverse_index.py", "build_evidence_report.py",
                                        "build_wiki_index.py", "build_check_report.py", "build_situation_index.py",
-                                       "build_pooled_estimates.py")):
+                                       "build_pooled_estimates.py", "build_disagreements.py")):
             print(out, end="")
 
     print(f"\nDone. {total_pages} content pages across {len(PAGE_TYPES)} types.")

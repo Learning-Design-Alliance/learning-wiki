@@ -63,8 +63,9 @@ Process examination of intervention 1 students' written work: some drew no FBD, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In Gick and Holyoak's radiation-problem studies, most trained participants did not transfer a solution without a hint, but virtually all solved the problem once told to use the earlier one](hinted-analogical-transfer-spontaneous-failure.md) — the general claim this finding bears on, with the studies behind it
 - [Introductory physics students given a solved analogous problem with guiding questions used Newton's second law correctly on a static friction problem more often than classmates who worked without support](analogical-scaffolding-improves-friction-problem-solving.md) — related
 - [Even with an explicit instruction to make an analogy with a solved tension problem, only 35% of introductory physics students correctly solved the isomorphic friction problem.](explicit-analogy-instruction-insufficient-friction.md) — related
 - [Introductory students can reproduce a just-studied solved isomorphic problem yet still fail to transfer that learning to a three-step isomorphic quiz problem](reproduction-does-not-imply-transfer.md) — related

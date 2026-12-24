@@ -45,11 +45,12 @@ The editorial describes the Eshuis et al. study of vocational students across th
 
 ## Discussion
 
-
 ## Learner Variables
 - [Collaboration](../learner-variables/collaboration.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Groups with prior collaborative experience on similar tasks outperform inexperienced groups on individual retention tests after collaborative learning of complex tasks](zambrano-2019-experienced-groups-outperform-inexperienced.md) — the general claim this finding bears on, with the studies behind it
 - [Instruction plus the reflection tool improved vocational students' actual collaborative chat behavior compared with control, but instruction alone did not demonstrate any desired collaborative behaviors more often than control](instruction-with-tool-improved-actual-collaborative-behavior.md) — possibly the same claim (merge candidate)
 - [Vocational students who received collaboration instruction plus an online joint-reflection tool showed significantly higher domain-knowledge learning gains than control students, while instruction alone did not differ from control](instruction-with-reflection-tool-improves-vocational-knowledge-gains.md) — possibly the same claim (merge candidate)
 - [Instruction-only vocational students matched control on all univariate communication variables, showing no significant differences between the two conditions in this study](instruction-alone-no-effect-on-collaborative-behavior.md) — possibly the same claim (merge candidate)

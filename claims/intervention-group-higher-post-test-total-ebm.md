@@ -60,6 +60,6 @@ Independent t-test comparison of post-intervention ACE total scores between inte
 - [A 1-week EBM course raised scores on all three EBM knowledge tests, while control-group scores did not change](ebm-course-raises-all-three-test-scores.md) — related
 - [Blended and didactic learning produce no significant difference in EBM competency on the ACE tool](bl-vs-dl-no-competency-difference-ace.md) — related
 - [Blended-learning students scored significantly higher than didactic students on the second criterion-based EBM assessment task](blended-higher-second-assessment-task.md) — a narrower finding that bears on this claim
-- [Course participants achieved EBM competence-test scores statistically comparable to trained undergraduate health sciences students](ebm-scores-comparable-to-students.md) — related
+- [After a course in evidence-based medicine, patient and consumer representatives scored 14.7 of 19.5 on a competence test, not significantly different from 14.4 for health sciences students; there was no test before the course](ebm-scores-comparable-to-students.md) — related
 - [A 4-hour interactive EBM workshop did not significantly improve internal medicine residents' EBM knowledge and skills test scores compared with control at 6 or 18 months](ebm-workshop-no-test-score-effect.md) — related
 - [In a graduate public health course, course point totals were higher in a blended semester than in the earlier traditional semester (d = 0.57)](blended-learning-raises-course-point-total-d-0-57.md) — related

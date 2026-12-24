@@ -46,6 +46,8 @@ Experiment 1 fact-type analysis: no significant fact-type differences on free or
 
 ## Related Claims
 
+- [Prior belief significantly biased argument evaluations, with a mean standardized prior-belief beta weight of .151 significantly different from zero](prior-belief-bias-aet.md) — the general claim this finding bears on, with the studies behind it
+
 - [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](misconceptions-interfere-with-new-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Elaborative interrogation instructions produce better recall and recognition of science facts than reading-for-understanding instructions](elaborative-interrogation-improves-science-fact-learning.md) — related
 - [In one experiment, refutational text (misbelief stated first, then fact) enhanced free recall relative to traditional text and free and cued recall relative to inverted refutational text, but its reported 14-day recognition advantage was over inverted refutational text only](refutational-text-order-enhances-retention.md) — related

@@ -97,7 +97,8 @@ Summary of effect sizes by program category (Table 2) for group/personalization 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The learning stations technique has a large positive effect on academic achievement compared to traditional teaching](learning-stations-large-effect-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Whole-school approaches with organizational elements improve reading outcomes; those without do not](whole-school-organizational-elements-reading.md) — related
 - [Writing-focused approaches improve secondary reading outcomes](writing-focused-approaches-secondary-reading.md) — related

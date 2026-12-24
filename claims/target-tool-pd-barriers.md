@@ -43,7 +43,8 @@ Interview data on constraints for professional development: teachers cited hecti
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Time constraints are among the most frequently cited barriers to CPD implementation](cpd-time-constraints-barrier.md) — the general claim this finding bears on, with the studies behind it
 - [Implementing collaborative argumentation is challenged by time constraints, curriculum fit, teacher training, and system-level support](argumentation-implementation-challenges.md) — related
 - [Limited device access and a six-month engagement constrained some Board members' contributions, with one member reporting expectations were not met](pab-device-access-limitations.md) — related

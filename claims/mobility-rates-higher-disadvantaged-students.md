@@ -48,4 +48,4 @@ Descriptive tabulations of annual transition probabilities from Texas administra
 ## Related Claims
 - [Black, Hispanic, and poor students have more same-race and same-income classmates than white and non-poor students at the same school and grade](within-school-racial-socioeconomic-peer-sorting.md) — related
 - [Low income, English learner, special education, Black, and Hispanic students were more likely to be classified significantly below benchmark at each time period and more than once](student-group-risk-disparities.md) — related
-- [Students from low income, English learner, special education, and several racial/ethnic groups are more likely to be repeatedly identified as significantly below benchmark, with low income students 2.5 times as likely](massachusetts-k3-risk-inequities-student-groups.md) — related
+- [In one statewide analysis, students from low-income backgrounds were 2.5 times as likely as others to be repeatedly flagged as at significant risk](massachusetts-k3-risk-inequities-student-groups.md) — related

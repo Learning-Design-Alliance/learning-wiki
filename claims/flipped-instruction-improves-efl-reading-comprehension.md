@@ -43,8 +43,9 @@ ANCOVA on posttest reading comprehension with pretest as covariate, 25 learners 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped language classrooms show a large overall positive effect on language learning outcomes in higher education compared with non-flipped instruction](flipped-language-classrooms-large-overall-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Genre-based reading instruction produces significantly higher reading posttest scores than traditional instruction for Iranian female high school EFL learners](gbi-outperforms-traditional-reading-instruction-iranian-high-school.md) — related
 - [Elementary EFL learners taught through web-based instruction significantly outperform traditionally taught learners in reading comprehension](web-based-instruction-outperforms-traditional-reading.md) — related
 - [EFL learners taught reading comprehension with animation films outperformed traditionally taught controls on a posttest](animation-films-improve-efl-reading-comprehension-posttest.md) — related

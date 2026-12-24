@@ -61,10 +61,24 @@ Narrative review attribution: the article reports the Valiandes and Neophytou (2
 
 > "The study revealed that, through a well-structured training program, the skills and knowledge required to differentiate instruction could be learned, established, and developed, with consequent positive effects on student outcomes."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does professional development get teachers to differentiate more?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 design), `q2`–`q3`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Marks 2021](https://doi.org/10.29333/iejme/11198) | q2 · design · r1 | i? | this claim |
+| [Alan Chi Keung Cheung 2022](https://doi.org/10.3390/ijerph19159433) | q3 · causal · r1 | i1 | [Project GIFT professional development improved teachers' differentiated teaching of gifted](project-gift-improved-differentiated-teaching.md) (supports) |
+| [Gheyssens E 2020](https://doi.org/10.3389/feduc.2020.00096) | q2 · causal · r2 | i? | [A one-year professional development programme for differentiated instruction was not effec](pdp-not-effective-changing-di-competences.md) (counts against) |
+| West et al. 2016 | q3 · causal · r2 | i1 | [A programme of interim assessments and data coaching (ANet) led teachers to report reviewi](anet-increases-data-review-and-use-frequency.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [CPD programs extending beyond short-term interventions, with follow-up sessions and embedded support, are more likely to impact teaching practices](cpd-long-term-engagement-impact.md) — the general claim this finding bears on, with the studies behind it
 - [Prompting strategies for activating deep learning alone are insufficient for preserving a long-term learning advantage](deep-prompt-advantage-fades-at-follow-up.md) — related
 - [Roughly 50 hours of professional development in a specific area is often recommended, but the studies read here do not show that 50 hours is a threshold](fifty-hours-content-specific-pd.md) — related
 - [Passive dissemination approaches are generally ineffective and unlikely to result in professional behavior change](passive-dissemination-ineffective-provider-behavior.md) — related

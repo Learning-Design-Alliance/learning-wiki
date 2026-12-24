@@ -43,7 +43,8 @@ Quasi-experimental pretest–posttest study of 54 Mechatronics students at the E
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching word meanings improves comprehension of texts that contain those words, with little effect on standardised comprehension tests](vocabulary-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [NLP instruction significantly improves ESP reading comprehension of Iranian undergraduate EFL learners](nlp-instruction-improves-esp-reading-comprehension.md) — related
 - [Low-proficiency Jordanian EFL university students in a class taught metacognitive reading strategies explicitly scored higher on a reading post-test than a class taught traditionally](metacognitive-strategy-instruction-raises-efl-reading-posttest.md) — related

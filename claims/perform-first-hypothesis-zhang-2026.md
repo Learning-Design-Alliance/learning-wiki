@@ -46,7 +46,7 @@ The commentary reports, attributing to Zhang et al. (2026), that the Perform Fir
 
 ## Related Claims
 - [Sensorimotor action supports learning when it makes concept-relevant relations easier to process](action-helps-when-concept-relevant-relations-easier.md) — related
-- [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — a narrower finding that bears on this claim
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — a narrower finding that bears on this claim
 - [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md) — related
 - [Studies of whether exploration or explicit instruction should come first give inconsistent results, and task complexity has been proposed as the explanation](exploration-first-versus-instruction-first-sequencing-mixed.md) — related
 - [Sequencing effect: learning outcomes for incoherent content were higher when students first engaged with coherent content](coherent-first-sequencing-benefits-incoherent-learning.md) — a narrower finding that bears on this claim

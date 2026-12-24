@@ -62,8 +62,11 @@ The same MANOVA found no significant group * time effects for communication skil
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports, citing Chernikova and colleagues, that simulations of professional situations such as classroom interactions are beneficial in teacher training](simulations-of-professional-situations-beneficial-teacher-training.md) — the general claim this finding bears on, with the studies behind it
+
+- [Simulation effects vary by complex skill: highest for technical performance, lowest for communication skills](simulation-effects-vary-by-complex-skill.md) — the general claim this finding bears on, with the studies behind it
 - [Coping-skills scores did not change significantly from pre-test to post-test on the simulation measure but rose significantly with a large pre-post difference on the scenario test, in one group with no comparison group](coping-skills-instrument-divergence.md) — related
 - [Intervention effects measured by the counseling talk simulations are consistent with measurements from the established scenario test for almost all variables](simulation-scenario-test-consistency.md) — related
 - [Counseling talk simulations detect significant pretest-to-posttest gains in prospective teachers’ overall counseling competence and in communication, diagnostic, and problem-solving skills](simulations-detect-counseling-competence-gains.md) — reports the opposite

@@ -50,6 +50,8 @@ This is a teaching article with three classroom tasks and no data of its own. It
 
 ## Related Claims
 
+- [Task rehearsal improves fluency and complexity on the repeated task but does not transfer to a new task of the same type](task-repetition-fluency-complexity-same-task-only.md) — the general claim this finding bears on, with the studies behind it
+
 - [Practice of grammar rules improves only the practiced skill, showing skill specificity of L2 automatization](skill-specificity-l2-grammar-practice.md) — the general claim this finding bears on, with the studies behind it
 
 - [AI reduces foreign language anxiety and strengthens self-efficacy and self-confidence, supporting the Affective Foundation Pathway](ai-reduces-fl-anxiety-private-practice.md) — the general claim this finding bears on, with the studies behind it

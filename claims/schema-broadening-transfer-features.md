@@ -62,8 +62,9 @@ On the measure assessing the greatest transfer distance, the review reports the 
 
 ## Discussion
 
-
 ## Related Claims
-- [Schema-based instruction outperformed general-strategy instruction on word-problem measures](schema-based-instruction-outperforms-general-strategy.md) — related
+
+- [Schema-based instruction significantly improves seventh-grade students' proportional problem solving at posttest compared with business-as-usual instruction](sbi-improves-proportional-problem-solving-posttest.md) — the general claim this finding bears on, with the studies behind it
+- [Schema-based instruction beats general-strategy instruction on third graders' word problems in one randomised trial and does not differ from it in another](schema-based-instruction-outperforms-general-strategy.md) — related
 - [Schema-broadening tutoring with mathematical equations improves word-problem outcomes for students at-risk for or with LD](schema-broadening-equations-tutoring.md) — related
 - [Schema-broadening instruction with algebraic equations improved second graders' word-problem skill relative to business-as-usual instruction](sbi-second-grade-word-problem-superior-vsp.md) — related

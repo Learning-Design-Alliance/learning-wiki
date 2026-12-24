@@ -63,9 +63,8 @@ Problems in the article itself, found on checking this page against it: Post-tes
 ## Related Claims
 
 - [Gender interacted with pre-test/post-test change in informative explorations](inquiry-preschool-science-gender-interaction.md) — related
-- [Preschoolers in classrooms given inquiry-based science activities made more informative explorations than children in comparison classrooms](inquiry-preschool-science-informative-explorations.md) — related
+- [Preschoolers in classrooms given inquiry-based science activities made more informative explorations than children in comparison classrooms](inquiry-programme-increases-informative-explorations-cvs.md) — related
 - [Intervention group showed a significant pre-test to post-test interaction for informative explorations](inquiry-preschool-science-informative-interaction.md) — related
 - [Intervention group explored more overall at post-test relative to controls](inquiry-preschool-science-overall-exploration-increase.md) — related
 - [Post-test percentage of uninformative explorations was significantly lower for experimentals than controls](inquiry-preschool-science-uninformative-posttest-difference.md) — related
 - [Inquiry-based science activities increased spontaneous exploratory play in preschoolers relative to controls](inquiry-based-science-increases-preschool-exploratory-play.md) — related
-- [Children in two classrooms given an inquiry-based science programme made more informative explorations of specific variables after it, while those of children in two control classrooms declined](inquiry-programme-increases-informative-explorations-cvs.md) — related

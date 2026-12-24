@@ -43,8 +43,9 @@ Meta-analysis of 2 RCTs comparing PowerPoint presentations with traditional lear
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Offline digital education produces postintervention knowledge scores similar to traditional learning in medical students (pooled SMD 0.11, low-quality evidence)](offline-digital-education-knowledge-equivalent-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [Compared with no intervention, offline digital education (CD-ROM) may increase nurses' knowledge (SMD 1.88, low certainty evidence)](cdrom-offline-education-increases-nurse-knowledge.md) — related
 - [Compared with traditional training, offline digital education may have little effect or no difference on satisfaction scores in nurses and mental health therapists (SMD –0.07, low certainty evidence)](offline-education-little-effect-satisfaction.md) — related
 - [The effects of computer-assisted training on skills of community (mental health) therapists, nurses, and pharmacists versus traditional training are uncertain (SMD 0.45, very low certainty evidence)](cat-skills-effects-uncertain.md) — related

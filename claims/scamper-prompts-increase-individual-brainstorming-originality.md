@@ -45,9 +45,10 @@ Randomized between-subjects experiment with 94 students in triads; ANCOVA compar
 
 ## Discussion
 
-
 ## Learner Variables
 - [Creativity](../learner-variables/creativity.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [A 50-minute metacognitive strategy lesson raised secondary students' fluency, flexibility and originality of ideas more than a regular brainstorm lesson in both cohorts](strategy-instruction-improves-divergent-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [SCAMPER prompts marginally increase persistence of individually generated ideas in hybrid brainstorming](scamper-prompts-increase-persistence-marginal.md) — related

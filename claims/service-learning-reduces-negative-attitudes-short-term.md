@@ -62,8 +62,13 @@ One-month follow-up result reported with Fig. 4: both groups' negative attitudes
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experiential learning significantly improves healthcare students' attitudes towards dementia (WMD = 9.46 on the DAS)](experiential-learning-improves-dementia-attitudes.md) — the general claim this finding bears on, with the studies behind it
+
+- [In 11 of 12 studies synthesised, preservice teachers showed greater awareness of diverse learners after service-learning placements with ELLs](sl-with-ells-heightens-pst-awareness.md) — the general claim this finding bears on, with the studies behind it
+
+- [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](service-learning-improves-civic-and-personal-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [A 10-week service learning project with older adult mentors increases medical and nursing students' overall knowledge of aging more than self-directed online learning, with the advantage persisting 1 month later](service-learning-increases-knowledge-of-aging.md) — related
 - [Service learning with older adult mentors improves students' understanding of older adults' mental health needs, and this improvement continues 1 month after the activities end](service-learning-mental-health-knowledge-gains.md) — related
 - [The service learning intervention shows no significant between-group effects on elderly perceptions, physical health knowledge, or positive attitudes toward older adults as main effects](service-learning-null-effects-subscale.md) — related

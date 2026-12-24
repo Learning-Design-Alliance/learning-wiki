@@ -43,6 +43,7 @@ Quasi-experimental non-equivalent control group design with two intact 9th-grade
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](misconceptions-interfere-with-new-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Conceptual change texts produced the largest reduction in misconceptions about pressure among 11th-grade physics students, ahead of context-based and traditional instruction](conceptual-change-texts-most-positive-change-pressure.md) — related

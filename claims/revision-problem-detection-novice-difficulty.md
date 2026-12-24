@@ -43,8 +43,9 @@ Narrative review of writing-process research on revision. The review reports tha
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students tended to make more edits than substantive revisions when responding to MI Write's automated feedback](more-edits-than-revisions-mi-write.md) — the general claim this finding bears on, with the studies behind it
 - [Skilled EFL writers report brainstorming, organizing, and outlining before writing, and pausing, rereading, and revising for logic as well as grammar afterwards](skilled-writers-planning-revising-strategies.md) — related
 - [Experts categorise problems by solution principles while novices categorise by surface features](experts-categorise-by-solution-novices-by-surface.md) — related
 - [Expert teachers interpret classroom events more analytically and focus on learning consequences, while novices emphasize student behavior](experts-interpret-events-learning-novices-behavior.md) — related

@@ -49,4 +49,4 @@ In a study (Ladd, Nowicki, & Duke, 1979), sixty female college students responde
 
 ## Related Claims
 - [The category distribution of student questions varies substantially across different simulations](simulation-content-shifts-curiosity-categories.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on

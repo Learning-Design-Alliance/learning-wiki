@@ -81,8 +81,9 @@ Notebook coding of the least scaffolded voltage-controlled electromagnet activit
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students in a transformed electronics lab course (which made the prompt to compare model and measurement explicit, among many other changes) refined their measurement models far more often than students in the traditional course](explicit-prompting-increases-model-refinement.md) — the general claim this finding bears on, with the studies behind it
 - [Even in the highly scaffolded voltage divider activity, some students followed an alternate modeling pathway by carrying over the measurement device's finite input resistance from the first circuit](alternate-modeling-pathway-voltage-divider.md) — related
 - [In the least scaffolded electromagnet activity, no student iterated on their model despite the opportunity, and most students judged their comparison to show sufficient agreement](electromagnet-no-iteration-most-agreement.md) — related
 - [Anecdotally, Maximally Scaffolded students finished lab activities much more quickly than Reduced Scaffolding students](ms-group-faster-lab-completion.md) — related

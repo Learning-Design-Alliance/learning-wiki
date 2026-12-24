@@ -62,8 +62,9 @@ Descriptive statistics (Table 2) show pre-test means of 17.25, 17.65 and 18.83 a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one non-randomised study comprehension-monitoring training raised low achievers' reading scores](self-monitoring-comprehension-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Fifth-graders taught Social Studies with self-monitoring strategies differed significantly from a formal-curriculum group on a self-monitoring post-test, which the authors read as scores closer to the scale's ideal value](self-monitoring-strategies-improve-self-monitoring-levels.md) — related
 - [Timing of self-monitoring strategies (during class vs. at the end of class) made no significant difference to self-monitoring or achievement outcomes](strategy-timing-no-significant-difference.md) — related
 - [Trainee teachers whose course included an emotional intelligence programme scored higher on the course content test than those without it (d = 1.30)](ei-integration-does-not-harm-academic-performance.md) — related

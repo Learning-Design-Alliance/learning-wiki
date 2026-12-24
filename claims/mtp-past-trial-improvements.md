@@ -46,5 +46,7 @@ Background finding the abstract attributes to Pianta et al. (2008): past MTP tri
 Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
+
+- [Teacher coaching programs improve teachers' instructional practice by a pooled 0.49 SD across 43 causal studies](coaching-pooled-instruction-effect-0-49-sd.md) — the general claim this finding bears on, with the studies behind it
 - [Video-based self-observation of teaching was among the most powerful parts of the coaching process for teachers](video-self-observation-powerful-coaching-component.md) — related
 - [In the 4Rs + MTP trial, teachers with high compliance propensity showed higher classroom emotional support and lower children's school absences than their control counterparts](4rs-mtp-high-compliance-higher-emotional-support-lower-absences.md) — a narrower finding that bears on this claim

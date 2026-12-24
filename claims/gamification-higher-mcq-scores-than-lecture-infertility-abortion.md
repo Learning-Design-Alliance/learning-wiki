@@ -44,8 +44,9 @@ Randomized educational trial (block randomization) of 138 female students assign
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Four weeks post-intervention, midwifery students taught childbirth-protocol topics via gamification showed significantly higher knowledge scores than students taught the same topics by lecture](gamification-higher-childbirth-knowledge-four-weeks.md) — a broader claim this one bears on
 - [Gamification in a flipped learning environment produced higher knowledge-evaluation scores than gamification, flipped class and lecture methods in nursing students learning health assessment](gamification-flipped-environment-higher-knowledge-scores.md) — a broader claim this one bears on
 - [Gamified interactive multimedia and PowerPoint show modules produce no significant difference in knowledge or competence gain](im-vs-pps-no-difference-in-gains.md) — related

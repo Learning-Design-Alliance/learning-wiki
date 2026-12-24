@@ -45,4 +45,4 @@ The review reports, citing Zhang et al. (2021), that embodied designs improved l
 
 
 ## Related Claims
-- [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — a narrower finding that bears on this claim
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — a narrower finding that bears on this claim

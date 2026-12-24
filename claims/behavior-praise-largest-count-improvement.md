@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Behavior praise showed the largest individual strategy-count improvement (d = .83), reversing a low baseline praise-to-corrective-feedback ratio
-description: Behavior praise showed the largest individual strategy-count improvement (d = .83), reversing a low baseline praise-to-corrective-feedback ratio
+title: "Before coaching, teachers gave one behavior praise statement for every four behavior corrective statements, against a recommended ratio of three to one in general education and five to one in special education"
+description: "Before coaching, teachers gave one behavior praise statement for every four behavior corrective statements, against a recommended ratio of three to one in general education and five to one in special education"
 id: behavior-praise-largest-count-improvement
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Behavior praise showed the largest individual strategy-count improvement (d = .83), reversing a low baseline praise-to-corrective-feedback ratio
+# Before coaching, teachers gave one behavior praise statement for every four behavior corrective statements, against a recommended ratio of three to one in general education and five to one in special education
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`

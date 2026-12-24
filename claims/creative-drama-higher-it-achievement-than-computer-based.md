@@ -44,7 +44,8 @@ Pre-test/post-test experimental design with 89 sixth-grade students randomly ass
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Creative drama has a large significant positive effect on academic achievement (overall weighted ES = 1.68 under a random effects model across 40 studies)](creative-drama-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [All three instruction groups (creative drama, computer-based, standard curriculum) showed statistically significant pre-test to post-test achievement gains](all-three-it-methods-improved-pre-post-scores.md) — related
 - [Fourth graders taught with creative drama scored higher on a social studies post-test than traditionally taught classes, after adjusting for pre-test scores](creative-drama-improves-social-studies-achievement.md) — related

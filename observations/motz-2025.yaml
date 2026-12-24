@@ -1,0 +1,822 @@
+# Motz et al. (2025; in the journal's 2026 volume): ManyClasses 2, prequestions
+# before short teacher-made videos in 30 classes. The wiki cites it as 2026; the
+# text read is the advance-online version of August 2025, so the key follows that.
+#
+# A randomised within-subject crossover. `family: other` because the source calls
+# it a within-subject crossover experiment and never a randomised controlled trial.
+#
+# Estimates are in log odds with 95% highest density intervals (Bayesian, so
+# `interval_type: credible`). The article disagrees with itself in small places:
+# the video-viewing difference is printed as 4.9% beside a negative interval, and
+# the interaction with other assessments is -0.005 in the text and -0.05 in
+# Appendix E. Both are noted on the observation. In Appendix E the final "a" of
+# some row labels is a footnote mark.
+
+schema_version: 2
+
+study:
+  key: motz-2025
+  citation: 'Motz, B. A., Chinni, A., de Leeuw, J. R., Jankowski, H. E., Aggarwal, A., Amato, M., Berlin,
+    K., Britten, K., Brown, A., Cerchiaro, M. L., Evans, N. J., Findley, A., Gorman, R., Gregg, K. D.,
+    Hansen, K., Hollender, H., Hullinger, R. A., Larkin, P., Lion, M., ... Fyfe, E. R. (2025). ManyClasses
+    2: The effects of prequestions on media interactions and learning. Journal of Educational Psychology.
+    Advance online publication.'
+  doi: 10.1037/edu0000978
+  design:
+    family: other
+    design_detail: 'Within-subject crossover experiment with two periods, run in 30 classes: each student
+      was randomly assigned to have prequestions on either the first or the second of two video assignments.
+      Bayesian hierarchical models with the condition effect estimated overall and by class. Moderator
+      analyses are exploratory.'
+    preregistration:
+      status: preregistered
+      registry: OSF
+      id: https://osf.io/t5ma3/
+      source_quote: the current study was publicly preregistered in four successive registrations prior
+        to each wave’s data collection
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+- claim: classroom-pretesting-exam-gains
+  bearing: supports
+  anchor: motz-et-al-2026
+- claim: pretesting-can-harm-motivation
+  bearing: supports
+  anchor: motz-et-al-2026
+
+evidence_base:
+  unit: participants
+  size:
+    value: 1571
+    unit: participants
+  additional_sizes:
+  - value: 30
+    unit: classes
+    note: classes analysed, taught by 27 teachers at seven campuses or institutions; 70% college level,
+      30% precollege
+  - value: 3507
+    unit: participants
+    note: students enrolled in the classes
+  - value: 1757
+    unit: participants
+    note: students who consented, or assented without a parent opting them out; 186 were then left out
+      for missing test scores
+  population:
+    description: Students from sixth grade to senior college year in 30 United States classes, from sixth-grade
+      Spanish to upper-division business statistics. No demographic data were collected.
+    age_or_stage: Grade 6 to senior year of college
+    age: unreported
+  context:
+    setting: Ordinary class assignments in the Canvas learning management system, delivered with Terracotta.
+      Teachers made their own videos (no more than 5 minutes) and questions, except in Wave 2, which reused
+      the Wave 1 materials.
+    prior_knowledge: Average class score on the prequestions before the video was 51.7%, from 5% to 78.3%.
+  arms:
+  - id: prequestions
+    description: At least four multiple-choice prequestions, worth no points and with no feedback, answered
+      before a short instructional video with full playback controls.
+    elements:
+    - term: prequestions
+    dose:
+      amount: 1
+      unit: video assignment
+      detail: Four to six questions; about 1.4 minutes more on the assignment on average
+    delivery:
+      grouping: individual
+      basis: stated
+  - id: no-prequestions
+    description: The same kind of video assignment with no prequestions and nothing in their place.
+    dose:
+      amount: 1
+      unit: video assignment
+    delivery:
+      grouping: individual
+      basis: stated
+
+comparisons:
+- id: prequestions-vs-control
+  kind: other
+  index_arm: prequestions
+  reference_arm: no-prequestions
+  description: 'Within-subject contrast: each student''s video with prequestions against the same student''s
+    other video without, order randomised.'
+- id: coding
+  kind: none
+  description: Agreement between coders of the study materials; no contrast.
+
+observations:
+- id: learning-log-odds
+  sample:
+    value: 1571
+    unit: participants
+  comparison_ref: prequestions-vs-control
+  outcome:
+    construct: Learning from an instructional video
+    source_language: student learning performance
+    measure: The prequestions themselves (at least four per video), unchanged, on a graded exam, quiz
+      or test
+    scale: proportion of items correct; model estimates in log odds
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: graded class test, on average 11.7 days (SD 9.7) after the video assignments were due
+    offset:
+      value: 11.7
+      unit: days
+      from: due dates of the two video assignments (mean over classes)
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.24
+    unit: log odds
+    ci_lower: 0.082
+    ci_upper: 0.42
+    interval_type: credible
+    model: Hierarchical Bayesian mixed-effects model (brms), condition effect overall and by class, random
+      intercepts for participants within classes; 95% highest density interval
+    descriptives: 73.7% correct with prequestions vs 68.8% without; the authors convert the estimate to
+      an odds ratio of 1.28
+    interpretation: Credible average benefit, confirming the preregistered hypothesis. Better with prequestions
+      in 25 of 30 classes, but no single class shows a certain effect.
+  moderators:
+    reported:
+    - variable: The student's own score on the prequestions
+      relationship: Students who answered more prequestions correctly gained more
+      source_quote: Answering the prequestions correctly, however, was a strong moderator of the prequestion
+        effect (interaction effect in log odds = 0.80, 95% HDI = [0.45, 1.13]).
+    - variable: How well the class did on the delayed test items
+      relationship: Larger benefit for material that was learned better
+      source_quote: There was a strong interaction between the prequestion effect and the difﬁculty of
+        questions on the delayed assessment
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The delayed test repeats the prequestions word for word; learning of content that
+    was not prequestioned was not measured.
+  source_quote: performance was higher on test items about the video that had prequestions (73.7%) than
+    on items about the video without prequestions (68.8%). The most cred- ible estimate of this global
+    improvement is 0.24 in log odds of answering a question correctly on the delayed assessment (95% HDI
+    = [0.082, 0.42]).
+  source_location: Student Learning, p. 10
+- id: mean-learning-prequestions
+  sample:
+    value: 1571
+    unit: participants
+  arm_ref: prequestions
+  outcome:
+    construct: Learning from an instructional video
+    source_language: student learning performance
+    measure: The prequestions themselves (at least four per video), unchanged, on a graded exam, quiz
+      or test
+    scale: proportion of items correct; model estimates in log odds
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: graded class test, on average 11.7 days (SD 9.7) after the video assignments were due
+    offset:
+      value: 11.7
+      unit: days
+      from: due dates of the two video assignments (mean over classes)
+  result:
+    measure_type: mean
+    estimate: 73.7
+    unit: percent of test items correct
+    note: No SD is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: performance was higher on test items about the video that had prequestions (73.7%) than
+    on items about the video without prequestions (68.8%).
+  source_location: Student Learning, p. 10
+- id: mean-learning-control
+  sample:
+    value: 1571
+    unit: participants
+  arm_ref: no-prequestions
+  outcome:
+    construct: Learning from an instructional video
+    source_language: student learning performance
+    measure: The prequestions themselves (at least four per video), unchanged, on a graded exam, quiz
+      or test
+    scale: proportion of items correct; model estimates in log odds
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: graded class test, on average 11.7 days (SD 9.7) after the video assignments were due
+    offset:
+      value: 11.7
+      unit: days
+      from: due dates of the two video assignments (mean over classes)
+  result:
+    measure_type: mean
+    estimate: 68.8
+    unit: percent of test items correct
+    note: No SD is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: performance was higher on test items about the video that had prequestions (73.7%) than
+    on items about the video without prequestions (68.8%).
+  source_location: Student Learning, p. 10
+- id: video-start-log-odds
+  sample:
+    value: 1571
+    unit: participants
+  comparison_ref: prequestions-vs-control
+  outcome:
+    construct: Starting an assigned video
+    source_language: initiate video playback
+    measure: Logged start of playback of the assigned video
+    scale: started or not; model estimates in log odds
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the video assignment
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.42
+    unit: log odds
+    ci_lower: -0.7
+    ci_upper: -0.14
+    interval_type: credible
+    model: Hierarchical Bayesian mixed-effects model (brms), condition effect overall and by class, random
+      intercepts for participants within classes; 95% highest density interval
+    descriptives: 21.6% did not start the video after prequestions vs 16.5% without
+    interpretation: Prequestions made students less likely to start the video.
+  moderators:
+    reported:
+    - variable: The student's own score on the prequestions
+      relationship: Higher accuracy went with a smaller loss in starting the video when estimated over
+        the whole sample; not credible once class-level interactions are included
+      source_quote: the observation that this interaction effect is muted when including class-level interaction
+        terms, but is credible at the overall level
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: 21.6% of them did not initiate video playback, but when students watched the video without
+    prequestions, only 16.5% of them did not initiate playback. In log odds, the decreased likelihood
+    of initiating playback when a student saw prequestions, compared with control, had a modal estimate
+    of −0.42 (95% HDI = [−0.70, −0.14]).
+  source_location: Student Behavior, p. 9
+- id: video-amount-viewed
+  sample:
+    value: 1571
+    unit: participants
+  comparison_ref: prequestions-vs-control
+  outcome:
+    construct: Amount of the assigned video watched
+    source_language: the amount of videos watched
+    measure: Logged playback
+    scale: percent of the video viewed
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the video assignment
+  result:
+    measure_type: mean_difference
+    unit: percentage points of the video viewed
+    ci_lower: -8.1
+    ci_upper: -1.9
+    interval_type: credible
+    model: Hierarchical Bayesian mixed-effects model (brms), condition effect overall and by class, random
+      intercepts for participants within classes; 95% highest density interval
+    descriptives: 64.5% of the video watched after prequestions vs 69.2% without; estimated difference
+      mode printed as 4.9%
+    interpretation: Less of the video watched after prequestions, as preregistered before Waves 3 and
+      4.
+    note: The mode is printed without a minus sign (4.9%) beside an interval of -8.1% to -1.9%, so it
+      is kept in descriptives rather than given a sign here.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: students watched about 64.5% of the videos when pre- ceded by prequestions but watched
+    69.2% of the control videos when there were no prequestions, estimated difference mode = 4.9%, 95%
+    highest density interval (HDI) = [−8.1%, −1.9%].
+  source_location: Student Behavior, p. 9
+- id: video-amount-viewed-starters
+  sample:
+    value: 1571
+    unit: participants
+  comparison_ref: prequestions-vs-control
+  outcome:
+    construct: Amount of the assigned video watched
+    source_language: the amount of videos watched
+    measure: Logged playback
+    scale: percent of the video viewed
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the video assignment
+  result:
+    measure_type: mean_difference
+    estimate: -1.23
+    unit: percentage points of the video viewed
+    ci_lower: -4.2
+    ci_upper: 1.7
+    interval_type: credible
+    model: Hierarchical Bayesian mixed-effects model (brms), condition effect overall and by class, random
+      intercepts for participants within classes; 95% highest density interval
+    descriptives: 83.4% after prequestions vs 85.7% without
+    interpretation: Exploratory. Among students who started both videos, not credibly different from zero.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 'The sample recorded is the whole study: the number of students who started both
+    videos is not printed, only their share, 69.3% of the sample.'
+  source_quote: students still watched directionally less of the videos following prequestions (83.4%)
+    than the control video (with no prequestions; 85.7%), although this difference is not credibly different
+    from zero (difference mode =−1.23%, 95% HDI = [−4.2%, 1.7%]).
+  source_location: Student Behavior, p. 10
+- id: assignment-completion
+  sample:
+    value: 1571
+    unit: participants
+  comparison_ref: prequestions-vs-control
+  outcome:
+    construct: Completing the video assignment
+    source_language: assignment completion
+    measure: Credit earned for confirming the video had been watched
+    scale: percent of participants
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the video assignment
+  result:
+    measure_type: other
+    descriptives: 89.6% with prequestions vs 90.1% without
+    interpretation: The authors report no practical difference; no test is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: there was no practical differ- ence in assignment completion when assignments had prequestions
+    (89.6%) or not (90.1%).
+  source_location: Treatment Characteristics, p. 9
+- id: learning-by-prequestion-score
+  sample:
+    value: 1571
+    unit: participants
+  comparison_ref: prequestions-vs-control
+  outcome:
+    construct: Change in the prequestion effect with the student's own prequestion score
+    source_language: the student’s score on prequestions
+    measure: The prequestions themselves (at least four per video), unchanged, on a graded exam, quiz
+      or test
+    scale: proportion of items correct; model estimates in log odds
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: graded class test, on average 11.7 days (SD 9.7) after the video assignments were due
+    offset:
+      value: 11.7
+      unit: days
+      from: due dates of the two video assignments (mean over classes)
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.8
+    unit: log odds
+    ci_lower: 0.45
+    ci_upper: 1.13
+    interval_type: credible
+    model: Hierarchical Bayesian mixed-effects model (brms), condition effect overall and by class, random
+      intercepts for participants within classes; 95% highest density interval
+    interpretation: 'Exploratory. Credible: students with fewer prequestions correct gained less. The
+      class average on prequestions did not moderate the effect.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Answering the prequestions correctly, however, was a strong moderator of the prequestion
+    effect (interaction effect in log odds = 0.80, 95% HDI = [0.45, 1.13]).
+  source_location: Student Learning, pp. 10-13; Appendix E
+- id: learning-by-test-difficulty
+  sample:
+    value: 1571
+    unit: participants
+  comparison_ref: prequestions-vs-control
+  outcome:
+    construct: Change in the prequestion effect with how well the class did on the delayed test items
+    source_language: the difficulty of questions on the delayed assessment
+    measure: The prequestions themselves (at least four per video), unchanged, on a graded exam, quiz
+      or test
+    scale: proportion of items correct; model estimates in log odds
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: graded class test, on average 11.7 days (SD 9.7) after the video assignments were due
+    offset:
+      value: 11.7
+      unit: days
+      from: due dates of the two video assignments (mean over classes)
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.74
+    unit: log odds
+    ci_lower: 0.14
+    ci_upper: 1.37
+    interval_type: credible
+    model: Hierarchical Bayesian mixed-effects model (brms), condition effect overall and by class, random
+      intercepts for participants within classes; 95% highest density interval
+    interpretation: 'Exploratory. Credible: larger benefit where the class scored higher on the delayed
+      items.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: (interaction effect in log odds = 0.74, 95% HDI = [0.14, 1.37])
+  source_location: Student Learning, pp. 10-13; Appendix E
+- id: learning-by-prior-grade
+  sample:
+    value: 1571
+    unit: participants
+  comparison_ref: prequestions-vs-control
+  outcome:
+    construct: Change in the prequestion effect with the student's course grade before the study
+    source_language: grade standing prior to the study
+    measure: The prequestions themselves (at least four per video), unchanged, on a graded exam, quiz
+      or test
+    scale: proportion of items correct; model estimates in log odds
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: graded class test, on average 11.7 days (SD 9.7) after the video assignments were due
+    offset:
+      value: 11.7
+      unit: days
+      from: due dates of the two video assignments (mean over classes)
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.43
+    unit: log odds
+    ci_lower: -0.07
+    ci_upper: 0.94
+    interval_type: credible
+    model: Hierarchical Bayesian mixed-effects model (brms), condition effect overall and by class, random
+      intercepts for participants within classes; 95% highest density interval
+    interpretation: Exploratory. Not credibly different from zero.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Students with higher grade standing prior to the study tended to beneﬁt more from prequestions
+    (interaction effect in log odds = 0.43), but this interaction was not credibly different from zero
+    (95% HDI = [−0.07, 0.94]).
+  source_location: Student Learning, pp. 10-13; Appendix E
+- id: learning-by-delay
+  sample:
+    value: 1571
+    unit: participants
+  comparison_ref: prequestions-vs-control
+  outcome:
+    construct: Change in the prequestion effect with days between the assignment and the test
+    source_language: the number of days between the assignment and the exam date
+    measure: The prequestions themselves (at least four per video), unchanged, on a graded exam, quiz
+      or test
+    scale: proportion of items correct; model estimates in log odds
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: graded class test, on average 11.7 days (SD 9.7) after the video assignments were due
+    offset:
+      value: 11.7
+      unit: days
+      from: due dates of the two video assignments (mean over classes)
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.33
+    unit: log odds
+    ci_lower: -0.17
+    ci_upper: 0.8
+    interval_type: credible
+    model: Hierarchical Bayesian mixed-effects model (brms), condition effect overall and by class, random
+      intercepts for participants within classes; 95% highest density interval
+    interpretation: Exploratory. Not credibly different from zero.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: '* Days between assignment and exama 0.33 [−0.17, 0.80]'
+  source_location: Appendix E
+- id: learning-by-other-assessments
+  sample:
+    value: 1571
+    unit: participants
+  comparison_ref: prequestions-vs-control
+  outcome:
+    construct: Change in the prequestion effect with the number of other assessments in the course
+    source_language: the number of other assessments in the course
+    measure: The prequestions themselves (at least four per video), unchanged, on a graded exam, quiz
+      or test
+    scale: proportion of items correct; model estimates in log odds
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: graded class test, on average 11.7 days (SD 9.7) after the video assignments were due
+    offset:
+      value: 11.7
+      unit: days
+      from: due dates of the two video assignments (mean over classes)
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.005
+    unit: log odds
+    ci_lower: -0.56
+    ci_upper: 0.52
+    interval_type: credible
+    model: Hierarchical Bayesian mixed-effects model (brms), condition effect overall and by class, random
+      intercepts for participants within classes; 95% highest density interval
+    interpretation: Exploratory. Not credibly different from zero.
+    note: Appendix E prints the same estimate as -0.05.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: (interaction estimate in log odds = −0.005, 95% HDI = [−0.56, 0.52])
+  source_location: Student Learning, pp. 10-13; Appendix E
+- id: learning-by-middle-school
+  sample:
+    value: 1571
+    unit: participants
+  comparison_ref: prequestions-vs-control
+  outcome:
+    construct: Change in the prequestion effect with middle school level
+    source_language: academic level
+    measure: The prequestions themselves (at least four per video), unchanged, on a graded exam, quiz
+      or test
+    scale: proportion of items correct; model estimates in log odds
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: graded class test, on average 11.7 days (SD 9.7) after the video assignments were due
+    offset:
+      value: 11.7
+      unit: days
+      from: due dates of the two video assignments (mean over classes)
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.13
+    unit: log odds
+    ci_lower: -0.28
+    ci_upper: 0.53
+    interval_type: credible
+    model: Hierarchical Bayesian mixed-effects model (brms), condition effect overall and by class, random
+      intercepts for participants within classes; 95% highest density interval
+    interpretation: Exploratory. Not credibly different from zero.
+    note: The article does not name the reference level; college is the level with no row of its own.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: '* Grade level: middle schoola 0.13 [−0.28, 0.53]'
+  source_location: Appendix E
+- id: learning-by-high-school
+  sample:
+    value: 1571
+    unit: participants
+  comparison_ref: prequestions-vs-control
+  outcome:
+    construct: Change in the prequestion effect with high school level
+    source_language: academic level
+    measure: The prequestions themselves (at least four per video), unchanged, on a graded exam, quiz
+      or test
+    scale: proportion of items correct; model estimates in log odds
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: graded class test, on average 11.7 days (SD 9.7) after the video assignments were due
+    offset:
+      value: 11.7
+      unit: days
+      from: due dates of the two video assignments (mean over classes)
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.23
+    unit: log odds
+    ci_lower: -0.59
+    ci_upper: 0.08
+    interval_type: credible
+    model: Hierarchical Bayesian mixed-effects model (brms), condition effect overall and by class, random
+      intercepts for participants within classes; 95% highest density interval
+    interpretation: Exploratory. Not credibly different from zero.
+    note: The article does not name the reference level; college is the level with no row of its own.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: '* Grade level: high schoola −0.23 [−0.59, 0.08]'
+  source_location: Appendix E
+- id: learning-by-percent-viewed
+  sample:
+    value: 1571
+    unit: participants
+  comparison_ref: prequestions-vs-control
+  outcome:
+    construct: Change in the prequestion effect with the percentage of the video viewed
+    source_language: the percent of video viewed
+    measure: The prequestions themselves (at least four per video), unchanged, on a graded exam, quiz
+      or test
+    scale: proportion of items correct; model estimates in log odds
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: graded class test, on average 11.7 days (SD 9.7) after the video assignments were due
+    offset:
+      value: 11.7
+      unit: days
+      from: due dates of the two video assignments (mean over classes)
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.044
+    unit: log odds
+    ci_lower: -0.21
+    ci_upper: 0.3
+    interval_type: credible
+    model: Hierarchical Bayesian mixed-effects model (brms), condition effect overall and by class, random
+      intercepts for participants within classes; 95% highest density interval
+    interpretation: Exploratory. Not credibly different from zero. The authors read this as evidence that
+      the effect does not rely on more attention to the video.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: (interaction effect in log odds = 0.044, 95% HDI = [−0.21, 0.30])
+  source_location: Student Learning, pp. 10-13; Appendix E
+- id: video-start-by-prequestion-score
+  sample:
+    value: 1571
+    unit: participants
+  comparison_ref: prequestions-vs-control
+  outcome:
+    construct: Change in the prequestion effect on starting the video with the student's own prequestion
+      score
+    source_language: initiate video playback
+    measure: Logged start of playback of the assigned video
+    scale: started or not; model estimates in log odds
+    direction: contextual
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the video assignment
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.84
+    unit: log odds
+    ci_lower: 0.34
+    ci_upper: 1.36
+    interval_type: credible
+    model: Hierarchical Bayesian mixed-effects model (brms), condition effect overall and by class, random
+      intercepts for participants within classes; 95% highest density interval
+    interpretation: Exploratory. Credible when estimated over the whole sample only.
+    note: With class-level interaction terms the estimate is 0.56, 95% HDI -0.11 to 1.12, not credibly
+      different from zero.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: (interaction term in log odds = 0.84, 95% HDI = [0.34, 1.36])
+  source_location: Student Behavior, p. 10; Appendix E
+- id: coding-agreement
+  sample:
+    value: 10
+    unit: items
+  comparison_ref: coding
+  outcome:
+    construct: Agreement in coding the videos and questions
+    source_language: interrater agreement
+    measure: Exact matches on seven binary properties of 10 randomly chosen videos and their 48 questions
+    scale: percent agreement
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: coding of materials
+  result:
+    measure_type: reliability
+    estimate: 91
+    reliability:
+      statistic: percent_agreement
+      over: raters
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The sample counted is the 10 videos.
+  source_quote: number of exact coding matches (n = 306) divided by the number of coding opportunities
+    (n = 336) for the seven binary coded variables. This agreement was high at 91%.
+  source_location: Method, Coding, p. 8
+
+not_yet_extracted:
+- 'Other exploratory moderators in Appendix E, none credible: video length, timing of prequestions in
+  the video, time spent answering them, answers not directly given, memorisation, prequestion difficulty,
+  course in major, submission time, click events, starting playback.'
+- 'Class-level estimates (Figure 4): smallest median odds ratio 1.08, largest 1.56.'
+- 'Effect of exposure order on learning: none (-0.001 log odds, 95% HDI -0.21 to 0.22).'
+- 'Students who did not start the video after prequestions: 66.8% on prequestioned items vs 64.8% on control
+  items.'

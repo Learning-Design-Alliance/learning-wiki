@@ -67,7 +67,7 @@ Controlled experiment in an artificial language: all subjects received identical
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does second-language practice carry over to skills and tasks other than the one practised?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **5 distinct studies** (2 review, 1 causal, 1 theoretical, 1 design), `q2`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does second-language practice carry over to skills and tasks other than the one practised?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **6 distinct studies** (2 review, 2 causal, 1 theoretical, 1 design), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -76,6 +76,7 @@ Controlled experiment in an artificial language: all subjects received identical
 | [Yingli Wang 2008](https://doi.org/10.5539/elt.v1n1p83) | q2 · review · r2 | i? | [Task rehearsal improves fluency and complexity on the repeated task but does not transfer ](task-repetition-fluency-complexity-same-task-only.md) (supports) |
 | [Joshua Wedlock & Christopher Binnie 2025](https://doi.org/10.55593/ej.29115a5) | q2 · theoretical · r2 | i? | [Structured repetition gains in fluency depend on repeating the same task](structured-repetition-fluency-task-specific.md) (supports) |
 | [Rafael Zaccaron 2019](https://doi.org/10.15448/2178-3640.2019.2.32988) | q2 · design · r1 | i? | [Studies of task repetition in second-language speaking report better fluency, and repeatin](immediate-repetition-benefits-oral-performance.md) (qualifies); [Lynch and Maclean's carousel task showed immediate repetition benefits in pronunciation, v](carousel-task-immediate-repetition-benefits.md) (qualifies); [Across repetition cycles, attention can shift from message meaning to linguistic form, ena](attention-shift-meaning-to-form-over-cycles.md) (qualifies) |
+| [Bill VanPatten and Teresa Cadierno 1993](https://doi.org/10.1017/s0272263100011979) | q3 · causal · r? | i? | [Traditional form-focused instruction produces significant gains in production but not in c](traditional-instruction-gains-production-only.md) (supports); [Processing instruction produces significant gains in both sentence-level comprehension and](processing-instruction-gains-comprehension-and-production.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

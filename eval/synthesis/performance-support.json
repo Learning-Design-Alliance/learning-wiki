@@ -37,6 +37,50 @@
         [
           "ai-practice-improved-writing-skill-persisted-one-day",
           "-"
+        ],
+        [
+          "gpt-base-harms-unassisted-exam-performance",
+          "~"
+        ],
+        [
+          "ai-assistance-peer-feedback-overreliance",
+          "+"
+        ],
+        [
+          "gpt-hints-programming-reliance",
+          "+"
+        ],
+        [
+          "exam-environment-moderates-genai-learning-effects",
+          "~"
+        ],
+        [
+          "ai-assisted-performance-no-unassisted-transfer",
+          "~"
+        ],
+        [
+          "prior-genai-use-poorer-unaided-reasoning",
+          "~"
+        ],
+        [
+          "delayed-final-exam-directional-nonconfirmatory",
+          "-"
+        ],
+        [
+          "chatgpt-unrestricted-lower-delayed-retention-rct",
+          "+"
+        ],
+        [
+          "genai-learning-gain-persists-one-week",
+          "-"
+        ],
+        [
+          "genai-supported-performance-independent-divergence",
+          "~"
+        ],
+        [
+          "offloading-mediation-lower-independent-hot",
+          "~"
         ]
       ]
     }

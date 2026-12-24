@@ -43,8 +43,11 @@ Quasi-experiment in a National K-12 Schoolteacher Online Training Project in Chi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Online students taught discussion strategies and post labels wrote more Phase I and II posts than a non-randomised comparison section, with no significant difference in Phases III to V](intervention-raises-phases-i-ii-not-iii-v.md) — the general claim this finding bears on, with the studies behind it
+
+- [Teaching presence is moderately positively correlated with actual learning in online and blended courses (r = .353)](teaching-presence-moderate-correlation-actual-learning.md) — the general claim this finding bears on, with the studies behind it
 - [With facilitating feedback, cognitive engagement levels of original postings increased over time, while they gradually declined without it](feedback-cognitive-engagement-trajectory-over-time.md) — a narrower finding that bears on this claim
 - [Cognitive engagement levels of replying postings were consistently higher in the feedback group than the control group](feedback-higher-cognitive-engagement-replying-postings.md) — related
 - [Facilitating feedback did not significantly change the quantity of discussion postings](feedback-no-significant-difference-posting-quantity.md) — related

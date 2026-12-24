@@ -69,5 +69,5 @@ Repeated measures ANOVA on the theoretical test scores, with the Greenhouse-Geis
 - [The virtual and traditional groups did not differ significantly in GPA, age or sex at baseline](groups-matched-gpa-age-sex-baseline.md) — related
 - [Combined virtual-simulation and jaw-model training yields higher second theoretical examination scores than either method alone, with Group V-J best](combined-training-higher-second-theoretical-scores.md) — related
 - [Combined virtual-then-jaw (V-J) training yields higher second theoretical examination scores than single-method training in preclinical implant education](vj-combined-training-higher-second-theory-scores.md) — related
-- [PBL methods produce significantly better knowledge scores than traditional teaching among dental students (pooled MD 4.15)](pbl-improves-knowledge-scores.md) — related
+- [Across four studies of dental students, knowledge scores averaged higher with PBL than with traditional teaching (pooled mean difference 4.15), but the printed range of -0.35 to 8.65 includes zero](pbl-improves-knowledge-scores.md) — related
 - [Combining virtual simulation with jaw-model training improves second theoretical examination scores in undergraduate periodontal training compared with either method alone](combined-vr-jaw-training-improves-theoretical-scores.md) — related

@@ -63,8 +63,9 @@ Univariate repeated-measures ANOVA results table for the witnessed violence fact
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SEL programs reduce conduct problems and emotional distress by small amounts](sel-programs-reduce-behavior-problems-distress.md) — the general claim this finding bears on, with the studies behind it
 - [The emoTIC programme produced its largest effects on self-esteem and emotional symptoms (partial η² between .12 and .15) relative to other outcomes.](emotic-largest-effects-self-esteem-emotional-symptoms.md) — related
 - [The socio-emotional program significantly improved emotional intelligence (EQ-i total, partial η² = 0.57) in third-grade students](socio-emotional-program-improved-eq-i-emotional-intelligence.md) — related
 - [Third-grade students' self-reported social skills (MESSY total scale, partial η² = 0.59) improved significantly with the socio-emotional program](socio-emotional-program-improved-messy-social-skills.md) — related

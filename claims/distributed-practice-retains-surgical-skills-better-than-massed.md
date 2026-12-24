@@ -41,6 +41,28 @@ The review's synthesis across the spacing studies it includes, stating distribut
 
 > "Multiple studies have shown that distributed practice (i.e., with regular, spaced training sessions) is significantly better than massed practice (i.e., where all training sessions are completed in one sitting) in terms of retention of surgical skills[26,37-47]."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does spreading out practice help clinical and other hands-on skills more than practising in one block?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **13 distinct studies** (7 review, 5 causal, 1 quant-synthesis), `q1`–`q3`, 1 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [de Andres Crespo M 2025](https://doi.org/10.1097/js9.0000000000002313) | q2 · review · r2 | i? | this claim |
+| [Fahl Jan Torge 2023](https://doi.org/10.1186/s12909-023-04046-1) | q2 · review · r3 | i? | [Spaced VR simulator training yields better performance and faster skill acquisition than m](spaced-vr-training-superior-to-massed-surgical-psychomotor.md) (supports); [No difference in bronchoscopy skill test scores between one-day spaced and weekly distribu](bjerrum-no-difference-one-day-vs-weekly-spaced-bronoscopy.md) (qualifies) |
+| [Martinengo L 2024](https://doi.org/10.2196/57760) | q3 · quant-synthesis · r2 | i3 | [Spaced digital simulation produces a large improvement in learners' skills compared with m](spaced-digital-simulation-large-skill-gain-over-massed.md) (supports) |
+| [Lee Hyeon-Ji 2026](https://doi.org/10.1186/s12909-026-09538-4) | q3 · review · r2 | i? | [Spaced CPR training is associated with improved skill retention compared with single-sessi](spaced-cpr-training-improves-retention.md) (supports) |
+| [Teo Wendy Z. W. 2021](https://doi.org/10.1038/s41598-021-82419-6) | q3 · causal · r2 | i? | [Spaced learning produces higher microsurgical suturing scores than mass learning at 1 mont](spaced-learning-better-1-month-microsurgery-retention.md) (supports) |
+| [Glevitzky 2026](https://doi.org/10.1038/s41598-026-62235-6) | q2 · causal · r1 | i? | [Distributed preclinical practice is associated with higher plaque-removal effectiveness th](distributed-preclinical-training-higher-esp.md) (supports) |
+| [Soderstrom 2015](https://doi.org/10.1177/1745691615569000) | q2 · review · r2 | i? | [Massed practice supports quicker acquisition but distributed practice yields better long-t](distributed-practice-motor-learning-performance-dissociation.md) (supports) |
+| [Vieira Lais Meirelles Nicoliello 2022](https://doi.org/10.36416/1806-3756/e20210361) | q3 · review · r2 | i? | [No difference in bronchoscopy skill test scores between one-day spaced and weekly distribu](bjerrum-no-difference-one-day-vs-weekly-spaced-bronoscopy.md) (qualifies) |
+| [Bjerrum Anne Sofie 2016](https://doi.org/10.3402/meo.v21.30517) | q3 · causal · r2 | i? | [No difference in bronchoscopy skill test scores between one-day spaced and weekly distribu](bjerrum-no-difference-one-day-vs-weekly-spaced-bronoscopy.md) (qualifies) |
+| [Dormegny Lea 2024](https://doi.org/10.1186/s12909-024-06245-w) | q2 · review · r2 | i? | [Concentrated high-duration virtual reality training (>30 h over several weeks) was associa](concentrated-vrs-training-reduces-complications.md) (qualifies) |
+| [Kim T. Edward 2019](https://doi.org/10.4097/kja.d.18.00317) | q2 · review · r2 | i? | [Spaced (distributed) practice sessions produced better retention of technical skills than ](spaced-practice-better-retention-than-massed.md) (supports) |
+| [Tang Diana Hai Yen 2024](https://doi.org/10.1007/s00464-023-10522-y) | q3 · causal · r2 | i? | [Shorter intervals (1–2 days) between proficiency-based laparoscopy simulator training sess](short-versus-long-intervals-no-difference-time-to-proficiency.md) (qualifies) |
+| [Amabile Amy H. 2021](https://doi.org/10.1186/s12909-021-02925-z) | q1 · causal · r1 | i? | [Massed instruction may potentiate learning in certain circumstances, particularly those in](massed-learning-motor-learning-circumstances.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -62,7 +62,10 @@ Authors' Discussion interpretation of the interview findings: for admiral nurses
 
 ## Discussion
 
-
 ## Related Claims
+
+- [People trained to pass on MECC training feel readier to deliver it when it fits their role and strategic goals, and are less motivated by goals imposed on them](preparedness-role-goals-mecc-cascade.md) — the general claim this finding bears on, with the studies behind it
+
+- [After train-the-trainer workshops, 44% of attendees reported scheduled or actual implementation of research mentor training at their institutions (58% responding)](rmt-implementation-forty-four-percent.md) — the general claim this finding bears on, with the studies behind it
 - [After train-the-trainer workshops in START for 173 clinicians, 40 answered the one-year follow-up survey and 16 of them had trained colleagues](start-train-the-trainer-cascade-reach.md) — related
 - [In three areas where attendees had trained colleagues no carers received START, with set-up time, staffing shortfalls and competing service priorities cited as barriers](start-implementation-barriers-time-and-resources.md) — related

@@ -43,7 +43,8 @@ The review reports the Wagner and Valtin (2003) comparison of graded versus verb
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review reports one experiment with 161 girls in grades 7 to 9 in which intrinsic motivation rose with comments only, and grades alone gave less favourable motivational outcomes than comments](grades-versus-comments-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Abolishing grades in elementary schools showed no statistically significant effects on achievement, self-concepts, anxiety, joy of learning, well-being, or classroom climate by end of Grade 3, except math interest](lpf-trial-no-effects-except-math-interest.md) — related
 - [Changes in mathematics self-concept and interest are independent of prior achievement and do not predict later achievement](motivation-changes-independent-of-achievement.md) — related

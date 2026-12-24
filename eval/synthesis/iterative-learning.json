@@ -41,6 +41,50 @@
         [
           "ai-feedback-progress-motivates-revision",
           "+"
+        ],
+        [
+          "group-cycle-interactions-formative-outcomes",
+          "~"
+        ],
+        [
+          "chatgpt-greater-essay-score-improvement",
+          "~"
+        ],
+        [
+          "comparison-cycles-reflection-sophistication",
+          "~"
+        ],
+        [
+          "online-peer-feedback-improves-argumentative-essay-quality",
+          "+"
+        ],
+        [
+          "drafts-improved-significantly-raters-scores",
+          "+"
+        ],
+        [
+          "significant-pre-post-improvements-both-feedback-groups",
+          "+"
+        ],
+        [
+          "iterative-peer-review-improves-video-quality",
+          "+"
+        ],
+        [
+          "ai-and-teacher-feedback-beat-control-revised-essay-quality",
+          "+"
+        ],
+        [
+          "checking-feedback-raises-next-submission-score-probability",
+          "~"
+        ],
+        [
+          "editor-errors-increased-in-revised-drafts",
+          "-"
+        ],
+        [
+          "baseline-post-feedback-gains-near-zero-no-condition-differences",
+          "-"
         ]
       ]
     }

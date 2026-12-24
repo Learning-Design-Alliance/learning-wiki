@@ -44,8 +44,9 @@ Null findings from the meta-analysis of K = 69 studies: the review reports no su
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Five of six investigated linguistic task characteristics (position of the unknown, schematic structure, irrelevant information, realistic considerations, lexical consistency) are associated with elementary schoolers' word problem-solving performance](linguistic-task-characteristics-associated-word-problem-solving.md) — related
 - [Elementary school-aged children especially struggle with word problems requiring realistic considerations or multiple operations, containing lexical inconsistency, or with the unknown in the first position](hardest-word-problem-characteristics-elementary.md) — related
 - [Number of operations is the numerical task characteristic associated with elementary schoolers' word problem-solving, with multi-step problems harder than single-step](number-of-operations-associated-word-problem-solving.md) — related

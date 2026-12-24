@@ -57,6 +57,120 @@
         [
           "bimodal-captioned-input-improves-segmentation",
           "+"
+        ],
+        [
+          "ai-mode-outperformed-ait-mode-music-theory",
+          "+"
+        ],
+        [
+          "redundant-onscreen-text-spoken-tutoring-dialog-nonsignificant",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "audio-visual-outperforms-audio-only-at-speed",
+      "question": "Do learners understand spoken material better with pictures or video than from audio alone?",
+      "members": [
+        [
+          "immersive-training-comprehension-stability",
+          "+"
+        ],
+        [
+          "av-sentence-recognition-exceeds-auditory-alone-ci-children",
+          "+"
+        ],
+        [
+          "video-beats-audio-listening-gain",
+          "+"
+        ],
+        [
+          "audiovisual-listening-instruction-immediate-posttest-advantage",
+          "~"
+        ],
+        [
+          "audio-outperforms-video-efl-listening-test",
+          "-"
+        ],
+        [
+          "instructor-visuals-impair-lecture-comprehension",
+          "-"
+        ],
+        [
+          "year6-auditory-only-transfer-advantage-magnetism",
+          "-"
+        ],
+        [
+          "wondershare-quizcreator-multimedia-higher-posttest-listening",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "learning-ability-does-not-decline-with-age",
+      "question": "Can older learners learn a new language as well as younger ones, and what teaching suits them?",
+      "members": [
+        [
+          "no-evidence-older-adults-cannot-learn-language",
+          "+"
+        ],
+        [
+          "adults-faster-early-stage-language-learning",
+          "+"
+        ],
+        [
+          "adults-find-pronunciation-harder-than-children",
+          "~"
+        ],
+        [
+          "rote-drills-disadvantage-older-learners",
+          "~"
+        ],
+        [
+          "l1-transfer-efficient-until-outgrown",
+          "~"
+        ],
+        [
+          "older-beginners-excluded-from-standard-adl-esl",
+          "~"
+        ],
+        [
+          "modifications-essential-for-vulnerable-learners",
+          "~"
+        ],
+        [
+          "no-age-differences-process-based-training-gains",
+          "+"
+        ],
+        [
+          "cbat-generalisation-smaller-older-hearing-impaired",
+          "~"
+        ],
+        [
+          "older-adults-no-learning-gain-cscl-concept-maps",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "short-term-green-exposure-restores-attention-12-of-14",
+      "question": "Do green views or time in natural surroundings help learners concentrate?",
+      "members": [
+        [
+          "green-exposure-secondary-school-attention",
+          "+"
+        ],
+        [
+          "daylight-green-views-benefit-students",
+          "+"
+        ],
+        [
+          "physical-environment-affects-learning",
+          "+"
+        ],
+        [
+          "no-cognitive-performance-difference-natural-classroom-d2",
+          "-"
         ]
       ]
     }

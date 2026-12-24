@@ -43,7 +43,8 @@ One-year follow-up assessment by the original examiner in the randomized control
 
 ## Discussion
 
-
 ## Related Claims
-- [Residents trained with rapid cycle deliberate practice scored higher right after training but lost more skill over one year than traditionally taught residents, ending at the same level](rcdp-greater-skill-decay-than-ttm.md) — related
+
+- [Neither RCDP nor TRD is meaningfully better than the other for improving teamwork knowledge or team performance in interprofessional pediatric emergency department simulation training](rcdp-vs-trd-no-meaningful-difference.md) — the general claim this finding bears on, with the studies behind it
+- [In one randomized trial, skill declined more after rapid cycle deliberate practice than after traditional training](rcdp-greater-skill-decay-than-ttm.md) — related
 - [RCDP training yields significantly higher immediate post-training forceps operation scores than traditional teaching among G&O residents](rcdp-higher-immediate-forceps-scores.md) — related

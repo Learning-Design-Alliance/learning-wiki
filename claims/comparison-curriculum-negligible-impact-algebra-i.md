@@ -48,4 +48,4 @@ Year-long trial in 57 Massachusetts public schools with 77 teachers, randomly as
 ## Related Claims
 - [In Algebra I classes given worked-example pairs to compare, more total time with the materials was associated with higher conceptual and flexibility knowledge, but not reliably with procedural knowledge or a standardized test](dosage-improves-conceptual-flexibility-knowledge.md) — related
 - [Algebra assignments pairing worked examples with practice problems showed no reliable overall gain over problem-only assignments, with a non-significant trend toward better procedural scores in high-minority classrooms](example-based-assignments-high-minority-classrooms-procedural-gains.md) — related
-- [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](worked-examples-with-practice-improve-transfer.md) — a broader claim this one bears on
+- [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](worked-examples-with-practice-improve-transfer.md) — a broader claim this one bears on

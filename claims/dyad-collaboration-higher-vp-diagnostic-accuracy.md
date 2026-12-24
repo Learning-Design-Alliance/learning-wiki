@@ -44,6 +44,7 @@ Comparison of 45 dyads (90 students) with 47 individual learners across 270 virt
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Group settings and guidelines each promoted calibration accuracy and achievement in a high school biology factorial experiment](group-settings-and-guidelines-promote-calibration.md) — the general claim this finding bears on, with the studies behind it
 - [Integrating a collaboration tool directly into a virtual patient platform does not impair system usability compared to individual learning](integrated-collaboration-tool-no-usability-impairment.md) — related

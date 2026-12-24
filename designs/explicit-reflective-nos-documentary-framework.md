@@ -39,7 +39,7 @@ The study uses an explicit-reflective pedagogical framework in which NOS aspects
 - Understanding that scientific knowledge is tentative, empirically-based, subjective, and creative, and that observations and inferences differ
 
 ### Claims
-- [Documentary Instruction Improves Four Nos Themes](../claims/documentary-instruction-improves-four-nos-themes.md) [+M]
+- [Documentary Instruction Improves Four Nos Themes](../claims/documentary-instruction-improves-four-nos-themes.md) [+W]
 - [Posttest Between Group Differences Four Themes](../claims/posttest-between-group-differences-four-themes.md) [+M]
 
 ## Sequence

@@ -46,5 +46,5 @@ Student focus groups identified source of feedback as a theme: "Students felt re
 
 ## Related Claims
 - [Similarity between AI and peer feedback reassured students and increased their confidence in peer response](similarity-between-ai-and-peer-feedback-reassuring.md) — related
-- [AI and peer feedback differed in complementary ways: AI gave general, rubric-driven, actionable feedback while peers gave more specific, contextual feedback](ai-and-peer-feedback-complementary.md) — related
+- [In one study, students often described AI feedback as generic and peer feedback as more specific, contextual and supportive](ai-and-peer-feedback-complementary.md) — related
 - [Receptive, thoroughly engaged examiners perceived their judgements of subsequent performances as more aligned with the expected standard after effective benchmarking](engaged-benchmarking-improves-perceived-subsequent-alignment.md) — related

@@ -43,10 +43,11 @@ Quasi-experimental comparison of two randomly selected university sections (n = 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Syntax](../learner-variables/syntax.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [IEGI students significantly outperformed DEGI students in oral production of English tenses one week after treatment](iegi-outperforms-degi-oral-production.md) — the general claim this finding bears on, with the studies behind it
 - [Inductive grammar teaching produced significantly higher post-test grammar achievement than deductive teaching among Jordanian elementary-stage EFL students](inductive-beats-deductive-grammar-elementary-jordan.md) — related
 - [The literature review of a comparative grammar-teaching study concludes the inductive method has proved effective in most reviewed university- and school-level cases, whereas the deductive method has not](review-inductive-effective-most-cases.md) — a broader claim this one bears on

@@ -44,10 +44,11 @@ Prior observational analysis of group formation strategies in the CmC course (ci
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review reports more benefits for heterogeneously than for homogeneously formed teams, but two controlled studies in college biology detected no overall difference in learning](heterogeneous-teams-more-benefits-than-homogeneous.md) — the general claim this finding bears on, with the studies behind it
 - [Between- or within-class homogeneous ability grouping has a small negative effect on low-ability primary students but no effect on other students](homogeneous-ability-grouping-negative-low-ability.md) — reports the opposite
 - [Homogeneous grouping for reading instruction and heterogeneous grouping for discussion groups each serve distinct purposes](mixed-homogeneous-heterogeneous-grouping.md) — related
 - [Groups outperform individuals when devising creative solutions to real-world complex problems](groups-outperform-individuals-complex-problem-creativity.md) — related
-- [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](collaborative-situations-often-fail-productive.md) — a broader claim this one bears on
+- [One presentation asserts, without data, that collaborative situations often fail to be productive](collaborative-situations-often-fail-productive.md) — a broader claim this one bears on
 - [In reciprocal teaching, mixed-ability groups gained less in individual achievement than high-ability groups but more than middle- and low-ability groups](heterogeneous-group-second-rank-gains.md) — related

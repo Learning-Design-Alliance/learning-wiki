@@ -1,0 +1,158 @@
+{
+  "principle": "patterns/evidence-informed-inquiry-cycle",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "ebp-teaching-large-effects-total-test-scores-some-studies",
+      "question": "Does a course in finding and using evidence raise scores on tests of evidence knowledge and skill?",
+      "members": [
+        [
+          "ebm-course-raises-all-three-test-scores",
+          "+"
+        ],
+        [
+          "ebp-short-course-improves-resident-knowledge-fresno",
+          "+"
+        ],
+        [
+          "ebp-program-interaction-ebp-knowledge-skills",
+          "+"
+        ],
+        [
+          "online-ebp-modules-improve-aft-scores",
+          "+"
+        ],
+        [
+          "west-longitudinal-ebm-curriculum-knowledge-gains",
+          "+"
+        ],
+        [
+          "online-ebm-course-domain-gains",
+          "+"
+        ],
+        [
+          "theory-based-ebp-teaching-knowledge-gains",
+          "+"
+        ],
+        [
+          "elearning-critical-appraisal-knowledge-gain-nurses",
+          "+"
+        ],
+        [
+          "group-time-interaction-ebp-outcomes",
+          "~"
+        ],
+        [
+          "ebd-education-improves-critical-appraisal-dental-students",
+          "~"
+        ],
+        [
+          "single-workshop-no-literature-searching-gain",
+          "-"
+        ],
+        [
+          "ebm-workshop-no-test-score-effect",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "ebp-teaching-small-moderate-effects-skills-behavior-attitudes",
+      "question": "Does teaching the evidence cycle change what people do with evidence and how they feel about it, beyond test scores?",
+      "members": [
+        [
+          "40-hour-ebp-training-improves-all-five-hs-ebp-domains",
+          "+"
+        ],
+        [
+          "web-based-ebp-training-improved-nurse-attitudes",
+          "+"
+        ],
+        [
+          "theory-based-ebp-interventions-small-positive-attitude-effect",
+          "+"
+        ],
+        [
+          "ebp-use-increase-future-use-null",
+          "~"
+        ],
+        [
+          "workshop-increased-cdsr-use-pgy2",
+          "~"
+        ],
+        [
+          "ebm-skills-implementation-six-months",
+          "~"
+        ],
+        [
+          "ebp-skills-gains-fluctuations",
+          "~"
+        ],
+        [
+          "e-ebm-attitudes-mostly-unchanged",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "bl-vs-dl-no-competency-difference-berlin",
+      "question": "Does online, blended or flipped teaching of evidence-based practice beat lectures on tested skill?",
+      "members": [
+        [
+          "blended-vs-didactic-ebm-berlin-no-difference",
+          "+"
+        ],
+        [
+          "elearning-ebm-knowledge-gain-not-significant-vs-lectures",
+          "+"
+        ],
+        [
+          "computer-based-ebm-teaching-equivalent-knowledge-gains",
+          "+"
+        ],
+        [
+          "fresno-test-higher-flipped-ebm-medical-technology",
+          "-"
+        ],
+        [
+          "blended-learning-higher-knowledge-gain-ebm-course",
+          "-"
+        ],
+        [
+          "effect-size-gradient-ebm-task-complexity",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "modest-search-appraisal-gains",
+      "question": "Which steps of the cycle do learners still do poorly after they have been taught?",
+      "members": [
+        [
+          "question-formulation-weak-nonsignificant-gain",
+          "~"
+        ],
+        [
+          "module-quiz-scores-weaker-on-appraisal-and-mesh",
+          "+"
+        ],
+        [
+          "ebd-secondary-outcomes-acquired-applied-responses",
+          "~"
+        ],
+        [
+          "single-workshop-no-literature-searching-gain",
+          "+"
+        ],
+        [
+          "effect-size-gradient-ebm-task-complexity",
+          "~"
+        ],
+        [
+          "training-impact-higher-evaluation-than-search",
+          "~"
+        ]
+      ]
+    }
+  ]
+}

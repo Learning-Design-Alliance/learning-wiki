@@ -43,8 +43,9 @@ Secondary outcome in the same prospective comparative study: technical skills of
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mental practice improves surgical technical and non-technical performance in the majority of primary studies synthesised in systematic reviews](mp-improves-surgical-performance-majority.md) — the general claim this finding bears on, with the studies behind it
 - [Novice anesthesia residents who were assigned repeated mental imagery of a cognitive aid scored higher on non-technical skills, but not technical skills, in simulated resuscitation at 6 months than a non-randomised control group](mental-imagery-cognitive-aid-improves-nontechnical-skills-cpr-simulation.md) — related
 - [ACLS skills appeared to decline by 12 months after simulation training in all three training groups, a descriptive trend based on the 11 of 62 trainees still assessed](acls-skill-decline-at-twelve-months.md) — related
 - [Mental imagery training developed epidural anesthesia technical skills as effectively as low-fidelity haptic simulators in novices](mental-imagery-as-effective-as-haptic-simulator.md) — related

@@ -81,8 +81,9 @@ The review reports boundary cases: "interleaving did not help high school studen
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interleaved practice yields lasting learning effects at delayed posttests in spelling and second-language grammar](interleaving-lasting-learning-delayed-posttests.md) — the general claim this finding bears on, with the studies behind it
 - [Doubling the number of same-kind problems worked in one practice session did not raise one-week test scores on a newly learned mathematics procedure](extra-massed-math-practice-no-test-benefit.md) — related
 - [Interleaved practice produces superior long-term retention and transfer compared with blocked practice, despite blocked practice yielding faster gains during training](interleaving-beats-blocking-long-term.md) — a broader claim this one bears on
 - [Standard interleaving of similar volume problems produced no greater final test performance than remote interleaving with dissimilar filler problems](no-advantage-standard-over-remote-interleaving.md) — related

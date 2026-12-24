@@ -43,8 +43,9 @@ Randomised controlled trial in which multi-stage problem-solving scores were com
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — the general claim this finding bears on, with the studies behind it
 - [The electronic voting system showed no consistent effect on short-term multiple-choice knowledge or on multiple-choice retention](evs-no-consistent-mcq-effect.md) — related
 - [Tutorial learning gains occurred regardless of whether the tutorial included the electronic voting system](tutorial-gains-regardless-of-evs.md) — related
 - [Using an electronic voting system in large group lectures produces no difference in topic-related MCQ scores compared with traditional lectures](no-mcq-difference-evs-vs-traditional-lectures.md) — related

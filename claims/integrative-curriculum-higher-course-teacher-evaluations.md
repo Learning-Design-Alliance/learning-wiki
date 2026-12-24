@@ -44,8 +44,9 @@ XY scatter-diagram comparison of Teacher Performance Evaluation Scale ratings (f
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Residents taught with integrated clinical pathways and cases rated the teaching higher for learning interest, disease comprehension and clinical reasoning, but not for research awareness or communication](integrated-teaching-approach-survey-mixed.md) — the general claim this finding bears on, with the studies behind it
 - [TOPSIS multi-criteria analysis ranks the integrative curriculum first over traditional teaching methods on overall course and teacher evaluation](topsis-ranks-integrative-curriculum-first.md) — related
 - [In the same RCT, the experimental group reported higher scores than the control group across all five dimensions of teaching satisfaction (all P < 0.05)](pbl-virtual-simulation-satisfaction-all-dimensions-trauma-orthopedics.md) — related
 - [MDT-CDIO integrated teaching yields higher student satisfaction across all five evaluated dimensions than traditional teaching](mdt-cdio-higher-satisfaction-all-dimensions.md) — related

@@ -43,11 +43,12 @@ Behavioral tasks (delay of gratification and DCCS) in the RCT showed no signific
 
 ## Discussion
 
-
 ## Learner Variables
 - [Executive Function](../learner-variables/executive-function.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Most studies of mindfulness activities with preschool children report some gain in self-regulation or executive function, though about a third of the outcomes tested show none](mindfulness-preschool-sr-ef-efficacy.md) — the general claim this finding bears on, with the studies behind it
 - [The Kindness Curriculum did not selectively improve inhibitory control on the Flanker task](kc-no-selective-inhibitory-control-improvement.md) — related
 - [Baseline social competence and executive functioning moderated treatment effects, with lower-baseline KC children showing larger social competence gains](kc-baseline-functioning-moderates-gains.md) — related
 - [A 12-week mindfulness-based Kindness Curriculum produced greater gains in teacher-rated social competence than a wait-list control in preschool children](kc-greater-gains-teacher-rated-social-competence.md) — related

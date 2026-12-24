@@ -66,7 +66,7 @@ Where the scope itself is unsettled, SAM is the wrong tool and [Design Thinking]
 
 - [Participant feedback in macro cycle one prompted renaming the Administrator standard to Coordinator and reordering the standards](../claims/administrator-renamed-coordinator-feedback.md) [+W]
 - [Design team members reported that a prototyping exercise promoted exchange of ideas for HLC development, and the workshop it was part of seemed to enhance a shared image of the HLC](../claims/prototyping-exercise-promotes-idea-exchange-shared-image.md) [+W]
-- [Scheduled design cycles and peer review most successfully evoked iteration; the resources message and chat sessions were less successful](../claims/scheduled-cycles-and-peer-review-evoked-iteration-most.md) [+W]
+- [In one simulated design task, scheduled design phases prompted more iteration than later e-mails and chat sessions](../claims/scheduled-cycles-and-peer-review-evoked-iteration-most.md) [+W]
 - [Waterfall-like design spaces are inadequate for AIEd because adaptable systems have untestable states](../claims/waterfall-design-inadequate-for-aied.md) [+W]
 - [Experts describe reliance on linear, systematic ID process models as a risk that can suppress rather than foster creative thinking](../claims/linear-id-models-suppress-creativity.md) [+W]
 

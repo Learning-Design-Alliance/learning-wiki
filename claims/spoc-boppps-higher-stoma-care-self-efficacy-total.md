@@ -46,6 +46,8 @@ Self-report electronic questionnaires via Questionnaire Star using the SE-OCNM s
 Problems in the article itself, found on checking this page against it: The baseline age test is misprinted: 25.00 ± 1.18 (n = 16) vs 25.89 ± 1.23 (n = 28) gives t of about 2.4 and p of about 0.02, not t = 0.118, P = 0.907, so the groups probably differed in age.
 
 ## Related Claims
+
+- [Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes](blended-boppps-favorable-subjective-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [NICU nurses trained in stoma care with SPOC + BOPPPS scored higher on a blinded practical skills test than nurses taught by traditional lectures (F = 17.257, P < 0.001)](spoc-boppps-higher-practical-skills-nicu-stoma.md) — related
 - [NICU nurses trained in stoma care with SPOC + BOPPPS scored higher on a theoretical knowledge test than nurses taught by traditional lectures (F = 32.537, P < 0.001)](spoc-boppps-higher-theoretical-knowledge-nicu-stoma.md) — related
 - [NICU nurses trained in stoma care with SPOC + BOPPPS reported higher self-efficacy in clinical assessment, relationships and education, and teamwork than lecture-taught nurses](spoc-boppps-self-efficacy-three-dimensions.md) — related

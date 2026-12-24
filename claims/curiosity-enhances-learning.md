@@ -60,6 +60,22 @@ The review reports the Gruber et al. (2014) fMRI study in which subjects answere
 
 > "When tested later, subjects recalled the faces shown in high curiosity trials better than faces shown on low curiosity trials."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does being curious about an answer improve memory for it, and for other material met at the same time?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **7 distinct studies** (3 associational, 3 causal, 1 review), `q2`–`q3`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Kidd 2015](https://doi.org/10.1016/j.neuron.2015.09.010) | q2 · review · r2 | i? | this claim |
+| [Gruber 2014](https://doi.org/10.1016/j.neuron.2014.08.060) | q3 · associational · r1 | i? | [Answers to high-curiosity trivia questions are recalled better than answers to low-curiosi](curiosity-state-improves-trivia-answer-recall.md) (supports); [Curiosity-driven recall benefits for trivia answers persist over a one-day retention inter](curiosity-memory-benefits-persist-one-day.md) (supports) |
+| [Fandakova Yana 2021](https://doi.org/10.1111/desc.13005) | q3 · associational · r1 | i3; i0 | [States of high pre-answer curiosity enhance memory for trivia answers similarly in childre](curiosity-enhances-trivia-memory-children-adolescents.md) (supports); [High-curiosity states did not enhance recognition memory for incidental face images in chi](no-curiosity-spillover-incidental-faces-children.md) (counts against) |
+| [Garvin Brod and Jasmin Breitwieser 2019](https://doi.org/10.1038/s41539-019-0056-y) | q3 · causal · r2 | i1 | [Higher curiosity is associated with better memory for the correct answer](curiosity-associated-with-better-memory.md) (supports) |
+| [Metcalfe 2023](https://doi.org/10.1037/xge0001284) | q3 · causal · r2 | i? | [Studying one's highest-curiosity items produced better recall than studying lowest-curiosi](studying-high-curiosity-items-improves-recall.md) (supports) |
+| [Xiaoyun Chen 2024](https://doi.org/10.1007/s11409-024-09407-9) | q3 · associational · r1 | i? | [Curiosity did not significantly predict recall accuracy in the blurred-picture learning ta](curiosity-did-not-predict-recall-accuracy.md) (counts against) |
+| [Keller 2024](https://doi.org/10.1038/s41539-024-00234-w) | q3 · causal · r2 | i? | [Memory for incidental scholastic facts is worse when the facts are paired with pre-determi](high-curiosity-trivia-pairs-worse-scholastic-memory.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

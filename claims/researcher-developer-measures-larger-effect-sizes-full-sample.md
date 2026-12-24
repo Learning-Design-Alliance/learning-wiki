@@ -43,6 +43,7 @@ Meta-regression of 1,553 findings from 373 studies. In the full-sample model, re
 
 ## Discussion
 
-
 ## Related Claims
+
+- [ITS evaluation results depend strongly on test type: effects are large on locally developed tests (ES = 0.73) and small on standardized tests (ES = 0.13)](test-type-moderates-its-effects.md) — the general claim this finding bears on, with the studies behind it
 - [In about one-third of studies with both measure types, effects were significant on researcher or developer measures but null on all independent measures in the same outcome domain](one-third-studies-null-on-independent-measures.md) — related

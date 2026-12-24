@@ -17,7 +17,7 @@ sources:
 # Teachers should prepare active learning environments and create 5E-based techniques across subjects
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 From the study's findings the authors recommend that "Classroom teachers should consider how to prepare learning environments in which students will be active in accordance with their characteristics and then present these environments to students." They further recommend creating techniques based on the 5E instructional model for various subjects, which they say will attach higher importance to the model, and note that the education of trainee teachers will benefit from these methods.
@@ -44,7 +44,6 @@ From the study's findings the authors recommend that "Classroom teachers should 
 ## Claims
 
 - [In a quasi-experiment with 40 fifth-grade girls in Kermanshah, Iran, those taught science through inquiry-based instruction supported by the 5E learning cycle achieved significantly higher post-test scores than those taught by traditional methods](../claims/5e-inquiry-higher-achievement-than-traditional.md) [+W]
-- [Descriptive post-test means favoured the 5E inquiry group (7.30 vs 6.35) over the traditional group](../claims/5e-study-descriptive-posttest-means.md) [+W]
 
 ## Related Patterns
 - [5E Instructional Model](../patterns/5e-instructional-model.md): carries out the whole pattern

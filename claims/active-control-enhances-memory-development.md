@@ -43,9 +43,10 @@ The article describes Study 1 from Ruggeri, Markant, et al. (2019), in which par
 
 ## Discussion
 
-
 ## Related Claims
-- [Pretesting enhances learning](pretesting-enhances-learning.md) — related
+
+- [Perceived control and choice benefit motivation and simple-fact learning, but most students do not manage their learning effectively when given choice](choice-benefits-motivation-but-learners-manage-poorly.md) — the general claim this finding bears on, with the studies behind it
+- [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](pretesting-enhances-learning.md) — related
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — related
 - [Retrieval practice and spaced retrieval improve achievement and retention by medium amounts, while interleaving helps category learning only for some materials and blocking beats it for words](desirable-difficulties-enhance-learning.md) — related
 - [Active control of learning enhances event memory and concept acquisition, with benefits present early in childhood](active-control-of-learning-enhances-memory.md) — related

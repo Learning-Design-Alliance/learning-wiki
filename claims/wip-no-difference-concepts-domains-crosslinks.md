@@ -43,8 +43,9 @@ Independent-samples t-tests (alpha 0.05, Levene test showed no variance-equality
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a fractions tutoring study, students who mixed collaborative and individual work had higher learning gains than students who did only one, mainly in 4th grade](mixed-condition-higher-learning-gains-than-either-alone.md) — the general claim this finding bears on, with the studies behind it
 - [An individual preparation phase yields significantly more types of cross-links in collaborative concept maps, with a large effect size](wip-significant-types-of-cross-links.md) — related
 - [An individual preparation phase before collaborative concept mapping yields significantly more clarification and positioning statements and less non-task talk in the epistemic dimension](wip-more-clarification-positioning-epistemic.md) — related
 - [An individual preparation phase yields significantly more integration-oriented and conflict-oriented consensus building and less externalisation and non-task talk in the social dimension](wip-more-integration-conflict-consensus.md) — related

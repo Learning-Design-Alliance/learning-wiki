@@ -46,7 +46,7 @@ Secondary analysis of the same controlled section comparison, using a B- or bett
 
 
 ## Related Claims
-- [A physics section that met ideas largely qualitatively for six weeks before four weeks of computationally complicated practice scored higher on the final exam than a section taught topic by topic](qualitative-first-organization-higher-final-exam-scores.md) — a broader claim this one bears on
+- [A physics section that met ideas largely qualitatively for six weeks before four weeks of computationally complicated practice scored higher on the final exam than a section taught topic by topic](ideas-first-sequencing-final-exam-advantage.md) — a broader claim this one bears on
 - [Ideas-first section outperformed combined control sections on final-exam problems 5-8 with higher than 99.9% confidence](treatment-beats-combined-controls-problems-5-8.md) — related
 - [A strategic resource-use exam playbook intervention raised final course grades in introductory statistics across two randomized cohorts, with a dosage effect for completing it twice](exam-playbook-strategic-resource-use-raises-statistics-grades.md) — related
 - [Students with Osmosis access had higher odds of scoring 90% or higher on the Pharmacology final exam (OR = 2.88) and of earning a 90%+ final grade in Podiatric Medicine (OR = 2.71)](osmosis-access-high-scorer-odds.md) — related

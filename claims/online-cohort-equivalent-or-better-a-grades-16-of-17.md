@@ -43,8 +43,9 @@ Quasi-experimental comparison of grade distributions for 17 courses taught onlin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [For college students who can choose between online and in-person sections, taking a course online lowers grades both in that course and in future courses](online-course-lower-grades-current-and-future.md) — the general claim this finding bears on, with the studies behind it
 - [Examination results in the digital-teaching semester were significantly worse than in prior face-to-face semesters, though the authors attribute part of the difference to normal fluctuation and pandemic conditions](e-visite-semester-exam-results-worse.md) — reports the opposite
 - [In the one course where the online cohort earned fewer A grades, some students said the assessment did not match the course materials and the expectations were unclear](ics-ii-online-underperformance-misaligned-assessment.md) — related
 - [Technology access problems during the COVID shift were more prevalent among minoritized students and students from lower-income households](covid-stem-tech-access-inequity.md) — related

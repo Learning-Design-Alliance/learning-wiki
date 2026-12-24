@@ -62,11 +62,12 @@ The same basic model included FG, URM, and their interactions with the UVI. The 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
+
+- [Utility-value interventions improve grades, with the largest gains for first-generation and underrepresented minority students, and can improve STEM persistence years later](utility-value-interventions-improve-grades-and-persistence.md) — the general claim this finding bears on, with the studies behind it
 - [Personal focus in students' essays partially mediated the UVI x confidence effect on persistence, whereas engagement did not mediate direct persistence effects](personal-focus-mediation-persistence.md) — related
 - [A utility-value intervention interacted with students' confidence to predict enrollment in the second biology course and biomedical major two years post-intervention](uvi-confidence-interaction-biomedical-persistence.md) — related
 - [The UVI was indirectly associated with persistence via engagement and course grade for all students and for FG-URM students, robust to unmeasured confounding](uvi-indirect-persistence-via-grades-fg-urm.md) — related

@@ -44,7 +44,8 @@ Comparison of mean difficulty indices of clinical reasoning questions between th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one study, team-based learning improves neurological clinical reasoning more than interactive lectures in one seminar but not in another](tbl-clinical-decision-making-mixed-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Students mostly preferred TBL over IL, particularly valuing team application, and perceived TBL as better for clinical reasoning skills](students-prefer-tbl-team-application-clinical-reasoning.md) — related
 - [Medical students' quiz marks are significantly higher with TBL than interactive lecture in most quiz comparisons, though not in the endocrinology quiz2](tbl-outperforms-il-quiz-marks-medical-modules.md) — related

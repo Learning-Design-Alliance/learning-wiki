@@ -43,8 +43,9 @@ Comparison of self-reported usage frequency against beliefs about ideal usage fo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The majority of participants given an AI assistant reported using it primarily to get answers directly](majority-use-ai-for-direct-answers.md) — the general claim this finding bears on, with the studies behind it
 - [First-year physics students overwhelmingly believe LLMs can solve introductory physics problems with high accuracy before instruction](physics-students-believe-llms-solve-intro-problems-accurately.md) — related
 - [A reflective lesson on LLM functioning and educational impacts shifted physics students toward greater skepticism about LLM learning impacts](reflective-lesson-increases-llm-skepticism.md) — related
 - [Despite skepticism about learning benefits, physics students report using LLMs regularly, motivated primarily by convenience and deadline pressure](llm-use-motivated-by-convenience-and-deadlines.md) — related

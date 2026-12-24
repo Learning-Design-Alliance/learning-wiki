@@ -45,9 +45,13 @@ Subgroup analysis by discipline within the procedural-skills meta-analysis of 10
 Problems in the article itself, found on checking this page against it: The discussion once says virtual simulations were 'more effective' for nursing procedural skills; abstract, results (SMD = -0.55) and conclusion all say less effective, so this is a slip in the article.
 
 ## Related Claims
+
+- [Dry lab training is associated with higher post-test technical performance than virtual reality robotic training in the pooled meta-analysis](dl-higher-posttest-technical-performance-pooled.md) — the general claim this finding bears on, with the studies behind it
+
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Virtual simulations and mannequins or real persons show no significant difference in improving procedural skills, with a conclusive trial sequential analysis result](vs-mannequin-rp-no-difference-procedural-skills.md) — a broader claim this one bears on
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
-- [Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)](vp-traditional-skills-advantage.md) — related
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — related
 - [Virtual patients blended with traditional education show moderate positive skills effects, but the pooled interval crosses zero](vp-blended-skills-mixed.md) — related
 - [Virtual simulations and mannequins or real persons show no significant difference in improving knowledge in medical and nursing education](vs-mannequin-rp-no-difference-knowledge.md) — reports the opposite
 - [Virtual simulations and real persons show no significant difference in enhancing communication skills](vs-rp-no-difference-communication-skills.md) — reports the opposite

@@ -1,0 +1,754 @@
+# Oxman et al. (2024): an overview of 326 systematic reviews of teaching strategies.
+#
+# The unit is a review (`reports`), not a study. The article pools nothing: its
+# results by strategy are one-line verbal statements (Table 8), so they are recorded
+# as `qualitative`, with the certainty the authors' wording stands for. The article
+# prints that scale (Table 7: probably = moderate, may = low, uncertain = very low)
+# and the totals per level, but no table of certainty strategy by strategy.
+#
+# The reviews and effect sizes behind each statement are in a Zenodo data set the
+# article points to, which was not read. Statements that name no comparison are
+# recorded on the strategy alone, not against an invented control.
+#
+# The text read includes an open peer review; nothing is taken from it.
+
+schema_version: 2
+study:
+  key: oxman-2024
+  citation: 'Oxman, A. D., Nsangi, A., Martínez García, L., Kaseje, M., Samsó Jofra, L., Semakula,
+    D., Munthe-Kaas, H., & Rosenbaum, S. E. (2024). The effects of teaching strategies on learning
+    to think critically in primary and secondary schools: an overview of systematic reviews. F1000Research,
+    13, 1426.'
+  doi: 10.12688/f1000research.158087.1
+  design:
+    family: systematic-review
+    design_detail: Overview of systematic reviews. 326 reviews of teaching strategies were mapped;
+      plain-language summaries with a bottom-line statement and a judgement of certainty were written
+      for the 37 strategies the authors judged most relevant to teaching critical thinking, and one
+      for teacher training. Nothing was pooled.
+    preregistration:
+      status: preregistered
+      registry: Zenodo
+      source_quote: The protocol for this overview was published in Zenodo in December 2019.
+  synthesis:
+    model: 'Narrative overview of systematic reviews: framework thematic synthesis to categorise
+      strategies, bottom-line statements per strategy; no pooling'
+    certainty_framework: GRADE
+    reporting_guideline: PRISMA
+    search:
+      databases:
+        - Education Research Complete (EBSCO)
+        - ERIC (Ovid)
+      date_range: Searched October 2019, updated March 2022; reviews published after 1999
+      records_screened: 8110
+      records_included: 326
+    inclusion:
+      - Assesses teaching strategies that could be used in primary or secondary schools to teach
+        critical thinking
+      - Has a Methods section with explicit selection criteria
+      - Reports at least one outcome on memory, procedural, comprehension or opinion tasks
+      - Published after 1999
+    exclusion:
+      - Reviews restricted to professional students other than teacher training
+      - Reviews restricted to special education
+      - Reviews restricted to creative or physical skills
+    data_handling:
+      - Two authors screened and extracted independently
+      - Risk of bias of the included reviews was not systematically assessed
+      - Reviews found by the 2022 update were mapped but not summarised
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+  - claim: cooperative-learning-cscl-and-digital-games-probably-improve-learning
+    bearing: supports
+    anchor: oxman-2024
+  - claim: practice-tests-probably-more-effective-than-restudying
+    bearing: supports
+    anchor: oxman-2024
+  - claim: signalling-integrated-pictures-and-pedagogical-agents-probably-improve-learning
+    bearing: supports
+    anchor: oxman-2024
+evidence_base:
+  unit: reports
+  size:
+    value: 326
+    unit: reports
+  additional_sizes:
+    - value: 37
+      unit: other
+      note: teaching strategies summarised, plus one summary for teacher training
+    - value: 122
+      unit: effect-sizes
+      note: average effect sizes from meta-analyses used in the summaries
+  population:
+    description: 'Systematic reviews of teaching strategies that could be used in primary or secondary
+      schools. Many include other learners: 104 reviews ranged from preschool or primary school to
+      university, and only 38 (11.7%) focused on primary, middle or secondary school.'
+    age_or_stage: Preschool to university; 262 reviews did not report participants' ages
+    age: unreported
+  context:
+    setting: Studies in over 60 countries, most of them high-income; done to inform critical thinking
+      resources about health for secondary schools in Kenya, Rwanda and Uganda
+  variation:
+    - dimension: Studies per review
+      distribution: 5 to 1105, median 34
+    - dimension: Category of strategy (reviews)
+      distribution: Individual learning 73, e-learning 55, problem-based and inquiry learning 41,
+        multiple strategies 38, collaborative learning 30, didactic strategies 27, games and role
+        play 27, assessment and feedback 13, marginally relevant 10, questioning and prompts 8, teacher
+        training 4
+  arms:
+    - id: signalling
+      description: 'Signalling: methods that attract attention and highlight important information,
+        such as underlining, colour or pointing.'
+      elements:
+        - term: signalling
+          anchors:
+            - principles/signaling
+    - id: text-signalling
+      description: 'Text signalling: organisation highlighting, picture referencing, colour and intonation.'
+    - id: graphic-signalling
+      description: 'Graphic signalling: pointing gestures, colour, labelling, flashing, spotlight
+        and graphic organisers.'
+    - id: integrated-pictures-words
+      description: Relevant text and images integrated with each other.
+      elements:
+        - term: integrated pictures and words
+    - id: spatially-distant
+      description: Pictures and text placed apart.
+    - id: key-terms-with-speech
+      description: Written key terms shown together with a spoken presentation.
+      elements:
+        - term: verbal redundancy
+    - id: spoken-or-verbatim
+      description: Spoken-only presentations, or speech with the same text shown verbatim.
+    - id: pedagogical-agents
+      description: Characters that facilitate instruction, including agents that gesture and agents
+        that show affect.
+      elements:
+        - term: pedagogical agents
+    - id: explanation-prompts
+      description: Prompts for students to generate explanations for themselves.
+      elements:
+        - term: explanation prompts
+          anchors:
+            - principles/prompted-self-explanation
+    - id: practice-tests
+      description: A practice test on studied material before a final test on the same material.
+      elements:
+        - term: practice tests
+          anchors:
+            - elements/practice-testing
+    - id: restudying
+      description: Restudying the material.
+    - id: cooperative-learning
+      description: Students working together in groups under a particular set of conditions.
+      elements:
+        - term: cooperative learning
+          anchors:
+            - principles/cooperative-learning
+    - id: cscl
+      description: 'Computer-supported collaborative learning: collaboration, computers, and learning
+        tools or supporting strategies.'
+      elements:
+        - term: computer-supported collaborative learning
+    - id: digital-games
+      description: Digital games, also called serious games or game-based learning.
+      elements:
+        - term: digital games
+          anchors:
+            - principles/game-based-learning
+    - id: active-learning
+      description: Learning through activities or discussion in class.
+      elements:
+        - term: active learning
+    - id: lecture
+      description: Passively listening to a lecture.
+    - id: problem-based-learning
+      description: Problem-based learning in collaborative groups.
+      elements:
+        - term: problem-based learning
+    - id: traditional-teaching
+      description: Traditional, lecture and discussion-based, teacher-controlled teaching.
+    - id: homework
+      description: Tasks set by teachers for outside school hours.
+      elements:
+        - term: homework
+comparisons:
+  - id: text-vs-graphic-signalling
+    kind: between-groups
+    index_arm: text-signalling
+    reference_arm: graphic-signalling
+    description: Text against graphic signalling, as summarised from reviews.
+  - id: integrated-vs-distant
+    kind: between-groups
+    index_arm: integrated-pictures-words
+    reference_arm: spatially-distant
+    description: Integrated against spatially distant pictures and text.
+  - id: key-terms-vs-spoken
+    kind: between-groups
+    index_arm: key-terms-with-speech
+    reference_arm: spoken-or-verbatim
+    description: Key terms with speech against spoken-only or verbatim spoken-written presentation;
+      two reference conditions in one statement.
+  - id: practice-tests-vs-restudying
+    kind: between-groups
+    index_arm: practice-tests
+    reference_arm: restudying
+    description: Practice testing against restudying.
+  - id: active-vs-lecture
+    kind: between-groups
+    index_arm: active-learning
+    reference_arm: lecture
+    description: Active learning against listening to a lecture.
+  - id: pbl-vs-traditional
+    kind: between-groups
+    index_arm: problem-based-learning
+    reference_arm: traditional-teaching
+    description: Problem-based learning against traditional teaching.
+  - id: corpus
+    kind: none
+    description: Properties of the set of included reviews, or of the effect sizes used in the summaries;
+      no contrast.
+observations:
+  - id: signalling-learning
+    arm_ref: signalling
+    outcome:
+      construct: Retention and transfer
+      source_language: retention and transfer
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the reviewed studies; not stated
+    result:
+      measure_type: qualitative
+      finding: Signalling probably improves retention and transfer.
+      perspective: researcher
+      collection_method: Bottom-line statement written by the overview authors from the most relevant
+        reviews, with a GRADE judgement of certainty
+      certainty:
+        rating: moderate
+        framework: GRADE
+      note: Certainty is read from the statement's wording through Table 7 (probably = moderate,
+        may = low, uncertain = very low).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: unreported
+    source_quote: Signalling probably improves retention and transfer.
+    source_location: Table 8, bottom-line statement
+  - id: text-vs-graphic-signalling
+    comparison_ref: text-vs-graphic-signalling
+    outcome:
+      construct: Retention and transfer
+      source_language: more effective
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the reviewed studies; not stated
+    result:
+      measure_type: qualitative
+      finding: Text signalling may be more effective than graphical signalling.
+      perspective: researcher
+      collection_method: Bottom-line statement written by the overview authors from the most relevant
+        reviews, with a GRADE judgement of certainty
+      certainty:
+        rating: low
+        framework: GRADE
+      note: Certainty is read from the statement's wording through Table 7 (probably = moderate,
+        may = low, uncertain = very low). The article judges certainty per strategy; this low rating
+        is for the second sentence of the signalling statement.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: unreported
+    source_quote: Text signalling may be more effective than graphical signalling.
+    source_location: Table 8, bottom-line statement
+  - id: integrated-vs-distant-learning
+    comparison_ref: integrated-vs-distant
+    outcome:
+      construct: Learning outcomes
+      source_language: more effective for learning
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the reviewed studies; not stated
+    result:
+      measure_type: qualitative
+      finding: Integrated pictures and text are probably more effective for learning than spatially
+        distant pictures and text.
+      perspective: researcher
+      collection_method: Bottom-line statement written by the overview authors from the most relevant
+        reviews, with a GRADE judgement of certainty
+      certainty:
+        rating: moderate
+        framework: GRADE
+      note: Certainty is read from the statement's wording through Table 7 (probably = moderate,
+        may = low, uncertain = very low).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: unreported
+    source_quote: Integrated pictures and text are probably more effective for learning than spatially
+      distant pictures and text.
+    source_location: Table 8, bottom-line statement
+  - id: key-terms-with-speech
+    comparison_ref: key-terms-vs-spoken
+    outcome:
+      construct: Learning outcomes
+      source_language: more effective
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the reviewed studies; not stated
+    result:
+      measure_type: qualitative
+      finding: Written key terms with speech may be more effective than speech alone or speech with
+        verbatim text.
+      perspective: researcher
+      collection_method: Bottom-line statement written by the overview authors from the most relevant
+        reviews, with a GRADE judgement of certainty
+      certainty:
+        rating: low
+        framework: GRADE
+      note: Certainty is read from the statement's wording through Table 7 (probably = moderate,
+        may = low, uncertain = very low).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: unreported
+    source_quote: Presenting written key terms together with spoken presentations may be more effective
+      than spoken-only presentations or verbatim, spoken-written presentations.
+    source_location: Table 8, bottom-line statement
+  - id: pedagogical-agents-learning
+    arm_ref: pedagogical-agents
+    outcome:
+      construct: Learning outcomes
+      source_language: learning outcomes
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the reviewed studies; not stated
+    result:
+      measure_type: qualitative
+      finding: Pedagogical agents, agent gesturing and embodying affect in agents probably improve
+        learning outcomes.
+      perspective: researcher
+      collection_method: Bottom-line statement written by the overview authors from the most relevant
+        reviews, with a GRADE judgement of certainty
+      certainty:
+        rating: moderate
+        framework: GRADE
+      note: Certainty is read from the statement's wording through Table 7 (probably = moderate,
+        may = low, uncertain = very low).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: unreported
+    source_quote: Pedagogical agents, agent gesturing, and embodying affect in agents probably improve
+      learning outcomes.
+    source_location: Table 8, bottom-line statement
+  - id: explanation-prompts-learning
+    arm_ref: explanation-prompts
+    outcome:
+      construct: Learning outcomes
+      source_language: a small to moderate effect on learning
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the reviewed studies; not stated
+    result:
+      measure_type: qualitative
+      finding: Prompting students to generate explanations probably has a small to moderate effect;
+        asking them to define or elaborate concepts may have a large effect.
+      perspective: researcher
+      collection_method: Bottom-line statement written by the overview authors from the most relevant
+        reviews, with a GRADE judgement of certainty
+      certainty:
+        rating: moderate
+        framework: GRADE
+      note: Certainty is read from the statement's wording through Table 7 (probably = moderate,
+        may = low, uncertain = very low). Table 7 defines small to moderate as an effect size of
+        0.3 to 0.39. The rating is for the first sentence.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: unreported
+    source_quote: Prompting students to generate explanations probably has a small to moderate effect
+      on learning. Asking students to define or elaborate the meaning of concepts may have a large
+      effect.
+    source_location: Table 8, bottom-line statement
+  - id: practice-tests-vs-restudying
+    comparison_ref: practice-tests-vs-restudying
+    outcome:
+      construct: Retention of information and transfer of knowledge or skills
+      source_language: retention of information and transfer of knowledge or skills
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the reviewed studies; not stated
+    result:
+      measure_type: qualitative
+      finding: Practice tests are probably more effective than restudying for both retention and
+        transfer.
+      perspective: researcher
+      collection_method: Bottom-line statement written by the overview authors from the most relevant
+        reviews, with a GRADE judgement of certainty
+      certainty:
+        rating: moderate
+        framework: GRADE
+      note: Certainty is read from the statement's wording through Table 7 (probably = moderate,
+        may = low, uncertain = very low).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: unreported
+    source_quote: Practice tests are probably more effective than restudying for both retention of
+      information and transfer of knowledge or skills.
+    source_location: Table 8, bottom-line statement
+  - id: cooperative-learning
+    arm_ref: cooperative-learning
+    outcome:
+      construct: Learning outcomes
+      source_language: improves learning
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the reviewed studies; not stated
+    result:
+      measure_type: qualitative
+      finding: Cooperative learning probably improves learning.
+      perspective: researcher
+      collection_method: Bottom-line statement written by the overview authors from the most relevant
+        reviews, with a GRADE judgement of certainty
+      certainty:
+        rating: moderate
+        framework: GRADE
+      note: Certainty is read from the statement's wording through Table 7 (probably = moderate,
+        may = low, uncertain = very low).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: unreported
+    source_quote: Cooperative learning probably improves learning.
+    source_location: Table 8, bottom-line statement
+  - id: cscl
+    arm_ref: cscl
+    outcome:
+      construct: Learning outcomes
+      source_language: improves learning
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the reviewed studies; not stated
+    result:
+      measure_type: qualitative
+      finding: Computer-supported collaborative learning probably improves learning.
+      perspective: researcher
+      collection_method: Bottom-line statement written by the overview authors from the most relevant
+        reviews, with a GRADE judgement of certainty
+      certainty:
+        rating: moderate
+        framework: GRADE
+      note: Certainty is read from the statement's wording through Table 7 (probably = moderate,
+        may = low, uncertain = very low).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: unreported
+    source_quote: Computer-supported collaborative learning probably improves learning.
+    source_location: Table 8, bottom-line statement
+  - id: digital-games
+    arm_ref: digital-games
+    outcome:
+      construct: Learning outcomes
+      source_language: improve learning
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the reviewed studies; not stated
+    result:
+      measure_type: qualitative
+      finding: Digital games probably improve learning, but the size of the effect varies.
+      perspective: researcher
+      collection_method: Bottom-line statement written by the overview authors from the most relevant
+        reviews, with a GRADE judgement of certainty
+      certainty:
+        rating: moderate
+        framework: GRADE
+      note: Certainty is read from the statement's wording through Table 7 (probably = moderate,
+        may = low, uncertain = very low).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: unreported
+    source_quote: Digital games probably improve learning, but the size of the effect varies.
+    source_location: Table 8, bottom-line statement
+  - id: active-vs-lecture
+    comparison_ref: active-vs-lecture
+    outcome:
+      construct: Learning, especially higher-level cognitive skills
+      source_language: higher-level cognitive skills, such as critical thinking
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the reviewed studies; not stated
+    result:
+      measure_type: qualitative
+      finding: Active learning is probably more effective than passively listening to a lecture,
+        especially for higher-level cognitive skills.
+      perspective: researcher
+      collection_method: Bottom-line statement written by the overview authors from the most relevant
+        reviews, with a GRADE judgement of certainty
+      certainty:
+        rating: moderate
+        framework: GRADE
+      note: Certainty is read from the statement's wording through Table 7 (probably = moderate,
+        may = low, uncertain = very low).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: unreported
+    source_quote: Active learning is probably more effective than passively listening to a lecture,
+      especially for higher-level cognitive skills, such as critical thinking.
+    source_location: Table 8, bottom-line statement
+  - id: pbl-vs-traditional
+    comparison_ref: pbl-vs-traditional
+    outcome:
+      construct: Content knowledge, problem solving and critical thinking
+      source_language: content knowledge, problem-solving ability, or critical thinking skills
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the reviewed studies; not stated
+    result:
+      measure_type: qualitative
+      finding: It is uncertain whether problem-based learning is more effective than traditional
+        teaching.
+      perspective: researcher
+      collection_method: Bottom-line statement written by the overview authors from the most relevant
+        reviews, with a GRADE judgement of certainty
+      certainty:
+        rating: very low
+        framework: GRADE
+      note: Certainty is read from the statement's wording through Table 7 (probably = moderate,
+        may = low, uncertain = very low).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: unreported
+    source_quote: It is uncertain whether problem-based learning is more effective than traditional,
+      lecture and discussion-based, teacher-controlled teaching strategies in increasing content
+      knowledge, problem-solving ability, or critical thinking skills.
+    source_location: Table 8, bottom-line statement
+  - id: homework-achievement
+    arm_ref: homework
+    outcome:
+      construct: Academic achievement
+      source_language: academic achievement
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: as measured in the reviewed studies; not stated
+    result:
+      measure_type: qualitative
+      finding: Homework may have a small effect on academic achievement; the benefits are likely to depend
+        on the homework and on students' circumstances.
+      perspective: researcher
+      collection_method: Bottom-line statement written by the overview authors from the most relevant
+        reviews, with a GRADE judgement of certainty
+      certainty:
+        rating: low
+        framework: GRADE
+      note: Certainty is read from the statement's wording through Table 7 (probably = moderate,
+        may = low, uncertain = very low). Table 7 defines a small effect as an effect size of 0.1
+        to 0.29.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: unreported
+    source_quote: Homework may have a small effect on academic achievement.
+    source_location: Table 8, bottom-line statement
+  - id: median-effect-size
+    sample:
+      value: 122
+      unit: effect-sizes
+    comparison_ref: corpus
+    outcome:
+      construct: Average effect sizes used in the strategy summaries
+      source_language: average effect sizes
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: reviews published after 1999, searches to March 2022
+    result:
+      measure_type: other
+      estimate: 0.42
+      unit: median of 122 average effect sizes
+      descriptives: range 0.01 to 1.68
+      interpretation: The authors say these effect sizes should not be used to compare strategies,
+        and that no firm conclusion can be drawn about size for most of them.
+      note: A median across different strategies, comparisons and outcome measures, not a pooled
+        effect. The effect size metric is not named.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: unreported
+    source_quote: The 122 average effect sizes that we included in the summaries ranged from 0.01
+      to 1.68, median 0.42
+    source_location: Findings of the most relevant systematic reviews; Figure 3
+  - id: reviews-assessing-risk-of-bias
+    sample:
+      value: 326
+      unit: reports
+    comparison_ref: corpus
+    outcome:
+      construct: Reviews that assessed risk of bias in their included studies
+      source_language: assessed the risk of bias for included studies using explicit criteria
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: reviews published after 1999, searches to March 2022
+    result:
+      measure_type: count
+      estimate: 24
+      unit: reviews of 326
+      descriptives: 7.4% of the reviews; 212 (65%) did not address risk of bias at all
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: unreported
+    source_quote: Twenty-four (7.4%) of the reviews assessed the risk of bias for included studies
+      using explicit criteria.
+    source_location: Study designs, risk of bias, and limitations
+  - id: strategies-moderate-certainty
+    sample:
+      value: 38
+      unit: other
+    comparison_ref: corpus
+    outcome:
+      construct: Certainty of the evidence across the summarised strategies
+      source_language: certainty of the evidence
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: reviews published after 1999, searches to March 2022
+    result:
+      measure_type: count
+      estimate: 16
+      unit: strategies judged moderate certainty
+      descriptives: 16 moderate, 1 low to moderate, 11 low, 10 very low, none high (37 teaching strategies
+        and teacher training)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: unreported
+    source_quote: We judged the certainty of the evidence to be moderate for 16 teaching strategies,
+      low to moderate for one, low for 11, and very low for 10
+    source_location: Findings of the most relevant systematic reviews
+not_yet_extracted:
+  - Bottom-line statements for the other strategies in Table 8, among them concept mapping, inquiry-based
+    instruction, response cards, feedback, note taking and concept cartoons
+  - Reviews by country, education level, subject and study design (Tables 1 to 3 and 6)
+  - The effect sizes and reviews behind each strategy, which are in the Zenodo data set and not in
+    the article

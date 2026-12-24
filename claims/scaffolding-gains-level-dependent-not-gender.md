@@ -62,8 +62,9 @@ Analysis of exam performance by achievement level (1-4) assigned by overall modu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Scaffolding effectiveness depends on knowledge base: high-guidance scaffolding suits less advanced learners, high-self-regulation scaffolding suits advanced learners](scaffolding-guidance-self-regulation-moderated-by-knowledge-base.md) — the general claim this finding bears on, with the studies behind it
 - [The exam-score benefit of medium learner-centered practice levels is larger for male than female students, with no gender difference at medium-high or high levels](gender-interaction-learner-centered-exam.md) — reports the opposite
 - [No significant gender differences in knowledge pretest scores or learning gains after Web-based collaborative inquiry](no-gender-difference-knowledge-web-inquiry.md) — related
 - [Exam Playbook benefits were larger for female users and for first-generation students, reducing achievement gaps](exam-playbook-moderation-demographic-benefits.md) — reports the opposite

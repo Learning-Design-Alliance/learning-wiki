@@ -64,6 +64,8 @@ Experiment 2 (75 college students, braking-system animation) replicated the musi
 Problems in the article itself, found on checking this page against it: In Experiment 2 the printed music means run opposite to the stated results: retention 3.57 with music against 2.76 without, and transfer 4.40 against 3.37, while the text says music lowered both. The labels look swapped; the follow-up tests support the text.
 
 ## Related Claims
+
+- [Background music with lyrics lowers recall and reading comprehension relative to silence, with smaller and less consistent decrements for instrumental music, a mini-review reports](lyrical-music-recall-reading-costs-esports-review.md) — the general claim this finding bears on, with the studies behind it
 - [Groups did not differ significantly on the matching test in either experiment, which the authors attribute to a ceiling effect](matching-test-no-group-differences-ceiling.md) — related
 - [Adding background music to a narrated animation led students to produce significantly fewer problem solutions in two experiments](music-impairs-transfer-narrated-animation.md) — related
 - [Combining music with environmental sounds was particularly detrimental to retention and transfer in Experiment 1, while in Experiment 2 narration alone beat every version with added sound on transfer](music-sounds-combination-worst-group.md) — related

@@ -60,12 +60,28 @@ Meta-analysis of three samples (n = 585) from two studies for attention performa
 
 > "Three intervention samples from two studies showed positive impacts of IcPAB on children’s attention performance [9,11] with small to large pooled effects (SMD = 0.31, 95% CI [−1.15 to 1.77], p = 0.67; I2 = 98%, p < 0.00001"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do classroom activity breaks or active lessons improve children's attention and thinking skills on tests?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (3 quant-synthesis, 3 causal, 1 review), `q3`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Peiris D. L. I. H. K. 2022](https://doi.org/10.3390/ijerph19159479) | q3 · quant-synthesis · r2 | i? | this claim |
+| [Watson Amanda 2017](https://doi.org/10.1186/s12966-017-0569-9) | q3 · quant-synthesis · r2 | i? | [Classroom-based physical activity showed no statistically significant pooled effect on cog](classroom-physical-activity-no-effect-cognitive-function.md) (supports) |
+| [van den Berg V 2019](https://doi.org/10.3389/fpsyg.2019.00174) | q3 · causal · r2 | i? | [A 9-week daily 10-min classroom exercise break program did not improve 9–12-year-old child](daily-10-min-exercise-breaks-no-cognitive-improvement.md) (supports) |
+| [Have Mona 2018](https://doi.org/10.1371/journal.pone.0208787) | q3 · causal · r2 | i? | [A 9-month classroom-based physical activity intervention did not affect executive function](active-math-no-effect-secondary-outcomes.md) (supports) |
+| [Egger Fabienne 2019](https://doi.org/10.1371/journal.pone.0212482) | q3 · causal · r2 | i2 | [A 20-week classroom PA break program combining high cognitive engagement with high physica](combo-pa-breaks-improve-shifting.md) (qualifies) |
+| [Infantes-Paniagua 2021](https://doi.org/10.3390/brainsci11060675) | q3 · quant-synthesis · r3 | i2 | [Active breaks produce a statistically significant moderate improvement in selective attent](active-breaks-selective-attention-significant.md) (counts against) |
+| [Ruhland Stefanie 2021](https://doi.org/10.1016/j.smhs.2021.08.003) | q3 · review · r3 | i? | [Two 20-min MVPA bouts in a school morning yielded better selective attention than one bout](two-bouts-better-than-one-selective-attention.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: The direction of the inhibition result is uncertain: two of the three trials list lower inhibition scores for the activity group (430 vs 483; 33.4 vs 41.4), which may be faster responses, i.e. better, yet the review reads the negative SMD as favouring control.
 
 ## Related Claims
 - [In-classroom physical activity breaks significantly improve primary school children's foreign language learning](icpab-improve-foreign-language.md) — related
-- [In-classroom physical activity breaks significantly improve primary school children's spelling performance](icpab-improve-spelling.md) — related
+- [In a review that found one spelling study, with two intervention arms and 188 primary school children, in-classroom physical activity breaks improved spelling (SMD = 2.13, 95% CI 0.21 to 4.05)](icpab-improve-spelling.md) — related
 - [Chronic exercise significantly improves working memory, inhibitory control, and cognitive flexibility in children and adolescents](chronic-exercise-improves-executive-function-children.md) — related
 - [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [In-classroom physical activity breaks show no significant effect on primary school children's mathematics performance](icpab-no-effect-mathematics.md) — related

@@ -113,6 +113,38 @@
         [
           "chatgpt-hint-error-rate-self-consistency",
           "~"
+        ],
+        [
+          "contingency-by-working-time-interaction-achievement",
+          "~"
+        ],
+        [
+          "knowledge-assignment-null-contingency-effects",
+          "-"
+        ],
+        [
+          "adaptive-icap-scaffolding-improves-posttest-logic-tutor",
+          "+"
+        ],
+        [
+          "dynamic-scaffolding-stronger-writing-effects",
+          "+"
+        ],
+        [
+          "adaptive-vs-nonadaptive-scaffolding-no-differences-gbl",
+          "-"
+        ],
+        [
+          "system-control-not-superior-transfer",
+          "-"
+        ],
+        [
+          "contingent-instruction-no-outcome-advantage-replication",
+          "-"
+        ],
+        [
+          "tutor-accuracy-no-posttest-association",
+          "-"
         ]
       ]
     },
@@ -187,6 +219,58 @@
         [
           "conferences-reflective-but-coaching-skills-lacking",
           "~"
+        ],
+        [
+          "mqi-coaching-mqi-dimension-effects-followup",
+          "+"
+        ],
+        [
+          "best-in-class-increased-teacher-instructional-practices",
+          "+"
+        ],
+        [
+          "pyramid-model-coaching-communities-of-practice-teaching-practices",
+          "+"
+        ],
+        [
+          "ubc-improved-prek-classroom-quality-year-one",
+          "~"
+        ],
+        [
+          "csc-coaching-no-significant-instructional-count-gains",
+          "-"
+        ],
+        [
+          "mqi-coaching-randomized-trial-improved-instruction",
+          "+"
+        ],
+        [
+          "mtp-past-trial-improvements",
+          "+"
+        ],
+        [
+          "mentored-educators-teaching-skills-higher-endline",
+          "+"
+        ],
+        [
+          "mentored-vsm-training-greatest-improvement",
+          "+"
+        ],
+        [
+          "cti-zero-effect-not-due-to-low-participation",
+          "-"
+        ],
+        [
+          "clinical-supervision-effectiveness-inconclusive",
+          "~"
+        ],
+        [
+          "feedback-improved-classroom-practice-class-not-fft",
+          "~"
+        ],
+        [
+          "coaching-performance-feedback-increases-pyramid-model-practices",
+          "+"
         ]
       ]
     },
@@ -213,6 +297,58 @@
         [
           "instruction-achievement-weak-link-coaching",
           "~"
+        ],
+        [
+          "emc-pd-children-three-months-additional-growth",
+          "+"
+        ],
+        [
+          "cli-improves-kindergarten-letter-word-reading",
+          "~"
+        ],
+        [
+          "cli-no-first-grade-achievement-impact",
+          "-"
+        ],
+        [
+          "content-intensive-pd-no-student-achievement-impact",
+          "-"
+        ],
+        [
+          "pd-content-pedagogy-little-impact-elementary-math",
+          "-"
+        ],
+        [
+          "itip-lacks-empirical-evidence-achievement",
+          "-"
+        ],
+        [
+          "e2l-coaching-staar-math-outperformed",
+          "+"
+        ],
+        [
+          "mfas-kindergarten-student-effect-020",
+          "~"
+        ],
+        [
+          "mfas-grade1-student-effect-024",
+          "~"
+        ],
+        [
+          "teacher-feedback-coaching-associated-charter-success",
+          "+"
+        ],
+        [
+          "ece-pdi-two-year-sel-growth-effect",
+          "~"
+        ],
+        [
+          "ece-pdi-gold-prepost-null",
+          "-"
+        ],
+        [
+          "tsg-school-facilitator-fidelity-88-percent-variable",
+          "-"
         ]
       ]
     },

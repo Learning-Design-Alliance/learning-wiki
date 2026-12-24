@@ -37,7 +37,7 @@ grain_size: unit
 # 4C/ID (Four-Component Instructional Design)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (15 for, 13 mixed) · 36 studies (17 causal, 5 review, 5 theoretical, 4 design, 2 quant-synthesis, 2 qualitative, 1 associational), `q1`–`q4` · 5 of 36 report an effect size · 21 claims rest on one study
+> **Evidence** · 32 claims (18 for, 14 mixed) · 42 studies (20 causal, 7 review, 5 theoretical, 4 design, 3 quant-synthesis, 2 qualitative, 1 associational), `q1`–`q4` · 7 of 42 report an effect size · 24 claims rest on one study
 
 ## Description and scope
 
@@ -100,7 +100,11 @@ Ask for four facts when the brief omits them: **the simplest whole task a learne
 ## The evidence by question
 
 - *Does organising training around whole tasks (4C/ID) produce better learning and transfer than lectures or part- and topic-centred instruction?* [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]
-- *Should support be withdrawn, and in what order?* [Fading support promotes the transfer of responsibility from instructor to learner.](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M]
+- *Should support be withdrawn, and in what order?* [Fading worked steps improves near transfer over fixed example-problem pairs, while the idea that fading hands responsibility to the learner is a concept that studies have not isolated](../claims/fading-support-promotes-transfer-of-responsibility.md) [+M]
+- *Should learners work up through easier versions of a task, or start at full complexity?* [In two randomized trials, young children taught each level of a mathematics learning trajectory in turn outscored children taught at the target level from the start](../claims/teaching-each-trajectory-level-beats-skipping-to-target.md) [+M]
+- *Does practice on varied tasks of a type, rather than repeating one, produce transfer to new cases?* [Encoding variability across varied example contexts produces decontextualization supporting transfer (review reports DiVesta and Peverly)](../claims/encoding-variability-decontextualization-transfer.md) [+W]
+- *Does practising the parts of a skill first beat practising the whole skill from the start?* [Whole practice versus part practice shows no statistically significant difference on procedural performance tests](../claims/whole-vs-part-practice-no-significant-difference.md) [~W]
+- *Does instruction or coaching given just before a procedure is performed improve the performance?* [A brief video just before splinting beats textbook reading in one study, while results of just-in-time training for infant intubation and lumbar puncture conflict](../claims/jitt-videos-faster-learning-procedural-skills.md) [+M]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -232,8 +236,8 @@ The pattern is strongest when learners need transfer to authentic performance. I
 ### Claims
 #### Supporting
 - [Whole-task performance improves transfer of complex skills to real-world settings.](../claims/whole-task-performance-improves-transfer.md) [+M]
-- [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [+M]
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M]
+- [Learners new to a complex task tend to rate its load or complexity lower when they study its parts before the whole, with mixed results on tests](../claims/part-task-practice-reduces-load-for-novices.md) [+M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+M]
 #### Contradicting
 
 - [Worked examples can become redundant or counterproductive for advanced learners.](../claims/worked-examples-less-effective-with-expertise.md) [~M]
@@ -410,7 +414,7 @@ Its practical strength is that it balances authenticity with structured support.
 #### Supporting
 - [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M]
 - [Example–problem sequences reduce cognitive load and improve learning outcomes](../claims/worked-example-problem-sequences.md) [+M]
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M]
 #### Contradicting
 
 - [Worked examples can become redundant or counterproductive for advanced learners.](../claims/worked-examples-less-effective-with-expertise.md) [~M]

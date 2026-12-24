@@ -63,6 +63,21 @@ Mixed-effects model selection on overall lab grades in both semesters of the qua
 
 > "In both courses, the group formation variable (random vs. heterogeneous) was not included in the final, best-fitting model, meaning that lab group formation method did not impact students' overall lab grades in either course."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does choosing who works together beat putting learners into groups at random?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **6 distinct studies** (5 causal, 1 quant-synthesis), `q2`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [De Jesus M. M. 2026](https://doi.org/10.1187/cbe.25-07-0154) | q2 · causal · r? | i? | this claim |
+| [Navlekar Anisha S. 2025](https://doi.org/10.1371/journal.pone.0323799) | q3 · causal · r2 | i? | this claim |
+| [Bergtold JS and Shanoyan A 2024](https://doi.org/10.3389/feduc.2024.1362211) | q2 · causal · r2 | i? | [Math ability-based and self-selection group formation yielded statistically significant hi](math-ability-self-selection-higher-lp-project-grades.md) (counts against); [On the second AGEC599 strategic plan project, GPA-based, math-ability-based, and self-sele](all-treatments-beat-random-agec599-strategic-plan-grades.md) (counts against) |
+| [Liang 2025](https://doi.org/10.1007/s11412-025-09452-9) | q2 · causal · r1 | i?; i3 | [The mixed-algorithm grouping intervention did not significantly change comprehension test ](comprehension-no-significant-difference-mixed-ga.md) (supports); [In a high school EFL active-reading setting, mixed genetic algorithm group formation with ](mixed-ga-grouping-greater-vocabulary-gain-efl.md) (counts against); [Group summary scores did not differ significantly between algorithm-formed and randomly fo](group-summary-scores-no-significant-difference.md) (supports) |
+| [Vallès-Català T 2023](https://doi.org/10.1371/journal.pone.0280604) | q3 · causal · r1 | i? | [Master's students rated teams formed by a learning-patterns (LML) grouping algorithm bette](lml-mecg-groups-outperform-random-four-scales.md) (qualifies); [Students rated teams formed by a learning-styles (CHAEA) grouping algorithm higher than ra](chaea-mecg-groups-differ-random-only-maturity.md) (qualifies) |
+| [Kalaian 2018](https://doi.org/10.21061/jte.v29i2.a.2) | q3 · quant-synthesis · r2 | i? | [In engineering and technology courses, small-group learning showed larger average gains ov](group-formation-and-size-moderate-small-group-effects.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -42,9 +42,29 @@ Narrative review describing a teacher-researcher study (Min 2006) in which a sam
 
 > "Reviewers demonstrated improvement in composing specific and relevant feedback, and receivers evidenced uptake of peer feedback (Min 2006)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does training or guiding students make their comments on each other's work more specific and useful?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **9 distinct studies** (7 causal, 1 review, 1 design), `q1`–`q3`, 0 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [David Carless & David Boud 2018](https://doi.org/10.1080/02602938.2018.1463354) | q2 · review · r2 | i? | this claim |
+| [George Gyamfi 2024](https://doi.org/10.1007/s11423-024-10346-0) | q3 · causal · r2 | i? | [Students trained to give feedback wrote a higher percentage of comments with traits of hig](feedback-guide-increases-spark-trait-presence.md) (supports) |
+| Vani 2015 | q1 · design · r2 | i? | [When ten engineering students gave feedback on peers' seminars without guidance on what to](unstructured-peer-feedback-vague-negative.md) (qualifies) |
+| [Li et al. 2022](https://doi.org/10.1145/3543321.3543344) | q2 · causal · r1 | i? | [In two online comparisons, a rubric changed what peer reviewers commented on (one study) a](rubrics-improve-peer-feedback-quality.md) (qualifies) |
+| [Ashton And Davies 2015](https://doi.org/10.1080/01587919.2015.1081733) | q2 · causal · r? | i? | [In two online comparisons, a rubric changed what peer reviewers commented on (one study) a](rubrics-improve-peer-feedback-quality.md) (qualifies) |
+| [Floris M. van Blankenstein 2019](https://doi.org/10.1007/s11251-019-09482-5) | q3 · causal · r2 | i? | [Directly after training, the modeling example condition produced significantly more positi](modeling-example-more-judgments-not-elaborations-feedforward.md) (qualifies) |
+| [van Blankenstein 2021](https://doi.org/10.1186/s12909-021-02755-z) | q2 · causal · r2 | i? | [Peer modelling plus discussion increased positive peer feedback relative to a non-peer mod](peer-modelling-discussion-positive-feedback.md) (qualifies) |
+| [Senden M 2023](https://doi.org/10.3389/feduc.2023.1198011) | q2 · causal · r1 | i? | [The training did not increase elaborated feedback; control students provided more correcti](training-control-group-more-correction-justification-feedback.md) (counts against) |
+| [Franke 2024](https://doi.org/10.1007/s11423-024-10403-8) | q2 · causal · r2 | i? | [Adding prompts alone did not significantly change the focus of peer feedback in Cycle 1](prompts-no-effect-feedback-focus-cycle1.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 ## Related Claims
+
+- [Feedback provision support improves quality of feedback provision (g = 0.72) and quality of feedback reception (g = 0.69) but not subject-matter-related knowledge](provision-support-improves-both-process-qualities.md) — the general claim this finding bears on, with the studies behind it
 
 - [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) — the general claim this finding bears on, with the studies behind it
 

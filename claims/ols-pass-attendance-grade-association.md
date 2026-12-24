@@ -62,7 +62,8 @@ Specification check comparing OLS coefficients with and without detailed control
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Drop-in one-to-one tutorial attendees improved P1X-to-P1Y marks while the class average declined](drop-in-tutorials-improve-p1y-marks.md) — the general claim this finding bears on, with the studies behind it
 - [One hour of PASS attendance raises standardized grades by an imprecise instrumental-variable estimate of 0.065 standard deviations, which is not statistically significant](iv-pass-hour-grade-effect-not-significant.md) — related
 - [Hours-grade estimates within each assigned first-year job are all positive, which the authors attribute to motivation-driven selection](within-job-ols-positive-motivation-berea.md) — related

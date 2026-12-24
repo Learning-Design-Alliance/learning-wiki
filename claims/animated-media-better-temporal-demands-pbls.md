@@ -43,8 +43,9 @@ Three-group randomized trial (N=103 fifth-year medical students; Vid N=37, VPani
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Animation produces a small overall learning advantage over static graphics in multimedia instruction](animation-small-overall-advantage-over-static-graphics.md) — the general claim this finding bears on, with the studies behind it
 - [Animation-enriched VP yields superior procedural quality compared with static-media VP, while video instruction does not differ from either](animation-enriched-vp-procedural-quality-pbls.md) — related
 - [No significant difference between video, animation-enriched VP, and static VP groups in adherence to the correct PBLS algorithm](no-group-difference-pbls-algorithm-adherence.md) — related
 - [Animation-enriched virtual patients produce more overall 'competent' PBLS ratings than video instruction, which outperforms static-media VP](animation-enriched-vp-more-competent-ratings-pbls.md) — related

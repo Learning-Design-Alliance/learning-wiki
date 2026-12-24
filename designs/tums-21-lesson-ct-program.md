@@ -37,8 +37,8 @@ The intervention was a critical thinking program implemented within the undergra
 - critical thinking skills: argument analysis, scientific thinking standards, fallacy recognition, fact versus opinion, scientific reasoning
 
 ### Claims
-- [Ct Curriculum Analysis Evaluation Inductive Gains](../claims/ct-curriculum-analysis-evaluation-inductive-gains.md) [+M]
-- [Ct Curriculum Inference Deduction Null](../claims/ct-curriculum-inference-deduction-null.md) [~M]
+- [Ct Curriculum Analysis Evaluation Inductive Gains](../claims/ct-curriculum-analysis-evaluation-inductive-gains.md) [+W]
+- [Ct Curriculum Inference Deduction Null](../claims/ct-curriculum-inference-deduction-null.md) [~W]
 
 ## Related Designs
 - 

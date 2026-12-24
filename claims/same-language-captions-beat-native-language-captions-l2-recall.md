@@ -52,7 +52,7 @@ Review describes Yoshino, Kano, and Akahori (2000), in which nearly 150 Japanese
 - [Watching captioned videos improves reading skills in hearing children learning to read](captions-improve-reading-skills-hearing-children.md) — related
 - [Same-language captions improve second-language learners' listening comprehension across languages and genres](captions-improve-l2-listening-comprehension-across-genres.md) — a broader claim this one bears on
 - [Caption type produced no differences in vocabulary recall scores, with clear ceiling effects in the tested vocabulary](no-vocabulary-recall-differences-ceiling-effects.md) — related
-- [Providing captions of any type improved general listening comprehension of EFL students compared with no captions](captions-any-type-effective-listening.md) — related
+- [Providing captions of any type improved general listening comprehension of EFL students compared with no captions](caption-mode-anova-full-beats-keyword-beats-none.md) — related
 - [Keyword captions significantly improved EFL learners' general listening comprehension from pre-test to post-test](keyword-captions-improve-listening-comprehension.md) — related
 - [Full captions significantly improved EFL learners' general listening comprehension from pre-test to post-test](full-captions-improve-listening-comprehension.md) — related
 - [Same-language subtitling of broadcast music videos accelerated adult literacy growth in India](same-language-subtitling-accelerates-adult-literacy.md) — related

@@ -43,8 +43,9 @@ Authors' conclusion from the qualitative case study of the NFLC's discourse over
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reviewed studies describe teachers in mathematics learning communities giving students more of the talk and gaining insight into students' mathematical thinking](plc-participation-changes-teacher-norms-understanding-practice.md) — the general claim this finding bears on, with the studies behind it
 - [The most common rationale treats the teacher network as a source of professional development (32 of 51 studies)](network-as-source-of-tpd-rationale.md) — a broader claim this one bears on
 - [Networks and professional learning communities of practicing principals support sharing best practices and problem solving on the job](principal-networks-professional-learning-communities.md) — related
 - [Interactions inside the Fellowship support material design through sharing ideas and feedback, while interactions outside the Fellowship can hinder implementation of new ideas](social-interactions-inside-outside-flc.md) — related

@@ -43,8 +43,9 @@ Quasi-randomized within-course comparison in nine biology lab courses (roughly 9
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Meta-analysis shows open-book exams yield higher STEM exam scores than closed-book exams, with an overall mean difference of 5.91 despite very high heterogeneity](obe-higher-scores-than-cbe-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 - [Chronic exposure to open-note testing produces a significant open/closed difference on Bloom's 1–2 questions and shifts student beliefs about which format is advantageous](chronic-open-note-exposure-alters-performance-and-beliefs.md) — related
 - [Closed-note students outperform open-note students on Bloom's level 3 questions by a small margin the authors attribute to noise](closed-note-better-bloom-3.md) — related
 - [Self-reported confidence in understanding the tested paper does not differ between open- and closed-note conditions](open-note-confidence-no-difference.md) — related

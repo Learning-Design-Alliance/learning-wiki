@@ -41,8 +41,9 @@ Meta-analysis pooling Hedges' g effect sizes from 136 studies (2013–2023, chil
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [Feedback is not a significant moderator of game-based learning effects on any outcome in early childhood education](feedback-not-significant-moderator-gbl.md) — related
 - [Estimated effects of game-based learning on motivation and engagement are sensitive to study duration and sample size](motivation-engagement-effects-sensitive-study-characteristics.md) — related
 - [Game-based learning in primary and early secondary STEM education shows moderate positive effects on cognition, motivation, and behaviour compared to traditional classrooms](games-stem-moderate-positive-effects-cognition-motivation-behaviour.md) — related

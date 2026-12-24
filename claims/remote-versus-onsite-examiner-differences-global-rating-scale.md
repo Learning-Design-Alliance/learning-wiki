@@ -44,8 +44,9 @@ The review reports, citing Chan et al. and Chen et al., that these studies "demo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Global rating scales by expert practitioners are as reliable as item-specific checklists and less labour intensive to devise](global-rating-scales-as-reliable-as-checklists.md) — the general claim this finding bears on, with the studies behind it
 - [Agreement on the global rating scale is only slight to fair (κ = 0.12 to 0.31)](pocus-grs-slight-fair-agreement.md) — related
 - [Rater reliability was good for the adapted checklist, and objective and subjective scores correlated strongly](adapted-checklist-irr-and-score-coherence.md) — related
 - [Teaching-associate and instructor-led training produce no significant difference in Global Rating Scale communication and interaction scores](grs-communication-no-group-difference.md) — related

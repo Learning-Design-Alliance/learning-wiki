@@ -125,6 +125,38 @@
         [
           "conscientiousness-moderates-difficulty-enjoyment-adaptive-its",
           "~"
+        ],
+        [
+          "adaptive-tutorial-dialogues-effect-size-069",
+          "+"
+        ],
+        [
+          "its-vs-non-intelligent-ts-mitigated",
+          "~"
+        ],
+        [
+          "learner-adapted-format-higher-gains",
+          "+"
+        ],
+        [
+          "arts-outperforms-standard-instruction-multiplication",
+          "+"
+        ],
+        [
+          "aee-knowledge-effect-not-significant",
+          "~"
+        ],
+        [
+          "adaptive-teaching-delayed-learning-benefit",
+          "~"
+        ],
+        [
+          "adaptive-system-small-nonsignificant-algebra-posttest-effect",
+          "-"
+        ],
+        [
+          "system-control-not-superior-transfer",
+          "~"
         ]
       ]
     },
@@ -182,6 +214,30 @@
         ],
         [
           "ai-adaptive-environment-negative-srl-longitudinal",
+          "-"
+        ],
+        [
+          "adaptive-gen-ai-increases-session-duration-vr",
+          "+"
+        ],
+        [
+          "moderate-adaptivity-increases-avatar-dwell-time",
+          "~"
+        ],
+        [
+          "difficulty-adjustment-methods-no-difference-open-ended-task",
+          "-"
+        ],
+        [
+          "difficulty-adjustment-methods-exergame-motivation-flow-no-difference",
+          "-"
+        ],
+        [
+          "adaptive-learning-increased-engagement-25-of-69-studies",
+          "~"
+        ],
+        [
+          "personalization-no-enjoyment-benefit",
           "-"
         ]
       ]

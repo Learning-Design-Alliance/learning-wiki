@@ -62,8 +62,9 @@ Same study 3 anchored-versus-abstract comparison for the 271 non-working school 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Non-working school children show the reverse pattern: accurate on abstract problems but failing applied market problems, relying on inefficient written algorithms](school-children-fail-applied-market-problems.md) — a narrower finding that bears on this claim
 - [Limited skill transfer is not explained by stress, stereotype threat, incentives, or hints](transfer-gap-not-explained-by-confounds.md) — related
 - [Qualitative accounts indicate contextual anchoring — examples tied to a student's own interests and background — made abstract concepts feel concrete and reduced cognitive load](contextual-anchoring-aha-moments-cognitive-load.md) — related

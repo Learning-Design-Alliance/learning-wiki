@@ -44,11 +44,12 @@ Randomized controlled trial: 103 students with persistent reading difficulties w
 
 ## Discussion
 
-
 ## Learner Variables
 - [Decoding](../learner-variables/decoding.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Tier 3 interventions produce significant positive effects for K–3 inadequate responders when compared with control groups of also-inadequate responders, in three of four studies with comparable controls](tier3-significant-growth-inadequate-responders.md) — the general claim this finding bears on, with the studies behind it
 - [A year-long supplemental reading intervention produces a statistically significant, moderate advantage in sight word reading fluency for middle school students with LD](supplemental-reading-intervention-sight-word-fluency-gain.md) — related
 - [Two years of multicomponent fluency intervention produced greater word-reading and fluency growth than one year or control, with no comprehension differences](two-year-fluency-intervention-greater-word-reading-growth.md) — related
 - [Treated inadequate responders also outperform comparison students on standardized word identification (Hedge's g = 0.49)](grade8-intensive-reading-word-identification-gain.md) — related

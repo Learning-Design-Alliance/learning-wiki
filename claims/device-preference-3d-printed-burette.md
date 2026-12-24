@@ -47,4 +47,4 @@ Device preference was measured at posttest after all participants used both inte
 - [In Study 1, Penquiry V1 reduced physical demand and better maintained learning flow, and received higher TAM ratings, than a keyboard baseline](penquiry-v1-lower-physical-demand-higher-flow.md) — related
 - [The talking head contributes little to AutoTutor's learning gains; the content of the conversation matters](autotutor-content-matters-not-talking-head.md) — related
 - [Verbal idea-unit recall did not differ between the haptic and keyboard conditions](idea-units-no-condition-difference.md) — related
-- [High-embodied haptic and keyboard conditions showed equivalent posttest general chemistry knowledge in an RCT](mr-haptics-no-general-chemistry-advantage.md) — related
+- [In a randomised study of 136 undergraduates, a mixed-reality haptic burette condition and a keyboard condition did not differ significantly in posttest general chemistry knowledge](mr-haptics-no-general-chemistry-advantage.md) — related

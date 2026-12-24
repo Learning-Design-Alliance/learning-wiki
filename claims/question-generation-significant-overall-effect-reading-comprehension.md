@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Question-generation strategy produces significantly better overall reading comprehension performance than conventional instruction
-description: Question-generation strategy produces significantly better overall reading comprehension performance than conventional instruction
+title: "One study of 120 Iranian EFL learners reports a significant reading-comprehension difference between question-generation and conventional groups, but the group means it prints barely differ"
+description: "One study of 120 Iranian EFL learners reports a significant reading-comprehension difference between question-generation and conventional groups, but the group means it prints barely differ"
 id: question-generation-significant-overall-effect-reading-comprehension
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Question-generation strategy produces significantly better overall reading comprehension performance than conventional instruction
+# One study of 120 Iranian EFL learners reports a significant reading-comprehension difference between question-generation and conventional groups, but the group means it prints barely differ
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`

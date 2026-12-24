@@ -64,8 +64,9 @@ LSD post-hoc analysis of SPS across the four treatment groups (GIReSiMCo, guided
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a meta-analysis of six Turkish studies, students taught with the 5E learning model scored much higher on science process skills than students taught traditionally](5e-model-large-effect-science-process-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Conventional teacher-explanation learning produced the lowest gains in both science process skills and cognitive learning outcomes compared with the three inquiry-based models](conventional-learning-lowest-sps-and-cognitive-gains.md) — related
 - [The GIReSiMCo learning model had a significant effect on students' cognitive learning outcomes, outperforming guided inquiry, RMS, and conventional models](giresimco-significant-effect-cognitive-learning-outcomes.md) — related
 - [A Grade 10 biology class taught with guided-inquiry laboratory activities scored higher on a science process skills post-test than a class at another school taught with traditional laboratory instruction](giblei-higher-sps-posttest-than-traditional-labs.md) — related

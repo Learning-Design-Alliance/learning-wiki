@@ -1,7 +1,7 @@
 ---
 type: claim
-title: TBL is associated with higher satisfaction, positive attitudes and motivation versus lecture, but preferences are mixed
-description: TBL is associated with higher satisfaction, positive attitudes and motivation versus lecture, but preferences are mixed
+title: "Reviews mostly report positive attitudes to team-based learning compared with lectures, but preferences are mixed and some students object to the workload"
+description: "Reviews mostly report positive attitudes to team-based learning compared with lectures, but preferences are mixed and some students object to the workload"
 id: tbl-feeling-of-learning-satisfaction-mixed
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# TBL is associated with higher satisfaction, positive attitudes and motivation versus lecture, but preferences are mixed
+# Reviews mostly report positive attitudes to team-based learning compared with lectures, but preferences are mixed and some students object to the workload
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q2`
@@ -59,6 +59,23 @@ Alizadeh Maryam, Masoomi Rasoul, Mafinejad Mahboobeh Khabaz, Parmelee Dean, Khal
 Umbrella review synthesis: three reviews (13%) reported on student preferences for TBL versus lecture, with mixed results. Three reviews also consistently found positive attitudes toward TBL versus lecture.
 
 > "Two of the reviews indicated that learners preferred TBL over traditional forms of instruction, particularly lecture [19, 32]. However, one review reported that students did not prefer TBL over lectures [28]."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Are students more satisfied with team-based learning than with lectures?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **8 distinct studies** (3 quant-synthesis, 2 review, 2 causal, 1 qualitative), `q2`–`q3`, 2 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Alizadeh Maryam 2024](https://doi.org/10.1186/s12909-024-06147-x) | q2 · quant-synthesis · r2 | i? | this claim |
+| [Fu Jie 2026](https://doi.org/10.1186/s12909-026-09468-1) | q3 · quant-synthesis · r2 | i3 | [Students in TBL groups report higher satisfaction than students in LBL groups](tbl-higher-student-satisfaction-neurology.md) (supports) |
+| [Xie Zhi-Bo 2025](https://doi.org/10.1186/s12909-025-07175-x) | q3 · quant-synthesis · r1 | i3 | [Students in TBL groups report higher satisfaction than students in LBL groups](tbl-higher-student-satisfaction-neurology.md) (supports) |
+| [Sterpu Irene 2024](https://doi.org/10.1186/s12909-023-04975-x) | q2 · review · r3 | i? | [Most studies report positive student satisfaction with TBL in clinical disciplines, but fi](tbl-clinical-student-satisfaction-positive-limited-comparators.md) (qualifies) |
+| [Alizadeh Maryam 2025](https://doi.org/10.1186/s12910-025-01329-8) | q3 · review · r2 | i? | [Students rate TBL in ethics education favorably, and one study found higher satisfaction a](tbl-increases-ethics-satisfaction-engagement.md) (supports) |
+| [Imran M 2022](https://doi.org/10.1186/s12909-022-03411-w) | q2 · causal · r2 | i? | [Students mostly preferred TBL over IL, particularly valuing team application, and perceive](students-prefer-tbl-team-application-clinical-reasoning.md) (supports) |
+| [Kang 2021](https://doi.org/10.1186/s12909-021-02508-y) | q2 · causal · r2 | i? | [The FC with TBL blended learning group reported higher learning satisfaction than the trad](fc-tbl-improved-learning-satisfaction.md) (supports) |
+| [Jabeen Kauser 2026](https://doi.org/10.1186/s12909-026-09185-9) | q2 · qualitative · r3 | i? | [Focus groups identified lengthy pre-reading material as the predominant driver of learner ](tbl-pre-reading-burden-dissatisfaction.md) (qualifies) |
+<!-- synthesis:end -->
 
 ## Discussion
 

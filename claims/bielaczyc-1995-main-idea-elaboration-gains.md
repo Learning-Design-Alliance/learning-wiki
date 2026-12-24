@@ -66,7 +66,7 @@ Between-group comparison at the postinterventions lesson: the instructional grou
 ## Related Claims
 - [Strategy training produced greater increases in evaluating example code on specific inputs](bielaczyc-1995-example-evaluation-strategy-increase.md) — related
 - [Elaborative interrogation instructions produce better recall and recognition of science facts than reading-for-understanding instructions](elaborative-interrogation-improves-science-fact-learning.md) — a broader claim this one bears on
-- [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — a broader claim this one bears on
+- [Asking learners why a stated fact is true helps memory in some studies but not others, and evidence from classrooms is limited](elaborative-interrogation-improves-learning.md) — a broader claim this one bears on
 - [The combined training-plus-diary condition improved specific SRL components: SRL knowledge, metacognitive strategies, cognitive strategies (elaboration, organisation, critical thinking), and resource management strategies (time-management, effort regulation)](combined-condition-improved-specific-srl-components.md) — related
 - [Strategy training produced significantly greater programming performance gains than the control interventions](bielaczyc-1995-strategy-training-error-gains-interaction.md) — related
 - [Both trained and control groups significantly increased example elaborations focused on the main lesson topic](bielaczyc-1995-topic-focused-example-elaborations-increase.md) — related

@@ -41,8 +41,9 @@ Cluster randomized trial; 2×2 mixed ANOVA on GPA from the school's electronic d
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](growth-mindset-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Aronson et al. (2002) pen-pal growth mindset intervention produced a statistically significant positive effect on quarter GPA (effect size 0.85)](aronson-2002-significant-gpa-effect.md) — reports the opposite
 - [The growth mindset intervention had a small but statistically significant positive effect on GPA.](small-significant-gpa-effect-of-mindset-intervention.md) — reports the opposite
 - [A growth mindset intervention sustained Hungarian high achievers' intelligence mindset beliefs at 3 weeks post-test while control-group scores declined, but the difference disappeared by semester's end](mindset-intervention-sustained-iq-mindset-short-term.md) — related

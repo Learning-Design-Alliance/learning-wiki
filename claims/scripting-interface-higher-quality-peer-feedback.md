@@ -43,7 +43,8 @@ In the randomised controlled field experiment with 149 students, feedback qualit
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback provision support improves quality of feedback provision (g = 0.72) and quality of feedback reception (g = 0.69) but not subject-matter-related knowledge](provision-support-improves-both-process-qualities.md) — the general claim this finding bears on, with the studies behind it
 - [Students using a scripting interface for peer feedback provide longer comments than students using a self-monitoring interface](scripting-interface-longer-peer-feedback-comments.md) — related
 - [Students using a scripting interface exhibit a more critical perspective in their peer feedback evaluations than students using a self-monitoring interface](scripting-interface-more-critical-evaluations.md) — related

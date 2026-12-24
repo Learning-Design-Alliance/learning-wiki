@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Nursing students in the peer-led debriefing group showed better simulation performance than those in the instructor-led group
-description: Nursing students in the peer-led debriefing group showed better simulation performance than those in the instructor-led group
+title: "One study reports better simulation performance among nursing students debriefed by peers than by instructors, but its printed test statistic does not support the significance it claims"
+description: "One study reports better simulation performance among nursing students debriefed by peers than by instructors, but its printed test statistic does not support the significance it claims"
 id: peer-led-better-simulation-performance
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Nursing students in the peer-led debriefing group showed better simulation performance than those in the instructor-led group
+# One study reports better simulation performance among nursing students debriefed by peers than by instructors, but its printed test statistic does not support the significance it claims
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
@@ -46,7 +46,7 @@ Xiaofeng He, Xinwen Rong, Lei Shi, Fang Qin, Yaxuan Fang, Ping Zhang, Tianqi Wei
 
 `q2 · i?` · `causal · r2`
 
-Between-group comparison following the simulation in the study's quasi-experimental component, measured with the Sweeney-Clark Simulation Performance Rubric: "There was a significant statistical difference in simulation performance (Z=-1.253, P = 0.041)."
+Between-group comparison following the simulation in the study's quasi-experimental component, measured with the Sweeney-Clark Simulation Performance Rubric: "There was a significant statistical difference in simulation performance (Z=-1.253, P = 0.041)." The two printed figures do not agree: a Z of -1.253 corresponds to a two-sided p of about .21, which would not be significant.
 
 > "Table 3 presents the results of knowledge, simulation performance, debriefing experience, student satisfaction, and self-confidence in learning between the groups. There was a significant statistical difference in simulation performance (Z=-1.253, P = 0.041)."
 
@@ -62,9 +62,10 @@ The authors' interpretation of the between-group result in the Discussion: "stud
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Both self-debriefing and instructor debriefing significantly improved CRM performance, with similar effectiveness between the two formats](both-debriefing-types-effective-and-similar.md) — the general claim this finding bears on, with the studies behind it
 - [Peer-led and instructor-led groups showed no significant differences in knowledge, debriefing experience, satisfaction, or self-confidence after simulation](no-group-differences-debriefing-outcomes.md) — reports the opposite
-- [Medical students' non-technical skills in simulated crises rose after both peer-led and instructor-led debriefing, with no significant difference between them](peer-led-debriefing-as-effective-as-instructor-led.md) — reports the opposite
+- [Medical students' performance in simulated crises does not differ significantly between peer-led and instructor-led debriefing](peer-led-debriefing-as-effective-as-instructor-led.md) — reports the opposite
 - [Both peer-led and instructor-led debriefing groups made significant knowledge gains from pre-test to post-test](knowledge-gains-both-debriefing-groups.md) — related
 - [Students in the peer-led group reported positive experiences with peer-led simulated teaching, citing a better atmosphere but a lack of professional authority](positive-student-experience-peer-led-debriefing.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Neither learning activity sequence was superior for post-intervention isomorphic, near transfer, or far transfer CK and CRS outcomes
-description: Neither learning activity sequence was superior for post-intervention isomorphic, near transfer, or far transfer CK and CRS outcomes
+title: "In one randomised study, doing the simulation before or after instruction made no detectable difference to knowledge or near-transfer clinical reasoning scores"
+description: "In one randomised study, doing the simulation before or after instruction made no detectable difference to knowledge or near-transfer clinical reasoning scores"
 id: no-sequence-superior-post-intervention
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Neither learning activity sequence was superior for post-intervention isomorphic, near transfer, or far transfer CK and CRS outcomes
+# In one randomised study, doing the simulation before or after instruction made no detectable difference to knowledge or near-transfer clinical reasoning scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
@@ -59,6 +59,20 @@ Fässler C, Sinha T, Schmied CM, Goldhahn J, Kapur M. (2022). Problem-solving in
 ANCOVA on post-intervention isomorphic declarative CK quiz scores, controlling for pre-intervention CK, problem-solving CRS, and feedback response. No significant difference between the CVE-I and I-CVE groups; equivalence was not tested.
 
 > "The ANCOVA on post-intervention quiz score did not reveal a significant difference between groups, BF 01 = 29.26."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does it matter whether learners meet the simulation before or after the teaching that goes with it?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (5 causal), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Fässler C 2022](https://doi.org/10.12688/mep.19348.2) | q2 · causal · r2 | i? | this claim |
+| [Choi Seoheui 2023](https://doi.org/10.1371/journal.pone.0281515) | q3 · causal · r1 | i? | [Final NRP test scores did not differ significantly between lecture-then-simulation and sim](nrp-final-scores-no-order-difference.md) (supports); [Among trainees with under 24 months of experience, those taught lecture-first gained more ](nrp-junior-trainees-sequence-dependent-gains.md) (qualifies) |
+| [Xu J 2018](https://doi.org/10.1186/s40463-018-0317-4) | q3 · causal · r2 | i? | [Both discovery-then-instruction and instruction-then-discovery sequences improve otoscopy ](otoscopy-simulator-sequence-no-knowledge-difference.md) (supports) |
+| [Kurz Sandra 2021](https://doi.org/10.1186/s12909-021-02554-6) | q3 · causal · r2 | i? | [Students trained with simulated patients before bedside teaching scored significantly bett](simulation-first-better-final-exam-pain-medicine.md) (counts against) |
+| [Angélique Lebert 2025](https://doi.org/10.1038/s41539-025-00380-9) | q3 · causal · r2 | i2 | [Adults who study a text case before a simulated-patient case are more accurate one month l](text-before-simulated-patient-order-higher-delayed-accuracy.md) (counts against) |
+<!-- synthesis:end -->
 
 ## Discussion
 

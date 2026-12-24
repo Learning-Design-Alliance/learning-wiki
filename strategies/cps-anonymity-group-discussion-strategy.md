@@ -38,7 +38,7 @@ The article recommends that instructors prepare CPS activities that promote acti
 
 ## Claims
 
-- [Peer Discussion Improves Conceptual Understanding](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
 
 ## Related Strategies
 

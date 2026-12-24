@@ -1,0 +1,114 @@
+{
+  "principle": "patterns/creative-thinking-development-sequence",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "strategy-instruction-improves-divergent-thinking",
+      "question": "Does teaching students a creative-thinking method (metacognitive strategies, brainstorming, staged idea-generation models) raise their fluency, flexibility and originality more than ordinary lessons?",
+      "members": [
+        [
+          "create-omnibus-immediate-effect-creative-thinking",
+          "~"
+        ],
+        [
+          "create-transfer-effects-all-components",
+          "+"
+        ],
+        [
+          "brainstorming-improves-fluency-flexibility-originality",
+          "+"
+        ],
+        [
+          "treffinger-rme-better-creative-thinking-and-math-outcome-simultaneously",
+          "+"
+        ],
+        [
+          "citp-affects-creative-thinking-skills",
+          "~"
+        ],
+        [
+          "ck-theory-lesson-plans-higher-creativity-scores",
+          "+"
+        ],
+        [
+          "experimental-higher-creative-thinking-than-control",
+          "+"
+        ],
+        [
+          "creact-between-group-subcomponents-significant",
+          "+"
+        ],
+        [
+          "creact-experimental-subcomponent-mixed-gains",
+          "~"
+        ],
+        [
+          "scamper-prompts-increase-individual-brainstorming-originality",
+          "~"
+        ],
+        [
+          "ind8108-ceda-significant-gains-fluidity-flexibility-usefulness-not-originality",
+          "~"
+        ],
+        [
+          "cps-ball-originality-no-significant-difference",
+          "-"
+        ],
+        [
+          "classroom-activities-interventions-improve-divergent-thinking",
+          "+"
+        ],
+        [
+          "teacher-creativity-training-enhances-children-divergent-thinking",
+          "+"
+        ],
+        [
+          "six-hats-training-improves-creative-thinking-gifted",
+          "+"
+        ],
+        [
+          "explicit-creativity-training-programs-effective",
+          "+"
+        ],
+        [
+          "creact-improves-creative-thinking-drawing-arts",
+          "~"
+        ],
+        [
+          "ideation-training-domain-specific-transfer",
+          "~"
+        ],
+        [
+          "create-immediate-originality-gain",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "hybrid-pjbl-higher-creative-thinking",
+      "question": "Do project-, problem- or STEM-based units raise creative thinking scores compared with conventional teaching?",
+      "members": [
+        [
+          "pjbl-tps-higher-posttest-creative-thinking",
+          "+"
+        ],
+        [
+          "stem-curriculum-higher-fluency-flexibility-originality",
+          "+"
+        ],
+        [
+          "pbl-qr-codes-flexibility-originality-only",
+          "~"
+        ],
+        [
+          "popblstad-higher-creative-thinking-lsd",
+          "+"
+        ],
+        [
+          "steam-improves-fluency-flexibility-not-originality",
+          "~"
+        ]
+      ]
+    }
+  ]
+}

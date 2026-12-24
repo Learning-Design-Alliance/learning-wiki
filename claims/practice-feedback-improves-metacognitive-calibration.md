@@ -44,8 +44,9 @@ Study 2 measured calibration by the difference between actual and predicted post
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interventions to improve monitoring accuracy in problem-solving tasks have a small positive overall effect (g = 0.25)](monitoring-accuracy-interventions-small-positive-effect-problem-solving.md) — the general claim this finding bears on, with the studies behind it
 - [Learners judge explanatory feedback as more effective preparation than correct-response feedback, in both studies](explanatory-feedback-judged-more-effective-than-correct-response.md) — related
 - [In one 2×2 experiment with 120 undergraduates, the group given only an Assessment-Performance Calibration Activity (APCA) had the lowest average self-assessment error and overconfidence rate, while the raw figures for the group given APCA plus a feedback-literacy script were slightly higher than those for ordinary AI use, with no test of these differences printed](apca-improves-self-assessment-accuracy-overconfidence.md) — related
 - [Full reasoning traces worsened calibration bias and Brier scores relative to both other conditions](full-traces-worsen-calibration-and-brier-scores.md) — related

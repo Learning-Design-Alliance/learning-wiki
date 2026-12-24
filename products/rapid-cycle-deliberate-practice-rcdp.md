@@ -34,7 +34,7 @@ A simulation-based procedural-training framework used by clinical educators that
 - [No significant differences between RCDP and PSD on time to chest compressions: no interaction or group effects](../claims/no-rcdp-psd-difference-primary-outcome.md) [~M]
 - [RCDP training yields significantly higher immediate post-training forceps operation scores than traditional teaching among G&O residents](../claims/rcdp-higher-immediate-forceps-scores.md) [+M]
 - [RCDP and traditional teaching show no significant difference in forceps skill scores one year after training](../claims/rcdp-no-one-year-retention-advantage.md) [-M]
-- [RCDP-trained resident teams complete shorter pauses between chest compression cycles than IS-trained teams (6.20 vs 14.20 seconds)](../claims/rcdp-shortens-cpr-pause-duration-vs-is.md) [+M]
+- [RCDP-trained resident teams complete shorter pauses between chest compression cycles than IS-trained teams (6.20 vs 14.20 seconds)](../claims/rcdp-other-timed-acls-metrics-null.md) [+M]
 - [Junior anesthesiology residents completing an RCDP-based ACLS simulation curriculum report high satisfaction and expect improved clinical performance](../claims/rcdp-acls-residents-high-satisfaction.md) [+M]
 - [Facilitators observed improved communication, teamwork, role delegation, and defibrillator use among residents after RCDP-based ACLS simulation](../claims/rcdp-acls-facilitator-observations.md) [+W]
 - [RCDP-based emergency undocking training was followed by higher technical checklist scores in both interprofessional teams, though neither reached 70%](../claims/rcdp-raises-emergency-undocking-technical-scores.md) [+W]

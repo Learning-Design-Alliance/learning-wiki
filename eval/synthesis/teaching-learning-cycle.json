@@ -1,0 +1,134 @@
+{
+  "principle": "patterns/teaching-learning-cycle",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "genre-based-instruction-improves-efl-writing-posttest",
+      "question": "Does teaching how a type of text works, with models and guided writing, improve what learners write?",
+      "members": [
+        [
+          "gbsri-improves-thai-undergraduate-writing-scores",
+          "+"
+        ],
+        [
+          "argumentative-writing-quality-yearlong-genre-instruction",
+          "+"
+        ],
+        [
+          "explicit-task-based-outperform-implicit-self-study-classified-ads",
+          "~"
+        ],
+        [
+          "siwi-improves-genre-writing-traits",
+          "+"
+        ],
+        [
+          "siwi-writing-trait-gains-elementary-dhh",
+          "+"
+        ],
+        [
+          "siwi-no-effect-broad-written-language",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "prior-gbi-reading-studies-positive-findings",
+      "question": "Does teaching reading through text genres improve reading comprehension over usual instruction?",
+      "members": [
+        [
+          "genre-based-approach-reading-comprehension-thai-grade7",
+          "+"
+        ],
+        [
+          "gbi-outperforms-traditional-reading-instruction-iranian-high-school",
+          "+"
+        ],
+        [
+          "no-strategy-effect-reading-achievement-nigerian-undergraduates",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "collaborative-writing-improves-text-quality",
+      "question": "Does writing together with others improve learners' writing more than writing alone?",
+      "members": [
+        [
+          "collaborative-writing-improves-efl-overall-writing",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "strategy-instruction-improves-writing-quality",
+      "question": "Does teaching pupils strategies for planning, revising and managing their own writing improve the quality of what they write, compared with usual writing lessons?",
+      "members": [
+        [
+          "srsd-writing-es-084-vs-other-strategies-051",
+          "+"
+        ],
+        [
+          "srsd-tier1-improves-writing-elements-quality",
+          "+"
+        ],
+        [
+          "srsd-improves-french-pupils-story-quality",
+          "+"
+        ],
+        [
+          "srsd-conditions-outperform-week-journals-h2",
+          "+"
+        ],
+        [
+          "srsd-memorable-experiences-improve-transition-writing",
+          "+"
+        ],
+        [
+          "planning-strategy-instruction-first-grade-holistic-gains",
+          "+"
+        ],
+        [
+          "di-and-modeling-improve-individual-writing-quality-vs-control",
+          "+"
+        ],
+        [
+          "tekster-improves-writing-quality-es-032",
+          "+"
+        ],
+        [
+          "strategy-instruction-significant-us-ell-writing",
+          "+"
+        ],
+        [
+          "srsd-writing-ebp-ebd",
+          "~"
+        ],
+        [
+          "srsd-potentially-positive-writing-achievement-sld",
+          "+"
+        ],
+        [
+          "srsd-improves-written-expression-vs-control-not-comparison",
+          "+"
+        ],
+        [
+          "debate-plus-srsd-no-significant-group-by-time-effect-on-writing",
+          "-"
+        ],
+        [
+          "coherence-devices-direct-instruction-advantage",
+          "~"
+        ],
+        [
+          "planning-instruction-gains-sustained-follow-up",
+          "+"
+        ],
+        [
+          "srsd-no-effect-level-4a-above-year6-only",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

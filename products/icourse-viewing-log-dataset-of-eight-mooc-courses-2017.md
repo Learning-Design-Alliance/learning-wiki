@@ -13,7 +13,7 @@ generated:
 # iCourse viewing log dataset of eight MOOC courses (2017)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 8 claims (8 for) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 8 claims rest on one study
+> **Evidence** · 8 claims (8 for) · 5 studies (5 associational), `q2` · 0 of 5 report an effect size · 7 claims rest on one study
 
 ## Description
 A dataset released by Zheng Xie containing video-viewing start times and durations for learners in eight iCourse MOOC courses during 2017, intended for studying completion, continuance, and dropout.
@@ -24,7 +24,7 @@ A dataset released by Zheng Xie containing video-viewing start times and duratio
 ### Claims
 
 - [MOOC viewing-duration hazard functions simultaneously exhibit a bathtub curve and a Lindy-effect decreasing tail](../claims/mooc-viewing-hazard-bathtub-lindy.md) [+W]
-- [Completion rates of viewing videos per learner negatively correlate with average video length across eight MOOCs](../claims/video-length-negative-correlation-completion-rate.md) [+W]
+- [Completion rates of viewing videos per learner negatively correlate with average video length across eight MOOCs](../claims/mooc-engagement-declines-with-video-length.md) [+W]
 - [Segment-learner viewing durations follow a power law with exponential cutoff, with durations of at least one minute approximately exponential (constant dropout rate)](../claims/segment-learner-exponential-cutoff.md) [+W]
 - [Viewing durations of learners who have viewed no fewer than a course-specific number of videos follow a lognormal distribution](../claims/lognormal-learners-duration-distribution.md) [+W]
 - [An equation with duration change rate inversely proportional to time, plus a uniformly random start time, accounts for segment-learner exponential cutoffs and early decreasing dropouts](../claims/segment-learner-inverse-time-equation.md) [+W]

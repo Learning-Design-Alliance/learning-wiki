@@ -1,0 +1,140 @@
+{
+  "principle": "patterns/narrative-based-learning",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "narrative-advantage-over-expository-meta-analysis",
+      "question": "Do learners understand and remember more from a narrative than from an expository text?",
+      "members": [
+        [
+          "narrative-instruction-higher-transfer-biology",
+          "+"
+        ],
+        [
+          "narrative-expository-no-recall-understanding-difference",
+          "-"
+        ],
+        [
+          "prior-knowledge-moderates-narrative-effectiveness",
+          "~"
+        ],
+        [
+          "third-graders-narrative-advantage",
+          "+"
+        ],
+        [
+          "expository-comprehension-better-than-narrative",
+          "-"
+        ],
+        [
+          "story-advantage-persists-three-weeks",
+          "+"
+        ],
+        [
+          "text-genre-free-recall-interaction",
+          "~"
+        ],
+        [
+          "llm-stories-improve-non-native-comprehension",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "digital-story-high-positive-effect-academic-achievement",
+      "question": "Do students learn more in lessons built on digital stories or media they make than in ordinary lessons?",
+      "members": [
+        [
+          "video-production-experiential-teaching-improves-theoretical-knowledge",
+          "+"
+        ],
+        [
+          "digital-posters-improve-efl-reading-comprehension",
+          "+"
+        ],
+        [
+          "podcast-listening-comprehension-gain-saudi-efl",
+          "+"
+        ],
+        [
+          "odst-authentic-listening-comprehension-gains",
+          "+"
+        ],
+        [
+          "podcasting-co-creation-outperformed-previous-years",
+          "+"
+        ],
+        [
+          "dst-flipped-classroom-improved-physics-achievement",
+          "~"
+        ],
+        [
+          "digital-storytelling-math-posttest-no-significant-difference",
+          "-"
+        ],
+        [
+          "ppt-games-no-performance-difference-studies",
+          "-"
+        ],
+        [
+          "dstnca-skills-knowledge-mixed-effects",
+          "-"
+        ],
+        [
+          "eds-higher-posttest-mean-economics",
+          "~"
+        ],
+        [
+          "ai-sbl-posttest-cognitive-gains",
+          "+"
+        ],
+        [
+          "digital-storytelling-math-delayed-posttest-no-significant-difference",
+          "-"
+        ],
+        [
+          "ds-posttest-tema3-higher-control",
+          "+"
+        ],
+        [
+          "talking-story-books-manova-omnibus-significant",
+          "+"
+        ],
+        [
+          "genai-storytelling-higher-engagement-and-cross-cultural-outcomes",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "narrative-medicine-improves-empathy",
+      "question": "Does reading and writing patients' stories raise health students' empathy?",
+      "members": [
+        [
+          "narrative-medicine-theory-practice-higher-empathy",
+          "+"
+        ],
+        [
+          "post-intervention-between-group-differences-empathy-communication",
+          "+"
+        ],
+        [
+          "nm-significant-gains-empathy-perspective-taking",
+          "~"
+        ],
+        [
+          "reflective-writing-empathy-change",
+          "+"
+        ],
+        [
+          "soft-skills-intervention-gains-not-sustained",
+          "~"
+        ],
+        [
+          "gibbs-narrative-writing-empathy-increase",
+          "+"
+        ]
+      ]
+    }
+  ]
+}

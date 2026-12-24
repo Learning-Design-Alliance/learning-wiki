@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The reviewed tracing studies consistently confirm learning benefits of tracing across retention, comprehension, and transfer measures, though cognitive-load hypotheses were not confirmed in all studies
-description: The reviewed tracing studies consistently confirm learning benefits of tracing across retention, comprehension, and transfer measures, though cognitive-load hypotheses were not confirmed in all studies
+title: "The authors of a narrative review conclude that tracing while studying benefits retention, comprehension and transfer, though cognitive-load hypotheses were not confirmed in all studies"
+description: "The authors of a narrative review conclude that tracing while studying benefits retention, comprehension and transfer, though cognitive-load hypotheses were not confirmed in all studies"
 id: tracing-review-consistent-benefits-mixed-load
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: "?"
 ---
 
-# The reviewed tracing studies consistently confirm learning benefits of tracing across retention, comprehension, and transfer measures, though cognitive-load hypotheses were not confirmed in all studies
+# The authors of a narrative review conclude that tracing while studying benefits retention, comprehension and transfer, though cognitive-load hypotheses were not confirmed in all studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r?` · `q2`
@@ -61,10 +61,26 @@ The review reports mixed cognitive-load findings: "hypotheses concerning cogniti
 
 > "However, hypotheses concerning cognitive load have not been confirmed in all studies"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does tracing or gesturing while studying help learners, and does it lighten cognitive load?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (4 review, 2 causal), `q2`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Babette Park · Andreas Korbach · Paul Ginns · Roland Brünken 2023](https://doi.org/10.1007/s10648-023-09833-2) | q2 · causal · r? | i? | this claim |
+| [Paul Ginns & Jimmie Leppink 2019](https://doi.org/10.1007/s10648-019-09474-4) | q2 · review · r2 | i? | [Tracing along a poster displaying a cycle reduced extraneous cognitive load and improved l](tracing-water-cycle-reduces-extraneous-load.md) (supports) |
+| [Juan C. Castro-Alonso 2024](https://doi.org/10.1007/s10648-024-09847-4) | q2 · review · r2 | i? | [Pointing and tracing gestures improved retention and comprehension over no gesturing (revi](pointing-tracing-gestures-improve-retention-comprehension.md) (supports) |
+| [Björn B. de Koning & Huib K. Tabbers 2011](https://doi.org/10.1007/s10648-011-9173-8) | q2 · review · r3 | i? | [Gesturing during learning improves retention and reduces cognitive load](gesturing-during-learning-retention-load.md) (supports) |
+| [Yining Wang 2025](https://doi.org/10.1007/s10648-025-10005-7) | q3 · causal · r2 | i2; i? | [Tracing and pointing lowers extraneous cognitive load under a floor-effect-adjusted test, ](tracing-pointing-lower-extraneous-load-floor-effect.md) (qualifies); [Tracing and pointing does not significantly reduce self-reported intrinsic cognitive load](tracing-pointing-no-intrinsic-load-reduction.md) (qualifies) |
+| [de Koning 2025](https://doi.org/10.1007/s10648-025-10027-1) | q2 · review · r2 | i? | [Mimicking tracing and pointing gestures on a touchscreen during timed multimedia worked ex](touchscreen-tracing-hinders-timed-worked-examples.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Gesturing while explaining problem solving reduces cognitive load](gesturing-reduces-cognitive-load.md) — the general claim this finding bears on, with the studies behind it
 - [In a three-group eye-tracking experiment, the pointing group significantly outperformed both the tracing group and the no-touch group on comprehension performance](pointing-outperforms-tracing-and-no-touch-comprehension.md) — related
 - [Combining tracing with imagining (tracing with closed eyes) reduced problem-solving times compared to no tracing and imagining in worked-example mathematics learning](tracing-imagining-combination-reduces-solving-times.md) — a narrower finding that bears on this claim
 - [The segmenting, cognitive-load, and learning-time effects are confirmed for system-paced segmentation](segmenting-effects-confirmed-system-paced.md) — related

@@ -45,7 +45,8 @@ Quartile-specific regressions of daily correct answers on a post-change indicato
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Leaderboards increased student motivation but demotivated some students who could not reach high ranks](leaderboards-mixed-motivation-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Student performance fell 24 percent from before to after a performance leaderboard was introduced in computer-based high school courses, in one pre-post study without a comparison group](leaderboard-introduction-24-percent-performance-decline.md) — a broader claim this one bears on
 - [In one uncontrolled pre-post study, performance among previously top-performing students fell by 1.93 from before to after the leaderboard introduction date, and no placebo date showed as large a change](placebo-tests-leaderboard-date-unique.md) — a broader claim this one bears on

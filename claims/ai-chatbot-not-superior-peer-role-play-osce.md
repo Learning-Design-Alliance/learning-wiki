@@ -43,8 +43,11 @@ Review's summary of Lee et al. (2025), a pilot RCT (n=19; AI chatbot n=9, peer r
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Clinical reasoning and history-taking performance shows the most consistent favorable direction, with 7 of 8 studies (88%) favoring AI-enhanced virtual patients](ai-vp-history-taking-performance-favor-ai.md) — the general claim this finding bears on, with the studies behind it
+
+- [Virtual simulations and real persons show no significant difference in enhancing communication skills](vs-rp-no-difference-communication-skills.md) — the general claim this finding bears on, with the studies behind it
 - [In a pilot RCT, PRP-trained students tended to score higher than AI-chatbot-trained students in history taking and physical examination in the dizziness OSCE scenario, with no adjusted significance](prp-tends-higher-history-taking-physical-exam-dizziness-osce.md) — a narrower finding that bears on this claim
 - [Cited pilot trial and transcript-grading work show scenario-dependent strengths and reliability limits of AI in OSCE-adjacent tasks](ai-osce-evidence-mixed-strengths-limits.md) — related
 - [Free-text responses attributed realism and exam-like tension to PRP, and accessibility, repeatability, and targeted feedback to the chatbot](free-text-perceived-strengths-prp-realism-chatbot-repeatability.md) — related

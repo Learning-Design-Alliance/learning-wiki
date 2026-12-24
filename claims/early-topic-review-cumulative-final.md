@@ -62,8 +62,9 @@ Parallel analysis for TT2 (lectures 9–16) question review before the final, re
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Weekly spaced recall quizzes on fundamental concepts significantly improve 6-month retention of those concepts in a precalculus course](spaced-recall-quizzes-improve-long-term-retention-fundamental-math-concepts.md) — the general claim this finding bears on, with the studies behind it
 - [Students whose Quizzical engagement increased from one exam period to the next earned significantly higher scores on the subsequent exam](increased-engagement-subsequent-exam.md) — related
 - [Higher Quizzical quiz-participation engagement is associated with higher formal exam performance after controlling for prior GPA](quizzical-participation-exam-performance.md) — a broader claim this one bears on
 - [Counting questions students procrastinate, practicing little until late in the semester, while counting days spreads practice across the term](counting-questions-procrastination-pattern.md) — related

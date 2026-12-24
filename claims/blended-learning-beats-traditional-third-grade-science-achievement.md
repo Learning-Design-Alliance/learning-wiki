@@ -43,10 +43,10 @@ Quasi-experiment with 108 third graders in one boys' school and one girls' schoo
 
 ## Discussion
 
-
 ## Related Claims
-- [Blended teaching produced significantly higher mathematics achievement than traditional teaching among third graders, accounting for 32.6% of posttest variance](blended-teaching-third-grade-maths-achievement.md) — related
+
+- [Online or blended learning beat face-to-face instruction on average for undergraduates and for graduate and professional learners, but no reliable difference was detected for K–12 students](learner-type-moderator-nonsignificant-k12-null.md) — the general claim this finding bears on, with the studies behind it
+- [Blended teaching produced significantly higher mathematics achievement than traditional teaching among third graders, accounting for 32.6% of posttest variance](bonferroni-corrected-means-blended-vs-traditional.md) — related
 - [Blackboard-based blended teaching produced significantly higher academic achievement than traditional teaching, with η² = 0.75](blackboard-blended-teaching-achievement-eta-075.md) — related
-- [Third graders taught a number unit with a blend of computer-based and traditional teaching scored higher on a mathematics test than classes taught traditionally by the same teachers](bonferroni-corrected-means-blended-vs-traditional.md) — related
 - [No reliable difference was detected between third-grade boys and girls in how much blended teaching raised mathematics scores over traditional teaching](no-strategy-gender-interaction-maths-achievement.md) — a narrower finding that bears on this claim
 - [First graders in two classes taught with tablet e-textbooks scored higher on a teacher-made end-of-semester test than two classes taught with paper textbooks in one Jordanian school](tablet-etextbook-outperformed-traditional-posttest.md) — related

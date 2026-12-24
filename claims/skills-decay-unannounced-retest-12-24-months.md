@@ -44,8 +44,13 @@ Prospective observational cohort of 51 final-year RCSI medical students who volu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Procedural skill performance declines in nearly all students within 3 to 6 months regardless of teaching method](skill-decline-nearly-all-students.md) — the general claim this finding bears on, with the studies behind it
+
+- [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](skill-decay-6-months-after-simulation.md) — the general claim this finding bears on, with the studies behind it
+
+- [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](substantial-skill-loss-with-nonuse.md) — the general claim this finding bears on, with the studies behind it
 - [Psychomotor skill elements decayed at retest for both procedures, while behavioural elements were retained better for venepuncture than catheterisation](psychomotor-decay-behavioural-retention-varies.md) — a narrower finding that bears on this claim
 - [Most credentialed hospitalists fail to meet minimum passing standards on LP and AP simulators at baseline](hospitalists-low-baseline-procedural-competence.md) — related
 - [Resuscitation skills were retained four months after training, with all residents passing the OSCE](osce-four-month-skill-retention.md) — related

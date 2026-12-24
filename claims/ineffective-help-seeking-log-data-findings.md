@@ -60,18 +60,37 @@ The same log-data study found raw frequency of on-demand help use correlated neg
 
 > "Further, we found a negative correlation between the frequency with which students used the tutor ’s on-demand help and their learning gains, the latter measured outside the tutor by pre-test/post-test scores."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners who lean on on-demand hints more learn less?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (5 associational, 2 causal, 1 review), `q2`–`q3`, 3 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Aleven 2016](https://doi.org/10.1007/s40593-015-0089-1) | q2 · review · r3 | i? | this claim; [Time spent with bottom-out hints correlates positively with learning, consistent with spon](bottom-out-hint-time-positive-learning-relation.md) (qualifies) |
+| [Amy Ogan 2015](https://doi.org/10.1007/s40593-014-0034-8) | q2 · associational · r2 | i? | [Help abuse is negatively associated with learning in both the Philippines and United State](help-abuse-negative-philippines-us.md) (supports) |
+| [Aleven et al. 2006](<https://doi.org/10.3233/irg-2006-16(2)02>) | q2 · associational · r2 | i3; i? | [The frequency of students' help-seeking bugs strongly predicts lower post-test performance](help-seeking-bug-rate-correlates-lower-posttest.md) (supports) |
+| Aleven 2006 | q2 · associational · r2 | i3 | [The frequency of students' help-seeking bugs strongly predicts lower post-test performance](help-seeking-bug-rate-correlates-lower-posttest.md) (supports) |
+| [Francois St-Hilaire 2021](https://doi.org/10.48550/arxiv.2104.07763) | q2 · associational · r1 | i3 | [AI-tutor pedagogical interventions (hints) correlate negatively with learning gains, more ](hints-negatively-correlate-gains-moderated-by-prior-knowledge.md) (supports) |
+| [Tuti T 2020](https://doi.org/10.2196/17100) | q3 · causal · r2 | i? | [Longer time on learning tasks and higher feedback-hint ratios were associated with lower n](time-and-hint-ratio-negatively-associated-gains.md) (supports) |
+| [Kai 2018](https://doi.org/10.5281/zenodo.3344810) | q2 · associational · r2 | i? | [Not requesting any hints in at least one problem is related to greater wheel-spinning, con](hint-avoidance-related-greater-wheel-spinning.md) (qualifies) |
+| [Adam C Sales and John F Pane 2018](https://doi.org/10.48550/arxiv.1808.02528) | q2 · causal · r2 | i? | [Principal stratification finds students with higher latent hint-requesting proclivity may ](principal-stratification-hint-proclivity-larger-effects.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [AHS is frequently positively associated with academic performance among preservice teachers, but one study found a negative association explained by help-abuse](ahs-academic-performance-mixed-pst.md) — the general claim this finding bears on, with the studies behind it
+
+- [Preliminary evidence suggests effective AI help-seeking is itself a skill whose benefits may be unevenly distributed among students, so access to an assistant is not equivalent to effective help-seeking](ai-help-seeking-is-a-skill.md) — the general claim this finding bears on, with the studies behind it
 - [Time spent with bottom-out hints correlates positively with learning, consistent with spontaneous self-explanation](bottom-out-hint-time-positive-learning-relation.md) — reports the opposite
 - [Feedback on help seeking produced a lasting improvement in how deliberately students used on-demand help, even after feedback was removed](help-tutor-feedback-lasting-help-seeking-improvement.md) — related
 - [In one meta-analysis of U.S. K-12 studies, tutoring systems that offer worked examples or on-demand hints outperform classroom instruction](its-on-demand-features-significant-effects.md) — reports the opposite
 - [AI-tutor pedagogical interventions (hints) correlate negatively with learning gains, more strongly for participants with higher pre-quiz scores](hints-negatively-correlate-gains-moderated-by-prior-knowledge.md) — related
 - [Conversation features correlate with learning performance: words and learning time positively, help and revision requests negatively](conversation-features-correlate-with-learning-performance.md) — related
 - [High gamers spent significantly less time viewing hints than low gamers, and both groups spent more time on bottom-out than high-level hints](high-gamers-less-hint-viewing-time.md) — related
-- [Students' tutor actions conformed to the help-seeking model only 27% of the time, with Clicking Through Hints the most frequent bug (33%)](73-percent-help-seeking-errors-log-analysis.md) — related
+- [Students' tutor actions conformed to the help-seeking model only 27% of the time, with Clicking Through Hints the most frequent bug (33%)](help-seeking-error-rate-73-percent.md) — related
 - [Learning decomposition analysis finds a negative benefit for help in the Reading Tutor](learning-decomposition-negative-benefit-help.md) — related
 - [The help-seeking model's real-time assessment of help-seeking behavior correlates with independent measures of help seeking](help-seeking-model-construct-validity.md) — related
 - [The frequency of students' help-seeking bugs strongly predicts lower post-test performance, but meta-cognitive success adds no significant variance beyond cognitive success](help-seeking-bug-rate-correlates-lower-posttest.md) — related
-- [Students' actions in the Geometry Cognitive Tutor's Angles unit did not conform to the help-seeking model 73% of the time, with Help Abuse and Clicking Through Hints the most frequent meta-cognitive errors](help-seeking-errors-73-percent-of-actions.md) — related

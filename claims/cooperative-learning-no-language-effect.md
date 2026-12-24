@@ -43,8 +43,9 @@ ANCOVA on language post-test with language pretest as covariate in the same 76-s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Fourth graders in a cooperative learning class scored higher in mathematics than those in a traditionally taught class](cooperative-learning-improves-math-achievement-fourth-grade.md) — related
 - [Cooperative learning benefited all three cognitive style groups equally in mathematics, with no interaction between methodology and cognitive style](cooperative-learning-math-equivalent-across-cognitive-styles.md) — related
 - [In language, a significant methodology-by-cognitive-style interaction emerged, apparently favoring field independent students](language-posttest-style-interaction-favors-field-independent.md) — related

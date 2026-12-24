@@ -63,11 +63,14 @@ Post-test 2 (without cooperative TGT) results from Table 6: experimental group M
 
 ## Discussion
 
-
 ## Learner Variables
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics understanding than a conventionally taught group, but not five weeks after it stopped](tgt-improves-mathematics-understanding.md) — related
+
+- [Cooperative learning produces a medium, positive, significant effect on mathematics achievement compared with traditional methods (d++ = 0.59)](cooperative-learning-medium-positive-effect-math-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Students taught with the Learning Together technique retained significantly more psychology knowledge on a delayed test than lecture-taught students](learning-together-greater-knowledge-retention.md) — the general claim this finding bears on, with the studies behind it
+- [In one trial, Grade 11 students taught with Teams-Games-Tournament score higher in mathematics understanding after five weeks than a conventionally taught group](tgt-improves-mathematics-understanding.md) — related
 - [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics communication than a conventionally taught group, but the two groups' mean scores were almost equal five weeks after it stopped](tgt-improves-mathematics-communication.md) — related
 - [After three weeks of Teams-Games-Tournaments, one class shifted significantly on two of sixteen mathematics-attitude statements, wanting more to develop its mathematics skills and less often preferring other subjects](tgt-attitude-shifts-two-statements.md) — related

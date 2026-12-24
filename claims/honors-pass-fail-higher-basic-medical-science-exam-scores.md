@@ -43,8 +43,9 @@ Cross-sectional comparison of two cohorts at one Korean medical school: 127 stud
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Meta-analysis finds resident performance from tiered and pass/fail clerkship systems not statistically significantly different across overall performance, learning ability, work habits, personal evaluations and educational evaluation](meta-analysis-no-resident-performance-difference-tiered-pf.md) — the general claim this finding bears on, with the studies behind it
 - [Students under honors/pass/fail grading reported higher intrinsic motivation than students under A–F grading](honors-pass-fail-higher-intrinsic-motivation.md) — related
 - [Students under honors/pass/fail grading perceived the learning environment more positively than students under A–F grading](honors-pass-fail-more-positive-learning-environment-perceptions.md) — related
 - [Competitive (norm-referenced) grading pits students against one another and discourages cooperation, according to the author's argument](competitive-grading-pits-students-against-each-other.md) — related

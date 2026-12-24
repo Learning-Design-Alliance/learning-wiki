@@ -43,8 +43,9 @@ Qualitative interview study of educational technology decision-makers at U.S. hi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [School district staff report having no readily accessible source of rigorous evidence on ed-tech products and rely largely on peers' and their own educators' recommendations](no-rigorous-evidence-ed-tech-products.md) — the general claim this finding bears on, with the studies behind it
 - [In 78% of interviews, higher education decision-makers reported conducting their own internal investigations of educational technology products](internal-investigations-78-percent-interviews.md) — related
 - [Districts rely more on peer recommendations and pilots than on rigorous evidence when choosing ed-tech products](districts-rely-peer-recommendations-pilots-over-rigorous-evidence.md) — related
 - [Evidence and evaluation standards for educational AI are immature, widening the gap between product release pace and rigorous evaluation](edtech-ai-evidence-standards-immature.md) — related

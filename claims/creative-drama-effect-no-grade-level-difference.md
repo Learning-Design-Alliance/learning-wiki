@@ -41,6 +41,19 @@ Meta-analytic moderator analysis of grade level: the article reports that no sig
 
 > "A significant between-group effect (QB = 3.75, df = 4, p > .05) was not found. This result indicates that academic achievement scores do not change depending on grade levels in terms of lessons based on creative drama."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does drama work equally well at every age?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (4 quant-synthesis), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Veli Batdı & Hacer Batdı 2015](https://doi.org/10.12738/estp.2015.6.0156) | q3 · quant-synthesis · r2 | i? | this claim |
+| [Yildirim 2022](https://doi.org/10.46328/ijonses.301) | q3 · quant-synthesis · r3 | i? | [The effect of drama on social studies achievement does not differ significantly by grade l](drama-effect-no-grade-level-difference.md) (supports) |
+| Hafize Er-Türküresin 2020 | q2 · quant-synthesis · r2 | i? | [In Turkish studies of creative drama in social studies, the pooled achievement effect was ](creative-drama-effect-varies-by-grade-level.md) (qualifies) |
+| [Özgür Ulubey 2018](https://doi.org/10.11114/jets.v6i4.2968) | q3 · quant-synthesis · r2 | i? | [Effect of creative drama on skills varies significantly by level of schooling, highest at ](creative-drama-schooling-level-moderator.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

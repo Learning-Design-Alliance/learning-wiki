@@ -73,6 +73,58 @@
         [
           "conferences-reflective-but-coaching-skills-lacking",
           "~"
+        ],
+        [
+          "mqi-coaching-mqi-dimension-effects-followup",
+          "+"
+        ],
+        [
+          "best-in-class-increased-teacher-instructional-practices",
+          "+"
+        ],
+        [
+          "pyramid-model-coaching-communities-of-practice-teaching-practices",
+          "+"
+        ],
+        [
+          "ubc-improved-prek-classroom-quality-year-one",
+          "~"
+        ],
+        [
+          "csc-coaching-no-significant-instructional-count-gains",
+          "-"
+        ],
+        [
+          "mqi-coaching-randomized-trial-improved-instruction",
+          "+"
+        ],
+        [
+          "mtp-past-trial-improvements",
+          "+"
+        ],
+        [
+          "mentored-educators-teaching-skills-higher-endline",
+          "+"
+        ],
+        [
+          "mentored-vsm-training-greatest-improvement",
+          "+"
+        ],
+        [
+          "cti-zero-effect-not-due-to-low-participation",
+          "-"
+        ],
+        [
+          "clinical-supervision-effectiveness-inconclusive",
+          "~"
+        ],
+        [
+          "feedback-improved-classroom-practice-class-not-fft",
+          "~"
+        ],
+        [
+          "coaching-performance-feedback-increases-pyramid-model-practices",
+          "+"
         ]
       ]
     },
@@ -99,6 +151,58 @@
         [
           "instruction-achievement-weak-link-coaching",
           "~"
+        ],
+        [
+          "emc-pd-children-three-months-additional-growth",
+          "+"
+        ],
+        [
+          "cli-improves-kindergarten-letter-word-reading",
+          "~"
+        ],
+        [
+          "cli-no-first-grade-achievement-impact",
+          "-"
+        ],
+        [
+          "content-intensive-pd-no-student-achievement-impact",
+          "-"
+        ],
+        [
+          "pd-content-pedagogy-little-impact-elementary-math",
+          "-"
+        ],
+        [
+          "itip-lacks-empirical-evidence-achievement",
+          "-"
+        ],
+        [
+          "e2l-coaching-staar-math-outperformed",
+          "+"
+        ],
+        [
+          "mfas-kindergarten-student-effect-020",
+          "~"
+        ],
+        [
+          "mfas-grade1-student-effect-024",
+          "~"
+        ],
+        [
+          "teacher-feedback-coaching-associated-charter-success",
+          "+"
+        ],
+        [
+          "ece-pdi-two-year-sel-growth-effect",
+          "~"
+        ],
+        [
+          "ece-pdi-gold-prepost-null",
+          "-"
+        ],
+        [
+          "tsg-school-facilitator-fidelity-88-percent-variable",
+          "-"
         ]
       ]
     },
@@ -149,6 +253,102 @@
         [
           "scaled-coaching-systems-case-study-findings",
           "~"
+        ]
+      ]
+    },
+    {
+      "hub": "coaching-outperforms-workshops-only-ei",
+      "question": "Does adding coaching to a workshop do more than the workshop alone?",
+      "members": [
+        [
+          "workshop-plus-coaching-changes-oncologist-behavior",
+          "~"
+        ],
+        [
+          "coached-cpd-self-rated-teacher-competence-gain-vs-conventional-training",
+          "+"
+        ],
+        [
+          "pd-modality-no-significant-achievement-effect",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "fifty-hours-content-specific-pd",
+      "question": "How much professional development, over how long, before teaching and student results change?",
+      "members": [
+        [
+          "extensive-pd-larger-instructional-improvements-elementary",
+          "+"
+        ],
+        [
+          "pass-rates-improved-extensive-pd-elementary",
+          "+"
+        ],
+        [
+          "pli-pd-dose-associated-with-student-gains",
+          "+"
+        ],
+        [
+          "pd-frequency-null-didactic-quality-content-positive",
+          "~"
+        ],
+        [
+          "openscied-pd-shifts-teacher-beliefs-confidence",
+          "~"
+        ],
+        [
+          "pd-contact-hours-no-significant-association",
+          "+"
+        ],
+        [
+          "pd-more-than-14-hours-significant-student-achievement",
+          "~"
+        ],
+        [
+          "pd-duration-intensity-15-to-80-hours",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "pd-focus-content-knowledge-how-students-learn-larger-effects",
+      "question": "Does professional development on subject content and how students learn it raise student results more than other professional development?",
+      "members": [
+        [
+          "content-and-pedagogy-pd-higher-effect-than-pedagogy-only",
+          "+"
+        ],
+        [
+          "pd-content-focus-prevalence",
+          "~"
+        ],
+        [
+          "content-intensive-pd-no-student-achievement-impact",
+          "-"
+        ],
+        [
+          "pd-content-pedagogy-little-impact-elementary-math",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "iy-tcm-increased-prosocial-and-social-competence",
+      "question": "Does training and coaching teachers in classroom management improve their students' behaviour?",
+      "members": [
+        [
+          "coaching-improves-observed-student-behavior",
+          "+"
+        ],
+        [
+          "iyt-prosocial-behavior-moderated-benefit",
+          "~"
+        ],
+        [
+          "iy-tcm-no-effect-disruptive-concentration",
+          "-"
         ]
       ]
     }

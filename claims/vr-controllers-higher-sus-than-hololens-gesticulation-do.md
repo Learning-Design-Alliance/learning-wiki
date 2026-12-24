@@ -46,6 +46,8 @@ Stage 1 within-subjects usability study with five participants at Ontario Tech U
 Problems in the article itself, found on checking this page against it: The earlier 10-participant pilot is reported two ways: section 2 gives Valve Index 92.5 and HTC Vive 88.5, section 5.1 gives HTC Vive 92.50 and Valve Index 84.50; section 2 also gives higher TLX workload scores to the controllers (92.5, 89.16) than to the HoloLens (60.83) while calling them lower load.
 
 ## Related Claims
+
+- [Technology acceptance was high for both VR variants, with the simpler controller-based VRlow rated significantly easier and more enjoyable than the hand-tracking VRhigh](vrlow-higher-technology-acceptance-than-vrhigh.md) — the general claim this finding bears on, with the studies behind it
 - [Physical VR controllers required lower task workload than Microsoft HoloLens 1 hand gesticulation in the virtual DO examination (Stage 1)](controllers-lower-rtlx-workload-than-gesticulation.md) — related
 - [Locating virtual eye fundus landmarks was perceived as least difficult with the HTC Vive controller and most difficult with Microsoft HoloLens 1 hand gesticulation (Stage 1)](landmark-localization-difficulty-controller-ordering.md) — related
 - [No statistically significant difference in usability ratings between the Oculus Quest controller and Oculus Quest hand tracking in a 13-participant study with 51% statistical power](quest-controller-vs-hand-tracking-sus-null.md) — related

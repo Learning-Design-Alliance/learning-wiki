@@ -45,6 +45,8 @@ One of seven ANCOVAs comparing the board-game experimental group with the contro
 Problems in the article itself, found on checking this page against it: Error degrees of freedom look swapped between the tables: Table 3 (board games, 33 + 38 children) has 83 and Table 1 (logic routines, 48 + 38 children) has 68, so the tables or the group sizes may be mislabelled; the text agrees with Table 3 as printed.
 
 ## Related Claims
+
+- [Mathematics video games yield a small, marginally significant achievement advantage over traditional classroom instruction in PreK-12](gbl-math-small-positive-overall-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Playing mathematical board games at school significantly increased 3rd-grade boys' introjected extrinsic motivation](board-games-raise-boys-introjected-extrinsic-motivation.md) — related
 - [Playing classic African board games such as I'tche, Oware, Omweso, Ayo, and Tsoro facilitates mathematical learning](african-board-games-mathematical-learning.md) — a broader claim this one bears on
 - [Playing students showed significant learning gains in mathematical achievement compared to control classes in grades 2, 4 and 6](teachable-agent-game-significant-math-gains.md) — related

@@ -60,6 +60,18 @@ Synthesis of studies characterizing the accuracy–reviewer-count curve. Nakayam
 
 > "Capuano et al. [7] found that RMSE dropped sharply when increasing the number of reviewers from 1 to 4, showed moderate improvement between 4 and 6, and yielded only marginal gains beyond that point."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*How many peer reviews does each piece of work need?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 quant-synthesis, 1 design), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Uchswas Paul 2026](https://doi.org/10.1007/978-3-032-15743-0_27) | q2 · quant-synthesis · r2 | i? | this claim |
+| [Kulkarni 2015](https://doi.org/10.1007/978-3-319-06823-7_9) | q2 · design · r3 | i? | [Aggregating peer grades with the median improves agreement with staff grades compared with](median-aggregation-improves-peer-grade-agreement.md) (supports) |
+| Li 2014 | q3 · quant-synthesis · r2 | i? | [Peer-rater training, explicit rating criteria, and rater/teacher counts show no significan](peer-assessment-null-predictors-training-criteria-counts.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

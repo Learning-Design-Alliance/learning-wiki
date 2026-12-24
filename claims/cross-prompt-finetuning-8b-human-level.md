@@ -44,6 +44,8 @@ Figure 6 experiment comparing cross-prompt finetuning (combined data from 21 tar
 
 ## Discussion
 ## Related Claims
+
+- [In a review of 42 studies, generative AI graded comparably to humans in 12 comparisons and worse in 11](llm-grading-mixed-against-human-raters.md) — the general claim this finding bears on, with the studies behind it
 - [LLMs cannot effectively perform in-context learning for short answer scoring, but cross-prompt pre-finetuning substantially boosts their zero-shot performance](llm-icl-insufficient-prefinetuning-boosts-zero-shot.md) — related
 - [Two-phase cross-prompt pre-finetuning with key phrases significantly improves short answer scoring accuracy when in-prompt training data is limited](cross-prompt-prefinetuning-key-phrases-low-resource-gain.md) — related
 - [Cross-prompt pre-finetuning shows no significant benefit when sufficient (200-answer) in-prompt training data is available](prefinetuning-no-benefit-sufficient-data.md) — related

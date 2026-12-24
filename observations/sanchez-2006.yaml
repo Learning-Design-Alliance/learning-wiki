@@ -1,0 +1,930 @@
+# Sanchez & Wiley (2006): do interesting but irrelevant illustrations harm learning
+# only for readers with low working memory capacity (WMC)? Two experiments: a 2 x 3
+# between-groups experiment (n = 72) and an eye-tracking comparison (n = 10).
+#
+# Both experiments are in this one record: evidence_base.size is Experiment 1 and
+# Experiment 2 is in additional_sizes. Illustration condition was randomly
+# assigned; WMC was measured, so every contrast between capacity groups is a
+# comparison of existing groups.
+#
+# The text layer prints symbols as glyph codes, kept verbatim in the quotes:
+# "/H11005" is "=", "/H11021" is "<", "/H11022" is ">". The article prints
+# F(1,66) for effects of the three-level illustration factor; recorded as printed.
+# Effect sizes are printed as eta squared and recorded as that.
+
+schema_version: 2
+study:
+  key: sanchez-2006
+  citation: Sanchez, C. A., & Wiley, J. (2006). An examination of the seductive details effect in terms
+    of working memory capacity. Memory & Cognition, 34(2), 344-355.
+  doi: 10.3758/bf03193412
+  design:
+    family: randomized-controlled-trial
+    design_detail: 'Experiment 1: 2 (working memory capacity, high or low) x 3 (no, conceptual or seductive
+      illustrations) between-groups design; readers were randomly assigned to illustration condition,
+      and capacity groups were formed from the upper and lower thirds of a prescreened pool. Experiment
+      2: eye-tracking comparison of 5 high- and 5 low-capacity readers of the seductively illustrated
+      text, with nothing randomised.'
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: low-wmc-seductive-essay-detriment
+  bearing: supports
+  anchor: sanchez-2006
+- claim: seductive-details-effect
+  bearing: supports
+  anchor: sanchez-and-wiley-2006
+- claim: wmc-moderates-seductive-details-effect
+  bearing: supports
+  anchor: sanchez-2006
+- claim: wmc-moderates-seductive-details-effect
+  bearing: supports
+  anchor: sanchez-2006-2
+evidence_base:
+  unit: participants
+  size:
+    value: 72
+    unit: participants
+  additional_sizes:
+  - value: 764
+    unit: participants
+    note: undergraduates prescreened on the two span tasks, from whom the high and low capacity groups
+      were drawn
+  - value: 10
+    unit: participants
+    note: Experiment 2, a separate sample (5 high and 5 low WMC); the size above is Experiment 1
+  population:
+    description: Undergraduates in the introductory psychology subject pool at the University of Illinois
+      at Chicago, native English speakers. 36 high-WMC (composite span score above .71, upper third) and
+      36 low-WMC (below .60, lower third) readers. Anyone who named a cause of ice ages before reading
+      was left out, so all were low in prior knowledge.
+    age_or_stage: Undergraduates
+    age: unreported
+  context:
+    setting: Laboratory session of up to 1 h; the text was read on a computer as a 13-page web site
+    materials: Expository text of about 2,700 words on what causes ice ages; 20 min to read, at the reader's
+      own pace, with the goal of developing an argument about the causes
+  arms:
+  - id: low-none
+    description: 'Experiment 1: low-WMC readers given the ice ages text with no illustrations.'
+    size:
+      value: 12
+      unit: participants
+  - id: low-conceptual
+    description: 'Experiment 1: low-WMC readers given the same text with 12 conceptually relevant illustrations.'
+    size:
+      value: 12
+      unit: participants
+  - id: low-seductive
+    description: 'Experiment 1: low-WMC readers given the same text with 12 interesting but irrelevant
+      (seductive) illustrations.'
+    size:
+      value: 12
+      unit: participants
+    elements:
+    - term: seductive illustrations
+      anchors:
+      - principles/coherence
+  - id: high-none
+    description: 'Experiment 1: high-WMC readers given the ice ages text with no illustrations.'
+    size:
+      value: 12
+      unit: participants
+  - id: high-conceptual
+    description: 'Experiment 1: high-WMC readers given the same text with 12 conceptually relevant illustrations.'
+    size:
+      value: 12
+      unit: participants
+  - id: high-seductive
+    description: 'Experiment 1: high-WMC readers given the same text with 12 interesting but irrelevant
+      (seductive) illustrations.'
+    size:
+      value: 12
+      unit: participants
+    elements:
+    - term: seductive illustrations
+      anchors:
+      - principles/coherence
+  - id: exp2-low-seductive
+    description: 'Experiment 2: low-WMC readers of the seductively illustrated text while their eye movements
+      were tracked.'
+    size:
+      value: 5
+      unit: participants
+  - id: exp2-high-seductive
+    description: 'Experiment 2: high-WMC readers of the seductively illustrated text while their eye movements
+      were tracked.'
+    size:
+      value: 5
+      unit: participants
+comparisons:
+- id: illustration-by-wmc
+  kind: between-groups
+  index_arm:
+  - low-none
+  - low-conceptual
+  - low-seductive
+  reference_arm:
+  - high-none
+  - high-conceptual
+  - high-seductive
+  description: 'Experiment 1: whether the differences between the three illustration conditions depend
+    on capacity group (the 2 x 3 interaction).'
+- id: illustration-overall
+  kind: between-groups
+  index_arm:
+  - low-seductive
+  - high-seductive
+  - low-conceptual
+  - high-conceptual
+  reference_arm:
+  - low-none
+  - high-none
+  description: 'Experiment 1: omnibus test of the three illustration conditions, over both capacity groups;
+    not a single contrast of illustrated against plain text.'
+- id: low-seductive-vs-none
+  kind: between-groups
+  index_arm: low-seductive
+  reference_arm: low-none
+  description: 'Experiment 1, low-WMC readers: seductive illustrations against no illustrations.'
+- id: low-seductive-vs-conceptual
+  kind: between-groups
+  index_arm: low-seductive
+  reference_arm: low-conceptual
+  description: 'Experiment 1, low-WMC readers: seductive against conceptually relevant illustrations.'
+- id: high-seductive-vs-none
+  kind: between-groups
+  index_arm: high-seductive
+  reference_arm: high-none
+  description: 'Experiment 1, high-WMC readers: seductive illustrations against no illustrations.'
+- id: exp2-high-vs-low
+  kind: between-groups
+  index_arm: exp2-high-seductive
+  reference_arm: exp2-low-seductive
+  description: 'Experiment 2: high- against low-WMC readers of the same text. Capacity is measured, not
+    assigned.'
+observations:
+- id: exp1-essay-wmc-by-illustration
+  sample:
+    value: 72
+    unit: participants
+  comparison_ref: illustration-by-wmc
+  outcome:
+    construct: Understanding of the causes of ice ages, essay
+    source_language: number of correct causes contained in each essay response
+    measure: Argumentative essay on what causes ice ages, up to 20 min, scored against 15 causal factors
+      set in advance
+    scale: number of correct causal factors, of 15
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after 20 min of reading
+  result:
+    measure_type: eta_squared
+    estimate: 0.09
+    p_value: <.05
+    statistic: F(1,66) = 3.23, MSe = 1.39
+    interpretation: 'Significant interaction: the seductive illustrations lowered scores only for low-WMC
+      readers.'
+    note: The article prints F(1,66) for this effect although illustration has three levels; recorded
+      as printed.
+    model: 2 (WMC) x 3 (illustration condition) between-groups ANOVA
+  moderators:
+    reported:
+    - variable: Working memory capacity (OSPAN and RSPAN composite, upper against lower third)
+      relationship: Interacts with illustration condition; the seductive details effect appeared only
+        in the low-WMC group
+      source_quote: there was a significant interaction between WMC and illustration condition [F(1,66)
+        /H11005 3.23, MSe /H11005 1.39, p /H11021 .05; η2 /H11005 .09]
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: there was a significant interaction between WMC and illustration condition [F(1,66) /H11005
+    3.23, MSe /H11005 1.39, p /H11021 .05; η2 /H11005 .09]
+  source_location: Experiment 1, Results, Essay Responses
+- id: exp1-essay-low-seductive-vs-none
+  sample:
+    value: 24
+    unit: participants
+  comparison_ref: low-seductive-vs-none
+  outcome:
+    construct: Understanding of the causes of ice ages, essay
+    source_language: number of correct causes contained in each essay response
+    measure: Argumentative essay on what causes ice ages, up to 20 min, scored against 15 causal factors
+      set in advance
+    scale: number of correct causal factors, of 15
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after 20 min of reading
+  result:
+    measure_type: eta_squared
+    estimate: 0.19
+    p_value: <.05
+    statistic: F(1,22) = 5.06, MSe = 1.00
+    descriptives: seductive M = .25 (SD .45); nonillustrated M = 1.17 (SD 1.34)
+    interpretation: Low-WMC readers of the seductively illustrated text recalled fewer correct causes.
+    model: Planned comparison within the low-WMC group
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the presence of seductive images (M /H11005 .25, SD /H11005 .45) led to the recall of
+    significantly fewer cor- rect causes than in the nonillustrated condition (M /H11005 1.17, SD /H11005
+    1.34) [F(1,22) /H11005 5.06, MSe /H11005 1.00, p /H11021 .05; η2 /H11005 .19]
+  source_location: Experiment 1, Results, Essay Responses
+- id: exp1-essay-low-seductive-vs-conceptual
+  sample:
+    value: 24
+    unit: participants
+  comparison_ref: low-seductive-vs-conceptual
+  outcome:
+    construct: Understanding of the causes of ice ages, essay
+    source_language: number of correct causes contained in each essay response
+    measure: Argumentative essay on what causes ice ages, up to 20 min, scored against 15 causal factors
+      set in advance
+    scale: number of correct causal factors, of 15
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after 20 min of reading
+  result:
+    measure_type: eta_squared
+    estimate: 0.15
+    p_value: <.06
+    statistic: F(1,22) = 3.88, MSe = 0.39
+    descriptives: seductive M = .25 (SD .45); conceptual M = .75 (SD .75)
+    interpretation: Marginally fewer correct causes with seductive than with conceptual illustrations.
+    model: Planned comparison within the low-WMC group
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: marginally fewer than in the conceptually il- lustrated condition (M /H11005 .75, SD /H11005
+    .75) [F(1,22) /H11005 3.88, MSe /H11005 0.39, p /H11021 .06; η2 /H11005 .15] for low-WMC individuals
+  source_location: Experiment 1, Results, Essay Responses
+- id: exp1-essay-high-seductive-vs-none
+  sample:
+    value: 24
+    unit: participants
+  comparison_ref: high-seductive-vs-none
+  outcome:
+    construct: Understanding of the causes of ice ages, essay
+    source_language: number of correct causes contained in each essay response
+    measure: Argumentative essay on what causes ice ages, up to 20 min, scored against 15 causal factors
+      set in advance
+    scale: number of correct causal factors, of 15
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after 20 min of reading
+  result:
+    measure_type: other
+    statistic: F < 1
+    model: Planned comparison within the high-WMC group
+    descriptives: seductive M = 1.58 (SD 1.93); nonillustrated M = 1.00 (SD 1.28)
+    interpretation: No difference for high-WMC readers.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: in the nonillustrated condition (M /H11005 1.00, SD /H11005 1.28) was similar to the amounts
+    recalled by the subjects in both the conceptually illustrated condition (M /H11005 .58, SD /H11005
+    .67) and the seductive condition (M /H11005 1.58, SD /H11005 1.93) (Fs /H11021 1)
+  source_location: Experiment 1, Results, Essay Responses
+- id: exp1-ivt-wmc-by-illustration
+  sample:
+    value: 72
+    unit: participants
+  comparison_ref: illustration-by-wmc
+  outcome:
+    construct: Understanding of the causes of ice ages, inference judgements
+    source_language: inference verification task (IVT)
+    measure: 25 true or false statements that could be inferred from the text
+    scale: number of statements judged correctly, of 25
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after reading and the essay
+  result:
+    measure_type: eta_squared
+    estimate: 0.15
+    p_value: <.01
+    statistic: F(1,66) = 5.64, MSe = 4.50
+    interpretation: 'Significant interaction: the seductive illustrations lowered scores only for low-WMC
+      readers.'
+    note: The article prints F(1,66) for this effect although illustration has three levels; recorded
+      as printed.
+    model: 2 (WMC) x 3 (illustration condition) between-groups ANOVA
+  moderators:
+    reported:
+    - variable: Working memory capacity (OSPAN and RSPAN composite, upper against lower third)
+      relationship: Interacts with illustration condition; the seductive details effect appeared only
+        in the low-WMC group
+      source_quote: there was a significant interac- tion between WMC and illustration condition [F(1,66)
+        /H11005 5.64, MSe /H11005 4.50, p /H11021 .01; η2 /H11005 .15]
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: there was a significant interac- tion between WMC and illustration condition [F(1,66)
+    /H11005 5.64, MSe /H11005 4.50, p /H11021 .01; η2 /H11005 .15]
+  source_location: Experiment 1, Results, Inference Verification Task
+- id: exp1-ivt-illustration-main-effect
+  sample:
+    value: 72
+    unit: participants
+  comparison_ref: illustration-overall
+  outcome:
+    construct: Understanding of the causes of ice ages, inference judgements
+    source_language: inference verification task (IVT)
+    measure: 25 true or false statements that could be inferred from the text
+    scale: number of statements judged correctly, of 25
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after reading and the essay
+  result:
+    measure_type: eta_squared
+    estimate: 0.06
+    p_value: '>.05'
+    statistic: F(1,66) = 2.01, MSe = 4.50
+    interpretation: No overall effect of illustration type. The essay measure also showed none (F < 1).
+    note: The article prints F(1,66) for this effect although illustration has three levels; recorded
+      as printed.
+    model: 2 (WMC) x 3 (illustration condition) between-groups ANOVA
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The main effect of il- lustration condition was not significant [F(1,66) /H11005 2.01,
+    MSe /H11005 4.50, p /H11022 .05; η2 /H11005 .06]
+  source_location: Experiment 1, Results, Inference Verification Task
+- id: exp1-ivt-low-seductive-vs-none
+  sample:
+    value: 24
+    unit: participants
+  comparison_ref: low-seductive-vs-none
+  outcome:
+    construct: Understanding of the causes of ice ages, inference judgements
+    source_language: inference verification task (IVT)
+    measure: 25 true or false statements that could be inferred from the text
+    scale: number of statements judged correctly, of 25
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after reading and the essay
+  result:
+    measure_type: eta_squared
+    estimate: 0.39
+    p_value: <.01
+    statistic: F(1,22) = 14.14, MSe = 3.21
+    descriptives: seductive M = 12.08 (SD 1.38); nonillustrated M = 14.83 (SD 2.12)
+    interpretation: Low-WMC readers of the seductively illustrated text judged fewer inferences correctly.
+    model: Planned comparison within the low-WMC group
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: including se- ductive illustrations (M /H11005 12.08, SD /H11005 1.38) led to per- formance
+    that was significantly worse than that in both the nonillustrated [F(1,22) /H11005 14.14, MSe /H11005
+    3.21, p /H11021 .01; η2 /H11005 .39] and the conceptually illustrated [F(1,22) /H11005 7.71, MSe /H11005
+    2.86, p /H11021 .01; η2 /H11005 .26] conditions
+  source_location: Experiment 1, Results, Inference Verification Task
+- id: exp1-ivt-low-seductive-vs-conceptual
+  sample:
+    value: 24
+    unit: participants
+  comparison_ref: low-seductive-vs-conceptual
+  outcome:
+    construct: Understanding of the causes of ice ages, inference judgements
+    source_language: inference verification task (IVT)
+    measure: 25 true or false statements that could be inferred from the text
+    scale: number of statements judged correctly, of 25
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after reading and the essay
+  result:
+    measure_type: eta_squared
+    estimate: 0.26
+    p_value: <.01
+    statistic: F(1,22) = 7.71, MSe = 2.86
+    descriptives: seductive M = 12.08 (SD 1.38); conceptual M = 14.00 (SD 1.95)
+    interpretation: Low-WMC readers did worse with seductive than with conceptual illustrations.
+    model: Planned comparison within the low-WMC group
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: including se- ductive illustrations (M /H11005 12.08, SD /H11005 1.38) led to per- formance
+    that was significantly worse than that in both the nonillustrated [F(1,22) /H11005 14.14, MSe /H11005
+    3.21, p /H11021 .01; η2 /H11005 .39] and the conceptually illustrated [F(1,22) /H11005 7.71, MSe /H11005
+    2.86, p /H11021 .01; η2 /H11005 .26] conditions
+  source_location: Experiment 1, Results, Inference Verification Task
+- id: exp1-ivt-high-seductive-vs-none
+  sample:
+    value: 24
+    unit: participants
+  comparison_ref: high-seductive-vs-none
+  outcome:
+    construct: Understanding of the causes of ice ages, inference judgements
+    source_language: inference verification task (IVT)
+    measure: 25 true or false statements that could be inferred from the text
+    scale: number of statements judged correctly, of 25
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after reading and the essay
+  result:
+    measure_type: other
+    statistic: F < 1
+    model: Planned comparison within the high-WMC group
+    descriptives: seductive M = 16.08 (SD 2.15); nonillustrated M = 15.50 (SD 2.20)
+    interpretation: No difference for high-WMC readers.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: there was no dif- ference between the nonillustrated text condition (M /H11005 15.50,
+    SD /H11005 2.20) and either the conceptually illustrated condition (M /H11005 14.25, SD /H11005 2.70)
+    ... or the seductively illus- trated condition (M /H11005 16.08, SD /H11005 2.15) (F /H11021 1)
+  source_location: Experiment 1, Results, Inference Verification Task
+- id: exp1-mean-essay-low-seductive
+  sample:
+    value: 12
+    unit: participants
+  arm_ref: low-seductive
+  outcome:
+    construct: Understanding of the causes of ice ages, essay
+    source_language: number of correct causes contained in each essay response
+    measure: Argumentative essay on what causes ice ages, up to 20 min, scored against 15 causal factors
+      set in advance
+    scale: number of correct causal factors, of 15
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after 20 min of reading
+  result:
+    measure_type: mean
+    estimate: 0.25
+    sd: 0.45
+    unit: correct causes in the essay
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the presence of seductive images (M /H11005 .25, SD /H11005 .45) led to the recall of
+    significantly fewer cor- rect causes than in the nonillustrated condition (M /H11005 1.17, SD /H11005
+    1.34) [F(1,22) /H11005 5.06, MSe /H11005 1.00, p /H11021 .05; η2 /H11005 .19]
+  source_location: Experiment 1, Results, Essay Responses
+- id: exp1-mean-essay-low-none
+  sample:
+    value: 12
+    unit: participants
+  arm_ref: low-none
+  outcome:
+    construct: Understanding of the causes of ice ages, essay
+    source_language: number of correct causes contained in each essay response
+    measure: Argumentative essay on what causes ice ages, up to 20 min, scored against 15 causal factors
+      set in advance
+    scale: number of correct causal factors, of 15
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after 20 min of reading
+  result:
+    measure_type: mean
+    estimate: 1.17
+    sd: 1.34
+    unit: correct causes in the essay
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the presence of seductive images (M /H11005 .25, SD /H11005 .45) led to the recall of
+    significantly fewer cor- rect causes than in the nonillustrated condition (M /H11005 1.17, SD /H11005
+    1.34) [F(1,22) /H11005 5.06, MSe /H11005 1.00, p /H11021 .05; η2 /H11005 .19]
+  source_location: Experiment 1, Results, Essay Responses
+- id: exp1-mean-essay-high-seductive
+  sample:
+    value: 12
+    unit: participants
+  arm_ref: high-seductive
+  outcome:
+    construct: Understanding of the causes of ice ages, essay
+    source_language: number of correct causes contained in each essay response
+    measure: Argumentative essay on what causes ice ages, up to 20 min, scored against 15 causal factors
+      set in advance
+    scale: number of correct causal factors, of 15
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after 20 min of reading
+  result:
+    measure_type: mean
+    estimate: 1.58
+    sd: 1.93
+    unit: correct causes in the essay
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: in the nonillustrated condition (M /H11005 1.00, SD /H11005 1.28) was similar to the amounts
+    recalled by the subjects in both the conceptually illustrated condition (M /H11005 .58, SD /H11005
+    .67) and the seductive condition (M /H11005 1.58, SD /H11005 1.93) (Fs /H11021 1)
+  source_location: Experiment 1, Results, Essay Responses
+- id: exp1-mean-essay-high-none
+  sample:
+    value: 12
+    unit: participants
+  arm_ref: high-none
+  outcome:
+    construct: Understanding of the causes of ice ages, essay
+    source_language: number of correct causes contained in each essay response
+    measure: Argumentative essay on what causes ice ages, up to 20 min, scored against 15 causal factors
+      set in advance
+    scale: number of correct causal factors, of 15
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after 20 min of reading
+  result:
+    measure_type: mean
+    estimate: 1.0
+    sd: 1.28
+    unit: correct causes in the essay
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: in the nonillustrated condition (M /H11005 1.00, SD /H11005 1.28) was similar to the amounts
+    recalled by the subjects in both the conceptually illustrated condition (M /H11005 .58, SD /H11005
+    .67) and the seductive condition (M /H11005 1.58, SD /H11005 1.93) (Fs /H11021 1)
+  source_location: Experiment 1, Results, Essay Responses
+- id: exp1-mean-ivt-low-seductive
+  sample:
+    value: 12
+    unit: participants
+  arm_ref: low-seductive
+  outcome:
+    construct: Understanding of the causes of ice ages, inference judgements
+    source_language: inference verification task (IVT)
+    measure: 25 true or false statements that could be inferred from the text
+    scale: number of statements judged correctly, of 25
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after reading and the essay
+  result:
+    measure_type: mean
+    estimate: 12.08
+    sd: 1.38
+    unit: statements judged correctly, of 25
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: including se- ductive illustrations (M /H11005 12.08, SD /H11005 1.38) led to per- formance
+    that was significantly worse than that in both the nonillustrated [F(1,22) /H11005 14.14, MSe /H11005
+    3.21, p /H11021 .01; η2 /H11005 .39] and the conceptually illustrated [F(1,22) /H11005 7.71, MSe /H11005
+    2.86, p /H11021 .01; η2 /H11005 .26] conditions
+  source_location: Experiment 1, Results, Inference Verification Task
+- id: exp1-mean-ivt-low-none
+  sample:
+    value: 12
+    unit: participants
+  arm_ref: low-none
+  outcome:
+    construct: Understanding of the causes of ice ages, inference judgements
+    source_language: inference verification task (IVT)
+    measure: 25 true or false statements that could be inferred from the text
+    scale: number of statements judged correctly, of 25
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after reading and the essay
+  result:
+    measure_type: mean
+    estimate: 14.83
+    sd: 2.12
+    unit: statements judged correctly, of 25
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: performed similarly in the nonillustrated (M /H11005 14.83, SD /H11005 2.12) and conceptually
+    illustrated (M /H11005 14.00, SD /H11005 1.95) conditions
+  source_location: Experiment 1, Results, Inference Verification Task
+- id: exp1-mean-ivt-high-seductive
+  sample:
+    value: 12
+    unit: participants
+  arm_ref: high-seductive
+  outcome:
+    construct: Understanding of the causes of ice ages, inference judgements
+    source_language: inference verification task (IVT)
+    measure: 25 true or false statements that could be inferred from the text
+    scale: number of statements judged correctly, of 25
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after reading and the essay
+  result:
+    measure_type: mean
+    estimate: 16.08
+    sd: 2.15
+    unit: statements judged correctly, of 25
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: there was no dif- ference between the nonillustrated text condition (M /H11005 15.50,
+    SD /H11005 2.20) and either the conceptually illustrated condition (M /H11005 14.25, SD /H11005 2.70)
+    ... or the seductively illus- trated condition (M /H11005 16.08, SD /H11005 2.15) (F /H11021 1)
+  source_location: Experiment 1, Results, Inference Verification Task
+- id: exp1-mean-ivt-high-none
+  sample:
+    value: 12
+    unit: participants
+  arm_ref: high-none
+  outcome:
+    construct: Understanding of the causes of ice ages, inference judgements
+    source_language: inference verification task (IVT)
+    measure: 25 true or false statements that could be inferred from the text
+    scale: number of statements judged correctly, of 25
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after reading and the essay
+  result:
+    measure_type: mean
+    estimate: 15.5
+    sd: 2.2
+    unit: statements judged correctly, of 25
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: there was no dif- ference between the nonillustrated text condition (M /H11005 15.50,
+    SD /H11005 2.20) and either the conceptually illustrated condition (M /H11005 14.25, SD /H11005 2.70)
+    ... or the seductively illus- trated condition (M /H11005 16.08, SD /H11005 2.15) (F /H11021 1)
+  source_location: Experiment 1, Results, Inference Verification Task
+- id: exp2-essay-high-vs-low
+  sample:
+    value: 10
+    unit: participants
+  comparison_ref: exp2-high-vs-low
+  outcome:
+    construct: Understanding of the causes of ice ages, essay
+    source_language: number of correct causes contained in each essay response
+    measure: Argumentative essay on what causes ice ages, up to 20 min, scored against 15 causal factors
+      set in advance
+    scale: number of correct causal factors, of 15
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after 20 min of reading
+  result:
+    measure_type: eta_squared
+    estimate: 0.41
+    p_value: <.05
+    statistic: t(8) = 2.33
+    descriptives: low WMC M = .60 (SD .55); high WMC M = 2.00 (SD 1.22)
+    interpretation: Low-WMC readers recalled fewer correct causes. Every reader had the seductively illustrated
+      text, so this is a capacity difference, not an effect of the illustrations.
+    model: Independent samples t test
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Low-WMC individuals (M /H11005 .60, SD /H11005 .55) recalled significantly fewer correct
+    causes in their essays than high-WMC individuals (M /H11005 2.00, SD /H11005 1.22), as was evidenced
+    by an independent samples t test [t(8) /H11005 2.33, p /H11021 .05; η2 /H11005 .41]
+  source_location: Experiment 2, Essay and IVT Analyses
+- id: exp2-ivt-high-vs-low
+  sample:
+    value: 10
+    unit: participants
+  comparison_ref: exp2-high-vs-low
+  outcome:
+    construct: Understanding of the causes of ice ages, inference judgements
+    source_language: inference verification task (IVT)
+    measure: 25 true or false statements that could be inferred from the text
+    scale: number of statements judged correctly, of 25
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after reading and the essay
+  result:
+    measure_type: eta_squared
+    estimate: 0.02
+    p_value: '>.05'
+    statistic: t(8) = 0.38
+    descriptives: low WMC M = 13.80 (SD 2.86); high WMC M = 14.40 (SD 2.07)
+    interpretation: No reliable difference between capacity groups on the inference task.
+    model: Independent samples t test
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: there was no reliable difference in terms of performance on the IVT [t(8) /H11005 0.38,
+    p /H11022 .05; η2 /H11005 .02]
+  source_location: Experiment 2, Essay and IVT Analyses
+- id: exp2-illustration-viewing-time
+  sample:
+    value: 10
+    unit: participants
+  comparison_ref: exp2-high-vs-low
+  outcome:
+    construct: Time spent looking at the seductive illustrations
+    source_language: overall time spent on the seductive illustrations
+    measure: Eye tracking (Eyelink II, 250 Hz) while reading
+    scale: seconds
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: During reading, up to 20 min
+  result:
+    measure_type: eta_squared
+    estimate: 0.48
+    p_value: <.03
+    statistic: t(8) = 2.73
+    descriptives: low WMC M = 8.19 s (SD 1.81); high WMC M = 4.27 s (SD 2.65), from Table 1
+    interpretation: High-WMC readers looked at the irrelevant illustrations for less time overall.
+    model: t test
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: high-WMC individuals spent less time viewing the illustrations than did the low-WMC group
+    overall [t(8) /H11005 2.73, p /H11021 .03; η2 /H11005 .48]
+  source_location: Experiment 2, Illustration viewing time and rate of viewing; Table 1
+- id: exp2-illustrations-viewed
+  sample:
+    value: 10
+    unit: participants
+  comparison_ref: exp2-high-vs-low
+  outcome:
+    construct: Number of seductive illustrations looked at
+    source_language: overall number of illustrations viewed
+    measure: Eye tracking (Eyelink II, 250 Hz) while reading
+    scale: illustrations viewed, of 12
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: During reading, up to 20 min
+  result:
+    measure_type: eta_squared
+    estimate: 0.46
+    p_value: <.03
+    statistic: t(8) = 2.63
+    descriptives: low WMC M = 8.80 (SD 1.30); high WMC M = 6.60 (SD 1.34), from Table 1
+    interpretation: High-WMC readers looked at fewer of the 12 irrelevant illustrations. Average time
+      per illustration viewed did not differ (t(8) = 1.73, p > .05).
+    model: t test
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: high-WMC individuals viewed significantly fewer of the 12 presented illustrations than
+    did low-WMC in- dividuals [t(8) /H11005 2.63, p /H11021 .03; η2 /H11005 .46]
+  source_location: Experiment 2, Illustration viewing time and rate of viewing; Table 1
+not_yet_extracted:
+- 'Main effect of WMC in Experiment 1: essay F(1,66) = 1.44, eta squared .02, not significant; IVT F(1,66)
+  = 10.75, eta squared .14, high WMC M = 15.28 and low WMC M = 13.64.'
+- 'High against low WMC within the seductive condition: essay eta squared .20, IVT eta squared .57; no
+  difference in the other two conditions.'
+- 'High-WMC readers with seductive against conceptual illustrations: essay eta squared .12 (p < .10),
+  IVT eta squared .13 (p < .08), both marginal and favouring the seductive version.'
+- 'Conceptual illustrations against none: no benefit in either capacity group on either measure.'
+- 'Experiment 2: more distant regressions in high-WMC readers (eta squared .43); no difference in overall
+  reading time, reading time on text, fixations, local regressions or time per illustration.'
+- Correlation of the two span tasks, r = .65; illustration rating study (Appendix A).

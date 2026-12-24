@@ -43,7 +43,8 @@ The article reports, citing Slavin (1991), this synthesis finding, adding that p
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Cooperative learning improved sixth graders' academic achievement in mathematics more than traditional teaching](cooperative-learning-improves-math-achievement.md) — a narrower finding that bears on this claim
 - [Sixth graders taught geometry through cooperative learning scored higher than traditionally taught students on a self-report decision-making scale in a Jordanian UNRWA school](cooperative-learning-improves-decision-making-skill.md) — a narrower finding that bears on this claim

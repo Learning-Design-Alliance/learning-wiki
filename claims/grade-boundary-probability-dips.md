@@ -43,7 +43,8 @@ Analytical calculation using the expected difference and standard deviation with
 
 ## Discussion
 
-
 ## Related Claims
+
+- [DC estimates tend to be lowest when the cut score is set at the peak of the score distribution, where inconsistent decisions are most likely](dc-lowest-at-score-distribution-peak.md) — the general claim this finding bears on, with the studies behind it
 - [Pupils whose true scores lie just above a classification boundary are misclassified downward almost half the time, and one-step errors remain frequent for midcategory pupils even as the standard error shrinks](misclassification-frequent-near-cut-scores.md) — related
 - [A deep-learning classifier of surgical skill is less accurate for scores near the median that separates low from high skill, probably because the two groups overlap there](accuracy-declines-near-median-threshold.md) — related

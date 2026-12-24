@@ -62,8 +62,9 @@ Same cluster RCT, same mixed-model analysis of national numeracy tests. The arti
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Physically active lessons produce a small, significant improvement in overall educational outcomes (academic achievement)](active-lessons-small-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [The DWBH intervention improved academic performance despite having no effect on physical activity levels, suggesting relational and motivational mechanisms beyond PA dose](scim-dwbh-effect-despite-no-pa-increase.md) — related
 - [High intervention adherence (78–83% of target dose) was achieved, delivering 94–100 min/week of additional physical activity](scim-high-adherence-delivery.md) — related
 - [The physical activity interventions also improved reading performance versus controls, with very small effect sizes for both PAL and DWBH](scim-pa-intervention-improved-reading-adolescents.md) — related

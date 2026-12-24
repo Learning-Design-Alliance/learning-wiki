@@ -47,6 +47,8 @@ The monograph reports a review by Orlich and associates (1993) of studies of sta
 
 ## Related Claims
 
+- [Teacher coaching raises student achievement on standardized tests by a pooled 0.18 SD across 31 causal studies](coaching-pooled-achievement-effect-0-18-sd.md) — the general claim this finding bears on, with the studies behind it
+
 - [Engelmann's Direct Instruction curricula improve academic outcomes across reading, mathematics, language and spelling](direct-instruction-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Research on clinical supervision's effectiveness is inconclusive, partly because practice is diluted and tied to evaluation](clinical-supervision-effectiveness-inconclusive.md) — related
 - [Experimental staff development programs mostly raised student achievement relative to control teachers (review attribution)](experimental-staff-development-raises-student-achievement.md) — related

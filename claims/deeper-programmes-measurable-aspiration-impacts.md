@@ -60,6 +60,19 @@ The review attributes this finding to the NUSTEM primary partnerships evaluation
 
 > "Over the first three years of the partnership the gender difference in career aspirations between girls and boys decreased significantly, with more children saying that they would be interested in a broader range of careers (Emembolu et al., 2020)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do research projects and other long science programmes raise young people's interest in studying or working in science?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **4 distinct studies** (2 design, 1 review, 1 associational), `q1`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Martin Archer 2021](https://doi.org/10.14324/rfa.05.1.07) | q2 / q3 · review · r2 | i? | this claim; [PRiSE participation moderately increases physics aspirations and confirms or maintains alr](prise-aspirations-physics-stem.md) (supports); [Short series of STEM interventions show some impacts but limited evidence of lasting aspir](short-series-interventions-limited-aspiration-evidence.md) (qualifies); [PRiSE students show lasting STEM confidence and skills effects and greater physics and STE](prise-lasting-longitudinal-impacts.md) (supports) |
+| [P. T. Baker 2019](https://doi.org/10.48550/arxiv.1907.07348) | q2 · design · r2 | i? | [The Pulsar Search Collaboratory shows positive effects on middle and high-school students'](psc-student-identity-self-efficacy-gains.md) (supports) |
+| [Davenport Huyer 2020](https://doi.org/10.1038/s41539-020-00076-2) | q2 · design · r3 | i? | [Post-program surveys show most students felt more likely to pursue STEM, more comfortable ](discovery-survey-attitudes-comfort-pursuit.md) (supports) |
+| [Hannah S. Dalgleish 2019](https://doi.org/10.1038/s41550-019-0965-y) | q1 · associational · r1 | i? | [Just under half of surveyed former IAYC participants (145 of 307) said the camp influenced](iayc-survey-career-choice-influence.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

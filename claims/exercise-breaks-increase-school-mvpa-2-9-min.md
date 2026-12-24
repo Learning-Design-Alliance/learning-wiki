@@ -41,8 +41,9 @@ Accelerometer substudy (GT3x ActiGraph, Evenson cut points, school-hours time fi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom-based physical activity interventions showed no statistically significant pooled effect on children's physical activity levels (SMD = 0.40, CI crossing zero)](classroom-physical-activity-no-effect-overall-pa.md) — the general claim this finding bears on, with the studies behind it
 - [Daily 10-min classroom exercise breaks are feasible to implement in school practice, with a median implementation of 4.4 breaks per week](classroom-exercise-breaks-feasible-implementation.md) — related
 - [PAAC children were more physically active across the day, on weekends, and in moderate-to-vigorous activity than control children](paac-increases-daily-physical-activity.md) — related
 - [Dose-response evidence suggests 10-minute active breaks, moderate intensity, and twice-daily frequency favour academic-related outcomes](active-break-dose-response-academic-outcomes.md) — related

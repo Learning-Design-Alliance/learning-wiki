@@ -46,6 +46,8 @@ Paired-samples t-test on the experimental group (n=55) in a pretest posttest qua
 Problems in the article itself, found on checking this page against it: The abstract says the 123 students were randomly assigned, but the methods say two intact classes were. The printed test values do not fit together: the between-group post-test t(107) = 1.401 is given p = .695, and Table 2 pairs the experimental group's pre/post means with the between-group t values. 109 students are analysed, not 123.
 
 ## Related Claims
+
+- [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Team teaching produces significantly higher EFL eleventh-grade reading comprehension post-test scores than traditional single-teacher instruction](team-teaching-improves-efl-reading-comprehension.md) — related
 - [EFL preparatory students explicitly taught four reading comprehension strategies with short stories scored higher on a reading comprehension post-test than a non-randomised group following the regular syllabus, in a study with no pre-test](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related
 - [Vocabulary pre-teaching and pre-questioning produce no statistically significant difference in Saudi EFL college students' reading comprehension scores](no-difference-vocabulary-preteaching-prequestioning-saudi-efl.md) — related

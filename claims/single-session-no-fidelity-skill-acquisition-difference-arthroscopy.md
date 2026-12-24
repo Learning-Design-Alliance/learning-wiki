@@ -44,8 +44,9 @@ Prospective randomized comparative study: 28 first-year medical students (Arthro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In neonatal resuscitation training, high-fidelity simulation gives moderately better skill and slightly better knowledge than low-fidelity simulation, with three trials behind each result](hf-vs-lf-small-moderate-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Novices training on a high-fidelity VR arthroscopy simulator report significantly greater satisfaction with instrument handling and with the overall knee arthroscopy training experience than novices on a low-fidelity simulator](high-fidelity-greater-instrument-handling-and-overall-satisfaction.md) — related
 - [High- and low-fidelity simulator groups do not differ significantly in total training-satisfaction scores or in satisfaction with spatial judgment, hand–eye coordination, or camera navigation](no-fidelity-difference-total-satisfaction-arthroscopy-novices.md) — related
 - [Over 96% of novice trainees agree simulator training should precede actual surgery for arthroscopy beginners, and over 94% would recommend arthroscopy simulator training to colleagues, with no disagreements in either group](novices-endorse-arthroscopy-simulator-training-before-surgery.md) — related

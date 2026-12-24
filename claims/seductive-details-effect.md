@@ -215,7 +215,7 @@ Problems in the article itself, found on checking this page against it: In Study
 - [Expertise reversal effect](../theories/expertise-reversal-effect.md) — explains why seductive details harm novices more than experts
 - [Activation improves learning](activation-improves-learning.md) — relevant pre-instruction content can help, distinguishing activation from seductive details
 - [Cognitive load reduction improves learning](cognitive-load-reduction-improves-learning.md) — the broader family of load-reduction interventions to which removing seductive details belongs
-- [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — related
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — related
 - [Redundancy Effect Impairs Learning](redundancy-principle.md) — related
 - [Rewarding an already-intrinsically-motivating activity can reduce future engagement with it](rewards-undermine-intrinsic-motivation.md) — both describe a well-intentioned motivational tactic that can backfire under identifiable conditions
 - [A WestEd research bulletin reports a curriculum revision that replaced a decorative photograph in a math problem with a problem-relevant sketch, on the developers' view that such photographs distract students](decorative-images-distract-from-math-problems.md) — a narrower finding that bears on this claim
@@ -257,7 +257,7 @@ Problems in the article itself, found on checking this page against it: In Study
 - [In Study 1, a greater seductive detail amount linearly worsened recall performance (b = −0.11, p = .030)](sd-amount-linear-negative-recall-study1.md) — a narrower finding that bears on this claim
 - [No seductive details effect on transfer was observed, and no definitive conclusions about comprehension effects can be drawn from the multiple-choice transfer data](no-transfer-effect-seductive-details.md) — reports the opposite
 - [Adding seductive details to multimedia instruction significantly worsens recall of pertinent content compared with instruction without seductive details](seductive-details-worsen-recall-versus-control.md) — a narrower finding that bears on this claim
-- [The relevance and level of students' knowledge moderates activation effectiveness: mobilizing irrelevant information impaired comprehension, while open-ended mobilization benefited students with lower topic knowledge more](knowledge-relevance-and-level-moderate-activation-effects.md) — related
+- [A review citing one study reports that open-ended mobilization lets students activate loosely connected concepts freely, while perspective taking activates one particular schema](knowledge-relevance-and-level-moderate-activation-effects.md) — related
 - [Performance benefits of UVIs may be limited to the perceived-useful content unless usefulness generalizes or interest develops](uvi-performance-benefits-context-limited.md) — related
 - [Coherence principle: people learn better when extraneous material is excluded rather than included (effect size 0.86 across 19 tests)](coherence-principle-extraneous-material-effect.md) — related
 - [Redundant and decorative elements, including emotional design embellishments, can enhance learning despite constituting potential extraneous load](emotional-design-redundancy-enhance-learning.md) — reports the opposite

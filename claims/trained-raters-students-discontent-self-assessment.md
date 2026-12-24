@@ -64,6 +64,5 @@ Self-assessed grades tracked rater grades closely in both groups (Kendall's coef
 
 ## Related Claims
 - [Brief frame-of-reference rater training made raters grade more stringently, closer to observers' overall level, but did not improve rating accuracy](rater-training-increases-stringency-toward-observers.md) — related
-- [Frame-of-reference rater training has no measurable effect on individual rating accuracy in a real-life standardized physical examination assessment](rater-training-no-accuracy-effect-real-exams.md) — related
 - [URM concordance between rater and student moderated the negative effect of URM status, lessening or reversing it in the observation/monitoring domain](urm-concordance-moderates-ncat-em-scores.md) — related
 - [Students' ALS self-efficacy perceptions show low concordance with observer-assessed CPR performance (Kappa < 0.2)](low-concordance-self-efficacy-performance-als.md) — related

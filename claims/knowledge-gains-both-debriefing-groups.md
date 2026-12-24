@@ -47,5 +47,5 @@ Pre-test to post-test within-group comparison on the 10-item knowledge test in t
 ## Related Claims
 - [Peer-led simulation-based learning produces knowledge-test gains equivalent to peer-led lectures in PGY-I residents](peer-led-simulation-knowledge-gains-equivalent-to-lecture.md) — related
 - [Peer-led and instructor-led groups showed no significant differences in knowledge, debriefing experience, satisfaction, or self-confidence after simulation](no-group-differences-debriefing-outcomes.md) — related
-- [Nursing students in the peer-led debriefing group showed better simulation performance than those in the instructor-led group](peer-led-better-simulation-performance.md) — related
-- [Medical students' non-technical skills in simulated crises rose after both peer-led and instructor-led debriefing, with no significant difference between them](peer-led-debriefing-as-effective-as-instructor-led.md) — related
+- [One study reports better simulation performance among nursing students debriefed by peers than by instructors, but its printed test statistic does not support the significance it claims](peer-led-better-simulation-performance.md) — related
+- [Medical students' performance in simulated crises does not differ significantly between peer-led and instructor-led debriefing](peer-led-debriefing-as-effective-as-instructor-led.md) — related

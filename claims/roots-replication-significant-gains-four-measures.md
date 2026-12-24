@@ -43,8 +43,9 @@ Partially nested RCT in 36 Boston-area kindergarten classrooms; 319 students wit
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Targeted school-based interventions have positive short-term effects on standardised reading and mathematics tests for K-6 students with or at risk of academic difficulties](targeted-k6-interventions-positive-short-term-effects.md) — the general claim this finding bears on, with the studies behind it
 - [The Boston replication reproduced significant effects on the TEMA-3, ASPENS, and RAENS and newly found significant effects on the NSB and SESAT, with effect sizes within or exceeding the Oregon study's bounds](roots-effects-replicated-boston.md) — related
 - [ROOTS and control students were statistically equivalent at pretest on all measures](roots-replication-pretest-equivalence.md) — related
 - [ROOTS students also had higher covariate-adjusted SESAT posttest scores than control students](roots-replication-sesat-advantage.md) — a narrower finding that bears on this claim

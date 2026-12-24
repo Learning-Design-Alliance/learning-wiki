@@ -62,7 +62,8 @@ The conventional independent-groups t-test on the same extraneous load ratings d
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Gesturing while explaining problem solving reduces cognitive load](gesturing-reduces-cognitive-load.md) — the general claim this finding bears on, with the studies behind it
 - [Tracing and pointing does not significantly reduce self-reported intrinsic cognitive load](tracing-pointing-no-intrinsic-load-reduction.md) — related
-- [The reviewed tracing studies consistently confirm learning benefits of tracing across retention, comprehension, and transfer measures, though cognitive-load hypotheses were not confirmed in all studies](tracing-review-consistent-benefits-mixed-load.md) — related
+- [The authors of a narrative review conclude that tracing while studying benefits retention, comprehension and transfer, though cognitive-load hypotheses were not confirmed in all studies](tracing-review-consistent-benefits-mixed-load.md) — related

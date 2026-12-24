@@ -80,6 +80,8 @@ This rests on 19 studies and is consistent with expertise-reversal accounts, whe
 
 ## Related Claims
 
+- [In one experiment, an exploratory correlation suggests that learners with lower prior knowledge benefit more from interleaved practice](prior-knowledge-moderates-interleaving.md) — the general claim this finding bears on, with the studies behind it
+
 - [Across ten learning techniques, distributed practice and practice testing have the largest effects and underlining and summarization the smallest](ten-learning-techniques-ranked-distributed-practice-and-practice-testing-highest.md) — related
 - [Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes](mastery-learning-effects-larger-for-lower-aptitude-students.md) — related
 - [Advance organizers produce a small average learning benefit, larger for high-ability than for low-ability learners](advance-organizers-improve-learning.md) — reports the opposite

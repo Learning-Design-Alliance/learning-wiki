@@ -73,7 +73,7 @@ Transfer tasks are the primary way to verify and build far transfer, since perfo
 ## The evidence by question
 
 - *Does learning across varied contexts or varied tasks of a type, rather than repeating one, produce transfer to new cases?* [Encoding variability across varied example contexts produces decontextualization supporting transfer (review reports DiVesta and Peverly)](../claims/encoding-variability-decontextualization-transfer.md) [+M]
-- *Does instruction that raises near transfer also raise far transfer to a different domain or form?* [Learning techniques have much smaller effects on deep learning and far transfer than on surface learning and near transfer](../claims/learning-techniques-smaller-effects-on-deep-learning-and-far-transfer.md) [~M]
+- *Does instruction that raises near transfer also raise far transfer to a different domain or form?* [Learning techniques have smaller average effects on deep than on surface outcomes, and somewhat smaller effects on far than on near transfer](../claims/learning-techniques-smaller-effects-on-deep-learning-and-far-transfer.md) [~M]
 
 ## Related Elements
 - [Practice](practice.md) — transfer tasks are the most demanding form of practice; they follow, not replace, skill-building practice

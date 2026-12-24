@@ -44,11 +44,14 @@ Quasi-experimental pre-test, post-test, non-randomized control group study of 24
 
 ## Discussion
 
-
 ## Learner Variables
 - [Algebraic Thinking](../learner-variables/algebraic-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Mathematics video games yield a small, marginally significant achievement advantage over traditional classroom instruction in PreK-12](gbl-math-small-positive-overall-effect.md) — the general claim this finding bears on, with the studies behind it
+
+- [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Brain Based Learning produces better mathematics conceptual understanding on polyhedron than conventional learning in eighth-grade students](bbl-improves-polyhedron-conceptual-understanding.md) — related
 - [In a non-randomised comparison in Nigeria, the algebra test advantage of students taught with games over those taught by lecture was larger among boys than among girls](method-gender-interaction-algebra-games.md) — related

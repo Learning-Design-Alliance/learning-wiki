@@ -83,5 +83,7 @@ Tukey-corrected post hoc tests located the ANCOVA treatment effect: "significant
 Problems in the article itself, found on checking this page against it: One printed statistic cannot be right: the lab-safety ANCOVA treatment effect F(3, 224) = 17.23 implies a partial eta squared of about 0.19, not the printed 0.088 (which would need F of about 7.2).
 
 ## Related Claims
+
+- [A narrative review reports that combining real and virtual experiments beats real experiments alone, with one study of 202 secondary students as its quoted example](combined-real-virtual-labs-outperform-single-modes.md) — the general claim this finding bears on, with the studies behind it
 - [Laboratory safety knowledge rose from pre- to post-test with large effects in all four lesson formats, but the regular-teaching gain had shrunk to a small effect by follow-up](lab-safety-gains-decay-regular-teaching.md) — related
 - [Blended learning (virtual flipped classroom plus demonstration) achieves higher laboratory OSPE scores than traditional lectures in practical immunohematology training](blended-learning-higher-laboratory-ospe-immunohematology.md) — related

@@ -45,6 +45,8 @@ Randomized experiment with 27 undergraduates assigned to an ABM (n = 14) or vide
 Problems in the article itself, found on checking this page against it: Printed statistics do not fit each other: F(1, 24) = 83.841 is given with p = .007 and partial eta squared = .269, which imply F of about 8.8 (a likely misplaced decimal point); several chi-square values for a 2 x 2 table with n = 27 are about 29.6, above the maximum of 27, and phi = 1 is given where the text says "a few" video students also made causal inferences.
 
 ## Related Claims
+
+- [Eighth graders taught conductivity and electrolysis with simulations and physical models scored higher than traditionally taught classes (d = 0.45)](simulations-boost-achievement-conductivity-electrolysis.md) — the general claim this finding bears on, with the studies behind it
 - [Both agent-based model and visualization video conditions produce comparable gains in declarative nanoscience knowledge, with no Group × Time interaction](abm-video-equal-declarative-knowledge-gains.md) — related
 - [The agent-based model group outperforms the visualization video group on transfer problems applying size-dependent properties to novel contexts](abm-outperforms-video-transfer-problems.md) — related
 - [ABM students engage more frequently in embodied reasoning strategies—first-to-third-person perspective shifts, causal inference making, and gestures—than video students, who rely more on third-person perspectives and information retrieval](abm-students-more-embodied-reasoning-strategies.md) — related

@@ -63,8 +63,9 @@ Review synthesis of the same eight high-fidelity simulator studies; the review r
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](many-tasks-needed-performance-assessment-generalizability.md) — the general claim this finding bears on, with the studies behind it
 - [Simulation-based assessment scoring shows strong inter-rater reliability (ICC 0.77–0.84) and internal consistency (Cronbach's alpha 0.83) across raters and scenarios](hfscoring-reliability-icc-alpha.md) — related
 - [In a pilot with 13 surgical trainees, an eight-station simulation assessment had good internal consistency (alpha 0.81), but an estimated 14 stations would be needed to judge reliably whether a trainee is competent](sim-assessment-reliability-alpha-icc-generalizability.md) — related
 - [Validity evidence for pandemic-adapted assessments was strikingly limited, confined to inter-rater reliability in a minority of studies](covid19-validity-evidence-limited.md) — related

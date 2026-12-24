@@ -77,11 +77,12 @@ Adjusted post-means extracted by teaching method located the difference in favou
 
 ## Discussion
 
-
 ## Learner Variables
 - [Proportional Reasoning](../learner-variables/proportional-reasoning.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals](erroneous-examples-build-conceptual-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Although a class taught through error analysis scored much higher than a parallel class, major conceptual errors in proportional reasoning persisted in students' test responses](conceptual-errors-persist-error-analysis.md) — related
 - [Interviewed experimental-group students reported that error analysis-based learning improved their understanding of proportional reasoning concepts and skills](error-analysis-interview-understanding-gains.md) — related
 - [SBI significantly improves seventh-grade students' proportional problem solving at immediate posttest and at 11-week delayed posttest relative to business-as-usual instruction](sbi-improves-pps-post-and-delayed-full-sample.md) — related

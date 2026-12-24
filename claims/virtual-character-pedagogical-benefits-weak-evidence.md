@@ -43,8 +43,9 @@ The review examines the empirical results presented in the literature with respe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning with multimedia pedagogical agents is more effective than learning without these agents, with a small overall effect (g+ = 0.20)](pedagogical-agents-small-overall-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Proposed benefits of virtual characters include increased motivation, stimulation of learning activities, and enhanced communication](virtual-character-proposed-benefits-taxonomy.md) — related
 - [Domain-expert testing indicated the two GAI characters fulfilled 9 of the 12 educator needs identified in the needs analysis](domain-expert-evaluation-9-of-12-needs.md) — related
 - [Educators' written ideas about ChatGPT in education followed four themes: fostering AI literacy, acting as a character, improving learning, and serving as a teacher's help](chatgpt-ideas-four-themes-dataset2.md) — related

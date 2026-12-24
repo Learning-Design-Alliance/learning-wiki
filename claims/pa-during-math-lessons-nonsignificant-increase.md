@@ -43,8 +43,9 @@ Accelerometry (ActiGraph) during math lessons in the cluster-randomized trial, m
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Physically active lessons produce large, significant increases in lesson-time physical activity compared to control lessons](active-lessons-large-increase-lesson-time-pa.md) — the general claim this finding bears on, with the studies behind it
 - [The motor skill intervention does not significantly change accelerometer-measured physical activity levels in young children with ASD](motor-intervention-no-pa-change-asd.md) — related
 - [Physically active learning weeks increase children's cumulative weekly step counts compared with non-active learning weeks](pal-increases-weekly-steps.md) — related
 - [Physical activity levels improved in both intervention and control groups, suggesting a measurement-related study effect](pa-improved-both-groups-hawthorne.md) — related

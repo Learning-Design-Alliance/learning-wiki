@@ -7,7 +7,7 @@
       "question": "Does moving from concrete to iconic to abstract, with explicit links, beat starting abstract or staying concrete?",
       "members": [
         [
-          "fading-condition-outperformed-generic-and-concrete",
+          "concreteness-fading-best-transfer-undergraduates",
           "+"
         ],
         [
@@ -21,6 +21,30 @@
         [
           "cube-reasoning-transfers-to-non-cube-permutation-tasks",
           "+"
+        ],
+        [
+          "fading-order-more-idealized-better-transfer",
+          "+"
+        ],
+        [
+          "fading-progression-beats-single-representation",
+          "~"
+        ],
+        [
+          "math-concreteness-fading-mixed-transfer-results",
+          "~"
+        ],
+        [
+          "physics-concreteness-fading-no-clear-advantage",
+          "-"
+        ],
+        [
+          "chemistry-representation-sequences-no-significant-differences",
+          "-"
+        ],
+        [
+          "concreteness-fading-limited-domain-generalizability",
+          "~"
         ]
       ]
     },
@@ -55,6 +79,30 @@
         [
           "ai-mediated-feedback-in-hands-on-exhibits-improves-learning-and-engagement",
           "~"
+        ],
+        [
+          "cpa-improves-mcu-mr-fractions-grade3",
+          "+"
+        ],
+        [
+          "cra-sequence-math-improvements-across-grade-levels",
+          "+"
+        ],
+        [
+          "representations-manipulatives-positive-effects",
+          "+"
+        ],
+        [
+          "generic-beats-concrete-immediate-transfer",
+          "-"
+        ],
+        [
+          "generic-advantage-dissipates-over-weeks",
+          "~"
+        ],
+        [
+          "cost-of-multiple-concrete-representations",
+          "~"
         ]
       ]
     },
@@ -73,6 +121,36 @@
         [
           "fading-distills-generalizable-properties",
           "+"
+        ]
+      ]
+    },
+    {
+      "hub": "schematic-visuals-outperform-realistic",
+      "question": "Do simplified, schematic visuals teach better than realistic, detailed ones?",
+      "members": [
+        [
+          "hyper-realistic-virtual-lab-outperformed-schematic-and-traditional-lab",
+          "-"
+        ],
+        [
+          "vra-video-better-transfer-than-vos",
+          "-"
+        ],
+        [
+          "vra-video-retention-no-difference",
+          "-"
+        ],
+        [
+          "realism-paradox-detail-retention-load",
+          "~"
+        ],
+        [
+          "spatial-ability-moderates-realism-effects",
+          "~"
+        ],
+        [
+          "abstract-concrete-representation-no-difference",
+          "-"
         ]
       ]
     }

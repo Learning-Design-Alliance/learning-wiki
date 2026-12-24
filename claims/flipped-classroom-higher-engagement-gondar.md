@@ -43,8 +43,9 @@ Independent t-test on Student Engagement Scale scores in the same 100-student qu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [TBL students show significantly higher classroom engagement than LBL students](tbl-higher-engagement-than-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped classroom students reported significantly higher satisfaction than traditional lecture students](flipped-classroom-higher-satisfaction-gondar.md) — related
 - [Flipped classroom residents report higher perceived teaching effectiveness in clinical skills, learning interest, self-learning, problem-solving, and team collaboration, but not theoretical knowledge](fc-higher-perceived-effectiveness-domains.md) — related
 - [Students in a flipped class reported higher academic (d = 5.78) and online engagement (d = 10.47) than students in a lecture-based class](flipped-classroom-academic-engagement-als-oes.md) — related

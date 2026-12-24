@@ -46,6 +46,8 @@ WWC meta-analysis of 12 studies supporting Recommendation 1, eight meeting stand
 
 ## Related Claims
 
+- [I-BEST has positive effects on industry-recognized credential, certificate, or license completion (improvement index +18 across three studies)](ibest-positive-effects-credential-completion.md) — the general claim this finding bears on, with the studies behind it
+
 - [An adult-education market report asserts, quoting earlier research it does not detail, that adult training yields better results the more closely it relates to a real job or occupation](employer-relevant-training-improves-adult-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [A What Works Clearinghouse panel rated the evidence moderate for four community college career pathways recommendations and minimal for flexible delivery schedules](career-pathways-evidence-base-21-studies.md) — related
 - [Individuals involved in technology exposure and exploration programs are more likely to pursue or enroll in technology-related education and training](exposure-programs-increase-tech-pursuit.md) — related

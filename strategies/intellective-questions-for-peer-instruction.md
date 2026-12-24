@@ -44,11 +44,11 @@ The article recommends selecting question types for peer instruction based on th
 ## Claims
 
 - [Self-rated confidence rose more from pre- to post-discussion when partners agreed on correct answers than when they agreed on incorrect answers, in one uncontrolled pre-post study](../claims/confidence-gains-larger-for-agreed-correct-answers.md) [+W]
-- [Answer switching during peer disagreement is driven by both one's own confidence and the partner's confidence](../claims/confidence-predicts-answer-switching.md) [+W]
+- [When peers disagree, students are more likely to keep their answer when it is correct, when they are more confident and when their partner is less confident](../claims/confidence-predicts-answer-switching.md) [+W]
 - [Correctness of an answer predicts switching beyond what confidence alone would produce, indicating process gain](../claims/correctness-predicts-switching-beyond-confidence.md) [+W]
 - [Answer accuracy rose from pre-discussion to post-discussion across classes and question difficulty levels in one uncontrolled pre-post study](../claims/peer-discussion-improves-accuracy-pre-to-post.md) [+W]
 - [Metacognitive resolution between confidence and accuracy rose from pre-discussion to post-discussion after peer discussion, in one uncontrolled pre-post study](../claims/peer-discussion-improves-metacognitive-resolution.md) [+W]
-- [Peer Discussion Improves Conceptual Understanding](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
 
 ## Related Strategies
 - 

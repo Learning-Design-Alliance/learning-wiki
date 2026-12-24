@@ -45,7 +45,7 @@ Review conclusion: "Points, badges, and leaderboards were found to be the most e
 
 
 ## Related Claims
-- [Gamification improves student intrinsic motivation in the majority of reviewed studies](gamification-improves-intrinsic-motivation-review.md) — related
+- [In a review's highest-rated studies, all seven that addressed it found that gamification improves intrinsic motivation](gamification-improves-intrinsic-motivation-review.md) — related
 - [Points, leaderboards, and badges were the most commonly implemented motivational affordances among ten affordance categories identified in the reviewed studies](points-leaderboards-badges-most-common-affordances.md) — a narrower finding that bears on this claim
 - [Static points-badges-leaderboards mechanics can demotivate lower-achieving learners even while engaging high performers](pbl-mixed-inclusivity-effects.md) — reports the opposite
 - [Using all game elements (points + badges + challenges) produced significantly higher learning performance than no gamification, but the isolated-element groups did not outperform control](gamification-all-elements-learning-performance-gain.md) — related

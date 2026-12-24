@@ -44,7 +44,8 @@ Case study at SMAN 77 Jakarta evaluating the final LMS design with the System Us
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students rated a user-centred redesign prototype of a university information system about 6 points more usable than the current system, though still below the acceptable level](ucd-redesign-significant-sus-improvement-ais.md) — the general claim this finding bears on, with the studies behind it
 - [Redesigning an online learning platform significantly increased overall System Usability Scale scores from 42 to 78](redesign-sus-42-to-78.md) — related
 - [The perceived usability of the evaluated LMSs (eClass and Moodle) is at a satisfactory level, with a mean SUS score of 76.27](lms-perceived-usability-satisfactory-mean-sus-76-27.md) — related

@@ -1,0 +1,184 @@
+{
+  "principle": "patterns/structured-ai-prompting-cycle",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "genai-design-patterns-outcome-valence",
+      "question": "Do learners do better when their AI use is structured (guided prompts, hints instead of answers, own ideas first) than when it is open?",
+      "members": [
+        [
+          "structured-prompting-improves-open-ended-ai-learning",
+          "+"
+        ],
+        [
+          "prompted-ai-raises-overall-post-test-score",
+          "+"
+        ],
+        [
+          "genai-supported-performance-independent-divergence",
+          "~"
+        ],
+        [
+          "guided-llm-use-writing-quality-advantage",
+          "+"
+        ],
+        [
+          "question-chain-higher-achievement-genai-course",
+          "+"
+        ],
+        [
+          "gpt-tutor-improves-practice-more-than-gpt-base",
+          "+"
+        ],
+        [
+          "gpt-tutor-exam-effect-null",
+          "~"
+        ],
+        [
+          "regulated-ai-outperforms-independent-originality",
+          "~"
+        ],
+        [
+          "conceptual-map-scaffolding-reduces-novice-variance",
+          "~"
+        ],
+        [
+          "scaffolded-coach-no-assignment-performance-advantage",
+          "-"
+        ],
+        [
+          "assisted-practice-scores-no-guided-advantage",
+          "-"
+        ],
+        [
+          "no-overall-performance-difference-guidance-llm-type",
+          "-"
+        ],
+        [
+          "unrestricted-chatbot-higher-learning-delta-than-socratic-and-adaptive",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "prompting-gains-scale-icap-engagement",
+      "question": "Does teaching people to prompt improve the prompts they write, and does active practice beat a reminder?",
+      "members": [
+        [
+          "component-level-selective-gains",
+          "~"
+        ],
+        [
+          "pedagogical-prompting-intervention-improves-prompt-writing",
+          "+"
+        ],
+        [
+          "prompt-coach-significant-overall-prompt-quality-gain",
+          "+"
+        ],
+        [
+          "argumentative-writing-gains-scaffolded-llm-assignments",
+          "+"
+        ],
+        [
+          "guided-llm-training-raises-rule-following-compliance",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "prompt-engineering-skill-predicts-llm-output-quality",
+      "question": "Does a better structured or more detailed prompt get a better answer from the AI?",
+      "members": [
+        [
+          "crispe-prompts-beat-freestyle",
+          "+"
+        ],
+        [
+          "prompt-detail-determines-chatgpt-lab-output-quality",
+          "+"
+        ],
+        [
+          "multi-step-prompt-model-mcq-prototypes",
+          "+"
+        ],
+        [
+          "cot-prompting-higher-feedback-quality-than-zero-shot-and-teacher",
+          "+"
+        ],
+        [
+          "prompt-refinement-shifts-genai-toward-socratic-support",
+          "+"
+        ],
+        [
+          "iterative-prompting-improves-readability-alignment",
+          "~"
+        ],
+        [
+          "students-prefer-structured-prompt-feedback",
+          "+"
+        ],
+        [
+          "prompting-technique-no-significant-effect-physics-questions",
+          "-"
+        ],
+        [
+          "prompt-type-minimal-impact-llm-coding",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "initial-inquiry-dominates-chatbot-question-types",
+      "question": "Left to themselves, do students mostly paste in questions and take the first answer rather than refine and check?",
+      "members": [
+        [
+          "unrestricted-mode-answer-retrieval-copy-paste",
+          "+"
+        ],
+        [
+          "copy-paste-dominant-chatgpt-strategy",
+          "+"
+        ],
+        [
+          "gpt-base-crutch-mechanism",
+          "+"
+        ],
+        [
+          "chatgpt-inquiry-based-learning-pattern",
+          "+"
+        ],
+        [
+          "students-rarely-cross-check-chatgpt-errors",
+          "+"
+        ],
+        [
+          "critical-evaluation-of-ai-outputs-increased-unevenly",
+          "~"
+        ],
+        [
+          "shallow-engagement-not-dominant-mode",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "understanding-driven-prompting-predicts-learning",
+      "question": "Do learners who prompt to understand, and question what comes back, learn more than those who prompt for answers?",
+      "members": [
+        [
+          "proactive-critical-ai-engagement-higher-exam-scores",
+          "+"
+        ],
+        [
+          "self-generated-prompt-input-marginal-learning-association",
+          "~"
+        ],
+        [
+          "active-ai-engagement-depends-on-prior-knowledge",
+          "~"
+        ]
+      ]
+    }
+  ]
+}

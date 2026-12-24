@@ -43,8 +43,9 @@ Analysis of 1232 students in a cluster randomised trial. At 6 months means were 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](pretraining-improves-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [A preparatory web course before CPR training does not improve 13-year-old students' practical CPR skills at 6 months or directly after training](web-course-before-cpr-no-skill-gain.md) — related
 - [A preparatory web course before CPR training does not significantly increase willingness to act in a cardiac arrest situation, though willingness regarding a friend was marginally higher at 6 months](web-course-cpr-willingness-null.md) — related
 - [BLS+WEB participants had higher theoretical knowledge of stroke and AMI symptoms and healthy lifestyle factors than BLS-only participants, both directly and six months after training](web-education-higher-cvd-theoretical-knowledge.md) — possibly the same claim (merge candidate)

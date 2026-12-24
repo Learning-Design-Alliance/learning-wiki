@@ -43,8 +43,9 @@ GLME analysis of accept/reject choices in the fMRI approach-avoid conflict study
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Difficult math exercises impair elementary children's motivational, cognitive and affective task experiences relative to easier exercises](difficult-math-tasks-impair-motivation-engagement.md) — the general claim this finding bears on, with the studies behind it
 
 - [Functional connectivity among six task-difficulty-sensitive ROIs classifies HMA versus LMA individuals at 70.49% accuracy, with PI–MCC, HPC–precuneus and TPJ–NAc edges most diagnostic](functional-connectivity-classifies-math-anxiety.md) — related
 - [HMA individuals show weaker brain activation discrepancy between high and low task difficulty than LMA peers in valuation and cognitive control regions](hma-weaker-activation-discrepancy-difficulty.md) — related

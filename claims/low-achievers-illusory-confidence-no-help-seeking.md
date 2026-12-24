@@ -44,11 +44,12 @@ The author's interpretation in the discussion of the study's interaction finding
 
 ## Discussion
 
-
 ## Learner Variables
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Math achievement is negatively related to avoidance of help seeking, suggesting students who need help most are least likely to ask for it](math-achievement-negatively-related-avoidance-help-seeking.md) — the general claim this finding bears on, with the studies behind it
 - [Age and academic achievement interacted in asking for global instrumental explanations, with low-achieving 2nd-graders most often asking none](age-achievement-interaction-instrumental-explanations.md) — related
 - [Fourth-graders show a better fit between self-evaluations and objective performances than 2nd-graders when solving tasks without help](awareness-need-help-age-correlation.md) — related
 - [AI-related placebo effects lead users to overestimate their own abilities while or after being assisted by an AI](ai-placebo-effect-overestimation.md) — related

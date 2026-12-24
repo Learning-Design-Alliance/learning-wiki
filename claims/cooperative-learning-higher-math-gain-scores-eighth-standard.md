@@ -46,6 +46,8 @@ Two equivalent-group quasi-experiment with 20 students per group matched on pre-
 Problems in the article itself, found on checking this page against it: Several printed t values do not follow from the printed means and SDs (gain scores: 3.58 printed, about 4.4 recomputed; application objective: 2.23 printed, about 1.7 recomputed, not significant). The overall gain difference is significant either way.
 
 ## Related Claims
+
+- [Cooperative learning produces a medium, positive, significant effect on mathematics achievement compared with traditional methods (d++ = 0.59)](cooperative-learning-medium-positive-effect-math-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Form two physics students taught through intensive practical activities significantly outperformed students taught by conventional lecture-based methods on a post-test of chosen topics](intensive-practical-work-beats-conventional-physics-teaching.md) — related
 - [Students taught with the Learning Together technique retained significantly more psychology knowledge on a delayed test than lecture-taught students](learning-together-greater-knowledge-retention.md) — related

@@ -14,7 +14,7 @@ grain_size: course
 # Multi-Tier Prevention with Progress Monitoring
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 33 claims (16 for, 10 mixed, 7 against) · 25 studies (11 causal, 4 quant-synthesis, 4 review, 2 associational, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 8 of 25 report an effect size · 33 claims rest on one study
+> **Evidence** · 38 claims (18 for, 12 mixed, 8 against) · 29 studies (12 causal, 6 quant-synthesis, 4 review, 3 associational, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 10 of 29 report an effect size · 37 claims rest on one study
 
 ## Description and scope
 
@@ -83,6 +83,18 @@ Ask for three facts when the brief omits them: **which skill and age group the s
 | The school rarely reviews data or has no decision owner | Put dated decision meetings and named owners in the design | [Data-based decision making was least consistently met](../claims/kansas-mtss-data-decision-making-least-met-criterion.md) [~M] |
 | `online-self-paced`, no live teacher for small groups | Use automated screening and monitoring, and reserve human coaching for flagged learners | untested proposal |
 
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does extra small-group (Tier 2) reading teaching raise at-risk readers' scores more than the usual classes alone?* [Tier 2 type reading interventions in grades K-3 show a moderate positive effect on standardized measures of foundational reading skills (mean ES = 0.49)](../claims/tier2-standardized-foundational-skills-effect.md) [+M]
+- *Do pupils who did not respond to earlier support read better with intensive Tier 3 teaching than without it?* [Tier 3 interventions produce significant positive effects for K–3 inadequate responders when compared with control groups of also-inadequate responders, in three of four studies with comparable controls](../claims/tier3-significant-growth-inadequate-responders.md) [+M]
+- *Do more hours, a different schedule or a smaller group make supplementary tuition work better?* [No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects](../claims/tier2-moderators-not-significant.md) [~M]
+- *Does targeted extra teaching raise the maths scores of pupils with or at risk of difficulties?* [Targeted school-based interventions have positive short-term effects on standardised reading and mathematics tests for K-6 students with or at risk of academic difficulties](../claims/targeted-k6-interventions-positive-short-term-effects.md) [+M]
+- *Should extra support follow one standard programme rather than be tailored to each pupil?* [Extant evidence favors standardized Tier 2 intervention approaches over problem-solving approaches for early reading and mathematics](../claims/tier2-standardized-approaches-favored.md) [~W]
+- *Do early literacy screeners accurately identify which students will go on to struggle in reading?* [Literacy screener benchmarks predict which grade 3 students will not meet MCAS ELA expectations, but not necessarily who will meet them](../claims/screeners-predict-mcas-failure-not-success.md) [~M]
+- *Do regular interim tests and coaching teachers to use the data raise state test scores?* [No reliable difference in state math or reading scores was detected after two years of a programme of interim assessments and data coaching (ANet), compared with schools using their districts' own assessments](../claims/anet-no-overall-achievement-impact-two-years.md) [-M]
+
 ## Elements and limits
 
 Elements: [Assessment](../elements/assessment.md), [Direct instruction](../elements/direct-instruction.md), [Formative Assessment](../elements/formative-assessment.md), [Small-Group Instruction](../elements/small-group-instruction.md), [Data Analysis](../elements/data-analysis.md), [Coaching](../elements/coaching.md), and, for charting growth, [Progress Tracking](../elements/progress-tracking.md). Principles it draws on: [Universal Early Literacy Screening](../principles/universal-early-literacy-screening-thrice-yearly.md), [Assessment for Learning](../principles/assessment-for-learning.md) and [Mastery Learning](../principles/mastery-learning.md).
@@ -101,7 +113,7 @@ This pattern is scoped to academic skill development across a course or year. Mo
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Within their jurisdiction, teachers describe a four-step escalation ladder: teach the whole class, watch and take note, talk one-on-one, and refer](../claims/teacher-intervention-escalation-ladder.md) [~M]
-- [In a sample of Kansas schools fully implementing MTSS, the share of students at benchmark on reading and math screening rose from fall to spring in 2013/2014, most in kindergarten, with no comparison schools](../claims/kansas-mtss-screening-gains-full-implementation.md) [~W]
+- [In a sample of Kansas schools fully implementing MTSS, the share of students at benchmark on reading and math screening rose from fall to spring in 2013/2014, most in kindergarten, with no comparison schools](../claims/kansas-mtss-screening-gains-small-sample-inconclusive.md) [~W]
 
 ## Claims
 

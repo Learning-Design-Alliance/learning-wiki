@@ -69,4 +69,4 @@ Mixed ANOVA on the productive vocabulary tests with the same time and task-type 
 ## Related Claims
 - [Immediate task effects differed by word-knowledge type: spelling and collocation benefited from output tasks, receptive meaning did not](reading-task-effects-immediate-word-knowledge-types.md) — related
 - [The writing task's delayed receptive vocabulary advantage holds against the combining and control groups but not against all groups](writing-delayed-receptive-advantage-partial.md) — related
-- [EFL learners given any of four output vocabulary tasks scored higher on receptive vocabulary than a control class; for productive vocabulary the printed comparisons show this only for sentence writing](output-tasks-beat-control-vocabulary-efl.md) — related
+- [EFL learners who practised target words in vocabulary tasks score higher on receptive tests of them than a control class that worked on other words](output-tasks-beat-control-vocabulary-efl.md) — related

@@ -18,7 +18,7 @@ sources:
 # Provide positive comments alongside constructive criticism when responding to student writing
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 22 claims (5 for, 12 mixed, 5 against) · 26 studies (7 causal, 7 review, 4 quant-synthesis, 4 associational, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 6 of 26 report an effect size · 15 claims rest on one study
+> **Evidence** · 24 claims (7 for, 12 mixed, 5 against) · 28 studies (8 causal, 7 review, 5 quant-synthesis, 4 associational, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 8 of 28 report an effect size · 17 claims rest on one study
 
 ## Conditional relationship
 
@@ -115,6 +115,9 @@ The earlier page cited two findings for its reason, that feedback can threaten a
 
 - *Does praise help or harm learners' motivation and later performance, and which kind of praise?* [Expected tangible rewards reduce later free-choice engagement with a rewarded task, while verbal praise does not](../claims/rewards-undermine-intrinsic-motivation.md) [+M]
 - *Does automated feedback on student work substitute praise for critique, and for whom?* [LLM feedback for students identified as Black, Hispanic, Asian, female, unmotivated or learning-disabled carries more praise and less constructive criticism than feedback for their counterparts](../claims/marked-students-praise-withholding-bias.md) [-M]
+- *Does mostly positive feedback leave learners more confident and motivated than mostly negative feedback?* [Feedback valence affects post-task self-efficacy, challenge, and threat: negative feedback lowers self-efficacy and challenge and raises threat (Experiments 1 and 2)](../claims/feedback-valence-affects-self-efficacy-challenge-threat.md) [+M]
+- *Does a comment teach more when it says something specific about the work than when it only praises?* [Content-specific feedback shows the strongest effect (g = .91); praise is moderate (g = .42); objective feedback is weak and non-significant (g = .13)](../claims/content-specific-feedback-strongest-effect-type.md) [+M]
+- *Should the positive comment and the assurance speak to the learner's ability, or to their work and effort?* [Praise for intelligence, rather than for effort, after success undermines children's motivation and performance after a later failure](../claims/feedback-praise-reduces-learning.md) [~M]
 
 ## Further evidence, not yet read against this model
 

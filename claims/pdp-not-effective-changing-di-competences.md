@@ -41,8 +41,9 @@ Quasi-experimental pre-test/post-test study with control group comparing DI-Ques
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Sporadic, disconnected professional learning does not change practice long term, whereas well-structured programs can build differentiation skills with positive student outcomes](structured-professional-learning-builds-differentiation-skills.md) — the general claim this finding bears on, with the studies behind it
 - [The PDP preserved teachers' use of output = input: the experimental group remained steady while the control group decreased significantly over time](output-input-experimental-steady-control-decreased.md) — related
 - [Interviewed teachers reported no increase in DI implementation but greater conscious, intentional use of existing differentiated practices and stronger collaboration orientation](pdp-qualitative-awareness-collaboration.md) — related
 - [Professional development programs improve teachers' classroom assessment practices and skills](pdp-improves-teacher-assessment-practices.md) — related

@@ -43,8 +43,11 @@ Posttraining assessment, part of the regular certified emergency care course, ra
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In ten randomised trials with nursing students, serious games have a very large average effect on clinical skill that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — the general claim this finding bears on, with the studies behind it
+
+- [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](pretraining-improves-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Serious-game preparation shows no effect on communication competencies or global performance before training](no-game-effect-communication-global-performance.md) — related
 - [Adding a serious game to manual-based preparation improves residents' clinical emergency care competencies before classroom training (Glass's d = 0.62)](serious-game-preparation-higher-clinical-competency.md) — related
 - [Game-based preparation reduces variability in residents' clinical competency levels before classroom training](game-preparation-reduced-competency-variability.md) — related

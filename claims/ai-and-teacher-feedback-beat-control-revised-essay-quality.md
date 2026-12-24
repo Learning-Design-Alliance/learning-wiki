@@ -41,11 +41,12 @@ Three-arm randomized controlled experiment (N = 287 undergraduates; AI = 96, tea
 
 ## Discussion
 
-
 ## Learner Variables
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Feedback on student writing produces moderate gains in writing development compared with control groups, though not among L1-English writers](feedback-results-in-writing-development-gains.md) — the general claim this finding bears on, with the studies behind it
 - [AI-generated feedback was statistically equivalent to teacher feedback on revised-essay quality within a prespecified ±0.35 SD margin](ai-feedback-equivalent-to-teacher-on-performance.md) — a narrower finding that bears on this claim
 - [Feedback source does not significantly affect revised essay quality once initial draft quality is controlled](feedback-source-no-effect-on-revision-outcomes.md) — related
 - [Feedback engagement, but not writing self-efficacy, statistically accounted for the feedback effect on revised-essay quality](engagement-not-self-efficacy-carries-performance-effect.md) — related

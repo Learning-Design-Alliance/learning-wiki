@@ -45,7 +45,7 @@ The first MANOVA on total explorations (informative plus uninformative) found "A
 Problems in the article itself, found on checking this page against it: Post-test means for percent uninformative explorations (Mcontr = 10.79, Mexp = 34.63) contradict the article's abstract, discussion and account of Figure 5; the labels look swapped. The partial eta squared of 0.20 for total explorations does not fit F(1,56) = 9.74 (about 0.15).
 
 ## Related Claims
-- [Preschoolers in classrooms given inquiry-based science activities made more informative explorations than children in comparison classrooms](inquiry-preschool-science-informative-explorations.md) — related
+- [Preschoolers in classrooms given inquiry-based science activities made more informative explorations than children in comparison classrooms](inquiry-programme-increases-informative-explorations-cvs.md) — related
 - [Intervention group showed a significant pre-test to post-test interaction for informative explorations](inquiry-preschool-science-informative-interaction.md) — related
 - [Percentage of uninformative explorations decreased from pre-test to post-test in the intervention group but not controls](inquiry-preschool-science-uninformative-decrease.md) — related
 - [Post-test percentage of uninformative explorations was significantly lower for experimentals than controls](inquiry-preschool-science-uninformative-posttest-difference.md) — related

@@ -40,7 +40,7 @@ The authors recommend using chat-based GenAI as a practice partner for argumenta
 ## Claims
 
 - [Human–GenAI collaborative interactions show promise for supporting metacognition and sociometacognition, based on an exploratory expert case study](../claims/genai-collaboration-supports-metacognition-feasibility.md) [+W]
-- [Argumentation Improves Reasoning](../claims/argumentation-improves-reasoning.md) [+M]
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](../claims/argumentation-improves-reasoning.md) [+M]
 - [Trained students engage in more conversational turns with the GenAI tool](../claims/trained-students-more-conversational-turns.md) [+M]
 
 ## Related Strategies

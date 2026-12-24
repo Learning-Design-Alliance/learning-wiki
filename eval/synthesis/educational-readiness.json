@@ -25,6 +25,10 @@
         [
           "repeaters-lower-reading-math-end-first-grade",
           "~"
+        ],
+        [
+          "entrance-age-advantage-reflects-prior-skill-accumulation",
+          "+"
         ]
       ]
     },
@@ -47,6 +51,90 @@
         [
           "pre-k-benefits-diminish-by-half-during-kindergarten",
           "~"
+        ],
+        [
+          "gsrp-longitudinal-evaluation-positive-outcomes",
+          "+"
+        ],
+        [
+          "preschool-academic-benefits-persist-through-adolescence",
+          "+"
+        ],
+        [
+          "tulsa-prek-test-score-fadeout-attendance-durability",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "kindergarten-scores-predict-third-grade-trajectories",
+      "question": "Do the skills children bring to school predict how well they do in later grades?",
+      "members": [
+        [
+          "higher-kei-scores-predict-higher-grade3-ela-pssa",
+          "+"
+        ],
+        [
+          "kra-overall-score-predicts-grade3-as-well-as-subscores",
+          "+"
+        ],
+        [
+          "latent-scores-predict-third-grade-assessment-scores",
+          "+"
+        ],
+        [
+          "ef-and-early-numeracy-directly-predict-grade-2-math",
+          "+"
+        ],
+        [
+          "number-knowledge-numerosity-unique-predictors-arithmetic-growth",
+          "+"
+        ],
+        [
+          "early-numeracy-mastery-predicts-hs-math-course-taking",
+          "+"
+        ],
+        [
+          "oral-language-mediation-ses-achievement",
+          "+"
+        ],
+        [
+          "preschool-at-risk-children-heterogeneous-literacy-profiles",
+          "+"
+        ],
+        [
+          "kindergarten-measures-correlate-grade6-math",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "prelearned-prerequisite-availability-improves-problem-solving",
+      "question": "Do learners who already hold the prerequisite knowledge do better on what comes next, and can a check of it tell you who will struggle?",
+      "members": [
+        [
+          "rigorous-sequence-studies-support-hierarchies",
+          "+"
+        ],
+        [
+          "prerequisite-grades-predict-em-exam-performance",
+          "+"
+        ],
+        [
+          "prerequisite-practice-helps-only-pc-order",
+          "~"
+        ],
+        [
+          "late-semester-underprepared-outperform-college-ready",
+          "~"
+        ],
+        [
+          "g2-model-not-significant-generalizability-limited",
+          "~"
+        ],
+        [
+          "prior-qm-exposure-not-performance-indicator",
+          "-"
         ]
       ]
     }

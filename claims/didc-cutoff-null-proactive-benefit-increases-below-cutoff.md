@@ -65,6 +65,8 @@ DiDC heterogeneity estimate (Equation 4) on the IK-bandwidth subsample. The inte
 Problems in the article itself, found on checking this page against it: The text says the skill-proficiency gap widened by 3.69 skills, but Table 6 gives an interaction of -1.52 (not significant); 3.69 is the baseline gap (2.17) plus that estimate.
 
 ## Related Claims
+
+- [Learners in all three assistance conditions improved significantly from pre-test to post-test, with no detectable difference in adjusted post-test scores between conditions](equal-learning-gains-across-visual-proactive-tutoring-conditions.md) — the general claim this finding bears on, with the studies behind it
 - [Below-median students given proactive tutoring gained more in relative MAP growth than higher-scoring students given reactive tutoring, significantly in the full sample but only marginally near the cutoff (p = .065)](proactive-tutoring-larger-relative-map-growth.md) — related
 - [Students near the placement cutoff showed 61% more relative MAP growth in the human-AI tutoring period than in the earlier AI-only period, with no concurrent comparison group and no significant rise in the full sample](human-ai-tutoring-improves-map-growth-over-ai-only.md) — related
 - [IXL time on task was 25% higher in the human-AI tutoring period than in the earlier AI-only period, with no significant difference between proactive and reactive groups](human-ai-tutoring-increases-time-on-task.md) — related

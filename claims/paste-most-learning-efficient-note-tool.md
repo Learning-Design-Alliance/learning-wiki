@@ -43,8 +43,9 @@ Learning-efficiency analysis of the four-treatment experiment, dividing score di
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Better note quality and quantity relate to better memory, verbatim overlap relates negatively, and noted propositions are far more likely to be recalled](note-quality-quantity-verbatim-overlap-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Novel note-taking tools (Restricted Paste and Selection) produced lower learning outcomes than standard Typing and Paste tools](novel-note-tools-reduced-learning-outcomes.md) — related
 - [Paste-only note-taking recorded more total words, more ideas, and wordier key ideas than the other tools](paste-increased-note-quantity-and-wordiness.md) — related
 - [Typing took significantly longer than pasting as a note-taking method](typing-slower-than-pasting-time-on-task.md) — related

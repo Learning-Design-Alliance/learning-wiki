@@ -62,8 +62,9 @@ The same linear mixed models analysis for the nuclear energy question showed "me
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Explicit instruction through video-modelling without a guide, compared with no instructional aids, was linked to greater socio-scientific content learning only indirectly, through gains in argument–counterargument integration](explicit-instruction-indirect-effect-via-integration.md) — related
 - [Instructional program (explicit instruction, guide, or both) had no direct effect on socio-scientific content learning in either topic](no-direct-instructional-effect-content-learning.md) — related
 - [Greater learning gains in argument–counterargument integration were associated with greater socio-scientific content knowledge gains](integration-gains-relate-knowledge-gains.md) — related

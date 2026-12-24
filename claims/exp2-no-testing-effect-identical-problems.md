@@ -44,8 +44,9 @@ Experiment 2, a randomized 2x2x2 between-subjects experiment with 124 Belgian un
 
 ## Discussion
 
-
 ## Related Claims
+
+- [No testing effect was found for acquiring problem-solving skills through worked example study across eight experiments](testing-effect-absent-worked-example-study.md) — the general claim this finding bears on, with the studies behind it
 - [Testing after studying four worked examples is not more effective for delayed test performance than restudying examples, with isomorphic or identical tasks (Experiment 3)](exp3-no-testing-effect-after-four-examples.md) — related
 - [Testing after worked example study invests more mental effort than restudying examples, so restudy is more instructionally efficient at equal delayed performance (Experiment 3)](testing-more-effortful-than-restudy-exp3.md) — related
 - [Across eight delayed-test comparisons, testing after worked examples showed only a small, non-significant advantage over restudy (d = 0.19, p = .076)](small-scale-meta-analysis-testing-restudy-imprecise.md) — a broader claim this one bears on

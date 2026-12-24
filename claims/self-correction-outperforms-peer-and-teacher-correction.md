@@ -46,5 +46,4 @@ Post-hoc Tukey HSD following a one-way ANOVA (F (2,42)=28.36, p= 0.000) across t
 
 ## Related Claims
 - [EFL learners who corrected each other's pronunciation in pairs improved over a semester of narrative tasks and ended ahead of teacher-corrected learners](peer-correction-improves-efl-pronunciation.md) — reports the opposite
-- [Peer correction group outperformed teacher correction (control) group in posttest pronunciation](peer-correction-outperforms-teacher-correction.md) — related
 - [EFL learners who corrected their own pronunciation errors from the teacher's notes improved over a semester and ended ahead of peer- and teacher-corrected learners](self-correction-improves-efl-pronunciation.md) — related

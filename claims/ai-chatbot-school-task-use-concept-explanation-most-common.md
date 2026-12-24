@@ -44,8 +44,9 @@ Descriptive survey analysis of the AI chatbot usage items in the 2023-24 survey,
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The majority of participants given an AI assistant reported using it primarily to get answers directly](majority-use-ai-for-direct-answers.md) — the general claim this finding bears on, with the studies behind it
 - [More than 90% of students report knowing about or having used an AI chatbot, a substantial increase in exposure compared to the prior year](ai-chatbot-exposure-over-90-percent-second-year.md) — related
 - [Random assignment to AI access produces a strong first stage: about 70 percent of treated students use AI, most often to explain concepts](genai-first-stage-usage-patterns.md) — related
 - [Students strongly oppose allowing AI chatbots to complete entire assignments, with 82.73% saying it should never be allowed, while supporting AI for concept explanation and brainstorming](students-oppose-ai-complete-entire-assignments.md) — related

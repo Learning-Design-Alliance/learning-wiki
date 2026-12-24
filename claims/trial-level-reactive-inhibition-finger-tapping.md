@@ -43,8 +43,9 @@ Experiment 1: last-sequence minus second-sequence RT difference averaged over th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Performance improvements during early motor skill learning occur predominantly during short rest periods (micro-offline gains), replicated in a large crowdsourced sample and in a laboratory study](micro-offline-gains-replicated-crowdsourced.md) — the general claim this finding bears on, with the studies behind it
 - [An intervening declarative cued-recall task placed late in finger-tapping training does not reduce the post-rest performance gain (Experiment 1)](late-declarative-task-no-impairment-experiment-1.md) — related
 - [No significant association exists between intervening-task performance and post-rest motor gain in any experiment](no-association-declarative-performance-motor-gain.md) — related
 - [A declarative task placed early in training is associated with a small, transient reduction in post-rest gain (Experiment 3), with only weak statistical support](early-declarative-task-transient-impairment-experiment-3.md) — related

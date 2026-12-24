@@ -43,8 +43,9 @@ Randomized controlled trial of 101 final-year medical students randomized to Sim
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In neonatal resuscitation training, high-fidelity simulation gives moderately better skill and slightly better knowledge than low-fidelity simulation, with three trials behind each result](hf-vs-lf-small-moderate-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Both high fidelity and low fidelity simulation groups showed significant within-group improvement in written exam and Megacode scores from pre-test to post-test](within-group-improvement-both-fidelity-groups.md) — related
 - [Skills and knowledge acquired through either simulation fidelity were retained at 3 months with no significant between-group difference](three-month-retention-similar-both-groups.md) — related
 - [No significant difference in acquired or retained intubation skills between residents trained on high- versus low-fidelity mannequins at any assessment point](no-fidelity-difference-intubation-skills.md) — related

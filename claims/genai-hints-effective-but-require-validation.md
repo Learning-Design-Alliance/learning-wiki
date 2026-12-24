@@ -43,13 +43,31 @@ Narrative review reporting Pardos and Bhandari's expert-review procedure for GPT
 
 > "Pardos and Bhandari [56] required human experts to review GPT-3.5-generated hints before implementation, ultimately discarding between 25% and 47% of generated hints, depending on the topic."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Are an AI tutor's hints, explanations and feedback wrong or unusable often enough to need checking first?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **9 distinct studies** (5 design, 3 causal, 1 review), `q1`–`q3`, 0 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Kirk Vanacore 2026](https://doi.org/10.48550/arxiv.2602.19303) | q2 · review · r2 | i? | this claim |
+| [Pardos ZA 2024](https://doi.org/10.1371/journal.pone.0304013) | q3 · causal · r2 | i? | [ChatGPT 3.5 produced low-quality hints for 32% of problems, reducible to near 0% for algeb](chatgpt-hint-error-rate-self-consistency.md) (qualifies) |
+| [Reddig 2025](https://doi.org/10.1007/s40593-025-00505-6) | q2 · design · r2 | i? | [GPT-4 generates targeted corrective feedback for 66% of student errors, but 35% of hints a](gpt4-feedback-66-percent-targeted-35-percent-flawed.md) (supports) |
+| [Holger Maus 2026](https://doi.org/10.1142/s2661339526500125) | q2 · design · r2 | i? | [Despite ECD grounding, about 20% of the LLM-generated feedback contained minor to substant](llm-feedback-20-percent-errors.md) (supports) |
+| [Weijers 2025](https://doi.org/10.48550/arxiv.2504.00408) | q2 · causal · r2 | i? | [Expert annotation found nearly 20% of AI interactions contained a definitively incorrect s](ai-peer-interaction-quality-annotations.md) (supports) |
+| [Stephenson E 2026](https://doi.org/10.1186/s12909-026-09300-w) | q1 · design · r2 | i? | [Students rated faculty-reviewed AI-generated pharmacology feedback 4 out of 5, but 8 of 20](students-rate-moderated-ai-feedback-median-4-of-5.md) (supports) |
+| [Gerd Kortemeyer 2023](https://doi.org/10.48550/arxiv.2304.11221) | q2 · design · r2 | i? | [GPT-4 grading feedback sounds plausible but frequently contains incorrect or misleading st](gpt4-feedback-plausible-but-misleading.md) (supports) |
+| [Sidney Shapiro and Joshua Lindemann 2026](https://doi.org/10.48550/arxiv.2610.02510) | q2 · design · r3 | i? | [In a ten-request live textbook audit, citation integrity coexisted with substantive error:](citation-integrity-coexists-with-error.md) (supports) |
+| [Hasnain Heickal and Andrew Lan 2026](https://doi.org/10.48550/arxiv.2606.08807) | q2 · causal · r2 | i? | [GPT-4o-mini natural language feedback was overwhelmingly helpful and never harmful in qual](nl-feedback-quality-92-percent-helpful.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 ## Related Claims
 
 - [Learners receiving ChatGPT-generated hints showed statistically significant learning gains compared to a no-hint control in an online mathematics tutoring experiment](chatgpt-hints-significant-gains-versus-control.md) — the general claim this finding bears on, with the studies behind it
 
-- [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Learning gains from ChatGPT-generated hints were not statistically significantly different from human tutor-authored hints, though ChatGPT gains were numerically higher in all subjects](chatgpt-gains-equivalent-human-tutor-hints.md) — a narrower finding that bears on this claim
 - [Phase VI AI-enabled systems face six documented challenges: explainability, hallucination risk, prompt sensitivity, computational cost, validation complexity, and limited large-scale evidence](phase-vi-ai-systems-six-challenges.md) — a broader claim this one bears on
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — related

@@ -63,8 +63,9 @@ Same Delhi study 2a sample, measuring solution approach as problems became less 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Market arithmetic skills transfer to new hypothetical market problems, but with a substantial loss of accuracy](market-skills-transfer-within-domain-with-loss.md) — related
 - [Working children use rounding and decomposition strategies leveraging base-ten structure, which non-working school children do not use](working-children-base-ten-rounding-strategies.md) — related
 - [Children working in markets accurately perform complex multi-step arithmetic in real transactions, mostly mentally](market-working-children-accurate-real-transactions.md) — related

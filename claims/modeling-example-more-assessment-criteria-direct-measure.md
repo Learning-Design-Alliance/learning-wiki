@@ -44,8 +44,11 @@ Mann–Whitney exact test on the direct measure compared assessment-criteria ref
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Observational learning is more effective than no observational learning for students' motor skill learning in physical education (strong evidence)](observational-learning-improves-pe-motor-skills.md) — the general claim this finding bears on, with the studies behind it
+
+- [Students trained to give feedback wrote a higher percentage of comments with traits of high-quality feedback than untrained students, though no test of the difference is reported](feedback-guide-increases-spark-trait-presence.md) — the general claim this finding bears on, with the studies behind it
 - [Directly after training, students who observed a modeling example generated significantly more overall feedback than students who practiced giving feedback](modeling-example-more-overall-feedback-direct-measure.md) — related
 - [Directly after training, the modeling example condition produced significantly more positive and negative judgments than the practice condition, but did not differ on elaborations or feed-forward](modeling-example-more-judgments-not-elaborations-feedforward.md) — related
-- [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) — related
+- [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](self-assessment-accuracy-is-low-without-training.md) — related

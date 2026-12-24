@@ -79,9 +79,9 @@ Newmann, Bryk, and Nagaoka analyzed about 2,000 assignments and standardized tes
 | [Costa et al. 2022](https://doi.org/10.1007/s10984-021-09373-y) | q3 · quant-synthesis · r2 | i2 · medium effect, d = 0.79 | [Courses built around whole tasks with the 4C/ID model went with higher performance on aver](whole-task-performance-improves-transfer.md) (supports) |
 | Shavelson 1986 | q2 · review · r2 | i? | [Encoding variability across varied example contexts produces decontextualization supportin](encoding-variability-decontextualization-transfer.md) (qualifies) |
 | Collins 1988 | q1 · theoretical · r2 | i? | [Collins argues that teaching in multiple contexts and generalizing across them makes knowl](multiple-contexts-generalization-transfer.md) (qualifies) |
-| [Pollock et al. 2002](<https://doi.org/10.1016/s0959-4752(01)00016-0>) | q3 · causal · r? | i? | [Part-task practice reduces cognitive load for absolute novices during initial skill acquis](part-task-practice-reduces-load-for-novices.md) (qualifies) |
-| [Sass 2016](https://doi.org/10.17077/etd.bilmdkma) | q2 · causal · r2 | i? | [Part-task practice reduces cognitive load for absolute novices during initial skill acquis](part-task-practice-reduces-load-for-novices.md) (qualifies) |
-| [Huang 2018](https://doi.org/10.29333/ejmste/90264) | q3 · causal · r2 | i? | [Part-task practice reduces cognitive load for absolute novices during initial skill acquis](part-task-practice-reduces-load-for-novices.md) (qualifies) |
+| [Pollock et al. 2002](<https://doi.org/10.1016/s0959-4752(01)00016-0>) | q3 · causal · r? | i? | [Learners new to a complex task tend to rate its load or complexity lower when they study i](part-task-practice-reduces-load-for-novices.md) (qualifies) |
+| [Sass 2016](https://doi.org/10.17077/etd.bilmdkma) | q2 · causal · r2 | i? | [Learners new to a complex task tend to rate its load or complexity lower when they study i](part-task-practice-reduces-load-for-novices.md) (qualifies) |
+| [Huang 2018](https://doi.org/10.29333/ejmste/90264) | q3 · causal · r2 | i? | [Learners new to a complex task tend to rate its load or complexity lower when they study i](part-task-practice-reduces-load-for-novices.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

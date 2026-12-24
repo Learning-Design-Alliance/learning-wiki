@@ -47,5 +47,5 @@ Qualitative interview findings from the NENC study: "participants recognized tha
 
 ## Related Claims
 - [Quantity-based monitoring of TtT success (numbers trained and sessions delivered) can encourage undue focus on numbers rather than quality of cascaded MECC training](quantity-monitoring-overlooks-cascade-quality.md) — related
-- [Trainees feel more ready to cascade MECC training when delivery fulfils their role and goals they helped set, and many attendees are not prepared to become trainers](preparedness-role-goals-mecc-cascade.md) — related
+- [People trained to pass on MECC training feel readier to deliver it when it fits their role and strategic goals, and are less motivated by goals imposed on them](preparedness-role-goals-mecc-cascade.md) — related
 - [Active involvement in tailoring MECC training content builds ownership that facilitates cascade responsibility, particularly for trainers whose delivery is not part of their role](ownership-tailoring-facilitates-cascade.md) — related

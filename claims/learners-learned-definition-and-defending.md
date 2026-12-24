@@ -62,8 +62,9 @@ Focus-group finding on the second objective, ability to defend, from learners' o
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Junior high students given brief bystander bullying training gained no reliably more in self-rated knowledge and confidence to intervene than wait-list students at the same school, as both groups rose](stac-knowledge-confidence-increase-both-groups-carryover.md) — the general claim this finding bears on, with the studies behind it
 - [School shooters are rarely the bullied loners of popular stereotype, and bullying prevention alone will not eliminate shootings](shooters-not-bullied-loners.md) — related
 - [District-community Core Team participants across four pilot districts perceived their co-designed solutions successfully met the team-defined intended outcomes](inclusive-innovation-solutions-perceived-met-outcomes.md) — related
 - [During REMind, nearly all children reported feeling sad for the victim and attributed bystander inaction mainly to low confidence or fear of retaliation](remind-qualitative-perspective-taking-themes.md) — related

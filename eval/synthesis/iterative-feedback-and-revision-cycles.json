@@ -1,0 +1,222 @@
+{
+  "principle": "patterns/iterative-feedback-and-revision-cycles",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "essay-quality-improves-from-initial-to-revised",
+      "question": "Does working through cycles of attempt, feedback and revision improve the quality of learners' work?",
+      "members": [
+        [
+          "iterative-design-steady-growth-no-excellent",
+          "+"
+        ],
+        [
+          "structured-iterative-support-improves-pedagogical-judgment",
+          "+"
+        ],
+        [
+          "probing-feedback-revise-resubmit-evidence",
+          "~"
+        ],
+        [
+          "iterative-lesson-planning-before-clinical-placement",
+          "+"
+        ],
+        [
+          "iterative-follow-up-supports-lasting-change",
+          "+"
+        ],
+        [
+          "iterative-testing-predicts-self-efficacy-gains",
+          "+"
+        ],
+        [
+          "ambiguous-tasks-with-revision-help-students-recognize-role-of-assumptions",
+          "+"
+        ],
+        [
+          "revise-summary-compliance-predicts-learning-gains",
+          "+"
+        ],
+        [
+          "ai-feedback-progress-motivates-revision",
+          "+"
+        ],
+        [
+          "group-cycle-interactions-formative-outcomes",
+          "~"
+        ],
+        [
+          "chatgpt-greater-essay-score-improvement",
+          "~"
+        ],
+        [
+          "comparison-cycles-reflection-sophistication",
+          "~"
+        ],
+        [
+          "online-peer-feedback-improves-argumentative-essay-quality",
+          "+"
+        ],
+        [
+          "drafts-improved-significantly-raters-scores",
+          "+"
+        ],
+        [
+          "significant-pre-post-improvements-both-feedback-groups",
+          "+"
+        ],
+        [
+          "iterative-peer-review-improves-video-quality",
+          "+"
+        ],
+        [
+          "ai-and-teacher-feedback-beat-control-revised-essay-quality",
+          "+"
+        ],
+        [
+          "checking-feedback-raises-next-submission-score-probability",
+          "~"
+        ],
+        [
+          "editor-errors-increased-in-revised-drafts",
+          "-"
+        ],
+        [
+          "baseline-post-feedback-gains-near-zero-no-condition-differences",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "ai-feedback-equivalent-to-teacher-on-performance",
+      "question": "Does feedback from an AI improve learners' work as much as feedback from a teacher or tutor?",
+      "members": [
+        [
+          "feedback-source-no-effect-on-revision-outcomes",
+          "+"
+        ],
+        [
+          "feedback-source-no-posttest-effect-enl",
+          "+"
+        ],
+        [
+          "ai-multimodal-feedback-equivalent-learning-gains",
+          "+"
+        ],
+        [
+          "ai-teacher-feedback-equal-project-performance-gains",
+          "+"
+        ],
+        [
+          "automated-marking-16-point-mock-gain-a-level-stem",
+          "~"
+        ],
+        [
+          "instructor-feedback-greater-lab-score-improvements-than-ai-feedback",
+          "~"
+        ],
+        [
+          "chatgpt-feedback-greater-writing-gains-than-teacher-feedback",
+          "-"
+        ],
+        [
+          "ai-feedback-comparable-short-term-accessibility-assignment",
+          "+"
+        ],
+        [
+          "chatgpt-greater-essay-score-improvement",
+          "-"
+        ],
+        [
+          "essay-scores-rise-more-in-ai-feedback-section-than-delayed-teacher-feedback-section",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "peer-feedback-improves-writing",
+      "question": "Does a responding audience of peers improve later drafts?",
+      "members": [
+        [
+          "peer-assessment-benefits-assessor",
+          "~"
+        ],
+        [
+          "peer-response-groups-writing-idea-units",
+          "~"
+        ],
+        [
+          "collaborative-writing-improves-text-quality",
+          "+"
+        ],
+        [
+          "peer-feedback-accuracy-depends-on-expertise",
+          "~"
+        ],
+        [
+          "rubrics-improve-peer-feedback-quality",
+          "~"
+        ],
+        [
+          "online-peer-feedback-improves-argumentative-essay-quality",
+          "~"
+        ],
+        [
+          "iterative-peer-review-improves-video-quality",
+          "~"
+        ],
+        [
+          "peer-feedback-prompts-revision-open-ended-homework",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "feedback-method-no-difference-rubric-revisions",
+      "question": "Does it matter for revision, or for how useful learners find it, whether feedback is written, spoken or recorded?",
+      "members": [
+        [
+          "audio-group-feedback-usefulness-null",
+          "+"
+        ],
+        [
+          "text-video-feedback-equal-value-efficiency-preferred",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "scheduled-cycles-and-peer-review-evoked-iteration-most",
+      "question": "Do learners go back and improve their work unprompted, or does revision have to be scheduled or required?",
+      "members": [
+        [
+          "no-self-revision-without-forced-paired-assignment",
+          "+"
+        ],
+        [
+          "evaluate-my-work-dominant-formative-usage",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "pairr-builds-confidence-in-ai-while-affirming-human-feedback",
+      "question": "Do students prefer feedback from both AI and people over feedback from one source?",
+      "members": [
+        [
+          "students-prefer-combined-peer-and-ai-feedback",
+          "+"
+        ],
+        [
+          "majority-prefer-combined-ai-expert-feedback",
+          "+"
+        ],
+        [
+          "students-prefer-hybrid-ai-instructor-feedback",
+          "+"
+        ]
+      ]
+    }
+  ]
+}

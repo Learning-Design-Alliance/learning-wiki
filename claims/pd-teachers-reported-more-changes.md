@@ -42,6 +42,18 @@ Change Question (CQ) analysis comparing teacher reports across conditions: all e
 
 > "The results for the CQ showed that the teachers in the experimental condition reported changes in educational practice between T1 and T2 far more frequently than the teachers in the control condition, v2(1, N = 11) = 7.64, p\ 0.01."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does taking part in participatory or action research change how educators teach or see their problems?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (2 qualitative, 1 causal), `q1`–`q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Karin D. Könings 2010](https://doi.org/10.1007/s11251-010-9152-3) | q2 · causal · r2 | i? | this claim |
+| [Viki M. Young 2024](https://doi.org/10.51388/20.500.12265/213) | q2 · qualitative · r2 | i? | [After co-designing solutions with students, some educators reported building student input](student-voice-tenet-sustained-educator-practice.md) (supports) |
+| Razfar 2011 | q1 · qualitative · r2 | i? | [Urban teachers who completed action research projects described moving from fixing problem](action-research-shifts-to-problem-posing.md) (supports); [Teachers doing their first action research projects struggled to document valid evidence o](action-research-epistemic-shift.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both groups improved significantly on harder-to-guess questions, and the experimental group outperformed the control group on them at post-test
-description: Both groups improved significantly on harder-to-guess questions, and the experimental group outperformed the control group on them at post-test
+title: "Both groups using a Python tutor improved on harder-to-guess questions; the group given self-explanation prompts scored higher at post-test, but the printed effect on normalized gains was slightly negative (d = -0.263)"
+description: "Both groups using a Python tutor improved on harder-to-guess questions; the group given self-explanation prompts scored higher at post-test, but the printed effect on normalized gains was slightly negative (d = -0.263)"
 id: se-prompts-harder-to-guess-questions
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-05
 sources:
   - id: fabic-2019
     resource: "https://doi.org/10.1007/s40593-019-00184-0"
@@ -21,11 +20,11 @@ sources:
     rigour: "?"
 ---
 
-# Both groups improved significantly on harder-to-guess questions, and the experimental group outperformed the control group on them at post-test
+# Both groups using a Python tutor improved on harder-to-guess questions; the group given self-explanation prompts scored higher at post-test, but the printed effect on normalized gains was slightly negative (d = -0.263)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Both groups improved significantly on harder-to-guess questions from pre- to post-test (experimental W = 368, p = .001; control W = 472, p = .003). [→ Fabic 2019](#fabic-2019)

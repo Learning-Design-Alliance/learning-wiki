@@ -62,8 +62,9 @@ Randomized controlled trial with blinded video assessment; the combined OSATS co
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — the general claim this finding bears on, with the studies behind it
 - [Simulator composite scores do not correlate with live-operation assessment scores or operative outcomes](no-correlation-simulator-composite-scores-live-operation-outcomes.md) — related
 - [Technical skills (OSATS) scores rose non-significantly from pre-test to post-test after the same intervention, in one single-group pre-post study with no comparison group](osats-gains-non-significant-nts-specificity.md) — related
 - [High-fidelity simulation raised psychiatry residents' ECT procedural skills more than traditional training in two small randomised trials, while results for knowledge and confidence were mixed](hfs-ect-procedural-skills.md) — related

@@ -63,8 +63,11 @@ ANCOVA on post-test scores with pre-test as covariate (Table 2) showed a signifi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cooperative learning produces a medium, positive, significant effect on mathematics achievement compared with traditional methods (d++ = 0.59)](cooperative-learning-medium-positive-effect-math-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Concept mapping has a moderate overall positive effect on science achievement for elementary and secondary students (g = 0.776)](concept-maps-moderate-overall-science-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Scheffe post-hoc comparisons ranked concept mapping highest, followed by cooperative learning, then conventional teaching, with all pairwise differences significant](scheffe-posthoc-concept-mapping-highest-trigonometry.md) — possibly the same claim (merge candidate)
 - [Under concept mapping instruction, male students achieved significantly better than female students in trigonometry](concept-mapping-gender-advantage-males-trigonometry.md) — related
 - [Descriptive post-test means show the demonstration group (M = 58.57) scored higher than the control group (M = 48.13)](descriptive-posttest-means-demonstration-versus-control.md) — related
@@ -73,7 +76,7 @@ ANCOVA on post-test scores with pre-test as covariate (Table 2) showed a signifi
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related
 - [Total scores were highly significant in favour of the concept map method group (64.4% vs 49.4%)](concept-map-total-scores-highly-significant.md) — related
 - [The control group also improved from pre-test to post-test under conventional teaching, but less than the experimental group](control-group-also-improved-conventional-teaching.md) — related
-- [Descriptive post-test means showed cooperative learning students scoring substantially higher than control students](posttest-descriptive-means-cooperative-vs-control.md) — possibly the same claim (merge candidate)
+- [Descriptive post-test means showed cooperative learning students scoring substantially higher than control students](cooperative-learning-improves-financial-accounting-achievement.md) — possibly the same claim (merge candidate)
 - [First-year physics students who worked on circular and rotational motion by building concept maps in tutorials scored significantly higher on a post-test than students who used tutorial sheets](concept-mapping-outperforms-tutorial-sheets-achievement.md) — a narrower finding that bears on this claim
 - [Cooperative learning reduced test anxiety relative to lecture-based teaching](cooperative-learning-lower-test-anxiety.md) — related
 - [The dictogloss group earned the highest posttest mean (32.20), with discussion (29.15) and control (27.65) groups not significantly different from each other](dictogloss-highest-posttest-mean.md) — a narrower finding that bears on this claim

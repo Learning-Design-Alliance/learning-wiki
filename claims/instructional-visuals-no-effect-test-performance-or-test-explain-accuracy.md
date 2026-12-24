@@ -66,6 +66,10 @@ Problems in the article itself, found on checking this page against it: Study 1b
 
 ## Related Claims
 
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+
+- [Adding relevant pictures or graphics to text improves learning from it, with a small pooled effect on reading comprehension, though whether dual coding explains the benefit is disputed](dual-coding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+
 - [Instructional visuals reduced draw relative metacomprehension accuracy compared to text-only condition](instructional-visuals-harm-draw-relative-metacomprehension-accuracy.md) — related
 - [Students in the image condition gave higher draw judgment magnitude than text-only students in Study 1a](image-condition-inflated-draw-judgment-magnitude.md) — related
 - [Neither rereading nor self-explanation changed comprehension test performance itself; effects were specific to monitoring accuracy](monitoring-effects-without-test-performance-gains.md) — related

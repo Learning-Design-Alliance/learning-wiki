@@ -46,5 +46,5 @@ Meta-regression moderator analysis within the general regulatory strategies meta
 
 ## Related Claims
 - [Sa General Regulatory Strategies G 0 22 Marginal](sa-general-regulatory-strategies-g-0-22-marginal.md)
-- [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) — related
+- [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](self-assessment-improves-self-regulated-learning.md) — related
 - [For self-regulated learning strategy outcomes, PA and mixed SA+PA interventions showed higher effectiveness (large effect size) than SA interventions (medium effect)](pa-and-sa-pa-larger-srl-effects-than-sa.md) — related

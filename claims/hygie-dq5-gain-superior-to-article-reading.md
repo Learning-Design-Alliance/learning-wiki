@@ -43,8 +43,11 @@ Double-blinded randomized controlled trial of 108 analyzed GPs randomized 1:1 to
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation games are effective as a supplement to other instruction but not as standalone instruction, where comparison groups learned slightly more (a difference not statistically significant)](simulation-games-as-supplement-not-standalone.md) — the general claim this finding bears on, with the studies behind it
+
+- [Individually played serious games with objective knowledge assessment outperform traditional learning for health professions knowledge, with moderate-to-large effect sizes](serious-gaming-knowledge-superior-traditional-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Final knowledge scores 3 to 5 weeks after intervention did not differ between the Hygie game group and the article-reading group](hygie-final-knowledge-score-no-difference.md) — reports the opposite
 - [GPs spent an average of 43 minutes on the Hygie game over the access week, with self-reported time more than twice that of the reading group](hygie-time-spent-43-minutes-engaging.md) — related
 - [The overall success rate for Hygie clinical cases was 67%, and participant comments reflected cognitive conflict between their knowledge and the game's answers](hygie-case-success-rate-67-percent-cognitive-conflict.md) — related

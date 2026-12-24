@@ -62,8 +62,9 @@ Effect sizes printed for the same multilevel-model knowledge comparison; the art
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Blended learning yields higher postcourse knowledge than pure e-learning for the health-records-management module](blended-beats-elearning-knowledge-records-module.md) — related
 - [Blended learning yields higher postcourse knowledge than pure e-learning for the vaccination module](blended-beats-elearning-knowledge-vaccination-module.md) — related
 - [Blended-learning trainees report higher interest, interaction, satisfaction, and goal achievement than pure e-learning trainees](blended-higher-satisfaction-interest-interaction.md) — related

@@ -14,7 +14,7 @@ grain_size: unit
 # Modeling Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (15 for, 10 mixed, 4 against) · 20 studies (13 qualitative, 4 design, 2 causal, 1 theoretical), `q1`–`q3` · 0 of 20 report an effect size · 29 claims rest on one study
+> **Evidence** · 30 claims (15 for, 11 mixed, 4 against) · 22 studies (13 qualitative, 4 design, 2 causal, 2 theoretical, 1 review), `q1`–`q3` · 0 of 22 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -55,7 +55,7 @@ A request to "do a modeling lab" does not specify these inputs. Ask for them bef
 
 ## Choosing configurations from evidence
 
-- For **prompting comparison and refinement**, [explicit prompting in lab guides](../claims/explicit-prompting-increases-discrepancy-identification.md) [+M] is reported in a quasi-experimental comparison of two cohorts (traditional N = 47, transformed N = 44) taught one year apart by the same instructor, with more students identifying the meter's input impedance as the source of the discrepancy (83% against 100%) in a voltage-divider lab. In the same comparison, [explicit prompting increased refining the model](../claims/explicit-prompting-increases-model-refinement.md) [+M] (27% against 100%), and [all students in the transformed course identified the discrepancy and refined the model](../claims/universal-engagement-with-prompting.md) [+M]. This is one course and one lab; it supports prompting, not a particular prompt wording.
+- For **prompting comparison and refinement**, [explicit prompting in lab guides](../claims/explicit-prompting-increases-discrepancy-identification.md) [+M] is reported in a quasi-experimental comparison of two cohorts (traditional N = 47, transformed N = 44) taught one year apart by the same instructor, with more students identifying the meter's input impedance as the source of the discrepancy (83% against 100%) in a voltage-divider lab. In the same comparison, [explicit prompting increased refining the model](../claims/explicit-prompting-increases-model-refinement.md) [+M] (27% against 100%), and [all students in the transformed course identified the discrepancy and refined the model](../claims/explicit-prompting-increases-model-refinement.md) [+M]. This is one course and one lab; it supports prompting, not a particular prompt wording.
 - For **comparison-cycle instruction**, [students were far more likely to identify and correctly interpret disagreements between data and a physical model](../claims/comparison-cycles-model-critique.md) [+M] after comparison-cycle instruction, sustained into a sophomore lab course. The article prints proportions, not a standardized effect size. It supports teaching comparison explicitly across a course, not any particular number of cycles.
 - For **fading prompts**, no claim in this wiki tests whether learners keep comparing and refining once prompts are removed. Fading them across passes, and watching later passes for unprompted comparison, is an untested proposal.
 - For **why the comparison phase needs structure**, three descriptive results from one electronics lab course bear on it. In the voltage divider activity, [initial and new comparisons were the least commonly documented components](../claims/comparison-step-least-documented-unsophisticated-criteria.md) [-M]; in the photometer activity, students generally did not state a threshold to separate good from poor agreement (same claim). In the electromagnet activity, [no student iterated, and all but two felt their measurement agreed with their prediction](../claims/electromagnet-no-iteration-most-agreement.md) [-M]. Together they suggest asking for documented comparisons against stated thresholds; they do not show that doing so changes iteration.
@@ -82,6 +82,15 @@ Ask for three facts when the brief omits them: **whether the system can contradi
 | The work is graded and stakes are high | Grade the documented prediction, comparison and revision, not only the final model | [Comparison was the least documented step in the voltage divider activity](../claims/comparison-step-least-documented-unsophisticated-criteria.md) [-M] |
 | `online-self-paced`, with no instructor to prompt at comparison | Build the threshold and revise-or-justify prompts into the task itself and use a simulation or virtual lab for data | untested proposal |
 | Work is done in pairs or small groups | Have each learner record their own prediction and comparison before pooling, and rotate who revises | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do students revise their models more when the lab prompts or trains them to?* [Students in a transformed electronics lab course (which made the prompt to compare model and measurement explicit, among many other changes) refined their measurement models far more often than students in the traditional course](../claims/explicit-prompting-increases-model-refinement.md) [+M]
+- *When results contradict what learners expect, do they explain the results away instead of changing their ideas?* [Students frequently reject anomalous data on methodological grounds even when the data are correct](../claims/students-reject-anomalous-data-methodological-error.md) [~M]
+- *Do physics students reason with models while they work with equipment and data?* [Students in an upper-division physics lab engage in meaningful modeling of measurement tools, not just knob-turning](../claims/students-meaningfully-model-measurement-tools.md) [+M]
+- *Does teaching physics through building and testing models teach concepts better than ordinary teaching?* [Modeling Instruction is demonstrably effective at teaching physics concepts, developing self-efficacy, enriching notions of the nature of science, and improving traditional problem-solving competence](../claims/modeling-instruction-demonstrably-effective-multiple-outcomes.md) [+W]
 
 ## Elements and limits
 

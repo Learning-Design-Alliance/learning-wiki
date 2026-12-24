@@ -55,5 +55,5 @@ Systematic review of 16 group-design studies with control groups; the review's o
 - [Interventions produced large, significant effects on prosody in the three studies that measured it](fluency-interventions-prosody-large-effects.md) — related
 - [An AI-supported reading progress tool produced large effect sizes for speed and accuracy but not significant prosody gains for third-grade EFL learners](ai-reading-progress-speed-accuracy-large-effects-prosody-null.md) — related
 - [8 studies showed repeated readings group significantly different than control; 21 comparisons did not](8-studies-repeated-readings-significant-21-did-not.md) — related
-- [Fluency outcomes consistently improved following interventions with listening passage previewing](fluency-outcomes-improved-listening-passage-previewing.md) — related
+- [Interventions that include listening passage previewing are followed by improved fluency in secondary struggling readers (grades 6-12)](fluency-outcomes-improved-listening-passage-previewing.md) — related
 - [Repeated reading is associated with positive outcomes in reading rate, accuracy, and comprehension for elementary students with LD](rr-positive-outcomes-students-with-ld.md) — related

@@ -43,8 +43,9 @@ Kruskal-Wallis comparisons of 20 evaluation-questionnaire items (p values adjust
 
 ## Discussion
 
-
 ## Related Claims
+
+- [High-authenticity simulations show larger average effects than low-authenticity ones across studies, but direct trials of realistic against simple manikins give mixed results](high-authenticity-simulations-higher-effects.md) — the general claim this finding bears on, with the studies behind it
 - [In situ and off-site simulation-based obstetric anesthesia training produced similar individual and team outcomes, with greater fidelity reported for in situ training](in-situ-versus-off-site-simulation-similar-outcomes.md) — possibly the same claim (merge candidate)
 - [Choice of physical simulation setting does not seem to influence individual and team learning in simulation-based medical education](simulation-setting-does-not-influence-individual-team-learning.md) — a broader claim this one bears on
 - [Department-based local simulation, especially in situ simulation, leads to gains in organisational learning, with unannounced exceeding announced](department-based-simulation-organisational-learning-gains.md) — related

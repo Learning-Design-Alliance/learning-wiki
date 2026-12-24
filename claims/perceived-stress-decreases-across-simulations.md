@@ -42,6 +42,21 @@ Perceived-stress and presence questionnaires completed after each of the two sim
 
 > "perceived stress changed over time (F(1,75) = 10.11, p<.01, η2p=0.12): T-tests for dependent samples revealed a significant decrease from pre to post for the NTS group (t(42) = 2.19, p<.05, r=0.32) and the control group (t(33) = 2.26, p<.05, r=0.37)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners feel less stressed or anxious as they repeat a simulation?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (4 causal, 1 associational, 1 qualitative), `q2`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Hagemann Vera 2017](https://doi.org/10.5116/ijme.58c1.9f0d) | q3 · causal · r2 | i2 | this claim |
+| [Toohey S 2022](https://doi.org/10.2196/36447) | q3 · causal · r2 | i? | [Self-reported simulation stress was lower on the second simulation day, suggesting desensi](stress-decreases-second-simulation.md) (supports) |
+| [Favarato Maria Helena 2026](https://doi.org/10.1186/s12909-026-09827-y) | q2 · associational · r1 | i? | [Repeated simulated patient encounters produced no significant change in state anxiety or L](no-anxiety-reduction-repeated-simulation-exposure.md) (counts against) |
+| [Fosli CA 2025](https://doi.org/10.1186/s12931-025-03205-w) | q2 · causal · r1 | i? | [Participants' perceived stress, attitude, and confidence in critical bronchoscopy situatio](simulation-training-no-change-perceived-stress-bronchoscopy.md) (counts against) |
+| [Koç Cemre 2025](https://doi.org/10.1111/edt.13065) | q3 · causal · r2 | i? | [Simulation training does not significantly reduce anxiety or stress relative to theoretica](simulation-no-between-group-anxiety-stress-reduction.md) (qualifies) |
+| [Murad Amal A. 2025](https://doi.org/10.1186/s12909-025-07436-9) | q2 · qualitative · r3 | i? | [Male nursing students experience initial anxiety with maternal-newborn mannequins that dec](hfs-initial-anxiety-eased-by-instructors-and-repetition.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

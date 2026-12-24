@@ -42,6 +42,20 @@ Comparison of 46 PjBL students with 47 traditionally taught students in the Web 
 
 > "The results of the post-diagnosis demonstrated statistically significant differences between the control and experimental groups in all the studied indicators (Block 1: χ2 = 17.184; p < 0.05; Block 2: χ2 = 13.803; p < 0.05; Block 3: χ2 = 16.59; p < 0.05). Kramer's V values were 0.385–0.430, which indicates the average size of the effect"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students taught through group projects work better in teams than students taught the usual way?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (5 causal), `q1`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Spirina Ye 2026](https://doi.org/10.3389/feduc.2026.1913646) | q2 · causal · r2 | i2 | this claim |
+| [Spirina Y 2025](https://doi.org/10.3389/feduc.2025.1668913) | q2 · causal · r2 | i? | [Self-rated teamwork skills increased far more in the experimental group (2.04 to 3.4) than](cl-pbl-cloud-teamwork-self-assessment-gains.md) (supports) |
+| [Rina Zviel-Girshin and Nathan Rosenberg 2025](https://doi.org/10.3390/educsci15101404) | q3 · causal · r2 | i? | [Participation in an inquiry-based final robotics project is associated with more positive ](inquiry-final-project-peer-collaboration-attitudes.md) (supports) |
+| [Wang C 2025](https://doi.org/10.3389/fpsyg.2025.1495105) | q2 · causal · r2 | i? | [Interviewed PBL students reported increased motivation and engagement and attributed impro](pbl-physics-interview-engagement-collaboration-themes.md) (supports) |
+| Menzies 2016 | q1 · causal · r2 | i? | [Teachers, school leaders and pupils reported that project-based learning developed oracy, ](pbl-process-evaluation-skills-benefits.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: Table 3's t values cannot come from its means and SDs: 67.0±5.7 to 83.4±3.2 (n = 46) is printed as t = −5.66 and 65.9±5.2 to 69.6±3.9 (n = 47) as t = −1.54, p = 0.131, beside d = 3.55 and 0.80. The discussion's 47.9% to 17.4% also contradicts Table 1 (47.9% to 4.3%).
 

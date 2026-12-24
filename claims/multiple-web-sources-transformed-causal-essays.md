@@ -92,5 +92,4 @@ Scenario-rating analysis in Experiment 1: similarity of recent Tuberculosis outb
 - [Argument writing produced more transformed and more causal essays than narrative or summary writing (Experiment 1)](argument-writing-transformed-causal-essays.md) — related
 - [Sentence recognition was best when text format matched the writing task in Experiment 1, with no significant writing-task effect in Experiment 2](format-match-sentence-recognition.md) — related
 - [The argument-writing advantage persisted when the single source text was itself an argument (Experiment 2)](argument-advantage-single-argument-source.md) — related
-- [Argument writing tasks produce better understanding of electronic text than narrative or essay writing](argument-writing-task-better-understanding-electronic-text.md) — related
 - [In Experiment 2, the two-window/argument condition outperformed essay conditions on all measures (ps<.08), but the window effect on understanding measures was not evident](two-window-argument-science-window-effect-mixed.md) — related

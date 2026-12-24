@@ -49,7 +49,7 @@ In the training study, some seventh graders were trained in elaborative processi
 - [Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here](generative-processing-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [First graders in low reading groups read silently only about 12 words a day in one classroom study, far fewer than children in high groups](low-group-first-graders-read-few-words.md) — related
 - [With original learning equated, students better recalled passages that drew on more prior knowledge a month later, which the author attributes to elaborative processing](elaborative-processing-enhances-retrieval.md) — related
-- [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — related
+- [Asking learners why a stated fact is true helps memory in some studies but not others, and evidence from classrooms is limited](elaborative-interrogation-improves-learning.md) — related
 - [Across ten learning techniques, distributed practice and practice testing have the largest effects and underlining and summarization the smallest](ten-learning-techniques-ranked-distributed-practice-and-practice-testing-highest.md) — related
 - [No treatment effects transferred to independent reading: treatment groups performed no better than controls on the transfer passage](no-transfer-to-independent-reading.md) — related
 - [First-grade teachers transferred active learning into school training and other sciences](first-grade-teachers-transfer-active-learning.md) — related

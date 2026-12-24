@@ -44,8 +44,9 @@ Mann-Whitney U comparisons of total CPR quality scores in the pilot randomized t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Training with corrective feedback devices improves retention of chest compression depth at 3 months, with a pooled mean difference of 17.99% in depth score](cpr-feedback-devices-retention-3-months.md) — the general claim this finding bears on, with the studies behind it
 - [Adding a SimZone 0 interactive-video preparatory phase before instructor-led CPR training is associated with significantly higher competence retention at 6 months among nursing students](zone0-iv-cpr-competence-retention-6-months.md) — related
 - [Immediately after zone 1 training, competence did not differ significantly between groups despite 100% vs 84% competence](zone0-iv-cpr-competence-immediate-nonsignificant.md) — related
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — a broader claim this one bears on

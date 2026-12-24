@@ -62,8 +62,9 @@ Context-of-use moderator analysis (Figure 5): inquiry-based learning (ḡ = 0) a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Computer-based scaffolding improves cognitive outcomes in problem-based learning in STEM education with an overall effect of g = 0.385](cbs-pbl-stem-overall-effect-g-0-385.md) — the general claim this finding bears on, with the studies behind it
 - [Computer-based scaffolding counteracts the purported weakness of problem-centered instructional models at the concept level, producing strong gains across concept-, principles-, and application-level assessment](scaffolding-counteracts-problem-centered-concept-weakness.md) — a broader claim this one bears on
 - [Pre–post scaffolding gains are highest among college- and graduate-level learners (ḡ = 1.16 and ḡ = 1.2), with secondary education an exception](scaffolding-gains-highest-college-graduate.md) — related
 - [Scaffolding's effect was highest in project-based learning contexts; design-based learning was the only context not significantly greater than zero](project-based-context-highest-scaffolding-effect.md) — related

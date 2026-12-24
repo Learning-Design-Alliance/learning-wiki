@@ -1,0 +1,757 @@
+# Fenesi, Vandermorris, Kim, Shore & Heisz (2015): narration alone, narration with matching text, or
+# narration with images, for undergraduates and for adults over 65. One randomised laboratory experiment.
+# 
+# Recorded as six arms (age group by presentation), because every pairwise result is within one age group.
+# The article is not consistent in a few places, all kept as printed: 101 younger adults but "27 men and 64
+# women"; 35 younger adults in the audio group in the text but 34 in Table 1 (the text's figure is used);
+# t(64) for a contrast of 24 and 27 older adults; and d = 0.35 beside t(66) = -2.87, which do not fit each other.
+# Comprehension means appear only in a figure and are not read off it.
+
+schema_version: 2
+study:
+  key: fenesi-2015
+  citation: 'Fenesi, B., Vandermorris, S., Kim, J. A., Shore, D. I., & Heisz, J. J. (2015). One size does not fit
+    all: Older adults benefit from redundant text in multimedia instruction. Frontiers in Psychology, 6, 1076.'
+  doi: 10.3389/fpsyg.2015.01076
+  design:
+    family: randomized-controlled-trial
+    design_detail: Laboratory experiment. Within each age group, participants were randomly assigned to one of three
+      presentations; analysed as a 2 (age group) x 3 (presentation condition) factorial ANOVA with Bonferroni-corrected
+      t tests. Age group is not assigned. The article does not call it a randomised controlled trial.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: media-combinations-affect-recall-and-retention
+  bearing: qualifies
+  anchor: fenesi-et-al-2015
+- claim: outcome-constructs-test-formats-moderate-redundancy
+  bearing: contradicts
+  anchor: fenesi-et-al-2015
+- claim: system-paced-moderates-verbal-redundancy
+  bearing: qualifies
+  anchor: fenesi-et-al-2015
+evidence_base:
+  unit: participants
+  size:
+    value: 101
+    unit: participants
+  additional_sizes:
+  - value: 75
+    unit: participants
+    note: older adults (over 65), in addition to the 101 younger adults that `size` counts; the article prints no
+      combined total
+  population:
+    description: 101 first-year undergraduates in Introductory Psychology at McMaster University (mean age 18.75,
+      SD 2.12), screened for no earlier exposure to the topic, and 75 healthy volunteers over 65 from the Baycrest
+      Research Subject Pool (mean age 72.36, SD 5.31; 25 men, 50 women). The older adults had more years of education.
+    age_or_stage: undergraduates; adults over 65
+  context:
+    setting: Laboratory sessions of 5-8 people in Canada, each at their own computer with a headset; 40-60 minutes
+      in all.
+  arms:
+  - id: younger-audio
+    description: 'Undergraduates. Audio only: narration (1375 words) over a blank screen.'
+    size:
+      value: 35
+      unit: participants
+    dose:
+      amount: 9
+      unit: minutes
+      detail: System-paced slide show of 23 slides on the physiology, anatomy, evolution and biochemistry of hunger
+    delivery:
+      grouping: individual
+      role: other
+      basis: stated
+  - id: younger-redundant
+    description: Undergraduates. Narration plus 2-4 bullet points of on-screen text per slide, verbatim to the narration.
+    size:
+      value: 33
+      unit: participants
+    dose:
+      amount: 9
+      unit: minutes
+      detail: System-paced slide show of 23 slides on the physiology, anatomy, evolution and biochemistry of hunger
+    delivery:
+      grouping: individual
+      role: other
+      basis: stated
+  - id: younger-complementary
+    description: Undergraduates. Narration plus images and minimal, non-redundant text.
+    size:
+      value: 33
+      unit: participants
+    dose:
+      amount: 9
+      unit: minutes
+      detail: System-paced slide show of 23 slides on the physiology, anatomy, evolution and biochemistry of hunger
+    delivery:
+      grouping: individual
+      role: other
+      basis: stated
+  - id: older-audio
+    description: 'Adults over 65. Audio only: narration (1375 words) over a blank screen.'
+    size:
+      value: 27
+      unit: participants
+    dose:
+      amount: 9
+      unit: minutes
+      detail: System-paced slide show of 23 slides on the physiology, anatomy, evolution and biochemistry of hunger
+    delivery:
+      grouping: individual
+      role: other
+      basis: stated
+  - id: older-redundant
+    description: Adults over 65. Narration plus 2-4 bullet points of on-screen text per slide, verbatim to the narration.
+    size:
+      value: 24
+      unit: participants
+    dose:
+      amount: 9
+      unit: minutes
+      detail: System-paced slide show of 23 slides on the physiology, anatomy, evolution and biochemistry of hunger
+    delivery:
+      grouping: individual
+      role: other
+      basis: stated
+  - id: older-complementary
+    description: Adults over 65. Narration plus images and minimal, non-redundant text.
+    size:
+      value: 24
+      unit: participants
+    dose:
+      amount: 9
+      unit: minutes
+      detail: System-paced slide show of 23 slides on the physiology, anatomy, evolution and biochemistry of hunger
+    delivery:
+      grouping: individual
+      role: other
+      basis: stated
+comparisons:
+- id: younger-complementary-vs-audio
+  kind: between-groups
+  index_arm: younger-complementary
+  reference_arm: younger-audio
+  description: 'Younger adults: complementary against audio, independent-samples t test, Bonferroni corrected.'
+- id: younger-complementary-vs-redundant
+  kind: between-groups
+  index_arm: younger-complementary
+  reference_arm: younger-redundant
+  description: 'Younger adults: complementary against redundant, independent-samples t test, Bonferroni corrected.'
+- id: younger-redundant-vs-audio
+  kind: between-groups
+  index_arm: younger-redundant
+  reference_arm: younger-audio
+  description: 'Younger adults: redundant against audio, independent-samples t test, Bonferroni corrected.'
+- id: older-complementary-vs-audio
+  kind: between-groups
+  index_arm: older-complementary
+  reference_arm: older-audio
+  description: 'Older adults: complementary against audio, independent-samples t test, Bonferroni corrected.'
+- id: older-complementary-vs-redundant
+  kind: between-groups
+  index_arm: older-complementary
+  reference_arm: older-redundant
+  description: 'Older adults: complementary against redundant, independent-samples t test, Bonferroni corrected.'
+- id: older-redundant-vs-audio
+  kind: between-groups
+  index_arm: older-redundant
+  reference_arm: older-audio
+  description: 'Older adults: redundant against audio, independent-samples t test, Bonferroni corrected.'
+- id: older-redundant-vs-complementary
+  kind: between-groups
+  index_arm: older-redundant
+  reference_arm: older-complementary
+  description: 'Older adults: redundant against complementary, independent-samples t test, Bonferroni corrected.'
+- id: younger-vs-older
+  kind: between-groups
+  index_arm:
+  - younger-audio
+  - younger-redundant
+  - younger-complementary
+  reference_arm:
+  - older-audio
+  - older-redundant
+  - older-complementary
+  description: Main effect of age group, across the three presentation conditions.
+- id: presentation-condition
+  kind: other
+  index_arm:
+  - younger-redundant
+  - younger-complementary
+  - older-redundant
+  - older-complementary
+  reference_arm:
+  - younger-audio
+  - older-audio
+  description: Omnibus test (2 df) of the three presentation conditions across, or in interaction with, age group.
+    The article runs it as one ANOVA term, not as this two-sided contrast; the audio arms are listed as reference
+    because audio only is the baseline design.
+observations:
+- id: comprehension-age-by-condition
+  comparison_ref: presentation-condition
+  outcome:
+    construct: Comprehension of a lesson on hunger
+    source_language: comprehension performance
+    measure: Quiz of 20 four-option multiple-choice questions, 10 on basic retention and 10 on problem transfer,
+      combined
+    scale: mean score on 20 questions
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 9-minute presentation
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.07
+    p_value: '.002'
+    statistic: F(2,170) = 6.22, MSE = 0.19
+    model: 2 (age group) x 3 (presentation condition) factorial ANOVA
+    interpretation: 'The presentation condition had different effects in the two age groups: images were best for
+      younger adults, matching text for older adults.'
+  moderators:
+    reported:
+    - variable: age group
+      relationship: Younger adults scored best with narration plus images; older adults scored best with narration
+        plus the same words on screen.
+      source_quote: The presentation condition had differential effects on the two age groups, F(2,170) = 6.22
+    candidate:
+    - Age-related decline in working memory capacity (offered by the authors; not measured)
+    - More years of education in the older group
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The presentation condition had differential effects on the two age groups, F(2,170) = 6.22, MSE
+    = 0.19, p = 0.002, ηp2 = 0.07.
+  source_location: Results, Comprehension Performance
+- id: comprehension-condition-main
+  comparison_ref: presentation-condition
+  outcome:
+    construct: Comprehension of a lesson on hunger
+    source_language: comprehension performance
+    measure: Quiz of 20 four-option multiple-choice questions, 10 on basic retention and 10 on problem transfer,
+      combined
+    scale: mean score on 20 questions
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 9-minute presentation
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.03
+    p_value: '.08'
+    statistic: F(2,170) = 2.53, MSE = 0.19
+    model: 2 (age group) x 3 (presentation condition) factorial ANOVA
+    interpretation: Not significant across the two age groups together.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: a non-significant main effect of condition F(2,170) = 2.53, MSE = 0.19, p = 0.08., ηp2 = 0.03.
+  source_location: Results, Comprehension Performance
+- id: comprehension-age-main
+  comparison_ref: younger-vs-older
+  outcome:
+    construct: Comprehension of a lesson on hunger
+    source_language: comprehension performance
+    measure: Quiz of 20 four-option multiple-choice questions, 10 on basic retention and 10 on problem transfer,
+      combined
+    scale: mean score on 20 questions
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 9-minute presentation
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.07
+    p_value: <.001
+    statistic: F(1,170) = 13.37, MSE = 0.19
+    model: 2 (age group) x 3 (presentation condition) factorial ANOVA
+    interpretation: Younger adults scored higher.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Younger participants had higher comprehension scores than older participants, supported by a main
+    effect of age, F(1,170) = 13.37, MSE = 0.19, p < 0.001, ηp2 = 0.07.
+  source_location: Results, Comprehension Performance
+- id: comprehension-younger-complementary-vs-audio
+  comparison_ref: younger-complementary-vs-audio
+  outcome:
+    construct: Comprehension of a lesson on hunger
+    source_language: comprehension performance
+    measure: Quiz of 20 four-option multiple-choice questions, 10 on basic retention and 10 on problem transfer,
+      combined
+    scale: mean score on 20 questions
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 9-minute presentation
+  result:
+    measure_type: cohens_d
+    estimate: 0.35
+    p_value: '.01'
+    statistic: t(66) = -2.87
+    model: Independent-samples t test, Bonferroni corrected
+    descriptives: No means printed; n = 33 and 35
+    note: The article prints the t value with a sign that follows its own order of subtraction and d without one;
+      d is positive for the index arm, as the article words the direction. The printed d does not fit the printed
+      t and group sizes; it is recorded as printed and not corrected.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The article prints no comprehension means or SDs (Figure 1 only).
+  source_quote: which were both worse than the Complementary condition [t(64) = –2.53, p = 0.01, d = 0.64 and t(66)
+    = –2.87, p = 0.01, d = 0.35, respectively].
+  source_location: Results, Comprehension Performance
+- id: comprehension-younger-complementary-vs-redundant
+  comparison_ref: younger-complementary-vs-redundant
+  outcome:
+    construct: Comprehension of a lesson on hunger
+    source_language: comprehension performance
+    measure: Quiz of 20 four-option multiple-choice questions, 10 on basic retention and 10 on problem transfer,
+      combined
+    scale: mean score on 20 questions
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 9-minute presentation
+  result:
+    measure_type: cohens_d
+    estimate: 0.64
+    p_value: '.01'
+    statistic: t(64) = -2.53
+    model: Independent-samples t test, Bonferroni corrected
+    descriptives: No means printed; n = 33 and 33
+    note: The article prints the t value with a sign that follows its own order of subtraction and d without one;
+      d is positive for the index arm, as the article words the direction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The article prints no comprehension means or SDs (Figure 1 only).
+  source_quote: which were both worse than the Complementary condition [t(64) = –2.53, p = 0.01, d = 0.64 and t(66)
+    = –2.87, p = 0.01, d = 0.35, respectively].
+  source_location: Results, Comprehension Performance
+- id: comprehension-younger-redundant-vs-audio
+  comparison_ref: younger-redundant-vs-audio
+  outcome:
+    construct: Comprehension of a lesson on hunger
+    source_language: comprehension performance
+    measure: Quiz of 20 four-option multiple-choice questions, 10 on basic retention and 10 on problem transfer,
+      combined
+    scale: mean score on 20 questions
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 9-minute presentation
+  result:
+    measure_type: other
+    p_value: '.95'
+    statistic: t(66) = 0.06
+    model: Independent-samples t test, Bonferroni corrected
+    interpretation: No difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The article prints no comprehension means or SDs (Figure 1 only).
+  source_quote: There was no difference between the Redundant and Audio conditions [t(66) = 0.06, p = 0.95]
+  source_location: Results, Comprehension Performance
+- id: comprehension-older-redundant-vs-audio
+  comparison_ref: older-redundant-vs-audio
+  outcome:
+    construct: Comprehension of a lesson on hunger
+    source_language: comprehension performance
+    measure: Quiz of 20 four-option multiple-choice questions, 10 on basic retention and 10 on problem transfer,
+      combined
+    scale: mean score on 20 questions
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 9-minute presentation
+  result:
+    measure_type: cohens_d
+    estimate: 0.83
+    p_value: '.01'
+    statistic: t(49) = -2.8
+    model: Independent-samples t test, Bonferroni corrected
+    descriptives: No means printed; n = 24 and 27
+    note: The article prints the t value with a sign that follows its own order of subtraction and d without one;
+      d is positive for the index arm, as the article words the direction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The article prints no comprehension means or SDs (Figure 1 only).
+  source_quote: which were both worse than the Redundant condition [t(46) = 2.51, p = 0.02, d = 0.76 and t(49) =
+    –2.8, p = 0.01, d = 0.83, respectively].
+  source_location: Results, Comprehension Performance
+- id: comprehension-older-redundant-vs-complementary
+  comparison_ref: older-redundant-vs-complementary
+  outcome:
+    construct: Comprehension of a lesson on hunger
+    source_language: comprehension performance
+    measure: Quiz of 20 four-option multiple-choice questions, 10 on basic retention and 10 on problem transfer,
+      combined
+    scale: mean score on 20 questions
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 9-minute presentation
+  result:
+    measure_type: cohens_d
+    estimate: 0.76
+    p_value: '.02'
+    statistic: t(46) = 2.51
+    model: Independent-samples t test, Bonferroni corrected
+    descriptives: No means printed; n = 24 and 24
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The article prints no comprehension means or SDs (Figure 1 only).
+  source_quote: which were both worse than the Redundant condition [t(46) = 2.51, p = 0.02, d = 0.76 and t(49) =
+    –2.8, p = 0.01, d = 0.83, respectively].
+  source_location: Results, Comprehension Performance
+- id: comprehension-older-complementary-vs-audio
+  comparison_ref: older-complementary-vs-audio
+  outcome:
+    construct: Comprehension of a lesson on hunger
+    source_language: comprehension performance
+    measure: Quiz of 20 four-option multiple-choice questions, 10 on basic retention and 10 on problem transfer,
+      combined
+    scale: mean score on 20 questions
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 9-minute presentation
+  result:
+    measure_type: other
+    p_value: '.89'
+    statistic: t(64) = -0.15
+    model: Independent-samples t test, Bonferroni corrected
+    interpretation: No difference.
+    note: The article prints 64 degrees of freedom, although the two groups are 24 and 27 people and its other test
+      against the older audio group has 49.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The article prints no comprehension means or SDs (Figure 1 only).
+  source_quote: There was no difference between the Complementary and Audio conditions [t(64) = –0.15, p = 0.89]
+  source_location: Results, Comprehension Performance
+- id: comprehension-by-question-type
+  comparison_ref: presentation-condition
+  outcome:
+    construct: Condition effect on retention questions against transfer questions
+    source_language: comprehension scores between basic retention and problem-transfer questions
+    measure: 10 basic-retention and 10 problem-transfer multiple-choice questions
+    scale: score by question type
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the 9-minute presentation
+  result:
+    measure_type: other
+    interpretation: No differences among conditions between the two question types, so the article combines them.
+      No statistic is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Preliminary analyses found no differences among conditions (across both age groups) in comprehension
+    scores between basic retention and problem-transfer questions; we therefore collapsed across question type.
+  source_location: Results, Comprehension Performance
+- id: understanding-condition-main
+  comparison_ref: presentation-condition
+  outcome:
+    construct: Perceived understanding
+    source_language: perceived understanding
+    measure: 'One statement: "I found that the presentation style helped me to understand the lecture material"'
+    scale: four-point agreement scale (1 = absolutely disagree, 4 = absolutely agree)
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, straight after the comprehension quiz
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.3
+    p_value: <.001
+    statistic: F(2,170) = 36.62, MSE = 0.42
+    model: 2 (age group) x 3 (presentation condition) factorial ANOVA
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: 'main effect of condition: F(2,170) = 36.62, MSE = 0.42, p < 0.001, ηp2 = 0.30'
+  source_location: Results, Perceived Understanding
+- id: understanding-age-by-condition
+  comparison_ref: presentation-condition
+  outcome:
+    construct: Perceived understanding
+    source_language: perceived understanding
+    measure: 'One statement: "I found that the presentation style helped me to understand the lecture material"'
+    scale: four-point agreement scale (1 = absolutely disagree, 4 = absolutely agree)
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, straight after the comprehension quiz
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.04
+    p_value: '.03'
+    statistic: F(2,170) = 3.61, MSE = 0.42
+    model: 2 (age group) x 3 (presentation condition) factorial ANOVA
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: 'age × condition interaction: F(2,170) = 3.61, MSE = 0.42, p = 0.03, ηp2 = 0.04'
+  source_location: Results, Perceived Understanding
+- id: understanding-younger-redundant-vs-audio
+  comparison_ref: younger-redundant-vs-audio
+  outcome:
+    construct: Perceived understanding
+    source_language: perceived understanding
+    measure: 'One statement: "I found that the presentation style helped me to understand the lecture material"'
+    scale: four-point agreement scale (1 = absolutely disagree, 4 = absolutely agree)
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, straight after the comprehension quiz
+  result:
+    measure_type: cohens_d
+    estimate: 1.06
+    p_value: <.001
+    statistic: t(66) = -4.4
+    model: Independent-samples t test, Bonferroni corrected
+    descriptives: No means printed
+    note: The article prints the t value with a sign that follows its own order of subtraction and d without one;
+      d is positive for the index arm, as the article words the direction. Rated higher although comprehension did
+      not differ.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Redundant vs. Audio, t(66) = –4.4, p < 0.001, d = 1.06
+  source_location: Results, Perceived Understanding
+- id: understanding-younger-complementary-vs-audio
+  comparison_ref: younger-complementary-vs-audio
+  outcome:
+    construct: Perceived understanding
+    source_language: perceived understanding
+    measure: 'One statement: "I found that the presentation style helped me to understand the lecture material"'
+    scale: four-point agreement scale (1 = absolutely disagree, 4 = absolutely agree)
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, straight after the comprehension quiz
+  result:
+    measure_type: cohens_d
+    estimate: 1.61
+    p_value: <.001
+    statistic: t(66) = -6.69
+    model: Independent-samples t test, Bonferroni corrected
+    descriptives: No means printed
+    note: The article prints the t value with a sign that follows its own order of subtraction and d without one;
+      d is positive for the index arm, as the article words the direction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Complementary vs. Audio, t(66) = –6.69, p < 0.001, d = 1.61
+  source_location: Results, Perceived Understanding
+- id: understanding-older-complementary-vs-redundant
+  comparison_ref: older-complementary-vs-redundant
+  outcome:
+    construct: Perceived understanding
+    source_language: perceived understanding
+    measure: 'One statement: "I found that the presentation style helped me to understand the lecture material"'
+    scale: four-point agreement scale (1 = absolutely disagree, 4 = absolutely agree)
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, straight after the comprehension quiz
+  result:
+    measure_type: cohens_d
+    estimate: 1.58
+    p_value: <.001
+    statistic: t(46) = -5.47
+    model: Independent-samples t test, Bonferroni corrected
+    descriptives: No means printed
+    note: The article prints the t value with a sign that follows its own order of subtraction and d without one;
+      d is positive for the index arm, as the article words the direction. Older adults rated images as more helpful
+      than matching text, though they learned more with matching text.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Complementary vs. Redundant, t(46) = –5.47, p < 0.001, d = 1.58
+  source_location: Results, Perceived Understanding
+- id: understanding-older-complementary-vs-audio
+  comparison_ref: older-complementary-vs-audio
+  outcome:
+    construct: Perceived understanding
+    source_language: perceived understanding
+    measure: 'One statement: "I found that the presentation style helped me to understand the lecture material"'
+    scale: four-point agreement scale (1 = absolutely disagree, 4 = absolutely agree)
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, straight after the comprehension quiz
+  result:
+    measure_type: cohens_d
+    estimate: 1.66
+    p_value: <.001
+    statistic: t(49) = -5.57
+    model: Independent-samples t test, Bonferroni corrected
+    descriptives: No means printed
+    note: The article prints the t value with a sign that follows its own order of subtraction and d without one;
+      d is positive for the index arm, as the article words the direction.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Complementary vs. Audio, t(49) = –5.57, p < 0.001, d = 1.66
+  source_location: Results, Perceived Understanding
+- id: understanding-comprehension-correlation
+  arm_ref:
+  - younger-audio
+  - younger-redundant
+  - younger-complementary
+  - older-audio
+  - older-redundant
+  - older-complementary
+  outcome:
+    construct: Relation between perceived understanding and comprehension
+    source_language: relation between subjective and objective measures of understanding
+    measure: Spearman correlation of the understanding rating with the quiz score
+    scale: Spearman r
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: same session, straight after the comprehension quiz
+  result:
+    measure_type: correlation
+    bound:
+      operator: <
+      value: 0.146
+    interpretation: Not significant in either age group.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Spearman correlations revealed no significant relation between subjective and objective measures
+    of understanding for both age groups (r < 0.146).
+  source_location: Results, Perceived Understanding
+not_yet_extracted:
+- Interest, engagement and difficulty ratings (Table 2, means with SEs, and their ANOVAs and t tests).
+- 'Main effect of age on perceived understanding: F(1,170) = 11.08, p = 0.001, partial eta squared 0.06.'
+- Correlations of computer use with comprehension and perception (all rs < 0.2, not significant).

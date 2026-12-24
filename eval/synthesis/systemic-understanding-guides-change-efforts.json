@@ -109,6 +109,66 @@
           "~"
         ]
       ]
+    },
+    {
+      "hub": "behavior-change-requires-all-sc-levels-active-learning",
+      "question": "Does training or supporting staff change practice and results when the organisation around them stays the same?",
+      "members": [
+        [
+          "gp-training-alone-no-patient-outcome-improvement",
+          "+"
+        ],
+        [
+          "quality-assurance-moderates-supervision-effect",
+          "+"
+        ],
+        [
+          "facilitation-alone-insufficient-for-uptake",
+          "+"
+        ],
+        [
+          "guidance-development-instruments-insufficient-alone",
+          "+"
+        ],
+        [
+          "resource-mismatch-and-support-discontinuity-constrain-transfer",
+          "+"
+        ],
+        [
+          "roleplay-physician-training-hba1c-control-6-months",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "chicago-turnaround-elementary-test-score-gains-gradual",
+      "question": "Does reforming the whole school at once raise achievement over similar schools?",
+      "members": [
+        [
+          "turnnj-significant-math-gains-persist-four-years",
+          "+"
+        ],
+        [
+          "perry-street-quasi-experimental-achievement-gains",
+          "+"
+        ],
+        [
+          "ccspp-math-gains-0-point-06-sd",
+          "+"
+        ],
+        [
+          "aps-turnaround-math-gains-targeted-schools",
+          "~"
+        ],
+        [
+          "csr-award-no-larger-achievement-growth-five-years",
+          "-"
+        ],
+        [
+          "annenberg-no-significant-achievement-gain-differences",
+          "-"
+        ]
+      ]
     }
   ]
 }

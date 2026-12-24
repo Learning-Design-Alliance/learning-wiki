@@ -63,8 +63,9 @@ Sensitivity analysis in the same randomized study restricted to "the 28 students
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — the general claim this finding bears on, with the studies behind it
 - [Exam scores differed across the four chief-complaint topics, with chest pain scoring statistically higher than the other three](cp-topic-scores-higher-on-em-clerkship-exam.md) — related
 - [Students rated the flipped clerkship 3.48 of 5 as a learning tool and their shift-focusing ability 2.66 of 4](flipped-clerkship-student-ratings-3-48-of-5.md) — related
 - [Nearly one third of students (31.1%) reported being unable to adhere to the flipped-clerkship protocol](third-of-students-unable-to-adhere-flipped-protocol.md) — related

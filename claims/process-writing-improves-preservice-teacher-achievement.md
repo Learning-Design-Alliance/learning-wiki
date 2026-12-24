@@ -43,8 +43,9 @@ A quasi-experiment in which one intact classroom (N=35) received process oriente
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Preservice primary school teachers hold favorable opinions of process oriented writing activities](preservice-teachers-favorable-opinions-process-writing.md) — related
 - [Process oriented writing activities improve the attitudes of preservice primary school teachers toward writing](process-writing-improves-preservice-teacher-attitude.md) — related
 - [At post-test, the multiple intelligences group significantly outperformed the traditionally instructed control group on the writing test](mi-group-outperformed-control-post-test-writing.md) — related

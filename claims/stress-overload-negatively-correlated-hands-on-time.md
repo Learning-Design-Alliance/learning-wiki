@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: Table 2 
 - [Affect Regulation](../learner-variables/affect-regulation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [In a systematic review of 20 healthcare simulation studies, 11 found poorer performance under stress, eight found no significant difference and one found better performance](high-stress-simulation-impairs-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Task-focusing stress-coping instruction did not significantly improve CPR performance measures](task-focusing-instruction-no-significant-performance-gain.md) — related
 - [A brief task-focusing stress-coping instruction slightly lowered overall self-reported stress/overload in a simulated CPR trial, but no reliable difference was detected at any single time point](task-focusing-instruction-reduces-cpr-stress.md) — related
 - [More leadership statements are associated with earlier CPR start and more hands-on time, but the stress-coping instruction did not increase leadership statements](leadership-statements-associated-cpr-performance.md) — related

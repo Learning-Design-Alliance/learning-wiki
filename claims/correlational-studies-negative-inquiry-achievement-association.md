@@ -43,8 +43,9 @@ The commentary's review of correlational analyses of TIMSS and PISA data across 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups](student-centred-methods-outperform-teacher-centred.md) — the general claim this finding bears on, with the studies behind it
 - [Previous research found a meaningful correlation between countries' mean engagement and mean performance on large-scale international assessments, motivating validity questions about aggregated scores](engagement-performance-correlation-countries.md) — related
 - [In an analysis of PISA 2015, highly student-driven inquiry, especially investigation activities, was the dimension of inquiry least often associated with high science achievement](student-led-inquiry-least-effective-instructional-element.md) — possibly the same claim (merge candidate)
 - [PISA-based observational analyses consistently find a negative relationship between student-reported teacher feedback and achievement, likely because lower-competence students receive feedback more frequently](pisa-negative-feedback-achievement-association.md) — related

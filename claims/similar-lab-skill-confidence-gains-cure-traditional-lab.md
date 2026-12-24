@@ -43,8 +43,9 @@ Meeting report summarizes Rowland and colleagues (2012), who compared student ou
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CUREs develop students' critical thinking, experimental design, and quantitative analysis skills and provide a more inclusive research environment](cures-develop-skills-inclusive-environment.md) — the general claim this finding bears on, with the studies behind it
 - [Only CURE students showed progress in views of science as creative and process based](cure-only-gains-creative-process-views-nature-of-science.md) — related
 - [The LCAS collaboration scale does not differentiate CURE students from traditional lab students](lcas-collaboration-no-group-difference.md) — related
 - [The LCAS iteration scale differentiates CURE students from traditional lab students with a medium effect](lcas-iteration-differentiates-cures.md) — related

@@ -44,8 +44,9 @@ Randomized controlled trial of 42 fifth-semester nursing students randomized to 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In ten randomised trials with nursing students, serious games have a very large average effect on clinical skill that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — the general claim this finding bears on, with the studies behind it
 - [BAM game group achieved higher burn-assessment knowledge scores than the feedback lecture group](bam-game-higher-burn-assessment-knowledge.md) — related
 - [A burn assessment game gave nursing students higher OSCE skill ranks than feedback lectures at eight of ten stations, and at all ten after adjustment for student characteristics](bam-game-station-level-skill-advantage.md) — related
 - [Playing the KOP serious game increased primary-outcome knowledge more in the intervention group than in the control group (adjusted contrast P<.001, η²=0.235)](kop-knowledge-gain-cluster-rct.md) — related

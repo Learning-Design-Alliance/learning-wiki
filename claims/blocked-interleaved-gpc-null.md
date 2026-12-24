@@ -43,10 +43,10 @@ In McMurray et al.'s (2019) study, first-grade students practiced GPCs either bl
 
 ## Discussion
 
-
 ## Related Claims
-- [Interleaved mathematics assignments nearly doubled final test performance compared with blocked assignments in seventh grade (72% vs. 38%, d = 1.05)](interleaved-math-practice-nearly-doubles-test-scores.md) — related
+
+- [Interleaved practice yields lasting learning effects at delayed posttests in spelling and second-language grammar](interleaving-lasting-learning-delayed-posttests.md) — the general claim this finding bears on, with the studies behind it
+- [Interleaved mathematics assignments nearly doubled final test performance compared with blocked assignments in seventh grade (72% vs. 38%, d = 1.05)](interleaved-practice-doubled-delayed-test-scores-grade7.md) — related
 - [Mostly interleaved mathematics practice outscored mostly blocked practice on an unannounced delayed test in a large cluster randomized classroom trial](interleaved-practice-beats-blocked-delayed-test-rohrer-2019.md) — related
 - [Interleaving is especially useful for inductive, subtle pattern learning without a clear verbal rule, but can equal or exceed blocking in rule-based domains too](interleaving-rule-based-learning-boundary.md) — a broader claim this one bears on
 - [High-variability example words improve GPC learning in first graders](high-variability-examples-improve-gpc-learning.md) — related
-- [Interleaved mathematics practice nearly doubled delayed test scores compared with blocked practice in a grade 7 classroom experiment using superficially dissimilar problems](interleaved-practice-doubled-delayed-test-scores-grade7.md) — related

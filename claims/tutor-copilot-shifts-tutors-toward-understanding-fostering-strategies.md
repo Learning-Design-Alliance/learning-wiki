@@ -63,8 +63,9 @@ Alternative analysis of the same classified messages, using z-scored log odds th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Automated feedback emails raise instructors' uptake of student contributions slightly, by about 7% of the control mean](automated-feedback-improves-teacher-uptake.md) — the general claim this finding bears on, with the studies behind it
 - [Tutor Copilot Raises Exit Ticket Mastery 4Pp](tutor-copilot-raises-exit-ticket-mastery-4pp.md)
 - [Tutor CoPilot's benefit is largest for lower-rated and less-experienced tutors (9 p.p. and 7 p.p.), diminishing as tutor effectiveness increases](tutor-copilot-benefits-concentrated-among-lower-rated-tutors.md) — related
 - [Tutors perceive Tutor CoPilot as helpful for on-the-spot explanations but flag suggestions that are not grade-level appropriate and 'too smart'](tutors-perceive-tutor-copilot-helpful-but-grade-level-issues.md) — related

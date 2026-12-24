@@ -44,11 +44,14 @@ A quasi-experimental comparison with gifted 5th graders in a private school (n =
 
 ## Discussion
 
-
 ## Learner Variables
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Students in the Level 1 and 2 programs scored somewhat higher in academic performance than controls (d = 0.38), with negligible differences in autonomy and personal growth](gift-combined-experimental-vs-control.md) — the general claim this finding bears on, with the studies behind it
+
+- [Teacher PD on differentiated instruction produced a small significant positive effect on mathematics achievement growth in Year 1 (β = 0.15, p = .007)](pd-differentiation-year1-positive-growth-effect.md) — the general claim this finding bears on, with the studies behind it
 - [The differentiation approach, designed for gifted students, also significantly increased mathematics achievement of non-gifted students.](differentiation-approach-benefits-non-gifted-students.md) — related
 - [Gifted 6th graders taught with a new differentiation approach outscored a small comparison group taught with the Program for Noticing Individual Skills in mathematics](differentiation-approach-beats-pnis-gifted-achievement.md) — related
 - [Gifted 5th graders taught with a new differentiation approach outscored a comparison group taught with the Purdue model on a ratio and proportion test](differentiation-approach-beats-purdue-model-gifted.md) — related

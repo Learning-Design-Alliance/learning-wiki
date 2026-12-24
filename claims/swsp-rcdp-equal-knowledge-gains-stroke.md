@@ -43,8 +43,11 @@ Randomized controlled trial of 134 fourth-year nursing students randomly assigne
 
 ## Discussion
 
-
 ## Related Claims
+
+- [RCDP training yields significantly higher immediate post-training forceps operation scores than traditional teaching among G&O residents](rcdp-higher-immediate-forceps-scores.md) — the general claim this finding bears on, with the studies behind it
+
+- [Neither RCDP nor TRD is meaningfully better than the other for improving teamwork knowledge or team performance in interprofessional pediatric emergency department simulation training](rcdp-vs-trd-no-meaningful-difference.md) — the general claim this finding bears on, with the studies behind it
 - [Observing a stroke-care simulation produces knowledge gains equal to acting in it, with no statistical difference between roles](observer-role-equal-knowledge-gains-simulation.md) — related
 - [Students rate RCDP higher than SWSP on the Simulation Design Scale overall, including the support and problem-solving factors](rcdp-higher-simulation-design-scale.md) — related
 - [Knowledge test scores rose from pre-test median 6 to post-test median 8 after RCDP-within-TeamSTEPPS interprofessional simulation, in one uncontrolled pre-post study](ipstar-mcq-knowledge-gain.md) — related

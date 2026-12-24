@@ -43,8 +43,9 @@ Controlled laboratory experiment: 90 participants learned two interfering word-p
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Sleep in the retention interval after learning reduces forgetting of declarative memories compared with wakefulness](sleep-after-learning-reduces-forgetting.md) — the general claim this finding bears on, with the studies behind it
 - [Delayed recall tested in the morning versus evening showed no circadian differences in memory performance, while both showed substantial retroactive interference](no-circadian-effects-delayed-recall.md) — related
 - [Retention of a single noninterfering word-pair list was high and did not differ between sleep and wake conditions, suggesting ceiling effects](single-list-retention-ceiling-sleep-wake.md) — related
 - [With weak encoding and no retroactive interference (A-B, C-D), sleep enhanced retention of both lists to a similar extent; with intense encoding, no sleep benefit appeared for either list](sleep-benefit-weak-encoding-ab-cd.md) — related

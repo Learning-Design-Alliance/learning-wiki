@@ -37,7 +37,7 @@ Tsvetomila Mihaylova, Evanfiya Logacheva, Arto Hellas, Jing Fan, Francisco Castr
 
 `q2 · i?` · `causal · r2`
 
-Observational analysis of assignment–user pairs from an online introductory Web Development course, using linear mixed-effects models on log-transformed time with random intercepts and slopes for students and exercises. Fixed effects: Single-Issue β=−0.214, Diagnostic β=−0.194, General β=−0.122 versus No Feedback.
+Analysis of assignment–user pairs from an online introductory Web Development course, with feedback type assigned at random for each assignment a student attempted, using linear mixed-effects models on log-transformed time with random intercepts and slopes for students and exercises. Fixed effects: Single-Issue β=−0.214, Diagnostic β=−0.194, General β=−0.122 versus No Feedback.
 
 > "All hint types were associated with a reduction in completion time relative to the No Feedback baseline. The largest average reduction was observed for Single-Issue Feedback (β=−0.214), followed by Diagnostic Feedback (β=−0.194) and General Feedback (β=−0.122)."
 

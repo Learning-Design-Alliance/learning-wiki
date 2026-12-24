@@ -31,7 +31,7 @@ sources:
 # Memory Consolidation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 59 claims (28 for, 27 mixed, 4 against) · 80 studies (51 causal, 13 quant-synthesis, 12 review, 3 associational, 1 theoretical), `q1`–`q4` · 24 of 80 report an effect size · 48 claims rest on one study
+> **Evidence** · 64 claims (33 for, 27 mixed, 4 against) · 87 studies (54 causal, 15 quant-synthesis, 14 review, 3 associational, 1 theoretical), `q1`–`q4` · 26 of 87 report an effect size · 51 claims rest on one study
 
 ## Conditional relationship
 
@@ -128,6 +128,13 @@ Learners, tasks and horizons differ across these claims (young adults on word li
 - *Does an advantage measured at the end of instruction still hold on a delayed, unaided test?* [Immediate task success does not establish learning that persists without AI support](../claims/immediate-performance-not-evidence-of-independent-learning.md) [+W]
 - *Does what happens in the hours after learning, such as a bout of exercise, change how much is remembered later?* [The timing of acute exercise relative to learning modulates memory consolidation](../claims/acute-exercise-timing-memory.md) [~S]
 - *Is a learner's sense of having learned something a safe guide to whether it will last?* [Fluent Illusions Mislead Self Assessment](../claims/fluent-illusions-mislead-self-assessment.md) [+M]
+- *Do learners remember more when they sleep soon after studying than when they stay awake?* [Sleep in the retention interval after learning reduces forgetting of declarative memories compared with wakefulness](../claims/sleep-after-learning-reduces-forgetting.md) [+M]
+- *Do skills learned in training fade within months if they are not used?* [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](../claims/substantial-skill-loss-with-nonuse.md) [+M]
+- *Do refreshers or regular use after training keep a skill from fading?* [Task exposure during the retention interval mitigates procedural skill loss](../claims/intervening-performance-opportunities-mitigate-decay.md) [+W]
+- *Does practising past the point of getting it right make learning last longer?* [In one 1929 experiment described in a review, learners given extra study trials after mastery recalled more after a delay, and more so with more extra trials](../claims/overlearning-improves-long-term-retention.md) [+W]
+- *After corrective feedback, are errors learners were sure of more likely to be put right than ones they were unsure of?* [High-confidence errors are more likely than low-confidence errors to be corrected on a later test after feedback.](../claims/high-confidence-errors-improve-retention.md) [+S]
+- *Early in learning a movement sequence, do the gains come during short rest breaks, and are they more than recovery from fatigue?* [Performance improvements during early motor skill learning occur predominantly during short rest periods (micro-offline gains), replicated in a large crowdsourced sample and in a laboratory study](../claims/micro-offline-gains-replicated-crowdsourced.md) [+M]
+- *Does spreading study or practice over sessions improve later retention more than massing the same amount of it?* [Spaced Practice Improves Retention](../claims/spaced-practice-improves-retention.md) [+S]
 
 ## Further evidence, not yet read against this model
 
@@ -181,7 +188,7 @@ End-of-session performance, delayed recall, use in later tasks and use in the se
 - [Gesture-enacted L2 vocabulary learning yields significantly better memory and more sustained retention than non-gesture learning, lasting 2–6 months](../claims/gesture-learning-sustained-l2-retention.md) [~W]
 - [The knowledge benefit of IVR simulation was significant immediately after the intervention but not at later follow-up, though the two did not differ significantly](../claims/ivr-knowledge-gains-attenuate-at-follow-up.md) [~W]
 - [Family medicine residents given a supervised hands-on booster made fewer life-supporting skill errors at follow-up than the video-booster and control groups combined](../claims/hands-on-booster-fewer-life-supporting-errors.md) [+W]
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](../claims/cpr-skills-decay-3-6-months.md) [+W]
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](../claims/cpr-skills-decay-3-6-months.md) [+W]
 - [Compression depth and ventilated volume declined over twelve months in nursing students without monthly VAM practice, and differed from those who practised monthly](../claims/monthly-practice-depth-volume-decline.md) [+W]
 - [Outcomes measured immediately after the intervention show larger ITS effects than end-of-year measurement](../claims/its-larger-effects-immediate-measurement.md) [~W]
 - [A single two-hour EBM literature searching workshop did not significantly improve medical students' overall EBM literature searching skills at one week (10.51 vs. 10.50, P=0.99)](../claims/single-workshop-no-literature-searching-gain.md) [+W]

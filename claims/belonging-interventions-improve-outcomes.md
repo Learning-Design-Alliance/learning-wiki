@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Belonging Interventions Improve Outcomes
+title: "Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong"
 status: review
 generated:
   by: claude/unspecified
@@ -8,7 +8,6 @@ generated:
 id: belonging-interventions-improve-outcomes
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-12-04
 sources:
   - id: walton-cohen-2011
     resource: "https://doi.org/10.1126/science.1198364"
@@ -30,11 +29,11 @@ sources:
     rigour: 3
 ---
 
-# Belonging Interventions Improve Outcomes
+# Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r3` · `q3`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 Brief, targeted interventions that address students' doubts about whether they belong in school can improve academic outcomes, particularly during transitions and for students from groups subject to negative stereotypes about their ability.
 
@@ -65,7 +64,7 @@ A team-science randomized experiment with 26,911 incoming students at 22 diverse
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a brief intervention that frames doubts about belonging as common and temporary improve learners' persistence and grades, and for whom?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (3 causal, 2 design, 1 review), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a brief intervention that frames doubts about belonging as common and temporary improve learners' persistence and grades, and for whom?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **10 distinct studies** (6 causal, 2 design, 2 review), `q2`–`q3`, 3 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -75,6 +74,10 @@ A team-science randomized experiment with 26,911 incoming students at 22 diverse
 | [Norberg 2025](https://doi.org/10.1007/978-3-031-98465-5_24) | q2 · design · r2 | i? | [A single 30-minute session co-authoring math word problems with AMPT significantly increas](ampt-session-increased-math-belonging.md) (supports); [After the AMPT co-authoring session, attitudes towards mathematics other than sense of bel](ampt-other-attitudes-unchanged.md) (qualifies) |
 | Harris 2023 | q2 · design · r3 | i? | [Instructional practices aligned to the Belonging MDP were associated with significant decl](belonging-mdp-reduces-effort-and-threat-perceptions.md) (supports) |
 | Hernández 2024 | q2 · review · r1 | i? | [In one study summarised in a policy brief, students and teachers who learned their commona](getting-to-know-you-surveys-commonalities-gap-closure.md) (supports) |
+| [Murphy 2020](https://doi.org/10.1126/sciadv.aba4677) | q3 · causal · r3 | i1; i0 | [The customized belonging intervention increased socially disadvantaged students' continuou](customized-belonging-intervention-persistence-gains.md) (supports) |
+| [Yeager DS 2016](https://doi.org/10.1073/pnas.1524360113) | q3 · causal · r2 | i1; i? | [A prematriculation social belonging intervention raised first-year full-time enrollment am](prematriculation-belonging-raised-charter-graduate-enrollment.md) (supports) |
+| [Harackiewicz Judith M. 2018](https://doi.org/10.1146/annurev-psych-122216-011725) | q3 · review · r2 | i? | [Social belonging interventions improve enrollment, persistence, and GPA for disadvantaged ](social-belonging-intervention-college-outcomes.md) (supports) |
+| [Walton 2007](https://doi.org/10.1037/0022-3514.92.1.82) | q3 · causal · r1 | i3 | [An intervention normalizing doubts about social belonging raised Black students' post-inte](belonging-intervention-raises-black-students-fit.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

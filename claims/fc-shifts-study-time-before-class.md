@@ -43,8 +43,9 @@ Fill-in-the-blank questionnaire on out-of-class learning time, compared with ind
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped-classroom students reported more burden and pressure and spent more preparation time than lecture-based students](flipped-classroom-burden-pressure-preparation-time.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped classroom shifted learning time to before class without increasing post-class time](flipped-preclass-time-more-postclass-similar.md) — related
 - [Time spent preparing for the exam did not differ significantly between flipped classroom and lecture-based students](flipped-classroom-no-study-hours-difference.md) — related
 - [TCLEBL shifted extracurricular time toward pre-class preparation, with significantly less post-class review and writing time and no difference in total time](tclebl-time-reallocation-no-total-difference.md) — related

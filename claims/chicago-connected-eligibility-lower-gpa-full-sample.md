@@ -48,6 +48,8 @@ OLS models predicting fall 2020 GPA as a function of eligibility in the full ana
 
 ## Related Claims
 
+- [In a large randomised evaluation in Peru, giving pupils many more laptops has no measurable effect on mathematics or language scores](olpc-randomized-hardware-null-no-score-effect.md) — the general claim this finding bears on, with the studies behind it
+
 - [Among eligible students, Chicago Connected participation increased remote learning engagement for high pre-pandemic GPA students but decreased it for low pre-pandemic GPA students](chicago-connected-participation-heterogeneous-engagement-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Chicago Connected eligibility was associated with higher fall 2020 engagement for high pre-pandemic GPA students but lower engagement for low pre-pandemic GPA students](chicago-connected-eligibility-heterogeneous-engagement-effects.md) — related
 - [Chicago Connected participation was associated with higher fall 2020 and spring 2021 GPAs for high pre-pandemic GPA students and lower GPAs for low pre-pandemic GPA students](chicago-connected-participation-heterogeneous-gpa-effects.md) — related

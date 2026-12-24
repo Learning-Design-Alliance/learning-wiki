@@ -43,8 +43,9 @@ Log analysis of 7670 peer feedback instances from 433 students in a semester-lon
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Only 39% of learners used blueprinted feedback to direct further learning, and usefulness ratings declined through the course](low-use-declining-usefulness-blueprinted-feedback.md) — the general claim this finding bears on, with the studies behind it
 - [AI-led assistance in prior work tended to be more descriptive and lacked specific, actionable suggestions compared to peer feedback](ai-led-assistance-more-descriptive-than-peer-feedback.md) — related
 - [Less accurate, less complete, or less positively worded AI assistance was more likely to prompt revision, with small-to-medium effect sizes](ai-assistance-characteristics-predict-uptake.md) — related
 - [When EFL learners revised their writing after chatbot feedback, the revision repaired at least one error about 69% of the time](penny-feedback-successful-uptake.md) — related

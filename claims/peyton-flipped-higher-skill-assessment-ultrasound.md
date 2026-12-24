@@ -43,8 +43,9 @@ Randomized comparison of 66 residents split into control (n = 33) and observatio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peyton’s 4-step teaching approach produces small-to-moderately better procedural skill performance than standard teaching at post-acquisition testing](peyton-four-step-post-acquisition-skill-acquisition.md) — the general claim this finding bears on, with the studies behind it
 - [Imaging-related residents score higher on practical ultrasound scanning than non-imaging residents](imaging-residents-higher-scan-scores.md) — related
 - [The combined Peyton's four-step and flipped classroom intervention produced higher clinical case analysis scores than traditional teaching](peyton-flipped-higher-case-analysis-scores.md) — related
 - [Residents in the Peyton's four-step and flipped classroom group reported greater improvement in learning interest than control group residents](peyton-flipped-greater-learning-interest.md) — related

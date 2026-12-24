@@ -37,6 +37,54 @@
         [
           "stem-plc-research-methodological-rigor-weak",
           "~"
+        ],
+        [
+          "pyramid-model-coaching-communities-of-practice-teaching-practices",
+          "+"
+        ],
+        [
+          "otpd-community-practice-math-discourse-language",
+          "+"
+        ],
+        [
+          "team-pd-teaching-approach-shift",
+          "~"
+        ],
+        [
+          "retrospective-gis-perception-shifts-toward-guided-inquiry",
+          "+"
+        ],
+        [
+          "learning-occurs-without-pd-intention",
+          "+"
+        ],
+        [
+          "chrsi-teachers-oriented-toward-supportive-practices",
+          "~"
+        ],
+        [
+          "tsg-school-facilitator-fidelity-88-percent-variable",
+          "+"
+        ],
+        [
+          "resource-kit-lesson-study-improves-teacher-fraction-knowledge-facets",
+          "+"
+        ],
+        [
+          "networking-opportunities-greatest-instructional-influence",
+          "+"
+        ],
+        [
+          "peer-support-participant-benefits-student-outcomes-rare",
+          "+"
+        ],
+        [
+          "physics-faculty-learning-community-ai-workshop-series",
+          "~"
+        ],
+        [
+          "mfas-no-opfam-observation-effect",
+          "-"
         ]
       ]
     },
@@ -97,6 +145,18 @@
         [
           "web-conferences-support-online-community",
           "+"
+        ],
+        [
+          "trust-enables-knowledge-sharing-online",
+          "+"
+        ],
+        [
+          "repeated-convenings-trust-enables-critique",
+          "+"
+        ],
+        [
+          "friendly-collaborative-context-core-category-cme",
+          "+"
         ]
       ]
     },
@@ -154,6 +214,32 @@
         ],
         [
           "interaction-quantity-correlates-posttest-online-groups",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "networks-reduce-school-community-isolation",
+      "question": "Do networks that connect educators across schools and districts ease isolation and bring useful contacts?",
+      "members": [
+        [
+          "cop-relationships-combat-aie-director-isolation",
+          "+"
+        ],
+        [
+          "pktp-plc-supported-implementation",
+          "+"
+        ],
+        [
+          "sel-working-group-cross-district-connections",
+          "+"
+        ],
+        [
+          "network-participation-time-resource-challenges",
+          "~"
+        ],
+        [
+          "nsi-network-cohesion-low-but-improving",
           "~"
         ]
       ]

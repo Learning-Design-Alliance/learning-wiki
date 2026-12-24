@@ -43,8 +43,9 @@ Indirect-effect estimate from Model 1 of the randomized path analysis (n = 219):
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback valence affects post-task self-efficacy, challenge, and threat: negative feedback lowers self-efficacy and challenge and raises threat (Experiments 1 and 2)](feedback-valence-affects-self-efficacy-challenge-threat.md) — the general claim this finding bears on, with the studies behind it
 - [Negative feedback lowered math self-concept indirectly via enjoyment and hope; positive feedback raised it via hope](feedback-indirect-effects-math-self-concept.md) — related
 - [Students use positive and negative achievement emotions as cues when making predictions about their comprehension](emotions-as-cues-predictions.md) — related
 - [Stronger positive emotions are associated with more overconfident predictions, and stronger negative emotions (anxiety, shame, hopelessness) with more underconfident predictions](emotions-prediction-accuracy-over-underconfidence.md) — related

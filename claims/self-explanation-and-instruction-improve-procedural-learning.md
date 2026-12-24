@@ -62,8 +62,9 @@ Same repeated-measures ANCOVA on procedural learning accuracy across the three p
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [During the intervention, direct instruction greatly improved accuracy on instructed problem formats, and self-explanation facilitated generalization to a new problem format](instruction-boosts-accuracy-self-explanation-boosts-generalization.md) — related
 - [Neither self-explanation prompts nor instructional condition improved children's conceptual knowledge of mathematical equivalence, though all groups gained over the delay](neither-manipulation-improved-conceptual-knowledge.md) — related
 - [Prompted self-explanation improves children's procedural transfer on mathematical equivalence problems regardless of instructional condition, and the benefit persists over a 2-week delay](self-explanation-promotes-transfer-regardless-of-condition.md) — related

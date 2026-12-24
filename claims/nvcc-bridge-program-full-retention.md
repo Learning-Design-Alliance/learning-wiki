@@ -44,9 +44,10 @@ Reported outcome for one cohort of the NVCC summer bridge program, which refresh
 
 ## Discussion
 
-
 ## Related Claims
-- [Case-based learning improves exam performance](case-based-learning-improves-exam-performance.md) — related
+
+- [Summer bridge programs have potentially positive effects on college degree attainment, with graduation rates of 70% for participants versus 67% for non-participants](summer-bridge-potentially-positive-degree-attainment.md) — the general claim this finding bears on, with the studies behind it
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — related
 - [Students in three summer math programs showed large improvements in grades the semester after the program](summer-math-programs-large-grade-improvements-next-semester.md) — related
 - [Grade retention and tracking students into remedial instruction undermine achievement, while formative assessment with acceleration strategies improves learning](retention-and-downtracking-undermine-achievement.md) — related
 - [Fall-to-fall retention was significantly higher for the 2015 Summer Bridge cohort than for controls](summer-bridge-fall-to-fall-retention-cohort-2015.md) — related

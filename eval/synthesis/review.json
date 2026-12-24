@@ -123,6 +123,10 @@
         [
           "peer-feedback-soft-evaluative-judgement-statistics",
           "~"
+        ],
+        [
+          "graduate-courses-higher-peer-teacher-agreement",
+          "~"
         ]
       ]
     }

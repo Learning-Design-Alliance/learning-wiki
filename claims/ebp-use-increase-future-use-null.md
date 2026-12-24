@@ -43,8 +43,9 @@ Review reports the single study (Kim et al., quasi-experimental with control, Jo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching evidence-based practice to postgraduate health professionals has small to moderate effects on skills, behavior and attitudes measured separately](ebp-teaching-small-moderate-effects-skills-behavior-attitudes.md) — the general claim this finding bears on, with the studies behind it
 
 - [EBP attitude change depends on measurement timing: immediate post-test measures show no difference while longer-term measures show improvement](ebp-attitude-change-timing-longer-term.md)
 - [Health students' self-reported evidence-based practice skills were higher after theory-based teaching, but the gains rose and fell over time](ebp-skills-gains-fluctuations.md)

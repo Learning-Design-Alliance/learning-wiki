@@ -44,8 +44,9 @@ WWC synthesis of one study (Weis et al., 2015) using the NWEA Mathematics test w
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom structure interventions produce significant positive average effects on achievement and engagement and reduce disengagement, with a non-significant effect on competence beliefs](classroom-structure-intervention-average-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Good Behavior Game improves student behavior, with a pooled effect size of 0.91 across 10 studies meeting WWC standards](gbg-improves-student-behavior.md) — related
 - [Good Behavior Game improves student writing conventions and writing productivity in one single-case study](gbg-improves-writing-outcomes.md) — related
 - [Good Behavior Game shows uncertain effects on intrapersonal competencies, with a pooled effect size of 0.14 that is not statistically significant](gbg-uncertain-intrapersonal-effects.md) — related

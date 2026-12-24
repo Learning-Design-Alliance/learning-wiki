@@ -44,8 +44,9 @@ Hierarchical regression in Study 1 (N = 201, no feedback) predicting posttest ab
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interventions to improve monitoring accuracy in problem-solving tasks have a small positive overall effect (g = 0.25)](monitoring-accuracy-interventions-small-positive-effect-problem-solving.md) — the general claim this finding bears on, with the studies behind it
 - [More frequent practice-test participation predicts higher sensitivity (better detection of correct answers) in final-exam judgments, with and without feedback](practice-tests-improve-judgment-sensitivity.md) — related
 - [In authentic undergraduate courses, taking more voluntary practice tests predicts higher final-exam performance, with and without corrective feedback](practice-test-frequency-predicts-exam-performance.md) — related
 - [Without feedback, more practice-test participation predicts lower specificity (worse detection of incorrect answers); in a second study with corrective feedback, no reliable relation was detected](practice-test-specificity-negative-without-feedback.md) — related

@@ -43,8 +43,9 @@ Across both experiments, the authors report that "restudy fostered surface-level
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Explaining a lecture in a digital message beat restudy on deep-level knowledge in one experiment but not in a larger second one, and the two combined showed no reliable benefit](digital-explaining-superior-or-equivalent-deep-knowledge.md) — related
 - [The modality of oral explaining (audio + video vs. audio only) does not substantially affect learning outcomes in learning by digital explaining](modality-of-oral-explaining-no-substantial-difference.md) — related
 - [Explaining to a fictitious student outperformed restudying for conceptual knowledge acquisition, with evidence limited to video and oral explanation modes](explaining-fictitious-student-beats-restudying.md) — related

@@ -44,8 +44,9 @@ Paired-samples t-tests (n = 84) in a one-group pre-test-post-test quasi-experime
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Attribution retraining and growth mind-set instruction improve perceived control, emotions, persistence, and academic performance](attribution-retraining-growth-mindset-benefits.md) — the general claim this finding bears on, with the studies behind it
 - [Web-based SRL training combined with a learning diary (Group TD) produced statistically significant pre-post gains in SRL knowledge, the SRL overall score and self-efficacy, but not in mathematics scores, among prospective university students in an online preparation course](web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math.md) — related
 - [A daily learning diary alone (Group D) did not produce statistically significant pre-post gains on any measured outcome in an online mathematics preparation course](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) — related
 - [Pre-service teachers' open-ended responses most frequently attribute to mind-map planning effects on metacognitive self-regulation, concentration and planned study](mind-map-planning-qualitative-views-metacognition.md) — related

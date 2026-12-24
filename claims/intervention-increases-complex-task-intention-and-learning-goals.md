@@ -81,11 +81,12 @@ ANOVA on the simple-task intention measure in the same study. The article report
 
 ## Discussion
 
-
 ## Learner Variables
 - [Achievement Goal Orientation](../learner-variables/achievement-goal-orientation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Short growth mindset interventions raised core grades of lower-achieving U.S. ninth graders and raised challenge-seeking among U.S. and Norwegian students](growth-mindset-interventions-improve-grades-and-challenge-seeking.md) — the general claim this finding bears on, with the studies behind it
 - [Before the presentation, intervention and control groups did not differ on theory of intelligence, task intentions or goal orientation](baseline-equivalence-intervention-control-groups.md) — related
 - [Adolescent students' stated pre-chat intentions with an AI math tutor tilt strongly toward scaffolded support rather than answer offloading](forethought-intentions-learning-oriented-genai-tutor.md) — related
 - [Students mostly start at the lowest complexity level and move to higher levels, but many still choose level 1 tasks in the second half of learning](lowest-level-first-then-increasing-complexity.md) — related

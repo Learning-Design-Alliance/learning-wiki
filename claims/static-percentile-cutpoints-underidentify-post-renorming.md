@@ -46,8 +46,9 @@ The paper's screening illustration: a third-grade reader at the 40th achievement
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A 1910 paper argues, without data, that norms are useful only for groups of the same general type with equal opportunity to acquire what is measured](norms-valid-only-for-comparable-groups.md) — the general claim this finding bears on, with the studies behind it
 - [Updated 2025 MAP Growth screening thresholds are set at the 35th percentile with adjustments for the Enhanced Item-Selection Algorithm](map-growth-2025-thresholds-35th-percentile-eisa.md) — related
 - [MAP Growth cut scores at the 30th percentile of national norms best identify Grade K-8 students in need of intensive intervention in reading and mathematics](map-growth-30th-percentile-screening-cut-scores.md) — related
 - [Post-COVID norm shifts and NWEA's enhanced item selection algorithm change the interpretation of MAP Growth metrics for school accountability](post-covid-norm-shifts-change-map-growth-accountability-metrics.md) — a broader claim this one bears on

@@ -44,8 +44,9 @@ The author sorted the prompt records that thirteen groups of second-year enginee
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The X1-X2-X3 structure made GenAI use visible and assessable as part of the assessed performance itself](x123-made-ai-use-visible-assessable.md) — the general claim this finding bears on, with the studies behind it
 - [When 13 student groups were required to use and document ChatGPT on the same two take-home questions, the instructor saw no noticeable overlap in their answers](ai-integrated-exam-no-overlap-across-groups.md) — related
 - [In the roller coaster loop dialogue, ChatGPT excelled at providing clear explanations, addressing misconceptions, and promoting active learning through Socratic questioning.](chatgpt-socratic-roller-coaster-active-learning.md) — related
 - [Students used ChatGPT mainly for summarizing information, literature research, and clarifying concepts](chatgpt-used-for-summarizing-research-clarifying.md) — related

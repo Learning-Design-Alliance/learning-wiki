@@ -41,7 +41,7 @@ Both training programs used an identical three-phase sequence built around match
 - [Lab perceptual training improves autistic children's use of duration and intensity to mark on-focus words in speech production](../claims/lab-perceptual-training-improves-focus-duration-intensity.md) [+W]
 - [Robot-assisted training with simulated social interaction improves autistic children's on-focus durational expansion and post-focus f0 compression](../claims/robot-ssi-training-improves-duration-and-post-focus-f0.md) [+W]
 - [Robot-assisted training effects on on-focus expansion are limited to contrastive focus and do not extend to narrow focus](../claims/robot-training-effects-limited-to-contrastive-focus.md) [~W]
-- [Example-first conditions outperformed problem-first conditions on an immediate circuit test](../claims/worked-example-problem-sequences.md) [+W]
+- [Example-first practice beat problem-first practice on an immediate test in one experiment, while another found no overall difference between the orders](../claims/worked-example-problem-sequences.md) [+W]
 - [The classroom testing effect transfers to mismatched test formats, but consistent quiz–exam formats yield a significantly larger effect (g = 0.531 vs. g = 0.399).](../claims/format-consistency-moderates-classroom-testing-effect.md) [+M]
 
 ## Related Strategies

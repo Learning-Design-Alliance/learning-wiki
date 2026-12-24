@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Building Empathy Improves Intergroup Attitudes
+title: "Inducing empathy or teaching perspective-taking improves self-reported attitudes toward outgroups in several experiments, though publication bias and mostly light-touch tests leave the usual size of the effect uncertain"
 status: review
 generated:
   by: claude/unspecified
@@ -38,11 +38,11 @@ sources:
     rigour: "?"
 ---
 
-# Building Empathy Improves Intergroup Attitudes
+# Inducing empathy or teaching perspective-taking improves self-reported attitudes toward outgroups in several experiments, though publication bias and mostly light-touch tests leave the usual size of the effect uncertain
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4` · `i1` small
-> **Currency** · newest study 2023 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 Empathy-building activities — such as perspective-taking exercises, empathic role-play, and narrative engagement with outgroup members' experiences — improve learners' attitudes toward members of other social groups.
 
@@ -83,7 +83,7 @@ The authors review 418 prejudice-reduction experiments published 2007–2019, es
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does structured perspective-taking or contact improve learners' attitudes towards another person or group, and does it reach behaviour?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **8 distinct studies** (3 causal, 2 review, 2 qualitative, 1 quant-synthesis), `q1`–`q4`, 1 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does structured perspective-taking or contact improve learners' attitudes towards another person or group, and does it reach behaviour?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **12 distinct studies** (6 causal, 3 review, 2 qualitative, 1 quant-synthesis), `q1`–`q4`, 1 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -95,6 +95,10 @@ The authors review 418 prejudice-reduction experiments published 2007–2019, es
 | [Sherman 2020](https://doi.org/10.22492/ije.8.3.05) | q2 · qualitative · r2 | i? | [Students perceive that interacting with others in experiential learning fosters empathy an](students-interaction-empathy-perspective-taking.md) (supports) |
 | [Adam Palmquist 2025](https://doi.org/10.1007/s40692-025-00354-1) | q2 · review · r2 | i? | [Review reports a game-based learning course increased adolescents' empathy and compassion ](game-based-learning-empathy-sec.md) (supports) |
 | [Litam 2019](https://doi.org/10.15241/sdal.9.4.396) | q2 · causal · r2 | i? | [Counselor race predicted overall self-reported empathy in the group shown 'prostitute' lab](label-condition-moderates-empathy-predictors.md) (qualifies) |
+| [David Broockman and Joshua Kalla 2016](https://doi.org/10.1126/science.aad9713) | q3 · causal · r2 | i? | [A single ~10-minute door-to-door perspective-taking conversation durably increases accepta](canvassing-perspective-taking-durably-reduces-transphobia.md) (supports) |
+| Paluck 2007 | q3 · causal · r2 | i? | [The reconciliation radio program did not change listeners' personal beliefs about prejudic](reconciliation-radio-did-not-change-personal-beliefs.md) (counts against); [Reconciliation radio listeners expressed more empathy for real-life Rwandan groups](reconciliation-radio-increased-empathy-for-real-life-rwandans.md) (supports) |
+| [Ruiz-Eugenio 2023](https://doi.org/10.1016/j.edurev.2023.100534) | q2 · review · r2 | i? | [DLGs help overcome stereotypes and cultural barriers, including prejudices about Roma peop](dlg-overcome-stereotypes-cultural-barriers.md) (supports) |
+| [Tuncel 2019](https://doi.org/10.12973/eu-jer.8.1.301) | q3 · causal · r2 | i? | [After the integrated activities, experimental-group students shifted from agreeing to disa](item-level-shifts-prejudice-and-discomfort-items.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -115,10 +119,12 @@ The authors review 418 prejudice-reduction experiments published 2007–2019, es
 
 ## Related Claims
 
+- [Experimental DEI interventions produce modest but statistically significant decreases in implicit and explicit bias and positive changes in behavior](dei-interventions-modest-significant-bias-reductions.md) — the general claim this finding bears on, with the studies behind it
+
 - [Brief intervention in empathic discipline cuts suspensions](brief-intervention-empathic-discipline-cuts-suspensions.md) — teacher-side empathy intervention; complements this student-facing claim
 - [Belonging interventions improve outcomes](belonging-interventions-improve-outcomes.md) — targets learners' own belonging rather than outgroup attitudes
 - [Building Empathy](../principles/building-empathy.md) — the underlying design principle this claim supports
-- [Case-based learning improves exam performance](case-based-learning-improves-exam-performance.md) — case-based engagement is one operationalization of narrative empathy-building, though its evidence targets cognitive rather than attitudinal outcomes
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — case-based engagement is one operationalization of narrative empathy-building, though its evidence targets cognitive rather than attitudinal outcomes
 - [Counselors without prior training on prostitution/sex trafficking endorsed more stigmatizing beliefs and more rape myths](lack-of-trafficking-training-linked-stigma-rape-myths.md) — related
 - [Reading fiction gives at most a very small gain on theory-of-mind and social-cognition tasks, and the single-passage literary-fiction effect did not replicate](reading-literary-fiction-improves-theory-of-mind.md) — related
 - [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — related

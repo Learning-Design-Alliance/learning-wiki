@@ -43,8 +43,9 @@ The review's synthesis of a mixed-methods Primary Education study conducted in C
 
 ## Discussion
 
-
 ## Related Claims
+
+- [VR induces higher extraneous cognitive load than video, and extraneous load is negatively associated with self-efficacy](vr-higher-extraneous-cognitive-load-than-video.md) — the general claim this finding bears on, with the studies behind it
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](immersive-lessons-small-advantage-presence-not-sufficient.md) — related

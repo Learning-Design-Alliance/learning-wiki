@@ -43,8 +43,9 @@ Cross-program review of pre/post conceptual results from four programs (Years 6,
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Analogical reasoning aids initial quantum comprehension for young students and non-specialists, but over-applied classical intuition risks misconceptions](quantum-analogies-aid-comprehension-risk-misconceptions.md) — the general claim this finding bears on, with the studies behind it
 - [Year 9 students showed a statistically significant improvement in Einsteinian physics conceptual knowledge after the 20-lesson Einstein-First programme in both 2013 and 2014](einstein-first-significant-conceptual-gains.md) — a narrower finding that bears on this claim
 - [Multi-week Einsteinian interventions produce substantially larger conceptual gains than one-day interventions](longer-interventions-more-effective.md) — related
 - [Students show improved conceptual understanding of Einsteinian concepts after the Einstein-First program](einstein-first-improved-conceptual-understanding.md) — a narrower finding that bears on this claim

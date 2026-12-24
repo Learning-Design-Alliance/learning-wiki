@@ -68,9 +68,9 @@ Dynamic assessment of morphological analysis administered individually to 29 stu
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — the general claim this finding bears on, with the studies behind it
 
 - [The direct route—explicitly applying bound-root meanings—was the most common morphological problem-solving strategy for all groups, and RAVE and Honors RAVE students used it more frequently than control students](direct-route-bound-roots-intervention-higher-rate.md) — related
 - [In seventh grade, recognition of taught bound roots differed significantly among the Honors RAVE, RAVE, and control groups](grade-7-recognition-group-difference.md) — related

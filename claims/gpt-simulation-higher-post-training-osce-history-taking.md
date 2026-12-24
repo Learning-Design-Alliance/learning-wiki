@@ -43,8 +43,11 @@ Randomized controlled trial of 56 fifth-year medical students (28 per group) com
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Clinical reasoning and history-taking performance shows the most consistent favorable direction, with 7 of 8 studies (88%) favoring AI-enhanced virtual patients](ai-vp-history-taking-performance-favor-ai.md) — the general claim this finding bears on, with the studies behind it
+
+- [Virtual simulations and real persons show no significant difference in enhancing communication skills](vs-rp-no-difference-communication-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Clinical reception training with SPs and dental simulators yields superior history taking, physical examination, and doctor-patient communication performance versus traditional training](sp-dental-simulator-reception-training-improves-history-exam-communication.md) — related
 - [In an RCT reviewed by this study, an LLM-based digital patient improved ophthalmology medical history-taking skills relative to control](llm-digital-patient-improves-history-taking-rct.md) — related
 - [AI-assisted PBL-CBL combined teaching yields higher Mini-CEX scores than lecture-based teaching in interviewing, physical examination, clinical judgment and communication, with no statistically significant difference in humanistic qualities/professionalism or organization/efficiency](ai-pbl-cbl-improves-mini-cex-clinical-reasoning-domains.md) — related

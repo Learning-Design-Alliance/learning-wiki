@@ -1,0 +1,152 @@
+{
+  "principle": "patterns/assumption-surfacing-and-revision",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "cognitive-disequilibrium-motivates-conceptual-change",
+      "question": "Does conflict-based instruction improve conceptual learning more than standard exposition?",
+      "members": [
+        [
+          "cooperative-conceptual-change-chemistry-misconceptions",
+          "+"
+        ],
+        [
+          "guided-inquiry-computational-model-overcomes-amplitude-misconception",
+          "~"
+        ],
+        [
+          "cscl-simulation-conceptual-change-cognitive-engagement",
+          "~"
+        ],
+        [
+          "force-motion-conceptions-difficult-to-change",
+          "~"
+        ],
+        [
+          "constructive-conflict-increases-idea-editing",
+          "+"
+        ],
+        [
+          "constructive-conflict-guidance-increases-reconsideration",
+          "+"
+        ],
+        [
+          "agent-enacted-conflict-shifts-design-thinking",
+          "~"
+        ],
+        [
+          "stepwise-conflict-guidance-reduces-idea-addition",
+          "~"
+        ],
+        [
+          "conflict-seed-induces-deeper-reflection",
+          "+"
+        ],
+        [
+          "cognitive-conflict-highest-effect-conceptual-understanding",
+          "+"
+        ],
+        [
+          "pdeode-teaching-reduces-condensation-alternative-conceptions",
+          "~"
+        ],
+        [
+          "distractor-analysis-hidden-conceptual-learning",
+          "~"
+        ],
+        [
+          "cognitive-conflict-interventions-weak-effects",
+          "-"
+        ],
+        [
+          "peer-social-conflict-promotes-conservation",
+          "+"
+        ],
+        [
+          "anomalous-data-instruction-single-session-theory-change",
+          "~"
+        ],
+        [
+          "year8-cognitive-dissonance-outperforms-pprim-whole-test",
+          "~"
+        ],
+        [
+          "year9-cognitive-dissonance-outperforms-pprim-and-deep-learning",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "interventions-change-epistemic-cognition",
+      "question": "Can a teaching programme aimed at beliefs about knowledge change those beliefs?",
+      "members": [
+        [
+          "collaborative-evidence-critique-shifts-students-toward-procedural-objectivity",
+          "+"
+        ],
+        [
+          "cognitive-conflict-interventions-change-epistemic-beliefs",
+          "+"
+        ],
+        [
+          "science-intervention-improves-three-eb-dimensions",
+          "+"
+        ],
+        [
+          "explicit-teaching-raises-criterialist-epistemological-beliefs",
+          "+"
+        ],
+        [
+          "eetam-significant-over-comparison-tam-not",
+          "~"
+        ],
+        [
+          "jigsaw-ii-animations-improve-epistemological-beliefs",
+          "+"
+        ],
+        [
+          "create-cornerstone-epistemological-gains",
+          "+"
+        ],
+        [
+          "explicit-reflection-interventions-change-teacher-beliefs",
+          "+"
+        ],
+        [
+          "evaluativism-increase-condition-specific",
+          "~"
+        ],
+        [
+          "no-group-differences-epistemic-change-confirmatory",
+          "-"
+        ],
+        [
+          "cs-intervention-no-effect-source-epistemic-beliefs",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "dei-interventions-modest-significant-bias-reductions",
+      "question": "Does training that confronts people's assumptions about other groups change their bias and their behaviour?",
+      "members": [
+        [
+          "implicit-bias-changes-uncorrelated-with-behavior",
+          "~"
+        ],
+        [
+          "carnes-bias-habits-workshop-climate-hiring-effects",
+          "+"
+        ],
+        [
+          "building-empathy-improves-intergroup-attitudes",
+          "+"
+        ],
+        [
+          "implicit-bias-eradication-osce-training-unsuccessful",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

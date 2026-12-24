@@ -43,8 +43,9 @@ Between-subjects experiment (N = 90 undergraduates, three groups). The strategy 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Several meta-analyses broadly agree that whether learner control helps depends on what learners control and under which conditions](learner-control-pace-versus-pedagogical.md) — the general claim this finding bears on, with the studies behind it
 - [Strategy guidance in using pause and scrollbar controls yields better immediate comprehension and higher performance efficiency than unguided learner control](strategy-guidance-beats-unguided-learner-control-immediate.md) — related
 - [Strategy guidance yields better delayed recall performance and higher delayed-recall efficiency than continuous presentation](strategy-guidance-beats-continuous-presentation-delayed.md) — related
 - [Providing strategy guidance leads learners to pause and scroll back on the video timeline more often than unguided learner control](strategy-guidance-increases-pauses-and-scrollbacks.md) — related

@@ -44,8 +44,9 @@ Pre-/post-test case study in an advanced quantum mechanics course; the pre-test 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no comparison group for these gains)](electrostatics-tutorials-pre-post-gains.md) — the general claim this finding bears on, with the studies behind it
 - [QuILT work produces significant gains in correct quantum-mechanical reasoning that are retained, while classical reasoning shows no change or very small positive gain](quilt-larmor-quantum-reasoning-gains-retained.md) — a broader claim this one bears on
 - [Upper-level students' scores on time-dependence of expectation values improve significantly after working on the Larmor precession QuILT](quilt-larmor-precession-pre-post-improvement.md) — related
 - [Upper-level undergraduates improved dramatically from pre- to post-test after working through the double-slit QuILT, with a normalized gain of 0.94](quilt-dse-undergraduate-normalized-gain-0-94.md) — related

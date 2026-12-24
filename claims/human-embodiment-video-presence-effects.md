@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall"
-description: "Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with..."
+title: "Showing the instructor in a video made no reliable difference to learning in most studies, though one small study with very short lectures found higher scores, and learners preferred human to robot presenters"
+description: "Showing the instructor in a video made no reliable difference to learning in most studies, though one small study with very short lectures found higher scores, and learners preferred human to robot presenters"
 id: human-embodiment-video-presence-effects
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: mixed
 newest_evidence: 2024
-source_checked: 2026-12-24
 sources:
   - id: chorianopoulos-2018
     resource: "https://doi.org/10.19173/irrodl.v19i1.2920"
@@ -64,11 +63,11 @@ sources:
     rigour: 2
 ---
 
-# Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall
+# Showing the instructor in a video made no reliable difference to learning in most studies, though one small study with very short lectures found higher scores, and learners preferred human to robot presenters
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies (6 entries) · 3 causal `r1`–`r3`, 1 review `r2` · `q2`–`q3` · `i0`–`i2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 6 of 6 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims
@@ -146,6 +145,8 @@ College students in Hong Kong watched four short video lectures in a brain scann
 The studies compare different things. The review reports a comparison of a face shown all the time or some of the time; the newer studies compare an instructor shown or not shown. Two sets of experiments, one of them pre-registered, found no reliable learning difference, which is not proof that the two are equal. One small study with lectures of about 150 s found higher scores with an instructor on screen. The preference for human over robot presenters still rests on one study, reported second-hand.
 
 ## Related Claims
+
+- [Social presence correlates with satisfaction and perceived learning in online environments, but its relationship with learning performance is weaker and causally untested](social-presence-learning-correlates.md) — the general claim this finding bears on, with the studies behind it
 
 - [In one online case-based course social presence had the strongest association with metacognition and teaching presence no reliable one, but two other surveys found teaching presence related to regulation](social-presence-strongest-metacognition-association-cbi.md) — the general claim this finding bears on, with the studies behind it
 - [A conceptual framework paper reports, citing a meta-analysis (Roesler et al., 2021), that anthropomorphism benefits human-robot interaction with effects varying across task contexts and design implementations](anthropomorphism-benefits-vary-by-context.md) — related

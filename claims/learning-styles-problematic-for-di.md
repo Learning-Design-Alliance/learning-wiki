@@ -48,5 +48,5 @@ Authors' argumentative discussion of the learning-styles debate in relation to d
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — moderator: an effect differed by reported style in this study; matching to style is not supported overall
 
 ## Related Claims
-- [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — a broader claim this one bears on
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — a broader claim this one bears on
 - [STyLE-OLM benefited both more knowledgeable learners (reflective domain interactions) and less knowledgeable learners (inspecting and challenging their models)](iolm-benefits-both-knowledge-levels.md) — related

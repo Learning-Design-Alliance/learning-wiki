@@ -62,8 +62,9 @@ Longitudinal analysis of predicted days absent across elementary, middle, and hi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Children who attend pre-kindergarten are more ready for kindergarten at the end of their pre-k year than children who do not attend](prek-attendance-kindergarten-readiness.md) — the general claim this finding bears on, with the studies behind it
 - [Pre-K attenders' advantage over non-attenders at the start of kindergarten shrank by a little over half during the kindergarten year](pre-k-benefits-diminish-by-half-during-kindergarten.md) — related
 - [The academic achievement advantage of full-day kindergarten fades out and is no longer apparent by third grade](fdk-achievement-fadeout-by-third-grade.md) — related
 - [Academic convergence between preschool and informal-care groups occurs almost entirely in kindergarten and first grade](academic-convergence-concentrated-in-early-elementary.md) — related

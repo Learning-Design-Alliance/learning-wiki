@@ -62,8 +62,9 @@ Same regression of posttest accuracy: the IG3 condition coefficient was "0.064 0
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Providing the Bloch sphere significantly increased gaze transitions between external representations, with the largest increase when both redundant representations were present](bloch-sphere-increased-transitions.md) — related
 - [Learning with four external representations (IG3) was associated with significantly higher intrinsic cognitive load than the control group](four-representations-increased-icl.md) — related
 - [Relative transition frequencies to and from the equation and the Bloch sphere did not differ significantly, indicating the Bloch sphere raised integration across all material rather than attention to itself](equal-relative-transitions-equation-bloch.md) — related

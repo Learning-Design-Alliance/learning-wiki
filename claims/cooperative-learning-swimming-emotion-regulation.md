@@ -44,11 +44,12 @@ Randomized controlled trial of 120 adolescents aged 12–16 assigned 1:1:1 to th
 
 ## Discussion
 
-
 ## Learner Variables
 - [Affect Regulation](../learner-variables/affect-regulation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Cooperative learning reduced students' self-reported emotional problems and raised peer relatedness across the whole sample, not mainly among marginalized students](cooperative-learning-main-effects-emotional-problems-relatedness.md) — the general claim this finding bears on, with the studies behind it
 - [Self-reported emotion regulation and social adaptability scores rose significantly within all three swimming teaching groups over 16 weeks, with significant time × group interaction effects](swimming-intervention-omnibus-time-group-interaction.md) — related
 - [Cooperative learning swimming teaching produced the best social adaptability outcomes, especially peer interaction and collective integration](cooperative-learning-swimming-social-adaptability.md) — related
 - [Understanding (problem-oriented) teaching outperformed traditional teaching on problem solving and emotional expression](understanding-teaching-problem-solving-emotional-expression.md) — related

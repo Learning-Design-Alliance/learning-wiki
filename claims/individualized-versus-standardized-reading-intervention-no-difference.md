@@ -63,8 +63,11 @@ On WJ-III Word Attack, the standardized protocol group (94.64) outscored the ind
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The ISI intervention produced greater reading comprehension growth than control, about a two-month grade-equivalent difference (d = .25)](isi-treatment-effect-reading-comprehension.md) — the general claim this finding bears on, with the studies behind it
+
+- [Extant evidence favors standardized Tier 2 intervention approaches over problem-solving approaches for early reading and mathematics](tier2-standardized-approaches-favored.md) — the general claim this finding bears on, with the studies behind it
 - [No statistically significant group differences on untimed word reading, word attack, or passage comprehension measures, though a small effect favored treatment on passage comprehension](no-significant-untimed-reading-measure-differences.md) — related
 - [No statistically significant treatment differences on the other measured reading outcomes (Word Attack, TOSREC, TOWRE sight words, WJ-III Passage Comprehension, AIMSweb Mazes); the TOWRE Phonemic Decoding advantage did not survive multiple-comparison correction](grade8-reading-no-significant-differences-other-outcomes.md) — related
 - [The MSDS curriculum showed no statistically significant effects on word recognition, spelling, fluency, or comprehension outcomes](msds-no-effects-other-reading-measures.md) — related

@@ -43,6 +43,8 @@ Same computer-based learning experiment with think-aloud process data; the artic
 
 ## Discussion
 ## Related Claims
+
+- [Self Regulated Learning Predicts Achievement](self-regulated-learning-predicts-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Metacognitive prompts increase metacognitive learning events during a computer-based learning task](metacognitive-prompts-increase-metacognitive-learning-events.md) — related
 - [Process mining shows differences in the process models of prompted and unprompted learners, demonstrating the added value of activity order](process-models-differ-eg-cg-regulatory-patterns.md) — related
 - [Metacognitive prompting did not significantly change the overall frequency of metacognitive SRL activities, though prompted learners showed more domain-general metacognitive SRL activities](prompting-no-overall-srl-frequency-difference.md) — related

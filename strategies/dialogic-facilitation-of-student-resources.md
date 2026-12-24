@@ -36,11 +36,11 @@ When students spontaneously invoke an everyday experience or example during a wh
 
 ### Target Learners
 - Whole classes engaged in discussion-based science instruction where students already have relevant everyday experiences or ideas to draw on
-- Link to sub-claim: [Positioning students as sources increases productive participation in science discourse](../claims/positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) [+W]
+- Link to sub-claim: [In one lower-secondary genetics class, most of the everyday resources that students brought into talk came up in exchanges among several participants](../claims/positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) [+W]
 
 ### Target Learning Goals
 - Supporting students in externalizing, testing, and refining their own conceptual reasoning through argument and counter-argument, rather than through direct correction alone
-- Link to sub-claim: [Positioning students as sources increases productive participation in science discourse](../claims/positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) [+W]
+- Link to sub-claim: [In one lower-secondary genetics class, most of the everyday resources that students brought into talk came up in exchanges among several participants](../claims/positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) [+W]
 
 ### Instructions
 1. When a student invokes a personal experience, media reference, or other everyday resource relevant to the topic, resist immediately validating or correcting it.

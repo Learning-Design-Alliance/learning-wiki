@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Scaffolding improves learning
+title: "Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree"
 status: review
 generated:
   by: claude/unspecified
@@ -9,7 +9,6 @@ id: scaffolding-improves-learning
 aliases: [scaffolding-improves-learning-outcomes]
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-24
 sources:
   - id: belland-et-al-2017
     resource: "https://doi.org/10.3102/0034654316670999"
@@ -31,11 +30,11 @@ sources:
     rigour: 2
 ---
 
-# Scaffolding improves learning
+# Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r?`, 1 review `r2` · `q3`–`q4` · `i2` medium
-> **Currency** · newest study 2017 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 Learners who receive support — hints, prompts, models, or structured tools — during instruction show better learning outcomes than those given no support or less contingent support. Whether the support is faded did not change the effect in the one meta-analysis recorded here (Belland et al. 2017), so fading is a design recommendation from scaffolding theory, not a condition these entries show the benefit depends on.
 <!-- deprecated (2026-10-05, the Belland entry found no difference by fading): Learners who receive temporary, adaptive support — hints, prompts, models, or structured tools — during instruction show better learning outcomes than those left to unsupported discovery, provided the support is faded as competence develops. -->
@@ -67,7 +66,7 @@ A systematic review of scaffolding research in primary/secondary teacher–stude
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does support during an attempt improve later learning compared with attempting unsupported, and for which learners, contexts and outcomes?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **8 distinct studies** (3 causal, 2 quant-synthesis, 2 review, 1 associational), `q1`–`q4`, 2 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does support during an attempt improve later learning compared with attempting unsupported, and for which learners, contexts and outcomes?* This table gathers the studies behind this claim and the 28 narrower claims that bear on it: **25 distinct studies** (16 causal, 5 quant-synthesis, 2 review, 1 associational, 1 theoretical), `q1`–`q4`, 10 of 25 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -79,6 +78,23 @@ A systematic review of scaffolding research in primary/secondary teacher–stude
 | [Xiaoyu Hou 2026](https://doi.org/10.48550/arxiv.2606.05509) | q3 · causal · r2 | i? | [Prompted, unprompted, and slide-based learning conditions yield statistically comparable m](no-multiple-choice-difference-prompted-ai-learning.md) (qualifies) |
 | Dean 2014 | q1 · review · r2 | i? | [One researcher observed that teachers' unplanned use of repetition and translation as scaf](repetition-translation-scaffolding-hinders-learning.md) (counts against) |
 | [Suhyeon Lee 2026](https://doi.org/10.48550/arxiv.2608.22993) | q2 · associational · r2 | i? | [The relationship between scaffolding level and students' subsequent provide-context turns ](provide-context-rate-nonmonotonic.md) (qualifies); [Scaffolding level provides no consistent additional predictive information about subsequen](scaffolding-little-incremental-exam-prediction.md) (qualifies) |
+| [Nam Ju Kim 2018](https://doi.org/10.1007/s10648-017-9419-1) | q3 · quant-synthesis · r2 | i1 | [Computer-based scaffolding improves cognitive outcomes in problem-based learning in STEM e](cbs-pbl-stem-overall-effect-g-0-385.md) (supports) |
+| [Lanqin Zheng 2016](https://doi.org/10.1007/s12564-016-9426-9) | q3 · quant-synthesis · r2 | i2 | [SRL scaffolds in computer-based learning environments produce a medium, significantly posi](srl-scaffolds-positive-effect-academic-performance.md) (supports) |
+| [Clark 2016](https://doi.org/10.3102/0034654315582065) | q3 · quant-synthesis · r3 | i1; i2 | [Theoretically augmented game designs produce better learning outcomes than standard game v](value-added-augmented-designs-benefit-learning.md) (supports) |
+| [Lin 2016](https://doi.org/10.48550/arxiv.1602.06388) | q3 · causal · r1 | i? | [Students given a solved analogous problem scored higher on the quiz problem than unscaffol](analogical-scaffolding-raises-quiz-scores-most-groups.md) (qualifies) |
+| [Kirsten W. J. Touw 2019](https://doi.org/10.1007/s11423-019-09655-6) | q3 · causal · r2 | i3 | [Graduated prompts training also increased the number of transformations children applied c](graduated-prompts-training-transformations.md) (supports) |
+| Shabani 2018 | q3 · causal · r2 | i? | [First-year English translation students in Iran taught essay revision through graduated wh](gda-pretest-posttest-gain-experimental.md) (supports) |
+| [Noroozi 2018](https://doi.org/10.1007/s10648-017-9400-z) | q2 · theoretical · r3 | i? | [Computer-supported argument scaffolds improve argumentation within the scaffolded task, bu](argument-scaffolds-proximal-success-no-knowledge-mediation.md) (qualifies) |
+| [Zhang 2025](https://doi.org/10.3390/bs15091188) | q3 · causal · r2 | i? | [One short session of graduated computer prompts does not leave autistic children with sign](graduated-prompts-analogical-reasoning-gain-not-kept-posttest-autistic-children.md) (counts against) |
+| [Evan Halstead 2016](https://doi.org/10.1119/1.4953346) | q3 · causal · r1 | i? | [Post-lab quiz scores showed no statistically significant difference between Maximally Scaf](no-significant-difference-ms-rs-postlab-quiz.md) (counts against) |
+| [Hanna Grimm · Peter A. Edelsbrunner · Kornelia Möller 2023](https://doi.org/10.1007/s11251-022-09601-9) | q3 · causal · r? | i2 | [Scaffolded third-graders outperformed control students on reasoning based on irrelevant ev](scaffolds-improve-irrelevant-evidence-reasoning-third-graders.md) (supports) |
+| [Sutiarso 2018](https://doi.org/10.22342/jme.9.1.4291.95-102) | q2 · causal · r1 | i? | [A fifth-grade class taught with media scaffolding gained more in understanding of geometry](media-scaffolding-effective-geometry-concepts.md) (supports) |
+| [Zhu An 2026](https://doi.org/10.1007/s10936-026-10254-9) | q2 · causal · r2 | i2 | [Undergraduates taught an emergency language course with scaffolding scored higher on the p](scaffolding-higher-achievement-emergency-language.md) (supports) |
+| [Kim 2008](https://doi.org/10.1080/10888430701746849) | q3 · causal · r2 | i0 | [Scaffolding conditions combined produced higher ITBS Total Reading than no-scaffolding con](scaffolding-vs-no-scaffolding-itbs-es-09.md) (supports) |
+| [Herold A and Seufert T 2025](https://doi.org/10.3389/fpsyg.2025.1543024) | q3 · causal · r2 | i?; i0 | [Scaffolding improves recall of learning content but not comprehension or transfer](scaffolding-improves-recall-not-comprehension-transfer.md) (qualifies) |
+| [Shih-Yin Lin and Chandralekha Singh 2010](https://doi.org/10.1063/1.3515228) | q2 · causal · r1 | i? | [Scaffolding interventions did not significantly improve calculus-based students' putty-pro](interventions-course-dependent-effects.md) (qualifies) |
+| [Bach 2025](https://doi.org/10.1038/s41539-025-00358-7) | q3 · causal · r2 | i? | [None of the three scaffolds showed a significant main effect on students' fraction knowled](no-main-effects-of-scaffolds.md) (counts against) |
+| [Choo 2011](https://doi.org/10.1007/s10459-011-9288-1) | q3 · causal · r2 | i? | [Worksheet scaffolds in PBL produced no significant learning benefit after correcting for i](worksheet-scaffold-no-significant-learning-effect-pbl.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -114,8 +130,8 @@ A systematic review of scaffolding research in primary/secondary teacher–stude
 - [Cognitive overload degrades learning](../claims/cognitive-overload-degrades-learning.md) — the load problem scaffolding is designed to prevent
 - [Worked examples can become redundant or counterproductive for advanced learners](worked-examples-less-effective-with-expertise.md) — expertise reversal constrains when scaffolds should be faded
 - [Example–problem sequences reduce cognitive load and improve learning outcomes](worked-example-problem-sequences.md) — worked-example scaffolds are the most empirically studied scaffolding form
-- [Fading support promotes the transfer of responsibility from instructor to learner.](fading-support-promotes-transfer-of-responsibility.md) — a narrower finding that bears on this claim
-- [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — related
+- [Fading worked steps improves near transfer over fixed example-problem pairs, while the idea that fading hands responsibility to the learner is a concept that studies have not isolated](fading-support-promotes-transfer-of-responsibility.md) — a narrower finding that bears on this claim
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — related
 - [Over-reliance on AI scaffolding risks learned helplessness, so focus should shift to fostering self-regulated AI interaction](ai-scaffolding-fading-learned-helplessness.md) — related
 - [A contingent AI tutor places metacognitive demand equal to a question-only tutor and higher than an answer-on-request assistant](contingent-tutor-metacognitive-demand-matches-withholding-tutor.md) — a narrower finding that bears on this claim
 - [AI scaffolding differs from human scaffolding in availability, feedback timing, and dynamic adjustment, making its developmental impact conditional](ai-scaffolding-developmental-impact-conditional.md) — related
@@ -135,13 +151,13 @@ A systematic review of scaffolding research in primary/secondary teacher–stude
 - [Task design balancing challenge and accessibility determines the success of AI-powered collaborative learning environments](task-design-challenge-accessibility-balance-ai-collaborative.md) — related
 - [Computer-based scaffolding shows a consistently positive effect on cognitive outcomes in STEM education](computer-based-scaffolding-positive-cognitive-outcomes-stem.md) — possibly the same claim (merge candidate)
 - [Learners learned most about those principles that were faded](learners-learn-most-about-faded-principles.md) — a narrower finding that bears on this claim
-- [Scaffolding's effect did not vary by customization (fading/adding), change logic, or scope, and motivation scaffolds alone showed no significant effect](scaffolding-design-features-no-moderation.md) — a narrower finding that bears on this claim
+- [In a meta-analysis of scaffolding, motivation scaffolds were the only type whose effect on learning was not significantly greater than zero](scaffolding-design-features-no-moderation.md) — a narrower finding that bears on this claim
 - [Direct CT instruction combined with modeling, coaching, and discussion yields more consistent CT improvement than implicit teaching strategies](direct-ct-instruction-outperforms-implicit-strategies.md) — related
 - [Cognitive and metacognitive prompts in learning journals helped early in a term but became detrimental by its end; adaptive fading-out mitigated this](expertise-reversal-writing-journal-prompts-fading.md) — a narrower finding that bears on this claim
 - [Pedagogical agents as coaches and tutors are most useful with novice learners, while virtual role-players benefit learners across expertise levels](agents-most-effective-novice-learners.md) — a narrower finding that bears on this claim
 - [Systematic prompting of an LLM can generate cognitively activating formative feedback aligned with research-based scaffold types (demonstrated, not yet empirically validated)](leap-prompt-design-generates-cognitively-activating-feedback.md) — a narrower finding that bears on this claim
 - [A text-mining group and representation tool scaffolds students' learning processes and improves outcomes under specific conditions](grt-text-mining-group-formation-scaffolds-learning.md) — a narrower finding that bears on this claim
-- [Adaptive fading of worked examples based on current skill level produced better learning outcomes than fixed fading or tutored problem solving](adaptive-fading-worked-examples-benefits.md) — a narrower finding that bears on this claim
+- [In two experiments with high school geometry students, adaptively faded worked examples lead to better delayed test scores than fixed fading or tutored problem solving, though not on the classroom study's immediate test](adaptive-fading-worked-examples-benefits.md) — a narrower finding that bears on this claim
 - [The authors conclude real-time AI feedback reduces extraneous cognitive load and mitigates fear of failure with expensive laboratory equipment](ai-feedback-reduces-cognitive-load-and-fear-of-failure.md) — related
 - [Scaffolding's effect was highest in project-based learning contexts; design-based learning was the only context not significantly greater than zero](project-based-context-highest-scaffolding-effect.md) — related
 - [Scaffolding's influence was greater when measured at the principles assessment level than at the concept level](principles-level-assessment-highest-scaffolding-effect.md) — related
@@ -167,7 +183,7 @@ A systematic review of scaffolding research in primary/secondary teacher–stude
 - [Additional scaffolding (SL2) significantly reduces representational consistency compared to SL1, erasing the benefit of the medium level](sl2-additional-scaffolding-detrimental.md) — a narrower finding that bears on this claim
 - [Scaffolded hints were followed by greater confusion decrease in high-cognitive-load and low-confusion conceptual contexts](scaffolded-hints-confusion-decrease-contexts.md) — a narrower finding that bears on this claim
 - [Reviewed evidence supports positive effects of computer-assisted instruction, project-based instruction, and educational games on STEM education](cai-pbl-games-positive-effects-stem.md) — related
-- [Adaptive scaffolding did not significantly predict gameplay learning performance, cognitive load, or self-regulation compared with nonadaptive scaffolding in a medical emergency game](adaptive-scaffolding-no-gameplay-differences-yoked-rct.md) — a narrower finding that bears on this claim
+- [Adaptive scaffolding did not significantly predict gameplay learning performance, cognitive load, or self-regulation compared with nonadaptive scaffolding in a medical emergency game](adaptive-vs-nonadaptive-scaffolding-no-differences-gbl.md) — a narrower finding that bears on this claim
 - [Bayesian Evaluation and Assessment finds help promotes long-term learning and scaffolds the current problem](bea-help-promotes-learning-and-scaffolding.md) — a narrower finding that bears on this claim
 - [Scaffolds such as prompts, thinking aloud, checklists, and expert models helped students learn difficult tasks](rosenshine-scaffolds-difficult-tasks.md) — a narrower finding that bears on this claim
 - [Students given scaffolding questions performed better than students given hints that told the same information on a set of 4 items, though the results were not always statistically significant](scaffolds-outperform-tell-hints-assistment.md) — a narrower finding that bears on this claim

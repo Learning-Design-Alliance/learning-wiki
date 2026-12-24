@@ -45,7 +45,7 @@ Narrative review reporting cited evidence that over-reliance on generative AI "m
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*What happens to regulation when learners have a generative AI assistant, and what counteracts offloading?* This table gathers the studies behind this claim and the 36 narrower claims that bear on it: **32 distinct studies** (13 causal, 7 associational, 5 review, 4 theoretical, 1 quant-synthesis, 1 qualitative, 1 design), `q1`–`q4`, 8 of 32 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*What happens to regulation when learners have a generative AI assistant, and what counteracts offloading?* This table gathers the studies behind this claim and the 37 narrower claims that bear on it: **33 distinct studies** (13 causal, 8 associational, 5 review, 4 theoretical, 1 quant-synthesis, 1 qualitative, 1 design), `q1`–`q4`, 8 of 33 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -81,6 +81,7 @@ Narrative review reporting cited evidence that over-reliance on generative AI "m
 | [Wong 2026](https://doi.org/10.1007/s10648-026-10118-7) | q3 · causal · r2 | i? | [The general-AI group most often dictated ChatGPT to directly generate solutions while the ](prompt-type-differences-general-vs-regulated.md) (qualifies) |
 | [Yufei Guo & Qun Ye 2026](https://doi.org/10.1057/s41599-026-06621-5) | q3 · review · r2 | i? | [Metacognitive evaluations of effort and performance, rather than objective performance, dr](subjective-expectations-drive-offloading.md) (qualifies) |
 | [Hyoungwook Jin 2026](https://doi.org/10.48550/arxiv.2609.28918) | q3 · causal · r2 | i? | [HelpCoach did not significantly outperform Baseline in improving or retaining self-reporte](helpcoach-no-self-regulation-gain.md) (qualifies) |
+| [Hui Zhao & Huijuan Gu 2026](https://doi.org/10.1038/s41598-026-54337-y) | q2 · associational · r1 | i? | [Thoughtless use of generative AI is negatively associated with undergraduates' self-direct](tuga-negative-direct-effect-sdl.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

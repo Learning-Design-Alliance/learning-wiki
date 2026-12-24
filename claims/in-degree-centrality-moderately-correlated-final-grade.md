@@ -43,8 +43,9 @@ Kendall's Tau-b correlation analysis (permutation-based, 9999 replicates) of SNA
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In asynchronous online courses, students who interacted more often had higher posttest scores or grades, though not in every case](interaction-quantity-correlates-posttest-online-groups.md) — the general claim this finding bears on, with the studies behind it
 - [Students' SNA centrality measures (participation, information exchange, connectedness, social capital) correlate moderately to strongly with grades in online PBL](sna-centrality-correlates-with-pbl-performance.md) — a broader claim this one bears on
 - [Information-relay centralities and eigenvector centrality are positively correlated with final, clinical and MCQ performance](information-relay-eigenvector-centrality-correlate-performance.md) — related
 - [Degree centrality has a combined correlation of r=0.56 with grades and moderate heterogeneity (I²=55%)](degree-centrality-meta-analysis-r056.md) — related

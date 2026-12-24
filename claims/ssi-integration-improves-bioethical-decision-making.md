@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: The abst
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [The SSI-context-based SOIE strategy significantly improves university students' chemical literacy compared with expository teaching](soie-ssi-improves-chemical-literacy.md) — the general claim this finding bears on, with the studies behind it
 - [Before the intervention, the SSI and Conventional groups did not differ significantly on bioethical decision-making pretest scores](ssi-conventional-pretest-comparability.md) — related
 - [Both the SSI and Conventional groups showed significant pre-to-post gains in bioethical decision-making scores, with the SSI Group's gain reaching a higher mean](within-group-dmss-gains-both-groups.md) — possibly the same claim (merge candidate)
 - [As socio-scientific issues were integrated, students' classroom interactions shifted from passivity to active communication with the teacher](ssi-classroom-interaction-activation.md) — related

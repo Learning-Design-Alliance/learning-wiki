@@ -43,8 +43,9 @@ Randomized controlled study of 26 first-year medical students assigned to worksh
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Students across all instructional cohorts performed worst on analytical questions about Gram stain interpretation](gram-stain-analytical-questions-weak-all-cohorts.md) — related
 - [Hands-on workshop significantly improves memorization-category performance relative to lecture, with a non-significant trend over discussion](gram-stain-workshop-memorization-gain.md) — a narrower finding that bears on this claim
 - [No significant differences between cohorts in understanding and analysis categories, and no difference between discussion and lecture overall](gram-stain-no-difference-understanding-analysis.md) — related

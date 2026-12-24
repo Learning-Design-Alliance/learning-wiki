@@ -62,6 +62,7 @@ Hiring outcome from the same Carnes and colleagues intervention: experimental de
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experimental DEI interventions produce modest but statistically significant decreases in implicit and explicit bias and positive changes in behavior](dei-interventions-modest-significant-bias-reductions.md) — the general claim this finding bears on, with the studies behind it
 - [Workplace approaches proved effective in reducing gender bias include gender bias training for all employees, regular round tables with senior women engineers, and special assignments with mentors outside women's sub-group](workplace-gender-bias-reduction-approaches.md) — related

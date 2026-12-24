@@ -1,0 +1,204 @@
+{
+  "principle": "patterns/integrated-spiral-curriculum",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "multidisciplinary-integration-pharmacology-understanding",
+      "question": "Do health students learn more from an integrated curriculum or module than from separate subject courses?",
+      "members": [
+        [
+          "pbl-programme-higher-prescribing-knowledge",
+          "+"
+        ],
+        [
+          "hematuria-integrated-program-higher-osce-total",
+          "+"
+        ],
+        [
+          "integrated-infant-feeding-module-higher-repeated-test-scores",
+          "+"
+        ],
+        [
+          "integrated-module-higher-osce-scores",
+          "+"
+        ],
+        [
+          "osbc-nanshan-higher-osce-history-physical-exam",
+          "+"
+        ],
+        [
+          "osbc-nanshan-nmle-no-significant-difference",
+          "-"
+        ],
+        [
+          "new-curriculum-basic-sciences-pooled-superiority",
+          "+"
+        ],
+        [
+          "no-pooled-differences-clinical-areas",
+          "-"
+        ],
+        [
+          "integrated-curriculum-higher-item-difficulty",
+          "~"
+        ],
+        [
+          "ilc-ospe-long-term-retention",
+          "-"
+        ],
+        [
+          "year1-conventional-beats-integrated-scores",
+          "-"
+        ],
+        [
+          "integrated-vs-dedicated-nutrition-knowledge-null",
+          "-"
+        ],
+        [
+          "cl-no-final-score-difference-traditional-vs-active",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "hartzler-2000-meta-analysis-integrated-instruction-achievement",
+      "question": "Does teaching school subjects together raise achievement more than teaching them separately?",
+      "members": [
+        [
+          "integrated-instruction-comprehension-g-040",
+          "+"
+        ],
+        [
+          "integrated-instruction-content-knowledge-g-089",
+          "~"
+        ],
+        [
+          "gpa-interdisciplinary-science-posttest-advantage",
+          "+"
+        ],
+        [
+          "gpa-science-retention-six-months-advantage",
+          "+"
+        ],
+        [
+          "epa-posttest-no-difference",
+          "-"
+        ],
+        [
+          "idt-biology-pe-greater-knowledge-growth-than-subject-related",
+          "+"
+        ],
+        [
+          "fine-art-integration-improves-math-test-scores",
+          "+"
+        ],
+        [
+          "music-math-lessons-posttest-achievement-advantage",
+          "+"
+        ],
+        [
+          "juggling-math-no-multiplication-effect",
+          "-"
+        ],
+        [
+          "integrated-instruction-standardized-vocabulary-null",
+          "~"
+        ],
+        [
+          "science-literacy-integration-cervetti-outcomes",
+          "~"
+        ],
+        [
+          "more-sustained-content-literacy-science-comprehension-es18",
+          "+"
+        ],
+        [
+          "integrated-stem-preschool-math-competence-gains",
+          "+"
+        ],
+        [
+          "integrated-stem-aat-posttest-no-significant-difference",
+          "-"
+        ],
+        [
+          "integrated-syllabus-exit-grades-compatible-with-no-effect",
+          "~"
+        ],
+        [
+          "cl-no-final-score-difference-traditional-vs-active",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "spiral-curriculum-better-long-term-sequelae-knowledge",
+      "question": "Do students remember more when a curriculum returns to topics in a spiral than when each topic is taught once in a block?",
+      "members": [
+        [
+          "spiral-curriculum-better-concussion-mechanism-knowledge",
+          "+"
+        ],
+        [
+          "no-curriculum-difference-self-rated-knowledge-desire",
+          "-"
+        ],
+        [
+          "step1-scores-no-significant-class-difference",
+          "-"
+        ],
+        [
+          "neutral-confidence-retention-no-class-differences",
+          "-"
+        ],
+        [
+          "repetition-not-stricter-assessment-promotes-anatomy-retention",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "vi-readiness-advantage-not-demonstrated",
+      "question": "Does integrating basic science and clinical teaching across the years leave graduates better prepared for practice?",
+      "members": [
+        [
+          "no-curriculum-type-difference-gap-test",
+          "+"
+        ],
+        [
+          "vi-graduates-higher-epa-management-problem",
+          "~"
+        ],
+        [
+          "hematuria-integrated-program-higher-osce-total",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "integrated-teaching-approach-survey-mixed",
+      "question": "Do students welcome integrated teaching when they experience it?",
+      "members": [
+        [
+          "integrative-curriculum-higher-course-teacher-evaluations",
+          "+"
+        ],
+        [
+          "integrated-mode-higher-student-satisfaction",
+          "+"
+        ],
+        [
+          "cross-module-integration-accelerates-understanding",
+          "+"
+        ],
+        [
+          "receptivity-neutral-after-spiral-implementation",
+          "-"
+        ],
+        [
+          "initial-implementation-student-resistance",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

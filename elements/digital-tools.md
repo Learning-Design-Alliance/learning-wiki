@@ -64,7 +64,7 @@ Digital tools are the element in which learners use software, platforms, or digi
 - [Large language models can support learning and teaching across education levels, from reading and writing support for elementary students to professional training](../claims/llm-support-learning-across-education-levels.md) [+W]
 - [A struggling fifth-grade reader with ADHD gained one full grade level in reading over six weeks of iPad-mediated tutoring](../claims/ipad-tutoring-one-grade-level-growth-six-weeks-adhd-case.md) [~W]
 - [Non-users cite lack of training, distrust of responses, preference for teaching staff, academic-integrity fear and lack of interest as reasons for not using chatbots](../claims/non-user-reasons-training-trust-integrity.md) [~W]
-- [Distributing hardware without capable software produced no measurable effect on mathematics or language scores in a large randomized evaluation, as the article reports citing Cristia et al.](../claims/olpc-randomized-hardware-null-no-score-effect.md) [~M]
+- [In a large randomised evaluation in Peru, giving pupils many more laptops has no measurable effect on mathematics or language scores](../claims/olpc-randomized-hardware-null-no-score-effect.md) [~M]
 - [In second-language teaching for pupils with special educational needs, Pepper was associated with higher participation than digital tablets](../claims/pepper-vs-tablets-higher-participation-sen-language.md) [~W]
 - [Switching to an updated synchronous platform catalysed the teacher's ongoing teaching innovation](../claims/platform-switch-catalyses-teaching-innovation.md) [~W]
 - [The main student use of GAI tools consistently in view was supporting language-usage and text production](../claims/student-gai-use-text-production.md) [~W]

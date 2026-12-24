@@ -81,11 +81,12 @@ Evaluation-reported problem (N = 26): some students felt "8 weeks were not enoug
 
 ## Discussion
 
-
 ## Learner Variables
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Teams in one two-day hackathon faced cognitive, motivational, emotional, behavioral and external challenges that hampered teamwork](hackathon-teamwork-challenges-sixteen-general-seven-types.md) — the general claim this finding bears on, with the studies behind it
 - [Fieldwork to understand the problem finding process was rated a good experience (M = 4.65), and students found the problem finding step more difficult than the problem solving step (M = 4.11)](fieldwork-good-but-problem-finding-harder-than-solving.md) — related
 - [Some Chinese students felt uncomfortable with case-based learning due to lack of structured instruction content](case-based-learning-uncomfortable-unstructured-instruction.md) — related
 - [Physics students liked the Modellus modelling activities and teamwork but found the content too heavy and time too short, and concept gains matched traditional teaching](positive-student-receptivity-modellus-activities.md) — related

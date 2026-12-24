@@ -43,7 +43,8 @@ Analysis of coded contingent-condition instruction videos (n = 69 children, four
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teachers who completed a scaffolding intervention program increased the contingency of their support far more than non-participating teachers](scaffolding-intervention-increases-teacher-contingency.md) — the general claim this finding bears on, with the studies behind it
 - [Posttest performance of the replication's contingent condition was far below the original study's contingent condition, a large unregistered difference not seen for the three control conditions](contingent-condition-mean-discrepancy-1978-replication.md) — related
 - [Tutor accuracy in applying the contingency rule showed no significant association with children's posttest outcome, efficiency, or autonomy, with near-zero correlations](tutor-accuracy-no-posttest-association.md) — related

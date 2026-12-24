@@ -45,5 +45,7 @@ Post-intervention evaluation in which seven blinded senior faculty rated videota
 Problems in the article itself, found on checking this page against it: Abstract and results disagree on the primary outcome: 21/23 vs 18 (average) in the abstract, 19/23 vs 16 (median) in the results.
 
 ## Related Claims
+
+- [Video-based coaching produces significantly higher final surgical technical performance scores than control feedback methods](vbc-higher-final-performance-scores.md) — the general claim this finding bears on, with the studies behind it
 - [Coached interns received higher overall consultation grades than controls (median B+ vs B−/C+)](coached-interns-higher-consultation-grades.md) — related
 - [No individual checklist behavior was performed significantly more often by either group](no-individual-checklist-item-significant.md) — a narrower finding that bears on this claim

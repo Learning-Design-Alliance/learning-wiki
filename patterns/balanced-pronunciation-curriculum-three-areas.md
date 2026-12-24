@@ -18,7 +18,7 @@ sources:
 # Balanced pronunciation curriculum covering suprasegmentals, segmentals, and fluency, with a short list of central features selected by diagnosis
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 26 claims (13 for, 13 mixed) · 17 studies (5 causal, 4 quant-synthesis, 3 review, 3 design, 2 theoretical), `q1`–`q4` · 5 of 17 report an effect size · 21 claims rest on one study
+> **Evidence** · 28 claims (14 for, 14 mixed) · 19 studies (5 causal, 4 quant-synthesis, 4 review, 3 design, 2 theoretical, 1 associational), `q1`–`q4` · 5 of 19 report an effect size · 23 claims rest on one study
 
 ## Description and scope
 
@@ -110,6 +110,10 @@ Do not rank a balanced three-area curriculum against a segmental-only or prosody
 
 - *Does explicit pronunciation instruction improve pronunciation, and does the gain carry into spontaneous speech?* [Explicit pronunciation instruction improves controlled production of targeted sounds and prosody, with smaller and less certain gains in spontaneous speech](../claims/explicit-communicative-pronunciation-instruction-works.md) [+S]
 - *Which areas of pronunciation does computer-assisted (ASR) practice improve, and how much practice does it take?* [CAPT software shows promising results for segmental pronunciation, while prosodic features and fluency still require further research and development](../claims/capt-strong-segmentals-weak-prosody.md) [~S]
+- *Do stress, rhythm and intonation decide how easily listeners understand a learner?* [Word stress errors discriminate between L2 learners of all comprehensibility levels](../claims/word-stress-errors-discriminate-all-comprehensibility-levels.md) [+W]
+- *Does teaching learners to link and reduce words change how they speak and what they hear?* [Explicit reduced-forms instruction increases the number of reduced forms EFL learners produce in a short recorded speaking task, while regular instruction alone does not](../claims/reduced-forms-instruction-improves-production.md) [+W]
+- *Does repeating a speaking task make learners more fluent, and only on that task?* [Task rehearsal improves fluency and complexity on the repeated task but does not transfer to a new task of the same type](../claims/task-repetition-fluency-complexity-same-task-only.md) [~W]
+- *Do learners' errors follow their first language, so that it can guide which features to teach?* [The learner's first language influences target-language pronunciation and is a significant factor in foreign accents, causing errors in aspiration, intonation, and rhythm](../claims/native-language-interference-shapes-pronunciation-errors.md) [~W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -126,7 +130,7 @@ Claims bearing on pronunciation teaching that were read for this rewrite but are
 
 - [Profy practice shows larger observed pronunciation-intelligibility improvement than elicited imitation](../claims/profy-intelligibility-gain-over-elicited-imitation.md) [+M] — one small design study (10 Japanese learners, five raters) of an AI pronunciation tool against elicited imitation; bears on tool choice for the segmental strand, not on the curriculum's balance.
 - [Whether individual or peer practice works better with ASR-based pronunciation training is unsettled](../claims/individual-work-best-asr-pronunciation-training.md) [~M] — bears on how to organise the ASR self-practice; cited in the children row.
-- [Teachers attribute students' lack of pronunciation progress mainly to instruction and practice factors rather than learner factors](../claims/teachers-blame-instruction-over-learners-for-progress.md) [~M] — teacher survey from the source article; context for why the pattern specifies time and practice, not evidence for it.
+- [In a survey of 14 instructors in one intensive English program, 56% of the reasons given for students' lack of pronunciation progress concerned instruction and practice, and 40% concerned the learner](../claims/teachers-blame-instruction-over-learners-for-progress.md) [~M] — teacher survey from the source article; context for why the pattern specifies time and practice, not evidence for it.
 - [Iranian undergraduate EFL students in a class taught phonetic transcription scored higher on a word stress test than a class taught by listening and repeating](../claims/phonetic-transcription-improves-word-stress-learning.md) [+W] — attached 2026-11-01 from Ghorbani (2019), which proposed "Material developers should embed phonetic transcription in English textbooks to encourage teaching lexical stress patterns".
 
 ## Illustrative design instance and observation record

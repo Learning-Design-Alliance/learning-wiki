@@ -81,8 +81,9 @@ Survey statements S7–S8 in the gross anatomy course (N = 749): "The Magic Mirr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — the general claim this finding bears on, with the studies behind it
 - [After the elective course, the Magic Mirror outperformed the Anatomage in approval rates on almost all survey statements, with significantly higher intuitiveness and self-directed learning ratings.](elective-survey-magic-mirror-outperforms-anatomage.md) — reports the opposite
 - [Anatomage-based gross anatomy study of the pelvis and musculoskeletal system appears equivalent to cadaveric dissection](anatomage-pelvis-musculoskeletal-equivalent-cadaveric.md) — related
 - [81.9% of students endorsed the Anatomage as realistic compared to cadaveric dissection, with 'somewhat realistic' (67.0%) exceeding 'very realistic' (14.9%)](anatomage-realism-compared-to-cadaveric-dissection.md) — related

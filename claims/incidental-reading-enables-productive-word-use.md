@@ -49,7 +49,7 @@ Ponniah (2011) experiment reported in the review: adult ESL experimental subject
 - [Words gained from reading alone held up at a delayed test while much of the gain from direct word study was lost, though the students taught directly still scored higher](incidental-vocabulary-retained-intentional-forgotten.md) — related
 - [Combining intentional and incidental vocabulary learning produces greater gains and better retention than either mode alone](combined-intentional-incidental-greater-gains.md) — related
 - [Tasks with higher involvement load, involving search and evaluation, are conducive to better word retention, with marginal glosses efficient for incidental learning](involvement-load-tasks-improve-word-retention.md) — related
-- [Reading with marginal glosses is the most beneficial task condition for incidental vocabulary acquisition gains](marginal-glosses-most-beneficial-task.md) — related
+- [In one study of 125 ESL freshmen, as reported in a review, reading with marginal glosses gave the largest incidental vocabulary gains of four reading tasks](marginal-glosses-most-beneficial-task.md) — related
 - [Reading a single authentic novel yields incidental vocabulary gains, with more gains for words occurring more than five times](single-novel-reading-incidental-vocabulary-gains.md) — related
 - [L2 learners pick up vocabulary incidentally from meaning-focused input, with reading the most-studied mode and listening yielding similar proportions of words learned](incidental-vocabulary-learning-through-reading-for-meaning.md) — a broader claim this one bears on
 - [A critical mass of roughly 10,000-12,000 words is needed for fluent reading, from which ESL strategies can begin](vocabulary-critical-mass-10000-12000-words.md) — related

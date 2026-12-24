@@ -43,8 +43,9 @@ Quasi-experiment comparing the 36% of children who had a phone with them that da
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The passive brain drain effect of mere smartphone presence is highly susceptible to publication bias and often statistically indistinguishable from zero](smartphone-presence-brain-drain-publication-bias-null.md) — the general claim this finding bears on, with the studies behind it
 - [Among phone-owning children from non-English-speaking homes, sixth graders who began texting earlier and children who played games on their first phone had better reading comprehension; neither link was significant for English-speaking homes](language-moderates-phone-use-comprehension-links.md) — related
 - [Presence of a child's phone next to the test did not significantly affect elementary children's reading comprehension in a repeated-measures experiment](phone-presence-no-reading-comprehension-effect.md) — related
 - [Notifications received during a seven-minute reading test were not significantly related to elementary children's reading comprehension, because most children received none](notifications-not-related-comprehension.md) — related

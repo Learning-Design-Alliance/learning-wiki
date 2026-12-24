@@ -45,6 +45,8 @@ ANCOVA on posttest scores of the mastery learning group with pretest as covariat
 Problems in the article itself, found on checking this page against it: Table 3 prints R squared = .26 for a model whose sums of squares give .026 (157.03 of 5966.62); the adjusted value (-.013 by calculation) is printed as -0.13. The F value is consistent.
 
 ## Related Claims
+
+- [Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes](mastery-learning-effects-larger-for-lower-aptitude-students.md) — the general claim this finding bears on, with the studies behind it
 - [Senior school classes taught circle geometry with mastery learning scored much higher on the posttest than classes taught conventionally](mastery-learning-improves-circle-geometry-achievement.md) — related
 - [Performance differed significantly across low, medium and high scoring students taught with behavioural objectives, with low scorers benefiting most](behavioural-objectives-scoring-level-differences-set-theory.md) — related
 - [Retention scores of mastery learning students fall significantly below their posttest scores in circle geometry](mastery-learning-retention-decline-circle-geometry.md) — related

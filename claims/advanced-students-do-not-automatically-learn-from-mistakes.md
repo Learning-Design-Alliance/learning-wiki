@@ -89,7 +89,7 @@ Among comparison group students, a comparable number regressed as improved on th
 
 ## Related Claims
 
-- [The incentive to correct mistakes had the greatest impact on students who performed poorly on the midterm exam, shrinking the low-high performance gap](mistake-correction-incentive-greatest-benefit-low-performers.md) — related
+- [The incentive to correct mistakes had the greatest impact on students who performed poorly on the midterm exam, shrinking the low-high performance gap](mistake-correction-incentives-benefit-low-performers-most.md) — related
 - [The incentivized group showed no statistically significant advantage on four other final exam problems whose midterm mistakes they had not diagnosed](no-transfer-to-undiagnosed-final-problems.md) — related
 - [Initially high-performing students performed very well on the repeated final exam problems regardless of the intervention](high-performers-unaffected-by-correction-incentive.md) — related
 - [Medium-performing students in the incentivized group almost all improved on the posttest, whereas comparison-group medium performers were as likely to deteriorate as to improve](medium-performers-improve-with-incentive-not-without.md) — related
@@ -97,7 +97,6 @@ Among comparison group students, a comparable number regressed as improved on th
 - [An incorrect solution that yields an apparently correct answer can prevent students from learning from their mistakes](plausible-wrong-answer-blocks-mistake-learning.md) — a narrower finding that bears on this claim
 - [Advanced physics students' average final-exam performance on problems repeated from midterms is slightly worse than their midterm performance, despite access to solutions and feedback](repeated-problems-final-worse-than-midterm.md) — a narrower finding that bears on this claim
 - [Performance on problems administered a second time is widely distributed: some advanced students improved or performed equally well while a comparable number performed less well](wide-distribution-repeat-problem-performance.md) — related
-- [The incentive to correct mistakes had greater impact on final exam performance of students who had not performed well on the midterm exam](mistake-correction-incentives-benefit-low-performers-most.md) — related
 - [Students using personalized automatic quiz generation corrected previous mistakes more frequently than students with traditional computer-aided question generation](personalized-quiz-generation-improves-mistake-correction.md) — a narrower finding that bears on this claim
 - [Completed solutions and mistakes offer opportunities for reflection that improve future problem solving](post-solution-reflection-and-mistake-analysis.md) — reports the opposite
 - [Students report high mental engagement during the final group exam even though they know they will not be re-tested on the material](final-group-exam-engagement-high-without-retesting.md) — related

@@ -45,9 +45,10 @@ Field experiment with 38 media communication students randomly assigned to a 48-
 Problems in the article itself, found on checking this page against it: The p values printed for the t-tests fit one-tailed tests (t(16) = 1.80, p = .045 would be about .09 two-tailed), and the article does not say so.
 
 ## Related Claims
+
+- [Students in reviewed studies report positive feelings towards videos that show the instructor, though less positive than towards face-to-face instruction](instructor-presence-positive-affective-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [No effects of visible instructor on motivation across three field studies](no-visible-instructor-motivation-effects.md) — related
-- [No effects of visible instructor on social presence in Studies 2 and 3](no-visible-instructor-social-presence-studies23.md) — related
-- [Students randomly given a lecture video with a visible instructor rated social presence higher in a small exploratory field experiment (n = 18, d = 0.85), but two follow-up experiments found no significant difference](visible-instructor-social-presence-study1.md) — related
+- [No effects of visible instructor on social presence in Studies 2 and 3](visible-instructor-social-presence-study1.md) — related
 - [No effects of visible instructor on extraneous processing across three field studies](no-visible-instructor-extraneous-processing.md) — related
 - [No effects of visible instructor on learning outcomes across three field studies](no-visible-instructor-learning-effects.md) — related
 - [The authors argue instructor presence is unlikely to improve learning outcomes unless the instructor's visible behavior provides information learners can directly use for the task](instructor-presence-requires-usable-task-relevant-information.md) — related

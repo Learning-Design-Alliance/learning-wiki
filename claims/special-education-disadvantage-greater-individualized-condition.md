@@ -63,7 +63,8 @@ On WJ Passage Comprehension, differences in the standardized protocol and compar
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Extant evidence favors standardized Tier 2 intervention approaches over problem-solving approaches for early reading and mathematics](tier2-standardized-approaches-favored.md) — the general claim this finding bears on, with the studies behind it
 - [Tier 3 students receiving the individualized research intervention showed significantly greater gains than typical-school-instruction controls in word reading, word reading efficiency (sight word), and sentence/paragraph comprehension](tier3-individualized-intervention-improves-word-reading-comprehension.md) — related
 - [Individualized and standardized Tier 3 reading treatments did not differ significantly on reading outcomes, with only a small standardized-treatment advantage on word attack](individualized-versus-standardized-reading-intervention-no-difference.md) — related

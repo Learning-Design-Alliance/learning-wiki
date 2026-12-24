@@ -43,8 +43,9 @@ Moderator comparison of the programs' theoretical background across included stu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [One meta-analysis reports that the effect of self-regulated learning does not differ by course type, strategy type, school level or learning context, but its printed statistics contradict this for all but strategy type](srl-effect-no-significant-moderator-differences.md) — the general claim this finding bears on, with the studies behind it
 - [Extended SRL training programs enhance university students' academic performance, self-reported SRL strategies, and motivation (overall g = .38)](srl-training-university-students-overall-g38.md) — related
 - [SRL training effects vary by outcome category, largest for metacognitive strategies (g = .40) and smallest for cognitive strategies (g = .32)](srl-training-effects-by-outcome-category.md) — related
 - [Teacher feedback in SRL training programs predicts larger effects on self-reported metacognitive strategies, resource management strategies, and motivation](feedback-moderates-srl-training-effects.md) — related

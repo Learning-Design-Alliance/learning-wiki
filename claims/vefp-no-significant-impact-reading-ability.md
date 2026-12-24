@@ -44,11 +44,12 @@ Registered trial that randomised 649 Year 7 pupils with low predicted reading le
 
 ## Discussion
 
-
 ## Learner Variables
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Vocabulary instruction increases knowledge of taught words but shows limited transfer to untaught words or general reading comprehension](vocabulary-instruction-limited-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [No reliable effect of the Vocabulary Enrichment Full Programme on reading was detected for Year 7 pupils eligible for free school meals](vefp-fsm-subgroup-null-reading.md) — related
 - [No reliable sign was detected that the Vocabulary Enrichment Full Programme worked differently for weaker and stronger Year 7 readers](vefp-subgroup-interactions-null.md) — related
 - [Teachers combined the three parts of the Vocabulary Enrichment Full Programme in very different ways, and the evaluators thought this may have reduced its potential to improve reading](vefp-component-variation-pilot-needed.md) — related

@@ -24,7 +24,7 @@ sources:
 # Criterion- and Norm-Referenced Testing
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 42 claims (10 for, 29 mixed, 3 against) · 29 studies (10 theoretical, 8 associational, 5 design, 4 causal, 1 quant-synthesis, 1 review), `q1`–`q4` · 2 of 29 report an effect size · 42 claims rest on one study
+> **Evidence** · 45 claims (12 for, 30 mixed, 3 against) · 31 studies (10 theoretical, 8 associational, 5 design, 4 causal, 2 quant-synthesis, 2 review), `q1`–`q4` · 2 of 31 report an effect size · 45 claims rest on one study
 
 ## Conditional relationship
 
@@ -138,6 +138,11 @@ The claims differ in kind (definitional arguments, a simulation, a standard-sett
 - *What does a score read against a defined standard tell a teacher that a rank against other learners does not?* [Criterion-referenced tests indicate whether a particular skill or objective has been achieved rather than comparing performance to other test takers](../claims/criterion-referenced-tests-measure-mastery-not-relative-standing.md) [+W]
 - *Does a pass on the check mean what the criterion says: are the items, cut scores and raters dependable?* [Criterion-referenced tests require empirically-based construct validation studies](../claims/criterion-referenced-tests-need-construct-validation.md) [+W]
 - *Is a norm-referenced score on its own an accurate basis for selection or identification?* [Traditional gifted identification tests cannot fully determine learning potential and omit classroom-learning components](../claims/traditional-identification-tests-fail-learning-potential.md) [~W]
+- *Does the method used to set a pass mark change how many learners pass?* [Angoff methods produce significantly higher pass rates than conventional fixed standard-setting methods](../claims/angoff-higher-pass-rates-than-fixed.md) [+M]
+- *Do the judges who set a pass mark agree closely enough for it to be dependable?* [Angoff and Modified Angoff standard-setting show good inter-rater reliability in dental education, with reported coefficients ranging from 0.65 to 0.94](../claims/angoff-good-inter-rater-reliability-dental.md) [+M]
+- *Does a norm-referenced score still mean the same thing when the norm group changes?* [A 1910 paper argues, without data, that norms are useful only for groups of the same general type with equal opportunity to acquire what is measured](../claims/norms-valid-only-for-comparable-groups.md) [~W]
+- *Do scores overlap so much between grades that a grade norm says little about one pupil?* [Intelligence-test scores overlap substantially across non-consecutive grades, with some fourth graders scoring above the fifth-grade norm](../claims/grade-overlapping-of-point-scale-scores.md) [~W]
+- *Do learners perform as well under pass/fail grading as under graded scales?* [Meta-analysis finds resident performance from tiered and pass/fail clerkship systems not statistically significantly different across overall performance, learning ability, work habits, personal evaluations and educational evaluation](../claims/meta-analysis-no-resident-performance-difference-tiered-pf.md) [~M]
 
 ## Further evidence, not yet read against this model
 
@@ -169,9 +174,9 @@ The model should weaken if teachers given skill-level criterion-referenced repor
 - [Most adolescents with cochlear implants kept the same reading standing relative to hearing peers, average or below average, from elementary school to high school](../claims/ci-students-maintain-reading-standing-over-time.md) [~W]
 - [ISAT cut scores differ by grade and subject, with eighth-grade mathematics requiring a high score and eighth-grade reading a relatively low one to meet standards](../claims/isat-cut-scores-vary-grade-subject.md) [~W]
 - [Massachusetts K–3 students screened with DIBELS 8th Edition or mCLASS scored above the national average, with a median national percentile of 58 at end of year and 66 percent growing at average or above-average rates](../claims/ma-above-national-average-literacy.md) [~W]
-- [Experimental and statistical norms are practically useful only when determined for a group of the same general type with equal opportunity to acquire the measured characteristics](../claims/norms-valid-only-for-comparable-groups.md) [~W]
+- [A 1910 paper argues, without data, that norms are useful only for groups of the same general type with equal opportunity to acquire what is measured](../claims/norms-valid-only-for-comparable-groups.md) [~W]
 - [Drawing scores rose unevenly from grade 1B to 8A, and the author could suggest typical scores only for groups of grades, not for each grade](../claims/drawing-group-norms-not-per-grade-norms.md) [~W]
-- [Corrected measures of overlapping show 33 per cent correct classification rather than the 17 per cent previously reported, and 19.5 per cent rather than 33 per cent exceeding or falling short of the adjacent grade's median](../claims/kelley-corrected-overlapping-classification-percentage.md) [~W]
+- [Kelley's 1918 correction to published figures on how far school grades overlap raises the share correctly classified from 17 to 33 per cent, and lowers the share beyond the adjacent grade's median from 33 to 19.5 per cent](../claims/kelley-corrected-overlapping-classification-percentage.md) [~W]
 - [Intelligence-test scores overlap substantially across non-consecutive grades, with some fourth graders scoring above the fifth-grade norm](../claims/grade-overlapping-of-point-scale-scores.md) [~W]
 - [Misclassified assessments cluster near placement cut scores](../claims/misclassifications-cluster-near-cut-scores.md) [~W]
 - [Mastery Angoff produces the highest cut scores and lowest pass rates among Angoff variants](../claims/mastery-angoff-highest-cut-scores.md) [~W]

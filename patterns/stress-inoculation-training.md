@@ -14,7 +14,7 @@ grain_size: course
 # Stress Inoculation Training
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 26 claims (5 for, 17 mixed, 4 against) · 19 studies (12 causal, 3 qualitative, 2 associational, 1 review, 1 design), `q1`–`q3` · 4 of 19 report an effect size · 25 claims rest on one study
+> **Evidence** · 28 claims (6 for, 18 mixed, 4 against) · 21 studies (12 causal, 3 review, 3 qualitative, 2 associational, 1 design), `q1`–`q3` · 4 of 21 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -77,6 +77,15 @@ Ask for three facts when the brief omits them: **which stressful situations the 
 | Evaluation or observation is itself the stressor | Begin the ladder with a small or unobserved audience and add evaluation on later rungs. | [Stress from being observed](../claims/sbe-observation-stress-dental-students.md) [~M] |
 | A high-stakes event on a known date | Begin weeks ahead and allow booster time before the event. | [Mental training methods began weeks ahead](../claims/mental-training-positive-effects-surgical-stress.md) [~M] |
 | School-age learners or a group with known trauma history | Adapt language, stressors and pacing, and seek expert input on safe exposure. No offered claim tests this population. | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does training in coping skills beforehand make people feel less stressed when they perform a pressured task?* [Mental training methods for surgical stress management show positive effects on stress experience and technical performance](../claims/mental-training-positive-effects-surgical-stress.md) [~M]
+- *Do learners feel less stressed or anxious as they repeat a simulation?* [Perceived stress decreases from the first to the second simulation in both groups, while presence remains stable and group-equal](../claims/perceived-stress-decreases-across-simulations.md) [~M]
+- *Does stress during a simulation hurt performance?* [In a systematic review of 20 healthcare simulation studies, 11 found poorer performance under stress, eight found no significant difference and one found better performance](../claims/high-stress-simulation-impairs-performance.md) [~M]
+- *Does rehearsing a procedure in the mind improve how well people then perform it?* [Mental practice improves surgical technical and non-technical performance in the majority of primary studies synthesised in systematic reviews](../claims/mp-improves-surgical-performance-majority.md) [+M]
 
 ## Elements and limits
 

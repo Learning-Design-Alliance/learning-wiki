@@ -60,6 +60,28 @@ Narrative synthesis of the countervailing finding: Schulz and Voermanek's log-da
 
 > "In contrast, Schulz & Voermanek, ( 2025) found a negative relationship between observed help-seeking and learning achievement in Switzerland. However, this effect was largely explained by help-abuse, as only the use of step-by-step hints was detrimental, whereas strategic help-seeking showed no negative association."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners who ask for more help, or use it more carefully, learn more?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **13 distinct studies** (8 associational, 3 causal, 2 review), `q2`–`q3`, 3 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Navarro-Ibáñez 2026](https://doi.org/10.1007/s10648-026-10208-6) | q2 · review · r3 | i? | this claim |
+| [Ryan and Shin 2011](https://doi.org/10.1016/j.learninstruc.2010.07.003) | q2 · associational · r2 | i? | [Help-seeking tendencies predict third-quarter grades controlling for first-quarter grades](help-seeking-predicts-quarter3-grades.md) (supports) |
+| [Amy Ogan 2015](https://doi.org/10.1007/s40593-014-0034-8) | q2 · associational · r2 | i? | [Help abuse is negatively associated with learning in both the Philippines and United State](help-abuse-negative-philippines-us.md) (supports) |
+| [Aleven et al. 2006](<https://doi.org/10.3233/irg-2006-16(2)02>) | q2 · associational · r2 | i3; i? | [The frequency of students' help-seeking bugs strongly predicts lower post-test performance](help-seeking-bug-rate-correlates-lower-posttest.md) (supports) |
+| Aleven 2006 | q2 · associational · r2 | i3 | [The frequency of students' help-seeking bugs strongly predicts lower post-test performance](help-seeking-bug-rate-correlates-lower-posttest.md) (supports) |
+| [Butler 1995](https://doi.org/10.1037/0022-0663.87.2.261) | q3 · causal · r2 | i? | [Children who requested help for early unsolved puzzles solved more later puzzles on their ](early-help-seeking-predicts-later-independent-solving.md) (supports) |
+| [Wood 1999](<https://doi.org/10.1016/s0360-1315(99)00030-5>) | q2 · associational · r2 | i? | [Aptitude-process interactions: for low-knowledge learners (not high), errors predict worse](aptitude-process-interactions-help-seeking.md) (qualifies) |
+| [Newman 1995](https://doi.org/10.3102/00028312032002352) | q3 · causal · r2 | i? | [Adaptive help seeking contributes to problem-solving performance over and above math achie](adaptive-help-seeking-performance-third-graders-learning-goals.md) (qualifies) |
+| [Aleven 2016](https://doi.org/10.1007/s40593-015-0089-1) | q2 · review · r3 | i? | [Students frequently used on-demand help ineffectively, and raw help frequency correlated n](ineffective-help-seeking-log-data-findings.md) (qualifies) |
+| [Ha Cheyeon 2023](https://doi.org/10.1371/journal.pone.0284385) | q3 · associational · r3 | i? | [Help-seeking's within-school effect on literacy varies by school location: positive in urb](help-seeking-literacy-varies-by-location.md) (qualifies) |
+| [Adam C Sales and John F Pane 2018](https://doi.org/10.48550/arxiv.1808.02528) | q2 · associational · r2 | i0 | [In a matched observational study within the CTA1 trial, being a high hint user is associat](high-hint-users-lower-posttest-observational.md) (counts against) |
+| [Kizilcec 2017](https://doi.org/10.1016/j.compedu.2016.10.001) | q3 · associational · r2 | i? | [Help seeking negatively predicts goal attainment in MOOCs](help-seeking-negative-predictor-mooc-goal-attainment.md) (counts against) |
+| [Tuti T 2020](https://doi.org/10.2196/17100) | q3 · causal · r2 | i? | [Longer time on learning tasks and higher feedback-hint ratios were associated with lower n](time-and-hint-ratio-negatively-associated-gains.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

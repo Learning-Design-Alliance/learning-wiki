@@ -43,6 +43,7 @@ Simulation of final group performance versus group size N for initial conditions
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In engineering and technology courses, small-group learning showed larger average gains over lecture in studies with self-selected or random groups than in those with ability groups, and with groups of three to five than with pairs](group-formation-and-size-moderate-small-group-effects.md) — the general claim this finding bears on, with the studies behind it
 - [In the model's simulations, group performance increases through discussion even when no group member initially knows the correct answer, provided initial opinions sufficiently differ](simulation-group-discussion-improves-performance-diverse-initial-opinions.md) — related

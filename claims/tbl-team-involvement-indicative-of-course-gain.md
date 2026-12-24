@@ -43,8 +43,9 @@ Quasi-experiment 2: 68 first-year engineering students in a 2016 TBL calculus co
 
 ## Discussion
 
-
 ## Related Claims
+
+- [IRAT performance shows a stronger association with final exam performance than TRAT performance does](irat-stronger-final-exam-association-than-trat.md) — the general claim this finding bears on, with the studies behind it
 - [Incorporating video review feedback into leadership training had a positive effect on emergency medicine residents' team-leader performance in a pilot study](video-review-feedback-resident-leadership-pilot.md) — related
 - [In a modified team-based learning course without peer evaluation, self-rated team approach did not differ significantly between groups that favoured peer evaluation and groups that opposed it](peer-evaluation-opinion-no-impact-team-approach.md) — related
 - [A purpose-built first-class diagnostic test showed the Calculus III science students were weakly prepared, with scores far below the course's readiness thresholds](diagnostic-test-reveals-weak-calculus-iii-preparation.md) — related

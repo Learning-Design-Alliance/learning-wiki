@@ -41,8 +41,9 @@ Meta-analysis of 8 RCTs (824 BOPPPS vs 882 traditional students) using a random-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes](blended-boppps-favorable-subjective-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [BOPPPS teaching model improves practice scores in Fundamentals of Nursing compared with traditional teaching](boppps-improves-practice-scores-fundamentals-nursing.md) — related
 - [BOPPPS teaching model improves theoretical scores in Fundamentals of Nursing compared with traditional teaching](boppps-improves-theoretical-scores-fundamentals-nursing.md) — related
 - [BOPPPS with virtual simulation improves humanistic care ability overall (d = 0.46), with gains in cognition and patience but not courage](boppps-virtual-simulation-humanistic-care.md) — related

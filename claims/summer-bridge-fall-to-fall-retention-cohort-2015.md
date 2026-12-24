@@ -43,8 +43,9 @@ Analysis of retention, defined as continued enrollment from fall of first year t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Summer bridge programs have potentially positive effects on college degree attainment, with graduation rates of 70% for participants versus 67% for non-participants](summer-bridge-potentially-positive-degree-attainment.md) — the general claim this finding bears on, with the studies behind it
 - [Summer Bridge participants in cohorts 2014 and 2015 had significantly higher gatekeeper pass rates, semester GPA, and earned credit hours than controls](summer-bridge-significantly-higher-gpa-credit-hours.md) — related
 - [In one NVCC summer bridge cohort, 100 percent of students who completed the program were reported to continue to the next semester, described as much higher than normal retention](nvcc-bridge-program-full-retention.md) — related
 - [Prior studies reviewed report that summer bridge participants persist to the second year and earn higher GPAs than non-participants](prior-studies-bridge-persistence-gpa.md) — a broader claim this one bears on

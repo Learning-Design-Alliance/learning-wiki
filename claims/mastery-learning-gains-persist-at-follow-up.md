@@ -108,7 +108,7 @@ Twenty seventh-grade classes were randomly assigned to a self-instructional geog
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do the gains last after the course ends?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **5 distinct studies** (3 quant-synthesis, 2 causal), `q3`–`q4`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do the gains last after the course ends?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **8 distinct studies** (4 causal, 3 quant-synthesis, 1 review), `q2`–`q4`, 2 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -117,6 +117,9 @@ Twenty seventh-grade classes were randomly assigned to a self-instructional geog
 | [Laney et al. 1996](https://doi.org/10.1207/s15566935eed0703_4) | q3 · causal · r2 | i? | this claim |
 | Jones 1974 | q3 · causal · r2 | i? | this claim |
 | Guskey 1985 | q3 · quant-synthesis · r2 | i2 | [Group-based mastery learning improves retention of learned material, with an average effec](mastery-improves-retention.md) (supports) |
+| [Arlin 1983](https://doi.org/10.1037//0022-0663.75.2.187) | q3 · causal · r2 | i? | [Mastery students retain more after four days than nonmastery students, but use more learni](mastery-learning-higher-retention-more-time-four-days.md) (supports) |
+| [Adeniji 2018](https://doi.org/10.12973/iji.2018.11460a) | q3 · causal · r1 | i? | [Retention scores of mastery learning students fall significantly below their posttest scor](mastery-learning-retention-decline-circle-geometry.md) (qualifies) |
+| [Semb 1994](https://doi.org/10.3102/00346543064002253) | q2 / q3 · review · r3 | i? | [Most instructional strategies that promote higher original learning do not produce differe](instructional-strategies-little-retention-benefit.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

@@ -43,8 +43,9 @@ Within-subjects ANOVA of logit-transformed item p-values across immediate post-t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [When provided directly after reading, elaborate and knowledge-of-correct-response feedback outperform knowledge-of-response feedback](feedback-type-after-reading-ef-kcr-beat-kor.md) — the general claim this finding bears on, with the studies behind it
 - [Exploratory finding: after an incorrect parent-item answer, conceptually focused feedback outperformed right/wrong feedback on far transfer items (Cohen's D = 0.6), though the parent interaction was non-significant](conceptual-feedback-far-transfer-after-incorrect.md) — related
 - [Participants spend significantly longer reading conceptually focused feedback than the other two feedback types](conceptual-feedback-longer-reading-times.md) — related
 - [No statistically significant difference between response-oriented and conceptually focused feedback, and no decline from initial test to 1-week retention](no-difference-elaborated-formats-no-occasion-decline.md) — related

@@ -34,7 +34,7 @@ sources:
 # Example-Rule Coordination
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 22 claims (13 for, 9 mixed) · 20 studies (14 causal, 3 theoretical, 2 review, 1 quant-synthesis), `q2`–`q4` · 8 of 20 report an effect size · 18 claims rest on one study
+> **Evidence** · 25 claims (15 for, 10 mixed) · 30 studies (20 causal, 5 theoretical, 3 review, 2 quant-synthesis), `q1`–`q4` · 14 of 30 report an effect size · 18 claims rest on one study
 
 ## Conditional relationship
 
@@ -55,7 +55,17 @@ Ask for three facts when the brief omits them: **is the goal applying a stated p
 | Teacher education: learners compare classroom cases to learn a theory | Give the key features to look for during comparison; they raised explanation scores. Whether the principle comes before or after did not change knowledge, but before lowered reported extraneous load | [Key features improved explanation in case comparison](../claims/key-features-improve-explanation-in-case-comparison.md) [+M]; [Input before comparison lowered extraneous load](../claims/input-before-raises-germane-lowers-extraneous-load.md) [~M]; [Timing of input did not change knowledge](../claims/input-timing-no-effect-knowledge-case-comparison.md) [~M] |
 | Only one example is available | Expect adding a stated principle to a single analogue not to raise transfer by itself; add a second case to compare | [An explicit principle added to a single analogue did not increase transfer](../claims/verbal-principle-added-to-analog-no-transfer-benefit.md) [~M] |
 | Invention activities in statistics, with a later explanation | Expect invention to help on the conceptual activity and telling to help on the procedure it demonstrated | [Invention and tell-and-practice each did better on a different activity](../claims/invention-vs-tell-and-practice-learning-performance.md) [~M] |
-| Abstract symbols in mathematics or science | Start with a concrete example and fade to the general representation, linking each step to the last, rather than using only one | [A fading progression beat a single representation](../claims/fading-progression-beats-single-representation.md) [+M]; [Fading beat generic or concrete alone](../claims/fading-condition-outperformed-generic-and-concrete.md) [+M] |
+| Abstract symbols in mathematics or science | Start with a concrete example and fade to the general representation, linking each step to the last, rather than using only one | [A fading progression beat a single representation](../claims/fading-progression-beats-single-representation.md) [+M]; [Fading beat generic or concrete alone](../claims/concreteness-fading-best-transfer-undergraduates.md) [+M] |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does comparing analogous cases improve transfer more than studying cases one at a time?* [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](../claims/comparing-contrasting-cases-improves-learning.md) [+S]
+- *Should learners attempt a problem before the idea is taught, and what must the teaching afterwards do?* [Productive Failure Improves Conceptual Learning](../claims/productive-failure-improves-conceptual-learning.md) [~M]
+- *Does moving from concrete to iconic to abstract, with explicit links, beat starting abstract or staying concrete?* [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](../claims/manipulatives-require-connection-to-concept.md) [+M]
+- *Does giving learners the key features or the principle along with the examples help more than the examples alone?* [Providing key features during case comparison improves student teachers' ability to explain teacher behavior with operant conditioning principles, but not lower levels of understanding](../claims/key-features-improve-explanation-in-case-comparison.md) [+M]
+- *Do learners learn a rule better by working it out from examples than by being told it first?* [IEGI students significantly outperformed DEGI students in oral production of English tenses one week after treatment](../claims/iegi-outperforms-degi-oral-production.md) [+W]
 
 ## Default design, while the dose is untested
 

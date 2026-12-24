@@ -63,8 +63,9 @@ Latent growth curve model regressing growth factors on condition showed the inte
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Near-errorless learning: participants acquiring procedural knowledge under accuracy instructions learned despite minimizing response errors](response-errors-not-needed-procedural-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Faster object control skill growth predicted higher initial status and faster growth of executive function](faster-object-control-growth-predicts-executive-function-growth.md) — related
 - [The same motor skills intervention accelerated the development of executive function in young children](motor-intervention-accelerates-executive-function-growth.md) — related
 - [Children with higher initial object control or executive function status showed slower subsequent growth rates](higher-initial-status-slower-skill-growth.md) — related

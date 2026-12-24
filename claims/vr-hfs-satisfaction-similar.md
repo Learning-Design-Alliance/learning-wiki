@@ -43,8 +43,9 @@ Baseline and post-session surveys in the crossover study. Willingness to train e
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students report greater satisfaction with VR-based anatomy learning than with conventional or 2D methods](vr-anatomy-satisfaction-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Participants express high satisfaction with VR MCI training and motivation to repeat it](vr-mci-training-satisfaction-motivation-repeat.md) — related
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
 - [Nontechnical decision-making and communication scores are similar between VR and HFS, but situational awareness scores are lower in VR](vr-nontechnical-scores-mixed-versus-hfs.md) — related

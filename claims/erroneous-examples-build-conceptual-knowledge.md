@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Erroneous examples improve conceptual understanding by forcing comparison with correct models.
+title: "Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals"
 status: review
 generated:
   by: "process:wiki-ingest"
@@ -29,7 +29,7 @@ evidence_strength: moderate
 newest_evidence: 2017
 ---
 
-# Erroneous examples improve conceptual understanding by forcing comparison with correct models.
+# Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r?`, 1 quant-synthesis `r?` · `q3`
@@ -66,7 +66,7 @@ Fourth- and fifth-grade students (N=74) learned decimal magnitude in a brief tut
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does setting an incorrect or non-matching case beside a correct one help learners more than correct examples alone?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **14 distinct studies** (8 causal, 3 quant-synthesis, 1 review, 1 design, 1 qualitative), `q2`–`q4`, 6 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does comparing an incorrect solution with a correct one, and explaining the error, improve understanding more than studying correct examples alone?* This table gathers the studies behind this claim and the 20 narrower claims that bear on it: **23 distinct studies** (15 causal, 3 quant-synthesis, 3 review, 1 design, 1 qualitative), `q2`–`q4`, 11 of 23 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -84,6 +84,15 @@ Fourth- and fifth-grade students (N=74) learned decimal magnitude in a brief tut
 | [Deliang Wang and Cunling Bian 2026](https://doi.org/10.48550/arxiv.2607.28630) | q2 · design · r2 | i? | [Students perceived the teacher’s modeling with contrasting cases as a turning point that r](contrasting-cases-gatekeeper-repositioning.md) (supports) |
 | [Wei J and Shang Y 2026](https://doi.org/10.3389/fpsyg.2026.1965371) | q2 · causal · r? | i? | [Error correction may support learning when it requires substantive cognitive work such as ](error-correction-effort-supports-learning.md) (qualifies) |
 | [rq3-reflections](https://doi.org/10.1145/3765964.3811667) | q3 · qualitative · r3 | i? | [Students report code understanding, debugging, and AI-limitation awareness as primary lear](student-reflections-buggy-genai-learning-benefits.md) (qualifies) |
+| [Guba 2026](https://doi.org/10.1007/s11251-025-09773-0) | q2 · causal · r? | i2 | [Correct and complete exemplars, and equally lists of defining features, produced greater i](correct-exemplars-improve-pst-fraction-explanations.md) (counts against) |
+| [Sonja Dieterich 2025](https://doi.org/10.1007/s10648-025-10071-x) | q2 · review · r3 | i? | [Erroneous examples outperformed correct examples in 9 of 21 comparisons and did not differ](errexs-vs-correx-mixed-benefit.md) (qualifies); [Contrasting erroneous examples were more often effective than correct examples and problem](con-errex-more-often-effective.md) (supports); [In the acquisition of negative knowledge, erroneous examples outperformed correct examples](errex-negative-knowledge-advantage.md) (supports); [In clinical-scenario studies by one research group, erroneous examples were beneficial onl](errex-beneficial-only-with-elaborated-feedback.md) (qualifies); [Prior knowledge moderates the effectiveness of erroneous and contrasting erroneous example](prior-knowledge-moderates-errex-effectiveness.md) (qualifies) |
+| [Große 2007](https://doi.org/10.1016/j.learninstruc.2007.09.008) | q3 · causal · r2 | i?; i2 | [Incorrect solutions in worked examples did not affect near transfer in either experiment](incorrect-solutions-no-near-transfer-effect.md) (counts against); [Erroneous examples benefit learners with more prior knowledge, while correct-only solution](erroneous-examples-prior-knowledge-interaction.md) (qualifies); [Highlighting the specific error enhanced near transfer for low-prior-knowledge learners bu](error-highlighting-helps-low-prior-knowledge-near-transfer.md) (qualifies) |
+| [Tamara van Gog & Nikol Rummel 2010](https://doi.org/10.1007/s10648-010-9134-7) | q2 · review · r3 | i? | [Erroneous examples benefit learners with more prior knowledge, while correct-only solution](erroneous-examples-prior-knowledge-interaction.md) (qualifies) |
+| [Barbieri 2016](https://doi.org/10.1016/j.lindif.2016.04.001) | q3 · causal · r2 | i? | [Studying incorrect worked examples during algebra practice did not improve post-test learn](incorrect-examples-no-overall-learning-effect.md) (counts against) |
+| [Khasawneh AA 2022](https://doi.org/10.3389/feduc.2022.899288) | q2 · causal · r1 | i?; i3 | [Seventh graders in a class taught proportion through error analysis scored higher on the p](error-analysis-proportional-reasoning-gain.md) (supports) |
+| [Sarah Shi Hui Wong 2026](https://doi.org/10.1007/s11251-026-09819-x) | q3 · causal · r3 | i2 | [Deliberately designing and correcting one's own invalid experiments improves far transfer ](derring-far-transfer-facorial-design-advantage.md) (qualifies) |
+| [Lara M. van Peppen 2021](https://doi.org/10.1007/s11251-021-09559-0) | q3 · causal · r2 | i? | [Contrasting examples, correct examples, erroneous examples, and practice problems produced](no-condition-differences-ct-practice-formats.md) (counts against) |
+| [Bruce M. McLaren & Deanne M. Adams & Richard E. Mayer 2015](https://doi.org/10.1007/s40593-015-0064-x) | q3 · causal · r2 | i1; i? | [Erroneous examples produce significantly higher delayed-test learning gains than problem s](erroneous-examples-delayed-learning-gain-decimals.md) (supports); [Erroneous examples and problem solving do not differ significantly on an immediate posttes](erroneous-examples-no-immediate-difference.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

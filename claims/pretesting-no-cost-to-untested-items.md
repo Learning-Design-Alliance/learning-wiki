@@ -64,7 +64,7 @@ Experiment 3 secondary analysis: untested bolded items compared across condition
 
 
 ## Related Claims
-- [Pretesting enhances learning](pretesting-enhances-learning.md) — related
+- [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](pretesting-enhances-learning.md) — related
 - [Pretesting before study enhances posttest recall of tested content compared to extended study time, even when pretest answers are unsuccessful](pretesting-enhances-retention-over-extended-study.md) — related
 - [Bolding keywords directs attention and modestly benefits retention in extended study, but testing provides a larger benefit](bolding-directs-attention-modest-benefit.md) — related
 - [The pretesting effect persists when attention is directed via bolded keywords in both conditions](pretesting-effect-persists-with-bolded-keywords.md) — related

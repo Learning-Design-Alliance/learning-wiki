@@ -45,7 +45,7 @@ Realist synthesis of intervention studies addressing troublesome pharmacokinetic
 
 
 ## Related Claims
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — a broader claim this one bears on
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — a broader claim this one bears on
 - [Students report that interactive visualizations in class were motivating and aided understanding of core concepts](student-survey-interactive-visualizations-motivating.md) — a broader claim this one bears on
 - [Computer-aided instruction in pharmacology practice: cited study reports 98.7% of students achieved their learning goals](computer-aided-instruction-pharmacology-98-7-percent-goals.md) — a narrower finding that bears on this claim
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — a broader claim this one bears on

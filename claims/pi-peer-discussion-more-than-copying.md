@@ -86,4 +86,4 @@ Recording of 361 peer discussions across four introductory astronomy sections; t
 - [Correct-vote switching after peer discussion depends strongly on whether the peer answered correctly, but subsequent isomorphic-question success is similar across peer-correctness subgroups](peer-answer-correctness-moderates-vote-switching.md) — related
 - [Students who switch from an incorrect to a correct vote after peer discussion transfer the learning to a new isomorphic question at a rate exceeding a no-feedback reference group](potential-learner-group-transfers-peer-learning.md) — related
 - [Students answering both clicker votes correctly score significantly higher on isomorphic exam questions than all other vote patterns](correct-correct-clicker-pattern-higher-exam-performance.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — a broader claim this one bears on
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — a broader claim this one bears on

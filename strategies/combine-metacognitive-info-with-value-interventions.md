@@ -39,7 +39,7 @@ The article recommends that self-regulated learning interventions should not rel
 ## Claims
 
 - [Self-regulated learning improves achievement](../claims/self-regulated-learning-improves-achievement.md) [+S]
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](../claims/task-value-increases-motivation-and-engagement.md) [+M]
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](../claims/task-value-increases-motivation-and-engagement.md) [+M]
 
 ## Related Strategies
 

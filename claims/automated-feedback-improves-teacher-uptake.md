@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Checking automated feedback improves instructors’ uptake of student contributions by about 13% (TOT) with a 7% intent-to-treat effect"
-description: "Checking automated feedback improves instructors’ uptake of student contributions by about 13% (TOT) with a 7% intent-to-treat effect"
+title: "Automated feedback emails raise instructors' uptake of student contributions slightly, by about 7% of the control mean"
+description: "Automated feedback emails raise instructors' uptake of student contributions slightly, by about 7% of the control mean"
 id: automated-feedback-improves-teacher-uptake
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Checking automated feedback improves instructors’ uptake of student contributions by about 13% (TOT) with a 7% intent-to-treat effect
+# Automated feedback emails raise instructors' uptake of student contributions slightly, by about 7% of the control mean
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -40,6 +40,22 @@ Dorottya Demszky, Jing Liu, Heather C. Hill, Dan Jurafsky, Chris Piech. (2023). 
 Intent-to-treat estimates (Panel A of Table 4) from the same randomized trial. The email intervention raised uptake by 0.60 times per hour, "about 7% of the magnitude of the control mean on uptake (8.58)".
 
 > "On average, treated instructors increased their use of uptake by 0.60 times per hour of instruction (p < 0.05), which is about 7% of the magnitude of the control mean on uptake (8.58)."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can feedback, training or a working protocol help teachers and tutors build more on what learners say?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **7 distinct studies** (6 causal, 1 review), `q2`–`q3`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Demszky et al. 2023 | q3 · causal · r2 | i? | this claim |
+| Dorottya Demszky 2026 | q3 · causal · r3 | i0 | [Automated post-session feedback on talk moves increased volunteer tutors' eliciting of lea](tutor-feedback-raises-eliciting-uptake-reasoning.md) (supports) |
+| [Chen H 2026](https://doi.org/10.3389/fpsyg.2026.1962005) | q3 · causal · r2 | i1 | [An embedded micro-randomized protocol in which teachers draft their own questioning and va](generative-preservation-protocol-raises-uptake.md) (supports) |
+| [Rose E. Wang 2024](https://doi.org/10.48550/arxiv.2410.03017) | q3 · causal · r3 | i? | [Tutors with Tutor CoPilot access prompted students to explain more, and encouraged them ge](tutor-copilot-shifts-tutors-toward-understanding-fostering-strategies.md) (supports) |
+| Rose E. Wang 2025 (2) | q3 · causal · r3 | i? | [Tutors with Tutor CoPilot access prompted students to explain more, and encouraged them ge](tutor-copilot-shifts-tutors-toward-understanding-fostering-strategies.md) (supports) |
+| [Benzi Slakmon 2024](https://doi.org/10.1007/s11412-024-09423-6) | q2 · causal · r1 | i? | [After a dialogic-focused professional development intervention, mathematics teachers notic](pd-intervention-increases-teacher-dialogue-noticing.md) (qualifies) |
+| Fulton 2010 | q2 · review · r3 | i? | [Studies in a 2010 synthesis reported that teachers in STEM PLCs deliberated more about stu](stem-plc-instructional-practice-shifts.md) (supports) |
+<!-- synthesis:end -->
 
 ## Discussion
 

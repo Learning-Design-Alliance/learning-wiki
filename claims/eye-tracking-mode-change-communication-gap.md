@@ -43,8 +43,9 @@ Phase 2 eye-tracking analysis (n=9) of dwell times on the status area and info l
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Heuristic evaluation was effective in the number and nature of problems identified in a web-based learning application by a complementary team of experienced experts](he-effective-wbl-problem-identification.md) — the general claim this finding bears on, with the studies behind it
 - [Heuristic evaluation by a human factors engineer identified no critical usability issues but several major or moderate issues, which were addressed through simulator refinement](dka-simulator-usability-testing.md) — related
 - [Patients and carers rated the eTRIO-pc module's usability as good, with a mean System Usability Scale score of 78](etrio-pc-sus-78.md) — related
 - [Physicians made slightly fewer fixations on a second run with telemedical GUIs after a short training session, with no significance test reported (n=9)](eye-tracking-repeated-exposure-training-effect.md) — related

@@ -43,8 +43,9 @@ In the same RCT, the t-test comparison of objective multiple-choice scores betwe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Four meta-analyses, all carried out in China, found PBL more effective than lecture-based learning for knowledge and other skills](chinese-meta-analyses-favor-pbl.md) — the general claim this finding bears on, with the studies behind it
 - [Students taught with 3D-PBL-annotation teaching score significantly higher on subjective case-analysis questions than students taught by traditional lectures](3d-pbl-annotation-higher-case-analysis-scores.md) — related
 - [Students in the 3D-PBL-annotation group report higher satisfaction with learning motivation, academic atmosphere, teacher-student interaction, and knowledge absorption](3d-pbl-annotation-higher-satisfaction.md) — related
 - [Students in the 3D-PBL-annotation group report higher self-rated mastery of spinal endoscopic steps, anatomy, MSU classification, nerve-root manifestations, and differential diagnosis](3d-pbl-annotation-higher-self-rated-mastery.md) — related

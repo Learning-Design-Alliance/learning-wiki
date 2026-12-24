@@ -43,8 +43,9 @@ Abstract of a Navy indoctrination-course comparison reported by the abstractor; 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Live and video lectures produce statistically indistinguishable exam performance across the complete clinical medical-exam content](video-live-lectures-equal-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Live television and television recordings were superior to local instructors in teaching Naval Air Reservists.](tv-instruction-superior-to-local-instructors-naval-reservists.md) — related
 - [Almost 90 percent of comparisons between television and conventional instruction showed no substantial differences in achievement or information gain](tv-research-90-percent-no-substantial-differences.md) — a broader claim this one bears on
 - [A Facts About Science Test showed no significant differences between instruction types or ability levels, but below-average pupils preferred televised biology while above-average pupils preferred conventional instruction](tv-biology-null-test-ability-preference-split.md) — related

@@ -43,8 +43,9 @@ Accelerometer (Moki) step counts recorded for 7 days per week across a counterba
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom-based physical activity interventions showed no statistically significant pooled effect on children's physical activity levels (SMD = 0.40, CI crossing zero)](classroom-physical-activity-no-effect-overall-pa.md) — the general claim this finding bears on, with the studies behind it
 - [PAL lessons elicit moderate-to-vigorous heart-rate responses (73% HRmax) versus very light-to-light intensity in NAL lessons (51% HRmax)](pal-moderate-vigorous-heart-rate.md) — related
 - [Children's time on task is about 10 percentage points higher during PAL lessons (97%) than NAL lessons (87%)](pal-raises-time-on-task.md) — related
 - [Knowledge gains from both PAL and NAL weeks were not significantly retained at the one-week follow-up](pal-nal-retention-not-significant.md) — related

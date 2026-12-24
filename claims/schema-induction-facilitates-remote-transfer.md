@@ -43,8 +43,9 @@ The authors report, citing Catrambone and Holyoak (1989, Experiment 5), that stu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In Gick and Holyoak's radiation-problem studies, most trained participants did not transfer a solution without a hint, but virtually all solved the problem once told to use the earlier one](hinted-analogical-transfer-spontaneous-failure.md) — the general claim this finding bears on, with the studies behind it
 - [Comparing two cases yields a marked advantage over studying the same two cases separately for schema abstraction and transfer](comparison-beats-separate-case-study.md) — related
 - [Verbal statements and diagrams that failed with one analog proved highly beneficial when paired with two analogs](schema-aids-beneficial-with-two-analogs.md) — related
 - [Better schema abstraction is associated with greater transfer of the principle to a novel problem](schema-quality-predicts-transfer.md) — related

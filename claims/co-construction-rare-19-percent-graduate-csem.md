@@ -64,7 +64,6 @@ The same analysis notes that "15 out of 32 questions had an opportunity for co-c
 
 ## Related Claims
 - [Peer pairs co-constructed correct responses in 29% of eligible cases, at a frequency roughly ten times higher than predicted by random guessing.](peer-co-construction-correct-group-response.md) — related
-- [Peer collaboration can produce co-construction of knowledge: pairs answered correctly questions neither member could answer individually, with 29% of responses moving from both-incorrect individually to correct as a pair](peer-interaction-co-construction-of-knowledge.md) — related
 - [Students in one uncontrolled pre-test-to-post-test study: groups in which no member answered the ICT correctly all answered the GCT correctly 31% of the time](qm-clicker-co-construction-31-percent.md) — related
 - [When physics students retook a quantum mechanics survey in pairs or threes, groups in which nobody had been right reached the correct answer most often on questions that about half of students had answered correctly alone](qm-co-construction-peaks-half-correct.md) — related
 - [Knowledge construction occurred in 93% of eligible cases and co-construction in 72% of eligible cases across MCS questions during unguided peer collaboration](construction-co-construction-rates-ta-mcs.md) — related

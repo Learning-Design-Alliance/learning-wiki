@@ -51,4 +51,4 @@ A survey of 106 first-year undergraduates after a wiki and video-recorded group 
 
 ## Related Claims
 - [Enjoyment fully mediates the relationship between extroversion and attitude toward the activity](enjoyment-full-mediation-extroversion-attitude.md) — related
-- [Learners report more positive emotions, satisfaction, and enjoyment toward instructor-present videos than instructor-absent videos](instructor-presence-positive-affective-outcomes.md) — related
+- [Students in reviewed studies report positive feelings towards videos that show the instructor, though less positive than towards face-to-face instruction](instructor-presence-positive-affective-outcomes.md) — related

@@ -66,7 +66,7 @@ CPS improves learning when the group's discussion forces learners to externalize
 - [Frequency-based content analysis shows little variation in how CPS was actualized across groups and tasks, with Problem Reanalysis the most frequent sub-element in both task designs](../claims/content-analysis-little-variation-problem-reanalysis-most-frequent.md) [~W]
 - [Groups that initiated collaboration early, coordinated before problem-solving, and interacted continuously tended to achieve equal participation and higher satisfaction](../claims/early-coordination-continuous-interaction-equal-participation.md) [+W]
 - [Latent profile analysis of 2015 PISA data identifies four collaborative problem-solver profiles among Chinese 15-year-old students](../claims/four-collaborative-problem-solver-profiles-pisa.md) [~W]
-- [CSCL collaboration scripts substantially improve domain-specific and collaborative-skill outcomes compared with unstructured CSCL](../claims/cscl-scripts-improve-learning-outcomes.md) [~W]
+- [A theoretical article reports, citing one meta-analysis, that CSCL collaboration scripts improve domain-specific and collaborative-skill outcomes compared with unstructured CSCL](../claims/cscl-scripts-improve-learning-outcomes.md) [~W]
 - [In-service teachers used motivational regulation significantly more frequently than pre-service teachers during collaborative problem-solving](../claims/in-service-higher-motivational-regulation-frequency.md) [~W]
 - [Cognitive regulation led to negotiation in the physics task, whereas in the robotics task negotiation more often preceded cognitive regulation](../claims/cognitive-regulation-negotiation-direction-reversed.md) [~W]
 - [Argumentation quality in multiplayer game chat is an attribute of group interaction, not of individual utterances](../claims/group-argumentation-attribute-of-group-interaction.md) [~W]
@@ -105,8 +105,8 @@ CPS improves learning when the group's discussion forces learners to externalize
 
 ## The evidence by question
 
-- *Does working jointly on a task raise achievement over working alone or instruction without group work?* [Collaborative Learning Improves Outcomes](../claims/collaborative-learning-improves-outcomes.md) [+S]
-- *What makes joint work fail: the task, group size and composition, or how members take part?* [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](../claims/collaborative-situations-often-fail-productive.md) [~W]
+- *Does working jointly on a task raise achievement over working alone or instruction without group work?* [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](../claims/collaborative-learning-improves-outcomes.md) [+S]
+- *What makes joint work fail: the task, group size and composition, or how members take part?* [One presentation asserts, without data, that collaborative situations often fail to be productive](../claims/collaborative-situations-often-fail-productive.md) [~W]
 - *Do AI tools in a group's workspace improve its collaborative problem solving, and how does the way a group works with the AI change the result?* [University students who created digital stories with generative-AI help rated their own collaborative problem-solving skills higher than students who created digital stories with traditional digital tools](../claims/gai-assisted-dst-improves-cps-skills.md) [+M]
 
 ## Related Elements

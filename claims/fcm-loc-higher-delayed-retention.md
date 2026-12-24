@@ -43,8 +43,9 @@ Quasi-experiment with intact undergraduate classes in a Turkish Language course 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classroom shows increased short-term summative test scores compared to traditional classroom, but long-term effects are insignificant](flipped-classroom-short-term-score-gains-long-term-insignificant.md) — the general claim this finding bears on, with the studies behind it
 - [The flipped classroom model in live online classes produces no significant immediate learning achievement advantage over traditional teaching](fcm-loc-no-immediate-achievement-difference.md) — related
 - [The flipped classroom alone showed no significant advantage over traditional teaching on class performance, practical assessment, or theoretical examination in this course](fcm-alone-no-advantage-over-traditional.md) — related
 - [Undergraduate nursing and midwifery students in flipped course sections scored about 8 points higher in a therapeutic communication course than students in traditionally taught sections (83.3 vs 75.6 of 100)](flipped-teaching-higher-course-scores-nursing.md) — related

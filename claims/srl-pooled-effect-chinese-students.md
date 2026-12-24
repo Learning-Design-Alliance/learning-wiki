@@ -48,5 +48,5 @@ Problems in the article itself, found on checking this page against it: The pool
 - [Self-efficacy, self-evaluation, and task strategies show the largest effect sizes among SRL strategies for Chinese students, while goal orientation and attribution show small ones](srl-key-strategies-self-efficacy-task-strategies-self-evaluation.md) — a narrower finding that bears on this claim
 - [SRL scaffolds in computer-based learning environments produce a medium, significantly positive effect on academic performance (ES = 0.438)](srl-scaffolds-positive-effect-academic-performance.md) — related
 - [Self Regulated Learning Predicts Achievement](self-regulated-learning-predicts-achievement.md) — related
-- [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — related
-- [Strategy Instruction Improves Academic Performance](strategy-instruction-improves-academic-performance.md) — related
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — related
+- [Training school students in self-regulated learning has a medium average effect across performance, strategy use and motivation combined](strategy-instruction-improves-academic-performance.md) — related

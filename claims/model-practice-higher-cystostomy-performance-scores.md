@@ -44,8 +44,9 @@ Randomized comparison of 40 fourth-year medical students (20 per group) in a pro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Maternity staff whose hands-on vacuum-delivery practice was instructed one-to-one kept their skills 4-8 weeks later, while those who practised on their own after the same presentation deteriorated significantly](practice-based-vad-training-superior-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Hands-on model practice shifted the distribution of performance grades, with more excellent and fewer poor scores than video-and-literature training alone](model-practice-performance-grade-distribution.md) — related
 - [The training model costs under $2 US excluding the catheter set and is reusable, unlike commercial single-use silicone bladder models](cystostomy-model-cost-effectiveness-reusability.md) — related
 - [Mentored simulation training with a 3D-printed coronary simulator produced higher procedural efficacy scores than conventional video training in final-year medical students](simulation-training-higher-ica-efficacy-score.md) — a broader claim this one bears on

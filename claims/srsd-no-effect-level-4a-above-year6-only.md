@@ -43,5 +43,6 @@ Secondary analysis repeating the primary model using only pupils at Level 4a and
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it

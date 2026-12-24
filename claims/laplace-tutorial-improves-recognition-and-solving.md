@@ -43,11 +43,12 @@ Think-aloud interview study of 13 advanced students (graduate and undergraduate)
 
 ## Discussion
 
-
 ## Learner Variables
 - [Algebraic Thinking](../learner-variables/algebraic-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no comparison group for these gains)](electrostatics-tutorials-pre-post-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Upper-level students commonly fail to recognize when Laplace's equation applies, often selecting configurations with charge in the region of interest, and tutorial dialogues and checkpoints addressing this improved later interview performance](difficulty-recognizing-laplace-equation-applicability.md) — possibly the same claim (merge candidate)
 - [Identifying problems that can be solved effectively using Laplace’s equation was challenging for advanced students when not explicitly told which method would be effective](identifying-laplace-effectiveness-challenge.md) — related
 - [Students struggle with separation of variables, writing the general solution as a superposition, and applying the Fourier trick, and the tutorial reduced these difficulties by the unscaffolded posttest](tutorial-reduces-separation-variables-difficulties.md) — related

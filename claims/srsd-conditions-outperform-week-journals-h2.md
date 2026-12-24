@@ -41,8 +41,9 @@ Multilevel modeling results (Table 3) from the cluster-randomized trial of 370 f
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Fourth graders receiving any of the three writing interventions showed higher writing quality than students in the comparison condition](writing-intervention-groups-beat-comparison-h1.md) — related
 - [Growth trajectories differed by condition: week-journal gains rose slowly, SRSD-based groups accelerated steadily, and the comparison group showed no upward trend](condition-specific-writing-growth-trajectories.md) — related
 - [No statistically significant difference in writing quality between SRSD instruction alone and SRSD plus the SRL story-tool](srsd-vs-srsd-story-tool-null-h3.md) — related

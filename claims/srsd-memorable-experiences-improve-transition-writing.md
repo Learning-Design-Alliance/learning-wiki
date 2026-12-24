@@ -44,8 +44,9 @@ Twenty-three primary schools in Calderdale, West Yorkshire, were randomised: 11 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Pupils at Level 4a and above, who received the intervention only in Year 6, showed no significant writing benefit](srsd-no-effect-level-4a-above-year6-only.md) — related
 - [No reliable difference in reading was detected between pupils taught SRSD with memorable experiences and control pupils](srsd-no-significant-reading-effect.md) — related
 - [No reliable difference in spelling and grammar was detected between pupils taught SRSD with memorable experiences and control pupils](srsd-no-significant-spelling-grammar-effect.md) — related

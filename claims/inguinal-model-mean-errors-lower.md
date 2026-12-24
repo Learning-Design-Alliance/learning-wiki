@@ -43,8 +43,9 @@ Volunteer medical students were randomly assigned to build the model or attend a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students who built a low-cost 3D inguinal canal model committed fewer mistakes on a multiple choice test than students receiving a frontal lecture](inguinal-model-builders-fewer-test-mistakes.md) — possibly the same claim (merge candidate)
 - [All students in the experimental group succeeded in building the 3D inguinal canal model under teacher supervision in less than 15 minutes](inguinal-model-built-under-15-minutes.md) — related
 - [After 8 weeks, the AWT experimental group scored significantly higher than the control group on all five writing criteria, with lower error count](awt-posttest-outperforms-traditional-writing.md) — related

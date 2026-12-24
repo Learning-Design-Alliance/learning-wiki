@@ -62,8 +62,13 @@ The article cites Ocumpaugh et al. (2013), reporting that on average students sp
 
 ## Discussion
 
-
 ## Related Claims
+
+- [ITS evaluation results depend strongly on test type: effects are large on locally developed tests (ES = 0.73) and small on standardized tests (ES = 0.13)](test-type-moderates-its-effects.md) — the general claim this finding bears on, with the studies behind it
+
+- [Intelligent tutoring raised test scores by a median of 0.66 standard deviations over conventional instruction across 50 controlled evaluations](its-meta-analysis-median-es-066-sd.md) — the general claim this finding bears on, with the studies behind it
+
+- [Learning with intelligent tutoring systems yields a moderate, statistically significant overall advantage in achievement over non-ITS modes of instruction](its-meta-analysis-overall-effect-0-41.md) — the general claim this finding bears on, with the studies behind it
 - [Genie 2 achieved large-scale adoption, with around 67,000 United States students participating in the 2012–2013 school year](genie2-67000-us-students-2012-2013.md) — related
 - [Genie 2 teaches U.S. middle school mathematics according to the Russian curriculum and reports higher test results and improved motivation after wide school deployment](genie-2-russian-curriculum-us-deployment.md) — a narrower finding that bears on this claim
 - [Total on-task behavior (89%) in Reasoning Mind classrooms was higher than values previously observed in Cognitive Tutor and traditional US classrooms](reasoning-mind-on-task-higher-than-cognitive-tutor.md) — related

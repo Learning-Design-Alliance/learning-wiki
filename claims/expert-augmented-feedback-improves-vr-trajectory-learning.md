@@ -43,8 +43,9 @@ Controlled mixed-design experiment with 27 participants in three groups (visual,
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Randomized controlled trials show automated real-time and AI-based feedback improves surgical skill acquisition, particularly for under-performers](automated-feedback-rct-improves-surgical-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Adding haptic feedback to visual feedback does not significantly improve VR skill learning compared to visual feedback alone](haptic-adds-no-learning-benefit-over-visual.md) — related
 - [During VR training, feedback modality has a large main effect on trajectory quality and crossed obstacles, with feedback groups outperforming the control group throughout](feedback-modality-main-effect-training-performance.md) — related
 - [Expert corrections decreased over ten VR training trials in both augmented-feedback groups](expert-corrections-decrease-over-training.md) — related

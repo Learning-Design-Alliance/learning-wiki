@@ -43,8 +43,9 @@ Real-time assessment used the Arizona Clinical Interviewing Rating Scale, a 20-i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Trainees in both SP groups reported more favorable post-training feedback than TM trainees across multiple perceived outcomes](sp-groups-more-favorable-post-training-feedback.md) — related
 - [Both SSP-TCM and OSP-TCM simulation training improved TCM clinical skills performance relative to traditional didactic training](sp-simulation-improves-tcm-clinical-skills.md) — a broader claim this one bears on
 - [Both SP-TCM groups outperformed the TT group on summative online knowledge test, TCM technology application, and real-time assessment scores](sp-tcm-summative-assessment-advantage.md) — related

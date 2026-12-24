@@ -43,8 +43,9 @@ Latent growth curve model without covariants for Polish language across the thre
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reviews of inclusion disagree about its outcomes compared with segregated settings: some find no significant difference and one reports a large positive effect](inclusion-peers-not-harmed-sen-outcomes-inconsistent.md) — the general claim this finding bears on, with the studies behind it
 - [Growth of students without disabilities does not differ between inclusive classrooms with co-teaching and inclusive classrooms without co-teaching](co-teaching-no-growth-advantage.md) — related
 - [Including individual students with disabilities in regular classrooms with limited special support does not decrease achievement of students without disabilities](individual-inclusion-limited-support-no-achievement-loss.md) — related
 - [SES predicts initial achievement levels and gender predicts mathematics growth within settings, without altering between-setting growth comparisons](ses-gender-covariates-achievement-growth.md) — related

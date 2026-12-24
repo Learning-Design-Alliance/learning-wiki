@@ -44,7 +44,8 @@ Non-equivalent control group design with 83 third-year science teaching students
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 - [Prospective science teachers taught through problem-based learning scored slightly higher on a science process skills test than a traditionally taught class](pbl-significant-difference-science-process-skills.md) — related
 - [Prospective science teachers taught through problem-based learning reported more positive attitudes towards chemistry than a traditionally taught class](pbl-significant-difference-attitudes-toward-chemistry.md) — related

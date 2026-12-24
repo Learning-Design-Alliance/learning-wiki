@@ -43,5 +43,6 @@ Observational implementation analysis in the same four-level models; reach was c
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects](sel-effects-moderators-implementation-delivery.md) — the general claim this finding bears on, with the studies behind it

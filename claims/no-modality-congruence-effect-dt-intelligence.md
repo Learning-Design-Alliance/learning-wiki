@@ -48,4 +48,4 @@ Meta-regression contrasting congruent-modality coefficients (k = 342, m = 67, N 
 - [Be-creative instruction combined with originality scoring yields the strongest intelligence–DT correlation](instruction-scoring-fit-be-creative-originality.md) — related
 - [The intelligence–DT correlation is higher under test-like instructions than game-like instructions](test-like-instruction-stronger-dt-intelligence-link.md) — related
 - [Average sample age is positively associated with the intelligence–DT correlation](sample-age-positive-moderator-dt-intelligence.md) — related
-- [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — a broader claim this one bears on
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — a broader claim this one bears on

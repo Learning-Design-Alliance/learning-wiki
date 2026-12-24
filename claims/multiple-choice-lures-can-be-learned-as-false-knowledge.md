@@ -123,7 +123,7 @@ In Experiment 1, undergraduates read two passages and took a true/false test, wi
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Can taking a multiple-choice test teach learners the wrong answers it shows them, and does feedback prevent that?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 4 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Can taking a multiple-choice test teach learners the wrong answers it shows them, and does feedback prevent that?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **10 distinct studies** (6 causal, 3 review, 1 associational), `q2`–`q3`, 5 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -132,6 +132,11 @@ In Experiment 1, undergraduates read two passages and took a true/false test, wi
 | [Marsh et al. 2012](https://doi.org/10.1080/09658211.2012.708757) | q3 · causal · r2 | i3 · large effect, d = 1.59 without feedback; i3 · large effect, partial eta squared = .37 for the feedback by testing interaction | this claim; [A review reports that feedback after initial multiple-choice tests cut lure intrusions on ](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
 | [James & Storm 2025](https://doi.org/10.3390/bs15081060) | q3 · causal · r2 | i2 · medium effect, d = 0.75 against untested items; i? | this claim; [A review reports that feedback after initial multiple-choice tests cut lure intrusions on ](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) (qualifies) |
 | [Andrew C. Butler and Henry L. Roediger III 2008](https://doi.org/10.3758/mc.36.3.604) | q3 · causal · r2 | i3; i?; i2 | [Taking a multiple-choice test produces a testing effect on later cued recall, but testing ](mc-testing-effect-and-net-harm-boundary.md) (supports); [Feedback on a multiple-choice test sharply reduces lure intrusions on a later cued recall ](feedback-reduces-lure-intrusions.md) (qualifies) |
+| [Marsh 2007](https://doi.org/10.3758/bf03194051) | q2 / q3 · review · r2 | i? | [Multiple-choice testing increases the later production of multiple-choice lures as answers](mc-testing-increases-lure-production.md) (supports); [Incorrect information learned from a multiple-choice test is applied and reasoned with on ](lures-transfer-erroneous-reasoning.md) (supports) |
+| [Smith 2014](https://doi.org/10.1080/09658211.2013.831454) | q3 · causal · r2 | i3 | [Multiple-choice retrieval practice produced a negative suggestion effect (increased lure p](negative-suggestion-effect-feedback-dependent.md) (supports) |
+| [Kang and Kathleen B.; Roediger 2007](https://doi.org/10.1080/09541440601056620) | q3 · causal · r2 | i? | [Wrong responses on intervening multiple-choice tests propagated to the final test, and cor](mc-lures-propagate-false-answers-feedback-diminishes.md) (supports) |
+| [Roediger 2011](https://doi.org/10.1016/j.tics.2010.09.003) | q2 · review · r3 | i? | [Multiple-choice tests can lead students to learn incorrect information, and feedback compl](multiple-choice-lures-negative-suggestion-effect.md) (qualifies) |
+| [Nick Naujoks 2022](https://doi.org/10.1007/s11409-022-09295-x) | q2 · associational · r2 | i? | [Without feedback, more practice-test participation predicts lower specificity (worse detec](practice-test-specificity-negative-without-feedback.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

@@ -66,7 +66,7 @@ sources:
 # Modality Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 45 claims (16 for, 23 mixed, 6 against) · 56 studies (32 causal, 10 review, 7 theoretical, 6 quant-synthesis, 1 associational), `q1`–`q4` · 22 of 56 report an effect size · 27 claims rest on one study
+> **Evidence** · 46 claims (16 for, 24 mixed, 6 against) · 57 studies (32 causal, 11 review, 7 theoretical, 6 quant-synthesis, 1 associational), `q1`–`q4` · 22 of 57 report an effect size · 27 claims rest on one study
 
 ## Conditional relationship
 
@@ -172,6 +172,8 @@ Taken together: for system-paced lessons in which words explain a picture, narra
 - Does narration stop helping, or start to hurt, as learners gain expertise? [The modality effect reverses with expertise](../claims/expertise-reversal-modality-effect-review.md) [~M]
 - Does narration help in immersive VR? Unsettled: [larger effect with head-mounted displays](../claims/modality-effect-stronger-in-virtual-reality.md) [~M] against [a reversal in a VR experiment](../claims/vr-reverse-modality-bayesian-evidence.md) [-M]
 - If the words are spoken, does also printing them cost anything? [Spoken–written redundancy is not harmful on average; key terms beat verbatim text](../claims/redundancy-hurts-learning.md) [~S]
+- *When a picture or animation is narrated, does adding on-screen text that repeats the narration hurt learning?* [Adding on-screen text that repeats the narration of a visualization can impair learning, though results are mixed, while written text added to narration alone helped in most studies](../claims/redundancy-principle.md) [~M]
+- *Do captions in the language being learned help second-language learners understand a video and learn words from it?* [Captions improve second-language learners' comprehension and vocabulary from video, by a large amount on average but with wide variation between studies](../claims/captioning-second-language-videos-large-benefits.md) [~M]
 
 ## Further evidence, not yet read against this model
 

@@ -41,10 +41,26 @@ Controlled trial of a single 2-hour workshop in EBM literature searching skills 
 
 > "Overall EBM literature searching skills: 10.51 (5.10) vs. 10.50 (4.53), P=0.99"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Is one short workshop enough to teach people to find and appraise research evidence?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 review), `q1`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Kyriakoulis Konstantinos 2016 | q3 · review · r2 | i? | this claim; [A two-hour single intervention on Medline searching led intervention students to have fewe](medline-searching-intervention-fewer-errors.md) (counts against) |
+| [Feldstein David A 2010](https://doi.org/10.1186/1472-6920-10-59) | q3 · causal · r2 | i? | [A 4-hour interactive EBM workshop did not significantly improve internal medicine resident](ebm-workshop-no-test-score-effect.md) (supports) |
+| [de Mendonça C. I. D. 2026](https://doi.org/10.1111/eje.70066) | q1 · causal · r1 | i? | [Dental students' critical appraisal performance on a risk-of-bias tool rose from pre-test ](ebd-education-improves-critical-appraisal-dental-students.md) (qualifies) |
+| Mery 2014 | q3 · causal · r2 | i3 | [In a randomised experiment with 90 undergraduates, post-test scores on library searching d](online-tutorials-outperform-control-database-searching.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [After an evidence-based practice course, scores for searching, choosing sources and judging internal validity rise but stay low](modest-search-appraisal-gains.md) — the general claim this finding bears on, with the studies behind it
+
+- [Some courses in evidence-based practice show large effects on total test scores that combine knowledge and skills](ebp-teaching-large-effects-total-test-scores-some-studies.md) — the general claim this finding bears on, with the studies behind it
 - [A two-hour single intervention on Medline searching led intervention students to have fewer search errors and higher quality searches than control students](medline-searching-intervention-fewer-errors.md) — related
 - [Pharmacy students' course scores rose from 8.6/15 before an elective EBM course to 13.7/15 after it, and preceptors and students reported better literature critique and interpretation confidence](pharmacy-elective-course-gains-and-preceptor-views.md) — related
 - [Medical students who received multifaceted EBM training and searched PubMed or Medline more than three times per week increased from 9.7% to 31.7% (P<0.001)](search-frequency-increased-after-ebm-training.md) — related

@@ -60,10 +60,32 @@ Subgroup analysis of group size (Table 3): two-student groups (6 effect sizes, d
 
 > "the primary studies with small groups of three to five students produced larger effect sizes (d = 0.49) than the studies with groups of two students (d = 0.31)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*How large should a cooperative group be?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **10 distinct studies** (3 design, 2 quant-synthesis, 2 theoretical, 2 causal, 1 qualitative), `q1`–`q4`, 1 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Kalaian 2018](https://doi.org/10.21061/jte.v29i2.a.2) | q3 · quant-synthesis · r2 | i? | this claim |
+| [Yim 2026](https://doi.org/10.1021/acs.jchemed.5c01311) | q2 · design · r2 | i? | [Large group size (4-5 members) limited individual participation and may have inflated self](large-group-size-limited-participation-confidence.md) (qualifies) |
+| [Scager K 2016](https://doi.org/10.1187/cbe.16-07-0219) | q2 · qualitative · r3 | i? | [Small groups of three or four students were perceived as optimal for collaboration because](small-group-size-three-or-four-responsibility.md) (supports) |
+| [Jibeom Seo 2025](https://doi.org/10.1016/j.physa.2025.130670) | q2 · theoretical · r3 | i? | [In the simulations, the optimal group size for collaborative learning is three or four stu](simulation-optimal-group-size-three-or-four.md) (supports) |
+| [Riikonen 2020](https://doi.org/10.1007/s11412-020-09330-6) | q1 · design · r2 | i? | [Off-task activity appeared more common in the larger six-to-seven-member teams than in the](off-task-more-common-in-larger-making-teams.md) (qualifies) |
+| [Rafelski 2010](https://doi.org/10.48550/arxiv.1009.5404) | q1 · design · r2 | i? | [In this inquiry, student pairs work better than groups of three because larger groups risk](pairs-better-than-triads-in-stellar-inquiry.md) (counts against) |
+| [Sung Yao-Ting 2017](https://doi.org/10.3102/0034654317704307) | q3 · quant-synthesis · r2 | i? | [mCSCL effects do not differ significantly by group size, though tetrads show the largest s](mcscl-group-size-moderator.md) (qualifies) |
+| [Corrégé J-B and Michinov N 2021](https://doi.org/10.3389/feduc.2021.733663) | q2 · causal · r1 | i? | [Students discussing in four-member groups improved their learning more than students in dy](four-member-outperformed-dyads-alone-not-triads.md) (supports) |
+| [Noerholk LM 2022](https://doi.org/10.1111/medu.14791) | q4 · causal · r2 | i2 | [Group size (one to four trainees) did not significantly affect transfer test performance o](group-size-no-effect-skills-transfer.md) (counts against) |
+| [De Jesus M. M. 2026](https://doi.org/10.1187/cbe.25-07-0154) | q2 · theoretical · r3 | i? | [The Ringelmann effect describes declining average contribution as group size increases, wi](ringelmann-effect-group-size-contribution-declines.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [A recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups.](no-difference-heterogeneous-vs-random-biology-lab.md) — the general claim this finding bears on, with the studies behind it
+
+- [Mixed courses show the largest effect among teaching types (ES = 1.34), and effects decline as group size increases beyond 2–3 members](mixed-courses-and-small-groups-strongest-cps-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Cooperative and collaborative learning show larger achievement effects than problem-based and peer-led team learning in engineering and technology classrooms](cooperative-collaborative-larger-effects-than-pbl-peer-led.md) — related
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](cooperative-learning-group-rewards-and-individual-accountability.md) — related
 - [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) — related

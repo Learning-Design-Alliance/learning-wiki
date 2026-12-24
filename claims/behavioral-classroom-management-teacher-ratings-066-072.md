@@ -50,7 +50,7 @@ Subgroup analysis in Table 2 for behavioral classroom management. The teacher-ra
 ## Related Claims
 - [NAT significantly reduced homeroom teacher-rated inattention and hyperactivity/impulsivity relative to control](nat-teacher-rated-symptoms-improvement.md) — related
 - [Existing child-focused treatments for ADHD, including the MTA's intensive behavioral management and medication, and clinic-based social skills training, have not improved peers' liking of children with ADHD](existing-treatments-fail-improve-peer-regard-adhd.md) — related
-- [Behavioral parent training yields its strongest proximal effect on parenting behaviors (SMD = 0.70, parent rater) among ADHD psychosocial treatments](behavioral-parent-training-parenting-behaviors-smd-070.md) — related
+- [Behavioral parent training improves parenting behaviors, by more in parents' own ratings (SMD 0.70) than in observations (0.41)](behavioral-parent-training-parenting-behaviors-smd-070.md) — related
 - [In a small randomized pilot study, children with ADHD showed better sociometric peer functioning when the MOSAIC classroom inclusion components were added to behavioral management and social skills training](mosaic-classroom-inclusion-pilot-gains.md) — related
 - [By parent report, 62% of intervention children versus 21% of controls responded or improved on ADHD symptom criteria](pfs-responder-analysis-parent-report-clinical-response.md) — related
 - [Students with more severe hyperactive/impulsive and ODD symptoms and behavioral dysregulation respond significantly better to HOPS than to CHIEF](severity-moderates-hops-advantage.md) — related

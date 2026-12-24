@@ -44,7 +44,8 @@ Path analysis of internet survey data from 459 PES students (aged 19–25) measu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Overall student engagement is positively correlated with academic achievement (r = .269)](overall-engagement-achievement-r269.md) — the general claim this finding bears on, with the studies behind it
 - [Grit does not significantly predict GPA among physical education and sport university students](grit-not-significant-predictor-gpa-pes-students.md) — related
 - [Emotional intelligence is directly and positively related to academic achievement and psychological well-being in university students](ei-direct-achievement-wellbeing.md) — related

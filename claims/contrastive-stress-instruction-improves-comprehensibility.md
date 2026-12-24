@@ -43,7 +43,8 @@ Pretest-posttest classroom study with 18 experimental intermediate ESL learners 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Word stress errors discriminate between L2 learners of all comprehensibility levels](word-stress-errors-discriminate-all-comprehensibility-levels.md) — the general claim this finding bears on, with the studies behind it
 - [Instruction on contrastive stress did not significantly improve fluency ratings of intermediate learners' spontaneous speech](contrastive-stress-instruction-no-fluency-gain.md) — related
 - [Explicit pronunciation instruction improves controlled production of targeted sounds and prosody, with smaller and less certain gains in spontaneous speech](explicit-communicative-pronunciation-instruction-works.md) — a broader claim this one bears on

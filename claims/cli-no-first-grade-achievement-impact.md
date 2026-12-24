@@ -43,8 +43,9 @@ Cluster-randomized trial that assigned 78 high-poverty schools to the Children's
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher coaching raises student achievement on standardized tests by a pooled 0.18 SD across 31 causal studies](coaching-pooled-achievement-effect-0-18-sd.md) — the general claim this finding bears on, with the studies behind it
 - [Literacy coaching and professional development for teachers raised kindergartners' letter-word reading slightly in two successive cohorts, with no reliable difference in fluency, vocabulary or phonemic awareness](cli-improves-kindergarten-letter-word-reading.md) — related
 - [Literacy coaching and professional development for teachers raised kindergartners' early reading total score slightly in the program's second year, after no reliable difference in the first](cli-improves-kindergarten-early-reading-total.md) — related
 - [Seminars, in-class coaching and model classrooms improved kindergarten and first grade teachers' observed literacy practices and classroom environment](cli-improves-teacher-language-literacy-practices.md) — related

@@ -43,8 +43,9 @@ Randomized controlled trial of 35 first-year medical students randomized to "see
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peyton’s 4-step teaching approach produces small-to-moderately better procedural skill performance than standard teaching at post-acquisition testing](peyton-four-step-post-acquisition-skill-acquisition.md) — the general claim this finding bears on, with the studies behind it
 - [Checklist scores, task completion speed, and confidence change show no significant bivariate correlations in a simulated lumbar puncture workshop cohort](no-correlation-among-slp-outcome-measures.md) — related
 - [Students taught with Peyton's 4-step method complete a simulated lumbar puncture significantly faster than students taught with \"see one, do one\"](peyton-method-faster-slp-completion-time.md) — related
 - [Peyton's 4-step method and \"see one, do one\" produce no statistically significant difference in change in student confidence after a simulated lumbar puncture workshop](peyton-vs-see-one-do-one-no-confidence-change-difference-slp.md) — related

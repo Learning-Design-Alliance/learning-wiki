@@ -44,8 +44,9 @@ Two equivalent group design with 48 B.Ed students at Dr. Sivanthi Aditanar Colle
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Replacing existing teaching with video produces small improvements in student learning in higher education (g = 0.28)](video-replacement-small-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [B.Ed students taught with video podcasts gained more than conventionally taught students on knowledge and understanding objectives, while the difference in application gains was not significant](video-podcast-knowledge-understanding-not-application.md) — a narrower finding that bears on this claim
 - [Content Acquisition Podcasts produced significantly higher posttest scores than textbook-based instruction for preservice teachers](caps-experiment-higher-posttest-preservice-teachers.md) — related
 - [Dental students given Video or Visual-text instruction had higher immediate post-test knowledge than those given text only, but only the Visual-text group gained significantly more than the text-only group](multimedia-formats-higher-post-test-than-text-only.md) — related

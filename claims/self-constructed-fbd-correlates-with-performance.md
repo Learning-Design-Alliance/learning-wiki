@@ -43,6 +43,8 @@ Correlational analysis within the 18-student control group: 13 of 18 students cr
 
 ## Discussion
 ## Related Claims
+
+- [A higher level of relevant detail in a student's diagram corresponds to better problem-solving performance, but the detail gradient differs between the one-dimensional and two-dimensional problems](relevant-diagram-detail-corresponds-to-better-performance.md) — the general claim this finding bears on, with the studies behind it
 - [First-year physics students given mechanics problems without free-body diagrams, most of whom drew their own, outscored students given ready-made diagrams](self-constructed-beats-provided-representations.md) — related
 - [A student who guessed on an exam problem she could solve used free-body diagrams successfully once prompted, then earned straight A's — her error was epistemological framing, not missing knowledge](case-student-reframing-straight-as.md) — related
 - [In one case study, an upper-division physics student used gestures and words to build new meaning onto his diagram while solving a problem](students-build-meaning-on-durable-representations-with-evanescent.md) — related

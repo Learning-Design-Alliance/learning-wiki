@@ -62,8 +62,9 @@ Same HLM analysis of the full PISA 2018 Chinese sample, final random-slope model
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Belongingness is among the factors that most strongly and reliably affect learners' academic motivation and achievement](belongingness-strongly-affects-motivation-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [For boys, higher relative sense of belonging significantly predicts reading and science achievement, with a positive but Bonferroni-non-significant math coefficient](relative-belonging-boys-reading-science.md) — related
 - [The association between relative sense of belonging and achievement varies across schools](relative-belonging-effect-varies-across-schools.md) — related
 - [For girls, relative sense of belonging shows no statistically significant association with math, reading, or science achievement](relative-belonging-girls-null-association.md) — reports the opposite

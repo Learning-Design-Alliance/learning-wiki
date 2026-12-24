@@ -41,8 +41,9 @@ Linear mixed model on pre–post data from an intervention study with N = 950 st
 
 ## Discussion
 
-
 ## Related Claims
+
+- [K-12 flipped classrooms yield neutral or positive effects on student achievement compared with traditional classrooms, with no reported detrimental effect](k12-flipped-classroom-achievement-neutral-or-positive.md) — the general claim this finding bears on, with the studies behind it
 - [Explicit self-regulation support for watching instructional videos significantly improved learning gains in flipped classroom over unsupported flipped classroom, but FCS did not significantly differ from traditional teaching](fcs-vs-fcn-significant-learning-gain.md) — related
 - [Flipped classroom and lecture-based teaching showed no significant difference in learning scores](fc-vs-lbt-no-learning-difference.md) — related
 - [SRL support modules (progress dashboard and reflection prompts) in a flipped unit produced higher SRL skills, engagement, and learning performance than control](yoon-2021-srl-modules-fc-benefits.md) — related

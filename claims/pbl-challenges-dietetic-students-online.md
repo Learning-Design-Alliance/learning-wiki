@@ -62,7 +62,8 @@ Narrative review reporting interdisciplinary and affective challenges attributed
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL implementation challenges include increased workload, larger-than-recommended group sizes, and need for specialized training (review-reported)](pbl-implementation-challenges-workload-group-size.md) — the general claim this finding bears on, with the studies behind it
 - [Online PBL is as effective as traditional face-to-face PBL, with no significant difference in knowledge outcomes or assignment grades](online-pbl-equivalent-to-face-to-face-pbl.md) — related
 - [The four-stage interdisciplinary online PBL task successfully transitioned from classroom to online learning with educators as facilitators](four-stage-online-pbl-successful-transition-case-study.md) — related

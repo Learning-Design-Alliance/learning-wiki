@@ -44,12 +44,13 @@ Quasi-experiment with non-equivalent groups of 40 experimental and 40 control st
 
 ## Discussion
 
-
 ## Learner Variables
 - [Creativity](../learner-variables/creativity.md) — outcome: instruction changes it
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Implicit pedagogical approaches—inquiry, open-ended tasks, cross-disciplinary and student-centered learning—contribute significantly to creativity development](implicit-pedagogies-foster-creativity.md) — the general claim this finding bears on, with the studies behind it
 - [Biology education students who used guided inquiry worksheets in plant ecology scored higher on critical and creative thinking post-tests than a class using conventional worksheets](guided-inquiry-worksheets-critical-creative-thinking.md) — related
 - [Open inquiry-based worksheets in plant physiology produce significantly higher post-test critical and creative thinking scores than conventional worksheets](open-inquiry-worksheets-critical-creative-thinking.md) — related
 - [Across all three inquiry levels, the experimental group's critical and creative thinking gains exceeded the control group's gains](three-level-inquiry-worksheets-overall-effectiveness.md) — a broader claim this one bears on

@@ -62,7 +62,8 @@ Objective attempt-log analysis of re-quiz durations: "this summed duration over 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cumulative assessment leads students to spend significantly more self-study time than end-of-course assessment in all course weeks except weeks 5, 9 and 10](cumulative-assessment-more-self-study-time.md) — the general claim this finding bears on, with the studies behind it
 - [Delayed re-quizzing predicts higher high-stakes cumulative final exam scores when controlling for preparation](delayed-requizzing-final-exam-gain.md) — related
 - [Students who were more successful in General Chemistry I were more likely to participate in delayed re-quizzing](prior-chem-success-predicts-requizzing.md) — related

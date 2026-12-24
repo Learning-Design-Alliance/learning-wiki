@@ -62,8 +62,9 @@ Paired-samples t-test for the passive control group in the same quasi-experiment
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching presence is moderately positively correlated with actual learning in online and blended courses (r = .353)](teaching-presence-moderate-correlation-actual-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Students with teaching presence submitted assignments faster and slightly increased discussion forum participation while control participation declined](tp-sustained-assignment-speed-forum-participation.md) — related
 - [One-way ANOVA showed the motivation decrease differed significantly between the teaching-presence and control groups (F = 61.500, sig. .000)](omnibus-anova-tp-motivation-decrease-groups.md) — related
 - [Teaching presence minimized, but did not prevent, the decrease of all motivation subscales over one semester](tp-minimized-emusic-motivation-decrease.md) — related

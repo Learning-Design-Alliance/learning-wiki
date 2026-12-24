@@ -47,6 +47,8 @@ Structural equation modeling in AMOS 24 with a second-order GenAI dependence con
 
 ## Related Claims
 
+- [Higher reliance on AI tools is correlated with lower critical-thinking performance, mediated by cognitive offloading](ai-reliance-correlated-lower-critical-thinking-offloading.md) — the general claim this finding bears on, with the studies behind it
+
 - [Meta-reviews reach contradictory conclusions on whether AI reliance harms or helps critical thinking, with substantial design limitations limiting generalizability](contradictory-meta-reviews-ai-critical-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [Both functional and existential GenAI dependence are positively associated with research creativity, each with significant direct and total effects](both-dependence-forms-positively-associated-creativity.md) — related
 - [Functional dependence shows a substantially stronger positive association with graduate students' research creativity than existential dependence (β = 0.457 vs β = 0.147)](functional-dependence-stronger-association-research-creativity.md) — related

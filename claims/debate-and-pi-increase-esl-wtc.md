@@ -62,8 +62,9 @@ Paired samples t-test for the PI discussion group (n=16); Table 3 reports pre-te
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Tenth-grade EFL students taught with WSDC debate had higher rated speaking skill at posttest than a comparison group given no treatment](wsdc-debate-improves-efl-speaking-skill.md) — the general claim this finding bears on, with the studies behind it
 - [Debate was more effective than Philosophy Inquiry discussion in enhancing ESL learners' WTC at post-test](debate-more-effective-than-pi-for-wtc.md) — related
 - [The Debate and PI groups did not differ significantly in WTC at pre-test](no-pretest-wtc-group-difference.md) — related
 - [Introductory French students' overall willingness to communicate did not change significantly over three interpersonal audio discussions, and most reported it unchanged or increased](audio-discussions-no-significant-wtc-change.md) — related

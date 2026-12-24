@@ -43,7 +43,8 @@ The groups were three experimental and two control schools in one large, diverse
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Vocabulary instruction increases knowledge of taught words but shows limited transfer to untaught words or general reading comprehension](vocabulary-instruction-limited-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Teaching story words together with families of similar words whose meanings students infer from context was associated with higher standardised reading scores than the same basal readers alone in grades 4 and 5, but control students scored higher in grade 3](inductive-vocabulary-transfer-reading-comprehension.md) — related
 - [Pairing Contextual Encounters With Explicit Instruction Produces Stronger Vocabulary Outcomes Than Either Alone](pairing-contextual-encounters-with-explicit-instruction-produces-stronger-vocabulary-outcomes-than-either-alone.md) — related

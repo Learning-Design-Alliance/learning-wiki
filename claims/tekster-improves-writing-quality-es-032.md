@@ -62,11 +62,12 @@ Model comparison removing the restriction that the intervention effect was equal
 
 ## Discussion
 
-
 ## Learner Variables
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 - [The intervention effect increases with the number of Tekster lessons students complete](tekster-dose-response-lessons-completed.md) — related
 - [The effect of Tekster does not depend on students' initial writing proficiency](tekster-effect-independent-of-writing-proficiency.md) — related
 - [The effect of Tekster does not depend on student gender](tekster-effect-not-gender-dependent.md) — related

@@ -45,8 +45,9 @@ Random-effects meta-analysis (CMA programme) of 45 studies of whole school inter
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SEL programs reduce conduct problems and emotional distress by small amounts](sel-programs-reduce-behavior-problems-distress.md) — the general claim this finding bears on, with the studies behind it
 - [Including a community component is associated with significantly higher social and emotional adjustment effect sizes in whole school interventions](community-component-moderates-sel-outcomes.md) — a narrower finding that bears on this claim
 - [Whole school interventions were not shown to significantly impact academic achievement at post-intervention](whole-school-no-academic-achievement-effect.md) — related
 - [Across all RCTs, mindfulness-based interventions significantly improve mindfulness, executive functioning, attention, depression, anxiety/stress and negative behaviours in youth, with small effect sizes](mbis-small-positive-effects-all-rcts-youth.md) — related

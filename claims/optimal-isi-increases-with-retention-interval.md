@@ -44,7 +44,7 @@ Meta-analytic lag analyses binning accuracy differences and absolute accuracy by
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How long should the gap between sessions be, given when the knowledge is needed?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **7 distinct studies** (3 causal, 2 quant-synthesis, 2 review), `q1`–`q3`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How long should the gap between sessions be, given when the knowledge is needed?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **14 distinct studies** (8 causal, 2 quant-synthesis, 2 review, 1 theoretical, 1 associational), `q1`–`q3`, 3 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -55,6 +55,13 @@ Meta-analytic lag analyses binning accuracy differences and absolute accuracy by
 | [Kang 2023](https://doi.org/10.1891/jfcp-2021-0032) | q3 · causal · r2 | i? | [The authors attribute the spaced-practice knowledge benefit to deeper learning or transfer](spaced-practice-benefit-reflects-transfer-not-item-memorization.md) (qualifies) |
 | [Carpenter 2012](https://doi.org/10.1007/s10648-012-9205-z) | q2 · review · r? | i? | [Recent research identifies time intervals during which spaced study should occur to maximi](optimal-spacing-intervals-maximize-retention.md) (supports) |
 | [Glenberg 1979](https://doi.org/10.3758/bf03197590) | q2 · causal · r? | i? | [In continuous recognition memory, the lag function is inverted U-shaped after a short rete](spacing-lag-function-shape-depends-on-cue-bias-and-retention-interval.md) (qualifies) |
+| [Glenberg 1980](https://doi.org/10.3758/bf03213772) | q3 · causal · r2 | i? | [Recall of words repeated across lists spaced up to 1 week follows a proportionality rule: ](proportionality-rule-long-spacing-weeks.md) (supports) |
+| Mozer 2008 | q2 · theoretical · r3 | i? | [MCM's parameter-free predictions match the peaks of seven spacing functions, with the opti](mcm-parameter-free-spacing-function-predictions.md) (supports) |
+| [Tang Diana Hai Yen 2024](https://doi.org/10.1007/s00464-023-10522-y) | q3 · causal · r2 | i? | [Shorter intervals (1–2 days) between proficiency-based laparoscopy simulator training sess](short-versus-long-intervals-no-difference-time-to-proficiency.md) (qualifies) |
+| [Joyce Kelly Barreto Silva 2025](https://doi.org/10.31744/einstein_journal/2025ao1257) | q3 · causal · r2 | i? | [CPR performance did not differ significantly between students trained every 3 months and e](no-difference-3-versus-6-month-cpr-training.md) (qualifies) |
+| [Paulo F. Carvalho 2020](https://doi.org/10.1038/s41539-020-0061-1) | q2 · associational · r2 | i0 | [Shorter retention intervals predict higher quiz grades, and the positive association betwe](retention-interval-no-spacing-interaction.md) (counts against) |
+| [Cepeda et al. 2008](https://doi.org/10.1111/j.1467-9280.2008.02209.x) | q3 · causal · r2 | i3; i? | [At every retention interval, final-test performance first rises and then falls as the gap ](nonmonotonic-gap-effect-long-retention-intervals.md) (supports); [The optimal gap increases as the retention interval increases, but the ratio of optimal ga](optimal-gap-rises-with-retention-interval-ratio-declines.md) (supports) |
+| [Cepeda 2009](https://doi.org/10.1027/1618-3169.56.4.236) | q2 / q3 · causal · r2 | i?; i3 · d=1.03, 0-day vs 1-day gap | [The optimal gap increases as the retention interval increases, but the ratio of optimal ga](optimal-gap-rises-with-retention-interval-ratio-declines.md) (supports); [In Experiment 1, recall of Swahili-English vocabulary 10 days after the second session was](exp1-one-day-gap-optimal-10-day-delay.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

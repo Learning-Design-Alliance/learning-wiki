@@ -44,8 +44,9 @@ Planned contrast in the 108-participant Experiment 1 showed feedback conditions 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-assessment has a small and inconsistent effect on self-regulated learning, and a larger one on self-efficacy](self-assessment-improves-self-regulated-learning.md) — the general claim this finding bears on, with the studies behind it
 - [In Experiment 1, task-selection accuracy during the no-feedback test phase did not differ between feedback and control conditions](exp1-test-phase-task-selection-null.md) — related
 - [In Experiment 1, general self-assessment feedback during a learning phase led to less accurate self-assessment in a subsequent no-feedback test phase than receiving no feedback at all](general-self-assessment-feedback-less-accurate-test-phase.md) — related
 - [In Experiment 2, task-selection accuracy during the learning phase did not differ between feedback and control conditions, unlike Experiment 1](exp2-learning-phase-task-selection-null.md) — related

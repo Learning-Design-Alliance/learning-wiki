@@ -43,8 +43,9 @@ Follow-up multilevel models at t3 (three months after intervention) with and wit
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students taught with the Learning Together technique retained significantly more psychology knowledge on a delayed test than lecture-taught students](learning-together-greater-knowledge-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Cooperative learning showed a significant cross-level interaction with pretest computation competence at posttest, with higher-pretest students benefiting more from CL than control peers](cl-pretest-cross-level-interaction-posttest.md) — related
 - [Longer-run effects of targeted secondary interventions are small and not statistically significant, with only seven studies providing follow-up evidence](long-run-effects-null-seven-studies.md) — a broader claim this one bears on
 - [Cooperative learning reduced students' self-reported emotional problems and raised peer relatedness across the whole sample, not mainly among marginalized students](cooperative-learning-main-effects-emotional-problems-relatedness.md) — related

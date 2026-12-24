@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Story Mapping Improves Comprehension
+title: "In two small studies, third- and fourth-graders answered comprehension questions or identified story elements more accurately after story-map instruction"
 status: review
 generated:
   by: claude/unspecified
@@ -29,7 +29,7 @@ sources:
     rigour: 1
 ---
 
-# Story Mapping Improves Comprehension
+# In two small studies, third- and fourth-graders answered comprehension questions or identified story elements more accurately after story-map instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1`–`r2` · `q1`–`q2`
@@ -60,6 +60,22 @@ Boulineau, T., Fore, C., III, Hagan-Burke, S., & Burke, M. D. (2004). Use of sto
 `q1 · single-subject descriptive ABC design (baseline/intervention/maintenance) with interrater and procedural reliability` · `i? · no standardized effect size reported (raw percent-correct scores: group mean rose from 31% at baseline to 84% during intervention)` · `n=6 (third- and fourth-grade students identified with specific learning disabilities)` · `causal · r1`
 
 Six students with specific learning disabilities were taught explicit story-grammar instruction using a story-grammar map (setting, time, characters, problem, solution, outcome, reaction, theme) across a baseline–intervention–maintenance sequence. Mean correct identification of story-grammar elements rose from 31% at baseline (range 25–35%) to 84% during story-map instruction (range 67–96%), with gains largely sustained once explicit instruction was withdrawn and no overlap between baseline and maintenance scores for five of the six students; the sixth fell from 80% to 59% in maintenance, with one overlapping point.
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching how a story is built improve understanding, retelling and writing of stories?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (7 causal), `q1`–`q4`, 4 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Idol 1987](https://doi.org/10.1177/002221948702000401) | q2 · causal · r2 | i? | this claim |
+| [Boulineau et al. 2004](https://doi.org/10.2307/1593645) | q1 · causal · r1 | i? | this claim |
+| [Gillam 2022](https://doi.org/10.1037/edu0000766) | q4 · causal · r3 | i2; i1 | [SKILL intervention significantly improves oral narrative comprehension and production imme](skill-improves-oral-narration-posttest.md) (supports) |
+| [FitzPatrick 2026](https://doi.org/10.1007/s11145-026-10817-1) | q3 · causal · r2 | i3; i? | [Preschoolers receiving picture-book read-alouds with visual design and story grammar instr](visual-narrative-intervention-sgc-gains.md) (supports); [Group differences in character inclusion and story endings did not reach the corrected sig](visual-narrative-intervention-null-components.md) (qualifies) |
+| [Spencer et al. 2019](https://doi.org/10.1177/0271121418779439) | q3 · causal · r1 | i? | [A dual language narrative intervention improved English narrative retell skills of Spanish](dual-language-narrative-intervention-improved-english-retells.md) (supports) |
+| [Joel Espejo-Álvarez 2026](https://doi.org/10.3390/educsci16111808) | q3 · causal · r2 | i3 | [A nine-session multimodal narrative intervention delivered in Catalan significantly increa](catalan-tnw-gains-mmn-narrative-intervention.md) (supports) |
+| [Salem Saleh Khalaf Ibnian 2010](https://doi.org/10.5539/elt.v3n4p181) | q2 · causal · r2 | i2 | [Story-mapping instruction produced higher short story writing post-test scores than tradit](story-mapping-improves-short-story-writing-posttest.md) (supports) |
+<!-- synthesis:end -->
 
 ## Discussion
 

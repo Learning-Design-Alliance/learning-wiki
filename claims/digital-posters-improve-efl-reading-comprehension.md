@@ -44,6 +44,7 @@ Pretest-posttest control-group experiment with 33 third-year EFL students at FOE
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students taught with digital stories scored higher on achievement measures than students taught with other methods, by an average of 0.75 standard deviations across 45 studies](digital-story-high-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [A 12-week digital-poster programme with team reading, online discussion and peer feedback raised EFL college students' self-reported engagement more than regular instruction](digital-posters-improve-efl-engagement.md) — related

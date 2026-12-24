@@ -43,8 +43,9 @@ Quasi-experimental pre-post study of 101 pre-service teachers in a classroom man
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CBL improves medical students' case analysis ability more than LBL (pooled SMD 1.29, 3 RCTs)](cbl-improves-case-analysis-smd-1-29.md) — the general claim this finding bears on, with the studies behind it
 - [Pre-service teachers studying with text-based cases report higher situational interest than those studying the same content with theoretical models](text-based-cases-higher-situational-interest.md) — related
 - [Pre-service teachers reported drawing more on theoretical knowledge when analysing classroom situations after either a case-based or a model-based intervention](both-interventions-increase-theory-based-knowledge-usage.md) — related
 - [The case-based intervention was perceived as connecting theory to practice more strongly than the model-based comparison intervention](case-intervention-higher-theory-practice-connection.md) — related

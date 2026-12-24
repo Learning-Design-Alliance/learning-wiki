@@ -85,13 +85,21 @@ A re-analysis of 77 L2 pronunciation teaching studies (1982–2017), coding each
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does explicit second-language pronunciation instruction improve pronunciation, and does the gain carry into spontaneous speech?* This table gathers the studies behind this claim and the 1 narrower claims that bear on it: **3 distinct studies** (2 quant-synthesis, 1 review), `q1`–`q3`, 2 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does explicit second-language pronunciation instruction improve pronunciation, and does the gain carry into spontaneous speech?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **11 distinct studies** (8 causal, 2 quant-synthesis, 1 review), `q1`–`q3`, 2 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Darcy 2018](https://doi.org/10.5070/b5.35963) | q1 / q2 · review · r2 | i? | this claim; [Learners receiving both form- and meaning-focused instruction improved more than a form-fo](form-and-meaning-focus-beats-form-only.md) (supports) |
 | [Lee et al. 2015](https://doi.org/10.1093/applin/amu040) | q3 · quant-synthesis · r? | i3 · large effect, d=0.80 between-group | this claim |
 | [Saito & Plonsky 2019](https://doi.org/10.1111/lang.12345) | q3 · quant-synthesis · r? | i2 · medium effect, d=0.68 between-group | this claim |
+| [Qian Liu & Zunwei Fu 2011](https://doi.org/10.5539/elt.v4n3p164) | q2 · causal · r2 | i? | [Combining pronunciation instruction with monitor-strategy training greatly improves pronun](instruction-plus-monitor-improves-pronunciation-accuracy.md) (supports); [Pronunciation gains from instruction plus monitoring are smaller in spontaneous speech tha](spontaneous-speech-gains-smaller-than-reading.md) (supports) |
+| [Ruhollah Khanbeiki; Seyed Jalal Abdolmanafi-Rokni 2015](https://doi.org/10.7575/aiac.alls.v.6n.2p.103) | q2 · causal · r1 | i? | [Both explicit and implicit instruction improved consonant cluster pronunciation relative t](both-instruction-types-beat-control-consonant-clusters.md) (supports); [Explicit instruction of English consonant clusters outperformed implicit instruction for I](explicit-beats-implicit-consonant-cluster-instruction.md) (supports) |
+| Robert Alexander Graham Coates 2017 | q3 · causal · r1 | i? | [Italian high school students given a 20-hour English phonics course reduced their pronunci](phonics-prosody-course-improves-l2-pronunciation.md) (supports) |
+| [Levis and Levis 2018](https://doi.org/10.5070/b5.35968) | q2 · causal · r1 | i? | [Instruction on contrastive stress significantly improves rated comprehensibility of interm](contrastive-stress-instruction-improves-comprehensibility.md) (supports) |
+| Ghorbani 2019 | q2 · causal · r1 | i? | [Iranian undergraduate EFL students in a class taught phonetic transcription scored higher ](phonetic-transcription-improves-word-stress-learning.md) (supports) |
+| [Mohammad Saber Khaghaninezhad & Ghasem Jafarzadeh 2014](https://doi.org/10.5539/elt.v7n1p159) | q3 · causal · r2 | i? | [Explicit reduced-forms instruction increases the number of reduced forms EFL learners prod](reduced-forms-instruction-improves-production.md) (supports) |
+| [Kayaoglu 2013](https://doi.org/10.14689/ejer.2013.53.15) | q2 · causal · r1 | i? | [Students reverted to previous pronunciation habits in routine classroom instruction despit](aam-gains-not-maintained-routine-classroom.md) (qualifies) |
+| [Zhang 2025](https://doi.org/10.29333/iji.2025.18228a) | q2 · causal · r2 | i? | [Fourteen weeks of lecture-based pronunciation teaching was followed by no significant chan](lecture-based-pronunciation-teaching-no-significant-change-non-english-majors.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

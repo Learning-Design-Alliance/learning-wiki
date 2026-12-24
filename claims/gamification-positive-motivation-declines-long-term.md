@@ -65,7 +65,7 @@ Review synthesis in Results §3.3: six of the 40 studies reported decreased moti
 
 ## Related Claims
 - [Complex gamified designs can reduce the novelty effect, sustaining motivation even with longer exposure](complex-gamified-designs-reduce-novelty-effect.md) — related
-- [The novelty effect produces short-term motivational gains from gamification that decline with further exposure](gamification-novelty-effect-short-term-gains.md) — possibly the same claim (merge candidate)
+- [In longitudinal studies, activity in gamified settings is high at first and drops once the novelty wears off](gamification-novelty-effect-short-term-gains.md) — possibly the same claim (merge candidate)
 - [Prior gamification studies show mixed long-term effects, with some reporting declining motivation over time and competition potentially harming satisfaction](mixed-long-term-gamification-motivation-evidence.md) — possibly the same claim (merge candidate)
 - [Review reports contradictory findings in prior literature on whether gamification yields long-term benefits for motivation and learning outcomes](prior-literature-contradictory-long-term-benefits-gamification.md) — related
 - [Scoping review of 33 studies finds increased motivation was the most frequently reported outcome of gamified applications in TEFL](scoping-review-gamification-tefl-motivation-most-reported-outcome.md) — related

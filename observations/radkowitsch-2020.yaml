@@ -1,0 +1,1202 @@
+# Radkowitsch, Vogel & Fischer (2020): meta-analysis of 53 studies comparing
+# computer-supported collaborative learning with a collaboration script (CSCL script) to the
+# same learning without one.
+#
+# k is the number of INDEPENDENT effects (dependent effects were combined by the authors
+# before pooling), not of studies: the domain-learning k is 54 from 53 studies. The numbers
+# of raw effects (33, 124, 41) are in the notes. Estimates come from Tables 1 to 3, whose rows
+# run together in the PDF text; the quotes keep that. In the tables ** is p < .01 and * is
+# p < .05, and p_value repeats only that; the p printed in each row belongs to the
+# heterogeneity test. The footnote letter b ("Summary Effectb") marks outliers excluded.
+#
+# Both moderators the authors tested were NOT significant, so the subgroup effects are
+# descriptive. The study did not test types of interdependence, so it only qualifies that claim.
+
+schema_version: 2
+study:
+  key: radkowitsch-2020
+  citation: Radkowitsch, A., Vogel, F., & Fischer, F. (2020). Good for learning, bad for motivation? A
+    meta-analysis on the effects of computer-supported collaboration scripts. International Journal of
+    Computer-Supported Collaborative Learning, 15(1), 5–47.
+  doi: 10.1007/s11412-020-09316-4
+  design:
+    family: meta-analysis
+    design_detail: Random-effects meta-analysis of experimental and quasi-experimental studies in which
+      the only difference between the groups was the CSCL script.
+    preregistration:
+      status: unreported
+  synthesis:
+    model: Random-effects model, inverse-variance weights (R package metafor); synthetic effect sizes
+      for statistically dependent effects
+    heterogeneity_statistic: Q and I2
+    heterogeneity_thresholds: I2 25-49% low, 50-74% moderate, at least 75% high
+    search:
+      databases:
+      - ERIC
+      - ISI Web of Science
+      date_range: Searches in April 2017 and January 2020; included articles published 2000 to 2020
+      records_included: 53
+    inclusion:
+    - Learners with a CSCL script compared with learners without one, and no other difference between
+      the groups
+    - At least one of motivation, domain learning or collaboration skills, assessed after and independently
+      of the treatment
+    - Computer-supported setting with groups of at least two learners
+    - Experimental or quasi-experimental design
+    - Enough data to calculate an effect size, or obtained from the authors
+    - Published in English in a peer-reviewed journal
+    exclusion:
+    - Comparisons of two scripts, or of scripts with other instruction, individual learning or a waiting
+      condition
+    - Conference proceedings
+    - Three studies that duplicated data already included
+    attempted_but_precluded:
+    - analysis: Moderator analysis of specific combinations of activities for collaboration skills
+      reason: The number of studies did not allow so many moderator levels
+    - analysis: Effect of scripts prompting negotiation and coordination together on domain learning
+      reason: Not estimated due to a small number of studies
+    - analysis: Effect of scripts on coordination skills
+      reason: No included study measured coordination skills
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: cscl-scripts-medium-positive-collaboration-skills-effect
+  bearing: supports
+  anchor: radkowitsch-2020
+- claim: cscl-scripts-motivation-non-significant-meta-analysis
+  bearing: supports
+  anchor: radkowitsch-2020
+- claim: cscl-scripts-small-positive-domain-learning-effect
+  bearing: supports
+  anchor: radkowitsch-2020
+- claim: cscl-scripts-small-positive-domain-learning-effect
+  bearing: supports
+  anchor: radkowitsch-2020-2
+- claim: interdependence-type-no-achievement-effect-asynchronous
+  bearing: qualifies
+  anchor: radkowitsch-et-al-2020
+- claim: specific-activity-combinations-domain-learning-moderator
+  bearing: supports
+  anchor: radkowitsch-2020
+evidence_base:
+  unit: studies
+  size:
+    value: 53
+    unit: studies
+  additional_sizes:
+  - value: 5616
+    unit: participants
+    note: learners across the 53 studies (M = 102.3, SD = 118.5 per study)
+  - value: 49
+    unit: reports
+    note: articles reporting the 53 studies
+  population:
+    description: Learners in higher education, primary or secondary school, and professional training.
+    age_or_stage: Mostly higher education; ages 6 to 64
+    age:
+      unit: years
+      min: 6
+      max: 64
+      note: The participants' age ranged from 6 to 64; no mean is printed.
+  context:
+    setting: Computer-supported collaborative learning in groups of at least two
+  variation:
+  - dimension: Educational level (studies)
+    distribution: Higher education 36, primary or secondary school 16, professional training 1
+  - dimension: Subject (studies)
+    distribution: Natural sciences 17, social sciences 16, computer science 7, humanities 4, medical science
+      3, other 6
+  arms:
+  - id: cscl-script
+    description: 'Computer-supported collaborative learning with a CSCL script: prompts, a set sequence
+      of sub-tasks or assigned roles that structure how learners address each other.'
+    elements:
+    - term: CSCL script
+      anchors: []
+  - id: unscripted-collaboration
+    description: The same computer-supported collaborative learning without a script (unguided or unstructured
+      collaboration).
+  - id: coordination-script
+    description: A CSCL script that prompts managing the group process, e.g. assigned roles or a sequence
+      of phases, and no other activity.
+  - id: negotiation-script
+    description: A CSCL script that prompts negotiation and argumentation, and no other activity.
+  - id: information-sharing-script
+    description: A CSCL script that prompts exchanging information or ideas, or constructing individual
+      arguments, and no other activity.
+  - id: negotiation-and-sharing-script
+    description: A CSCL script that prompts negotiation and information sharing.
+  - id: sharing-and-coordination-script
+    description: A CSCL script that prompts information sharing and coordination.
+  - id: three-way-script
+    description: A CSCL script that prompts negotiation, information sharing and coordination.
+comparisons:
+- id: script-vs-unscripted
+  kind: between-groups
+  index_arm: cscl-script
+  reference_arm: unscripted-collaboration
+  description: Collaborative learning with a CSCL script against the same learning without one, pooled
+    across studies.
+- id: coordination-script-vs-unscripted
+  kind: between-groups
+  index_arm: coordination-script
+  reference_arm: unscripted-collaboration
+  description: This kind of script against unscripted collaboration, pooled across the studies that used
+    it.
+- id: negotiation-script-vs-unscripted
+  kind: between-groups
+  index_arm: negotiation-script
+  reference_arm: unscripted-collaboration
+  description: This kind of script against unscripted collaboration, pooled across the studies that used
+    it.
+- id: information-sharing-script-vs-unscripted
+  kind: between-groups
+  index_arm: information-sharing-script
+  reference_arm: unscripted-collaboration
+  description: This kind of script against unscripted collaboration, pooled across the studies that used
+    it.
+- id: negotiation-and-sharing-script-vs-unscripted
+  kind: between-groups
+  index_arm: negotiation-and-sharing-script
+  reference_arm: unscripted-collaboration
+  description: This kind of script against unscripted collaboration, pooled across the studies that used
+    it.
+- id: sharing-and-coordination-script-vs-unscripted
+  kind: between-groups
+  index_arm: sharing-and-coordination-script
+  reference_arm: unscripted-collaboration
+  description: This kind of script against unscripted collaboration, pooled across the studies that used
+    it.
+- id: three-way-script-vs-unscripted
+  kind: between-groups
+  index_arm: three-way-script
+  reference_arm: unscripted-collaboration
+  description: This kind of script against unscripted collaboration, pooled across the studies that used
+    it.
+- id: activity-combination-contrast
+  kind: other
+  index_arm:
+  - coordination-script
+  - negotiation-and-sharing-script
+  reference_arm:
+  - information-sharing-script
+  - negotiation-script
+  - three-way-script
+  - sharing-and-coordination-script
+  description: Between-study test that the script effect differs across the six combinations of activities;
+    not a head-to-head comparison within studies.
+observations:
+- id: motivation-overall
+  sample:
+    value: 9
+    unit: effect-sizes
+  comparison_ref: script-vs-unscripted
+  outcome:
+    construct: Motivation
+    source_language: motivation
+    measure: Self-report questionnaires based on self-determination theory or expectancy-value models
+    scale: Hedges' g
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: hedges_g
+    estimate: 0.13
+    standard_error: 0.07
+    ci_lower: -0.01
+    ci_upper: 0.27
+    interval_type: confidence
+    k:
+      value: 9
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 42.77
+      unit: '%'
+      interpretation: Q = 14.37, df = 8, p = .073, tau2 = 0.018
+    model: Random effects, inverse-variance weights; dependent effects combined into one synthetic effect
+      per sample
+    interpretation: 'Not significant: no evidence that scripts harm motivation'
+    publication_bias:
+      method: Three-parameter selection model (3PSM) and trim and fill
+      finding: 3PSM adjusted g = 0.14 (SE = 0.10, 95% CI -0.06 to 0.35, p = .17), not different from the
+        unadjusted; trim and fill added 2 studies on the right, adjusted g = 0.16 (SE = 0.07, 95% CI 0.01
+        to 0.31, p = .03). The effect may be underestimated.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  observability_notes: 33 effects, of which 9 were independent.
+  source_quote: The analyses yielded a non-significant positive effect with a Hedges’ g of 0.13 ... Summary
+    Effect 9 0.13 0.07 −0.01 0.27 14.37 8 .073 0.018 42.77%
+  source_location: Results; Table 1
+- id: domain-learning-overall
+  sample:
+    value: 54
+    unit: effect-sizes
+  comparison_ref: script-vs-unscripted
+  outcome:
+    construct: Domain learning
+    source_language: domain learning
+    measure: Tests of knowledge and skills in the subject learned about, taken after and independently
+      of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: hedges_g
+    estimate: 0.24
+    standard_error: 0.04
+    ci_lower: 0.16
+    ci_upper: 0.33
+    interval_type: confidence
+    p_value: < .01
+    k:
+      value: 54
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 46.23
+      unit: '%'
+      interpretation: Q = 101.77, df = 53, p < .001, tau2 = 0.040
+    model: Random effects, inverse-variance weights; dependent effects combined into one synthetic effect
+      per sample
+    interpretation: A small effect
+    publication_bias:
+      method: Three-parameter selection model (3PSM) and trim and fill
+      finding: 3PSM adjusted g = 0.21 (SE = 0.06, 95% CI 0.08 to 0.33, p < .01), not different from the
+        unadjusted; trim and fill added 2 studies on the left, corrected g = 0.22 (95% CI 0.14 to 0.31).
+  moderators:
+    reported:
+    - variable: Number of different collaborative activities prompted
+      relationship: Not a significant moderator
+      source_quote: the effectiveness of CSCL scripts did not significantly depend on the number of different
+        collaboration prompts (Q(5) = 3.19, p = .67)
+    - variable: Specific combination of collaborative activities
+      relationship: Not a significant moderator
+      source_quote: the effect of CSCL scripts did not depend significantly on the specific combination
+        of collaborative activities (Q(6) = 5.84, p = .44)
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  observability_notes: 124 effects, of which 54 were independent.
+  source_quote: Summary Effect 54 0.24** 0.04 0.16 0.33 101.77 53 <.001 0.040 46.23%
+  source_location: Table 2
+- id: domain-learning-recall
+  sample:
+    value: 32
+    unit: effect-sizes
+  comparison_ref: script-vs-unscripted
+  outcome:
+    construct: Domain learning, recall tests
+    source_language: recall tests
+    measure: Tests of knowledge and skills in the subject learned about, taken after and independently
+      of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: hedges_g
+    estimate: 0.27
+    standard_error: 0.07
+    ci_lower: 0.14
+    ci_upper: 0.4
+    interval_type: confidence
+    p_value: < .01
+    k:
+      value: 32
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 57.92
+      unit: '%'
+      interpretation: Q = 76.10, df = 31, p < .001, tau2 = 0.069
+    model: Random effects, inverse-variance weights; dependent effects combined into one synthetic effect
+      per sample
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Recall test 32 0.27** 0.07 0.14 0.40 76.10 31 <.001 0.069 57.92%
+  source_location: Table 2
+- id: domain-learning-application
+  sample:
+    value: 30
+    unit: effect-sizes
+  comparison_ref: script-vs-unscripted
+  outcome:
+    construct: Domain learning, application tests
+    source_language: application tests
+    measure: Tests of knowledge and skills in the subject learned about, taken after and independently
+      of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: hedges_g
+    estimate: 0.21
+    standard_error: 0.07
+    ci_lower: 0.08
+    ci_upper: 0.34
+    interval_type: confidence
+    p_value: < .01
+    k:
+      value: 30
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 55.32
+      unit: '%'
+      interpretation: Q = 62.59, df = 29, p < .001, tau2 = 0.063
+    model: Random effects, inverse-variance weights; dependent effects combined into one synthetic effect
+      per sample
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Application test 30 0.21** 0.07 0.08 0.34 62.59 29 <.001 0.063 55.32%
+  source_location: Table 2
+- id: domain-learning-mixed-tests
+  sample:
+    value: 3
+    unit: effect-sizes
+  comparison_ref: script-vs-unscripted
+  outcome:
+    construct: Domain learning, mixed tests
+    source_language: mixed tests
+    measure: Tests of knowledge and skills in the subject learned about, taken after and independently
+      of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: hedges_g
+    estimate: 0.09
+    standard_error: 0.12
+    ci_lower: -0.14
+    ci_upper: 0.33
+    interval_type: confidence
+    k:
+      value: 3
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 0
+      unit: '%'
+      interpretation: Q = 0.59, df = 2, p = .746, tau2 = 0
+    model: Random effects, inverse-variance weights; dependent effects combined into one synthetic effect
+      per sample
+    interpretation: Not significant
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Mixed test 3 0.09 0.12 −0.14 0.33 0.59 2 .746 0 0%
+  source_location: Table 2
+- id: domain-learning-by-number-of-activities
+  comparison_ref: script-vs-unscripted
+  outcome:
+    construct: Difference in the domain-learning effect by number of activities prompted
+    source_language: domain learning
+    measure: Tests of knowledge and skills in the subject learned about, taken after and independently
+      of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: other
+    statistic: Q(5) = 3.19
+    p_value: '.67'
+    model: Meta-regression with a categorical moderator
+    interpretation: Not significant; residual heterogeneity Q(52) = 114.51, p < .01
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: unreported
+  source_quote: For domain learning, the effectiveness of CSCL scripts did not significantly depend on
+    the number of different collaboration prompts (Q(5) = 3.19, p = .67).
+  source_location: Results, Moderator effects of number of different collaborative activities scripted
+- id: domain-learning-by-combination
+  comparison_ref: activity-combination-contrast
+  outcome:
+    construct: Difference in the domain-learning effect by which activities are prompted
+    source_language: domain learning
+    measure: Tests of knowledge and skills in the subject learned about, taken after and independently
+      of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: other
+    statistic: Q(6) = 5.84
+    p_value: '.44'
+    model: Meta-regression with a categorical moderator
+    interpretation: Not significant, so differences among the subgroup effects are descriptive; residual
+      heterogeneity Q(54) = 100.75, p < .01
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: unreported
+  source_quote: For domain learning, the effect of CSCL scripts did not depend significantly on the specific
+    combination of collaborative activities (Q(6) = 5.84, p = .44).
+  source_location: Results, Moderator effects of specific combinations of collaborative activities
+- id: domain-learning-coordination-only
+  sample:
+    value: 3
+    unit: effect-sizes
+  comparison_ref: coordination-script-vs-unscripted
+  outcome:
+    construct: Domain learning
+    source_language: domain learning
+    measure: Tests of knowledge and skills in the subject learned about, taken after and independently
+      of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: hedges_g
+    estimate: 0.46
+    standard_error: 0.12
+    ci_lower: 0.22
+    ci_upper: 0.7
+    interval_type: confidence
+    p_value: < .01
+    k:
+      value: 3
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 35.43
+      unit: '%'
+      interpretation: Q = 3.27, df = 2, p = .195, tau2 = 0.016
+    model: Random effects, inverse-variance weights; dependent effects combined into one synthetic effect
+      per sample
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Coordination 3 0.46** 0.12 0.22 0.70 3.27 2 .195 0.016 35.43%
+  source_location: Table 2, Combinations of collaborative activities
+- id: domain-learning-negotiation-and-sharing
+  sample:
+    value: 4
+    unit: effect-sizes
+  comparison_ref: negotiation-and-sharing-script-vs-unscripted
+  outcome:
+    construct: Domain learning
+    source_language: domain learning
+    measure: Tests of knowledge and skills in the subject learned about, taken after and independently
+      of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: hedges_g
+    estimate: 0.43
+    standard_error: 0.16
+    ci_lower: 0.11
+    ci_upper: 0.75
+    interval_type: confidence
+    p_value: < .01
+    k:
+      value: 4
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 6.26
+      unit: '%'
+      interpretation: Q = 2.10, df = 3, p = .552, tau2 = .007
+    model: Random effects, inverse-variance weights; dependent effects combined into one synthetic effect
+      per sample
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: sharing 4 0.43** 0.16 0.11 0.75 2.10 3 .552 .007 6.26%
+  source_location: Table 2, Combinations of collaborative activities
+- id: domain-learning-information-sharing-only
+  sample:
+    value: 11
+    unit: effect-sizes
+  comparison_ref: information-sharing-script-vs-unscripted
+  outcome:
+    construct: Domain learning
+    source_language: domain learning
+    measure: Tests of knowledge and skills in the subject learned about, taken after and independently
+      of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: hedges_g
+    estimate: 0.34
+    standard_error: 0.14
+    ci_lower: 0.07
+    ci_upper: 0.61
+    interval_type: confidence
+    p_value: < .05
+    k:
+      value: 11
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 58.6
+      unit: '%'
+      interpretation: Q = 24.11, df = 10, p = .007, tau2 = 0.117
+    model: Random effects, inverse-variance weights; dependent effects combined into one synthetic effect
+      per sample
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Information sharing 11 0.34* 0.14 0.07 0.61 24.11 10 .007 0.117 58.60%
+  source_location: Table 2, Combinations of collaborative activities
+- id: domain-learning-negotiation-only
+  sample:
+    value: 8
+    unit: effect-sizes
+  comparison_ref: negotiation-script-vs-unscripted
+  outcome:
+    construct: Domain learning
+    source_language: domain learning
+    measure: Tests of knowledge and skills in the subject learned about, taken after and independently
+      of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: hedges_g
+    estimate: 0.22
+    standard_error: 0.13
+    ci_lower: -0.02
+    ci_upper: 0.47
+    interval_type: confidence
+    k:
+      value: 8
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 67.26
+      unit: '%'
+      interpretation: Q = 18.72, df = 7, p = .009, tau2 = 0.072
+    model: Random effects, inverse-variance weights; dependent effects combined into one synthetic effect
+      per sample
+    interpretation: Not significant
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Negotiation 8 0.22 0.13 −0.02 0.47 18.72 7 .009 0.072 67.26%
+  source_location: Table 2, Combinations of collaborative activities
+- id: domain-learning-three-way-combination
+  sample:
+    value: 25
+    unit: effect-sizes
+  comparison_ref: three-way-script-vs-unscripted
+  outcome:
+    construct: Domain learning
+    source_language: domain learning
+    measure: Tests of knowledge and skills in the subject learned about, taken after and independently
+      of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: hedges_g
+    estimate: 0.2
+    standard_error: 0.06
+    ci_lower: 0.08
+    ci_upper: 0.31
+    interval_type: confidence
+    p_value: < .01
+    k:
+      value: 25
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 34.26
+      unit: '%'
+      interpretation: Q = 36.63, df = 24, p = .048, tau2 = 0.026
+    model: Random effects, inverse-variance weights; dependent effects combined into one synthetic effect
+      per sample
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Three-way combination 25 0.20** 0.06 0.08 0.31 36.63 24 .048 0.026 34.26%
+  source_location: Table 2, Combinations of collaborative activities
+- id: domain-learning-sharing-and-coordination
+  sample:
+    value: 8
+    unit: effect-sizes
+  comparison_ref: sharing-and-coordination-script-vs-unscripted
+  outcome:
+    construct: Domain learning
+    source_language: domain learning
+    measure: Tests of knowledge and skills in the subject learned about, taken after and independently
+      of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: hedges_g
+    estimate: 0.15
+    standard_error: 0.08
+    ci_lower: -0.01
+    ci_upper: 0.3
+    interval_type: confidence
+    k:
+      value: 8
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 19.4
+      unit: '%'
+      interpretation: Q = 12.04, df = 7, p = .099, tau2 = 0.010
+    model: Random effects, inverse-variance weights; dependent effects combined into one synthetic effect
+      per sample
+    interpretation: Not significant
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: coordination 8 0.15 0.08 −0.01 0.30 12.04 7 .099 0.010 19.40%
+  source_location: Table 2, Combinations of collaborative activities
+- id: collaboration-skills-overall
+  sample:
+    value: 23
+    unit: effect-sizes
+  comparison_ref: script-vs-unscripted
+  outcome:
+    construct: Collaboration skills
+    source_language: collaboration skills
+    measure: Measures of knowledge and skills needed for collaborative activities, e.g. argumentation,
+      taken after and independently of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: hedges_g
+    estimate: 0.72
+    standard_error: 0.14
+    ci_lower: 0.44
+    ci_upper: 1.01
+    interval_type: confidence
+    p_value: < .01
+    k:
+      value: 23
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 82.21
+      unit: '%'
+      interpretation: Q = 102.26, df = 22, p < .001, tau2 = 0.378
+    model: Random effects, inverse-variance weights; dependent effects combined into one synthetic effect
+      per sample
+    interpretation: A medium effect
+    publication_bias:
+      method: Three-parameter selection model (3PSM) and trim and fill
+      finding: 3PSM adjusted g = 0.76 (SE = 0.22, 95% CI 0.33 to 1.18, p < .01), not different from the
+        unadjusted; trim and fill suggested no missing studies.
+  moderators:
+    reported:
+    - variable: Number of different collaborative activities prompted
+      relationship: Not a significant moderator
+      source_quote: The effect of CSCL scripts on collaboration skills did not depend significantly on
+        the number of collaborative activities prompted (Q(2) = 2.87, p =.24).
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  observability_notes: 41 effects, of which 23 were independent.
+  source_quote: Summary Effect 23 0.72** 0.14 0.44 1.01 102.26 22 <.001 0.378 82.21%
+  source_location: Table 3
+- id: collaboration-skills-outliers-excluded
+  sample:
+    value: 21
+    unit: effect-sizes
+  comparison_ref: script-vs-unscripted
+  outcome:
+    construct: Collaboration skills
+    source_language: collaboration skills
+    measure: Measures of knowledge and skills needed for collaborative activities, e.g. argumentation,
+      taken after and independently of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: hedges_g
+    estimate: 0.59
+    standard_error: 0.11
+    ci_lower: 0.36
+    ci_upper: 0.81
+    interval_type: confidence
+    p_value: < .01
+    k:
+      value: 21
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 71.13
+      unit: '%'
+      interpretation: Q = 68.34, df = 20, p < .001, tau2 = 0.188
+    model: Random effects, inverse-variance weights; dependent effects combined into one synthetic effect
+      per sample
+    note: Excludes Stegmann et al. 2012 and Weinberger et al. 2010, whose effects were noticeably larger
+      than average.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Summary Effectb 21 0.59** 0.11 0.36 0.81 68.34 20 <.001 0.188 71.13%
+  source_location: Table 3
+- id: negotiation-skills
+  sample:
+    value: 10
+    unit: effect-sizes
+  comparison_ref: script-vs-unscripted
+  outcome:
+    construct: Negotiation skills
+    source_language: negotiation skills
+    measure: Measures of knowledge and skills needed for collaborative activities, e.g. argumentation,
+      taken after and independently of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: hedges_g
+    estimate: 0.59
+    standard_error: 0.17
+    ci_lower: 0.26
+    ci_upper: 0.91
+    interval_type: confidence
+    p_value: < .01
+    k:
+      value: 10
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 69.55
+      unit: '%'
+      interpretation: Q = 30.15, df = 9, p < .001, tau2 = 0.187
+    model: Random effects, inverse-variance weights; dependent effects combined into one synthetic effect
+      per sample
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Negotiation skills 10 0.59** 0.17 0.26 0.91 30.15 9 <.001 0.187 69.55%
+  source_location: Table 3
+- id: information-sharing-skills
+  sample:
+    value: 12
+    unit: effect-sizes
+  comparison_ref: script-vs-unscripted
+  outcome:
+    construct: Information sharing skills
+    source_language: information sharing skills
+    measure: Measures of knowledge and skills needed for collaborative activities, e.g. argumentation,
+      taken after and independently of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: hedges_g
+    estimate: 0.92
+    standard_error: 0.28
+    ci_lower: 0.38
+    ci_upper: 1.47
+    interval_type: confidence
+    p_value: < .01
+    k:
+      value: 12
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 88.67
+      unit: '%'
+      interpretation: Q = 71.06, df = 11, p < .001, tau2 = 0.890
+    model: Random effects, inverse-variance weights; dependent effects combined into one synthetic effect
+      per sample
+    note: Includes the outliers; with them excluded the table gives g = 0.60 (k = 10, SE 0.20, 95% CI
+      0.21 to 1.00).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Information sharing skills 12 0.92** 0.28 0.38 1.47 71.06 11 <.001 0.890 88.67%
+  source_location: Table 3
+- id: mixed-collaboration-skills
+  sample:
+    value: 5
+    unit: effect-sizes
+  comparison_ref: script-vs-unscripted
+  outcome:
+    construct: Mixed collaboration skills
+    source_language: mixed skills
+    measure: Measures of knowledge and skills needed for collaborative activities, e.g. argumentation,
+      taken after and independently of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: hedges_g
+    estimate: 0.52
+    standard_error: 0.21
+    ci_lower: 0.11
+    ci_upper: 0.93
+    interval_type: confidence
+    p_value: < .05
+    k:
+      value: 5
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 63.36
+      unit: '%'
+      interpretation: Q = 10.77, df = 4, p = .029, tau2 = 0.369
+    model: Random effects, inverse-variance weights; dependent effects combined into one synthetic effect
+      per sample
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Mixed skills 5 0.52* 0.21 0.11 0.93 10.77 4 .029 0.369 63.36%
+  source_location: Table 3
+- id: collaboration-skills-by-number-of-activities
+  comparison_ref: script-vs-unscripted
+  outcome:
+    construct: Difference in the collaboration-skills effect by number of activities prompted
+    source_language: collaboration skills
+    measure: Measures of knowledge and skills needed for collaborative activities, e.g. argumentation,
+      taken after and independently of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: other
+    statistic: Q(2) = 2.87
+    p_value: '.24'
+    model: Meta-regression with a categorical moderator
+    interpretation: Not significant, also with the outliers excluded (Q(2) = 0.55, p = .76)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: unreported
+  source_quote: The effect of CSCL scripts on collaboration skills did not depend significantly on the
+    number of collaborative activities prompted (Q(2) = 2.87, p =.24).
+  source_location: Results, Moderator effects of number of different collaborative activities scripted
+- id: collaboration-skills-one-activity
+  sample:
+    value: 10
+    unit: effect-sizes
+  comparison_ref: script-vs-unscripted
+  outcome:
+    construct: Collaboration skills
+    source_language: collaboration skills
+    measure: Measures of knowledge and skills needed for collaborative activities, e.g. argumentation,
+      taken after and independently of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: hedges_g
+    estimate: 1.09
+    standard_error: 0.3
+    ci_lower: 0.51
+    ci_upper: 1.67
+    interval_type: confidence
+    p_value: < .01
+    k:
+      value: 10
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 86.44
+      unit: '%'
+      interpretation: Q = 53.45, df = 9, p < .001, tau2 = 0.722
+    model: Random effects, inverse-variance weights; dependent effects combined into one synthetic effect
+      per sample
+    note: Includes the outliers; with them excluded the table gives g = 0.71 (k = 8, 95% CI 0.32 to 1.10).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: One 10 1.09** 0.30 0.51 1.67 53.45 9 <.001 0.722 86.44%
+  source_location: Table 3, scripts prompting one activity
+- id: collaboration-skills-two-activities
+  sample:
+    value: 7
+    unit: effect-sizes
+  comparison_ref: script-vs-unscripted
+  outcome:
+    construct: Collaboration skills
+    source_language: collaboration skills
+    measure: Measures of knowledge and skills needed for collaborative activities, e.g. argumentation,
+      taken after and independently of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: hedges_g
+    estimate: 0.67
+    standard_error: 0.22
+    ci_lower: 0.23
+    ci_upper: 1.11
+    interval_type: confidence
+    p_value: < .01
+    k:
+      value: 7
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 69.07
+      unit: '%'
+      interpretation: Q = 17.58, df = 6, p = .007, tau2 = 0.235
+    model: Random effects, inverse-variance weights; dependent effects combined into one synthetic effect
+      per sample
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Two 7 0.67** 0.22 0.23 1.11 17.58 6 .007 0.235 69.07%
+  source_location: Table 3, scripts prompting two activities
+- id: collaboration-skills-three-activities
+  sample:
+    value: 10
+    unit: effect-sizes
+  comparison_ref: script-vs-unscripted
+  outcome:
+    construct: Collaboration skills
+    source_language: collaboration skills
+    measure: Measures of knowledge and skills needed for collaborative activities, e.g. argumentation,
+      taken after and independently of the treatment
+    scale: Hedges' g
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the intervention; measures taken during it were not included
+  result:
+    measure_type: hedges_g
+    estimate: 0.52
+    standard_error: 0.18
+    ci_lower: 0.18
+    ci_upper: 0.87
+    interval_type: confidence
+    p_value: < .01
+    k:
+      value: 10
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 76.81
+      unit: '%'
+      interpretation: Q = 37.50, df = 9, p < .001, tau2 = 0.239
+    model: Random effects, inverse-variance weights; dependent effects combined into one synthetic effect
+      per sample
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: partial
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Three 10 0.52** 0.18 0.18 0.87 37.50 9 <.001 0.239 76.81%
+  source_location: Table 3, scripts prompting three activities
+not_yet_extracted:
+- 'Domain learning by number of activities prompted and test type (Table 2): one, recall 0.25 and application
+  0.44; two, recall 0.25 (not significant) and application 0.17; three, recall 0.16 and application 0.25.'
+- '3PSM for collaboration skills with the outliers excluded: adjusted g = 0.62 (SE = 0.18, 95% CI 0.27
+  to 0.97).'
+- 'Coder agreement: Cohen''s kappa .86 for title and abstract screening (10% double-coded), 0.60 for full-text
+  coding of the snowball articles.'

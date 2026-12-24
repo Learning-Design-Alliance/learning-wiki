@@ -102,6 +102,30 @@ This meta-analysis pooled three studies that compared PBL with conventional teac
 
 > "the overall effect was more inclined toward the conventional method for enhancing self-directed learning. However, there was no statistical difference (p = 0.34) (Fig 5)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does PBL build learners' self-directed learning more than lectures do?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **15 distinct studies** (8 quant-synthesis, 5 causal, 2 review), `q2`–`q3`, 4 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Ashleigh Finn 2025](https://doi.org/10.1007/s10459-024-10383-7) | q2 · review · r2 | i? | this claim |
+| [Chen et al. 2024](https://doi.org/10.1371/journal.pone.0314017) | q3 · causal · r1 | i? | this claim; [In an RCT, pharmacy students taught with PBL rated their own problem-solving and self-dire](pbl-rct-higher-problem-solving-self-directed-learning.md) (supports) |
+| [Zou et al. 2026](https://doi.org/10.1186/s12909-026-08602-3) | q3 · quant-synthesis · r3 | i2 · medium effect, SMD = 0.53; i2 | this claim; [PBL and TBL significantly improve nursing students' self-directed learning](pbl-tbl-self-directed-learning-subgroups.md) (supports) |
+| [Manuaba et al. 2022](https://doi.org/10.1371/journal.pone.0277339) | q3 · quant-synthesis · r2 | i? | this claim; [PBL shows no statistically significant advantage for self-directed learning in first-year ](pbl-no-advantage-self-directed-learning.md) (counts against) |
+| [Ding Xiaojie 2014](https://doi.org/10.1038/srep05126) | q3 · quant-synthesis · r2 | i2 | [In a few questionnaire studies, students in problem-based learning rate their attitude, pr](pbl-attitude-skills-outcomes-china.md) (supports) |
+| [Li Ting 2024](https://doi.org/10.1186/s12909-024-05244-1) | q3 · quant-synthesis · r3 | i3 | [PBL teaching improves problem-solving, independent learning, teamwork, communication and c](pbl-improves-process-abilities-orthopaedics.md) (supports) |
+| [Florence M. F. Wong and Crystal W. Y. Kan 2022](https://doi.org/10.3390/ijerph19020720) | q3 · causal · r2 | i? | [Nursing students randomised to a structured online PBL intervention reported better self-d](online-pbl-intervention-improves-sdl-week8.md) (supports) |
+| [Xue Huarong 2025](https://doi.org/10.1186/s12909-025-07936-8) | q3 · causal · r2 | i? | [PBL teaching produced significantly higher post-intervention self-directed learning abilit](pbl-higher-self-directed-learning-nursing-interns.md) (supports) |
+| [Goda Fatma Alm Eldeen 2026](https://doi.org/10.1186/s12909-026-10037-9) | q3 · causal · r2 | i? | [Video-assisted PBL enhances self-directed learning readiness more than traditional PBL](video-assisted-pbl-enhances-self-directed-learning-readiness.md) (qualifies) |
+| [Yang X 2024](https://doi.org/10.1097/md.0000000000039376) | q3 · quant-synthesis · r3 | i? | [More PBL than LBL students report satisfaction with improved self-study ability (RR = 1.44](pbl-satisfaction-self-study-ability.md) (supports) |
+| [Gu Peng 2026](https://doi.org/10.1186/s12909-026-08582-4) | q3 · quant-synthesis · r2 | i? | [3D-PBL showed the greatest improvement in self-directed learning ability versus lecture-ba](3d-pbl-greatest-self-directed-learning-gains.md) (supports) |
+| [Loyens 2008](https://doi.org/10.1007/s10648-008-9082-7) | q2 / q3 · review · r2 | i? | [In one study, scores on a self-directed learning readiness questionnaire rose over a PBL c](tutorial-group-size-moderates-sdl.md) (qualifies); [Evidence that PBL fosters SDL is mixed across studies](pbl-fosters-sdl-mixed-evidence.md) (qualifies) |
+| [Song 2020](https://doi.org/10.7739/jkafn.2020.27.3.246) | q3 · quant-synthesis · r2 | i? | [PBL shows no statistically significant effect on nursing students' self-directed learning ](pbl-no-significant-effect-self-directed-learning.md) (counts against) |
+| [Li Tingting 2022](https://doi.org/10.1186/s12909-022-03254-5) | q3 · quant-synthesis · r3 | i? | [PBL-based teaching shows no significant advantage over LBL for self-directed learning, com](pbl-no-advantage-self-directed-communication-hands-on.md) (counts against) |
+| [Yang Yu 2026](https://doi.org/10.1038/s41598-026-47584-6) | q2 · causal · r2 | i3 | [PBL-FC teaching produces significantly higher total self-directed learning ability scores ](pbl-fc-higher-total-self-directed-learning.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 The added studies test only the PBL part of this claim, and they disagree. A small trial of pharmacy students and a pool of nursing studies found higher self-directed learning scores with PBL, while a pool of studies of first-year students found no reliable difference. Year of study may matter, but no study tested that. Nearly all the scores are self-reported, and the syntheses share at least one trial. None of the added studies shows that lectures reduce self-directed learning.

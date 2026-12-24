@@ -44,5 +44,7 @@ Quasi-experimental non-equivalent control group study with 23 experimental and 2
 
 ## Discussion
 ## Related Claims
+
+- [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](misconceptions-interfere-with-new-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Seventh graders taught technical education with a hypertext didactic text scored higher on a final didactic test than pupils taught by traditional methods](hypertext-didactic-text-higher-didactic-test-scores-grade-7.md) — related
 - [The post-test advantage of the SLI-SRL group over the control group in conceptual understanding remained significant after controlling for pre-test scores.](sli-srl-ancova-posttest-advantage.md) — related

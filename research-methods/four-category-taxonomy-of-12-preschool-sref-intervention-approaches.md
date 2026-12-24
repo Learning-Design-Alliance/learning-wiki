@@ -25,7 +25,7 @@ The review organises preschool SR/EF interventions into a taxonomy building on T
 
 - [Mediated structured play yields relatively robust evidence of efficacy, varying by interventionist, target and measured outcome](../claims/mediated-structured-play-efficacy.md) [+W]
 - [Music interventions show moderately strong evidence for EF change including inhibitory control, possibly stronger with greater intensity and longevity](../claims/music-interventions-preschool-ef-efficacy.md) [+W]
-- [Mindfulness interventions show comparatively robust efficacy for preschool SR/EF, especially for outcomes requiring integrated mobilisation of EFs and SR](../claims/mindfulness-preschool-sr-ef-efficacy.md) [+W]
+- [Most studies of mindfulness activities with preschool children report some gain in self-regulation or executive function, though about a third of the outcomes tested show none](../claims/mindfulness-preschool-sr-ef-efficacy.md) [+W]
 - [Cognitively engaging physical activity shows amongst the strongest support of the profiled approaches for preschool SR/EF](../claims/physical-activity-preschool-sr-ef-efficacy.md) [+W]
 
 ## Related Research Methods

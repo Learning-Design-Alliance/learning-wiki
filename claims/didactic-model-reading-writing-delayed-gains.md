@@ -47,4 +47,4 @@ Repeated measures ANOVA on reading and writing test scores at mid- and post-test
 ## Related Claims
 - [Vocabulary gains from the didactic model emerged only at post-test, supported by contextual-clue strategies](didactic-model-vocabulary-delayed-gains.md) — related
 - [Control-group students receiving conventional instruction showed significant gains only in media reading and total literacy, not in media writing](control-group-gains-limited-reading-total.md) — related
-- [The group discussion class's higher posttest writing mean was not significant and was no larger than its lead at pretest](posttest-descriptive-means-not-significant.md) — related
+- [The group discussion class's higher posttest writing mean was not significant and was no larger than its lead at pretest](group-discussion-preactivity-no-significant-effect-writing.md) — related

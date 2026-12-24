@@ -43,7 +43,8 @@ Authors' interpretation of the stepwise logistic regression results (unadjusted,
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Candidates from minority ethnic backgrounds, especially Black or Black British candidates, are significantly less likely to pass postgraduate medical examinations at first attempt](minority-ethnic-lower-first-attempt-pass-odds.md) — the general claim this finding bears on, with the studies behind it
 - [Non-Western ethnic minority students underperform compared with Dutch students on clinical problem solving tests, the language test and OSCEs](non-western-minority-underperformance-cpst-language-osce.md) — related
 - [First-generation university students underperformed only on the language skills test](first-generation-underperformance-language-test-only.md) — related

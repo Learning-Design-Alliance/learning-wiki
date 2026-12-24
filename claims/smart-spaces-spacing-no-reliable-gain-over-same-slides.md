@@ -46,8 +46,9 @@ Twelve English schools were allocated at random to one of three spacing versions
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Research findings show that various types of learning benefit from spaced study, with demonstrations of these benefits in educational settings](spacing-benefits-diverse-learning-educational-settings.md) — the general claim this finding bears on, with the studies behind it
 - [Pupils who reported more engagement with SMART Spaces science lessons scored slightly higher afterwards, an association within the programme groups](pupil-engagement-significant-mediator-smart-spaces-outcomes.md) — related
 - [SMART Spaces lessons combining ten-minute and 24-hour spaces gave slightly higher science gains than usual teaching in a small pilot trial (g = 0.19)](smart-spaces-significant-benefit-over-no-spaces-control-g019.md) — related
 - [Combining ten-minute and 24-hour spaces was the most promising SMART Spaces variant in a small pilot trial, with very small gains over controls](combined-ten-minute-and-24-hour-spacing-most-promising-smart-spaces-variant.md) — possibly the same claim (merge candidate)

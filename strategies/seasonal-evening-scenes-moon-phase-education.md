@@ -38,7 +38,7 @@ The article recommends that the happy end-of-the-year seasonal events be exploit
 
 ## Claims
 
-- [Students remain confused when changes of referential are needed to understand astronomical phenomena such as moon phases, seasons, eclipses and orbital motion around a common centre of mass](../claims/referential-change-difficulty-astronomy-students.md) [+W]
+- [One article, citing earlier literature, names frames of reference as a main cause of students' difficulty interpreting motions in astronomy](../claims/referential-change-difficulty-astronomy-students.md) [+W]
 - [Widespread misconceptions persist among Belgian respondents about seasons, lunar phases, the Moon's light and the Moon's rotation](../claims/astronomy-misconceptions-seasons-moon-phases.md) [+W]
 - [The review reports that many preservice primary teachers hold alternative conceptions about the day-night cycle, Moon phases and the seasons](../claims/preservice-teachers-alternative-conceptions-astronomy-reported.md) [+W]
 - [Roughly a third of school students in synchronous online sessions show misconceptions about seasons, polar day/night, and the zenith position of the Sun](../claims/school-students-astronomy-misconceptions-online-sessions.md) [+W]

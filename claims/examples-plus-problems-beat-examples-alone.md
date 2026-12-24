@@ -44,9 +44,12 @@ The article reports the authors' exploration of learning from examples alongside
 
 ## Discussion
 
-
 ## Related Claims
-- [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](worked-examples-with-practice-improve-transfer.md) — a broader claim this one bears on
+
+- [No testing effect was found for acquiring problem-solving skills through worked example study across eight experiments](testing-effect-absent-worked-example-study.md) — the general claim this finding bears on, with the studies behind it
+
+- [Worked examples benefit learning even compared to tutored problem solving with on-demand guidance, indicating the effect is not an artefact of weak control conditions](worked-examples-beat-tutored-problem-solving.md) — the general claim this finding bears on, with the studies behind it
+- [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](worked-examples-with-practice-improve-transfer.md) — a broader claim this one bears on
 - [Studying solved problems alongside practice problems improves conceptual algebra knowledge compared with practice problems alone, but did worse than reflective questioning in one study](solved-problems-improve-algebra-achievement.md) — related
 - [Alternating example-practice pairs produce faster and more accurate near-transfer solutions than blocked presentation of examples followed by practice](alternating-example-problem-pairs.md) — related
 - [Adding instructional explanations to worked examples yields a small positive effect on learning, stronger for conceptual than procedural knowledge](instructional-explanations-in-worked-examples-small-effect.md) — related

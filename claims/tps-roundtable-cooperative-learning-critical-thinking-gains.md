@@ -83,6 +83,21 @@ Two sections of a nursing course, 91 students in all, had the same instructor an
 
 > "The t test establishes that the difference in the score increase, 30.5, is significant (t = 4.327, df = 78, p < 0.001)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do Think-Pair-Share and similar cooperative routines raise critical thinking more than traditional teaching?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **6 distinct studies** (5 causal, 1 quant-synthesis), `q2`–`q4`, 4 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Silva 2022](https://doi.org/10.26822/iejee.2022.274) | q2 · causal · r2 | i3; i? | this claim; [Cooperative learning, with or without concept maps, produced significantly greater critica](cl-greater-cct-gains-than-lecture.md) (supports); [Cooperative learning gains were large for observation and interpretation but small for ana](cooperative-learning-skill-specific-ct-gains.md) (qualifies) |
+| [Aslan 2026](https://doi.org/10.14812/cuefd.1736673) | q2 · causal · r2 | i2 · medium effect, η² = .09 | this claim |
+| Kaddoura 2013 | q2 · causal · r2 | i? | this claim; [Nursing students taught with Think-Pair-Share gained significantly more on a critical thin](tps-greater-ct-gain-nursing-students.md) (supports); [Nursing students in a class section taught with think-pair-share scored higher at posttest](tps-posttest-subscale-significant.md) (qualifies) |
+| [Silva 2023](https://doi.org/10.29333/iji.2023.16315a) | q2 · causal · r1 | i?; i3; i0 | [Critical and creative thinking scores rose from pre-test to post-test in Portuguese underg](cooperative-methods-raise-cct-skills-over-lecture.md) (supports); [Self-reported critical thinking dispositions rose from pre-test to post-test in a Jigsaw c](jigsaw-improves-ct-dispositions-group-investigation-not.md) (qualifies) |
+| [Ghufron 2023](https://doi.org/10.29333/iji.2023.1614a) | q2 · causal · r1 | i? | [STAD-type cooperative learning with an electronic learning tool significantly improved fif](stad-elt-raises-critical-thinking-posttest.md) (supports) |
+| [Xu 2023](https://doi.org/10.1057/s41599-023-01508-1) | q4 · quant-synthesis · r2 | i3 | [Collaborative problem-solving significantly improves students' critical thinking overall (](collaborative-problem-solving-improves-critical-thinking-overall.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 Critical thinking was measured with the researcher-built [CTTBE: Critical Thinking Test for Basic Education](../products/cttbe-critical-thinking-test-for-basic-education.md) (48 items, α = 0.72), so the gains are on an instrument without external norms.
@@ -90,6 +105,8 @@ Critical thinking was measured with the researcher-built [CTTBE: Critical Thinki
 Two studies by other authors point the same way but test neighbouring questions. A Turkish fourth-grade study combined cooperative groups with STEM activities and compared them with inquiry lessons; a nursing study used Think-Pair-Share with young adults. All three have one class per condition, so a better class or teacher could explain any of the differences. The search for studies with no effect found none that could be used, and small studies with no effect are often not published.
 
 ## Related Claims
+
+- [Collaborative problem-solving significantly improves students' critical thinking overall (ES = 0.82)](collaborative-problem-solving-improves-critical-thinking-overall.md) — the general claim this finding bears on, with the studies behind it
 - [Cooperative learning gains were large for observation and interpretation but small for analysis in 4th graders](cooperative-learning-skill-specific-ct-gains.md) — related
 - [Critical thinking scores became less spread out in a class taught with cooperative learning, where lower performers gained most, while the spread grew in a traditionally taught class](cooperative-learning-reduces-score-disparities.md) — related
 - [Critical thinking skills can be significantly developed in early primary (grades 1-4), a level where evidence was scarce](critical-thinking-developable-early-primary.md) — a broader claim this one bears on

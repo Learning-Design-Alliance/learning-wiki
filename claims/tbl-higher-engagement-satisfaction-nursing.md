@@ -64,7 +64,7 @@ Review results on satisfaction (4 studies, TBL = 190; LBL = 176); the Ulfa trial
 
 
 ## Related Claims
-- [TBL improves some nursing core competencies (clinical competence, self-leadership, communication, self-directed learning) but effects on problem-solving and critical thinking are mixed across trials](tbl-competency-effects-mixed.md) — related
+- [In a review of six studies, TBL was favoured over lectures on some competencies in one trial, while results for problem-solving were mixed](tbl-competency-effects-mixed.md) — related
 - [Students in TBL groups report higher satisfaction than students in LBL groups](tbl-higher-student-satisfaction-neurology.md) — related
 - [Students' self-rated attitudes toward team-based learning rose significantly from pre-test to post-test after a TBL course, except satisfaction with group member evaluation, in one uncontrolled pre-post study](tbl-improves-teamwork-attitudes-except-peer-assessment.md) — related
 - [FC students held significantly more positive attitudes toward and satisfaction with the teaching model than LBL students on most measured attributes](fc-positive-attitudes-satisfaction.md) — related

@@ -81,8 +81,9 @@ Affect scoring of reflection prompt 5 (how thinking changed about undergraduate 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CUREs develop students' critical thinking, experimental design, and quantitative analysis skills and provide a more inclusive research environment](cures-develop-skills-inclusive-environment.md) — the general claim this finding bears on, with the studies behind it
 - [Most students in CURE laboratory sections met course learning objectives for experimental design and statistical reasoning on lab reports and exams](cure-lab-report-exam-proficiency.md) — related
 - [Only CURE students showed progress in views of science as creative and process based](cure-only-gains-creative-process-views-nature-of-science.md) — related
 - [Some CURE students experience the discovery nature of CUREs as a struggle that undermines their sense of scientific capability](some-cure-students-struggle-with-discovery-uncertainty.md) — related

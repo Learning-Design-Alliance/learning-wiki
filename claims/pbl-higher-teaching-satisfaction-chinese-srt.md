@@ -43,8 +43,9 @@ Satisfaction with teaching was the most-studied questionnaire outcome: 25 studie
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL is superior to conventional instruction for skill development and for satisfaction of students and teachers](pbl-superior-skill-development-satisfaction.md) — the general claim this finding bears on, with the studies behind it
 - [PBL-based teaching yields higher knowledge scores than LBL in Chinese standardized residency training](pbl-higher-knowledge-scores-chinese-srt.md) — related
 - [Questionnaire surveys favor PBL over LBL for theoretical knowledge mastery, clinical diagnostic thinking, teamwork, problem solving, document consultation, learning interest, and learning efficiency](pbl-questionnaire-advantages-chinese-srt.md) — related
 - [Most new teaching methods reduce dissatisfaction relative to LBL, with WeChat-based combinations most favoured by residents](new-methods-reduce-dissatisfaction-versus-lbl.md) — related

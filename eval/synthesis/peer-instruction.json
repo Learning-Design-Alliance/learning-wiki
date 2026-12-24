@@ -29,6 +29,34 @@
         [
           "clicker-participation-and-homework-completion-predict-exam-performance",
           "~"
+        ],
+        [
+          "pi-peer-discussion-more-than-copying",
+          "+"
+        ],
+        [
+          "potential-learner-group-transfers-peer-learning",
+          "+"
+        ],
+        [
+          "pi-conceptest-ideas-retained-semester-end",
+          "+"
+        ],
+        [
+          "pi-outperforms-se-physiology-comprehension",
+          "+"
+        ],
+        [
+          "wilcoxon-significant-for-ti-not-pi",
+          "-"
+        ],
+        [
+          "peer-social-conflict-promotes-conservation",
+          "+"
+        ],
+        [
+          "ti-higher-normalized-gain-than-pi-similar-lenz-questions",
+          "~"
         ]
       ]
     },
@@ -59,6 +87,22 @@
         [
           "hocs-clickers-improve-locs-exam-performance",
           "~"
+        ],
+        [
+          "cps-higher-lecture-exam-improvement",
+          "~"
+        ],
+        [
+          "evs-small-significant-retention-problem-solving",
+          "+"
+        ],
+        [
+          "no-mcq-difference-evs-vs-traditional-lectures",
+          "-"
+        ],
+        [
+          "clickers-raise-attendance-not-scores-astronomy",
+          "-"
         ]
       ]
     },
@@ -77,6 +121,100 @@
         [
           "reformed-pedagogy-content-gains-but-no-reasoning-gains",
           "~"
+        ],
+        [
+          "pi-difficult-questions-greatest-gains",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "pi-larger-normalized-learning-gains-than-lecture",
+      "question": "Do students taught with peer instruction learn more than students taught the same content by lecture or teacher explanation?",
+      "members": [
+        [
+          "fci-gain-increased-peer-instruction-harvard",
+          "+"
+        ],
+        [
+          "peer-instruction-higher-posttest-conceptual-comprehension",
+          "+"
+        ],
+        [
+          "ti-higher-normalized-gain-than-pi-similar-lenz-questions",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "ars-positive-moderate-small-pooled-effect-exam-scores",
+      "question": "Do clickers or polling devices themselves raise test scores?",
+      "members": [
+        [
+          "clickers-higher-benchmark-test-scores",
+          "+"
+        ],
+        [
+          "worksheets-clear-effect-clickers-weak",
+          "~"
+        ],
+        [
+          "clickers-no-added-learning-benefit-over-flashcards",
+          "~"
+        ],
+        [
+          "clickers-raise-attendance-not-scores-astronomy",
+          "-"
+        ],
+        [
+          "cps-higher-lecture-exam-improvement",
+          "+"
+        ],
+        [
+          "no-grade-difference-socrative-cohorts",
+          "-"
+        ],
+        [
+          "pb-ars-no-significant-short-term-retention",
+          "-"
+        ],
+        [
+          "ars-eduvote-no-summative-assessment-effect",
+          "-"
+        ],
+        [
+          "computer-assisted-learning-dental-materials",
+          "-"
+        ],
+        [
+          "qfl-prior-studies-positive-effects",
+          "~"
+        ],
+        [
+          "four-course-designs-equally-effective",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "confidence-predicts-answer-switching",
+      "question": "When partners disagree, do students change their answer because of who is confident or because of the argument?",
+      "members": [
+        [
+          "low-own-confidence-drives-assumption-change",
+          "+"
+        ],
+        [
+          "arguments-change-minds-intellective-tasks",
+          "~"
+        ],
+        [
+          "peer-answer-correctness-moderates-vote-switching",
+          "~"
+        ],
+        [
+          "partner-confidence-no-effect-on-change",
+          "-"
         ]
       ]
     }

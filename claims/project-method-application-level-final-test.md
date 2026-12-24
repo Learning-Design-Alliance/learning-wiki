@@ -46,6 +46,8 @@ Covariance analysis of the final test's application section (Table 6: group F= 5
 Problems in the article itself, found on checking this page against it: The sample counts do not add up: 150 learners at the start, 120 analysed, but only twenty described as excluded.
 
 ## Related Claims
+
+- [Project-based learning raises achievement on average in a meta-analysis and slightly in one large US trial, but a large English trial found no reliable effect](project-based-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Project-method learners significantly outperformed control learners on the final test's reproduction-level questions](project-method-reproduction-level-final-test.md) — related
 - [Project-method learners significantly outperformed control learners on the final test's understanding-level questions](project-method-understanding-level-final-test.md) — related
 - [On the initial test's application section the experimental and control groups did not differ significantly](project-method-application-initial-null.md) — related

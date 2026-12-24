@@ -46,6 +46,8 @@ Randomized controlled study of 95 fourth-year medical students randomly allocate
 Problems in the article itself, found on checking this page against it: Ocular trauma post-test statistics disagree with each other: means and SDs 16.91 ± 1.67 vs 14.92 ± 1.01 give t of about 6 and d = 1.44, but the printed t = 2.64 (df = 74), P = 0.01 implies d of about 0.6. The i3 code rests on the printed 1.44. The article also has a published erratum (Med Educ Online 2017, 22(1), 1406198).
 
 ## Related Claims
+
+- [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — the general claim this finding bears on, with the studies behind it
 - [Post-test scores on non-ocular trauma questions did not differ between flipped and lecture-based groups](flipped-classroom-non-ocular-trauma-scores-comparable.md) — related
 - [Flipped-classroom students showed no greater satisfaction, preference, or interest in ocular trauma than lecture-based students](flipped-classroom-no-satisfaction-preference-interest-gain.md) — related
 - [More flipped-classroom students agreed the course improved learning motivation, understanding of material, and examination preparation](flipped-classroom-motivation-understanding-exam-prep.md) — related

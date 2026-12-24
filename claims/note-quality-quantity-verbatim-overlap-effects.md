@@ -41,6 +41,21 @@ Narrative review synthesizing multiple studies (Aiken et al., 1975; Einstein et 
 
 > "These studies have consistently shown that better note quality is related to better performance on memory tests administered afterwards."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners who write more notes, or notes in their own words, learn more than those who write few or copy the text?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (4 causal, 1 review, 1 associational), `q1`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Jansen 2017](https://doi.org/10.1016/j.edurev.2017.10.001) | q2 · review · r3 | i? | this claim; [Transcribed versus organised note-taking effects depend on lecture format: transcription w](note-structure-transcribe-organise-format-dependent.md) (qualifies) |
+| Wu-Yuin Hwang & Guo-Liang Hsu 2011 | q1 · associational · r1 | i? | [Sixth graders who wrote more text annotations while pre-reading scored higher on the post-](explicit-annotations-correlate-achievement.md) (qualifies) |
+| [Bauer 2006](https://doi.org/10.1109/icalt.2006.1652559) | q3 · causal · r1 | i? | [Allowing copy-paste in an online note-taking tool is associated with greater forgetting on](copy-paste-notes-greater-one-week-free-response-forgetting.md) (supports) |
+| Bauer and Koedinger 2007 | q3 · causal · r2 | i? | [Paste-only note-taking was the most learning-efficient tool in the study](paste-most-learning-efficient-note-tool.md) (qualifies); [Test items targeting ideas recorded in students' notes were more likely to be answered cor](idea-in-notes-predicts-item-correctness.md) (supports) |
+| [Mueller Oppenheimer 2014](https://doi.org/10.1177/0956797614524581) | q3 · causal · r? | i? | [Laptop note-takers transcribed more verbatim and did worse on conceptual questions than lo](laptop-notes-verbatim-shallower.md) (qualifies) |
+| [Morehead Dunlosky Rawson 2019](https://doi.org/10.1007/s10648-019-09468-2) | q3 · causal · r? | i? | [Laptop note-takers transcribed more verbatim and did worse on conceptual questions than lo](laptop-notes-verbatim-shallower.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

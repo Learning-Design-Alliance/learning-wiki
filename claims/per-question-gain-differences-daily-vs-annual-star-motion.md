@@ -62,7 +62,8 @@ Question-level analysis (Figure 6) shows the school-only group improved on annua
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Undergraduates taught the seasons with visualizations in a digital planetarium gained more on quizzes than those shown the same visualizations on a classroom screen, though they started from lower scores](planetarium-seasons-larger-gains.md) — the general claim this finding bears on, with the studies behind it
 - [The direction of Sun-versus-star learning gains reverses between the school-only and school-plus-planetarium groups](reversed-sun-star-gain-pattern-between-groups.md) — reports the opposite
 - [Students taught with a school module and students taught with a school-plus-planetarium sequence showed similarly limited overall gains on the AMoSS test](taste-similar-limited-learning-gains-both-treatments.md) — related

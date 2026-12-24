@@ -44,8 +44,9 @@ In this quasi-experimental two-group posttest study of mathematics-education stu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Grade-10 mathematics learning outcomes are higher under the concept attainment model than under direct instruction](concept-attainment-higher-math-outcomes-than-direct.md) — the general claim this finding bears on, with the studies behind it
 - [High-initial-ability students gained more in mathematical critical thinking under the concept attainment model than under conventional learning](cam-high-ability-gain-advantage.md) — a narrower finding that bears on this claim
 - [Low-initial-ability students gained more in mathematical critical thinking under the concept attainment model than under conventional learning](cam-low-ability-gain-advantage.md) — a narrower finding that bears on this claim
 - [Intermediate-initial-ability students gained more in mathematical critical thinking under the concept attainment model than under conventional learning](cam-intermediate-ability-gain-advantage.md) — a narrower finding that bears on this claim

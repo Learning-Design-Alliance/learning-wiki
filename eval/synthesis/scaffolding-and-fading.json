@@ -113,6 +113,38 @@
         [
           "chatgpt-hint-error-rate-self-consistency",
           "~"
+        ],
+        [
+          "contingency-by-working-time-interaction-achievement",
+          "~"
+        ],
+        [
+          "knowledge-assignment-null-contingency-effects",
+          "-"
+        ],
+        [
+          "adaptive-icap-scaffolding-improves-posttest-logic-tutor",
+          "+"
+        ],
+        [
+          "dynamic-scaffolding-stronger-writing-effects",
+          "+"
+        ],
+        [
+          "adaptive-vs-nonadaptive-scaffolding-no-differences-gbl",
+          "-"
+        ],
+        [
+          "system-control-not-superior-transfer",
+          "-"
+        ],
+        [
+          "contingent-instruction-no-outcome-advantage-replication",
+          "-"
+        ],
+        [
+          "tutor-accuracy-no-posttest-association",
+          "-"
         ]
       ]
     },
@@ -175,6 +207,34 @@
         [
           "expertise-reversal-writing-journal-prompts-fading",
           "+"
+        ],
+        [
+          "scaffolding-customization-fading-adding-highest",
+          "+"
+        ],
+        [
+          "adaptive-fading-lab-delayed-transfer-advantage",
+          "+"
+        ],
+        [
+          "fading-out-prompts-beat-permanent-prompts",
+          "+"
+        ],
+        [
+          "within-teacher-performance-trajectories-as-scaffolds-faded",
+          "~"
+        ],
+        [
+          "fading-pace-effect-depends-on-prior-knowledge",
+          "~"
+        ],
+        [
+          "fading-collaborative-argumentation-mixed-results",
+          "~"
+        ],
+        [
+          "fading-external-scripts-mixed-effects",
+          "~"
         ]
       ]
     },
@@ -260,6 +320,232 @@
         ],
         [
           "hint-avoidance-related-greater-wheel-spinning",
+          "~"
+        ],
+        [
+          "gpt-tutor-exam-effect-null",
+          "+"
+        ],
+        [
+          "genai-design-patterns-outcome-valence",
+          "+"
+        ],
+        [
+          "proactive-critical-ai-engagement-higher-exam-scores",
+          "+"
+        ],
+        [
+          "offloading-mediation-lower-independent-hot",
+          "+"
+        ],
+        [
+          "bounded-beats-open-week8-independent-outcomes",
+          "+"
+        ],
+        [
+          "guided-llm-no-help-quiz-advantage-exploratory",
+          "~"
+        ],
+        [
+          "delayed-final-exam-directional-nonconfirmatory",
+          "-"
+        ],
+        [
+          "gpt-base-harms-unassisted-exam-performance",
+          "~"
+        ],
+        [
+          "gpt-base-crutch-mechanism",
+          "+"
+        ],
+        [
+          "chatgpt-unrestricted-lower-delayed-retention-rct",
+          "+"
+        ],
+        [
+          "unrestricted-chatbot-higher-learning-delta-than-socratic-and-adaptive",
+          "-"
+        ],
+        [
+          "ai-assisted-performance-no-unassisted-transfer",
+          "+"
+        ],
+        [
+          "ai-writing-reliance-reduces-comprehension-accuracy",
+          "+"
+        ],
+        [
+          "prior-genai-use-poorer-unaided-reasoning",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "scaffolding-improves-learning",
+      "question": "Does support during an attempt improve later learning compared with attempting unsupported, and for which learners, contexts and outcomes?",
+      "members": [
+        [
+          "computer-based-scaffolding-positive-cognitive-outcomes-stem",
+          "+"
+        ],
+        [
+          "principles-level-assessment-highest-scaffolding-effect",
+          "~"
+        ],
+        [
+          "project-based-context-highest-scaffolding-effect",
+          "~"
+        ],
+        [
+          "education-population-moderates-scaffolding-effect",
+          "~"
+        ],
+        [
+          "scaffolding-effect-greatest-adult-learners",
+          "~"
+        ],
+        [
+          "tutoring-effectiveness-comes-from-scaffolding-and-feedback",
+          "+"
+        ],
+        [
+          "conceptual-map-scaffolding-reduces-novice-variance",
+          "+"
+        ],
+        [
+          "no-multiple-choice-difference-prompted-ai-learning",
+          "~"
+        ],
+        [
+          "repetition-translation-scaffolding-hinders-learning",
+          "-"
+        ],
+        [
+          "provide-context-rate-nonmonotonic",
+          "~"
+        ],
+        [
+          "scaffolding-little-incremental-exam-prediction",
+          "~"
+        ],
+        [
+          "cbs-pbl-stem-overall-effect-g-0-385",
+          "+"
+        ],
+        [
+          "srl-scaffolds-positive-effect-academic-performance",
+          "+"
+        ],
+        [
+          "value-added-augmented-designs-benefit-learning",
+          "+"
+        ],
+        [
+          "analogical-scaffolding-raises-quiz-scores-most-groups",
+          "~"
+        ],
+        [
+          "graduated-prompts-training-transformations",
+          "+"
+        ],
+        [
+          "gda-pretest-posttest-gain-experimental",
+          "+"
+        ],
+        [
+          "argument-scaffolds-proximal-success-no-knowledge-mediation",
+          "~"
+        ],
+        [
+          "graduated-prompts-analogical-reasoning-gain-not-kept-posttest-autistic-children",
+          "-"
+        ],
+        [
+          "no-significant-difference-ms-rs-postlab-quiz",
+          "-"
+        ],
+        [
+          "scaffolds-improve-irrelevant-evidence-reasoning-third-graders",
+          "+"
+        ],
+        [
+          "media-scaffolding-effective-geometry-concepts",
+          "+"
+        ],
+        [
+          "scaffolding-higher-achievement-emergency-language",
+          "+"
+        ],
+        [
+          "scaffolding-vs-no-scaffolding-itbs-es-09",
+          "+"
+        ],
+        [
+          "scaffolding-improves-recall-not-comprehension-transfer",
+          "~"
+        ],
+        [
+          "interventions-course-dependent-effects",
+          "~"
+        ],
+        [
+          "no-main-effects-of-scaffolds",
+          "-"
+        ],
+        [
+          "worksheet-scaffold-no-significant-learning-effect-pbl",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "adaptive-fading-worked-examples-benefits",
+      "question": "Is it better to fade support according to the learner's performance than on a fixed schedule?",
+      "members": [
+        [
+          "adaptive-fading-lab-delayed-transfer-advantage",
+          "+"
+        ],
+        [
+          "adaptive-fading-classroom-delayed-transfer-mixed",
+          "~"
+        ],
+        [
+          "adaptive-fading-beats-fixed-regimes-short-term",
+          "~"
+        ],
+        [
+          "adaptive-fading-beats-fixed-and-linear-scaffolding",
+          "~"
+        ],
+        [
+          "self-selected-customization-highest-effect",
+          "~"
+        ],
+        [
+          "scaffolding-design-features-no-moderation",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "scaffolding-intervention-increases-teacher-contingency",
+      "question": "Can training teachers make their support more contingent on what learners understand?",
+      "members": [
+        [
+          "mct-pd-increased-teaching-quality-more-than-control",
+          "+"
+        ],
+        [
+          "mct-pd-more-complete-contingent-teaching-cycles",
+          "+"
+        ],
+        [
+          "group-level-scaffolding-training-increases-teacher-process-support-and-student-participation",
+          "~"
+        ],
+        [
+          "tutor-adherence-contingency-rule-replicated",
           "~"
         ]
       ]

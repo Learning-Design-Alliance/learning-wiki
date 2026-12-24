@@ -43,8 +43,9 @@ Final exam scores in one 14-week Introduction to Business Administration course 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Replacing one of three weekly class hours with online study and practice for five weeks produced no reliable difference in vocational students' achievement test scores](blended-elearning-no-achievement-test-difference.md) — related
 - [When about half of class time in a first-year business course was replaced by online self-study, students' most frequent complaints were trouble regulating their own learning, missing contact with others, and judging how long the work would take](flex-negative-perceptions-self-regulation-interaction.md) — related
 - [Students in a blended/hybrid flipped calculus course with a flipped-classroom orientation module performed better and had more favourable perceptions than in the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — related

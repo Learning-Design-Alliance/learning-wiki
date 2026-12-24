@@ -41,12 +41,13 @@ Between-groups Mann-Whitney U comparison at post-test of the two school conditio
 
 ## Discussion
 
-
 ## Learner Variables
 - [Oral Language](../learner-variables/oral-language.md) — outcome: measured as an outcome of the instruction studied
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Sixth-graders taught three science lessons in English scored higher on the lessons' English vocabulary than classes taught in their first language, though the difference was reliable in only one of two small experiments](clil-better-than-l1-for-l2-vocabulary.md) — the general claim this finding bears on, with the studies behind it
 - [Increased naturalistic L2 input in a normal first-grade curriculum significantly increases receptive English vocabulary over 8 months](increased-naturalistic-input-significant-vocabulary-gain-first-grade.md) — possibly the same claim (merge candidate)
 - [With modest increased input, first-grade L2 learners acquired vocabulary at a rate comparable to or faster than native children at the same vocabulary stage](l2-acquisition-rate-matches-native-children.md) — related
 - [Early-start L2 programs with standard instruction do not in themselves guarantee first-year vocabulary development](early-start-alone-no-guarantee-vocabulary.md) — related

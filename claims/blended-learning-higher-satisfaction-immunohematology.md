@@ -43,8 +43,11 @@ Parallel-group randomized controlled study with 196 students. Satisfaction measu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students in the SCL group report greater satisfaction than those in the LBL group](scl-greater-student-satisfaction.md) — the general claim this finding bears on, with the studies behind it
+
+- [Learners hold significantly more positive attitudes toward blended learning than traditional learning with a medium pooled effect size (d = 0.63)](attitudes-more-positive-toward-blended-meta.md) — the general claim this finding bears on, with the studies behind it
 - [Blended learning (virtual flipped classroom plus demonstration) achieves higher laboratory OSPE scores than traditional lectures in practical immunohematology training](blended-learning-higher-laboratory-ospe-immunohematology.md) — related
 - [Blended learning achieves higher hospital OSPE scores than traditional lectures in practical immunohematology training](blended-learning-higher-hospital-ospe-immunohematology.md) — related
 - [Blended learning achieves higher self-perceived laboratory competence than traditional lectures in practical immunohematology training](blended-learning-higher-self-perceived-competence-immunohematology.md) — related

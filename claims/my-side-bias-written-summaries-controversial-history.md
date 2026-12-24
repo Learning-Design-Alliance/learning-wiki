@@ -44,8 +44,9 @@ Think-aloud study of 39 Greek-Cypriot young adults reading own-side and other-si
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prior belief significantly biased argument evaluations, with a mean standardized prior-belief beta weight of .151 significantly different from zero](prior-belief-bias-aet.md) — the general claim this finding bears on, with the studies behind it
 - [Participants with evaluativist epistemic beliefs are more likely to write two-sided reports than those with absolutist or multiplist epistemic beliefs](evaluativist-beliefs-two-sided-reports.md) — related
 - [Cognitive processing differs by text type: participants engaged in more epistemic processing, meta-comprehension, and coherence-based processing when reading the other-side text than the own-side text](differential-processing-own-other-side-texts.md) — related
 - [Participants' prior knowledge about the historical event was entirely consistent with their own ethnic group's narrative, with none providing an alternative interpretation](prior-knowledge-ethnocentric-narrative-consistency.md) — related

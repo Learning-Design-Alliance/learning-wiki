@@ -41,6 +41,20 @@ Descriptive analysis of ETS test-taker data (test years 2009-2015) showing demog
 
 > "Hispanics and Blacks are 6.2% and 1.8% of test takers, but only 4.1% and 0.6% of those whose scores exceed 700; Asians are 7.8% of test takers, but their above-700 representation is 11.4%; the representation of Whites is unchanged at 78%; women are 20% percent of test takers, but only 11% of those scoring above 700."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do admission score cutoffs shut out applicants from some groups more than others?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 associational, 1 causal), `q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Casey W. Miller 2019](https://doi.org/10.1126/sciadv.aat7550) | q2 · associational · r3 | i? | this claim |
+| [Casey W. Miller 2013](https://doi.org/10.48550/arxiv.1302.3929) | q2 · associational · r1 | i? | [A 700 QGRE cutoff would reject nearly three quarters of Hispanic physical-sciences test ta](qgre-cutoff-700-diversity-filter.md) (supports) |
+| [Wilson Marenda A. 2019](https://doi.org/10.1187/cbe.18-06-0103) | q2 · associational · r2 | i? | [GRE score cutoffs used to triage doctoral applicants disproportionately excluded URM appli](gre-cutoff-triage-disproportionately-excluded-urm-applicants.md) (supports) |
+| [Emily M. Levesque 2015](https://doi.org/10.48550/arxiv.1512.03709) | q2 · associational · r1 | i? | [A 60th-percentile PGRE cutoff would have eliminated 43.6% of surveyed prize fellows overal](pgre-cutoff-eliminates-fellows-disproportionately-women.md) (supports) |
+| [Eikenberry Megan PT 2025](https://doi.org/10.1097/jte.0000000000000413) | q2 · causal · r1 | i? | [When one physical therapy programme ranked qualified applicants by verbal GRE, White/non-H](vgre-ranking-white-overrepresented-iti-pool.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

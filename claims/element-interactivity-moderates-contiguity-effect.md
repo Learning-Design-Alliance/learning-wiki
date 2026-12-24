@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The learning benefit of increasing integration is substantially larger for high element interactivity (complex) materials than for low element interactivity materials
-description: The learning benefit of increasing integration is substantially larger for high element interactivity (complex) materials than for low element interactivity materials
+title: "A meta-analysis finds integration helps more with high than low element interactivity materials, but one classroom experiment found a benefit only for low interactivity tasks"
+description: "A meta-analysis finds integration helps more with high than low element interactivity materials, but one classroom experiment found a benefit only for low interactivity tasks"
 id: element-interactivity-moderates-contiguity-effect
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# The learning benefit of increasing integration is substantially larger for high element interactivity (complex) materials than for low element interactivity materials
+# A meta-analysis finds integration helps more with high than low element interactivity materials, but one classroom experiment found a benefit only for low interactivity tasks
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 causal `r2`, 1 quant-synthesis `r2` · `q3` · `i1`–`i2` · n=192 high school students, 64 alone and 128 in pairs
@@ -64,7 +64,7 @@ High school students in Ecuador (192, of whom 128 worked in pairs) studied compl
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*For which material, media and testing conditions is integration worth most?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (2 causal, 2 review, 1 quant-synthesis), `q2`–`q3`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*For which material, media and testing conditions is integration worth most?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **7 distinct studies** (3 causal, 3 review, 1 quant-synthesis), `q2`–`q3`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -73,6 +73,8 @@ High school students in Ecuador (192, of whom 128 worked in pairs) studied compl
 | [Atkinson 2000](https://doi.org/10.3102/00346543070002181) | q2 · review · r3 | i? | [Split-attention worked examples lose their advantage over conventional practice, while int](split-attention-effect-in-worked-examples.md) (supports) |
 | [Gregorio Orlando 2026](https://doi.org/10.48550/arxiv.2609.38737) | q2 · causal · r1 | i? | [The authors of one robot-projection study interpret co-located AI guidance as most useful ](spatial-colocation-benefit-task-dependent.md) (qualifies) |
 | [Kalyuga 2003](https://doi.org/10.1207/s15326985ep3801_4) | q2 · review · r2 | i? | [Reviews report that the split-attention benefit for novices reverses into a redundancy eff](expertise-reversal-split-attention-redundancy-review.md) (qualifies) |
+| [Ouhao Chen · Fred Paas · John Sweller 2023](https://doi.org/10.1007/s10648-023-09782-w) | q3 · review · r2 | i? | [Split-attention and redundancy effects occur for high element interactivity material but d](load-effects-vanish-low-element-interactivity.md) (supports) |
+| [Chandler 1991](https://doi.org/10.1207/s1532690xci0804_2) | q3 · causal · r2 | i? | [Physical integration of text and diagrams yields no benefit when the sources of informatio](integration-no-benefit-redundant-sources-exp2.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

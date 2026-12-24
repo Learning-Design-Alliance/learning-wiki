@@ -43,7 +43,8 @@ Between-group comparison of the Social Adaptation Diagnostic Scale total score a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A Sport Education Model intervention improved social adjustment, prosocial behavior, and perceived social efficacy in adolescents more than traditional direct instruction, with low effect sizes](sem-improves-social-adjustment-prosocial-behavior-social-efficacy.md) — the general claim this finding bears on, with the studies behind it
 - [Within the Sport Education Model group, skills, sport motivation, and social adaptation all improved significantly from pretest to posttest](sem-within-group-gains-all-outcomes.md) — related
 - [After 20 lessons, high school students taught table tennis through the Sport Education Model performed significantly better than traditionally taught peers on all four skill indicators](sem-table-tennis-posttest-skill-advantage.md) — related

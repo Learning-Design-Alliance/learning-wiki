@@ -21,6 +21,46 @@
         [
           "effective-classroom-management-engages-students-over-90-percent-of-time",
           "+"
+        ],
+        [
+          "clear-behavior-expectations-strong-evidence-14-studies",
+          "+"
+        ],
+        [
+          "off-task-behavior-declines-after-training",
+          "+"
+        ],
+        [
+          "cw-fit-increases-on-task-behavior-wills-2018",
+          "+"
+        ],
+        [
+          "cw-fit-reduces-disruptive-behaviors-wills-2016",
+          "+"
+        ],
+        [
+          "coaching-improves-observed-student-behavior",
+          "+"
+        ],
+        [
+          "i-control-reduces-behavior-problems-high-baseline-risk",
+          "~"
+        ],
+        [
+          "distributional-reanalysis-at-risk-decrease",
+          "~"
+        ],
+        [
+          "iy-tcm-no-effect-disruptive-concentration",
+          "-"
+        ],
+        [
+          "cw-fit-positive-effects-student-behavior",
+          "+"
+        ],
+        [
+          "positive-greetings-at-the-door-improve-engagement",
+          "+"
         ]
       ]
     },
@@ -35,6 +75,38 @@
         [
           "brief-intervention-empathic-discipline-cuts-suspensions",
           "~"
+        ],
+        [
+          "low-teacher-contact-motivation-decline",
+          "~"
+        ],
+        [
+          "teacher-relationships-moderate-displaced-student-gains",
+          "+"
+        ],
+        [
+          "tcb-emotion-performance-correlations",
+          "+"
+        ],
+        [
+          "strong-student-tutor-relationships-key-to-tutoring-success",
+          "+"
+        ],
+        [
+          "teacher-conflict-undermines-achievement",
+          "~"
+        ],
+        [
+          "closeness-benefits-concurrent-not-prospective",
+          "~"
+        ],
+        [
+          "blueprint-larger-groups-scores-up-relationships-weaker",
+          "~"
+        ],
+        [
+          "teacher-emotional-support-stress-only",
+          "-"
         ]
       ]
     },
@@ -61,6 +133,126 @@
         [
           "integrated-skills-habits-mindsets-instruction",
           "+"
+        ],
+        [
+          "paths-no-academic-attainment-impact-uk-rct",
+          "+"
+        ],
+        [
+          "ssstp-no-test-score-effect",
+          "+"
+        ],
+        [
+          "ssel-no-direct-effects-readiness",
+          "~"
+        ],
+        [
+          "positive-action-improves-academic-outcomes",
+          "~"
+        ],
+        [
+          "pa-growth-curve-achievement-interactions",
+          "+"
+        ],
+        [
+          "second-step-improves-gpa-growth",
+          "+"
+        ],
+        [
+          "stp-prek-enhanced-academic-growth",
+          "~"
+        ],
+        [
+          "kc-higher-grades-three-domains",
+          "~"
+        ],
+        [
+          "sel-interventions-improve-school-outcomes",
+          "+"
+        ],
+        [
+          "sel-programs-academic-outcomes",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "classroom-structure-intervention-average-effects",
+      "question": "Does a teacher who provides structure (clear expectations, guidance, feedback) raise achievement and engagement?",
+      "members": [
+        [
+          "classroom-structure-correlational-outcome-links",
+          "~"
+        ],
+        [
+          "structure-stronger-engagement-than-disengagement",
+          "+"
+        ],
+        [
+          "autonomy-structure-student-outcomes",
+          "+"
+        ],
+        [
+          "syllabus-clarity-negatively-related-achievement",
+          "-"
+        ],
+        [
+          "classroom-management-small-significant-effects-g022",
+          "+"
+        ],
+        [
+          "classroom-management-math-achievement-both-levels",
+          "+"
+        ],
+        [
+          "classroom-management-dimension-strongest-value-added-relationship",
+          "+"
+        ],
+        [
+          "classroom-process-quality-dimensions-predict-science-understanding",
+          "+"
+        ],
+        [
+          "instructional-quality-positive-achievement-everyday-classrooms",
+          "~"
+        ],
+        [
+          "cc-first-grade-intervention-higher-grade-12-achievement",
+          "~"
+        ],
+        [
+          "iy-tcm-no-academic-achievement-effect",
+          "-"
+        ],
+        [
+          "gbg-no-itt-effect-reading-attainment",
+          "-"
+        ],
+        [
+          "gbg-uncertain-math-effects",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "coaching-increases-teacher-praise",
+      "question": "Does training or coaching teachers in classroom management raise how often they praise students?",
+      "members": [
+        [
+          "cw-fit-increases-teacher-praise",
+          "+"
+        ],
+        [
+          "cw-fit-increases-teacher-praise-not-reprimands",
+          "+"
+        ],
+        [
+          "best-in-class-increased-teacher-instructional-practices",
+          "+"
+        ],
+        [
+          "consultation-improves-teacher-classroom-management-both-conditions",
+          "~"
         ]
       ]
     }

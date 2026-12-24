@@ -44,8 +44,9 @@ In the same randomized experiment (N = 276), the far transfer test required desi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals](erroneous-examples-build-conceptual-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Both errorful learning methods (self- and other-generated invalid designs) improve near transfer of experimental design principles more than errorless practice, and self-generated deliberate errors yield the best near transfer](deliberate-erring-improves-near-transfer-experimental-design.md) — related
 - [Both errorful learning methods improve design critique (understanding the indeterminacy of invalid experiments) equally, outperforming errorless practice](errorful-learning-improves-design-critique.md) — related
 - [Knowing what not to do does not suffice for knowing what to do: spot-explain-fix improved design critique and error anticipation but produced weaker near and far transfer than deliberate erring and no far-transfer advantage over errorless practice](negative-knowledge-insufficient-for-far-transfer.md) — possibly the same claim (merge candidate)

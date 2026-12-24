@@ -45,6 +45,10 @@ Independent samples t-test on post-test scores of 55 experimental and 29 control
 Problems in the article itself, found on checking this page against it: The statistics cannot all be right: Tables 1 and 2 print the same t (-1.46) with different p values (.894 and .149), and the text prints p values as t. From the printed means and SDs, t = -1.46 with p about .15 fits the pre-test and the post-test t would be near 0.2, so the two p values may be swapped. Neither difference is significant either way.
 
 ## Related Claims
+
+- [Dialogic Teaching showed a small gain in Year 5 science, and no reliable difference in English or maths](dialogic-teaching-two-months-english-science-one-month-maths.md) — the general claim this finding bears on, with the studies behind it
+
+- [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [In classes taught with argument-based inquiry students took 71% of the talk turns, against 14% in the class taught as usual, though post-test achievement did not differ](absi-conclusion-success-practice.md) — reports the opposite
 - [The classes taught with argument-based inquiry gained significantly from pre-test to post-test and the control class did not, but their post-test scores did not differ](absi-within-group-gain-significant.md) — related
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — related

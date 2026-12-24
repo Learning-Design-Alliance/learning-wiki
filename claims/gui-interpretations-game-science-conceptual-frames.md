@@ -43,6 +43,7 @@ Grounded theory coding of paper surveys from 38 Danish vocational students after
 
 ## Discussion
 
-
 ## Related Claims
+
+- [All scaffolding conditions show significant pre-to-post learning gains in quantum technology concepts in the serious game Qookies](qookies-significant-learning-gains-all-groups.md) — the general claim this finding bears on, with the studies behind it
 - [Games can elicit evidence of students' conceptual understanding and inquiry processes](games-elicit-evidence-of-understanding.md) — a broader claim this one bears on

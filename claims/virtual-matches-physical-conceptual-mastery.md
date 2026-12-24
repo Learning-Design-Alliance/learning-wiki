@@ -46,13 +46,13 @@ Narrative synthesis of single-modality comparisons in the review corpus. The rev
 
 
 ## Related Claims
-- [Combining real and virtual laboratories outperforms either single modality in physics learning outcomes](combined-real-virtual-labs-outperform-single-modes.md) — related
+- [A narrative review reports that combining real and virtual experiments beats real experiments alone, with one study of 202 secondary students as its quoted example](combined-real-virtual-labs-outperform-single-modes.md) — related
 - [Physical and virtual laboratory modalities produce different learning processes and transfer despite equivalent test scores](modality-differences-in-process-and-transfer.md) — related
 - [Inquiry learning in a virtual laboratory on Archimedes' principle produces significant conceptual knowledge gains in all three guidance conditions](significant-learning-gains-all-inquiry-conditions-archimedes.md) — related
 - [A commentary on a review of virtual and remote science labs holds that guidance benefits student inquiry when its type is matched to the phase of inquiry](phase-appropriate-guidance-benefits-inquiry-labs.md) — related
 - [Seventh-graders' conceptual understanding scores in physics rose from pre-test to post-test across a guided remote lesson with virtual and video experiments](remote-inquiry-virtual-video-experiments-improve-conceptual-understanding.md) — related
 - [Combining a video experiment with a virtual experiment does not foster conceptual understanding more than a virtual experiment alone during remote schooling](video-virtual-combination-no-advantage-over-virtual-only.md) — related
-- [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — related
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — related
 - [Affective results for virtual-laboratory modalities are divided, and learners' initial attitude profiles interact with their conceptual gains from immersive VR](affective-outcomes-divided-moderated-by-attitudes.md) — related
 - [The greatest impact of virtual or blended laboratories is in the cognitive domain and the least in the psychomotor domain](virtual-labs-greatest-cognitive-least-psychomotor-impact.md) — related
 - [Empirical studies show online labs produce equal or greater content-knowledge gains than hands-on labs, with no meaningful difference in inquiry skills](online-labs-equal-or-greater-gains-brinson.md) — possibly the same claim (merge candidate)

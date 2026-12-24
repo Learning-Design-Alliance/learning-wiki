@@ -43,10 +43,11 @@ Analysis of CIVED 1999 data on adolescents' civic engagement. The article report
 
 ## Discussion
 
-
 ## Learner Variables
 - [Civic Mindedness](../learner-variables/civic-mindedness.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [An open and democratic classroom climate with discussion and dialogue appears to effectively promote citizenship development among secondary school students](open-democratic-classroom-climate-promotes-citizenship.md) — the general claim this finding bears on, with the studies behind it
 - [An open classroom climate has a positive impact on adolescents' civic knowledge and appreciation of political conflict, controlling for individual, classroom, school, and district characteristics](open-classroom-climate-boosts-civic-knowledge-conflict-appreciation.md) — related
 - [An open classroom climate at school can partially compensate for the disadvantages of young people with low socioeconomic status](open-classroom-climate-compensates-low-ses.md) — related

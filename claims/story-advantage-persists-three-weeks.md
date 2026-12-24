@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The advantage of having read the story was evident up to three weeks later on both quiz and recall measures
-description: The advantage of having read the story was evident up to three weeks later on both quiz and recall measures
+title: "The authors report that students who had read the story still did better on quiz and recall three weeks later, though in Experiment 2 the effect on recall was only marginal by then (p = .08)"
+description: "The authors report that students who had read the story still did better on quiz and recall three weeks later, though in Experiment 2 the effect on recall was only marginal by then (p = .08)"
 id: story-advantage-persists-three-weeks
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The advantage of having read the story was evident up to three weeks later on both quiz and recall measures
+# The authors report that students who had read the story still did better on quiz and recall three weeks later, though in Experiment 2 the effect on recall was only marginal by then (p = .08)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -43,8 +43,9 @@ Authors' summary of the two-experiment pattern in the Discussion: story readers 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Narrative texts are better recalled and comprehended than expository texts, with an average advantage of just over half a standard deviation](narrative-advantage-over-expository-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 - [Text genre influenced uncued free recall of facts about the disorder, with textbook-plus-story readers recalling the most facts and a genre-by-time interaction emerging](text-genre-free-recall-interaction.md) — related
 - [In Experiment 2, reading the textbook-plus-story produced higher quiz scores than reading either version of the textbook alone, while the story outperformed the photocopied textbook](combined-story-textbook-highest-quiz.md) — related
 - [Transportation into the discourse accounted for long-term retention of the material but not for the initial advantage of the story over the textbook](transportation-mediation-of-retention.md) — related

@@ -44,6 +44,7 @@ The review's narrative synthesis of 36 included studies (20 non-randomized exper
 
 ## Discussion
 
-
 ## Related Claims
-- [Learners report higher engagement with team-based learning than with lectures, including a large difference in one included non-randomised study](tbl-improves-engagement.md) — related
+
+- [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — the general claim this finding bears on, with the studies behind it
+- [Health learners respond positively to team-based learning, and in one non-randomised study medical students were more engaged in it than an earlier group was in lectures](tbl-improves-engagement.md) — related

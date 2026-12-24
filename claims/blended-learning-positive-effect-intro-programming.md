@@ -43,6 +43,7 @@ Narrative synthesis of 38 studies in higher education introductory programming c
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Students' user experience with the blended course platform is significantly and moderately positively correlated with their perceived learning engagement and with situational interest](ux-correlates-engagement-and-si.md) — related

@@ -113,6 +113,26 @@
         [
           "retrieval-practice-effects-more-robust-when-initial-retrieval-success-exceeds-75-percent",
           "~"
+        ],
+        [
+          "testing-with-feedback-enhances-recall-over-restudy",
+          "+"
+        ],
+        [
+          "no-testing-advantage-24h-all-trials",
+          "-"
+        ],
+        [
+          "post-testing-effect-dna-course-latimier",
+          "+"
+        ],
+        [
+          "restudy-beat-retrieval-with-memory-ratings-spaced-practice",
+          "-"
+        ],
+        [
+          "recall-no-superiority-vocabulary-learning-thorndike",
+          "~"
         ]
       ]
     },
@@ -151,6 +171,34 @@
         [
           "retrieval-format-by-retention-interval-interaction-not-significant",
           "~"
+        ],
+        [
+          "testing-effect-learning-performance-dissociation",
+          "+"
+        ],
+        [
+          "repeated-recall-without-feedback-beats-repeated-study-at-one-week-but-not-five-minutes",
+          "+"
+        ],
+        [
+          "testing-reduces-forgetting-rate-mixed-methods",
+          "~"
+        ],
+        [
+          "incoherent-material-testing-slows-forgetting",
+          "+"
+        ],
+        [
+          "retrieval-practice-delayed-not-immediate-benefit",
+          "+"
+        ],
+        [
+          "ttst-advantage-not-different-at-5min-24h",
+          "-"
+        ],
+        [
+          "coherent-text-no-testing-benefit-fill-in-blank",
+          "-"
         ]
       ]
     },
@@ -201,6 +249,34 @@
         [
           "moderators-congruency-elaborated-retrieval-initial-test-performance",
           "~"
+        ],
+        [
+          "testing-effect-transfer-final-test-experiment-1",
+          "+"
+        ],
+        [
+          "testing-effect-transfer-final-test-experiment-2",
+          "+"
+        ],
+        [
+          "testing-promotes-transfer-across-domains",
+          "+"
+        ],
+        [
+          "practice-tests-probably-more-effective-than-restudying",
+          "+"
+        ],
+        [
+          "transfer-across-term-definition-formats-mixed",
+          "~"
+        ],
+        [
+          "retrieval-practice-premise-recall-not-inference-transfer",
+          "-"
+        ],
+        [
+          "math-practice-no-effect-domain-general-problem-solving",
+          "-"
         ]
       ]
     },
@@ -263,6 +339,42 @@
         [
           "mc-testing-effect-and-net-harm-boundary",
           "+"
+        ],
+        [
+          "feedback-reduces-lure-production",
+          "+"
+        ],
+        [
+          "corrective-feedback-beats-second-guess-children-errors",
+          "+"
+        ],
+        [
+          "feedback-retrieval-outperforms-restudy-and-nrp",
+          "+"
+        ],
+        [
+          "quiz-feedback-improved-exam-item-performance",
+          "+"
+        ],
+        [
+          "exp1-feedback-removal-lowers-congruent-recognition",
+          "~"
+        ],
+        [
+          "feedback-benefits-sa-tests-not-mc-tests",
+          "~"
+        ],
+        [
+          "skipping-feedback-fixed-time-improves-recall",
+          "~"
+        ],
+        [
+          "feedback-no-added-benefit-mc-advantage-persists",
+          "-"
+        ],
+        [
+          "lecture-testing-effect-30-day-retention",
+          "-"
         ]
       ]
     },
@@ -313,6 +425,34 @@
         [
           "feedback-determines-whether-short-answer-retrieval-outperforms-multiple-choice",
           "~"
+        ],
+        [
+          "no-format-effect-experiments-1-2",
+          "+"
+        ],
+        [
+          "no-practice-format-effect-on-retention-vsaq-mcq",
+          "+"
+        ],
+        [
+          "vsaq-practice-effects-mixed-inconclusive",
+          "+"
+        ],
+        [
+          "no-posttest-differences-between-practice-conditions",
+          "+"
+        ],
+        [
+          "short-answer-quizzing-beats-multiple-choice-in-course",
+          "~"
+        ],
+        [
+          "exp1-mc-test-beats-sa-test-without-feedback",
+          "~"
+        ],
+        [
+          "exp2-feedback-sa-test-best-final-retention",
+          "~"
         ]
       ]
     },
@@ -347,6 +487,22 @@
         [
           "unsuccessful-retrieval-smaller-benefit-than-successful",
           "+"
+        ],
+        [
+          "testing-effect-conditional-on-retrieval-success",
+          "+"
+        ],
+        [
+          "fewer-cues-better-retention-exp2",
+          "~"
+        ],
+        [
+          "retrieval-success-not-causal-for-testing-effect",
+          "-"
+        ],
+        [
+          "inverted-u-oet-recall",
+          "~"
         ]
       ]
     },
@@ -385,6 +541,26 @@
         [
           "adaptive-retrieval-posttest-retention-advantage",
           "+"
+        ],
+        [
+          "longer-lags-improve-delayed-final-test-recall",
+          "+"
+        ],
+        [
+          "spacing-retrieval-practice-within-semester-precalc",
+          "+"
+        ],
+        [
+          "spaced-recall-quizzes-improve-long-term-retention-fundamental-math-concepts",
+          "~"
+        ],
+        [
+          "classroom-experiments-retrieval-grades-and-spacing",
+          "+"
+        ],
+        [
+          "cumulative-midterms-no-final-exam-effect-frequent-testing",
+          "-"
         ]
       ]
     },
@@ -414,6 +590,18 @@
         ],
         [
           "whether-element-interactivity-limits-retrieval-practice-effects-is-contested",
+          "~"
+        ],
+        [
+          "practice-testing-effective-all-ages",
+          "+"
+        ],
+        [
+          "prequestions-postquestions-beat-restudy-children-exp1",
+          "+"
+        ],
+        [
+          "wmc-stimulus-frequency-interaction-testing-effect",
           "~"
         ]
       ]
@@ -469,6 +657,418 @@
         [
           "instructions-increase-learning-time-allocation",
           "~"
+        ],
+        [
+          "undergraduate-study-habits-survey",
+          "+"
+        ],
+        [
+          "individual-feedback-superior-to-general-instruction-long-term",
+          "~"
+        ],
+        [
+          "intervention-increases-intent-not-reported-use",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "classroom-quizzing-medium-effect-achievement",
+      "question": "In real courses, do quizzes raise achievement, and when, how often and with what questions should they be given?",
+      "members": [
+        [
+          "classroom-quizzing-improves-exam-performance-across-grades-and-content",
+          "+"
+        ],
+        [
+          "postclass-quizzes-and-longer-duration-larger-gains",
+          "~"
+        ],
+        [
+          "test-repetitions-positive-relationship-classroom",
+          "+"
+        ],
+        [
+          "classroom-pretesting-exam-gains",
+          "+"
+        ],
+        [
+          "hocs-clickers-improve-locs-exam-performance",
+          "~"
+        ],
+        [
+          "any-clicker-pattern-beats-absence-except-lowest-quartile",
+          "~"
+        ],
+        [
+          "quizizz-gamification-better-memorization",
+          "+"
+        ],
+        [
+          "testing-effect-generalizes-education-levels",
+          "+"
+        ],
+        [
+          "format-consistency-moderates-classroom-testing-effect",
+          "~"
+        ],
+        [
+          "low-stakes-quizzes-associated-with-class-performance",
+          "+"
+        ],
+        [
+          "classroom-quizzing-boosts-unit-exams",
+          "+"
+        ],
+        [
+          "testing-benefits-extend-to-classroom",
+          "+"
+        ],
+        [
+          "testing-effect-endodontics-final-exam",
+          "+"
+        ],
+        [
+          "repeated-testing-improves-re-c-achievement-blended",
+          "+"
+        ],
+        [
+          "repeated-review-raises-exam-scores-letter-grade",
+          "+"
+        ],
+        [
+          "quizzes-associated-with-increased-odds-of-passing",
+          "+"
+        ],
+        [
+          "daily-assessments-improved-final-exam-topics",
+          "~"
+        ],
+        [
+          "interim-assessment-raises-formal-examination-score",
+          "+"
+        ],
+        [
+          "responders-higher-raw-summative-scores",
+          "+"
+        ],
+        [
+          "quiz-completion-count-not-associated-outcomes",
+          "-"
+        ],
+        [
+          "retrieval-practice-review-50-classroom-experiments",
+          "+"
+        ],
+        [
+          "quizzes-improve-exam-performance-behavior-analytic-replication",
+          "+"
+        ],
+        [
+          "kahoot-testing-effect-higher-exam-scores",
+          "+"
+        ],
+        [
+          "testing-effect-persists-without-immediate-feedback",
+          "+"
+        ],
+        [
+          "practice-test-frequency-predicts-exam-performance",
+          "+"
+        ],
+        [
+          "measured-self-testing-predicts-course-score",
+          "+"
+        ],
+        [
+          "tel-mcq-no-effect-basic-science-neuroanesthesia",
+          "-"
+        ],
+        [
+          "arps-no-significant-itt-late-effect-mooc",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "retrieval-practice-vs-alternative-strategies-unresolved",
+      "question": "Is retrieval practice better than other active study methods, such as explaining or concept mapping?",
+      "members": [
+        [
+          "quizzing-beats-restudying-and-elaborative-controls",
+          "+"
+        ],
+        [
+          "retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration",
+          "~"
+        ],
+        [
+          "retrieval-practice-beats-concept-mapping",
+          "-"
+        ],
+        [
+          "explaining-no-better-than-oral-retrieval-practice-exp1",
+          "+"
+        ],
+        [
+          "low-difficult-text-no-modality-differences",
+          "+"
+        ],
+        [
+          "explaining-outperforms-retrieval-high-difficult-text",
+          "+"
+        ],
+        [
+          "text-quality-moderates-recall-vs-generative-sequence",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "testing-effect-absent-worked-example-study",
+      "question": "After learners have studied examples, does solving a problem beat studying another example?",
+      "members": [
+        [
+          "small-scale-meta-analysis-testing-restudy-imprecise",
+          "+"
+        ],
+        [
+          "problem-solving-beats-example-study-at-delay",
+          "~"
+        ],
+        [
+          "examples-plus-problems-beat-examples-alone",
+          "-"
+        ],
+        [
+          "exp2-no-testing-effect-identical-problems",
+          "+"
+        ],
+        [
+          "exp3-no-testing-effect-after-four-examples",
+          "+"
+        ],
+        [
+          "exp4-no-testing-effect-vocational-probability",
+          "+"
+        ],
+        [
+          "varied-retrieval-practice-matches-varied-worked-examples",
+          "~"
+        ],
+        [
+          "retrieval-practice-beats-worked-examples-with-initial-instruction",
+          "-"
+        ],
+        [
+          "retrieval-practice-delayed-not-immediate-benefit",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "whether-element-interactivity-limits-retrieval-practice-effects-is-contested",
+      "question": "Does the benefit of retrieval shrink when the material is a connected text or its parts are closely related?",
+      "members": [
+        [
+          "coherent-text-no-testing-benefit-fill-in-blank",
+          "~"
+        ],
+        [
+          "recitation-advantage-decreases-material-connectedness-gates-kuehn",
+          "~"
+        ],
+        [
+          "text-quality-moderates-recall-vs-generative-sequence",
+          "+"
+        ],
+        [
+          "item-level-glimmix-no-relatedness-compression",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "overt-beats-covert-retrieval-definitions",
+      "question": "Must learners write or say each answer, or is thinking it enough?",
+      "members": [
+        [
+          "jol-covert-weaker-with-feedback",
+          "+"
+        ],
+        [
+          "covert-retrieval-produces-testing-effect",
+          "~"
+        ],
+        [
+          "covert-overt-retrieval-no-effect-spaced-practice",
+          "-"
+        ],
+        [
+          "covert-retrieval-equivalent-testing-effect",
+          "-"
+        ],
+        [
+          "overt-beats-covert-retrieval-key-terms-smaller",
+          "+"
+        ],
+        [
+          "overt-covert-practice-no-difference",
+          "-"
+        ],
+        [
+          "covert-retrieval-most-efficient-gains-per-minute",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "testing-effect-backward-and-forward",
+      "question": "Does testing learners on what they have just studied help them learn the new material that comes next?",
+      "members": [
+        [
+          "forward-testing-complex-materials",
+          "+"
+        ],
+        [
+          "forward-testing-single-items-doubled-recall",
+          "+"
+        ],
+        [
+          "forward-testing-inductive-learning",
+          "+"
+        ],
+        [
+          "retrieval-practice-forward-effect-list5-interim",
+          "+"
+        ],
+        [
+          "high-retrieval-tasks-forward-effect-inductive-learning",
+          "+"
+        ],
+        [
+          "borrowed-time-effect-impairs-new-learning",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "multiple-choice-lures-can-be-learned-as-false-knowledge",
+      "question": "Can taking a multiple-choice test teach learners the wrong answers it shows them, and does feedback prevent that?",
+      "members": [
+        [
+          "mc-testing-effect-and-net-harm-boundary",
+          "+"
+        ],
+        [
+          "feedback-reduces-lure-intrusions",
+          "~"
+        ],
+        [
+          "feedback-after-multiple-choice-tests-halves-lure-intrusions",
+          "~"
+        ],
+        [
+          "mc-testing-increases-lure-production",
+          "+"
+        ],
+        [
+          "negative-suggestion-effect-feedback-dependent",
+          "+"
+        ],
+        [
+          "mc-lures-propagate-false-answers-feedback-diminishes",
+          "+"
+        ],
+        [
+          "lures-transfer-erroneous-reasoning",
+          "+"
+        ],
+        [
+          "multiple-choice-lures-negative-suggestion-effect",
+          "~"
+        ],
+        [
+          "practice-test-specificity-negative-without-feedback",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "pretesting-enhances-learning",
+      "question": "Does asking questions on the material before it is taught improve later learning of it?",
+      "members": [
+        [
+          "pretesting-enhances-memory-tested-video",
+          "+"
+        ],
+        [
+          "classroom-pretesting-exam-gains",
+          "+"
+        ],
+        [
+          "pretesting-effect-grows-with-retention-interval",
+          "+"
+        ],
+        [
+          "pretesting-untested-materials-inconsistent",
+          "~"
+        ],
+        [
+          "semantic-association-moderates-pretesting",
+          "~"
+        ],
+        [
+          "feedback-timing-moderates-pretesting",
+          "~"
+        ],
+        [
+          "metacognitive-illusion-pretesting-underrated",
+          "~"
+        ],
+        [
+          "pretesting-can-harm-motivation",
+          "~"
+        ],
+        [
+          "unsuccessful-retrieval-smaller-benefit-than-successful",
+          "~"
+        ],
+        [
+          "high-confidence-errors-improve-retention",
+          "~"
+        ],
+        [
+          "condition-multivariate-effect-posttest-effort",
+          "+"
+        ],
+        [
+          "pre-testing-effect-trained-questions-latimier",
+          "+"
+        ],
+        [
+          "prequestions-postquestions-beat-restudy-children-exp1",
+          "+"
+        ],
+        [
+          "prequestioning-effect-environmental-chemistry",
+          "+"
+        ],
+        [
+          "prequestioning-null-climate-change-topic",
+          "~"
+        ],
+        [
+          "errorful-learning-no-benefit-equated-time-trivia",
+          "-"
+        ],
+        [
+          "related-question-guessing-no-benefit-over-short-reading",
+          "~"
+        ],
+        [
+          "pretesting-enhances-learning-mc-beats-cued-recall",
+          "+"
         ]
       ]
     }

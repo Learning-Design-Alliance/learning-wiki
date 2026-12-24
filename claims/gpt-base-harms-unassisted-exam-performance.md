@@ -108,6 +108,8 @@ The exam is the closing, closed-book and closed-laptop part of the same 90-minut
 The harm from unrestricted GPT-4 access still rests on one large trial. No independent randomised replication in school mathematics could be read. The other studies ask neighbouring questions and do not agree. Seventh graders taught mainly through ChatGPT, with rules about how to use it, did about as well as pupils taught as usual, though this does not show the two are equal. Areas with more school-time ChatGPT use showed no reliable drop in high school scores. College placement data did show weaker retention of the problems that chatbots solve easily. None of the three compares practice with and without unrestricted access and then tests the same students.
 
 ## Related Claims
+
+- [Persistence and performance costs concentrate among participants who used the AI to obtain direct solutions, while hint-users resemble controls](persistence-costs-concentrated-among-direct-solution-users.md) — the general claim this finding bears on, with the studies behind it
 - [Access to a standard GPT-4 chat tutor during practice substantially improves practice performance in high school mathematics](gpt-base-improves-assisted-practice-performance.md) — related
 - [A guardrailed GPT-4 tutor with teacher-designed hints improves assisted practice performance more than a standard GPT-4 interface](gpt-tutor-improves-practice-more-than-gpt-base.md) — related
 - [Guardrails in the GPT Tutor largely eliminate the negative exam effect, though no positive exam effect is observed](gpt-tutor-exam-effect-null.md) — related

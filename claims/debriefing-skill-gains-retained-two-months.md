@@ -50,4 +50,4 @@ Retention post-test two months after training in the same randomized trial; all 
 - [Teams' global non-technical performance improved after the first training day but did not improve further at the delayed third simulation](global-nontechnical-performance-gain-not-retained.md) — related
 - [ACLS skills appeared to decline by 12 months after simulation training in all three training groups, a descriptive trend based on the 11 of 62 trainees still assessed](acls-skill-decline-at-twelve-months.md) — related
 - [Peer debriefers' non-technical crisis-management skill scores rose from pre-test to post-test and retention test in within-group comparisons](peer-debriefer-own-skill-improvement.md) — related
-- [Medical students' non-technical skills in simulated crises rose after both peer-led and instructor-led debriefing, with no significant difference between them](peer-led-debriefing-as-effective-as-instructor-led.md) — related
+- [Medical students' performance in simulated crises does not differ significantly between peer-led and instructor-led debriefing](peer-led-debriefing-as-effective-as-instructor-led.md) — related

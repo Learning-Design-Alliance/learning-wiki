@@ -1,0 +1,887 @@
+# Kizilcec et al. (2020): five brief start-of-course activities tested on about a
+# quarter of a million students in 247 online courses from Harvard, MIT and Stanford.
+# Four preregistered waves; results are printed per year, and every subgroup effect
+# comes from a model fitted only to that subgroup, so each is its own observation with
+# the subgroup named in `result.model`. The 269,169 is the whole focal sample: only the
+# estimates in Table 1 have an analysed n, and only those carry a `sample`.
+# 
+# The CI for value relevance in no-gap courses in year 1 is printed [-2.73, -0.27]
+# around -1.62, which is not symmetric; recorded as printed.
+# The supplementary appendix was not read.
+
+schema_version: 2
+
+study:
+  key: kizilcec-2020
+  citation: Kizilcec, R. F., Reich, J., Yeomans, M., Dann, C., Brunskill, E., Lopez, G., Turkay, S.,
+    Williams, J. J., & Tingley, D. (2020). Scaling up behavioral science interventions in online education.
+    Proceedings of the National Academy of Sciences, 117(26), 14900-14905.
+  doi: 10.1073/pnas.1921417117
+  design:
+    family: randomized-controlled-trial
+    design_detail: 'Large field experiment: within each course, students who answered an early survey
+      "were randomly assigned to receive one of the intervention activities described below, or no
+      activity in the control condition". Hypotheses were updated and preregistered again between
+      four waves. The article calls it a field experiment and a scale-up study.'
+    preregistration:
+      status: preregistered
+      registry: Open Science Framework
+      id: https://osf.io/9bacu/
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: srl-interventions-moderate-effect-online-blended
+    bearing: qualifies
+    anchor: kizilcec-et-al-2020
+
+evidence_base:
+  unit: participants
+  size:
+    value: 269169
+    unit: participants
+  additional_sizes:
+    - value: 199517
+      unit: participants
+      note: focal students in year 1 (waves 1 and 2)
+    - value: 69652
+      unit: participants
+      note: focal students in year 2 (waves 3 and 4)
+    - value: 247
+      unit: classes
+      note: 'online courses: 153 in year 1 and 94 in year 2'
+  population:
+    description: Students in open-enrolment online courses, from nearly every country, assigned to
+      a condition for the first time. They are survey respondents; the authors warn against applying
+      the findings beyond motivated and self-directed students.
+    age_or_stage: Adult and higher-education online learners; no ages are given in the article text
+  context:
+    setting: Nearly all MOOCs offered by Harvard, MIT and Stanford on edX and Open edX, September
+      2016 to May 2019; 22% humanities, 40% social science, 29% STEM, 9% computer science; completion
+      rates from 1 to 65%.
+  arms:
+    - id: long-plan
+      description: 'Long-term plan-making: describe when and how to complete the required coursework
+        for the entire course. Years 1 and 2.'
+      elements:
+        - term: plan-making prompt
+      delivery:
+        grouping: individual
+        role: add-on
+        basis: inferred
+    - id: short-plan
+      description: 'Short-term plan-making: the same activity for the first week only. Year 1 only.'
+      elements:
+        - term: plan-making prompt
+      delivery:
+        grouping: individual
+        role: add-on
+        basis: inferred
+    - id: value-relevance
+      description: Choose important values and write about how taking the course reflects and reinforces
+        them. Simplified in year 2.
+      elements:
+        - term: value-relevance writing activity
+          anchors:
+            - strategies/value-affirmation
+      delivery:
+        grouping: individual
+        role: add-on
+        basis: inferred
+    - id: mcii
+      description: 'Mental contrasting with implementation intentions: reflect on the benefits of
+        and barriers to the goal, then plan how to overcome obstacles. Year 2 only.'
+      elements:
+        - term: mental contrasting with implementation intentions
+          anchors:
+            - strategies/mental-contrasting-with-implementation-intentions
+      delivery:
+        grouping: individual
+        role: add-on
+        basis: inferred
+    - id: social-accountability
+      description: Plan to ask people to check in regularly about course progress. Year 2 only.
+      elements:
+        - term: social accountability plan
+          anchors:
+            - strategies/accountability-partners
+      delivery:
+        grouping: individual
+        role: add-on
+        basis: inferred
+    - id: control
+      description: The same early survey with no activity.
+
+comparisons:
+  - id: long-plan-vs-control
+    kind: between-groups
+    index_arm: long-plan
+    reference_arm: control
+    description: long-plan activity against no activity, students randomised within courses.
+  - id: short-plan-vs-control
+    kind: between-groups
+    index_arm: short-plan
+    reference_arm: control
+    description: short-plan activity against no activity, students randomised within courses.
+  - id: value-relevance-vs-control
+    kind: between-groups
+    index_arm: value-relevance
+    reference_arm: control
+    description: value-relevance activity against no activity, students randomised within courses.
+  - id: mcii-vs-control
+    kind: between-groups
+    index_arm: mcii
+    reference_arm: control
+    description: mcii activity against no activity, students randomised within courses.
+  - id: social-accountability-vs-control
+    kind: between-groups
+    index_arm: social-accountability
+    reference_arm: control
+    description: social-accountability activity against no activity, students randomised within courses.
+
+observations:
+  - id: long-plan-completion-y1
+    sample:
+      value: 26586
+      unit: participants
+    comparison_ref: long-plan-vs-control
+    outcome:
+      construct: Course completion
+      source_language: course completion
+      measure: Earning a passing grade in the course
+      scale: percentage points
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of the course, year 1 (September 2016 to December 2017)
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.19
+      unit: percentage points
+      ci_lower: -0.69
+      ci_upper: 1.07
+      interval_type: confidence
+      statistic: t = 0.43
+      p_value: '.670'
+      model: Preregistered regression with individual- and course-level covariates and course fixed
+        effects; fitted only to committed English-fluent students
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'year 1: β = 0.19 percentage points [pp], 95% CI = [−0.69, 1.07], t = 0.43, P =
+      0.670'
+    source_location: Results
+  - id: long-plan-completion-y2
+    sample:
+      value: 10372
+      unit: participants
+    comparison_ref: long-plan-vs-control
+    outcome:
+      construct: Course completion
+      source_language: course completion
+      measure: Earning a passing grade in the course
+      scale: percentage points
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of the course, year 2 (January 2018 to May 2019)
+    result:
+      measure_type: regression_coefficient
+      estimate: -0.23
+      unit: percentage points
+      ci_lower: -1.61
+      ci_upper: 1.14
+      interval_type: confidence
+      statistic: t = -0.33
+      p_value: '.741'
+      model: Preregistered regression with individual- and course-level covariates and course fixed
+        effects; fitted only to committed English-fluent students
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'year 2: β = −0.23 pp, 95% CI = [−1.61, 1.14], t = −0.33, P = 0.741'
+    source_location: Results
+  - id: mcii-completion-y2
+    sample:
+      value: 12879
+      unit: participants
+    comparison_ref: mcii-vs-control
+    outcome:
+      construct: Course completion
+      source_language: course completion
+      measure: Earning a passing grade in the course
+      scale: percentage points
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of the course, year 2 (January 2018 to May 2019)
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.25
+      unit: percentage points
+      ci_lower: -0.87
+      ci_upper: 1.37
+      interval_type: confidence
+      statistic: t = 0.44
+      p_value: '.662'
+      model: Preregistered regression with individual- and course-level covariates and course fixed
+        effects; fitted only to students in individualistic countries
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: 'year 2: β = 0.25 pp, 95% CI = [−0.87, 1.37], t = 0.44, P = 0.662'
+    source_location: Results
+  - id: social-accountability-completion-y2
+    comparison_ref: social-accountability-vs-control
+    outcome:
+      construct: Course completion
+      source_language: course completion
+      measure: Earning a passing grade in the course
+      scale: percentage points
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of the course, year 2 (January 2018 to May 2019)
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.89
+      unit: percentage points
+      ci_lower: -0.22
+      ci_upper: 1.99
+      interval_type: confidence
+      statistic: t = 1.58
+      p_value: '.115'
+      model: Preregistered regression with individual- and course-level covariates and course fixed
+        effects; fitted only to students in nonindividualistic countries
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not print the number of students behind this estimate.
+    source_quote: 'year 2: β = 0.89 pp, 95% CI = [−0.22, 1.99], t = 1.58, P = 0.115'
+    source_location: Results
+  - id: value-relevance-completion-all-courses-y1
+    comparison_ref: value-relevance-vs-control
+    outcome:
+      construct: Course completion
+      source_language: course completion
+      measure: Earning a passing grade in the course
+      scale: percentage points
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of the course, year 1 (September 2016 to December 2017)
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.14
+      unit: percentage points
+      ci_lower: -0.753
+      ci_upper: 1.03
+      interval_type: confidence
+      statistic: t = 0.3
+      p_value: '.764'
+      model: Preregistered regression with individual- and course-level covariates and course fixed
+        effects; fitted only to students in less-developed countries, all courses
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not print the number of students behind this estimate.
+    source_quote: 'year 1: β = 0.14 pp, 95% CI = [−0.753, 1.03], t = 0.30, P = 0.764'
+    source_location: Results
+  - id: value-relevance-completion-all-courses-y2
+    comparison_ref: value-relevance-vs-control
+    outcome:
+      construct: Course completion
+      source_language: course completion
+      measure: Earning a passing grade in the course
+      scale: percentage points
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of the course, year 2 (January 2018 to May 2019)
+    result:
+      measure_type: regression_coefficient
+      estimate: -0.04
+      unit: percentage points
+      ci_lower: -1.37
+      ci_upper: 1.3
+      interval_type: confidence
+      statistic: t = -0.05
+      p_value: '.957'
+      model: Preregistered regression with individual- and course-level covariates and course fixed
+        effects; fitted only to students in less-developed countries, all courses
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not print the number of students behind this estimate.
+    source_quote: 'year 2: β = −0.04 pp, 95% CI = [−1.37, 1.30], t = −0.05, P = 0.957'
+    source_location: Results
+  - id: value-relevance-completion-gap-courses-y1
+    sample:
+      value: 5974
+      unit: participants
+    comparison_ref: value-relevance-vs-control
+    outcome:
+      construct: Course completion
+      source_language: course completion
+      measure: Earning a passing grade in the course
+      scale: percentage points
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of the course, year 1 (September 2016 to December 2017)
+    result:
+      measure_type: regression_coefficient
+      estimate: 2.79
+      unit: percentage points
+      ci_lower: 1.3
+      ci_upper: 4.27
+      interval_type: confidence
+      statistic: t = 3.68
+      p_value: <.001
+      model: Preregistered regression with individual- and course-level covariates and course fixed
+        effects; fitted only to students in less-developed countries in courses with a global gap
+      note: Year 1 is where the gap condition was found; it was preregistered for year 2.
+    moderators:
+      reported:
+        - variable: global achievement gap in the course
+          relationship: Completion rose for students in less-developed countries where the course
+            had a gap and fell where it had none.
+          source_quote: In courses without a global gap (or where it was reversed), post hoc analyses
+            indicate that the intervention lowered the average completion rate among students in less-developed
+            countries
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: by 2.79 pp in the first year (95% CI = [1.30, 4.27], t = 3.68, P < 0.001)
+    source_location: Results
+  - id: value-relevance-completion-gap-courses-y2
+    sample:
+      value: 2712
+      unit: participants
+    comparison_ref: value-relevance-vs-control
+    outcome:
+      construct: Course completion
+      source_language: course completion
+      measure: Earning a passing grade in the course
+      scale: percentage points
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of the course, year 2 (January 2018 to May 2019)
+    result:
+      measure_type: regression_coefficient
+      estimate: 2.74
+      unit: percentage points
+      ci_lower: 0.32
+      ci_upper: 5.17
+      interval_type: confidence
+      statistic: t = 2.22
+      p_value: '.026'
+      model: Preregistered regression with individual- and course-level covariates and course fixed
+        effects; fitted only to students in less-developed countries in courses with a global gap
+      note: Preregistered test. The authors call the effect an order of magnitude smaller than in
+        their prior study.
+    moderators:
+      reported:
+        - variable: global achievement gap in the course
+          relationship: Completion rose for students in less-developed countries where the course
+            had a gap and fell where it had none.
+          source_quote: In courses without a global gap (or where it was reversed), post hoc analyses
+            indicate that the intervention lowered the average completion rate among students in less-developed
+            countries
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: by 2.74 pp in the second year (95% CI = [0.32, 5.17], t = 2.22, P = 0.026)
+    source_location: Results
+  - id: value-relevance-completion-no-gap-courses-y1
+    comparison_ref: value-relevance-vs-control
+    outcome:
+      construct: Course completion
+      source_language: course completion
+      measure: Earning a passing grade in the course
+      scale: percentage points
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of the course, year 1 (September 2016 to December 2017)
+    result:
+      measure_type: regression_coefficient
+      estimate: -1.62
+      unit: percentage points
+      ci_lower: -2.73
+      ci_upper: -0.27
+      interval_type: confidence
+      statistic: t = -2.86
+      p_value: '.004'
+      model: Preregistered regression with individual- and course-level covariates and course fixed
+        effects; fitted only to students in less-developed countries in courses without a global gap
+      note: Post hoc analysis.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not print the number of students behind this estimate.
+    source_quote: 'year 1: β = −1.62 pp, 95% CI = [−2.73, −0.27], t = −2.86, P = 0.004'
+    source_location: Results
+  - id: value-relevance-completion-no-gap-courses-y2
+    comparison_ref: value-relevance-vs-control
+    outcome:
+      construct: Course completion
+      source_language: course completion
+      measure: Earning a passing grade in the course
+      scale: percentage points
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: End of the course, year 2 (January 2018 to May 2019)
+    result:
+      measure_type: regression_coefficient
+      estimate: -1.71
+      unit: percentage points
+      ci_lower: -3.27
+      ci_upper: -0.16
+      interval_type: confidence
+      statistic: t = -2.16
+      p_value: '.031'
+      model: Preregistered regression with individual- and course-level covariates and course fixed
+        effects; fitted only to students in less-developed countries in courses without a global gap
+      note: Post hoc analysis.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not print the number of students behind this estimate.
+    source_quote: 'year 2: β = −1.71 pp, 95% CI = [−3.27, −0.16], t = −2.16, P = 0.031'
+    source_location: Results
+  - id: short-plan-week1-activity-y1
+    comparison_ref: short-plan-vs-control
+    outcome:
+      construct: Early activity in the course
+      source_language: activity levels
+      measure: Number of logged actions on the course platform, log scale
+      scale: log-scaled number of actions
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Days 2 to 8 after the intervention, year 1
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.0437
+      unit: log-scaled actions
+      ci_lower: 0.0066
+      ci_upper: 0.0808
+      interval_type: confidence
+      statistic: t = 2.31
+      p_value: '.021'
+      model: Preregistered regression with individual- and course-level covariates and course fixed
+        effects
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not print the number of students behind this estimate.
+    source_quote: 'short plans: β = 0.0437, 95% CI = [0.0066, 0.0808], t = 2.31, P = 0.021'
+    source_location: Results
+  - id: long-plan-week1-activity-y1
+    comparison_ref: long-plan-vs-control
+    outcome:
+      construct: Early activity in the course
+      source_language: activity levels
+      measure: Number of logged actions on the course platform, log scale
+      scale: log-scaled number of actions
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Days 2 to 8 after the intervention, year 1
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.0336
+      unit: log-scaled actions
+      ci_lower: -0.0033
+      ci_upper: 0.0706
+      interval_type: confidence
+      statistic: t = 1.79
+      p_value: '.074'
+      model: Preregistered regression with individual- and course-level covariates and course fixed
+        effects
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not print the number of students behind this estimate.
+    source_quote: 'long plans: β = 0.0336, 95% CI = [−0.0033, 0.0706], t = 1.79, P = 0.074'
+    source_location: Results
+  - id: long-plan-week1-activity-y2
+    comparison_ref: long-plan-vs-control
+    outcome:
+      construct: Early activity in the course
+      source_language: activity levels
+      measure: Number of logged actions on the course platform, log scale
+      scale: log-scaled number of actions
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Days 2 to 8 after the intervention, year 2
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.1057
+      unit: log-scaled actions
+      ci_lower: 0.0496
+      ci_upper: 0.1619
+      interval_type: confidence
+      statistic: t = 3.69
+      p_value: <.001
+      model: Preregistered regression with individual- and course-level covariates and course fixed
+        effects
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not print the number of students behind this estimate.
+    source_quote: 'long plans: β = 0.1057, 95% CI = [0.0496, 0.1619], t = 3.69, P < 0.001'
+    source_location: Results
+  - id: mcii-week1-activity-y2
+    comparison_ref: mcii-vs-control
+    outcome:
+      construct: Early activity in the course
+      source_language: activity levels
+      measure: Number of logged actions on the course platform, log scale
+      scale: log-scaled number of actions
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Days 2 to 8 after the intervention, year 2
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.0603
+      unit: log-scaled actions
+      ci_lower: 0.0039
+      ci_upper: 0.1167
+      interval_type: confidence
+      statistic: t = 2.1
+      p_value: '.036'
+      model: Preregistered regression with individual- and course-level covariates and course fixed
+        effects
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not print the number of students behind this estimate.
+    source_quote: 'MCII: β = 0.0603, 95% CI = [0.0039, 0.1167], t = 2.10, P = 0.036'
+    source_location: Results
+  - id: social-accountability-week1-activity-y2
+    comparison_ref: social-accountability-vs-control
+    outcome:
+      construct: Early activity in the course
+      source_language: activity levels
+      measure: Number of logged actions on the course platform, log scale
+      scale: log-scaled number of actions
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Days 2 to 8 after the intervention, year 2
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.0788
+      unit: log-scaled actions
+      ci_lower: 0.0225
+      ci_upper: 0.1351
+      interval_type: confidence
+      statistic: t = 2.74
+      p_value: '.006'
+      model: Preregistered regression with individual- and course-level covariates and course fixed
+        effects
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not print the number of students behind this estimate.
+    source_quote: 'social accountability: β = 0.0788, 95% CI = [0.0225, 0.1351], t = 2.74, P = 0.006'
+    source_location: Results
+  - id: short-plan-week2-activity-y1
+    comparison_ref: short-plan-vs-control
+    outcome:
+      construct: Early activity in the course
+      source_language: activity levels
+      measure: Number of logged actions on the course platform, log scale
+      scale: log-scaled number of actions
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Days 9 to 16 after the intervention, year 1
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.0257
+      unit: log-scaled actions
+      ci_lower: -0.011
+      ci_upper: 0.0624
+      interval_type: confidence
+      statistic: t = 1.37
+      p_value: '.169'
+      model: Preregistered regression with individual- and course-level covariates and course fixed
+        effects
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not print the number of students behind this estimate.
+    source_quote: 'short plans: β = 0.0257, 95% CI = [−0.0110, 0.0624], t = 1.37, P = 0.169'
+    source_location: Results
+  - id: long-plan-week2-activity-y1
+    comparison_ref: long-plan-vs-control
+    outcome:
+      construct: Early activity in the course
+      source_language: activity levels
+      measure: Number of logged actions on the course platform, log scale
+      scale: log-scaled number of actions
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Days 9 to 16 after the intervention, year 1
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.0493
+      unit: log-scaled actions
+      ci_lower: 0.0127
+      ci_upper: 0.0859
+      interval_type: confidence
+      statistic: t = 2.64
+      p_value: '.008'
+      model: Preregistered regression with individual- and course-level covariates and course fixed
+        effects
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not print the number of students behind this estimate.
+    source_quote: 'long plans: β = 0.0493, 95% CI = [0.0127, 0.0859], t = 2.64, P = 0.008'
+    source_location: Results
+  - id: long-plan-week2-activity-y2
+    comparison_ref: long-plan-vs-control
+    outcome:
+      construct: Early activity in the course
+      source_language: activity levels
+      measure: Number of logged actions on the course platform, log scale
+      scale: log-scaled number of actions
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Days 9 to 16 after the intervention, year 2
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.0685
+      unit: log-scaled actions
+      ci_lower: 0.0134
+      ci_upper: 0.1236
+      interval_type: confidence
+      statistic: t = 2.44
+      p_value: '.015'
+      model: Preregistered regression with individual- and course-level covariates and course fixed
+        effects
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not print the number of students behind this estimate.
+    source_quote: 'long plans: β = 0.0685, 95% CI = [0.0134, 0.1236], t = 2.44, P = 0.015'
+    source_location: Results
+  - id: mcii-week2-activity-y2
+    comparison_ref: mcii-vs-control
+    outcome:
+      construct: Early activity in the course
+      source_language: activity levels
+      measure: Number of logged actions on the course platform, log scale
+      scale: log-scaled number of actions
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Days 9 to 16 after the intervention, year 2
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.0099
+      unit: log-scaled actions
+      ci_lower: -0.0451
+      ci_upper: 0.0649
+      interval_type: confidence
+      statistic: t = 0.35
+      p_value: '.724'
+      model: Preregistered regression with individual- and course-level covariates and course fixed
+        effects
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not print the number of students behind this estimate.
+    source_quote: 'MCII: β = 0.0099, 95% CI = [−0.0451, 0.0649], t = 0.35, P = 0.724'
+    source_location: Results
+  - id: social-accountability-week2-activity-y2
+    comparison_ref: social-accountability-vs-control
+    outcome:
+      construct: Early activity in the course
+      source_language: activity levels
+      measure: Number of logged actions on the course platform, log scale
+      scale: log-scaled number of actions
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Days 9 to 16 after the intervention, year 2
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.0939
+      unit: log-scaled actions
+      ci_lower: 0.0387
+      ci_upper: 0.1491
+      interval_type: confidence
+      statistic: t = 3.34
+      p_value: <.001
+      model: Preregistered regression with individual- and course-level covariates and course fixed
+        effects
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not print the number of students behind this estimate.
+    source_quote: social accountability intervention (β = 0.0939, 95% CI = [0.0387, 0.1491], t = 3.34,
+      P < 0.001)
+    source_location: Results
+
+not_yet_extracted:
+  - 'Exploratory effects of planning (year 1: short 2.44 pp, long 2.74 pp) and MCII (year 2: 2.76
+    pp) for students in less-developed countries in courses with a global gap; the planning effect
+    did not replicate in year 2 (1.06 pp, P = 0.386), nor was social accountability reliable (1.23
+    pp, P = 0.314).'
+  - 'Value relevance for students in more-developed countries: no reliable effect in either kind of
+    course.'
+  - 'Forecasting: a model could not predict which year 2 courses would have a gap (54.3% accuracy);
+    a personalised assignment policy gave an estimated 13.38% completion against 12.81% with no intervention.'
+  - 'Supplementary appendix: demographics, exclusion criteria and model specifications.'

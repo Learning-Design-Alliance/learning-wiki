@@ -44,5 +44,6 @@ The article reports, citing Farley-Ripple et al. (2022), an online survey with N
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Members of one advisory board said that research seldom reaches teachers and can make them nervous](teachers-rarely-consult-research-decision-making.md) — the general claim this finding bears on, with the studies behind it

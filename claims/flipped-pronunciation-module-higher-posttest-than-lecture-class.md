@@ -63,8 +63,9 @@ Paired pre-to-post analysis within the flipped class only: "The effect size in T
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped language classrooms show a large overall positive effect on language learning outcomes in higher education compared with non-flipped instruction](flipped-language-classrooms-large-overall-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Fourteen weeks of lecture-based pronunciation teaching was followed by no significant change in Chinese undergraduates' pronunciation scores](lecture-based-pronunciation-teaching-no-significant-change-non-english-majors.md) — related
 - [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Flipped classroom instruction produces higher functional writing skills than traditional teaching among third-year ESP business majors](flipped-classroom-improves-functional-writing-esp-business-majors.md) — related

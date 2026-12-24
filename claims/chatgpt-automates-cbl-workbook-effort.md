@@ -43,8 +43,9 @@ Focused ethnography of 45 students across seven CBL sessions, using field notes,
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The majority of participants given an AI assistant reported using it primarily to get answers directly](majority-use-ai-for-direct-answers.md) — the general claim this finding bears on, with the studies behind it
 - [Students prioritise speed and specificity of answers over depth when under workbook-completion pressure, favouring ChatGPT over multi-resource searching](efficiency-prioritised-over-depth-cbl.md) — related
 - [ChatGPT interactions during case-based learning were superficial and short, used like a search engine rather than a dialogic tutor](chatgpt-used-like-google-not-tutor.md) — related
 - [Group collaborative culture shapes ChatGPT use: weaker collaborative cultures use it sooner and more passively, stronger cultures use it less and more critically](collaborative-culture-moderates-chatgpt-use.md) — related

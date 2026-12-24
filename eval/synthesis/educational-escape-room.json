@@ -1,0 +1,178 @@
+{
+  "principle": "patterns/educational-escape-room",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "escape-room-outperforms-lecture-software-modeling",
+      "question": "Do students learn more from an escape room than from a lecture or their usual lessons?",
+      "members": [
+        [
+          "virtual-escape-room-knowledge-gains-over-lecture",
+          "+"
+        ],
+        [
+          "escape-room-vs-lecture-high-school-earth-history-knowledge-gains",
+          "+"
+        ],
+        [
+          "escape-room-academic-performance-advantage",
+          "+"
+        ],
+        [
+          "carrasco-er-participants-higher-final-exam",
+          "+"
+        ],
+        [
+          "escape-room-no-achievement-difference",
+          "-"
+        ],
+        [
+          "er-lower-cr-scores-overall",
+          "-"
+        ],
+        [
+          "er-learner-status-interaction-nursing",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "er-engagement-motivation-knowledge-gains",
+      "question": "Do students know more after an escape room than before it, in studies without a comparison group?",
+      "members": [
+        [
+          "escape-room-knowledge-gain-medical",
+          "+"
+        ],
+        [
+          "remote-escape-room-database-learning-gains",
+          "+"
+        ],
+        [
+          "eerp-significant-knowledge-increase",
+          "+"
+        ],
+        [
+          "sepsis-escape-room-resident-knowledge-retention",
+          "+"
+        ],
+        [
+          "escape-room-intensive-care-knowledge-gains",
+          "+"
+        ],
+        [
+          "toddmed-escape-room-knowledge-increase",
+          "+"
+        ],
+        [
+          "toddmed-item-level-improvements",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "sepsis-escape-room-resident-knowledge-retention",
+      "question": "Does what students learn in an escape room last for weeks or months?",
+      "members": [
+        [
+          "liu-pediatric-radiology-sustained-retention",
+          "+"
+        ],
+        [
+          "vr-escape-room-higher-one-week-retention-than-slides",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "escape-room-cooperative-learning-gains",
+      "question": "Do escape rooms improve teamwork, or how students rate it?",
+      "members": [
+        [
+          "escape-room-nursing-clinical-reasoning-teamwork",
+          "+"
+        ],
+        [
+          "escape-room-ttaq-teamwork-attitudes-icu-new-nurses",
+          "+"
+        ],
+        [
+          "escape-room-teamwork-best-aspect",
+          "+"
+        ],
+        [
+          "escape-rooms-improve-healthcare-student-outcomes",
+          "+"
+        ],
+        [
+          "escape-room-qualitative-motivation-cohesion-engagement",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "escape-room-improves-learning-motivation-affect-volition",
+      "question": "Do students find an escape room more motivating or enjoyable than ordinary teaching?",
+      "members": [
+        [
+          "escape-room-motivation-program-difference",
+          "~"
+        ],
+        [
+          "escape-room-attention-holding-prisma-only",
+          "~"
+        ],
+        [
+          "positive-student-perceptions-escape-room",
+          "+"
+        ],
+        [
+          "escape-room-vs-lab-sessions-preference",
+          "+"
+        ],
+        [
+          "escape-rooms-exciting-medical-students",
+          "+"
+        ],
+        [
+          "escape-room-qualitative-motivation-cohesion-engagement",
+          "+"
+        ],
+        [
+          "escape-room-mental-health-knowledge-anxiety-motivation-tradeoff",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "escape-rooms-overwhelming-cognitive-overload",
+      "question": "Do students find escape rooms too hard, too rushed or unclear?",
+      "members": [
+        [
+          "escape-room-improvement-suggestions",
+          "+"
+        ],
+        [
+          "escape-room-scoring-opacity-frustration",
+          "+"
+        ],
+        [
+          "students-report-too-little-time-in-earth-history-escape-room",
+          "+"
+        ],
+        [
+          "escape-room-teamwork-best-aspect",
+          "~"
+        ],
+        [
+          "toddmed-qualitative-four-themes",
+          "~"
+        ],
+        [
+          "escape-room-team-performance-completion",
+          "~"
+        ]
+      ]
+    }
+  ]
+}

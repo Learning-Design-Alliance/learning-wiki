@@ -20,7 +20,7 @@ Direct instruction presents new content through explicit explanations, lectures,
 
 ## Design Implications
 
-Direct instruction reduces unguided search during initial learning, which is where novice working memory is most easily overloaded [Worked examples reduce unnecessary search for novices.](../claims/worked-examples-reduce-novice-search.md) [+M]. Its effectiveness depends on structure: sequenced examples, chunked content, and frequent checks for understanding, followed by supervised practice with feedback [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [+S]. Explanation alone is insufficient — the practice and feedback components carry much of the effect.
+Direct instruction reduces unguided search during initial learning, which is where novice working memory is most easily overloaded [Worked examples reduce unnecessary search for novices.](../claims/worked-examples-reduce-novice-search.md) [+M]. Its effectiveness depends on structure: sequenced examples, chunked content, and frequent checks for understanding, followed by supervised practice with feedback [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](../claims/worked-examples-with-practice-improve-transfer.md) [+S]. Explanation alone is insufficient — the practice and feedback components carry much of the effect.
 
 ### Context
 #### Requirements
@@ -31,7 +31,7 @@ Direct instruction reduces unguided search during initial learning, which is whe
 
 #### Constraints
 - Guidance that persists too long becomes redundant and can depress learning as expertise grows [Worked-example guidance becomes less effective as learner expertise increases.](../claims/worked-examples-less-effective-with-expertise.md) [~M] — support must fade with competence
-- Pure lecture without practice or checks produces shallow encoding and an illusion of understanding [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [-S]
+- Pure lecture without practice or checks produces shallow encoding and an illusion of understanding [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](../claims/worked-examples-with-practice-improve-transfer.md) [-S]
 - Less effective for open-ended, ill-structured goals (design, argumentation, negotiation) where no single expert procedure exists to demonstrate
 - Sustained teacher-led segments without learner activity reduce engagement compared with interleaved participation [~M]
 
@@ -43,7 +43,7 @@ Direct instruction reduces unguided search during initial learning, which is whe
 ### Target Learning Goals
 - Procedural skill acquisition: explicit step-by-step methods
 - Foundational declarative knowledge: facts, definitions, conventions
-- Schema construction for well-structured problems, as a precursor to transfer tasks [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](../claims/worked-examples-with-practice-improve-transfer.md) [+S]
+- Schema construction for well-structured problems, as a precursor to transfer tasks [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](../claims/worked-examples-with-practice-improve-transfer.md) [+S]
 
 ### Affordances
 - [Direct Instruction](../principles/direct-instruction.md) — the element is the operational form of this principle: explicit explanation, modeling, and guided practice in a teacher-directed sequence
@@ -62,7 +62,7 @@ Direct instruction reduces unguided search during initial learning, which is whe
 
 ## The evidence by question
 - *Does explaining and modelling a new method beat leaving learners to discover it with little support?* [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [+S]
-- *Does the advantage of explicit instruction last beyond the end of instruction?* [Direct instruction's advantages do not persist over the longer term](../claims/direct-instruction-advantages-vanish-long-term.md) [~M]
+- *Does the advantage of explicit instruction last beyond the end of instruction?* [Direct instruction is neither necessary nor sufficient for lasting learning, and problem-based learning does better on long-term retention, in the studies one article reports](../claims/direct-instruction-advantages-vanish-long-term.md) [~M]
 - *Does adopting a scripted Direct Instruction programme raise achievement in schools, and what does it depend on?* [Engelmann's Direct Instruction curricula improve academic outcomes across reading, mathematics, language and spelling](../claims/direct-instruction-improves-outcomes.md) [+M]
 
 ## Related Elements

@@ -47,7 +47,7 @@ Interview theme 'Structuring the session': trainers reported setting clear goals
 
 ## Related Claims
 - [Trainers regard building trust as an underlying principle for SBL, operating at trainer-trainee, trainee-trainee, and trainer-trainer levels](building-trust-underlying-principle-sbl.md) — related
-- [Trainees feel more ready to cascade MECC training when delivery fulfils their role and goals they helped set, and many attendees are not prepared to become trainers](preparedness-role-goals-mecc-cascade.md) — related
+- [People trained to pass on MECC training feel readier to deliver it when it fits their role and strategic goals, and are less motivated by goals imposed on them](preparedness-role-goals-mecc-cascade.md) — related
 - [Active involvement in tailoring MECC training content builds ownership that facilitates cascade responsibility, particularly for trainers whose delivery is not part of their role](ownership-tailoring-facilitates-cascade.md) — related
 - [A didactic pedagogical approach to MECC TtT and MECC training limits accessibility, particularly for participants outside health care settings](didactic-pedagogy-limits-ttt-accessibility.md) — related
 - [Nursing students in focus groups described supportive facilitation and reflective debriefing as central to their satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related

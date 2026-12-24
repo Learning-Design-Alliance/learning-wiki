@@ -62,8 +62,9 @@ Evaluation 2 reports mean learning times of 20.8 minutes for R&R versus 5.5 minu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AutoTutor yields average learning gains of 0.3 to 0.8 sigma compared to reading text for an equivalent amount of time](autotutor-learning-gains-0-3-to-0-8-sigma-vs-reading.md) — the general claim this finding bears on, with the studies behind it
 - [In Evaluation 1, post-test scores did not differ significantly among the reading, TQA, LQA, and Ruffle&Riley conditions](rr-no-posttest-difference-four-conditions.md) — related
 - [Ruffle&Riley users rated their perceived pre- and post-activity knowledge significantly higher than reading participants](rr-higher-perceived-knowledge-than-reading.md) — related
 - [Ruffle&Riley produced a significantly more coherent conversation than the LLM QA chatbot and more enjoyment than both QA chatbots](rr-coherence-enjoyment-advantage.md) — related

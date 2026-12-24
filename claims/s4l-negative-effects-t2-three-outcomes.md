@@ -41,11 +41,12 @@ Multi-level regression analyses at T2 in the quasi-experimental study found "sig
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — the general claim this finding bears on, with the studies behind it
 - [Non-western students exposed to the complete program including the internship module showed significant decreases in social awareness and relationship skills](s4l-full-program-dose-negative-non-western.md) — related
 - [SEL programs improve social emotional skills](sel-programs-improve-social-emotional-skills.md) — related
 - [The adapted Skills4Life program produced no overall effects on SEL competencies or psychosocial health at post-test or follow-up in low-achieving prevocational students](s4l-no-overall-effects-low-achieving.md) — a broader claim this one bears on

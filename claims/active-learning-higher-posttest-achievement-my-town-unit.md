@@ -43,8 +43,9 @@ Quasi-experimental post-test comparison, in classes matched on grade averages an
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Fifth graders taught an English unit with active learning still scored higher than a matched class taught by direct instruction four weeks after the post-test](active-learning-permanence-effect-my-town-unit.md) — a broader claim this one bears on
 - [Writing poems as a writing-to-learn activity produced significantly higher Force and Motion achievement than conventional instruction in fifth-grade students](writing-poems-improves-force-motion-achievement.md) — related
 - [Ninth-grade English students taught with activity-based posters scored significantly higher on the unit post-test than students taught with guidebook, course book and workbook](activity-based-posters-higher-posttest-achievement.md) — related

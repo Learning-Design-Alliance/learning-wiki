@@ -47,5 +47,7 @@ One-way ANOVA on beyond-lesson-text comprehension test scores (maximum 26 points
 Problems in the article itself, found on checking this page against it: Table 7's basal mean of 18.17 contradicts Table 8 and the text; every Table 8 difference implies 15.17, so it is probably a misprint.
 
 ## Related Claims
+
+- [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Discussion-based instruction improves interpretive comprehension over basal instruction in EFL college students](discussion-based-instruction-improves-interpretive-comprehension-efl.md) — related
 - [Discussion-based instruction improves theme-related essay performance over basal instruction](discussion-based-instruction-improves-theme-essays-efl.md) — related

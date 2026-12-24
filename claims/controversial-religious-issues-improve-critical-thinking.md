@@ -62,11 +62,12 @@ Descriptive one-way ANOVA results comparing posttest critical thinking scores of
 
 ## Discussion
 
-
 ## Learner Variables
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Instructing critical thinking through debate significantly improves EFL learners' critical thinking skills compared to lecturing](debate-improves-efl-critical-thinking-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Semester level does not significantly affect students' critical thinking skills in controversial religious issues learning](semester-level-no-effect-critical-thinking.md) — related
 - [Gender differences do not affect students' critical thinking abilities in controversial religious issues learning](gender-no-effect-critical-thinking-controversial-issues.md) — related
 - [The two-way ANOVA corrected model accounts for 45.2% of variance in critical thinking scores, which the authors attribute to the treatment](controversial-issues-45-percent-variance-critical-thinking.md) — related

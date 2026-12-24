@@ -43,8 +43,9 @@ The review reports Kitsantas et al.'s (2000) dart-throwing study comparing peer 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [On a fractions task at which they had had few successes, children benefit more from coping models than from mastery models](coping-versus-mastery-models-task-difficulty.md) — the general claim this finding bears on, with the studies behind it
 - [Experts detect and correct small changes before events become full-blown, while novices are distracted by possibly irrelevant phenomena](expert-monitoring-prevents-full-blown-events.md) — related
 - [The tribute reports that process and transitional goals could outperform outcome goals in dart-throwing practice](process-transitional-goals-outperform-outcome-goals-dart-throwing.md) — related
 - [Judge-condition verification did not consistently improve LLM feedback quality and often propagated Peer agents' errors](judge-verification-propagates-peer-errors.md) — related

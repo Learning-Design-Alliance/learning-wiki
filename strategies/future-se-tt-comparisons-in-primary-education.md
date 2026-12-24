@@ -39,7 +39,7 @@ The review recommends extending SE versus TT comparisons to primary education, w
 
 ## Claims
 
-- [Motivation and autonomy were consistently higher in Sport Education seasons, while discipline-related variables showed no differences between models](../claims/se-higher-motivation-autonomy-no-discipline-differences.md) [+W]
+- [A review finds motivation and autonomy higher in Sport Education seasons than in traditional teaching, while discipline variables show no difference or fall after the season](../claims/se-higher-motivation-autonomy-no-discipline-differences.md) [+W]
 - [Sport Education and Traditional Teaching both increase students' learning outcomes, but higher values are observed when Sport Education is implemented](../claims/sport-education-higher-learning-gains-than-traditional-teaching.md) [+W]
 - [High school PE students taught a Sport Education season had higher post-test levels than traditionally taught students on four of five sportsmanship orientations, but not on negative approach](../claims/se-season-higher-posttest-sportsmanship-than-tt.md) [+W]
 - [Within-group pre-to-post gains in four sportsmanship orientations occur under Sport Education but not under traditional teaching](../claims/se-within-group-gains-four-orientations-tt-null.md) [+W]

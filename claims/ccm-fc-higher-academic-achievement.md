@@ -44,8 +44,9 @@ Quasi-experimental pre-test-post-test study of 112 second-year English majors in
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Concept mapping has a moderate overall positive effect on science achievement for elementary and secondary students (g = 0.776)](concept-maps-moderate-overall-science-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Students in a flipped class with collaborative concept mapping reported more cognitive and metacognitive strategy use than a conventional flipped class, but no more resource management](ccm-fc-cognitive-metacognitive-not-resource-management.md) — related
 - [Students in a flipped class with collaborative concept mapping reported using self-regulated learning strategies more than a conventional flipped class did](ccm-fc-higher-overall-srls.md) — related
 - [About two thirds of students would use collaborative concept mapping in flipped classes again, while others cited workload and group arrangements](ccm-fc-student-perceptions-qualitative.md) — related

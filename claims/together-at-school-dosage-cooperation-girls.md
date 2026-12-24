@@ -43,8 +43,9 @@ Dosage-moderated multilevel models from the cluster RCT, comparing intervention-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects](sel-effects-moderators-implementation-delivery.md) — the general claim this finding bears on, with the studies behind it
 - [Classes that delivered Together at School below the intended intensity did not differ significantly from control classes in teacher-rated socio-emotional skills or psychological problems](together-at-school-below-intended-intensity-null.md) — reports the opposite
 - [Among third-grade boys, the intervention showed a marginally significant positive effect on cooperation skills](together-at-school-third-grade-boys-cooperation.md) — related
 - [The Together at School intervention showed no significant main effects on children's socio-emotional skills or psychological problems at 6-month follow-up](together-at-school-no-main-effects-6-months.md) — related

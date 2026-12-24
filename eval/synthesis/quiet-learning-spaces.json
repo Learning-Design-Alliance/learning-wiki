@@ -1,0 +1,158 @@
+{
+  "principle": "principles/quiet-learning-spaces",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "noise-impairs-children-listening-comprehension",
+      "question": "Does noise in or around the classroom hurt children's listening, reading and memory?",
+      "members": [
+        [
+          "chronic-aircraft-noise-lower-reading-comprehension",
+          "+"
+        ],
+        [
+          "chronic-indoor-classroom-noise-reading-prereading",
+          "+"
+        ],
+        [
+          "enclosed-classroom-faster-reading-fluency-development",
+          "+"
+        ],
+        [
+          "children-more-susceptible-to-noise-than-adults",
+          "+"
+        ],
+        [
+          "meaningful-speech-impairs-prose-memory-teenagers",
+          "~"
+        ],
+        [
+          "ranch-road-traffic-noise-enhanced-episodic-memory",
+          "-"
+        ],
+        [
+          "noise-no-effect-comprehension-interest",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "interruptions-disrupt-reading-comprehension",
+      "question": "Do interruptions while reading or following a lecture lower comprehension?",
+      "members": [
+        [
+          "push-notifications-gaming-lower-quiz-performance",
+          "+"
+        ],
+        [
+          "on-screen-distractions-no-comprehension-cost",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "smartphone-presence-brain-drain-publication-bias-null",
+      "question": "Does having a phone nearby, or its notifications showing, hurt learning when the learner is not using it?",
+      "members": [
+        [
+          "phone-presence-no-reading-comprehension-effect",
+          "+"
+        ],
+        [
+          "phone-at-school-no-comprehension-difference",
+          "+"
+        ],
+        [
+          "no-performance-difference-notification-settings",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "off-task-laptop-use-negative-exam-correlation",
+      "question": "Do learners who use a device for other things during class learn less?",
+      "members": [
+        [
+          "laptop-cost-benefit-ratio-depends-on-student",
+          "~"
+        ],
+        [
+          "slide-based-multitasking-lower-accuracy",
+          "+"
+        ],
+        [
+          "digital-offtask-mediation-online-learning",
+          "+"
+        ],
+        [
+          "media-multitasking-negative-quiz-performance",
+          "+"
+        ],
+        [
+          "no-long-term-direct-effect-media-multitasking-achievement",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "lyrical-bgm-interference",
+      "question": "Does background music with lyrics hurt reading and listening comprehension?",
+      "members": [
+        [
+          "lyrics-music-lowers-reading-comprehension",
+          "+"
+        ],
+        [
+          "same-language-lyrics-greater-reading-distraction",
+          "~"
+        ],
+        [
+          "non-listeners-more-disrupted-by-lyrical-music",
+          "~"
+        ],
+        [
+          "lyrical-music-recall-reading-costs-esports-review",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "classroom-design-affects-learning-progress",
+      "question": "Does the physical design of a classroom (light, air, temperature, layout, displays) change how much learners progress?",
+      "members": [
+        [
+          "learning-space-redesign-alone-insufficient",
+          "~"
+        ],
+        [
+          "physical-environment-affects-learning",
+          "+"
+        ],
+        [
+          "daylight-green-views-benefit-students",
+          "+"
+        ],
+        [
+          "orderly-classroom-environments-support-learning",
+          "+"
+        ],
+        [
+          "decorated-classroom-consumes-wm-lowers-scores",
+          "+"
+        ],
+        [
+          "scale-up-classroom-no-performance-advantage",
+          "-"
+        ],
+        [
+          "class-size-layout-not-related-to-gains",
+          "-"
+        ],
+        [
+          "enclosed-classroom-faster-reading-fluency-development",
+          "+"
+        ]
+      ]
+    }
+  ]
+}

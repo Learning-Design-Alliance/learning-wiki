@@ -18,7 +18,7 @@ sources:
 # Content-intensive 93-hour math PD program combining Intel Math, Mathematics Learning Community, and Video Feedback Cycles
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 5 claims (3 for, 2 against) · 2 studies (2 causal), `q4` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 against) · 2 studies (2 causal), `q4` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 A 93-hour professional development program focused on deepening grade 4 teachers' general math knowledge and some math knowledge for teaching. Its core was "Intel Math , an intensive 80 -hour workshop delivered in summer 2013 that focused on deepening teachers' knowledge of grades K–8 math". Two school-year components totaling 13 hours reinforced the content: five structured 2-hour collaborative meetings reviewing math content and analyzing student work, and three rounds of individualized video-based coaching with feedback on mathematical explanations using the MQI rubric.
@@ -53,7 +53,6 @@ A 93-hour professional development program focused on deepening grade 4 teachers
 - [Content Intensive Pd No Student Achievement Impact](../claims/content-intensive-pd-no-student-achievement-impact.md) [-M]
 - [Content Intensive Pd Teacher Knowledge Gain](../claims/content-intensive-pd-teacher-knowledge-gain.md) [+M]
 - [Pd Improved Richness Of Mathematics Practice](../claims/pd-improved-richness-of-mathematics-practice.md) [+M]
-- [Pd No Student Achievement Impact](../claims/pd-no-student-achievement-impact.md) [-M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->
@@ -100,7 +99,7 @@ A 93-hour professional development program for grade 4 teachers with three inter
 ### Claims
 - [Content Intensive Pd Teacher Knowledge Gain](../claims/content-intensive-pd-teacher-knowledge-gain.md) [+S]
 - [Pd Improved Richness Of Mathematics Practice](../claims/pd-improved-richness-of-mathematics-practice.md) [+S]
-- [Pd No Student Achievement Impact](../claims/pd-no-student-achievement-impact.md) [-M]
+- [Pd No Student Achievement Impact](../claims/content-intensive-pd-no-student-achievement-impact.md) [-M]
 
 ## Related Designs
 - 

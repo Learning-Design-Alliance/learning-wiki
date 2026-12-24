@@ -81,8 +81,9 @@ The condition × observation moment interaction in the final multilevel model in
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — the general claim this finding bears on, with the studies behind it
 - [Socially disadvantaged children were less on task than their peers in regular lessons in three of six observation sets, with no significant difference at the end of the programme](sdc-lower-time-on-task-than-nonsdc.md) — related
 - [University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break](cmb-vigour-concentration-fatigue.md) — related
 - [Dose-response evidence suggests 10-minute active breaks, moderate intensity, and twice-daily frequency favour academic-related outcomes](active-break-dose-response-academic-outcomes.md) — a broader claim this one bears on

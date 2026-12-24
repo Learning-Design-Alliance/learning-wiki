@@ -44,8 +44,13 @@ In the fifth-grade ANCOVAs, the contrast comparing prompted with unprompted work
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-explanation prompts improve undergraduates' conceptual learning of fraction division from worked examples](self-explanation-prompts-improve-conceptual-fraction-division-learning.md) — the general claim this finding bears on, with the studies behind it
+
+- [Students who self-explain worked examples learn more effectively than those who do not, and the quality of self-explanations relates to explaining deep structure](self-explanation-effect-worked-examples.md) — the general claim this finding bears on, with the studies behind it
+
+- [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [Heuristic worked examples do not improve fifth graders' mathematical modeling competency](worked-examples-no-grade5-modeling-competency-effect.md) — related
 - [Heuristic worked examples improve seventh graders' modeling competency and strategy knowledge at posttest](worked-examples-improve-grade7-modeling-competency.md) — related
 - [Closed-book self-explanation prompts showed no reliable advantage over open-book prompts on a delayed posttest, even after active processing of instructional explanations, whereas closed-book practice questions in university seminars did improve later test scores](closed-book-no-delayed-posttest-added-value.md) — related

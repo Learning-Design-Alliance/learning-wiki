@@ -48,4 +48,4 @@ Implementation data from the randomized trial across four undergraduate politica
 ## Related Claims
 - [AI-assisted grading does not significantly differ from human grading in short-answer score discrimination in the pooled sample](ai-grading-pooled-discrimination-null.md) — related
 - [LLM grading performance is markedly worse for open-ended history and philosophy questions than for content-based astronomy and astrobiology questions](llm-grading-worse-on-open-ended-questions.md) — related
-- [LLM grading performance relative to human graders is mixed: comparable in 12 reviewed cases, worse in 11, with the strongest alignment on short, straightforward tasks](llm-grading-mixed-against-human-raters.md) — related
+- [In a review of 42 studies, generative AI graded comparably to humans in 12 comparisons and worse in 11](llm-grading-mixed-against-human-raters.md) — related

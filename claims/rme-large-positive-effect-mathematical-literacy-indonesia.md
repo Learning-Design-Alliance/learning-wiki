@@ -43,8 +43,9 @@ Random-effects meta-analysis of seventeen experimental studies with control grou
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](cbl-positive-overall-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Education level does not significantly moderate the effect of RME on mathematical literacy](education-level-no-moderating-effect-rme-literacy.md) — related
 - [Implementing RME has a large positive overall effect on students' mathematical abilities compared to conventional approaches (g = 0.97)](rme-overall-positive-effect-mathematical-ability.md) — related
 - [PISA content domain does not significantly moderate the effect of RME on mathematical literacy](pisa-content-no-moderating-effect-rme-literacy.md) — related

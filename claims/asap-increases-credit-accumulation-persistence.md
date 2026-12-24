@@ -45,8 +45,9 @@ Findings table from the WWC review reporting the Scrivener et al. (2015) RCT of 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Comprehensive, integrated advising interventions improve progression, academic achievement, and postsecondary degree attainment for postsecondary students](comprehensive-integrated-advising-improves-persistence-and-degree-attainment.md) — the general claim this finding bears on, with the studies behind it
 - [ASAP costs about $14,029 per student over three years, with no direct program costs billed to students](asap-cost-per-student.md) — related
 - [ASAP likely increases college access and enrollment rates](asap-increases-access-and-enrollment.md) — related
 - [ASAP likely increases community college students' graduation and degree attainment rates](asap-increases-degree-attainment.md) — related

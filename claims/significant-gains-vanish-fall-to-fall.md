@@ -43,8 +43,9 @@ Two-sample t-tests of fall-to-fall GPA and good academic standing for FYS (n=69)
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across six randomized trials, one-semester learning communities for community college students in developmental English or math added about half a credit in the targeted subject and had no detectable effect on persistence](learning-communities-short-term-pooled-modest-impacts.md) — the general claim this finding bears on, with the studies behind it
 - [Undecided first-year students who took a first-year seminar, alone or with cohort-enrolled courses, had higher GPAs and good-standing rates in the fall-to-spring comparison than undecided students who took neither](fys-and-fys-lc-higher-good-standing-fall-to-spring.md) — related
 - [No reliable difference in retention was detected between undecided students who took a first-year seminar, alone or with cohort-enrolled courses, and undecided students who took neither](no-significant-retention-difference-interventions.md) — related
 - [Paired-course students achieved an 84% success rate in environmental science and an 84% fall-to-spring retention rate versus 73% for a similar-SAT comparison group](paired-course-success-and-retention-rates.md) — related

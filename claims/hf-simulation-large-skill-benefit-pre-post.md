@@ -47,7 +47,7 @@ The review includes five single-arm pre-post studies of high-fidelity simulation
 
 ## Related Claims
 - [High-fidelity simulation outperforms traditional training in skill performance (SMD 1.63) and knowledge (SMD 0.69) immediately after training](hf-vs-traditional-skill-knowledge-benefit.md) — related
-- [High-fidelity simulation shows only small-to-moderate benefits over low-fidelity simulation in skill performance (SMD 0.64) and knowledge (SMD 0.39)](hf-vs-lf-small-moderate-benefit.md) — related
+- [In neonatal resuscitation training, high-fidelity simulation gives moderately better skill and slightly better knowledge than low-fidelity simulation, with three trials behind each result](hf-vs-lf-small-moderate-benefit.md) — related
 - [HF simulation improves ALS skill performance at course conclusion versus LF simulation and traditional training (pooled SMD = 0.63) with high heterogeneity](hf-simulation-improves-als-skill-course-conclusion.md) — related
 - [High fidelity and low fidelity simulation training produce statistically similar improvement in written exam and Megacode scores for undergraduate neonatal resuscitation training](hifi-vs-lofi-similar-improvement-neonatal-resuscitation.md) — related
 - [High-fidelity simulation yields a large pooled improvement in pediatric emergency skills with no observed heterogeneity, pooled from two studies](hfs-skills-meta-analysis-pediatric-emergency.md) — related

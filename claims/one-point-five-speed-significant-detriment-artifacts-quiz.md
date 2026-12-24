@@ -43,7 +43,8 @@ Randomized controlled pilot trial with 54 medical students randomized to two gro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Comprehension of audio-only podcast-style clips is not significantly impaired at playback speeds up to 2.5x, though performance numerically declines with speed](audio-only-comprehension-preserved-up-to-2-5x.md) — the general claim this finding bears on, with the studies behind it
 - [Control-group performance did not differ between the two quizzes, suggesting the artifacts and transducers assessments were of comparable difficulty](control-groups-quiz-difficulty-equivalence-check.md) — related
 - [Watching a novel lecture at 1.5× speed showed no significant difference in immediate quiz performance compared with 1.0× speed for the transducers video](one-point-five-speed-no-significant-difference-transducers-quiz.md) — related

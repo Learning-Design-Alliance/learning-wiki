@@ -44,8 +44,9 @@ Waitlisted randomized controlled trial of 49 teacher candidates assigned via str
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports, citing Chernikova and colleagues, that simulations of professional situations such as classroom interactions are beneficial in teacher training](simulations-of-professional-situations-beneficial-teacher-training.md) — the general claim this finding bears on, with the studies behind it
 - [Control group teacher candidates show a large within-subjects improvement in FCT steps after delayed access to the VR simulation](delayed-vr-access-large-within-subject-gain.md) — related
 - [VR-trained and control teacher candidates do not differ significantly on generalization probes to untaught content at training, despite higher VR-group scores](vr-fct-generalization-no-significant-difference.md) — related
 - [Mixed-design ANOVA on FCT acquisition shows large main effects of time and treatment and a large time-by-group interaction favoring differential change](vr-fct-anova-interaction-effect.md) — related

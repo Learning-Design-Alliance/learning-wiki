@@ -61,6 +61,25 @@ Review discussion of retention measurement. The review states retention interval
 
 > "The interval for the evaluation of retention in the included studies is variable and ranges from 4 weeks to over 2 years after the completion of the educational intervention [91, 92]. Short retention intervals may be insufficient to capture competence decay over time"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a skill once passed at the standard last without further practice?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **10 distinct studies** (6 causal, 1 review, 1 associational, 1 quant-synthesis, 1 design), `q2`–`q3`, 0 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Bisgaard Claus Hedebo 2018](https://doi.org/10.1186/s12909-018-1262-7) | q2 · review · r3 | i? | this claim |
+| [Friederichs Hendrik 2016](https://doi.org/10.3205/zma001055) | q3 · causal · r1 | i? | [Students' PVC insertion performance declines significantly in the week after mastery learn](pvc-skill-decline-eight-days-after-mastery-learning.md) (supports) |
+| [Hale Caleb 2021](https://doi.org/10.1136/bmjopen-2020-045600) | q3 · causal · r1 | i? | [In one uncontrolled pre-post study, only 40% of hospitalists achieved passing scores at a ](sbml-skill-decay-hospitalists-7-months.md) (supports) |
+| [Ellington Laura E 2020](https://doi.org/10.1136/bmjopen-2019-035125) | q3 · causal · r1 | i? | [PICU staff's minimum competency scores fell at 3-month and 12-month follow-up assessments ](highflow-retention-loss-3-12-months.md) (supports) |
+| [Offiah G 2019](https://doi.org/10.1186/s12909-019-1663-2) | q2 · associational · r1 | i? | [Most final-year medical students fail to retain minimum passing standards on multiple simu](skills-decay-unannounced-retest-12-24-months.md) (supports) |
+| [Legoux et al. 2020](https://doi.org/10.1002/aet2.10536) | q2 · quant-synthesis · r1 | i? | [Retention at performance benchmarks is mixed: about 85% of participants maintained benchma](benchmark-retention-mixed-at-12-months.md) (qualifies) |
+| [Gugelmin-Almeida Debora 2022](https://doi.org/10.1007/s00431-022-04625-2) | q2 · design · r2 | i? | [Most healthcare students who reached infant chest compression competence retained it at fo](icc-retention-independent-of-months-to-competence.md) (qualifies) |
+| [Drost-de Klerck Amanda M 2020](https://doi.org/10.1136/bmjopen-2019-032023) | q3 · causal · r1 | i? | [Most individual ABCDE skills are maintained at follow-up, while seven skills decline signi](most-abcde-skills-maintained-seven-decline.md) (qualifies) |
+| [Anishan V 2024](https://doi.org/10.1007/s00464-024-10688-z) | q3 · causal · r2 | i? | [The proficiency-based training program is resistant to skills decay over 3-5 weeks for bot](proficiency-based-training-resistant-skills-decay.md) (counts against) |
+| [Nimbalkar A 2015](https://doi.org/10.1186/s13104-015-1623-9) | q3 · causal · r2 | i? | [Skills and knowledge acquired through either simulation fidelity were retained at 3 months](three-month-retention-similar-both-groups.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

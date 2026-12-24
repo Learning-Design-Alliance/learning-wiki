@@ -14,7 +14,7 @@ grain_size: lesson
 # Station Rotation Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 16 claims (5 for, 9 mixed, 2 against) · 12 studies (7 causal, 2 design, 1 quant-synthesis, 1 review, 1 associational), `q1`–`q3` · 1 of 12 report an effect size · 15 claims rest on one study
+> **Evidence** · 15 claims (4 for, 9 mixed, 2 against) · 11 studies (6 causal, 2 design, 1 quant-synthesis, 1 review, 1 associational), `q1`–`q3` · 2 of 11 report an effect size · 15 claims rest on one study
 
 ## Description and scope
 
@@ -63,7 +63,6 @@ A request to "run stations" does not specify these inputs. Ask for them before p
 - The same synthesis reports that [the effect did not differ significantly across three duration groups](../claims/learning-stations-duration-null-moderator.md) [~M] (2 weeks or less, 3–4 weeks, 5 weeks or more), though the descriptive values differed. It gives no basis for choosing a number of sessions.
 - It also reports that [the effect differed significantly by course type](../claims/learning-stations-course-type-moderator.md) [~M]. The highest value was in science and technology and the lowest in general chemistry (the discussion also reports low values for mathematics). Do not assume the same payoff across subjects.
 - For guided work at stations, a quasi-experimental comparison of 13 Bavarian classes found that [low-achieving eighth graders taught with guided workstations scored higher on post- and retention knowledge tests](../claims/guided-workstations-best-cognitive-outcome-low-achievers.md) [+W] than those taught with conventional workstations or teacher-centred lessons. Among the higher-level students alone, guided workstations and teacher-centred lessons did not differ. It used cannabis-prevention content and printed no effect size. It also records that students in all three instruction groups learned and forgot to a significant extent. It supports guidance at stations for that group and content, not any station order or round length. No offered claim tests it with other content or with learners outside that low-achieving sample, and it does not remove the need for a later individual check.
-- For stations used in a course, [course groups using didactic stations had a lower failing percentage and higher-range grades](../claims/didactic-stations-lower-failing-rate-higher-grades.md) [+W] than groups without them (18.6% failing without stations, 6.45% with; no test statistic printed). [An average difference of 7.212 points](../claims/didactic-stations-higher-overall-course-average.md) [+W] (80.707 against 73.495) was likewise reported without a significance test or effect size. These are course-level results. They do not show what any one rotation cycle does.
 - For the collaborative station, a review reports that [solving physics problems with explicit strategies in mixed-ability groups](../claims/cooperative-groups-three-benefit-more-than-alone.md) [+M] benefited students more than working alone. That finding comes from a prescribed problem-solving framework. Groups of three with rotating roles are a separate recommendation, chosen through qualitative video research and not part of that comparison. The review also recommends changing group members about every three weeks to encourage individual learning and discourage free-riding. One experiment records that [rotating groups at each interaction partly solved](../claims/group-rotation-reduces-advanced-student-influence.md) [~W] the influence of advanced students on average students in Peer Instruction; the article states the solution was partial. Neither tests station groupings.
 - For difficulty managing complex group tasks, one reflection records that a lecturer [found it hard to manage reciprocal teaching and thinking-aloud in student groups](../claims/edi-group-reciprocal-teaching-dropped.md) [-W] and dropped that stage from the structure. It is one design's experience, not a test. It is a reason to keep collaborative-station tasks simple (untested proposal).
 - For how often small-group teaching happens, a descriptive observation in third-grade classrooms recorded [far more whole-class teacher-managed instruction than small-group code-focused instruction](../claims/third-grade-literacy-instruction-amounts-descriptive.md) [~W], with wide variation across classrooms. It describes amounts, not effects.
@@ -86,6 +85,13 @@ Ask for three facts when the brief omits them: **whether the content can be lear
 | The teacher is spending rotation time on directions, approvals or monitoring groups | Teach the routine up front, make instructions and "stuck" routes explicit, and keep approvals out of the flow; the claim records teachers' views in co-design sessions, and these actions are untested proposals | [Teachers lack monitoring time and dislike management communication](../claims/teacher-unwanted-time-management-monitoring.md) [~M] |
 | The brief is a Tier 2 `skill` intervention (reading) | Make the teacher-led round the intervention and keep the other stations to review tasks that students can do alone | untested proposal |
 | The class runs live `online-instructor-led` | Use breakout rooms as collaborative stations, a shared document or digital task as the independent station, and a timed return to the main room | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does moving pupils through learning stations raise achievement over ordinary whole-class teaching?* [The learning stations technique has a large positive effect on academic achievement compared to traditional teaching](../claims/learning-stations-large-effect-achievement.md) [+M]
+- *Does giving each child the kind and amount of reading instruction their assessment calls for improve their reading?* [The ISI intervention produced greater reading comprehension growth than control, about a two-month grade-equivalent difference (d = .25)](../claims/isi-treatment-effect-reading-comprehension.md) [+M]
 
 ## Elements and limits
 

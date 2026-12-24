@@ -63,7 +63,10 @@ Same distractor analysis, comparing Observe to Explain after instruction with a 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [One article, citing earlier literature, names frames of reference as a main cause of students' difficulty interpreting motions in astronomy](referential-change-difficulty-astronomy-students.md) — the general claim this finding bears on, with the studies behind it
+
+- [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](cognitive-disequilibrium-motivates-conceptual-change.md) — the general claim this finding bears on, with the studies behind it
 - [Physics students' ability to report the trajectory of a sphere in stationary and rotating frames of reference did not significantly change from pre-test to post-test after observing a lecture demonstration alone, in one single-group pre-post study](demonstration-observation-no-score-effect-rotating-frames.md) — reports the opposite
 - [The inversion error persists through both observation of the demonstration and augmented-video instruction](inversion-error-persists-instruction.md) — related

@@ -45,7 +45,7 @@ Thematic analysis of open-ended written reflections after each test in the EFL e
 
 
 ## Related Claims
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Students frequently reported that personalized problem topics did not match their interests](students-report-topic-mismatch-interests.md) — related
 - [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](personalized-problem-contexts-boost-engagement-grades-4-8.md) — related
 - [Interest alignment was rated highest by course completers and lowest by apprenticeship completers, while economic motivations (higher pay, better benefits, increased stability) were rated highest by non-completers](interest-alignment-vs-economic-motivations-persistence.md) — related

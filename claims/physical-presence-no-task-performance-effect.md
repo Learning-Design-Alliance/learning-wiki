@@ -44,11 +44,12 @@ Path-model analysis of data from 56 students randomly assigned to condition A (v
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Most agent characteristics, including nonverbal communication, motion, and voice, did not moderate the instructional effectiveness of pedagogical agents](agent-characteristics-mostly-not-moderators.md) — the general claim this finding bears on, with the studies behind it
 - [Physical presence of the robotic tutor is related to higher initial on-task enjoyment in the novelty phase, but only in two of four path models](physical-presence-novelty-enjoyment.md) — related
 - [Higher student-reported sociability of the robotic tutor is associated with lower task performance](sociability-lowers-task-performance.md) — related
-- [Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall](human-embodiment-video-presence-effects.md) — related
+- [Showing the instructor in a video made no reliable difference to learning in most studies, though one small study with very short lectures found higher scores, and learners preferred human to robot presenters](human-embodiment-video-presence-effects.md) — related
 - [A 2024 vendor white paper cites research that avatars provide social presence and that realistic avatars in intelligent tutoring systems can increase student-tutor engagement](avatar-social-presence-increases-tutor-engagement.md) — related
 - [Different humanlike design dimensions cue distinct classes of anthropomorphism inferences](design-dimensions-cue-distinct-attribution-classes.md) — related
 - [Pedagogical agents as coaches and tutors are most useful with novice learners, while virtual role-players benefit learners across expertise levels](agents-most-effective-novice-learners.md) — a broader claim this one bears on

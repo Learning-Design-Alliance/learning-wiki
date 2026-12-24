@@ -62,8 +62,11 @@ The next semester the tutorial sequence gained an on-ramp module with simpler pr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no comparison group for these gains)](electrostatics-tutorials-pre-post-gains.md) — the general claim this finding bears on, with the studies behind it
+
+- [Introductory students can reproduce a just-studied solved isomorphic problem yet still fail to transfer that learning to a three-step isomorphic quiz problem](reproduction-does-not-imply-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [The on-ramp module's transfer benefit comes mainly from students who passed it before studying, supporting a reminder mechanism rather than skill development](on-ramp-reminder-mechanism.md) — related
 - [Restricting analysis to students without performance-avoidance behavior shows earlier studies underestimated the population's transfer ability](earlier-studies-underestimated-transfer-ability.md) — related
 - [Introductory students overlooked the similarity between isomorphic friction and tension problems: 28% correct on the friction problem versus 72% on the tension problem](isomorphic-friction-tension-overlooked-similarity.md) — related

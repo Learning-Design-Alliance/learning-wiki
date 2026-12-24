@@ -42,6 +42,20 @@ Hierarchical regression (Table 3, CATB dataset, n = 188); stepwise regression co
 
 > "entering the CATB into the second step explained an additional 1.7% of the variance in overall SC performance (DR2 = 0.02, F(1,184) = 4.44; p = 0.04)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does adding a second kind of test predict later performance better than one test alone?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (5 associational), `q2`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Koczwara 2012](https://doi.org/10.1111/j.1365-2923.2011.04195.x) | q3 · associational · r2 | i? | this claim |
+| [Jaehn M 2025](https://doi.org/10.1186/s12909-025-07974-2) | q2 · associational · r2 | i? | [Both admission tests show substantial incremental validity over high-school GPA for predic](admission-tests-incremental-validity-over-gpa.md) (supports) |
+| [Arthur I. Gates 1923](https://doi.org/10.1037/h0066477) | q2 · associational · r2 | i? | [Adding a verbal group test to Stanford mental age raises the multiple correlation with ach](group-test-adds-to-stanford-ma-prediction.md) (supports) |
+| [Althewini Abdulaziz A 2025](https://doi.org/10.1186/s12909-025-08378-y) | q2 · associational · r2 | i? | [Cognitive admission tests jointly explained 6% of biology-grade variance; adding English p](hierarchical-regression-english-incremental-variance-biology.md) (supports) |
+| [Niessen A. Susan M. 2018](https://doi.org/10.1371/journal.pone.0198746) | q3 · associational · r2 | i? | [Skills tests add limited value for specific course prediction: math shows incremental vali](skills-tests-specific-course-prediction-statistics-theoretical.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

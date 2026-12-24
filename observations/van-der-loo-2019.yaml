@@ -1,0 +1,749 @@
+# van der Loo, Krahmer & van Amelsvoort (2019): reflection questions added to
+# observational learning and to learning by doing, first-year academic writing. A 2 x 2
+# quasi-experiment, the article's own label: students enrolled in tutorial groups and
+# each group, not each student, was randomly assigned to a condition. The study was run
+# in 2015 and again in 2016 and the article does not say how many tutorial groups there
+# were over both years. Most results are F tests with no effect size, recorded as
+# `other`. Means pooled over a factor name both arms. Table 7 prints one self-efficacy
+# mean garbled ("66.40.26"), so those means are not recorded. Table 8 gives the satisfaction
+# scale's minimum as 0; the Method says 1 to 5, which is used here.
+
+schema_version: 2
+study:
+  key: van-der-loo-2019
+  citation: van der Loo, J., Krahmer, E., & van Amelsvoort, M. (2019). Reflection in learning to write
+    an academic text. How does reflection affect observational learning and learning-by-doing in a research
+    synthesis task? Frontiers in Education, 4, 19.
+  doi: 10.3389/feduc.2019.00019
+  design:
+    family: quasi-experimental
+    design_detail: 2 x 2 between-subjects factorial, reflection (yes, no) by instructional method (observational
+      learning, learning by doing). Existing tutorial groups were randomly assigned to the four conditions.
+      Pretests of writing and language showed no initial differences. Separate ANCOVAs for each outcome.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+  - claim: reflective-practice-evidence-mixed-in-professional-education
+    bearing: qualifies
+    anchor: van-der-loo-et-al-2019
+evidence_base:
+  unit: participants
+  size:
+    value: 111
+    unit: participants
+  additional_sizes:
+    - value: 71
+      unit: participants
+      note: answered the satisfaction questionnaire
+  population:
+    description: First-year undergraduates in Communication and Information Sciences at Tilburg University,
+      the Netherlands, native speakers of Dutch taking an obligatory academic writing course for the first
+      time; 85 women.
+    age_or_stage: First-year undergraduates, mean age 18.7 years
+    age:
+      unit: years
+      mean: 18.7
+      sd: 1.7
+  context:
+    setting: The first two tutorials of the obligatory academic writing course, September 2015 and September
+      2016, led by the first author. The post-test was the first paper introduction for the course, written
+      at home (mean 98.5 min).
+  arms:
+    - id: observation-reflection
+      description: Watched five videos in class, over two sessions, of a weak and a strong peer model
+        thinking aloud while writing the introduction to a paper; after each video answered three questions
+        comparing the models.
+      size:
+        value: 20
+        unit: participants
+      dose:
+        amount: 55
+        unit: minutes
+        detail: 55 min in total on the videos, plus at most 5 min of reflection after each of the five
+      delivery:
+        grouping: whole-class
+        role: core-curriculum
+        basis: inferred
+    - id: observation-no-reflection
+      description: Watched the same five videos without reflection questions.
+      size:
+        value: 22
+        unit: participants
+      dose:
+        amount: 55
+        unit: minutes
+        detail: 55 min in total on the videos
+      delivery:
+        grouping: whole-class
+        role: core-curriculum
+        basis: inferred
+    - id: doing-reflection
+      description: Did the same five writing tasks themselves on a computer, over two sessions; after
+        each answered three questions on their own performance.
+      size:
+        value: 36
+        unit: participants
+      dose:
+        amount: 55
+        unit: minutes
+        detail: 55 min in total on the exercises, plus at most 5 min of reflection after each of the five
+      delivery:
+        grouping: individual
+        role: core-curriculum
+        basis: inferred
+    - id: doing-no-reflection
+      description: Did the same five writing exercises without reflection questions.
+      size:
+        value: 33
+        unit: participants
+      dose:
+        amount: 55
+        unit: minutes
+        detail: 55 min in total on the exercises
+      delivery:
+        grouping: individual
+        role: core-curriculum
+        basis: inferred
+comparisons:
+  - id: reflection-vs-none
+    kind: between-groups
+    index_arm:
+      - observation-reflection
+      - doing-reflection
+    reference_arm:
+      - observation-no-reflection
+      - doing-no-reflection
+    description: Main effect of reflection, over both instructional methods.
+  - id: observation-vs-doing
+    kind: between-groups
+    index_arm:
+      - observation-reflection
+      - observation-no-reflection
+    reference_arm:
+      - doing-reflection
+      - doing-no-reflection
+    description: 'Main effect of instructional method: observational learning against learning by doing.'
+  - id: doing-vs-observation
+    kind: between-groups
+    index_arm:
+      - doing-reflection
+      - doing-no-reflection
+    reference_arm:
+      - observation-reflection
+      - observation-no-reflection
+    description: The same main effect, with learning by doing as the index side.
+  - id: reflection-by-method
+    kind: other
+    index_arm:
+      - observation-reflection
+      - doing-reflection
+    reference_arm:
+      - observation-no-reflection
+      - doing-no-reflection
+    description: 'Interaction: whether the effect of reflection differs between the two instructional
+      methods.'
+  - id: reflection-within-observation
+    kind: between-groups
+    index_arm: observation-reflection
+    reference_arm: observation-no-reflection
+    description: Reflection against none, within observational learning.
+  - id: reflection-within-doing
+    kind: between-groups
+    index_arm: doing-reflection
+    reference_arm: doing-no-reflection
+    description: Reflection against none, within learning by doing.
+  - id: whole-sample
+    kind: none
+    description: Association across all participants; no contrast.
+observations:
+  - id: writing-reflection-main
+    sample:
+      value: 111
+      unit: participants
+    comparison_ref: reflection-vs-none
+    outcome:
+      construct: Academic synthesis writing quality
+      source_language: academic writing performance
+      measure: Introduction to a research paper from three index cards, scored on six dimensions with
+        a codebook; rescored by a second rater (Pearson r = 0.86)
+      scale: 0 to 15 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Home writing assignment handed in 1 week after the second session
+      offset:
+        value: 1
+        unit: weeks
+        from: second experimental session
+    result:
+      measure_type: other
+      statistic: F(1, 105) = 1.85
+      p_value: '0.18'
+      model: ANCOVA, method by reflection, with planning and revising preference as covariates
+      descriptives: reflection 8.33 (SD 3.25) vs no reflection 7.26 (3.20)
+      interpretation: No significant main effect of reflection.
+    moderators:
+      reported:
+        - variable: Instructional method (observational learning or learning by doing)
+          relationship: No significant interaction with reflection
+          source_quote: No interaction was found either, F(1, 105) = 1.58, p = 0.21.
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: Each condition was one tutorial group; the analysis treats students as independent
+      and does not model the group.
+    source_quote: Also no main effect for reflection was found, F(1, 105) = 1.85, p = 0.18.
+    source_location: Results, Academic Writing Performance
+  - id: writing-method-main
+    sample:
+      value: 111
+      unit: participants
+    comparison_ref: observation-vs-doing
+    outcome:
+      construct: Academic synthesis writing quality
+      source_language: academic writing performance
+      measure: Introduction to a research paper from three index cards, scored on six dimensions with
+        a codebook; rescored by a second rater (Pearson r = 0.86)
+      scale: 0 to 15 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Home writing assignment handed in 1 week after the second session
+      offset:
+        value: 1
+        unit: weeks
+        from: second experimental session
+    result:
+      measure_type: other
+      statistic: F(1, 105) = 0.000
+      p_value: '0.98'
+      model: ANCOVA, method by reflection, with planning and revising preference as covariates
+      descriptives: observational learning 7.76 (SD 3.53) vs learning by doing 7.83 (3.11)
+      interpretation: No significant main effect of instructional method.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: Each condition was one tutorial group; the analysis treats students as independent
+      and does not model the group.
+    source_quote: We found no main effects for instructional method, F(1, 105) = 0.000, p = 0.98.
+    source_location: Results, Academic Writing Performance; Table 6
+  - id: writing-interaction
+    sample:
+      value: 111
+      unit: participants
+    comparison_ref: reflection-by-method
+    outcome:
+      construct: Academic synthesis writing quality
+      source_language: academic writing performance
+      measure: Introduction to a research paper from three index cards, scored on six dimensions with
+        a codebook; rescored by a second rater (Pearson r = 0.86)
+      scale: 0 to 15 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Home writing assignment handed in 1 week after the second session
+      offset:
+        value: 1
+        unit: weeks
+        from: second experimental session
+    result:
+      measure_type: other
+      statistic: F(1, 105) = 1.58
+      p_value: '0.21'
+      model: ANCOVA, method by reflection, with planning and revising preference as covariates
+      interpretation: No significant interaction.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: Each condition was one tutorial group; the analysis treats students as independent
+      and does not model the group.
+    source_quote: No interaction was found either, F(1, 105) = 1.58, p = 0.21.
+    source_location: Results, Academic Writing Performance
+  - id: writing-mean-reflection
+    arm_ref:
+      - observation-reflection
+      - doing-reflection
+    outcome:
+      construct: Academic synthesis writing quality
+      source_language: academic writing performance
+      measure: Introduction to a research paper from three index cards, scored on six dimensions with
+        a codebook; rescored by a second rater (Pearson r = 0.86)
+      scale: 0 to 15 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Home writing assignment handed in 1 week after the second session
+      offset:
+        value: 1
+        unit: weeks
+        from: second experimental session
+    result:
+      measure_type: mean
+      estimate: 8.33
+      sd: 3.25
+      unit: points of 15
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The article prints no n for the pooled row.
+    source_quote: Reflection 7.88 (3.37) 8.58 (3.21) 8.33 (3.25)
+    source_location: Table 6, Total column
+  - id: writing-mean-no-reflection
+    arm_ref:
+      - observation-no-reflection
+      - doing-no-reflection
+    outcome:
+      construct: Academic synthesis writing quality
+      source_language: academic writing performance
+      measure: Introduction to a research paper from three index cards, scored on six dimensions with
+        a codebook; rescored by a second rater (Pearson r = 0.86)
+      scale: 0 to 15 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Home writing assignment handed in 1 week after the second session
+      offset:
+        value: 1
+        unit: weeks
+        from: second experimental session
+    result:
+      measure_type: mean
+      estimate: 7.26
+      sd: 3.2
+      unit: points of 15
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The article prints no n for the pooled row.
+    source_quote: No reflection 7.66 (3.74) 7.00 (2.81) 7.26 (3.20)
+    source_location: Table 6, Total column
+  - id: writing-mean-observation-reflection
+    sample:
+      value: 20
+      unit: participants
+    arm_ref: observation-reflection
+    outcome:
+      construct: Academic synthesis writing quality
+      source_language: academic writing performance
+      measure: Introduction to a research paper from three index cards, scored on six dimensions with
+        a codebook; rescored by a second rater (Pearson r = 0.86)
+      scale: 0 to 15 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Home writing assignment handed in 1 week after the second session
+      offset:
+        value: 1
+        unit: weeks
+        from: second experimental session
+    result:
+      measure_type: mean
+      estimate: 7.88
+      sd: 3.37
+      unit: points of 15
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Reflection 7.88 (3.37) 8.58 (3.21) 8.33 (3.25)
+    source_location: 'Table 6 (columns: observational learning, learning by doing, total)'
+  - id: writing-mean-doing-reflection
+    sample:
+      value: 36
+      unit: participants
+    arm_ref: doing-reflection
+    outcome:
+      construct: Academic synthesis writing quality
+      source_language: academic writing performance
+      measure: Introduction to a research paper from three index cards, scored on six dimensions with
+        a codebook; rescored by a second rater (Pearson r = 0.86)
+      scale: 0 to 15 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Home writing assignment handed in 1 week after the second session
+      offset:
+        value: 1
+        unit: weeks
+        from: second experimental session
+    result:
+      measure_type: mean
+      estimate: 8.58
+      sd: 3.21
+      unit: points of 15
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Reflection 7.88 (3.37) 8.58 (3.21) 8.33 (3.25)
+    source_location: 'Table 6 (columns: observational learning, learning by doing, total)'
+  - id: writing-mean-observation-no-reflection
+    sample:
+      value: 22
+      unit: participants
+    arm_ref: observation-no-reflection
+    outcome:
+      construct: Academic synthesis writing quality
+      source_language: academic writing performance
+      measure: Introduction to a research paper from three index cards, scored on six dimensions with
+        a codebook; rescored by a second rater (Pearson r = 0.86)
+      scale: 0 to 15 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Home writing assignment handed in 1 week after the second session
+      offset:
+        value: 1
+        unit: weeks
+        from: second experimental session
+    result:
+      measure_type: mean
+      estimate: 7.66
+      sd: 3.74
+      unit: points of 15
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: No reflection 7.66 (3.74) 7.00 (2.81) 7.26 (3.20)
+    source_location: 'Table 6 (columns: observational learning, learning by doing, total)'
+  - id: writing-mean-doing-no-reflection
+    sample:
+      value: 33
+      unit: participants
+    arm_ref: doing-no-reflection
+    outcome:
+      construct: Academic synthesis writing quality
+      source_language: academic writing performance
+      measure: Introduction to a research paper from three index cards, scored on six dimensions with
+        a codebook; rescored by a second rater (Pearson r = 0.86)
+      scale: 0 to 15 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Home writing assignment handed in 1 week after the second session
+      offset:
+        value: 1
+        unit: weeks
+        from: second experimental session
+    result:
+      measure_type: mean
+      estimate: 7.0
+      sd: 2.81
+      unit: points of 15
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: No reflection 7.66 (3.74) 7.00 (2.81) 7.26 (3.20)
+    source_location: 'Table 6 (columns: observational learning, learning by doing, total)'
+  - id: self-efficacy-reflection-main
+    comparison_ref: reflection-vs-none
+    outcome:
+      construct: Self-efficacy for writing the introduction
+      source_language: self-efficacy beliefs
+      measure: Ten items on confidence in the writing tasks (alpha 0.89)
+      scale: 0 to 100
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Before writing the post-test introduction
+    result:
+      measure_type: other
+      statistic: F(1, 102) = 1.227
+      p_value: '0.27'
+      model: ANCOVA, method by reflection, with planning and revising preference as covariates
+      interpretation: No significant main effect of reflection.
+    moderators:
+      reported:
+        - variable: Year the study was run (2015 or 2016)
+          relationship: 'Post-hoc: participants who did not reflect had higher self-efficacy in 2015 than
+            in 2016'
+          source_quote: Post-hoc analyses revealed a significant interaction between reflection and year
+            in which the study was conducted for self-efficacy beliefs, F(1, 98) = 8.18, p = 0.005
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The article does not print the number who answered the self-efficacy questionnaire.
+    source_quote: The ANCOVA revealed no main effects for instructional method, F(1, 102) = 0.309, p =
+      0.58, or reflection, F(1, 102) = 1.227, p = 0.27.
+    source_location: Results, Self-Efficacy
+  - id: self-efficacy-method-main
+    comparison_ref: observation-vs-doing
+    outcome:
+      construct: Self-efficacy for writing the introduction
+      source_language: self-efficacy beliefs
+      measure: Ten items on confidence in the writing tasks (alpha 0.89)
+      scale: 0 to 100
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Before writing the post-test introduction
+    result:
+      measure_type: other
+      statistic: F(1, 102) = 0.309
+      p_value: '0.58'
+      model: ANCOVA, method by reflection, with planning and revising preference as covariates
+      interpretation: No significant main effect of instructional method.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The article does not print the number who answered the self-efficacy questionnaire.
+    source_quote: The ANCOVA revealed no main effects for instructional method, F(1, 102) = 0.309, p =
+      0.58, or reflection, F(1, 102) = 1.227, p = 0.27.
+    source_location: Results, Self-Efficacy
+  - id: satisfaction-reflection-main
+    sample:
+      value: 71
+      unit: participants
+    comparison_ref: reflection-vs-none
+    outcome:
+      construct: Satisfaction with the learning activities
+      source_language: satisfaction with the learning activities
+      measure: Five items on the usefulness of the videos or exercises (alpha 0.83)
+      scale: 1 to 5
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: After handing in the post-test assignment
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.092
+      statistic: F(1, 65) = 6.58
+      p_value: '0.01'
+      model: ANCOVA, method by reflection, with planning and revising preference as covariates
+      descriptives: reflection 3.71 (SD 0.48) vs no reflection 3.32 (0.83)
+    moderators:
+      reported:
+        - variable: Instructional method
+          relationship: Reflection raised satisfaction in observational learning only
+          source_quote: A significant interaction was found between instructional method and reflection,
+            F(1, 65) = 6.52, p = 0.01 η2 p = 0.091.
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: 71 of the 111 participants answered the satisfaction questionnaire.
+    source_quote: The ANCOVA showed significant main effects of instructional method, F(1, 65) = 31.63,
+      p = 0.000, η2 p = 0.33 and reflection, F(1, 65) = 6.58, p = 0.01, η2 p = 0.092.
+    source_location: Results, Instruction Evaluation; Table 8
+  - id: satisfaction-method-main
+    sample:
+      value: 71
+      unit: participants
+    comparison_ref: doing-vs-observation
+    outcome:
+      construct: Satisfaction with the learning activities
+      source_language: satisfaction with the learning activities
+      measure: Five items on the usefulness of the videos or exercises (alpha 0.83)
+      scale: 1 to 5
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: After handing in the post-test assignment
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.33
+      statistic: F(1, 65) = 31.63
+      p_value: 0.000 (as printed)
+      model: ANCOVA, method by reflection, with planning and revising preference as covariates
+      descriptives: learning by doing 3.92 (SD 0.47) vs observational learning 3.13 (0.69)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: 71 of the 111 participants answered the satisfaction questionnaire.
+    source_quote: The ANCOVA showed significant main effects of instructional method, F(1, 65) = 31.63,
+      p = 0.000, η2 p = 0.33 and reflection, F(1, 65) = 6.58, p = 0.01, η2 p = 0.092.
+    source_location: Results, Instruction Evaluation; Table 8
+  - id: satisfaction-reflection-within-observation
+    comparison_ref: reflection-within-observation
+    outcome:
+      construct: Satisfaction with the learning activities
+      source_language: satisfaction with the learning activities
+      measure: Five items on the usefulness of the videos or exercises (alpha 0.83)
+      scale: 1 to 5
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: After handing in the post-test assignment
+    result:
+      measure_type: partial_eta_squared
+      estimate: 0.18
+      statistic: F(1, 67) = 14.248
+      p_value: 0.00 (as printed)
+      model: Simple effects analysis
+      descriptives: reflection 3.51 (SD 0.38) vs no reflection 2.83 (0.74)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: 71 of the 111 participants answered the satisfaction questionnaire. The number
+      in each cell is not printed.
+    source_quote: significantly more satisfied than those who learned by observing and did not reflect,
+      F(1, 67) = 14.248, p = 0.00, η2 p = 0.18.
+    source_location: Results, Instruction Evaluation; Table 8
+  - id: satisfaction-reflection-within-doing
+    comparison_ref: reflection-within-doing
+    outcome:
+      construct: Satisfaction with the learning activities
+      source_language: satisfaction with the learning activities
+      measure: Five items on the usefulness of the videos or exercises (alpha 0.83)
+      scale: 1 to 5
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: After handing in the post-test assignment
+    result:
+      measure_type: other
+      statistic: F(1, 67) = 0.001
+      p_value: '0.97'
+      model: Simple effects analysis
+      descriptives: reflection 3.93 (SD 0.48) vs no reflection 3.92 (0.46)
+      interpretation: No significant difference.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: 71 of the 111 participants answered the satisfaction questionnaire. The number
+      in each cell is not printed.
+    source_quote: no differences were found between those who reflected and those who did not reflect,
+      F(1, 67) = 0.001, p = 0.97.
+    source_location: Results, Instruction Evaluation; Table 8
+  - id: self-efficacy-writing-correlation
+    comparison_ref: whole-sample
+    outcome:
+      construct: Academic synthesis writing quality
+      source_language: academic writing performance
+      measure: Introduction to a research paper from three index cards, scored on six dimensions with
+        a codebook; rescored by a second rater (Pearson r = 0.86)
+      scale: 0 to 15 points
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Home writing assignment handed in 1 week after the second session
+      offset:
+        value: 1
+        unit: weeks
+        from: second experimental session
+    result:
+      measure_type: correlation
+      estimate: 0.161
+      p_value: significant at the 0.05 level, 1-tailed
+      statistic: Pearson r
+      note: Self-efficacy beliefs with academic writing performance.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article prints no n for the correlations.
+    source_quote: Self-efficacy beliefs 0.161* – ... Correlation is significant at the 0.05 level (1-tailed).
+    source_location: Table 9
+not_yet_extracted:
+  - Self-efficacy interaction (F(1, 102) = 0.265, p = 0.61) and cell means (Table 7).
+  - Satisfaction simple effects of instructional method within each reflection level.
+  - Pretest scores (Tables 4 and 5) and the covariate tests.
+  - Post-hoc interaction of reflection with study year for satisfaction.

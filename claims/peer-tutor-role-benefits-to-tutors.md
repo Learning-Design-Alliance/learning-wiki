@@ -44,11 +44,12 @@ Synthesis of tutor-side outcomes from the main-findings section of the review; t
 
 ## Discussion
 
-
 ## Learner Variables
 - [Collaboration](../learner-variables/collaboration.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Nearly all surveyed teacher-residency mentors (94%) reported that mentoring residents made them more effective teachers](mentoring-residents-improves-mentor-practice.md) — the general claim this finding bears on, with the studies behind it
 - [NELS indicators of math skills, work habits, leadership, teamwork and sports-related skills, and locus of control are related to postsecondary earnings and to the likelihood of attending and completing postsecondary education](nels-competencies-predict-postsecondary-attainment-earnings.md) — related
 - [Meta-analysis finds task-focused leadership accounts for about 10% of variance in team effectiveness perceptions and empowerment behaviors nearly 30% of variance in team learning](leadership-behaviors-team-performance-meta-analysis.md) — related
 - [Coaches reported significantly greater confidence in their coaching skills by year end, rising from 62 to 89 percent rating themselves high or extremely high](dlp-coach-confidence-growth.md) — related

@@ -43,6 +43,7 @@ Questionnaire study in which the 32 participating students rated both feedback s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prior studies summarised in one article report that students rate instructor feedback above AI-generated feedback, and rate AI feedback lower once they know its origin](students-prefer-human-feedback-over-ai.md) — the general claim this finding bears on, with the studies behind it
 - [AI assessors show emerging reliability: acceptable AI-human rater agreement (Cohen's 0.78) in a 12-educator case study and human-comparable feedback helpfulness ratings with 45 learners](agentic-assessment-rater-agreement-and-helpfulness.md) — related

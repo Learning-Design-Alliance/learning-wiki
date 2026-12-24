@@ -45,6 +45,8 @@ Moderator analysis by science subject across the 55 datasets (random effects mod
 Problems in the article itself, found on checking this page against it: Text and tables disagree: conference papers called 'significant and in the negative direction' though the 95% CI is -0.533 to 0.261; educational level given as p > 0.5 in the text and 0.346 in Table 6; science subject Q is 0.263 in the text and 0.233 in Table 5; middle and high school values are swapped in the text.
 
 ## Related Claims
+
+- [PBL effect sizes do not differ significantly by grade, intervention duration, session length, or weekly frequency.](pbl-moderators-no-significant-differences.md) — the general claim this finding bears on, with the studies behind it
 - [Scientific discipline does not significantly moderate PBL’s effect on secondary science achievement](pbl-discipline-moderator-no-significant-difference.md) — a broader claim this one bears on
 - [Concept-mapping effects on science achievement did not differ significantly between physics/earth science (g = 1.040), biology (g = 0.671) and chemistry (g = 0.590)](concept-map-effects-vary-by-science-subject.md) — related
 - [The effect of the 7E learning cycle on achievement differs significantly by subject matter, with the largest average for chemistry and the smallest for science](7e-effect-varies-by-subject-matter.md) — related

@@ -44,9 +44,10 @@ Randomized experiment with 70 Maastricht University students assigned to explana
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Problem-based tutorial discussion of a relevant problem before studying an expository text increases the number of accurate propositions recalled from that text](pbl-discussion-prior-to-text-increases-free-recall.md) — related
 - [Taking part in a relevant simulated group discussion raised immediate recall of a related text relative to an irrelevant discussion, but the difference was no longer significant one month later](relevant-discussion-immediate-recall-advantage-fades.md) — related
 - [Immediately after the discussion, participants who explained did not recall more than participants who only listened](no-immediate-advantage-of-explaining-over-listening.md) — related
-- [Analyzing a problem before reading facilitates overall free recall of a relevant expository text](exp2-problem-analysis-total-recall-gain.md) — related
+- [Analyzing a problem before reading facilitates overall free recall of a relevant expository text](problem-analysis-facilitates-text-recall.md) — related

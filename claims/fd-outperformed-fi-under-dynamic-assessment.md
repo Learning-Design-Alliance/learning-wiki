@@ -43,8 +43,9 @@ Quasi-experimental posttest comparison between the two dynamic-assessment groups
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Field-independent students show higher problem-solving ability than field-dependent students in junior high social studies](field-independent-higher-problem-solving-than-field-dependent.md) — the general claim this finding bears on, with the studies behind it
 - [Dynamic assessment produced significantly higher speaking posttest scores than conventional assessment for field-dependent EFL learners, with a large effect size](da-improved-fd-learners-speaking.md) — related
 - [Dynamic assessment produced significantly higher speaking posttest scores than conventional assessment for field-independent EFL learners, with a large effect size](da-improved-fi-learners-speaking.md) — related
 - [Under dynamic task-type instruction, field-dependent learners significantly outperform field-independent learners, while within the static group FI learners significantly outperform FD learners](fd-outperforms-fi-under-dynamic-instruction.md) — possibly the same claim (merge candidate)

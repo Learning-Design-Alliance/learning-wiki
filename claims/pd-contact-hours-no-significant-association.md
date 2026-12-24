@@ -43,8 +43,9 @@ Duration moderator analyses (Table 5) tested linear associations, percentile-ban
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Roughly 50 hours of professional development in a specific area is often recommended, but the studies read here do not show that 50 hours is a threshold](fifty-hours-content-specific-pd.md) — the general claim this finding bears on, with the studies behind it
 - [In one survey, coached teachers more often report sustained, followed-up professional development than non-coached peers, and more than 81% received at least 30 minutes of one-on-one coaching a week](sustained-coaching-contact-hours.md) — related
 - [OKAP percentile was not significantly correlated with program size, total months spent studying, weekly research hours overall, or weekly duty hours](null-correlations-program-size-duty-hours.md) — related
 - [More weekly hours spent studying for the OKAP correlates with higher OKAP percentile among ophthalmology residents](weekly-study-hours-correlate-okap-percentile.md) — related

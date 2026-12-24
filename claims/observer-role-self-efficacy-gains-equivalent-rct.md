@@ -43,7 +43,8 @@ In this trial of 28 health professionals (13 observers, 15 active participants),
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A systematic review of 15 healthcare simulation studies compares what active participants and observers learn](observer-vs-active-role-mostly-no-difference-kirkpatrick-1-2.md) — the general claim this finding bears on, with the studies behind it
 - [Knowledge gains in bowel preparation counselling did not differ significantly between directed observers and active participants in a small randomised interprofessional simulation trial](observer-role-knowledge-gains-equivalent-rct.md) — related
 - [Participants and faculty responded positively to the observer-inclusive simulation activity for bowel preparation counselling](observer-role-positive-perceptions-bowel-prep.md) — related

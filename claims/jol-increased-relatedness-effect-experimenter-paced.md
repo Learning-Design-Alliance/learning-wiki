@@ -44,11 +44,12 @@ Experiment 1, a 2×2×2 mixed design with 144 college students (analysis of the 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Belonging](../learner-variables/belonging.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Making JOLs is not a neutral act: metacognitive ratings reactively affect subsequent learning, so experiments need judgment-free conditions](jol-reactivity-requires-judgment-free-control-condition.md) — the general claim this finding bears on, with the studies behind it
 - [On mixed lists in Experiment 2, the increased relatedness effect was driven primarily by positive reactivity](jol-mixed-list-positive-reactivity-exp2.md) — related
 - [With self-paced study, the increased relatedness effect did not reach significance in Experiment 1](jol-reactivity-self-paced-nonsignificant.md) — related
 - [JOL reactivity is eliminated on pure lists of solely related or solely unrelated pairs](jol-reactivity-eliminated-pure-lists.md) — related

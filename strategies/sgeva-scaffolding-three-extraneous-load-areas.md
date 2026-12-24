@@ -39,7 +39,7 @@ Synthesized from the review of 38 SGEVA articles, this strategy organizes scaffo
 ## Claims
 
 - [Cognitive Overload Degrades Learning](../claims/cognitive-overload-degrades-learning.md) [+M]
-- [Clear Structure Improves Learning](../claims/clear-structure-improves-learning.md) [+M]
+- [Signals that mark how a material is organised give a small average learning gain in multimedia lessons, while in text they mainly change what is recalled and not how much](../claims/clear-structure-improves-learning.md) [+M]
 
 ## Related Strategies
 

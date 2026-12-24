@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Reading with marginal glosses is the most beneficial task condition for incidental vocabulary acquisition gains
-description: Reading with marginal glosses is the most beneficial task condition for incidental vocabulary acquisition gains
+title: "In one study of 125 ESL freshmen, as reported in a review, reading with marginal glosses gave the largest incidental vocabulary gains of four reading tasks"
+description: "In one study of 125 ESL freshmen, as reported in a review, reading with marginal glosses gave the largest incidental vocabulary gains of four reading tasks"
 id: marginal-glosses-most-beneficial-task
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-12-05
 sources:
   - id: zou-2019
     resource: "https://doi.org/10.5539/elt.v12n12p39"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Reading with marginal glosses is the most beneficial task condition for incidental vocabulary acquisition gains
+# In one study of 125 ESL freshmen, as reported in a review, reading with marginal glosses gave the largest incidental vocabulary gains of four reading tasks
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Among four reading tasks compared with 125 ESL freshmen, reading with no external aid showed the least efficiency for incidental vocabulary acquisition gains and marginal glosses the most. [→ Zou 2019](#zou-2019)
@@ -44,8 +43,9 @@ The review reports Xu's (2010) study of "125 ESL freshmen" reading a passage wit
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Earlier meta-analyses, as reported second-hand, find that glosses improve L2 vocabulary learning and that text-and-picture glosses outperform single-mode glosses](glossing-medium-large-effects-l2-vocabulary.md) — the general claim this finding bears on, with the studies behind it
 - [Participants incidentally acquired an average of 3.19 of 20 target words after reading two passages](incidental-acquisition-rate-3-of-20-words.md) — related
 - [Tasks with higher involvement load, involving search and evaluation, are conducive to better word retention, with marginal glosses efficient for incidental learning](involvement-load-tasks-improve-word-retention.md) — related
 - [Marginal glosses, dictionary use, and repeated occurrence of unknown words each positively affect incidental vocabulary learning](marginal-glosses-dictionary-recurrence-improve-incidental-learning.md) — related

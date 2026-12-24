@@ -62,6 +62,7 @@ T-test of mean differences (Table 2) between advising and non-advising groups fo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Comprehensive, integrated advising interventions improve progression, academic achievement, and postsecondary degree attainment for postsecondary students](comprehensive-integrated-advising-improves-persistence-and-degree-attainment.md) — the general claim this finding bears on, with the studies behind it
 - [At-risk business students who chose to come for midterm advising passed more often than those who did not (57.7% vs 33.3%), but the difference was not reliable once GPA and gender were controlled](advising-higher-pass-odds-at-risk-students.md) — possibly the same claim (merge candidate)

@@ -43,11 +43,14 @@ Replication of Experiment 3's materials and procedure with more experienced appr
 
 ## Discussion
 
-
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Pretraining learners on a system's key parts and terms before the main lesson improved knowledge and real-world transfer in one VR experiment, and is reported second-hand to improve learning in multimedia studies](pretraining-improves-transfer.md) — the general claim this finding bears on, with the studies behind it
+
+- [Part-task training produced an overall transfer cost relative to whole-task training](ptt-overall-transfer-cost.md) — the general claim this finding bears on, with the studies behind it
 - [Exp2 No Performance Benefit Experienced Learners](exp2-no-performance-benefit-experienced-learners.md)
 - [Isolated-interacting elements instruction yielded higher instructional efficiency for novices (Experiment 1)](exp1-instructional-efficiency-advantage.md) — related
 - [Novices in the isolated-interacting elements condition rated mental load lower across both phases (Experiment 1)](exp1-reduced-mental-load-novices.md) — related

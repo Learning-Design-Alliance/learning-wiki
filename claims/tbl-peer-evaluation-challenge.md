@@ -42,6 +42,18 @@ FGD participants questioned "how can we assess each other?" and one student note
 
 > "Students found peer evaluation as the most challenging aspect of the TBL."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students find the peer evaluation step of team-based learning hard or of little value?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 associational), `q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Jabeen Kauser 2026](https://doi.org/10.1186/s12909-026-09185-9) | q2 · associational · r1 | i? | this claim |
+| [Andrews-Dickert Rebecca 2024](https://doi.org/10.1186/s12909-024-06025-6) | q2 · causal · r1 | i? | [Peer evaluation was the least valued TBL component after the intervention, with students r](peer-evaluation-least-valued-tbl-component.md) (supports) |
+| [Ngoc Lan Duong Thi 2025](https://doi.org/10.1371/journal.pone.0323656) | q2 · causal · r1 | i? | [Students' self-rated attitudes toward team-based learning rose significantly from pre-test](tbl-improves-teamwork-attitudes-except-peer-assessment.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

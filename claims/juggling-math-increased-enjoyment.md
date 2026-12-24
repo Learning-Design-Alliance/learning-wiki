@@ -62,8 +62,9 @@ Table 4 reports post-intervention enjoyment of 7.0 (SD 2.5) in the intervention 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom physical activity breaks show strong evidence of improving positive academic emotions in university students](pa-breaks-positive-emotions-strong-evidence.md) — the general claim this finding bears on, with the studies behind it
 - [70% of children in the juggling-math group wanted to follow the program more often, compared with 20% in the sedentary control group](juggling-math-desire-repeat-lessons.md) — related
 - [Five weeks of integrated juggling-math lessons did not significantly improve multiplication memorization performance in 10- to 11-year-olds compared with sedentary practice of the same multiplication tables](juggling-math-no-multiplication-effect.md) — related
 - [Students using real programmable robots enjoyed learning more and found the material less difficult than control students](robot-learning-enjoyment-difficulty.md) — related

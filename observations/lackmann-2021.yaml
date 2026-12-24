@@ -1,0 +1,613 @@
+# Lackmann, Leger, Charland, Aube & Talbot (2021): the same 14-minute lesson as a classroom lecture
+# recording or as an animated infographic video, 26 people, one randomised laboratory experiment.
+# 
+# The engagement coefficients (Table 3) are for the lecture condition with the infographic as reference, so
+# they use the comparison lecture-vs-infographic; the learning results are worded the other way round and use
+# infographic-vs-lecture. Coefficients of condition over time are printed as a number times 10 to the minus 6;
+# the number is in `estimate` and the factor in `unit`. For arousal by skin conductance and performance the
+# text prints 110.22 where Table 4 prints 9.30, so that result is listed under not_yet_extracted.
+
+schema_version: 2
+study:
+  key: lackmann-2021
+  citation: Lackmann, S., Léger, P.-M., Charland, P., Aubé, C., & Talbot, J. (2021). The influence of video format
+    on engagement and performance in online learning. Brain Sciences, 11(2), 128.
+  doi: 10.3390/brainsci11020128
+  design:
+    family: randomized-controlled-trial
+    design_detail: Between-subject laboratory experiment with two conditions; subjects were randomly assigned to
+      one of two videos and tested before and straight after. The article does not call it a randomised controlled
+      trial.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: guo-video-style-engagement-findings
+  bearing: qualifies
+  anchor: lackmann-et-al-2021
+evidence_base:
+  unit: participants
+  size:
+    value: 26
+    unit: participants
+  population:
+    description: 16 men and 10 women from an institutional research panel at HEC Montréal, none of whom had taken
+      a university psychology class; people with a diagnosis such as epilepsy were excluded.
+    age:
+      unit: years
+      mean: 26.2
+      sd: 6.93
+  context:
+    setting: Usability laboratory in Montréal, one person at a time, wearing EEG and skin-conductance sensors; no
+      pausing or note-taking.
+  arms:
+  - id: infographic
+    description: 'Animated infographic video: a continuous flow of images, graphics and text with the professor''s
+      voice, no professor on screen. Nine men and three women.'
+    dose:
+      amount: 14
+      unit: minutes
+      detail: One viewing of a segment on Introduction to Organizational Behavior
+    delivery:
+      grouping: individual
+      role: other
+      basis: stated
+  - id: lecture-capture
+    description: Recording of the same professor giving the same content to a class, with the professor and some
+      students visible and no slides. Seven men and seven women.
+    dose:
+      amount: 14
+      unit: minutes
+      detail: One viewing of the same content
+    delivery:
+      grouping: individual
+      role: other
+      basis: stated
+comparisons:
+- id: lecture-vs-infographic
+  kind: between-groups
+  index_arm: lecture-capture
+  reference_arm: infographic
+  description: Lecture recording against infographic video, as Table 3 codes it (infographic as reference).
+- id: infographic-vs-lecture
+  kind: between-groups
+  index_arm: infographic
+  reference_arm: lecture-capture
+  description: Infographic video against lecture recording, as the learning results are worded.
+observations:
+- id: attention-mean
+  sample:
+    value: 26
+    unit: participants
+  comparison_ref: lecture-vs-infographic
+  outcome:
+    construct: Attention during the video
+    source_language: attention
+    measure: EEG cognitive engagement index (one-second averages, Mensia NeuroRT)
+    scale: index designed to range from 2 to 20
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: averaged over the 14-minute video
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.06
+    unit: unstandardised coefficient of condition (infographic is the reference)
+    p_value: '.81'
+    statistic: t = -0.23
+    model: Repeated-measures linear regression with random subject effects and autoregressive covariance (840 one-second
+      epochs per person)
+    interpretation: No difference on average.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: on average, there was no significant difference in attention between the conditions (β = −0.06,
+    Sig. = 0.81 > 0.05)
+  source_location: Table 3 and section 5.2
+- id: attention-over-time
+  sample:
+    value: 26
+    unit: participants
+  comparison_ref: lecture-vs-infographic
+  outcome:
+    construct: Attention during the video
+    source_language: attention
+    measure: EEG cognitive engagement index (one-second averages, Mensia NeuroRT)
+    scale: index designed to range from 2 to 20
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: change over the 14 minutes of the video
+  result:
+    measure_type: regression_coefficient
+    estimate: -44
+    unit: x 10^-6, unstandardised coefficient of condition over time as printed (infographic is the reference)
+    p_value: '.03'
+    statistic: t = -2.11
+    model: Repeated-measures linear regression with random subject effects and autoregressive covariance (840 one-second
+      epochs per person)
+    interpretation: Attention rose over time with the infographic video and fell with the lecture recording.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Section 5.5 says instead that attention "significantly decreased in both conditions" over
+    time; the two statements are not reconciled.
+  source_quote: there was a significant difference in the evolution of attention over time (β = −44 × 10−6, Sig.
+    = 0.03 < 0.05). While the attention of subjects in infographic condition increased, it decreased for those in
+    lecture condition.
+  source_location: Table 3 and section 5.2
+- id: arousal-eda-mean
+  sample:
+    value: 26
+    unit: participants
+  comparison_ref: lecture-vs-infographic
+  outcome:
+    construct: Arousal during the video (skin conductance)
+    source_language: arousal operationalized through mean EDA
+    measure: Electrodermal activity, one-second epochs
+    scale: skin conductance (transformation not stated for this measure)
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: averaged over the 14-minute video
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.24
+    unit: unstandardised coefficient of condition (infographic is the reference)
+    p_value: <.0001
+    statistic: t = 8.22
+    model: Repeated-measures linear regression with random subject effects and autoregressive covariance (840 one-second
+      epochs per person)
+    interpretation: Arousal was higher on average with the lecture recording.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: there was a significant difference between the two conditions (β = 0.24, Sig. ≤ 0.0001 < 0.05).
+    Subjects in the infographic condition had, on average, lower arousal than subjects in the lecture condition.
+  source_location: Table 3 and section 5.1
+- id: arousal-eda-over-time
+  sample:
+    value: 26
+    unit: participants
+  comparison_ref: lecture-vs-infographic
+  outcome:
+    construct: Arousal during the video (skin conductance)
+    source_language: arousal operationalized through mean EDA
+    measure: Electrodermal activity, one-second epochs
+    scale: skin conductance (transformation not stated for this measure)
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: change over the 14 minutes of the video
+  result:
+    measure_type: regression_coefficient
+    estimate: -60
+    unit: x 10^-6, unstandardised coefficient of condition over time as printed (infographic is the reference)
+    p_value: <.0001
+    statistic: t = -9.48
+    model: Repeated-measures linear regression with random subject effects and autoregressive covariance (840 one-second
+      epochs per person)
+    interpretation: Arousal fell in both conditions, faster with the lecture recording; the infographic was higher
+      from about 7 minutes.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: over time, the infographic video was able to incite significantly more arousal than the lecture
+    capture (β = −60 × 10−6, Sig. ≤ 0.0001 < 0.05).
+  source_location: Table 3 and section 5.1
+- id: valence-face-mean
+  sample:
+    value: 26
+    unit: participants
+  comparison_ref: lecture-vs-infographic
+  outcome:
+    construct: Emotional valence during the video (facial expression)
+    source_language: valence
+    measure: FaceReader automatic facial-expression analysis
+    scale: -1 to 1
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: averaged over the 14-minute video
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.19
+    unit: unstandardised coefficient of condition (infographic is the reference)
+    p_value: '.15'
+    statistic: t = -1.45
+    model: Repeated-measures linear regression with random subject effects and autoregressive covariance (840 one-second
+      epochs per person)
+    interpretation: No difference on average.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: on average, there was no significant difference in valence between the conditions (β = −0.19, Sig.
+    = 0.15 > 0.05)
+  source_location: Table 3 and section 5.1
+- id: valence-face-over-time
+  sample:
+    value: 26
+    unit: participants
+  comparison_ref: lecture-vs-infographic
+  outcome:
+    construct: Emotional valence during the video (facial expression)
+    source_language: valence
+    measure: FaceReader automatic facial-expression analysis
+    scale: -1 to 1
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: change over the 14 minutes of the video
+  result:
+    measure_type: regression_coefficient
+    estimate: 7.3
+    unit: x 10^-6, unstandardised coefficient of condition over time as printed (infographic is the reference)
+    p_value: <.0001
+    statistic: t = 4.97
+    model: Repeated-measures linear regression with random subject effects and autoregressive covariance (840 one-second
+      epochs per person)
+    interpretation: Valence rose over time with the lecture recording and fell with the infographic video.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: (β = 7.30 × 10−6, Sig.≤ 0.0001 < 0.05). Although valence of students who viewed the infographic
+    video decreased over time, it increased over time for those who viewed the lecture capture.
+  source_location: Table 3 and section 5.1
+- id: sam-valence-infographic
+  arm_ref: infographic
+  outcome:
+    construct: Self-reported pleasure
+    source_language: self-reported valence
+    measure: Self-Assessment Manikin (SAM), pleasure
+    scale: SAM pictorial scale
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: straight after the video
+  result:
+    measure_type: mean
+    estimate: 6.17
+    sd: 1.47
+    unit: SAM pleasure rating
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: infographic video (mean 6.17, STD 1.47) and lecture capture (mean 6.86, STD 1.66)
+  source_location: Section 5.1
+- id: sam-valence-lecture
+  arm_ref: lecture-capture
+  outcome:
+    construct: Self-reported pleasure
+    source_language: self-reported valence
+    measure: Self-Assessment Manikin (SAM), pleasure
+    scale: SAM pictorial scale
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: straight after the video
+  result:
+    measure_type: mean
+    estimate: 6.86
+    sd: 1.66
+    unit: SAM pleasure rating
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: infographic video (mean 6.17, STD 1.47) and lecture capture (mean 6.86, STD 1.66)
+  source_location: Section 5.1
+- id: sam-arousal-infographic
+  arm_ref: infographic
+  outcome:
+    construct: Self-reported arousal
+    source_language: self-reported arousal
+    measure: Self-Assessment Manikin (SAM), arousal
+    scale: SAM pictorial scale
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: straight after the video
+  result:
+    measure_type: mean
+    estimate: 5.42
+    sd: 1.62
+    unit: SAM arousal rating
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the infographic video (mean 5.42, STD 1.62) and the lecture capture (mean 4.79, STD 2.39)
+  source_location: Section 5.1
+- id: sam-arousal-lecture
+  arm_ref: lecture-capture
+  outcome:
+    construct: Self-reported arousal
+    source_language: self-reported arousal
+    measure: Self-Assessment Manikin (SAM), arousal
+    scale: SAM pictorial scale
+    direction: contextual
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: straight after the video
+  result:
+    measure_type: mean
+    estimate: 4.79
+    sd: 2.39
+    unit: SAM arousal rating
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the infographic video (mean 5.42, STD 1.62) and the lecture capture (mean 4.79, STD 2.39)
+  source_location: Section 5.1
+- id: learning-gain-overall
+  sample:
+    value: 26
+    unit: participants
+  comparison_ref: infographic-vs-lecture
+  outcome:
+    construct: Knowledge of the video content
+    source_language: learning performance
+    measure: 25-question multiple-choice test, the same questions before and after the video
+    scale: percent of questions correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: straight after the video
+  result:
+    measure_type: mean_difference
+    estimate: 6
+    unit: percent more gain from pre-test to post-test, as printed (the article does not say whether percentage
+      points)
+    p_value: '.20'
+    descriptives: Pre-test 51% correct (infographic) and 54% (lecture); post-test 3% better for the infographic
+      condition
+    model: Signed rank test on gains
+    interpretation: Not significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The condition sizes are not printed as totals; the article gives them by gender only.
+  source_quote: participants in the infographic condition performed 3% better overall and their performance increased
+    by 6% more. However, this overall difference between conditions was not significant (Sig. = 0.20 > 0.05).
+  source_location: Section 5.3
+- id: learning-gain-difficult-questions
+  sample:
+    value: 26
+    unit: participants
+  comparison_ref: infographic-vs-lecture
+  outcome:
+    construct: Knowledge tested by difficult questions
+    source_language: mastering difficult questions
+    measure: The six questions rated difficult by experts
+    scale: percent of difficult questions correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: straight after the video
+  result:
+    measure_type: other
+    p_value: '.04'
+    descriptives: Correctly answered difficult questions increased by 38% (infographic) and 18% (lecture)
+    model: Signed rank test
+    interpretation: Larger gain with the infographic video.
+    note: One of three question types tested; no correction for several tests is mentioned.
+  moderators:
+    reported:
+    - variable: question difficulty
+      relationship: The gain from the infographic video was significant on difficult questions but not over all
+        questions.
+      source_quote: Examination of the results of the different question types separately shows that there was a
+        significant difference in terms of mastering difficult questions
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: partial
+  observability_notes: The condition sizes are not printed as totals; the article gives them by gender only.
+  source_quote: there was a significant difference in terms of mastering difficult questions (Sig. = 0.04 < 0.05).
+    The number of correctly answered difficult questions increased by 38% in the infographic condition and only
+    by 18% in the lecture condition.
+  source_location: Section 5.3
+- id: valence-predicts-performance
+  sample:
+    value: 26
+    unit: participants
+  arm_ref:
+  - infographic
+  - lecture-capture
+  outcome:
+    construct: Knowledge of the video content
+    source_language: learning performance
+    measure: 25-question multiple-choice test, the same questions before and after the video
+    scale: percent of questions correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: straight after the video
+  result:
+    measure_type: regression_coefficient
+    estimate: 20.27
+    unit: percent correct per unit of mean facial valence (unstandardised, as printed)
+    p_value: '.03'
+    statistic: t = 2.25; adjusted R = 0.13
+    model: Multiple linear regression with condition as a control
+    interpretation: Higher valence went with higher performance, in both conditions.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The higher the valence, the higher the performance (adjusted R = 0.13, β = 20.27, Sig. = 0.03 <
+    0.05).
+  source_location: Section 5.4 and Table 4
+- id: sam-valence-performance
+  sample:
+    value: 26
+    unit: participants
+  arm_ref:
+  - infographic
+  - lecture-capture
+  outcome:
+    construct: Knowledge of the video content
+    source_language: learning performance
+    measure: 25-question multiple-choice test, the same questions before and after the video
+    scale: percent of questions correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: straight after the video
+  result:
+    measure_type: other
+    p_value: '.53'
+    model: Spearman correlation
+    interpretation: No significant correlation between self-reported valence and performance. The coefficient is
+      not printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: there was no significant correlation between explicit valence and learning outcomes (Sig. = 0.53
+    > 0.05).
+  source_location: Section 5.4 and Table 4
+- id: attention-squared-predicts-performance
+  sample:
+    value: 26
+    unit: participants
+  arm_ref:
+  - infographic
+  - lecture-capture
+  outcome:
+    construct: Knowledge of the video content
+    source_language: learning performance
+    measure: 25-question multiple-choice test, the same questions before and after the video
+    scale: percent of questions correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: straight after the video
+  result:
+    measure_type: regression_coefficient
+    estimate: -259.85
+    unit: percent correct per squared unit of mean attention (unstandardised, as printed)
+    p_value: '.04'
+    statistic: t = -2.11; linear term 889.34 (t = 2.09, p = .04); adjusted R = 0.07
+    model: Multiple linear regression with linear and squared attention and condition as a control
+    interpretation: Performance peaked at an attention index of around 5.53 and was lower above it.
+    note: Holds only for attention averaged over the first 500 s; there was no significant relationship over the
+      whole video.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The results suggest a quadratic relationship between attention and performance (Sig. = 0.04 < 0.05,
+    adjusted R = 0.07).
+  source_location: Section 5.5 and Table 4
+not_yet_extracted:
+- 'Arousal from facial expression: no difference on average (β = −0.02, p = 0.26), a difference over time (β = −5
+  × 10−6, p < 0.0001).'
+- 'Variability of skin conductance: average β = −0.004, p = 0.58; over time β = 2.4 × 10−6, p = 0.02.'
+- 'Mean skin conductance in the first 5 minutes and performance: the text prints β = 110.22 (p = 0.04), Table 4
+  prints 9.30 (p = 0.04).'
+- 'Facial arousal (mean and SD) and performance: β = 123.62 and 110.22, one-tailed.'
+- 'Tests of the SAM ratings between conditions: valence p = 0.24, arousal p = 0.53.'
+- Pre-test equivalence (p = 0.68 overall) and the pre-to-post gain in both conditions together (p = 0.04).

@@ -43,6 +43,7 @@ Mann-Whitney comparison of score increments in the RCT: total score 35 marks (IQ
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across trials of community nurse training, hybrid programmes show a larger effect on nurses' skills than onsite programmes, each compared with its own control group](hybrid-training-larger-skill-effects-than-onsite.md) — the general claim this finding bears on, with the studies behind it
 - [Post-test theory, practical and total scores improved significantly over pre-test in both blended learning and face-to-face arms for emergency airway management training](bl-and-f2fl-significant-pre-post-gains-airway-training.md) — related

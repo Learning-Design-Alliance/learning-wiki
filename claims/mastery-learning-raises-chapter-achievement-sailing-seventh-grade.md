@@ -44,8 +44,9 @@ In the randomised experiment, mastery students' average level of 9.85 "was more 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Adding illustrations to a sailing text shows no detectable effect on seventh graders' learning rate](labelled-illustrations-no-effect-learning-rate-sailing-text.md) — related
 - [Group-paced mastery learning takes almost twice as much learning time as nonmastery learning of the same chapters](mastery-learning-almost-doubles-learning-time-four-chapters.md) — related
 - [Seventh graders under mastery conditions learn more items per hour than classmates under nonmastery conditions](mastery-learning-more-items-per-hour-sailing-seventh-grade.md) — related

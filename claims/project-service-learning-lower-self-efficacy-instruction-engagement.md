@@ -81,8 +81,11 @@ Same scale and groups: "the classroom management factor had a negligible group e
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Perceived professional learning scores rose significantly from pre-test to post-test in four of six IMAPS-AFD-FI dimensions in the experimental group after service learning](sl-improves-professional-learning-pete.md) — the general claim this finding bears on, with the studies behind it
+
+- [First graders in classes with an inquiry-based final project reported higher self-efficacy for real-world problem solving and a more inquiry-oriented view of learning than control classes](inquiry-final-project-real-world-inquiry-mindset.md) — the general claim this finding bears on, with the studies behind it
 - [Project Service Learning General Pedagogical Knowledge Student Teachers](project-service-learning-general-pedagogical-knowledge-student-teachers.md)
 - [Student-teachers describe a school-based service-learning project as making university theory concrete through use with pupils](student-teachers-report-project-service-learning-links-theory-practice.md) — related
 - [A 6-month school-based leadership training and service learning programme did not significantly improve overall self-esteem or self-efficacy among secondary school adolescents](leadership-training-programme-no-overall-self-esteem-self-efficacy-gain.md) — related

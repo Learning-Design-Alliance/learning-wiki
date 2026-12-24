@@ -43,8 +43,9 @@ Single-factor between-subjects experiment with 90 undergraduates randomly assign
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Several meta-analyses broadly agree that whether learner control helps depends on what learners control and under which conditions](learner-control-pace-versus-pedagogical.md) — the general claim this finding bears on, with the studies behind it
 
 - [Strategy guidance yields better delayed recall performance and higher delayed-recall efficiency than continuous presentation](strategy-guidance-beats-continuous-presentation-delayed.md)
 - [Strategy guidance yields better immediate recall and comprehension and higher efficiency than continuous presentation without learner control](strategy-guidance-beats-continuous-presentation-immediate.md) — related

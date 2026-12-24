@@ -45,6 +45,6 @@ LSD post-hoc comparison between the collaborative planning (CP, adjusted M = 16.
 
 
 ## Related Claims
-- [Pre-task planning, whether individual or collaborative, with or without teacher feedback, improves structural organization and clarity of argumentative essays relative to no planning](pre-task-planning-improves-essay-organization.md) — related
+- [In one randomised study of 120 Iranian EFL learners, writing scores differed greatly across four kinds of pre-task planning and no planning](pre-task-planning-improves-essay-organization.md) — related
 - [Feedback-mediated planning groups (FMIP and FMCP) outperform non-feedback planning groups, and do not differ significantly from each other](teacher-feedback-during-planning-boosts-essay-quality.md) — related
 - [Pretest scores strongly predict posttest essay performance in the planning experiment](pretest-covariate-strong-effect-essay-posttest.md) — related

@@ -61,6 +61,20 @@ Stepwise backward model selection on exam points retained only treatment, test a
 
 > "None of the interactions were retained in the final model, demonstrating that, contrary to our expectations, the intervention did not differentially help women (hypothesis 6, Supplemental Figure S3) or students who are highly trait anxious (hypothesis 7)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does reframing exam nerves as helpful, or writing worries down first, raise exam scores?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 quant-synthesis), `q2`–`q4`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Harris Rebecca B. 2019](https://doi.org/10.1187/cbe.18-05-0083) | q2 · causal · r2 | i? | this claim |
+| [Thormodsæter 2026](https://doi.org/10.1187/cbe.25-04-0055) | q3 · causal · r2 | i? | [The cognitive reappraisal intervention failed to reduce test anxiety or improve performanc](reappraisal-intervention-failed-replication.md) (counts against) |
+| [Jamieson Jeremy P. 2010](https://doi.org/10.1016/j.jesp.2009.08.015) | q3 · causal · r1 | i? | [Reappraisal of arousal improved math but not verbal performance, a section-specific effect](reappraisal-effect-limited-to-math-section.md) (qualifies) |
+| [Ramirez and Beilock 2011](https://doi.org/10.1126/science.1199427) | q3 · causal · r2 | i2 · medium effect, d=0.57 | [Brief expressive writing before an exam can raise test-anxious students' scores, but acros](expressive-writing-improves-exam-performance.md) (qualifies) |
+| [O'Meara and Lovett 2026](https://doi.org/10.1080/10615806.2025.2552857) | q4 · quant-synthesis · r3 | i0 · negligible effect, r=.06 (n.s.) on performance after outlier removal; r=−.05/−.10 on anxiety | [Brief expressive writing before an exam can raise test-anxious students' scores, but acros](expressive-writing-improves-exam-performance.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

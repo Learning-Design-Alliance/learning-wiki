@@ -43,11 +43,14 @@ Meta-analysis pooling the simplified English accommodation effects found "simpli
 
 ## Discussion
 
-
 ## Learner Variables
 - [English-Learner Status](../learner-variables/english-learner-status.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Greater linguistic complexity increases the difficulty of English-language math items for ELLs compared to non-ELLs of equivalent math proficiency](linguistic-complexity-increases-ell-math-item-difficulty.md) — the general claim this finding bears on, with the studies behind it
+
+- [Linguistic simplification of math word problems can improve performance, particularly among English language learners and students from low-socioeconomic backgrounds](linguistic-simplification-improves-math-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Test accommodations for ELLs do not threaten the validity of inferences based on native English speakers' scores](accommodations-ell-validity-native-speakers-null.md) — related
 - [Test accommodations for ELLs show no statistically significant overall effect on performance across large-scale assessments](ell-test-accommodations-overall-ineffective.md) — a broader claim this one bears on
 - [English dictionaries or glossaries are the only accommodation with a statistically significant positive effect on ELLs' performance, albeit a small one](english-dictionaries-glossaries-small-positive-effect-ells.md) — related

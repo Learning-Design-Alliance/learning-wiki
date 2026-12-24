@@ -60,6 +60,21 @@ The same quasi-experimental study's 126 control students, who worked in traditio
 
 > "within the control group, there was a signiﬁcant reduction ( p < 0.05) between the pre-test and post-test scores, in the total score and factors 1 (self-assertion skills) and 3 (imparting information skills) of the CHSEA."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does cooperative learning improve learners' social and teamwork skills?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (6 causal), `q2`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Mendo-Lázaro S 2018](https://doi.org/10.3389/fpsyg.2018.01536) | q2 / q3 · causal · r2 | i2; i?; i3 | this claim; [Students who worked cooperatively for a full academic year reported greater gains in teamw](cooperative-learning-duration-continuity-effect.md) (qualifies) |
+| [Premo Joshua 2018](https://doi.org/10.1187/cbe.17-08-0176) | q3 · causal · r2 | i? | [Prosocial behavior grew over the intervention in cooperative-learning classrooms but not i](prosocial-behavior-grows-only-in-intervention.md) (supports) |
+| [Zagni 2026](https://doi.org/10.1111/bjep.70102) | q3 · causal · r2 | i? | [A structured, tech-supported Cooperative Learning intervention produced greater improvemen](tech-supported-cl-increases-observed-cooperative-behaviour.md) (supports) |
+| [Feng Wanyun 2026](https://doi.org/10.3389/fpubh.2026.1829856) | q3 · causal · r3 | i? | [Cooperative learning swimming teaching produced the best social adaptability outcomes, esp](cooperative-learning-swimming-social-adaptability.md) (supports) |
+| [Gerry Stahl 2013](https://doi.org/10.1007/s11412-013-9171-6) | q2 · causal · r? | i? | [Sharing one computer with three mice and interdependent roles is reported to have enhanced](kindergarten-triads-shared-computer-social-skills.md) (supports) |
+| [Daniel Tan Lei Shek 2022](https://doi.org/10.3390/ijerph19084832) | q3 · causal · r2 | i? | [Interpersonal relations of experimental students were not enhanced despite cooperative lea](gift-interpersonal-relations-not-enhanced.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

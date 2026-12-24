@@ -43,8 +43,9 @@ Usability testing of a prototype by one group of users before and after improvem
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students rated a user-centred redesign prototype of a university information system about 6 points more usable than the current system, though still below the acceptable level](ucd-redesign-significant-sus-improvement-ais.md) — the general claim this finding bears on, with the studies behind it
 - [More Users Completed Food Waste Platform Tasks By Ideal Path After Redesign](more-users-completed-food-waste-platform-tasks-by-ideal-path-after-redesign.md)
 - [Fixing Half Completed Task Lowered Time Based Efficiency Food Waste Platform](fixing-half-completed-task-lowered-time-based-efficiency-food-waste-platform.md)
 - [Redesigning an online learning platform significantly increased overall System Usability Scale scores from 42 to 78](redesign-sus-42-to-78.md) — related

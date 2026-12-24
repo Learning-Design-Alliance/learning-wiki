@@ -142,7 +142,7 @@ These models feed three uses that benefit learners directly: **automated feedbac
 
 ## The evidence by question
 
-- *Does flagging at-risk learners from their data and intervening on the flag improve grades, retention or completion?* [AI-powered predictive analytics improves academic performance by enabling early identification of at-risk students and timely intervention](../claims/ai-predictive-analytics-improves-academic-performance.md) [+M]
+- *Does flagging at-risk learners from their data and intervening on the flag improve grades, retention or completion?* [AI models can flag at-risk students early, according to a narrative review that does not show whether acting on the flags improves performance](../claims/ai-predictive-analytics-improves-academic-performance.md) [+M]
 - *Can models built from attendance, grades and interaction data tell which learners are at risk, early enough to act, and do they hold up in a new term or institution?* Attendance, behavior, and course performance (the ABC indicators) reliably predict which secondary students are at risk of dropping out [+M]
 - *Are at-risk predictions equally accurate for every student group, and do fairness fixes close the gap?* [Both prior performance flags and the machine learning algorithm are less accurate when predicting outcomes for students who are Black](../claims/ews-and-algorithm-less-accurate-black-students.md) [~M]
 

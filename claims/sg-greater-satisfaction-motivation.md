@@ -62,9 +62,10 @@ Secondary outcome from the same trial's end-of-session Likert questionnaire; the
 
 ## Discussion
 
-
 ## Related Claims
-- [Adding instructor-standardized debriefing to a serious-game session did not improve learning efficacy beyond traditional teaching in this trial](sg-debriefing-no-added-efficacy.md) — related
+
+- [Game-based learning in primary and early secondary STEM education shows moderate positive effects on cognition, motivation, and behaviour compared to traditional classrooms](games-stem-moderate-positive-effects-cognition-motivation-behaviour.md) — the general claim this finding bears on, with the studies behind it
+- [A serious-game session followed by a debriefing gave nursing students learning results similar to traditional teaching; the trial did not test the debriefing separately](sg-debriefing-no-added-efficacy.md) — related
 - [Serious-game simulation and traditional teaching produce no significant immediate difference in script concordance test scores for detecting patient deterioration in nursing students](sg-vs-tt-no-immediate-sct-difference.md) — related
 - [No significant difference in deterioration-detection clinical reasoning between serious-game and traditional teaching groups persists one month after training](sg-vs-tt-no-one-month-sct-difference.md) — related
 - [Both serious-game and traditional-teaching groups similarly expect positive professional impact, with no significant difference between groups](sg-tt-no-professional-impact-difference.md) — related

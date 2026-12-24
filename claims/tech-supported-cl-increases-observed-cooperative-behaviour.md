@@ -43,8 +43,9 @@ Linear mixed-effects model on the normalized cooperation index of 577 students i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cooperative learning techniques in university classrooms improve teamwork social skills overall, while students in traditionally organised group work significantly decline in total score, self-assertion and imparting information](cooperative-learning-improves-teamwork-social-skills-university.md) — the general claim this finding bears on, with the studies behind it
 - [Cooperative behaviour increased significantly from Time 1 to Time 2 across all students, while the main effect of group and the age effects were non-significant.](cooperation-increased-over-school-year-both-groups.md) — related
 - [Both groups improved in cooperative behaviour over the school year, but the intervention group improved more and significantly outscored the control group only at post-test.](cl-group-greater-cooperation-gains-than-control.md) — possibly the same claim (merge candidate)
 - [Positive interdependence and individual accountability within Cooperative Learning structures support active participation and student self-management](cl-pe-team-participation-elements.md) — a broader claim this one bears on

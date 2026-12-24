@@ -64,6 +64,8 @@ From the same QAS analysis, two of the seven macro-areas, didactic material deve
 Problems in the article itself, found on checking this page against it: Table 1 contradicts the text: control-group changes called non-significant are large against their printed SDs (study tests −2, SD 0.88, n = 50), and the two 'non-significant' interactions (didactic material, attitude to school) would be clearly significant from the printed changes. The methods also say a higher QAS score means an inappropriate approach to study, the opposite of how results are read.
 
 ## Related Claims
+
+- [Classroom physical activity breaks show strong evidence of improving positive academic emotions in university students](pa-breaks-positive-emotions-strong-evidence.md) — the general claim this finding bears on, with the studies behind it
 - [No significant intervention effect of classroom-based activity breaks was found for didactic material development and attitude towards school](active-breaks-null-didactic-material-attitude.md) — possibly the same claim (merge candidate)
 - [In-classroom physical activity breaks show no significant effect on children's test anxiety](icpab-no-effect-test-anxiety.md) — related
 - [In-classroom physical activity breaks show no significant pooled gains in children's executive function or attention](icpab-no-effect-cognition.md) — related

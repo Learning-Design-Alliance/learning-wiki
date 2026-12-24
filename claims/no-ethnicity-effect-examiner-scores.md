@@ -44,8 +44,9 @@ GLM GEE analysis of scores across three performances and three measures found no
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Blind versus open grading shows no significant ethnic bias in university exam grades](no-ethnic-bias-blind-grading-quasi-experiment.md) — the general claim this finding bears on, with the studies behind it
 - [Examiners' memories of performances showed no stereotype bias: recognition rates for real stereotype-inconsistent and invented stereotype-consistent statements did not differ between groups recalling an Asian vs a white student](no-ethnicity-effect-examiner-memory.md) — related
 - [Student ethnicity had no influence on the focus of examiners' feedback, with both Asian and white students receiving more communication-focused than knowledge-focused comments](no-ethnicity-effect-feedback-focus.md) — related
 - [Student ethnicity had no influence on the valence of examiners' feedback, with all performances receiving more negative than positive feedback](no-ethnicity-effect-feedback-valence.md) — related

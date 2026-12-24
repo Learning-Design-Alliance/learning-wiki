@@ -44,11 +44,12 @@ Linear mixed model analysis of pretest–posttest HOTS scores in a quasi-experim
 
 ## Discussion
 
-
 ## Learner Variables
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [In one experiment, undergraduates recreated circuits slightly better after first-person than third-person demonstration videos](first-person-recording-angle-performance-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Adding fixed-camera video to smart-glasses first-person-view video brought no significant further gain in students' self-rated self-efficacy, higher-order thinking or reflective thinking](hybrid-no-additional-benefit-over-fpv.md) — related
 - [Students perceive first-person-view and hybrid video as more useful for following surgical steps and relating theory to practice](qualitative-fpv-video-perceived-usefulness.md) — related
 - [Self-rated reflective thinking rose after sinus lift video training but did not differ significantly between video formats](reflective-thinking-no-video-format-differences.md) — related

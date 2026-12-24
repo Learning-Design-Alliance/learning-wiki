@@ -34,7 +34,7 @@ Puppet shows for emotional exploration use puppets to enact situations that prov
 
 The strategy's leverage is entirely in the distance. Emotional competence in early childhood — recognizing emotions, naming them, and knowing what to do about them — predicts social functioning and later school adjustment, and it is teachable [SEL programs improve social emotional skills](../claims/sel-programs-improve-social-emotional-skills.md) [+S], with effects that hold up at follow-up [Social-emotional learning benefits persist at follow-up](../claims/sel-benefits-persist-follow-up.md) [+M]. But direct instruction about a young child's own recent distress runs into exactly the state that makes discussion hardest. Displacing the situation onto a character means the analysis can happen while the child is calm.
 
-The active ingredients are the ones shared with any effective SEL work rather than anything specific to puppets: explicit emotion vocabulary, a worked example of a response, and rehearsal [Feelings Vocabulary](../elements/feelings-vocabulary.md). The puppet supplies the model — the child watches a character handle the situation and can copy it [Building Empathy Improves Intergroup Attitudes](../claims/building-empathy-improves-intergroup-attitudes.md) [+M] — and it supplies safety. Note that the evidence supports the SEL curriculum content; puppets as the delivery vehicle for it are a plausible and widely used medium rather than a separately tested variable [~W].
+The active ingredients are the ones shared with any effective SEL work rather than anything specific to puppets: explicit emotion vocabulary, a worked example of a response, and rehearsal [Feelings Vocabulary](../elements/feelings-vocabulary.md). The puppet supplies the model — the child watches a character handle the situation and can copy it [Inducing empathy or teaching perspective-taking improves self-reported attitudes toward outgroups in several experiments, though publication bias and mostly light-touch tests leave the usual size of the effect uncertain](../claims/building-empathy-improves-intergroup-attitudes.md) [+M] — and it supplies safety. Note that the evidence supports the SEL curriculum content; puppets as the delivery vehicle for it are a plausible and widely used medium rather than a separately tested variable [~W].
 
 ### Context
 #### Requirements
@@ -73,7 +73,7 @@ The active ingredients are the ones shared with any effective SEL work rather th
 ### Target Learning Goals
 - Emotion vocabulary: words for internal states, and the ability to use them
 - Emotion recognition in others, from face, voice, and situation
-- Perspective-taking: understanding that another person feels differently about the same event [Building Empathy Improves Intergroup Attitudes](../claims/building-empathy-improves-intergroup-attitudes.md) [+M]
+- Perspective-taking: understanding that another person feels differently about the same event [Inducing empathy or teaching perspective-taking improves self-reported attitudes toward outgroups in several experiments, though publication bias and mostly light-touch tests leave the usual size of the effect uncertain](../claims/building-empathy-improves-intergroup-attitudes.md) [+M]
 - A repertoire of responses — what you can do when you feel this way
 - Prosocial behaviour and peer relationships [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](../claims/sel-programs-improve-behavior-and-achievement.md) [+S]
 

@@ -62,8 +62,9 @@ The two-way ANOVA's learning material × educational background interaction reac
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Narrative texts are better recalled and comprehended than expository texts, with an average advantage of just over half a standard deviation](narrative-advantage-over-expository-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 
 - [Text cohesion interacts with background knowledge: low-knowledge readers benefit from high cohesion, high-knowledge readers from low cohesion (reverse cohesion effect)](reverse-cohesion-effect-background-knowledge.md)
 - [Tentative, mostly non-significant evidence suggests narrative materials raise engagement-related and cognitive load ratings more for non-STEM-background students, and expository materials for STEM-background students](learning-mechanisms-moderated-by-educational-background.md) — possibly the same claim (merge candidate)

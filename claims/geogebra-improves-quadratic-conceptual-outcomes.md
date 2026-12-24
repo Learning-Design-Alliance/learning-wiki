@@ -82,8 +82,9 @@ Percentage-correct analysis of outcome 3 items, shifting rules of the parent fun
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students in intact classes taught with GeoGebra-supported instruction scored higher in geometry achievement than conventionally taught classes, with a small difference](geogebra-instruction-higher-geometry-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [GeoGebra instruction with guided discovery worksheets produced significantly higher quadratic functions achievement than textbook-based instruction in a randomized pretest-posttest experiment](geogebra-guided-discovery-quadratic-achievement-gain.md) — a broader claim this one bears on
 - [Experimental group students reached three of four quadratic functions acquisitions at the .75 criterion level while control students reached none, and neither group reached the fourth acquisition](geogebra-group-reached-three-of-four-acquisitions.md) — possibly the same claim (merge candidate)
 - [GeoGebra-integrated instruction produced significantly higher Grade 9 post-test achievement in quadratic functions than traditional chalk-and-talk instruction](geogebra-instruction-improves-quadratic-achievement.md) — related

@@ -63,8 +63,9 @@ Wilcoxon signed-rank within-group pre–post tests in both IVR subgroups found n
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation and immersive technology interventions show a moderate, statistically significant positive effect on self-reported empathy in healthcare learners (pooled SMD = 0.43)](simulation-immersive-tech-moderate-empathy-effect.md) — the general claim this finding bears on, with the studies behind it
 - [IVR plus guided reflection showed no between-group post-intervention differences on primary IRI outcomes among students without prior clinical experience](ivr-primary-outcomes-inexperienced-null-between-group.md) — related
 - [Perspective-taking outcomes diverged between the two completers: a statistically reliable increase for Steve and a statistically reliable decrease for Aron.](street-temptations-perspective-taking-divergent-routes.md) — related
 - [Social work students in a class using a 15-minute immersive VR home-visit scenario rated their perspective-taking higher afterwards than students in a class reading the same case as text](vr-training-greater-perspective-taking-gains.md) — related

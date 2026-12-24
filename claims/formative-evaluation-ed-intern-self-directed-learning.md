@@ -63,11 +63,12 @@ The same post-internship SRSSDL administration. Table 5 reports the interpersona
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Sixth graders given formative self- or peer-assessment reported better self-regulation at posttest, and the gains persisted after the transition to secondary education](formative-assessment-self-regulation-gains-persist-transition.md) — the general claim this finding bears on, with the studies behind it
 - [SDL improvement held in learning motivation, planning and implementation, and self-management, but not in interpersonal communication](sdl-dimensions-mixed-oamas.md) — possibly the same claim (merge candidate)
 - [PBL-FC teaching raises all five self-directed learning sub-dimensions (learning awareness, strategies, behavior, evaluation, interpersonal relationships) relative to traditional teaching](pbl-fc-raises-all-sdl-subdimensions.md) — related
 - [Hemodialysis nurses trained with a flipped classroom rated their self-directed learning higher than nurses taught by lecture, on self-management, motivation, learning plans and active learning](fc-improves-self-learning-ability-hemodialysis-nurses.md) — related

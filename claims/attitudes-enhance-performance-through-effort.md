@@ -62,6 +62,6 @@ The review reports, citing Hemmings and Kay (2010) with Australian secondary stu
 ## Related Claims
 - [The effect of feedback valence on expected effort required is fully mediated by self-efficacy (Experiments 1 and 2) and threat (Experiment 1)](feedback-effort-mediated-by-self-efficacy-threat.md) — related
 - [Feedback valence had no significant effect on willingness to invest effort in four experiments, but had indirect effects pointing in opposite directions, via threat and via challenge (Experiments 1 and 2) or self-efficacy (Experiment 4)](feedback-willingness-indirect-challenge-threat.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [The relationship between invested mental effort and self-assessed understanding is weak and inconsistent, with most correlations non-significant and mixed directions](effort-understanding-weak-inconsistent-relationship.md) — related
 - [Utility-value interventions enhance perceived utility value, engagement, performance, and persistence in introductory college science courses](uvi-improve-engagement-performance-persistence.md) — related

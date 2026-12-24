@@ -43,8 +43,9 @@ Narrative review of physics education research on N3L difficulties. The article 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A theoretical review of earlier behavioural and brain-imaging work argues that learning science suppresses earlier intuitions rather than replacing them](alternative-conceptions-persist-coexist.md) — the general claim this finding bears on, with the studies behind it
 - [Action-reaction language for Newton's third law implies causality and can mislead learners](action-reaction-language-implies-causality.md) — related
 - [Novices focus on dominant surface features such as mass or velocity when comparing interaction-force magnitudes](dominant-surface-features-drive-n3l-errors.md) — a narrower finding that bears on this claim
 - [Students in computer-based inquiry environments still held misconceptions about force and energy after instruction](persistent-misconceptions-computer-based-ibl.md) — a broader claim this one bears on

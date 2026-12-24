@@ -46,6 +46,8 @@ Quasi-experimental pretest-posttest control group study with 62 students (35 exp
 Problems in the article itself, found on checking this page against it: The text gives p < .005 for F(1, 60) = 7.292, while Table 3 gives .009.
 
 ## Related Claims
+
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [University students in a blended learning German course showed significantly greater motivation gains than students in a traditional face-to-face course](blended-learning-greater-german-motivation-gains.md) — related
 - [Students in a blended university elective music course scored higher on the course achievement test than students taught face to face](blended-music-course-higher-achievement-than-ftf.md) — related
 - [Saudi EFL preparatory students taught through a blended e-learning approach for 8 weeks outperformed a traditionally taught control group on an achievement test](blended-elearning-outperforms-traditional-efl-preparatory.md) — related

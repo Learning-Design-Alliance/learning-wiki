@@ -63,8 +63,9 @@ Effect-size analysis of the same pairwise contrast in the same study: Cohen's d 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Active learning produced greater short-term knowledge gains than Gamified instruction (Cohen's d = 1.03)](active-gains-exceed-gamified-short-term.md) — related
 - [Short-term knowledge gains did not differ significantly between Passive and Gamified instruction](passive-gamified-no-significant-difference.md) — related
 - [Short-term knowledge gains differed significantly across Passive, Active, and Gamified instructional conditions in a first-year podiatric medical microbiology course](anova-significant-gain-differences-three-methods.md) — a broader claim this one bears on

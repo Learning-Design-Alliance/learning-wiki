@@ -62,8 +62,9 @@ The same Experiment 1 multiple-choice analysis showed a main effect of prior kno
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Organized texts are better remembered when readers are aware of their structure, and high-level information is more likely to be recalled than details](organized-text-high-structure-recall-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Prior knowledge and text coherence interacted on the keyword sorting task: only high-knowledge readers of the low-coherence text and low-knowledge readers of the high-coherence text improved from pretest to posttest](prior-knowledge-coherence-interaction-keyword-sorting.md) — related
 - [Text cohesion interacts with background knowledge: low-knowledge readers benefit from high cohesion, high-knowledge readers from low cohesion (reverse cohesion effect)](reverse-cohesion-effect-background-knowledge.md) — related
 - [Participants spent more time per word reading the low-coherence text than the high-coherence text](low-coherence-text-longer-reading-times.md) — related

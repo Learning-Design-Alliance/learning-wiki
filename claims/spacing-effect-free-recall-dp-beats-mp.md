@@ -45,8 +45,9 @@ A free recall experiment with 24 Loyola University students; items presented onc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Learners accurately judge that twice-presented items are more likely to be recalled than once-presented items](accurate-jol-repetition-benefit.md) — related
 - [First-grade children show the typical spacing effect in free recall with the same picture procedures](first-graders-spacing-effect-free-recall.md) — a narrower finding that bears on this claim
 - [Learners' predictions of recall miss the benefit of spacing: they rated massed items no lower than distributed items, although they recalled massed items worse](judgments-overconfidence-massed-items.md) — related
@@ -57,4 +58,4 @@ A free recall experiment with 24 Loyola University students; items presented onc
 - [Preschool children do not exhibit a spacing effect in free recall, although they benefit from repetition](preschoolers-no-spacing-effect-free-recall.md) — reports the opposite
 - [Distributing drill repetitions in time gives better learning results than making many repetitions in succession](distributed-drill-repetitions-better-than-succession.md) — a narrower finding that bears on this claim
 - [The SAM spacing model is presented as predicting the Ross–Landauer finding of no spacing effect for recall of at least one of two different items each presented once](sam-model-predicts-ross-landauer-or-finding.md) — related
-- [Distributed presentation yields better recall than both clustered and massed presentation, while clustered is no better than massed, for children and adults alike](distributed-beats-clustered-and-massed.md) — a narrower finding that bears on this claim
+- [In one laboratory word-recall experiment, presenting words in a few long clusters gave no detectable advantage over massing them](distributed-beats-clustered-and-massed.md) — a narrower finding that bears on this claim

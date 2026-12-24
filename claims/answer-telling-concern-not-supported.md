@@ -45,7 +45,7 @@ Analysis of the 10 remaining element-free conversations, in which a recurring pa
 
 
 ## Related Claims
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — a broader claim this one bears on
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — a broader claim this one bears on
 - [Groups whose scores increased and decreased from Q1 to Q1AD started with similar Q1 scores but differed significantly on the matched-pair question Q2](increase-decrease-groups-differ-on-matched-pair-q2.md) — related
 - [Revision of ideas distinguishes conversations linked to performance increases: 85% of increase conversations included revision versus 26% of decrease/same conversations](revision-element-distinguishes-increase-conversations.md) — related
 - [Dyad composition shifts toward both-correct after peer instruction, including among initially both-incorrect dyads](dyad-composition-shifts-toward-correct.md) — related

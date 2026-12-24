@@ -45,6 +45,7 @@ Comparison of three consecutive Physics 420 classes (N=12 traditional, N=24 modi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations](tutorials-beat-traditional-recitations.md) — the general claim this finding bears on, with the studies behind it
 - [A curriculum combining interactive lectures and homework using the PhET Photoelectric Effect simulation produced much greater learning than traditional or tutorial-supplemented instruction](phet-photoelectric-curriculum-exam-gains.md) — related

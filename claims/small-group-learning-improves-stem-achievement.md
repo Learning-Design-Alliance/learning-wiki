@@ -84,6 +84,23 @@ This meta-analysis pooled studies conducted or published from January 2010 to Ju
 
 > "Collab groups 67 0.5216 0.0952 <.0001 [0.3349, 0.7082]"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do undergraduates in science, technology, engineering and maths courses learn more when they work in small groups than in lectures or alone?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **8 distinct studies** (4 quant-synthesis, 4 causal), `q2`–`q4`, 4 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Springer et al. 1999](https://doi.org/10.3102/00346543069001021) | q4 · quant-synthesis · r2 | i2 · medium effect, d=0.51 | this claim |
+| [Kalaian et al. 2018](https://doi.org/10.21061/jte.v29i2.a.2) | q3 · quant-synthesis · r2 | i2 · medium effect, d = 0.45 | this claim |
+| [Xu et al. 2025](https://doi.org/10.1101/2025.06.01.657285) | q4 · quant-synthesis · r3 | i2 · medium effect, g = 0.5216 | this claim |
+| [Gaudet Andrew D. 2010](https://doi.org/10.1371/journal.pone.0015821) | q2 · causal · r1 | i? | [Students in small-group learning sections earned higher final exam class averages than stu](sgl-higher-final-exam-averages-biology.md) (supports) |
+| Tawfik A. Saleh 2011 | q2 · causal · r1 | i? | [The cooperative group scored significantly higher than the individualistic group on the fi](cooperative-group-higher-final-exam-chemistry-lab.md) (supports) |
+| [Linton Debra L. 2014](https://doi.org/10.1187/cbe.13-10-0201) | q2 · causal · r2 | i? | [In a nonmajors biology course, the section doing active-learning exercises in cooperative ](cooperative-groups-outperform-individual-on-essay-questions.md) (qualifies) |
+| Blosser 1993 | q2 · causal · r? | i? | [Science-classroom studies of cooperative learning show mixed results, with several null or](cooperative-learning-science-studies-mixed.md) (qualifies) |
+| [Romero 2009](https://doi.org/10.25675/3.022543) | q3 · quant-synthesis · r2 | i1 · small effect by the wiki's bands, g = .308 | [Science-classroom studies of cooperative learning show mixed results, with several null or](cooperative-learning-science-studies-mixed.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 **Structure is the likely moderator.** The literature on [cooperative learning](../patterns/cooperative-learning.md) and [collaborative learning](../patterns/collaborative-learning.md) consistently suggests that achievement gains depend on how groups are organized — positive interdependence, individual accountability, and explicit roles — rather than on grouping per se. Unstructured group work can produce unequal participation and no better outcomes than individual study; the claim should therefore be read as "structured small group learning," not "putting students in groups."

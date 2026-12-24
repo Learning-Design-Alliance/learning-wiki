@@ -62,8 +62,9 @@ On the standardized, computer tablet-based MEFS, "there was no evidence of an ad
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Most studies of mindfulness activities with preschool children report some gain in self-regulation or executive function, though about a third of the outcomes tested show none](mindfulness-preschool-sr-ef-efficacy.md) — the general claim this finding bears on, with the studies behind it
 - [Mindfulness + Reflection group outperformed BAU on HTKS at follow-up, the EF measure most similar to the trained games](htks-mindfulness-reflection-advantage-followup.md) — related
 - [With curved instruments, 3D visualization benefits PEG Transfer performance only at early test times, with no difference in errors](3d-peg-transfer-early-advantage-curved.md) — related
 - [Mindfulness + Reflection training improved the EF composite more than Business as Usual at the 4–6 week follow-up in low-income preschoolers](mindfulness-reflection-ef-composite-beats-bau-followup.md) — related

@@ -17,7 +17,7 @@ sources:
 # Target Errors and Imprecision and achievement-linked knowledge and practice in future content-focused PD
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (2 causal), `q3`–`q4` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q3`–`q4` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 Based on the study's finding that the PD changed teacher knowledge and Richness of Mathematics but not student achievement, the report recommends that future research focus on PD improving the Errors and Imprecision dimension of practice, since it was the only teacher measure associated with student achievement. It also recommends identifying "other aspects of knowledge and practice to target with PD that are more strongly related to improved student achievement."
@@ -41,8 +41,7 @@ Based on the study's finding that the PD changed teacher knowledge and Richness 
 
 - [The PD significantly improved the Richness of Mathematics dimension of instructional practice (23 percentile points) but not Student Participation or Errors and Imprecision in spring](../claims/pd-improved-richness-of-mathematics-practice.md) [+M]
 - [Teacher knowledge and most practice dimensions were not correlated with student achievement; only Errors and Imprecision was (association −0.20)](../claims/teacher-knowledge-practice-not-correlated-student-achievement.md) [+M]
-- [Despite gains in teacher knowledge and practice, the PD did not improve student math achievement; treatment students scored 2 percentile points lower](../claims/pd-no-student-achievement-impact.md) [+M]
-- [The PD did not improve fourth-grade student math achievement; treatment students scored 2 percentile points lower on both measures](../claims/content-intensive-pd-no-student-achievement-impact.md) [+M]
+- [Despite gains in teacher knowledge and practice, the PD did not improve student math achievement; treatment students scored 2 percentile points lower](../claims/content-intensive-pd-no-student-achievement-impact.md) [+M]
 - [A 93-hour content-intensive math PD program improved fourth-grade teachers' math content knowledge](../claims/content-intensive-pd-improved-teacher-math-knowledge.md) [+M]
 
 ## Related Strategies

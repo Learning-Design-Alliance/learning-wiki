@@ -64,6 +64,8 @@ Posttest subjective (summarizing) test: experimental mean 17.392 (SD 3.342) vs c
 Problems in the article itself, found on checking this page against it: The article counts U = 1.605 as significant because it exceeds 1, while printing P = 0.951; the objective-test difference is not significant.
 
 ## Related Claims
+
+- [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Reading strategy training improved reading comprehension for non-English majors over a five-week experiment](strategy-training-improves-reading-comprehension-non-english-majors.md) — related
 - [SS2 students taught set theory with prior presentation of behavioural objectives scored significantly higher on the Mathematics Academic Performance Test than control students taught without them](behavioural-objectives-prior-presentation-improve-mathematics-performance.md) — related
 - [Experimental group students significantly outperformed control group students on the post-test of problem solving skills](layered-curriculum-posttest-group-difference.md) — related

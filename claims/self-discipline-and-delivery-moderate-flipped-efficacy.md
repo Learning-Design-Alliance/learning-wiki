@@ -61,7 +61,7 @@ Problems in the article itself, found on checking this page against it: Tables 4
 
 ## Related Claims
 - [Teachers controlled instructional content in large virtual classes by creating interactive environments through questioning, student presentations and out-of-class discussions, and by using learner-centred methods such as breakout rooms, flipped classroom and case study techniques](large-virtual-class-instructional-content-control.md) — related
-- [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — a broader claim this one bears on
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — a broader claim this one bears on
 - [Students in courses with guided note-taking and other active learning activities reported less difficulty with motivation and engagement after the shift online](guided-note-taking-supported-remote-engagement.md) — related
 - [Students perceived flipped learning as having a distinct set of affordances (flexible video access, preparation, interaction) and constraints (video length, lack of guidance while watching)](flipped-learning-affordances-constraints-perceptions.md) — related
 - [All interviewed students found the pre-class videos beneficial, mainly because they could repeat them, but some found scheduling time for them difficult](pre-class-videos-beneficial-interview-flipped-efl.md) — related

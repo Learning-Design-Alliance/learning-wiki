@@ -41,6 +41,19 @@ Random-effects meta-analysis of three trained-reading effect sizes nested in thr
 
 > "Figure 2 shows that the overall mean effect size of differ-ences between the treated and control groups on trained reading measures was g = 0.95 (95% CI = [0.51,1.38], p < 0.001)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching reading directly improve the reading of students with intellectual disabilities?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **4 distinct studies** (3 quant-synthesis, 1 causal), `q2`–`q4`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Bakken 2021](https://doi.org/10.3390/educsci11100638) | q3 · quant-synthesis · r1 | i3 | this claim |
+| [Sermier Dessemontet 2019](https://doi.org/10.1016/j.edurev.2019.01.001) | q4 · quant-synthesis · r2 | i3; i? | [Phonics instruction has a large overall effect on the decoding skills of students with int](phonics-large-effect-decoding-intellectual-disability.md) (supports); [Researcher-designed decoding tests yielded larger effect sizes than standardized tests in ](researcher-designed-tests-larger-effects-than-standardized.md) (qualifies) |
+| [Rachel Sermier Dessemontet 2024](https://doi.org/10.1016/j.edurev.2024.100615) | q2 · quant-synthesis · r3 | i? | [Least-to-most prompting and teaching wh-word meanings meet evidence-based criteria; explic](evidence-based-strategies-shared-reading-id.md) (supports) |
+| [Zourou 2025](https://doi.org/10.1007/s11145-025-10744-7) | q3 · causal · r2 | i? | [Three adolescents with mild intellectual disability read trained texts more automatically ](rr-intervention-increases-cwpm-trained-texts-id.md) (supports); [Errors per minute fell moderately during repeated reading in adolescents with intellectual](rr-epm-accuracy-small-or-null-generalization.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

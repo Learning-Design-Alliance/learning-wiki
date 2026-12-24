@@ -43,8 +43,9 @@ Repeated measures ANOVA on curricular multiplication assessments (immediate, app
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Physically active lessons produce a small, significant improvement in overall educational outcomes (academic achievement)](active-lessons-small-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Physically active learning weeks increase children's cumulative weekly step counts compared with non-active learning weeks](pal-increases-weekly-steps.md) — related
 - [Knowledge gains from both PAL and NAL weeks were not significantly retained at the one-week follow-up](pal-nal-retention-not-significant.md) — related
 - [Children's time on task is about 10 percentage points higher during PAL lessons (97%) than NAL lessons (87%)](pal-raises-time-on-task.md) — related

@@ -43,7 +43,8 @@ Quasi-experimental non-equivalent control group study of 78 SS2 students in two 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Eighth graders taught conductivity and electrolysis with simulations and physical models scored higher than traditionally taught classes (d = 0.45)](simulations-boost-achievement-conductivity-electrolysis.md) — the general claim this finding bears on, with the studies behind it
 - [Senior secondary students taught organic chemistry naming by discussion gained more on an achievement test than students in lecture classes](discussion-method-beats-lecture-chemistry-achievement.md) — related
 - [SS2 chemistry students taught distillation with cultural resources scored higher on chemistry achievement than students taught with conventional methods](cultural-resources-improve-chemistry-achievement.md) — related

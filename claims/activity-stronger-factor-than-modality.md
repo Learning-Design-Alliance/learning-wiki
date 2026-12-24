@@ -46,5 +46,5 @@ Authors' interpretation in the Discussion, not a tested result: because VR did n
 
 ## Related Claims
 - [Time spent on mechanics instruction did not significantly affect normalized gains, suggesting instructional method matters more than amount of traditional instruction](instruction-weeks-not-significant-method-matters.md) — related
-- [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — related
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — related
 - [Students in both conditions rank in-class instructor-facilitated activities as more influential to learning than at-home work, regardless of phase](in-class-activities-ranked-more-influential-both-conditions.md) — related

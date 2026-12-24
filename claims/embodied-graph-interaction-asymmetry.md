@@ -44,10 +44,11 @@ The review reports two studies of Garcia Garcia's (2015) touchscreen graphing sy
 
 ## Discussion
 
-
 ## Learner Variables
 - [Statistical Reasoning](../learner-variables/statistical-reasoning.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Embodied learning environments using students' own motion immediately linked to its graphical representation are most effective in terms of learning outcomes for graphing motion](immediate-own-motion-most-effective-graphing-motion.md) — the general claim this finding bears on, with the studies behind it
 - [Recall from bar graphs is more accurate when the recall format matches the studied graph format, a small effect that the content's thematic emphasis can override](mismatched-graphic-organizers-increase-extraneous-load.md) — related
 - [Students pinpointed the graphical form of the spreadsheet-based algorithm, with automatic graph updating, as the key merit of the approach](spreadsheet-graphical-form-key-merit.md) — related

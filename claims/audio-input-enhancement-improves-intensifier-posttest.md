@@ -43,8 +43,9 @@ Pretest-posttest control group quasi-experiment with 43 male sophomore students 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reading with textual input enhancement yields significantly higher incidental collocation learning gains than reading-only and reading-while-listening](textual-input-enhancement-highest-collocation-gains.md) — the general claim this finding bears on, with the studies behind it
 - [The short-term effect of audio input enhancement on intensifier knowledge is not stable over a three-week delay](audio-input-enhancement-effect-not-stable-delayed-test.md) — related
 - [The experimental and control groups were equivalent on intensifier knowledge before treatment](intensifier-pretest-group-equivalence.md) — related
 - [Multimedia glosses improve EFL students' vocabulary retention two weeks after treatment relative to no glosses](multimedia-glosses-improve-efl-vocabulary-retention.md) — related

@@ -1,0 +1,1006 @@
+# Wisniewski, Zierer & Hattie (2020): meta-analysis of educational feedback research,
+# built from the primary studies behind 32 earlier meta-analyses.
+#
+# Two overall effects are printed: d = 0.55 over all 994 effects, and d = 0.48 after 35
+# extreme values were excluded. The second is the headline and the basis of the moderator
+# tables. Both are recorded. The number of effects left after the exclusion is not printed,
+# so its k is `unreported`, not worked out.
+#
+# The pool mixes controlled comparisons with pre-post comparisons, so the reference side of
+# most comparisons names both. Subgroup rows come from Table 3 and moderator tests from
+# Table 2, as printed. Printed inconsistencies kept as they are: Q = 0.28 beside I2 = 50.0% for
+# behavioral outcomes; k = 27 in Table 3 against "26 effect sizes" in the Discussion for
+# student-to-teacher feedback. The subgroup counts of a moderator do not add up to the whole
+# sample, because not every effect could be coded.
+#
+# The study coded how much INFORMATION feedback carried, not the four levels (task, process,
+# self-regulation, self), so it bears on the level claim only indirectly: `qualifies`.
+
+schema_version: 2
+study:
+  key: wisniewski-2020
+  citation: 'Wisniewski, B., Zierer, K., & Hattie, J. (2020). The power of feedback revisited: A meta-analysis
+    of educational feedback research. Frontiers in Psychology, 10, 3087.'
+  doi: 10.3389/fpsyg.2019.03087
+  design:
+    family: meta-analysis
+    design_detail: Random-effects meta-analysis of primary studies taken from 32 existing meta-analyses
+      used in the Visible Learning research; controlled and pre-post designs both included, with design
+      as a moderator.
+    preregistration:
+      status: unreported
+  synthesis:
+    model: Random-effects model with robust variance estimation for dependent effect sizes; mixed-effects
+      models for moderators (R packages meta and metafor)
+    heterogeneity_statistic: Q and I2
+    heterogeneity_thresholds: I2 moderate for 30 to 60%, substantial over 50%, considerable over 75%
+    reporting_guideline: Steps suggested by Moher et al. (2009)
+    search:
+      databases:
+      - 32 existing meta-analyses used in the Visible Learning research
+      records_screened: 732
+      records_included: 435
+    inclusion:
+    - Empirical comparison of a form of feedback between an experimental and a control group, or a pre-post
+      comparison
+    - Reports what is needed to calculate an effect size
+    - At least one dependent variable related to student learning (achievement, motivation or behavioral
+      change)
+    - An identifiable educational context (kindergarten to university)
+    data_handling:
+    - Effect sizes taken from the existing meta-analysis where reported, otherwise from its authors or
+      reconstructed from the primary study
+    - Moderators coded from article abstracts; 10% of studies double-coded, Krippendorff alpha 0.81 to
+      0.99 for the six moderators
+    - 35 effects with standardized residuals above 2 excluded as extreme values
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: feedback-improves-learning
+  bearing: supports
+  anchor: wisniewski-et-al-2020
+- claim: feedback-most-effective-at-task-and-process-levels
+  bearing: qualifies
+  anchor: wisniewski-et-al-2020
+evidence_base:
+  unit: effect-sizes
+  size:
+    value: 994
+    unit: effect-sizes
+  additional_sizes:
+  - value: 435
+    unit: studies
+    note: primary studies in the final data set
+  - value: 61000
+    unit: participants
+    note: the article says about 61,000 subjects (N > 61,000 in the abstract)
+  - value: 35
+    unit: effect-sizes
+    note: extreme values excluded from the headline estimate and the moderator analyses
+  population:
+    description: Students, and some teachers receiving feedback from students, from kindergarten to university.
+    age_or_stage: Kindergarten, primary and secondary school, college and university; no age figures are
+      printed.
+    age: unreported
+  context:
+    setting: Educational settings; median publication year of the effects 1985, 15% from the last 15 years
+  variation:
+  - dimension: Research design (Table 3, effect sizes)
+    distribution: Controlled 713, pre-post 244
+  - dimension: Publication type (Table 3, effect sizes)
+    distribution: Journal article 843, dissertation 116
+  - dimension: Type of feedback (Table 3, effect sizes)
+    distribution: Reinforcement or punishment 39, corrective 238, high-information 42
+  arms:
+  - id: feedback
+    description: Any form of feedback intervention in an educational context.
+    elements:
+    - term: feedback
+      anchors:
+      - elements/feedback
+  - id: no-feedback-control
+    description: Control group of the controlled studies; what it received is not described across studies.
+  - id: pre-test-baseline
+    description: The learners' own scores before the feedback intervention, in pre-post studies.
+  - id: reinforcement-or-punishment
+    description: Pleasant or aversive consequences to change how often a response occurs; minimal task
+      information, none on process or self-regulation.
+  - id: corrective-feedback
+    description: 'Information at task level: right or wrong and the correct answer, sometimes how the
+      skill was performed or could be performed better.'
+  - id: high-information-feedback
+    description: Corrective feedback plus information on self-regulation from monitoring attention, emotions
+      or motivation during learning.
+  - id: teacher-to-student
+    description: Feedback given by teachers to students.
+  - id: student-to-teacher
+    description: Feedback given by students to teachers, mostly in higher education.
+  - id: student-to-student
+    description: Feedback given by students to students.
+    elements:
+    - term: peer feedback
+      anchors:
+      - elements/peer-feedback
+comparisons:
+- id: feedback-vs-mixed-comparator
+  kind: other
+  index_arm: feedback
+  reference_arm:
+  - no-feedback-control
+  - pre-test-baseline
+  description: Feedback against a control group or the learners' own pre-test, pooled.
+- id: feedback-vs-control
+  kind: between-groups
+  index_arm: feedback
+  reference_arm: no-feedback-control
+  description: Feedback against a control group, controlled studies only.
+- id: feedback-vs-pretest
+  kind: within-subject-baseline
+  index_arm: feedback
+  reference_arm: pre-test-baseline
+  description: Post-test against pre-test, pre-post studies only.
+- id: reinforcement-vs-comparator
+  kind: other
+  index_arm: reinforcement-or-punishment
+  reference_arm:
+  - no-feedback-control
+  - pre-test-baseline
+  description: Reinforcement or punishment against a control group or pre-test, pooled.
+- id: corrective-vs-comparator
+  kind: other
+  index_arm: corrective-feedback
+  reference_arm:
+  - no-feedback-control
+  - pre-test-baseline
+  description: Corrective feedback against a control group or pre-test, pooled.
+- id: high-information-vs-comparator
+  kind: other
+  index_arm: high-information-feedback
+  reference_arm:
+  - no-feedback-control
+  - pre-test-baseline
+  description: High-information feedback against a control group or pre-test, pooled.
+- id: teacher-to-student-vs-comparator
+  kind: other
+  index_arm: teacher-to-student
+  reference_arm:
+  - no-feedback-control
+  - pre-test-baseline
+  description: Teacher-to-student feedback against a control group or pre-test, pooled.
+- id: student-to-teacher-vs-comparator
+  kind: other
+  index_arm: student-to-teacher
+  reference_arm:
+  - no-feedback-control
+  - pre-test-baseline
+  description: Student-to-teacher feedback against a control group or pre-test, pooled.
+- id: student-to-student-vs-comparator
+  kind: other
+  index_arm: student-to-student
+  reference_arm:
+  - no-feedback-control
+  - pre-test-baseline
+  description: Student-to-student feedback against a control group or pre-test, pooled.
+- id: feedback-type-contrast
+  kind: other
+  index_arm: high-information-feedback
+  reference_arm:
+  - reinforcement-or-punishment
+  - corrective-feedback
+  description: Between-study test that the effect differs across the three types of feedback; not a head-to-head
+    comparison within studies.
+- id: feedback-direction-contrast
+  kind: other
+  index_arm: student-to-student
+  reference_arm:
+  - teacher-to-student
+  - student-to-teacher
+  description: Between-study test that the effect differs by who gives feedback to whom.
+observations:
+- id: overall-effect-all-effects
+  sample:
+    value: 994
+    unit: effect-sizes
+  comparison_ref: feedback-vs-mixed-comparator
+  outcome:
+    construct: Student learning (achievement, motivation, behavior)
+    source_language: student learning
+    measure: Any dependent variable related to student learning in the primary study
+    scale: Cohen's d
+    direction: higher-is-better
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not reported
+  result:
+    measure_type: cohens_d
+    estimate: 0.55
+    ci_lower: 0.48
+    ci_upper: 0.62
+    interval_type: confidence
+    k:
+      value: 994
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 86.47
+      unit: '%'
+      interpretation: Q = 7,339 (df = 993), p < 0.001
+    publication_bias:
+      method: Funnel plot, normal-quantile plot and Egger's regression test
+      p_value: < 0.001
+      finding: Asymmetric (z = 9.52). The asymmetry came only from journal articles (z = 9.75, p < 0.0001),
+        not from dissertations (z = 1.03, p = 0.30).
+    model: Random effects; robust variance estimation for dependent effects
+    descriptives: Cohen's U3 70%; 17% of the effects were negative
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: The integration of all study effects with the random-effects model leads to a weighted
+    average effect size of d = 0.55. 17% of the effects were negative. The confidence interval ranges
+    from 0.48 to 0.62.
+  source_location: Results, General Impact of Feedback
+- id: overall-effect-outliers-excluded
+  comparison_ref: feedback-vs-mixed-comparator
+  outcome:
+    construct: Student learning (achievement, motivation, behavior)
+    source_language: student learning
+    measure: Any dependent variable related to student learning in the primary study
+    scale: Cohen's d
+    direction: higher-is-better
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not reported
+  result:
+    measure_type: cohens_d
+    estimate: 0.48
+    ci_lower: 0.44
+    ci_upper: 0.51
+    interval_type: confidence
+    heterogeneity:
+      statistic: I2
+      value: 83.4
+      unit: '%'
+      interpretation: Q = 5,771.43, df = 958
+    model: Random effects, 35 effects with standardized residuals > 2 excluded
+    interpretation: The headline estimate; the authors call it a medium effect
+    note: The number of effects left is not printed as such; the text gives 35 (3.5%) excluded and df
+      = 958.
+  moderators:
+    reported:
+    - variable: Type of feedback
+      relationship: 'Significant: high-information feedback highest, reinforcement or punishment lowest'
+      source_quote: Feedback is more effective the more information it contains.
+    - variable: Outcome measure
+      relationship: 'Significant: larger for cognitive and physical than for motivational and behavioral
+        outcomes'
+      source_quote: Feedback is more effective for cognitive and physical outcome measures than for motivational
+        and behavioral criteria.
+    - variable: Research design
+      relationship: 'Significant: larger in pre-post than in controlled studies'
+      source_quote: the average effect of feedback as reported in pre-post design studies is higher than
+        in controlled studies
+    - variable: Feedback channel
+      relationship: Not significant
+      source_quote: the feedback channel proved to be a non-significant moderator
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: 'An exclusion of these extreme values leads to a reduction of the average weighted effect
+    size to 0.48 (CL: 0.44–0.51, Q = 5,771.43, df = 958, I2 = 83.40%).'
+  source_location: Results, Outlier Analysis
+- id: overall-effect-fixed-effect-model
+  comparison_ref: feedback-vs-mixed-comparator
+  outcome:
+    construct: Student learning (achievement, motivation, behavior)
+    source_language: student learning
+    measure: Any dependent variable related to student learning in the primary study
+    scale: Cohen's d
+    direction: higher-is-better
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not reported
+  result:
+    measure_type: cohens_d
+    estimate: 0.41
+    ci_lower: 0.4
+    ci_upper: 0.43
+    interval_type: confidence
+    model: Fixed-effect model, given for comparison
+    note: The article does not say whether the extreme values were excluded.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: the use of the random-effects model leads to a higher average effect size than the fixed-effect
+    model (the mean would be 0.41 with a confidence interval of 0.40 – 0.43)
+  source_location: Discussion
+- id: effect-controlled-studies
+  sample:
+    value: 713
+    unit: effect-sizes
+  comparison_ref: feedback-vs-control
+  outcome:
+    construct: Student learning (achievement, motivation, behavior)
+    source_language: student learning
+    measure: Any dependent variable related to student learning in the primary study
+    scale: Cohen's d
+    direction: higher-is-better
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not reported
+  result:
+    measure_type: cohens_d
+    estimate: 0.42
+    ci_lower: 0.37
+    ci_upper: 0.46
+    interval_type: confidence
+    k:
+      value: 713
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 78.6
+      unit: '%'
+      interpretation: Q = 3321.86 within the subgroup
+    model: Mixed-effects moderator analysis, extreme values excluded
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: "Controlled study\t713\t0.42\t[0.37 – 0.46]\t3321.86\t78.6%"
+  source_location: Table 3, row Controlled study
+- id: effect-pre-post-studies
+  sample:
+    value: 244
+    unit: effect-sizes
+  comparison_ref: feedback-vs-pretest
+  outcome:
+    construct: Student learning (achievement, motivation, behavior)
+    source_language: student learning
+    measure: Any dependent variable related to student learning in the primary study
+    scale: Cohen's d
+    direction: higher-is-better
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not reported
+  result:
+    measure_type: cohens_d
+    estimate: 0.63
+    ci_lower: 0.56
+    ci_upper: 0.69
+    interval_type: confidence
+    k:
+      value: 244
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 89.5
+      unit: '%'
+      interpretation: Q = 2317.88 within the subgroup
+    model: Mixed-effects moderator analysis, extreme values excluded
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: "Pre-post study\t244\t0.63\t[0.56 – 0.69]\t2317.88\t89.5%"
+  source_location: Table 3, row Pre-post study
+- id: effect-cognitive-outcomes
+  sample:
+    value: 597
+    unit: effect-sizes
+  comparison_ref: feedback-vs-mixed-comparator
+  outcome:
+    construct: Cognitive outcomes
+    source_language: cognitive (including student achievement, retention, cognitive test performance)
+    measure: Achievement, retention and cognitive test measures
+    scale: Cohen's d
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not reported
+  result:
+    measure_type: cohens_d
+    estimate: 0.51
+    ci_lower: 0.46
+    ci_upper: 0.55
+    interval_type: confidence
+    k:
+      value: 597
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 83.8
+      unit: '%'
+      interpretation: Q = 3689.88 within the subgroup
+    model: Mixed-effects moderator analysis, extreme values excluded
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: "Cognitive\t597\t0.51\t[0.46 – 0.55]\t3689.88\t83.8%"
+  source_location: Table 3, row Cognitive
+- id: effect-motivational-outcomes
+  sample:
+    value: 109
+    unit: effect-sizes
+  comparison_ref: feedback-vs-mixed-comparator
+  outcome:
+    construct: Motivational outcomes
+    source_language: motivational (including intrinsic motivation, locus of control, self-efficacy and
+      persistence)
+    measure: Motivation measures
+    scale: Cohen's d
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not reported
+  result:
+    measure_type: cohens_d
+    estimate: 0.33
+    ci_lower: 0.23
+    ci_upper: 0.42
+    interval_type: confidence
+    k:
+      value: 109
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 82.0
+      unit: '%'
+      interpretation: Q = 600.96 within the subgroup
+    model: Mixed-effects moderator analysis, extreme values excluded
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: "Motivational\t109\t0.33\t[0.23 – 0.42]\t600.96\t82.0%"
+  source_location: Table 3, row Motivational
+- id: effect-physical-outcomes
+  sample:
+    value: 19
+    unit: effect-sizes
+  comparison_ref: feedback-vs-mixed-comparator
+  outcome:
+    construct: Motor skills
+    source_language: physical (development of motor skills)
+    measure: Motor-skill measures
+    scale: Cohen's d
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not reported
+  result:
+    measure_type: cohens_d
+    estimate: 0.63
+    ci_lower: 0.34
+    ci_upper: 0.92
+    interval_type: confidence
+    k:
+      value: 19
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 50.9
+      unit: '%'
+      interpretation: Q = 36.65 within the subgroup
+    model: Mixed-effects moderator analysis, extreme values excluded
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: "Physical\t19\t0.63\t[0.34– 0.92]\t36.65\t50.9%"
+  source_location: Table 3, row Physical
+- id: effect-behavioral-outcomes
+  sample:
+    value: 30
+    unit: effect-sizes
+  comparison_ref: feedback-vs-mixed-comparator
+  outcome:
+    construct: Classroom behavior
+    source_language: behavioral (student behavior in classrooms, discipline)
+    measure: Behavior measures
+    scale: Cohen's d
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not reported
+  result:
+    measure_type: cohens_d
+    estimate: 0.48
+    ci_lower: -0.09
+    ci_upper: 1.06
+    interval_type: confidence
+    k:
+      value: 30
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 50.0
+      unit: '%'
+      interpretation: Q = 0.28 within the subgroup
+    model: Mixed-effects moderator analysis, extreme values excluded
+    interpretation: The interval includes zero
+    note: Q = 0.28 and I2 = 50.0% are printed together for 30 effects; they do not fit each other and
+      are kept as printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: "Behavioral\t30\t0.48\t[−0.09 – 1.06]\t0.28\t50.0%"
+  source_location: Table 3, row Behavioral
+- id: effect-reinforcement-punishment
+  sample:
+    value: 39
+    unit: effect-sizes
+  comparison_ref: reinforcement-vs-comparator
+  outcome:
+    construct: Student learning (achievement, motivation, behavior)
+    source_language: student learning
+    measure: Any dependent variable related to student learning in the primary study
+    scale: Cohen's d
+    direction: higher-is-better
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not reported
+  result:
+    measure_type: cohens_d
+    estimate: 0.24
+    ci_lower: 0.06
+    ci_upper: 0.43
+    interval_type: confidence
+    k:
+      value: 39
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 69.2
+      unit: '%'
+      interpretation: Q = 123.54 within the subgroup
+    model: Mixed-effects moderator analysis, extreme values excluded
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: "Reinforcement or punishment\t39\t0.24\t[0.06 – 0.43]\t123.54\t69.2%"
+  source_location: Table 3, row Reinforcement or punishment
+- id: effect-corrective-feedback
+  sample:
+    value: 238
+    unit: effect-sizes
+  comparison_ref: corrective-vs-comparator
+  outcome:
+    construct: Student learning (achievement, motivation, behavior)
+    source_language: student learning
+    measure: Any dependent variable related to student learning in the primary study
+    scale: Cohen's d
+    direction: higher-is-better
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not reported
+  result:
+    measure_type: cohens_d
+    estimate: 0.46
+    ci_lower: 0.39
+    ci_upper: 0.55
+    interval_type: confidence
+    k:
+      value: 238
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 81.2
+      unit: '%'
+      interpretation: Q = 1260.41 within the subgroup
+    model: Mixed-effects moderator analysis, extreme values excluded
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: "Corrective feedback\t238\t0.46\t[0.39 – 0.55]\t1260.41\t81.2%"
+  source_location: Table 3, row Corrective feedback
+- id: effect-high-information-feedback
+  sample:
+    value: 42
+    unit: effect-sizes
+  comparison_ref: high-information-vs-comparator
+  outcome:
+    construct: Student learning (achievement, motivation, behavior)
+    source_language: student learning
+    measure: Any dependent variable related to student learning in the primary study
+    scale: Cohen's d
+    direction: higher-is-better
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not reported
+  result:
+    measure_type: cohens_d
+    estimate: 0.99
+    ci_lower: 0.82
+    ci_upper: 1.15
+    interval_type: confidence
+    k:
+      value: 42
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 73.9
+      unit: '%'
+      interpretation: Q = 157.12 within the subgroup
+    model: Mixed-effects moderator analysis, extreme values excluded
+    interpretation: The authors call the effect very large
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: "High-information feedback\t42\t0.99\t[0.82 – 1.15]\t157.12\t73.9%"
+  source_location: Table 3, row High-information feedback
+- id: effect-teacher-to-student
+  sample:
+    value: 812
+    unit: effect-sizes
+  comparison_ref: teacher-to-student-vs-comparator
+  outcome:
+    construct: Student learning (achievement, motivation, behavior)
+    source_language: student learning
+    measure: Any dependent variable related to student learning in the primary study
+    scale: Cohen's d
+    direction: higher-is-better
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not reported
+  result:
+    measure_type: cohens_d
+    estimate: 0.47
+    ci_lower: 0.43
+    ci_upper: 0.51
+    interval_type: confidence
+    k:
+      value: 812
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 82.0
+      unit: '%'
+      interpretation: Q = 4510.40 within the subgroup
+    model: Mixed-effects moderator analysis, extreme values excluded
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: "Teacher > student\t812\t0.47\t[0.43 – 0.51]\t4510.40\t82.0%"
+  source_location: Table 3, row Teacher > student
+- id: effect-student-to-teacher
+  sample:
+    value: 27
+    unit: effect-sizes
+  comparison_ref: student-to-teacher-vs-comparator
+  outcome:
+    construct: Student learning (achievement, motivation, behavior)
+    source_language: student learning
+    measure: Any dependent variable related to student learning in the primary study
+    scale: Cohen's d
+    direction: higher-is-better
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not reported
+  result:
+    measure_type: cohens_d
+    estimate: 0.35
+    ci_lower: 0.13
+    ci_upper: 0.56
+    interval_type: confidence
+    k:
+      value: 27
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 50.9
+      unit: '%'
+      interpretation: Q = 52.92 within the subgroup
+    model: Mixed-effects moderator analysis, extreme values excluded
+    note: The Discussion says 26 effect sizes; the table prints k = 27.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: "Student > teacher\t27\t0.35\t[0.13 – 0.56]\t52.92\t50.9%"
+  source_location: Table 3, row Student > teacher
+- id: effect-student-to-student
+  sample:
+    value: 16
+    unit: effect-sizes
+  comparison_ref: student-to-student-vs-comparator
+  outcome:
+    construct: Student learning (achievement, motivation, behavior)
+    source_language: student learning
+    measure: Any dependent variable related to student learning in the primary study
+    scale: Cohen's d
+    direction: higher-is-better
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not reported
+  result:
+    measure_type: cohens_d
+    estimate: 0.85
+    ci_lower: 0.59
+    ci_upper: 1.11
+    interval_type: confidence
+    k:
+      value: 16
+      unit: effect-sizes
+    heterogeneity:
+      statistic: I2
+      value: 88.7
+      unit: '%'
+      interpretation: Q = 132.28 within the subgroup
+    model: Mixed-effects moderator analysis, extreme values excluded
+    note: The authors say the estimate rests on only eight studies.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: "Student > student\t16\t0.85\t[0.59 – 1.11]\t132.28\t88.7%"
+  source_location: Table 3, row Student > student
+- id: moderator-feedback-type
+  comparison_ref: feedback-type-contrast
+  outcome:
+    construct: Difference in the feedback effect by type of feedback
+    source_language: moderators
+    measure: Any dependent variable related to student learning in the primary study
+    scale: Cohen's d
+    direction: higher-is-better
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not reported
+  result:
+    measure_type: other
+    statistic: QB(2) = 41.52
+    p_value: <0.0001
+    model: Mixed-effects moderator analysis, extreme values excluded
+    interpretation: Significant; QW(316) = 1541.06, so much heterogeneity remains within types. No pairwise
+      test between types is reported.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: unreported
+  source_quote: "Feedback type\t41.52 (2)\t<0.0001\t1541.06 (316)\t<0.0001\t80.9%"
+  source_location: Table 2
+- id: moderator-outcome-measure
+  comparison_ref: feedback-vs-mixed-comparator
+  outcome:
+    construct: Difference in the feedback effect by outcome measure
+    source_language: moderators
+    measure: Any dependent variable related to student learning in the primary study
+    scale: Cohen's d
+    direction: higher-is-better
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not reported
+  result:
+    measure_type: other
+    statistic: QB(3) = 14.12
+    p_value: <0.001
+    model: Mixed-effects moderator analysis, extreme values excluded
+    interpretation: Significant; QW(750) = 4380.69
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: unreported
+  source_quote: "Outcome measure\t14.12 (3)\t<0.001\t4380.69 (750)\t<0.0001\t83.0%"
+  source_location: Table 2
+- id: moderator-feedback-channel
+  comparison_ref: feedback-vs-mixed-comparator
+  outcome:
+    construct: Difference in the feedback effect by channel (oral, written, video/audio/computer)
+    source_language: moderators
+    measure: Any dependent variable related to student learning in the primary study
+    scale: Cohen's d
+    direction: higher-is-better
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not reported
+  result:
+    measure_type: other
+    statistic: QB(2) = 5.12
+    p_value: '>0.05'
+    model: Mixed-effects moderator analysis, extreme values excluded
+    interpretation: Not significant; no subgroup effects by channel are printed
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: unreported
+  source_quote: "Feedback channel\t5.12 (2)\t>0.05\t2218.20 (337)\t<0.0001\t85.2%"
+  source_location: Table 2
+- id: moderator-feedback-direction
+  comparison_ref: feedback-direction-contrast
+  outcome:
+    construct: Difference in the feedback effect by direction
+    source_language: moderators
+    measure: Any dependent variable related to student learning in the primary study
+    scale: Cohen's d
+    direction: higher-is-better
+    role: other
+    role_basis: ambiguous
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not reported
+  result:
+    measure_type: other
+    statistic: QB(2) = 9.35
+    p_value: <0.001
+    model: Mixed-effects moderator analysis, extreme values excluded
+    interpretation: Significant; QW(852) = 4695.60
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: unreported
+  source_quote: "Feedback direction\t9.35 (2)\t<0.001\t4695.60 (852)\t<0.0001\t81.9%"
+  source_location: Table 2
+- id: share-negative-motivational-effects
+  comparison_ref: feedback-vs-mixed-comparator
+  outcome:
+    construct: Motivational outcomes
+    source_language: effect sizes related to motivational outcomes
+    measure: Motivation measures
+    scale: percent of effect sizes below zero
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not reported
+  result:
+    measure_type: other
+    estimate: 21
+    unit: percent of motivational effect sizes that were negative
+    interpretation: 86% of the interventions behind these negative effects were uninformative (rewards
+      or punishments)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: partial
+  source_quote: Twenty one percent of the effect sizes related to motivational outcomes in our data were
+    negative, with 86% of the feedback interventions leading to these negative effects being uninformative
+    (rewards or punishments).
+  source_location: Discussion
+not_yet_extracted:
+- 'Publication type: journal articles k = 843, d = 0.49 [0.45, 0.53]; dissertations k = 116, d = 0.36
+  [0.25, 0.46]; QB(1) = 6.15, p < 0.05.'
+- 'Research design moderator test: QB(1) = 29.06, p < 0.0001.'
+- Average effects for the subsets of the earlier meta-analyses (Figure 5, not read off).
+- 'Overall intercoder reliability: Krippendorff alpha 0.81 to 0.99 across the six moderators.'

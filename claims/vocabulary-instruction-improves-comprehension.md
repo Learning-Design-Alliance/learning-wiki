@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Vocabulary Instruction Improves Comprehension
+title: "Teaching word meanings improves comprehension of texts that contain those words, with little effect on standardised comprehension tests"
 id: vocabulary-instruction-improves-comprehension
 status: review
 generated:
@@ -8,7 +8,6 @@ generated:
   at: 2026-09-25
 evidence_strength:
 newest_evidence: 2017
-source_checked: 2026-12-04
 sources:
   - id: elleman-et-al-2009
     resource: "https://doi.org/10.1080/19345740802539200"
@@ -30,11 +29,11 @@ sources:
     rigour: 3
 ---
 
-# Vocabulary Instruction Improves Comprehension
+# Teaching word meanings improves comprehension of texts that contain those words, with little effect on standardised comprehension tests
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 1 quant-synthesis `r?`, 1 review `r3` · `q3`–`q4` · `i2` medium
-> **Currency** · newest study 2017 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 Direct and indirect vocabulary instruction improves learners' text comprehension, with effects strongest when instruction targets high-utility words and includes multiple encounters in varied contexts. Scope covers both explicit teaching of word meanings and indirect buildup through rich contextual encounters during reading.
 
@@ -65,7 +64,7 @@ A systematic review of 36 vocabulary interventions with comprehension outcomes, 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does teaching the essential terms improve comprehension, and of which texts?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **10 distinct studies** (4 quant-synthesis, 2 review, 2 causal, 1 theoretical, 1 design), `q1`–`q4`, 3 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does teaching the essential terms improve comprehension, and of which texts?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **15 distinct studies** (7 causal, 4 quant-synthesis, 2 review, 1 theoretical, 1 design), `q1`–`q4`, 3 of 15 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -79,6 +78,11 @@ A systematic review of 36 vocabulary interventions with comprehension outcomes, 
 | Manzo 1977 | q2 · causal · r2 | i? | [Embedded text aids went with 10-15% higher comprehension scores in a chemistry-text study ](embedded-aids-improve-reading-comprehension.md) (supports) |
 | Preparing Problems for Classroom Instruction 2012 | q1 · theoretical · r1 | i? | [Unfamiliar problem contexts and vocabulary distract students from the mathematics and reas](unfamiliar-contexts-distract-from-mathematics.md) (supports) |
 | Dyer 1992 | q1 · design · r1 | i? | [The package claims minimal technical English limits workplace training through comprehensi](minimal-technical-english-limits-training.md) (supports) |
+| Kusumawati 2017 | q2 · causal · r1 | i? | [Mechatronics students in a class taught vocabulary explicitly scored higher on ESP reading](explicit-vocabulary-instruction-higher-esp-reading-comprehension-than-implicit.md) (supports) |
+| Graham 2015 | q3 · causal · r2 | i? | [Six weeks of multi-component vocabulary instruction in fourth-grade social studies raised ](delayed-comprehension-emergence.md) (qualifies) |
+| Roux et al. 2015 | q3 · causal · r1 | i? | [In a 13-student randomised pilot, students with high-functioning autism taught word meanin](comprehension-moderate-effect-hfasd-pilot.md) (qualifies) |
+| [McKeown 2018](https://doi.org/10.3102/0002831217744181) | q2 · causal · r1 | i? | [Sixth graders taught with RAVE did not recall significantly more than control students fro](rave-no-text-recall-effect-year1.md) (counts against) |
+| [Oliver and Young 2016](https://doi.org/10.14746/ssllt.2016.6.1.6) | q1 · causal · r1 | i? | [After in-context (top-down) vocabulary training, adult ESL learners did not understand a t](top-down-training-no-comprehension-impact.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

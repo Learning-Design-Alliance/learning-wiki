@@ -47,4 +47,4 @@ Phenomenological thematic analysis of semi-structured interviews and an open-end
 ## Related Claims
 - [Collaborative writing and rubric-guided peer feedback were experienced as meaningful learning experiences supporting engagement with persuasive essay writing](collaborative-writing-peer-feedback-meaningful.md) — related
 - [Participants reported movement from fragmented prior understanding toward more organized understanding of essay writing processes](fragmented-to-organized-understanding-shift.md) — related
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — a broader claim this one bears on
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — a broader claim this one bears on

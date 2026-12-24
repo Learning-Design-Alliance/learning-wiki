@@ -50,7 +50,6 @@ Survey of 61 respondents recruited via university mailing lists on caption usage
 - [EFL learners who watched captioned videos all felt captions increased their vocabulary, and most did not feel they missed the story, but few felt captions improved their understanding](captions-perceived-as-vocabulary-aid-not-distraction.md) — related
 - [Viewing captioned instructional videos significantly improves EFL learners' overall language proficiency compared to viewing without captions.](captions-improve-language-proficiency-efl.md) — related
 - [Captioning mode significantly affected listening comprehension, with full captions outperforming keyword captions and both outperforming no captions](caption-mode-anova-full-beats-keyword-beats-none.md) — related
-- [Providing captions of any type improved general listening comprehension of EFL students compared with no captions](captions-any-type-effective-listening.md) — related
 - [Standard captions were top-ranked for comprehension and entertainment, while timed keyword highlights were top-ranked only for learning](standard-captions-top-ranked-comprehension-entertainment.md) — related
 - [Viewing captioned instructional videos does not significantly improve EFL learners' content comprehension compared to viewing without captions.](captions-no-effect-content-comprehension-efl.md) — related
 - [Same-language subtitling of broadcast music videos accelerated adult literacy growth in India](same-language-subtitling-accelerates-adult-literacy.md) — related

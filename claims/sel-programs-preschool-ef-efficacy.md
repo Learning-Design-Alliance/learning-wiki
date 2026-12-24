@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SEL programs with explicit skill teaching and regular practice can promote preschool EF, possibly including inhibitory control
-description: SEL programs with explicit skill teaching and regular practice can promote preschool EF, possibly including inhibitory control
+title: "Six of eight studies of teacher-led SEL programmes find at least one gain in executive function, with about half of all effects significant"
+description: "Six of eight studies of teacher-led SEL programmes find at least one gain in executive function, with about half of all effects significant"
 id: sel-programs-preschool-ef-efficacy
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# SEL programs with explicit skill teaching and regular practice can promote preschool EF, possibly including inhibitory control
+# Six of eight studies of teacher-led SEL programmes find at least one gain in executive function, with about half of all effects significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
@@ -40,6 +40,21 @@ Rosalyn A. Muir · Steven J. Howard · Lisa Kervin. (2023). Interventions and Ap
 Synthesis of eight teacher-led SEL studies (average sample 296.13, the largest of all approaches). The review reports "Six of the studies (75.0%)" had at least one significant outcome and 11 of 23 effects (47.8%) were significant; four interventions were classified as high efficacy, all conducted in 2020.
 
 > "Six of the studies (75.0%) reported at least one significant outcome, with 23 effects evaluated across all studies (n = 11, or 47.8%, significant)."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do SEL programmes improve children's executive function?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (3 causal, 2 review, 1 quant-synthesis), `q2`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Rosalyn A. Muir · Steven J. Howard · Lisa Kervin 2023](https://doi.org/10.1007/s10648-023-09740-6) | q3 · quant-synthesis · r2 | i? | this claim |
+| [Wenz-Gross M 2018](https://doi.org/10.3389/fpsyg.2018.01886) | q3 · causal · r2 | i? | [SSEL participation directly increased preschool spring executive functioning relative to c](ssel-increased-preschool-executive-functioning.md) (supports) |
+| [Diamond Adele 2011](https://doi.org/10.1126/science.1204529) | q2 / q3 · review · r2 | i? | [Curriculum add-ons PATHS and CSRP improve children's EFs and related outcomes in regular c](paths-csrp-addon-ef-improvement.md) (supports) |
+| [Antunes R 2025](https://doi.org/10.3389/fpsyg.2025.1554001) | q3 · causal · r2 | i2; i? | [Caregiver-rated executive function scores improved over time in the SEL intervention group](sel-program-caregiver-rated-ef-gains-pilot-rct.md) (qualifies); [No significant change in teacher-rated executive function scores between the SEL intervent](sel-program-teacher-rated-ef-no-effect.md) (counts against) |
+| [Courbet 2025](https://doi.org/10.1007/s10802-024-01220-x) | q3 · causal · r3 | i? | [The mindfulness-based SEL program showed no significant effect on preschoolers' positive s](mindfulness-sel-null-self-management-relationships-tasks.md) (counts against) |
+| [Ackerman 2017](https://doi.org/10.1002/ets2.12148) | q2 · review · r3 | i? | [Curricular interventions including Tools of the Mind and Promoting Alternative Thinking St](curricular-interventions-improve-preschool-ef.md) (qualifies) |
+<!-- synthesis:end -->
 
 ## Discussion
 

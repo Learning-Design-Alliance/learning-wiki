@@ -43,8 +43,11 @@ Experimental study in which third-year medical students completed a standardized
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — the general claim this finding bears on, with the studies behind it
+
+- [In a review of image-guided procedure training, simulator or phantom practice carried over to procedures on real patients in the studies described, but most transfer studies were not randomised](ir-simulation-clinical-transfer-limited.md) — the general claim this finding bears on, with the studies behind it
 - [More than 90% of simulation-trained medical students demonstrate acceptable or better UC performance on their first real patient](over-90-percent-acceptable-uc-performance-on-real-patients.md) — related
 - [UC performance on real patients shows no significant difference between testing one week and six weeks after simulation training](uc-skills-retained-six-weeks-after-simulation.md) — related
 - [Watching a five-minute instructional video immediately before the first clinical UC performance does not significantly improve performance compared with no preparation](pre-performance-video-no-significant-gain-uc.md) — related

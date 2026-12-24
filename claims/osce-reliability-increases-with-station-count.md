@@ -43,8 +43,11 @@ Meta-analytic scatterplot with unweighted regression lines relating alpha and ge
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](many-tasks-needed-performance-assessment-generalizability.md) — the general claim this finding bears on, with the studies behind it
+
+- [In direct writing assessments, score reliability tends to be lower, often markedly lower, than rater reliability](claim-score-reliability-lower-than-rater-reliability.md) — the general claim this finding bears on, with the studies behind it
 - [Osce Reliability Unexplained Variability](osce-reliability-unexplained-variability.md)
 - [Generalisability coefficients for OSCEs average lower than alpha coefficients](osce-generalisability-lower-than-alpha.md) — related
 - [When station number varies widely, duration time per station is not a major factor affecting OSCE internal consistency](osce-duration-not-major-factor-when-station-number-varies.md) — related

@@ -45,7 +45,7 @@ Experimental comparison of four GTN variants with increasing control over the or
 
 
 ## Related Claims
-- [Example-first conditions outperformed problem-first conditions on an immediate circuit test](worked-example-problem-sequences.md) — related
+- [Example-first practice beat problem-first practice on an immediate test in one experiment, while another found no overall difference between the orders](worked-example-problem-sequences.md) — related
 - [GTN-produced synthetic data generalizes to learner architectures never seen during meta-training](gtn-synthetic-data-generalizes-across-architectures.md) — related
 - [Curriculum learning with easy-to-hard data ordering yields better final performance than shuffled vanilla learning on both benchmarks](yoda-curriculum-learning-improves-robustness.md) — related
 - [Problem-difficulty-based curricula consistently outperform random shuffling, with gains of up to 3–6% on easier datasets](problem-difficulty-curricula-beat-shuffled-baseline.md) — related

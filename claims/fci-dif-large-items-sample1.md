@@ -44,8 +44,9 @@ Mantel-Haenszel DIF analysis of Sample 1 posttest, stratified by total test scor
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Only eight of 2773 questions (0.29%) in a high-stakes postgraduate medical examination showed notable DIF after multiple-comparison correction, seven with medium and one with large effects](eight-of-2773-questions-notable-dif-mrcpuk.md) — the general claim this finding bears on, with the studies behind it
 - [Rewording FCI questions with feminine and everyday contexts does not change the gender gap, and DIF analyses show no consistent pattern of items favoring men](question-wording-not-a-gap-factor.md) — reports the opposite
 - [Five FCI items (14, 21, 22, 23, 27) stand out as substantially unfair to women, consistently across samples](fci-five-items-unfair-across-samples.md) — a narrower finding that bears on this claim
 - [Instruction reduced many pretest gender differences on FCI items but failed to close the gap for items 14, 21, 22, 23, and 27](fci-instruction-reduces-pretest-gap-not-five-items.md) — related

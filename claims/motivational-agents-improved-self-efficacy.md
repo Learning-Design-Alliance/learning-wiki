@@ -44,8 +44,9 @@ Experiment 2 with 71 undergraduate pre-service teachers learning instructional d
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Empathic pedagogical conversational agents incorporating affective feedback and personalised, theory-based scenarios tend to improve student motivation and perceived support](empathic-pcas-improve-motivation-support.md) — the general claim this finding bears on, with the studies behind it
 - [Agents with expertise (Expert and Mentor) improved learning outcomes and were perceived as more credible](expertise-agents-improved-learning.md) — related
 - [The Mentor agent had the overall best combined impact on learning and motivation](mentor-agent-best-overall-impact.md) — related
 - [Split-persona effect: two distinct agent roles (Expert and Motivator) outperformed one combined Mentor agent](split-persona-effect-agents.md) — related

@@ -41,6 +41,19 @@ A two-way ANOVA on CCTST pre-post gain scores showed a significant main effect o
 
 > "The results revealed that the main effect of “participant” was significant, F (1, 84) = 217.15, p = 0.000 < 0.05. This showed that the scores of the experimental group differed significantly from pre-test to post-test to the benefit of post -test."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does debating or discussing controversial issues build critical thinking more than lectures or ordinary lessons?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (4 causal), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Tous et al. 2015](https://doi.org/10.14434/josotl.v15i4.13191) | q3 · causal · r2 | i? | this claim |
+| [Iman 2017](https://doi.org/10.12973/iji.2017.1046a) | q2 · causal · r1 | i? | [Students taught with WSDC debate significantly outperformed control students on both criti](debate-outperforms-control-ct-and-speaking.md) (supports) |
+| [Aarar 2025](https://doi.org/10.3390/educsci15091204) | q2 · causal · r1 | i? | [After debating via Zoom, secondary students outscored non-randomised comparison classes on](dvz-improves-critical-thinking-post-test.md) (supports) |
+| [Muslimin 2023](https://doi.org/10.29333/iji.2023.1617a) | q2 · causal · r2 | i? | [Implementing controversial religious issues in learning improves students' critical thinki](controversial-religious-issues-improve-critical-thinking.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

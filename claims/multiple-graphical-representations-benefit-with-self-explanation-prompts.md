@@ -43,9 +43,10 @@ Experiment 1, a classroom experiment within a series of five experiments and lab
 
 ## Discussion
 
-
 ## Related Claims
-- [Learning with multiple representations imposes high demands and often fails to produce expected results because learners do not integrate the representations](multi-representational-learning-integration-failure.md) — related
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
+
+- [Learning with more than two representations raised performance over two representations when instructional support was given, but not without it](mer-benefits-depend-on-instructional-support.md) — the general claim this finding bears on, with the studies behind it
+- [The authors of a study of self-explanation prompts state, without citing data in the abstract, that learning with multiple representations often falls short because learners do not integrate the representations](multi-representational-learning-integration-failure.md) — related
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — related
 - [Interleaving graphical representations (while moderately interleaving task types) enhances students' benefit from multiple graphical representations](interleaving-graphical-representations-enhances-benefit.md) — related
 - [Connectional sense-making support must precede connectional fluency-building support for students to benefit from the fluency support](sense-making-support-first-prerequisite.md) — related

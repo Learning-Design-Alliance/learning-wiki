@@ -43,8 +43,9 @@ Separate ANOVAs for each test in the experiment, adjusting for test form and SAT
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Laptop note-takers transcribed more verbatim and did worse on conceptual questions than longhand note-takers in one set of experiments, but a direct replication found no consistent difference in test performance](laptop-notes-verbatim-shallower.md) — the general claim this finding bears on, with the studies behind it
 - [Copy Paste Notes Greater One Week Free Response Forgetting](copy-paste-notes-greater-one-week-free-response-forgetting.md)
 - [Novel note-taking tools (Restricted Paste and Selection) produced lower learning outcomes than standard Typing and Paste tools](novel-note-tools-reduced-learning-outcomes.md) — related
 - [Five minutes of reviewing notes before a delayed retest is followed by higher free-response scores whichever way the notes were taken](note-review-free-response-gain-no-tool-condition-interaction.md) — related

@@ -115,6 +115,100 @@
           "~"
         ]
       ]
+    },
+    {
+      "hub": "angoff-higher-pass-rates-than-fixed",
+      "question": "Does the method used to set a pass mark change how many learners pass?",
+      "members": [
+        [
+          "angoff-lower-cutoffs-higher-pass-rates",
+          "+"
+        ],
+        [
+          "angoff-cutoffs-exceed-fixed-60-benchmark",
+          "-"
+        ],
+        [
+          "borderline-regression-higher-pass-rates-than-angoff-osce",
+          "~"
+        ],
+        [
+          "cohen-cutoffs-agree-angoff-overall",
+          "~"
+        ],
+        [
+          "mastery-angoff-highest-cut-scores",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "angoff-good-inter-rater-reliability-dental",
+      "question": "Do the judges who set a pass mark agree closely enough for it to be dependable?",
+      "members": [
+        [
+          "angoff-pass-mark-reference-higher-nonsignificant",
+          "+"
+        ],
+        [
+          "angoff-reliability-increases-with-rater-number",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "norms-valid-only-for-comparable-groups",
+      "question": "Does a norm-referenced score still mean the same thing when the norm group changes?",
+      "members": [
+        [
+          "pandemic-weighted-norms-lower-performance",
+          "+"
+        ],
+        [
+          "static-percentile-cutpoints-underidentify-post-renorming",
+          "+"
+        ],
+        [
+          "2025-norms-based-on-2022-23-and-2023-24-samples",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "grade-overlapping-of-point-scale-scores",
+      "question": "Do scores overlap so much between grades that a grade norm says little about one pupil?",
+      "members": [
+        [
+          "drawing-group-norms-not-per-grade-norms",
+          "+"
+        ],
+        [
+          "kelley-corrected-overlapping-classification-percentage",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "meta-analysis-no-resident-performance-difference-tiered-pf",
+      "question": "Do learners perform as well under pass/fail grading as under graded scales?",
+      "members": [
+        [
+          "honors-pass-fail-higher-basic-medical-science-exam-scores",
+          "~"
+        ],
+        [
+          "pass-fail-grading-negative-effect-performance",
+          "-"
+        ],
+        [
+          "pass-fail-higher-fail-rate-than-tiered-grades",
+          "-"
+        ],
+        [
+          "15-point-grading-slightly-higher-appliance-quality-not-significant-overall",
+          "+"
+        ]
+      ]
     }
   ]
 }

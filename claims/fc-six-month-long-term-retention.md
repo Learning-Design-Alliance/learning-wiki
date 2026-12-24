@@ -43,8 +43,9 @@ Six-month long-term test covering FC #1 and #2 topics, second semester, 15 quest
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classroom shows increased short-term summative test scores compared to traditional classroom, but long-term effects are insignificant](flipped-classroom-short-term-score-gains-long-term-insignificant.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped classroom performance advantages persisted at two weeks in all topics except FC #2, where only a trend appeared](fc-delayed-two-week-retention.md) — related
 - [Flipped classroom seminars improved immediate topic-specific test performance in three of four pharmacology topics compared with conventional teaching](fc-immediate-test-gains-three-topics.md) — related
 - [Students rated flipped pharmacology seminars as more interactive and thought-provoking than conventional ones, but found them time-consuming](fc-student-perception-interactive-time-consuming.md) — related

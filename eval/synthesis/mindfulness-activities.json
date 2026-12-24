@@ -1,72 +1,174 @@
 {
- "principle": "principles/mindfulness-activities",
- "note": "Wave 9 (2026-10-15). Groupings and directions by an agent from the claims' titles and evidence entries. The first finding's members are all practice briefs or second-hand reports (two briefs, Browning 2020 and Murray 2017, plus one implementation report); the second finding's members are all from one classroom experiment (Rief 2026), so its table will show one distinct study.",
- "findings": [
-  {
-   "hub": "mbi-evidence-base-variability-limitation",
-   "question": "Do school and youth mindfulness programmes improve students' regulation, wellbeing and academic outcomes?",
-   "members": [
-    [
-     "mindfulness-programs-benefit-adolescent-regulation",
-     "+"
-    ],
-    [
-     "mindfulness-positive-school-climate-outcomes",
-     "+"
-    ],
-    [
-     "mindfulness-academic-improvement-links",
-     "+"
-    ],
-    [
-     "mindfulness-conflict-resolution-transfer-out-of-school",
-     "+"
-    ],
-    [
-     "co-regulation-supports-climate-and-youth-emotion-regulation",
-     "+"
-    ],
-    [
-     "mindfulness-schools-overall-effect-g-040",
-     "+"
-    ],
-    [
-     "school-mindfulness-small-moderate-effect-youth-mental-health",
-     "+"
-    ],
-    [
-     "mindfulness-domain-effects-cognitive-stress-resilience",
-     "+"
-    ],
-    [
-     "mindfulness-schools-heterogeneous-underpowered",
-     "+"
-    ],
-    [
-     "mindfulness-late-adolescence-largest-effects",
-     "~"
-    ],
-    [
-     "mindfulness-activity-combinations-largest-effects",
-     "~"
-    ],
-    [
-     "mindfulness-facilitator-type-moderates-effects",
-     "~"
-    ],
-    [
-     "individual-differences-program-characteristics-shape-mindfulness-effectiveness",
-     "~"
-    ],
-    [
-     "active-control-rcts-benefits-restricted",
-     "~"
-    ],
-    [
-     "no-condition-difference-state-ma",
-     "-"
-    ]
-   ]
-  }
- ]
+  "principle": "principles/mindfulness-activities",
+  "note": "Wave 9 (2026-10-15). Groupings and directions by an agent from the claims' titles and evidence entries. The first finding's members are all practice briefs or second-hand reports (two briefs, Browning 2020 and Murray 2017, plus one implementation report); the second finding's members are all from one classroom experiment (Rief 2026), so its table will show one distinct study.",
+  "findings": [
+    {
+      "hub": "mbi-evidence-base-variability-limitation",
+      "question": "Do school and youth mindfulness programmes improve students' regulation, wellbeing and academic outcomes?",
+      "members": [
+        [
+          "mindfulness-programs-benefit-adolescent-regulation",
+          "+"
+        ],
+        [
+          "mindfulness-positive-school-climate-outcomes",
+          "+"
+        ],
+        [
+          "mindfulness-academic-improvement-links",
+          "+"
+        ],
+        [
+          "mindfulness-conflict-resolution-transfer-out-of-school",
+          "+"
+        ],
+        [
+          "co-regulation-supports-climate-and-youth-emotion-regulation",
+          "+"
+        ],
+        [
+          "mindfulness-schools-overall-effect-g-040",
+          "+"
+        ],
+        [
+          "school-mindfulness-small-moderate-effect-youth-mental-health",
+          "+"
+        ],
+        [
+          "mindfulness-domain-effects-cognitive-stress-resilience",
+          "+"
+        ],
+        [
+          "mindfulness-schools-heterogeneous-underpowered",
+          "+"
+        ],
+        [
+          "mindfulness-late-adolescence-largest-effects",
+          "~"
+        ],
+        [
+          "mindfulness-activity-combinations-largest-effects",
+          "~"
+        ],
+        [
+          "mindfulness-facilitator-type-moderates-effects",
+          "~"
+        ],
+        [
+          "individual-differences-program-characteristics-shape-mindfulness-effectiveness",
+          "~"
+        ],
+        [
+          "active-control-rcts-benefits-restricted",
+          "~"
+        ],
+        [
+          "no-condition-difference-state-ma",
+          "-"
+        ],
+        [
+          "mbis-small-positive-effects-all-rcts-youth",
+          "+"
+        ],
+        [
+          "school-mindfulness-mixed-results",
+          "+"
+        ],
+        [
+          "mindfulness-yoga-interventions-improved-sr-4-of-8",
+          "+"
+        ],
+        [
+          "meditation-improves-cognitive-functioning-measures",
+          "+"
+        ],
+        [
+          "meditation-small-wellbeing-gains-negative-outcomes",
+          "+"
+        ],
+        [
+          "mindfulness-rct-ysr-improvements-both-groups",
+          "~"
+        ],
+        [
+          "no-condition-difference-math-learning",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "teacher-mindfulness-interventions-stress-anxiety-synthesis",
+      "question": "Does mindfulness training reduce teachers' and school staff's stress?",
+      "members": [
+        [
+          "mindfulness-interventions-support-teacher-wellbeing",
+          "+"
+        ],
+        [
+          "mindfulness-initiatives-improve-educator-wellbeing",
+          "+"
+        ],
+        [
+          "mbsr-improves-teacher-self-regulation-wellbeing",
+          "+"
+        ],
+        [
+          "hmp-reduces-psychological-distress-school-employees",
+          "+"
+        ],
+        [
+          "mindfulness-positive-effects-educator-wellbeing",
+          "+"
+        ],
+        [
+          "mindfulness-sel-no-teacher-wellbeing-effect",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "mss-reduces-exam-period-distress",
+      "question": "Does a mindfulness course lower university students' stress?",
+      "members": [
+        [
+          "mss-reduces-clinical-range-distress-nnt-six",
+          "+"
+        ],
+        [
+          "mbp-reduces-stress-university-students-posttreatment",
+          "+"
+        ],
+        [
+          "mindfulness-mbsr-reduces-student-burnout-symptoms",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "mindfulness-preschool-sr-ef-efficacy",
+      "question": "Do mindfulness activities improve preschool children's self-control and executive function?",
+      "members": [
+        [
+          "no-condition-advantage-peg-tapping-mefs",
+          "-"
+        ],
+        [
+          "mindfulness-sel-null-self-management-relationships-tasks",
+          "-"
+        ],
+        [
+          "kc-no-selective-inhibitory-control-improvement",
+          "-"
+        ],
+        [
+          "kc-effect-sizes-delay-gratification-cognitive-flexibility",
+          "~"
+        ],
+        [
+          "ymp-lower-baseline-children-benefit-most",
+          "~"
+        ]
+      ]
+    }
+  ]
 }

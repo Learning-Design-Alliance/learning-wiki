@@ -43,8 +43,9 @@ Retrospective cohort analysis of 7164 fourth- and fifth-year clinical exams (304
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Meta-analysis finds resident performance from tiered and pass/fail clerkship systems not statistically significantly different across overall performance, learning ability, work habits, personal evaluations and educational evaluation](meta-analysis-no-resident-performance-difference-tiered-pf.md) — the general claim this finding bears on, with the studies behind it
 - [In exams alternating between grading systems within the same year, the fail-rate difference is not statistically significant](alternating-grading-subgroup-nonsignificant.md) — reports the opposite
 - [The Pass/Fail versus Tiered grade fail-rate difference levels out when the near-fail Tiered grade is counted as Fail](near-fail-grade-levels-out-fail-rate-difference.md) — related
 - [Fifth-year students permanently switched from Tiered to Pass/Fail grading failed more often (3.6% vs 1.1%)](permanent-switch-fifth-year-fail-rate-increase.md) — related

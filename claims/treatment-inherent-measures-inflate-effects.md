@@ -45,6 +45,6 @@ The review reports, citing Slavin and Madden (2011), an analysis of What Works C
 
 
 ## Related Claims
-- [Vocabulary Instruction Improves Comprehension](vocabulary-instruction-improves-comprehension.md) — possibly the same claim (merge candidate)
+- [Teaching word meanings improves comprehension of texts that contain those words, with little effect on standardised comprehension tests](vocabulary-instruction-improves-comprehension.md) — possibly the same claim (merge candidate)
 - [Spatial Training Improves Math Performance](spatial-training-improves-math-performance.md) — related
 - [The type of achievement measure moderates the SES-achievement correlation, with single-subject measures yielding larger correlations than general achievement measures](achievement-measure-type-moderates-ses-correlation.md) — related

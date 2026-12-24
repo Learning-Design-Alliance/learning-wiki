@@ -43,8 +43,9 @@ The editorial reports, describing Tong and Chan's quasi-experimental contrast of
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one study of four classes, the class using portfolios guided by knowledge-building principles scored higher on a 300-word essay than the other three](portfolio-principles-higher-conceptual-understanding.md) — the general claim this finding bears on, with the studies behind it
 
 - [Collaborative analytics-supported reflective assessment helped pre-service teachers develop collaborative inquiry competencies](collaborative-analytics-reflective-assessment-pst-competencies.md) — related
 - [Group meta-discourse in Knowledge Forum is associated with higher individual learning among university students](meta-discourse-groups-higher-individual-learning.md) — related

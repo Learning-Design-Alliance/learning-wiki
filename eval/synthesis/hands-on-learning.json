@@ -33,6 +33,30 @@
         [
           "ai-mediated-feedback-in-hands-on-exhibits-improves-learning-and-engagement",
           "~"
+        ],
+        [
+          "cpa-improves-mcu-mr-fractions-grade3",
+          "+"
+        ],
+        [
+          "cra-sequence-math-improvements-across-grade-levels",
+          "+"
+        ],
+        [
+          "representations-manipulatives-positive-effects",
+          "+"
+        ],
+        [
+          "generic-beats-concrete-immediate-transfer",
+          "-"
+        ],
+        [
+          "generic-advantage-dissipates-over-weeks",
+          "~"
+        ],
+        [
+          "cost-of-multiple-concrete-representations",
+          "~"
         ]
       ]
     },

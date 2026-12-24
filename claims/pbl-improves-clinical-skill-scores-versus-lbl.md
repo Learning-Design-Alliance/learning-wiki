@@ -55,7 +55,7 @@ Ge Wei-Li, Zhu Xia-Yin, Lin Jiang-Bo, Jiang Jian-Jun, Li Tao, Lu Yi-Fei, Mi Ya-F
 
 `q2 · i?` · `quant-synthesis · r2`
 
-Umbrella review reports the Ma et al. meta-analysis of 12 RCTs in clinical medicine (1003 participants): PBL significantly increased skill scores by a printed unstandardised mean difference of 1.56 (95% CI 0.87–2.25, P < 0.00001) versus LBL; heterogeneity I2 = 88%. No standardised effect size is printed.
+Umbrella review reports the Ma et al. meta-analysis of 12 RCTs in clinical medicine (1003 participants): PBL significantly increased skill scores by "a mean of 1.56" (95% CI 0.87–2.25, P < 0.00001) versus LBL; heterogeneity I2 = 88%. The umbrella review does not say the figure is standardised; the meta-analysis itself reports it as a standardised mean difference.
 
 > "The meta-analysis conducted by Ma et al. [27] found that the PBL teaching model significantly increased skill scores by a mean of 1.56 compared with those of the life-based learning (LBL) teaching model (95% CI, 0.87–2.25; P < 0.00001),"
 
@@ -78,6 +78,27 @@ Ge Wei-Li, Zhu Xia-Yin, Lin Jiang-Bo, Jiang Jian-Jun, Li Tao, Lu Yi-Fei, Mi Ya-F
 Umbrella review reports the Li et al. meta-analysis of 76 RCTs in Chinese standardized residency training (4597 residents): a printed unstandardised weighted mean difference in skill scores of WMD = 6.54 (95% CI 4.55–8.53, p < 0.0001) favoring the PBL intervention group over LBL. No standardised effect size is printed.
 
 > "Additionally, Li et al. [28] showed a significant difference in skill scores (WMD = 6.54, 95% CI: 4.55–8.53, p < 0.0001) in favor of the intervention group compared to the LBL group."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does PBL raise clinical and practical skill scores over lectures?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **12 distinct studies** (9 quant-synthesis, 2 causal, 1 kind not coded), `q2`–`q3`, 7 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Ge Wei-Li 2025](https://doi.org/10.1186/s12909-025-06951-z) | q2 · quant-synthesis · r2 | i?; i2 | this claim |
+| [Zhang Song 2018](https://doi.org/10.1097/md.0000000000010069) | q3 · quant-synthesis · r3 | i3 | [Chinese radiology students taught with PBL score higher on film-reading skill tests than t](pbl-higher-skill-scores-chinese-radiology.md) (supports) |
+| [Li Ting 2024](https://doi.org/10.1186/s12909-024-05244-1) | q3 · quant-synthesis · r3 | i3 | [PBL teaching yields higher procedural skill and clinical skill scores than traditional tea](pbl-higher-skill-scores-orthopaedics.md) (supports) |
+| [Bi S 2021](https://doi.org/10.1097/md.0000000000024660) | q3 · quant-synthesis · r1 | i3 | [PBL significantly increases clinical operation scores compared with traditional teaching i](pbl-increases-clinical-operation-scores-china-obgyn.md) (supports); [PBL significantly increases clinical practice scores compared with traditional teaching in](pbl-increases-clinical-practice-scores-china-obgyn.md) (supports) |
+| [Ma Yimei MM 2019](https://doi.org/10.1097/md.0000000000014052) | q3 · quant-synthesis · r2 | i3 | [PBL significantly increases skill scores compared with LBL in Chinese pediatric medical ed](pbl-increases-skill-scores-pediatric-china.md) (supports) |
+| [Wang 2016](https://doi.org/10.1038/srep36279) | q3 · quant-synthesis · r2 | i3 | [PBL improves skill scores in Chinese physical diagnostics education compared with traditio](pbl-skill-scores-chinese-physical-diagnostics-meta-analysis.md) (supports) |
+| [Li Tingting 2022](https://doi.org/10.1186/s12909-022-03254-5) | q3 | i? | [PBL-based teaching yields higher practical-skills assessment scores than LBL in Chinese st](pbl-higher-practical-skills-chinese-srt.md) (supports); [PBL-based teaching shows no advantage over LBL on operational skills in diagnostic imaging](pbl-no-advantage-diagnostic-imaging-skills.md) (qualifies); [PBL-based teaching shows no significant advantage over LBL for self-directed learning, com](pbl-no-advantage-self-directed-communication-hands-on.md) (qualifies) |
+| [Zhang Zhigang 2026](https://doi.org/10.1186/s12909-026-09964-4) | q2 · causal · r2 | i? | [No significant difference between PBL-CBL and traditional groups in post-class basic knowl](pbl-cbl-no-difference-basic-knowledge-skills-scores.md) (counts against) |
+| [Xiong Xianghua 2025](https://doi.org/10.1186/s12909-025-07741-3) | q3 · quant-synthesis · r2 | i3; i? | [PBL-CBL improves physical examination and case analysis performance relative to LBL](pbl-cbl-physical-exam-case-analysis.md) (supports); [PBL-CBL improves plaster immobilization skills, and subjective ratings of debridement prof](pbl-cbl-procedural-skills-plaster-debridement-aseptic.md) (supports) |
+| [Gu Peng 2026](https://doi.org/10.1186/s12909-026-08582-4) | q3 · quant-synthesis · r3 | i? | [Compared to lecture-based learning, PACS-CBL produced the greatest improvement in practica](pacs-cbl-greatest-skills-exam-gains.md) (qualifies) |
+| [Yan Jingxin 2024](https://doi.org/10.1186/s12909-024-05615-8) | q2 · quant-synthesis · r2 | i? | [For practical skills examination scores in TACE teaching, PBL combined with TBL ranked bes](pbl-tbl-best-practical-skills-scores-tace.md) (qualifies) |
+| [Owolabi Joshua O. 2025](https://doi.org/10.1186/s12909-025-07819-y) | q2 · causal · r1 | i? | [Students taught with PBL plus virtual simulation scored higher in clinical biochemistry th](pbl-virtual-simulation-improves-theory-and-skills.md) (qualifies) |
+<!-- synthesis:end -->
 
 ## Discussion
 

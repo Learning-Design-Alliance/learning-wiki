@@ -39,7 +39,7 @@ The article recommends that "attaching some form of credit to formative assessme
 
 ## Claims
 
-- [Grade incentives in formative assessments were associated with student performance in one group with no comparison group (odds ratio 6.19)](../claims/grade-incentives-fa-strongest-remediation-predictor-or-6-19.md) [+W]
+- [In one group of first-year medical students, the association between grade incentives in formative assessment and performance was too imprecise to rely on (odds ratio 6.19, 95% CI 0.43 to 13.61)](../claims/grade-incentives-fa-strongest-remediation-predictor-or-6-19.md) [+W]
 
 ## Related Strategies
 

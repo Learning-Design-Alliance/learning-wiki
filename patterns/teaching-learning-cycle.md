@@ -14,7 +14,7 @@ grain_size: unit
 # Teaching-Learning Cycle (Model–Joint Construction–Independent Construction)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 16 claims (8 for, 8 mixed) · 10 studies (7 causal, 1 quant-synthesis, 1 qualitative, 1 design), `q1`–`q3` · 5 of 10 report an effect size · 16 claims rest on one study
+> **Evidence** · 20 claims (12 for, 8 mixed) · 17 studies (11 causal, 4 quant-synthesis, 1 qualitative, 1 design), `q1`–`q3` · 9 of 17 report an effect size · 18 claims rest on one study
 
 ## Description and scope
 
@@ -85,6 +85,15 @@ Ask for three facts when the brief omits them: **what the target text is and who
 | Only one or two lessons are available | Teach one genre feature or stage, and run a short joint text then an independent attempt; skip full analysis of several models | untested proposal |
 | High-stakes `workplace` or assessed `procedure` document | Write the criteria from the models in advance, use them for independent-text review, and keep a draft stage with feedback before submission | untested proposal |
 | Large class | Run joint construction as a whole-class text with random contributors, and use paired first drafts with individual final texts | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does teaching how a type of text works, with models and guided writing, improve what learners write?* [Genre-based instruction produces significantly better post-test writing performance than traditional instruction for Iranian EFL learners](../claims/genre-based-instruction-improves-efl-writing-posttest.md) [+W]
+- *Does teaching reading through text genres improve reading comprehension over usual instruction?* [Prior studies report positive relationships between genre awareness or genre-based instruction and reading comprehension](../claims/prior-gbi-reading-studies-positive-findings.md) [+W]
+- *Does writing together with others improve learners' writing more than writing alone?* [Collaborative Writing Improves Text Quality](../claims/collaborative-writing-improves-text-quality.md) [+M]
+- *Does teaching writing strategies explicitly, or modelling them, improve what learners write over usual lessons?* [Strategy Instruction Improves Writing Quality](../claims/strategy-instruction-improves-writing-quality.md) [+M]
 
 ## Elements and limits
 

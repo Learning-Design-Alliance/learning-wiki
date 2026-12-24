@@ -57,8 +57,9 @@ ANCOVA of retelling vocabulary with pretelling vocabulary as covariate, analyzed
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Technology-enhanced stories yield a small but significant additional benefit over traditional story presentations for story comprehension and expressive vocabulary in young children](technology-enhanced-stories-small-benefit-comprehension-expressive-vocabulary.md) — the general claim this finding bears on, with the studies behind it
 - [Animated e-books mediated preschool children's interactions with text similarly to adult facilitation, supporting group reading, collective anticipation, and peer social exchanges](ebooks-mediate-childrens-text-interactions.md) — related
 - [Multimedia features did not significantly change story comprehension: a marginal upward trend in dual-language e-books (p = .060) and no effect in single-language e-books](comprehension-benefit-dual-language-only.md) — related
 - [Preschoolers whose teachers read them science stories interactively for eight weeks scored higher on expressive vocabulary afterwards than children on the regular programme, with no reliable difference detected in receptive vocabulary](posttest-between-group-expressive-significant-receptive-null.md) — related

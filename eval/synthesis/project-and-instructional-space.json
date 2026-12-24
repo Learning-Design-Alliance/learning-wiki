@@ -141,6 +141,178 @@
         [
           "agent-enacted-conflict-shifts-design-thinking",
           "-"
+        ],
+        [
+          "diy-digital-learning-hits-wall",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "project-based-learning-improves-achievement",
+      "question": "Does a real-world purpose (a project, a community need, a live event) improve learning beyond the product?",
+      "members": [
+        [
+          "service-learning-improves-civic-and-personal-outcomes",
+          "+"
+        ],
+        [
+          "spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry",
+          "~"
+        ],
+        [
+          "pbl-outperformed-sbl-budgeting-posttest-middle-school",
+          "+"
+        ],
+        [
+          "pbl-fci-achievement-gain-high-school-physics",
+          "~"
+        ],
+        [
+          "pbl-raises-achievement-24-percent-variance",
+          "+"
+        ],
+        [
+          "pjbl-moderate-overall-effect-english-proficiency",
+          "+"
+        ],
+        [
+          "informal-pjbl-moderate-effect-learning-gains",
+          "+"
+        ],
+        [
+          "stem-pjbl-solar-energy-meta-analysis-large-effect",
+          "+"
+        ],
+        [
+          "construction-project-model-achievement-beats-lecture",
+          "+"
+        ],
+        [
+          "steam-pbl-df-biopolymer-intervention-improves-math-performance",
+          "~"
+        ],
+        [
+          "pbl-no-significant-achievement-effect-structure-properties-matter",
+          "-"
+        ],
+        [
+          "seitla-project-based-modest-effect",
+          "+"
+        ],
+        [
+          "stem-pjbl-solar-studies-heterogeneity",
+          "~"
+        ],
+        [
+          "project-based-learning-rct-advantage-traditional-instruction",
+          "+"
+        ],
+        [
+          "project-based-greater-tosls-gains",
+          "+"
+        ],
+        [
+          "stem-pbl-raises-kindergarten-environmental-knowledge",
+          "+"
+        ],
+        [
+          "cl-pbl-cloud-posttest-significant",
+          "+"
+        ],
+        [
+          "pjbl-outperforms-conventional-teaching-iot-achievement",
+          "+"
+        ],
+        [
+          "pbl-improves-efl-vocabulary-recall",
+          "+"
+        ],
+        [
+          "pjbl-higher-physics-achievement-than-di",
+          "+"
+        ],
+        [
+          "hybrid-pjbl-higher-learning-outcomes",
+          "+"
+        ],
+        [
+          "stem-pjbl-optics-higher-posttest-achievement",
+          "+"
+        ],
+        [
+          "project-method-application-level-final-test",
+          "+"
+        ],
+        [
+          "project-ibl-intel-posttest-significant-advantage",
+          "+"
+        ],
+        [
+          "pbl-real-projects-no-literacy-impact",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "studio-authentic-motivation-beyond-grades",
+      "question": "Do students put more of themselves into projects that feel real?",
+      "members": [
+        [
+          "student-engagement-authenticity-clear-sequence",
+          "+"
+        ],
+        [
+          "students-report-hands-on-learning-most-effective",
+          "+"
+        ],
+        [
+          "narrative-raised-stakes-motivation-engagement",
+          "+"
+        ],
+        [
+          "students-insufficient-industry-engagement-iteration2",
+          "~"
+        ],
+        [
+          "hands-on-appreciated-insufficient-when-topic-perceived-useless",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "inquiry-final-project-real-world-inquiry-mindset",
+      "question": "Do real-world projects make learners more confident in what they can do?",
+      "members": [
+        [
+          "authentic-projects-build-career-self-efficacy",
+          "+"
+        ],
+        [
+          "pbl-vs-sbl-confidence-no-significant-difference",
+          "-"
+        ],
+        [
+          "project-service-learning-lower-self-efficacy-instruction-engagement",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "self-paced-mastery-programs-reduce-college-course-completion",
+      "question": "Do more students drop out or fail to finish when they must reach mastery before moving on?",
+      "members": [
+        [
+          "cbe-gatekeeper-completion-lower-than-comparison",
+          "+"
+        ],
+        [
+          "mastery-improves-engagement-attrition",
+          "~"
+        ],
+        [
+          "mastery-learning-higher-earned-credit-rates",
+          "~"
         ]
       ]
     }

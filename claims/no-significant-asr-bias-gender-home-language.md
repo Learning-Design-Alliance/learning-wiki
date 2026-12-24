@@ -44,7 +44,8 @@ Bias analysis comparing model vs human score differences by gender (male|female 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Large language models scoring ten NAEP maths items showed no meaningful demographic bias relative to human scores](no-meaningful-demographic-bias-naep-scoring-models.md) — the general claim this finding bears on, with the studies behind it
 - [Fully automated WCPM scores from Whisper V2 transcriptions closely align with expert human raters (correlation 0.98, average difference 4.82 WCPM)](automated-wcpm-correlates-098-human-raters.md) — related
 - [Interaction effects between student background variables (BOOKS, LANG, GENDER) and outcomes were statistically insignificant in both achievement and confidence models](background-interactions-insignificant.md) — related

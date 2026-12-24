@@ -63,6 +63,6 @@ Narrative review attribution: the review reports, citing Beach and Alvarez (2015
 - [Participation in the iGEM competition develops students' lab, research, communication, project-management, and interdisciplinary teamwork skills](igem-participation-skill-development.md) — a narrower finding that bears on this claim
 - [Students cite research skill development, collaboration skills, active learning, and increased motivation as the most beneficial aspects of the PBL-based CRE](cre-open-ended-benefits.md) — a narrower finding that bears on this claim
 - [Major student-driven creative projects are widely used in complex systems coursework and were reported as successful and popular with students](student-led-creative-projects-widespread-successful.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
 - [iGEM participants rated active learning items significantly higher than controls](acbl-active-learning-gains.md) — related
 - [ACBL participants reported increased collaboration and communication skills](acbl-collaboration-communication-gains.md) — related

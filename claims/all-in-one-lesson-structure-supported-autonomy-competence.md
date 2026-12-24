@@ -45,9 +45,9 @@ Inductive analysis of six semi-structured interviews (376 codes, 19 categories, 
 
 
 ## Related Claims
-- [Clear Structure Improves Learning](clear-structure-improves-learning.md) — related
+- [Signals that mark how a material is organised give a small average learning gain in multimedia lessons, while in text they mainly change what is recalled and not how much](clear-structure-improves-learning.md) — related
 - [Correctness and informative feedback with appropriate challenge fostered competence and autonomy](feedback-features-fostered-competence-autonomy.md) — related
 - [Learners who know more beforehand tend to know more afterwards, but on average prior knowledge barely predicts how much they gain, and this varies widely](prior-knowledge-determines-new-learning.md) — related
 - [Advance organizers produce a small average learning benefit, larger for high-ability than for low-ability learners](advance-organizers-improve-learning.md) — related
-- [Signaling Improves Learning](signaling-improves-learning.md) — related
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — related
 - [Students' confidence and autonomy with digital tools improved steadily across the intervention lessons](tablet-autonomy-improved-across-lessons.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: CPR skills deteriorate within three to six months without frequent practice or retraining
-description: CPR skills deteriorate within three to six months without frequent practice or retraining
+title: "A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed"
+description: "A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed"
 id: cpr-skills-decay-3-6-months
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-12-04
 sources:
   - id: garcía-suárez-2019
     resource: "https://doi.org/10.3390/ijerph16050768"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# CPR skills deteriorate within three to six months without frequent practice or retraining
+# A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Trained individuals' CPR skills deteriorate over a period of between 3 and 6 months if not frequently performed, motivating retraining measures. [→ García-Suárez 2019](#garcia-suarez-2019)
@@ -38,7 +37,7 @@ García-Suárez, M., Méndez-Martínez, C., Martínez-Isasi, S., Gómez-Salgado,
 
 `q2 · i?` · `quant-synthesis · r2`
 
-The review's introduction states, citing prior studies, that "their skills deteriorate over a period of between 3 and 6 months" without frequent performance, and argues learning strategies should be combined with retraining in that window.
+The review's introduction states, citing prior studies, that "their skills deteriorate over a period of between 3 and 6 months" without frequent performance, and argues learning strategies should be combined with retraining in that window. This is background, not a finding of the review, whose own retention results are mixed: in one study fewer people in both groups performed quality CPR at 6 months, while in another CPR skills were better at 3 months than at the earlier assessment, without a refresher.
 
 > "In addition, if those who have been trained in CPR do not frequently perform it, their skills deteriorate over a period of between 3 and 6 months."
 
@@ -46,6 +45,10 @@ The review's introduction states, citing prior studies, that "their skills deter
 Problems in the article itself, found on checking this page against it: The review contradicts itself on Roppolo et al. [9]: the results text says voice advisory manikin groups had significantly better skills, Table 3 says the only significant skill difference favoured the traditional group.
 
 ## Related Claims
+
+- [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](skill-decay-6-months-after-simulation.md) — the general claim this finding bears on, with the studies behind it
+
+- [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](substantial-skill-loss-with-nonuse.md) — the general claim this finding bears on, with the studies behind it
 
 - [Theoretical BLS knowledge outcomes do not differ between instructor-led sessions and self-directed computer CD/DVD learning](bls-theory-instructor-vs-self-directed-no-difference.md)
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related

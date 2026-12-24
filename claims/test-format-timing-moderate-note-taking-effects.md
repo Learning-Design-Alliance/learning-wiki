@@ -62,8 +62,9 @@ Narrative review of Bui et al. (2013, study 2, n = 76), a 2x2 design with organi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Laptop note-takers transcribed more verbatim and did worse on conceptual questions than longhand note-takers in one set of experiments, but a direct replication found no consistent difference in test performance](laptop-notes-verbatim-shallower.md) — the general claim this finding bears on, with the studies behind it
 - [Laptop versus longhand note-taking effects are mixed: typing benefited memory in some studies but longhand benefited conceptual questions in others](laptop-longhand-divergent-effects.md) — related
 - [Lecture modality (written, audio, video, live) shows no consistent effect on memory for lecture content or on the note-taking effect](lecture-modality-no-effect-note-taking-memory.md) — related
 - [Transcribed versus organised note-taking effects depend on lecture format: transcription won with audio lectures, summarising won with text](note-structure-transcribe-organise-format-dependent.md) — related

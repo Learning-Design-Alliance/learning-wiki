@@ -58,8 +58,9 @@ Report's equity-practice discussion of data access barriers: faculty lacked acce
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Payne argues that color-blind ideology in schools precludes discussion of how outcomes and privilege are distributed by race](colorblindness-blocks-distribution-discussion.md) — the general claim this finding bears on, with the studies behind it
 - [Launching RPP work with disaggregated student data highlighted equity issues without assigning blame](student-data-first-launch-highlighted-equity-without-blame.md) — possibly the same claim (merge candidate)
 - [In early online implementations of the Skyline Data Path course, Filipino students' success rates exceeded the course average while Latino students' fell below it](data-path-disaggregated-success-rates.md) — a narrower finding that bears on this claim
 - [Adaptive courseware in a corequisite statistics course was associated with improved course outcomes, particularly for Pell-eligible and corequisite students, but effects are confounded with instructor practices](wileyplus-adaptive-courseware-statistics-outcomes.md) — related

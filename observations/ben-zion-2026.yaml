@@ -1,0 +1,765 @@
+# Ben-Zion, Carroll, West, Wong & Finkelstein (2026): one physics lab on electric
+# potentials done with physical equipment, a prebuilt simulation, or a simulation
+# students generated with AI. Read from the arXiv copy (2509.22929).
+#
+# Three quasi-experimental groups made of seven lab sections. The article prints no
+# total analysed n; 161 (and 93, 95 and 134 for pairs) are sums of the group sizes in
+# Table A2.1. Sections and teaching assistants are not modelled in its analysis.
+#
+# The text layer splits one standard deviation (midterm, AI group: "12.99" / "8"), so
+# it is given in a note, not as a number. The article states two different delays for
+# the midterm (one week, three weeks); both are kept in the time label. Bar-chart
+# medians are not read from the figures: the medians here are those of Table A2.1.
+
+schema_version: 2
+
+study:
+  key: ben-zion-2026
+  citation: 'Ben-Zion, Y., Carroll, T. K., West, C. G., Wong, J., & Finkelstein, N. D. (2026). Leveraging
+    generative artificial intelligence for simulation-based physics experiments: A new approach to virtual
+    learning about the real world.'
+  doi: 10.1103/s8dy-kqy5
+  design:
+    family: quasi-experimental
+    design_detail: '"Three quasi-experimental groups" formed from seven laboratory sections taught by
+      four teaching assistants. The assistant with one section was assigned the physical lab; the other
+      three were each randomly assigned one section with the prebuilt simulation and one with the AI activity.
+      No pretest. The authors call it an exploratory study.'
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-author-manuscript (arXiv 2509.22929)
+  verification: unverified
+
+appears_in:
+  - claim: ai-and-prebuilt-sims-outperform-physical-lab-on-conceptual-questions
+    bearing: supports
+    anchor: yossi-ben-zion-2026
+  - claim: ai-and-prebuilt-sims-outperform-physical-lab-on-conceptual-questions
+    bearing: supports
+    anchor: yossi-ben-zion-2026-2
+  - claim: simulation-advantage-immediate-not-sustained
+    bearing: supports
+    anchor: yossi-ben-zion-2026
+  - claim: simulation-advantage-immediate-not-sustained
+    bearing: supports
+    anchor: yossi-ben-zion-2026-2
+
+evidence_base:
+  unit: participants
+  size:
+    value: 161
+    unit: participants
+  additional_sizes:
+    - value: 187
+      unit: participants
+      note: initial enrolment in the course
+    - value: 7
+      unit: classes
+      note: laboratory sections, taught by four teaching assistants; the unit assigned to a lab type
+  population:
+    description: Students in the second semester of an introductory physics course for life science majors,
+      taught without calculus; 54.5% of enrolled students non-male identifying; mostly life science and
+      premed majors.
+    age_or_stage: 'University: sophomores 6%, juniors 28%, seniors 38%, postbaccalaureate 28%'
+    age: unreported
+  context:
+    setting: Third weekly laboratory meeting of the semester, spring 2025, large R1 public university
+      in the western United States; the lab was followed by lectures, homework and exam reviews on the
+      same content for all students
+  arms:
+    - id: ai-generated-simulation
+      description: Students pasted a supplied prompt into Claude AI (Sonnet 4, free version) to generate
+        a simulation of electric potential, then tested it, refined it with their own prompts and used
+        it for the same tasks as the prebuilt simulation.
+      size:
+        value: 66
+        unit: participants
+      elements:
+        - term: AI-generated simulation
+          anchors:
+            - elements/simulation
+      dose:
+        amount: 1
+        unit: laboratory meeting
+      implementation_notes:
+        - Free-tier limits on prompts and sessions moved some students to a weaker model or to working
+          with peers.
+    - id: prebuilt-simulation
+      description: An interactive simulation of electric potential built in advance by one of the authors
+        with AI tools and given to students in its final form.
+      size:
+        value: 68
+        unit: participants
+      elements:
+        - term: pre-built digital simulation
+          anchors:
+            - elements/simulation
+      dose:
+        amount: 1
+        unit: laboratory meeting
+    - id: physical-equipment
+      description: 'The established hands-on lab: mapping equipotential lines with a multimeter in a tub
+        of conductive solution with metal objects connected to a battery.'
+      size:
+        value: 27
+        unit: participants
+      elements:
+        - term: physical equipment
+          anchors: []
+      dose:
+        amount: 1
+        unit: laboratory meeting
+      implementation_notes:
+        - Also covered non-point charges and electric field lines, which the simulation groups did not.
+
+comparisons:
+  - id: three-lab-types
+    kind: between-groups
+    index_arm:
+      - ai-generated-simulation
+      - prebuilt-simulation
+    reference_arm: physical-equipment
+    description: Omnibus test across all three lab types; not a test of the two simulation groups pooled
+      against the physical lab.
+  - id: ai-vs-lab
+    kind: between-groups
+    index_arm: ai-generated-simulation
+    reference_arm: physical-equipment
+    description: AI-generated simulation against physical equipment.
+  - id: sim-vs-lab
+    kind: between-groups
+    index_arm: prebuilt-simulation
+    reference_arm: physical-equipment
+    description: Prebuilt simulation against physical equipment.
+  - id: ai-vs-sim
+    kind: between-groups
+    index_arm: ai-generated-simulation
+    reference_arm: prebuilt-simulation
+    description: AI-generated simulation against prebuilt simulation.
+
+observations:
+  - id: cq-omnibus
+    sample:
+      value: 161
+      unit: participants
+    comparison_ref: three-lab-types
+    outcome:
+      construct: Conceptual understanding of electric potential
+      source_language: conceptual assessments of the laboratory content
+      measure: Five multiple-choice conceptual questions, identical across groups
+      scale: percent, 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the lab activity
+    result:
+      measure_type: eta_squared
+      estimate: 0.359
+      statistic: H(2) = 58.718
+      p_value: < .001
+      model: Kruskal-Wallis test
+      interpretation: Scores differed across the three lab types; the authors call the effect strong.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not adjust for the seven lab sections or the four teaching assistants;
+      students are the unit of analysis.
+    source_quote: CQTot 2 58.718 0.000 0.359
+    source_location: Table II; Results A
+  - id: cq-ai-vs-lab
+    sample:
+      value: 93
+      unit: participants
+    comparison_ref: ai-vs-lab
+    outcome:
+      construct: Conceptual understanding of electric potential
+      source_language: conceptual assessments of the laboratory content
+      measure: Five multiple-choice conceptual questions, identical across groups
+      scale: percent, 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the lab activity
+    result:
+      measure_type: other
+      p_value: 0.000 as printed (< .001 in the text)
+      model: Dunn's post-hoc test after Kruskal-Wallis, adjusted p-value
+      interpretation: Students who generated a simulation with AI scored higher than those using physical
+        equipment.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The analysed n is the sum of the two printed group sizes. The article does not
+      adjust for the seven lab sections or the four teaching assistants; students are the unit of analysis.
+    source_quote: AI vs Lab 0.000
+    source_location: Table III
+  - id: cq-sim-vs-lab
+    sample:
+      value: 95
+      unit: participants
+    comparison_ref: sim-vs-lab
+    outcome:
+      construct: Conceptual understanding of electric potential
+      source_language: conceptual assessments of the laboratory content
+      measure: Five multiple-choice conceptual questions, identical across groups
+      scale: percent, 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the lab activity
+    result:
+      measure_type: other
+      p_value: 0.000 as printed (< .001 in the text)
+      model: Dunn's post-hoc test after Kruskal-Wallis, adjusted p-value
+      interpretation: Students with the prebuilt simulation scored higher than those using physical equipment.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The analysed n is the sum of the two printed group sizes. The article does not
+      adjust for the seven lab sections or the four teaching assistants; students are the unit of analysis.
+    source_quote: Sim vs Lab 0.000
+    source_location: Table III
+  - id: cq-ai-vs-sim
+    sample:
+      value: 134
+      unit: participants
+    comparison_ref: ai-vs-sim
+    outcome:
+      construct: Conceptual understanding of electric potential
+      source_language: conceptual assessments of the laboratory content
+      measure: Five multiple-choice conceptual questions, identical across groups
+      scale: percent, 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the lab activity
+    result:
+      measure_type: other
+      p_value: '0.258'
+      model: Dunn's post-hoc test after Kruskal-Wallis, adjusted p-value
+      interpretation: No significant difference between the two simulation groups.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The analysed n is the sum of the two printed group sizes. The article does not
+      adjust for the seven lab sections or the four teaching assistants; students are the unit of analysis.
+    source_quote: AI vs Sim 0.258
+    source_location: Table III
+  - id: cq-mean-ai
+    sample:
+      value: 66
+      unit: participants
+    arm_ref: ai-generated-simulation
+    outcome:
+      construct: Conceptual understanding of electric potential
+      source_language: conceptual assessments of the laboratory content
+      measure: Five multiple-choice conceptual questions, identical across groups
+      scale: percent, 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the lab activity
+    result:
+      measure_type: mean
+      estimate: 83.64
+      sd: 14.43
+      unit: percent
+      descriptives: median 80
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: AI (N=66) Median 80 80 76.6 Mean 83.64 81.82 74.86
+    source_location: Table A2.1
+  - id: cq-mean-sim
+    sample:
+      value: 68
+      unit: participants
+    arm_ref: prebuilt-simulation
+    outcome:
+      construct: Conceptual understanding of electric potential
+      source_language: conceptual assessments of the laboratory content
+      measure: Five multiple-choice conceptual questions, identical across groups
+      scale: percent, 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the lab activity
+    result:
+      measure_type: mean
+      estimate: 85.59
+      sd: 13.76
+      unit: percent
+      descriptives: median 80
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: (N=68) Median 80 85 78.1 Mean 85.59 81.69 77.11
+    source_location: Table A2.1
+  - id: cq-mean-lab
+    sample:
+      value: 27
+      unit: participants
+    arm_ref: physical-equipment
+    outcome:
+      construct: Conceptual understanding of electric potential
+      source_language: conceptual assessments of the laboratory content
+      measure: Five multiple-choice conceptual questions, identical across groups
+      scale: percent, 0-100
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the lab activity
+    result:
+      measure_type: mean
+      estimate: 48.89
+      sd: 20.25
+      unit: percent
+      descriptives: median 60
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: (N=27) Median 60 80 78.1 Mean 48.89 78.15 68.98
+    source_location: Table A2.1
+  - id: midterm-omnibus
+    sample:
+      value: 161
+      unit: participants
+    comparison_ref: three-lab-types
+    outcome:
+      construct: Midterm physics examination
+      source_language: midterm exam
+      measure: Total score on the course midterm (all topics)
+      scale: 0-100
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: midterm exam; "one week later" in the design section and "three weeks later" in the assessment
+        section
+    result:
+      measure_type: other
+      statistic: H(2) = 0.837
+      p_value: '.658'
+      model: Kruskal-Wallis test
+      interpretation: No significant difference on the midterm. Equivalence was not tested.
+      note: The authors add, without figures, that groups also did not differ on the midterm questions
+        about electric potential.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The article gives two different delays for the midterm. The article does not
+      adjust for the seven lab sections or the four teaching assistants; students are the unit of analysis.
+    source_quote: HMQTot(2) = 0.837, p = .658
+    source_location: Table II; Results A
+  - id: midterm-mean-ai
+    sample:
+      value: 66
+      unit: participants
+    arm_ref: ai-generated-simulation
+    outcome:
+      construct: Midterm physics examination
+      source_language: midterm exam
+      measure: Total score on the course midterm (all topics)
+      scale: 0-100
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: midterm exam; "one week later" in the design section and "three weeks later" in the assessment
+        section
+    result:
+      measure_type: mean
+      estimate: 81.82
+      unit: percent
+      descriptives: median 80
+      note: 'The standard deviation is split across two lines in the text layer ("12.99" then "8"), so
+        it is given here in words only: 12.998 on the natural reading.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: AI (N=66) Median 80 80 76.6 Mean 83.64 81.82 74.86
+    source_location: Table A2.1
+  - id: midterm-mean-sim
+    sample:
+      value: 68
+      unit: participants
+    arm_ref: prebuilt-simulation
+    outcome:
+      construct: Midterm physics examination
+      source_language: midterm exam
+      measure: Total score on the course midterm (all topics)
+      scale: 0-100
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: midterm exam; "one week later" in the design section and "three weeks later" in the assessment
+        section
+    result:
+      measure_type: mean
+      estimate: 81.69
+      sd: 13.43
+      unit: percent
+      descriptives: median 85
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: (N=68) Median 80 85 78.1 Mean 85.59 81.69 77.11
+    source_location: Table A2.1
+  - id: midterm-mean-lab
+    sample:
+      value: 27
+      unit: participants
+    arm_ref: physical-equipment
+    outcome:
+      construct: Midterm physics examination
+      source_language: midterm exam
+      measure: Total score on the course midterm (all topics)
+      scale: 0-100
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: midterm exam; "one week later" in the design section and "three weeks later" in the assessment
+        section
+    result:
+      measure_type: mean
+      estimate: 78.15
+      sd: 17.05
+      unit: percent
+      descriptives: median 80
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: (N=27) Median 60 80 78.1 Mean 48.89 78.15 68.98
+    source_location: Table A2.1
+  - id: final-omnibus
+    sample:
+      value: 161
+      unit: participants
+    comparison_ref: three-lab-types
+    outcome:
+      construct: Final physics examination
+      source_language: final exam
+      measure: Total score on the course final exam (all topics)
+      scale: 0-100
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: final exam; "approximately two and a half months later" in the design section and "12 weeks
+        later" in the assessment section
+    result:
+      measure_type: other
+      statistic: H(2) = 3.302
+      p_value: '.192'
+      model: Kruskal-Wallis test
+      interpretation: No significant difference on the final exam. Equivalence was not tested.
+      note: The authors add, without figures, that groups also did not differ on the final exam questions
+        about electric potential.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The article does not adjust for the seven lab sections or the four teaching assistants;
+      students are the unit of analysis.
+    source_quote: (HFQTot (2)=3.302, p=.192)
+    source_location: Table II; Results A
+  - id: final-mean-ai
+    sample:
+      value: 66
+      unit: participants
+    arm_ref: ai-generated-simulation
+    outcome:
+      construct: Final physics examination
+      source_language: final exam
+      measure: Total score on the course final exam (all topics)
+      scale: 0-100
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: final exam; "approximately two and a half months later" in the design section and "12 weeks
+        later" in the assessment section
+    result:
+      measure_type: mean
+      estimate: 74.86
+      sd: 14.1
+      unit: percent
+      descriptives: median 76.6
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: AI (N=66) Median 80 80 76.6 Mean 83.64 81.82 74.86
+    source_location: Table A2.1
+  - id: final-mean-sim
+    sample:
+      value: 68
+      unit: participants
+    arm_ref: prebuilt-simulation
+    outcome:
+      construct: Final physics examination
+      source_language: final exam
+      measure: Total score on the course final exam (all topics)
+      scale: 0-100
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: final exam; "approximately two and a half months later" in the design section and "12 weeks
+        later" in the assessment section
+    result:
+      measure_type: mean
+      estimate: 77.11
+      sd: 14.63
+      unit: percent
+      descriptives: median 78.1
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: (N=68) Median 80 85 78.1 Mean 85.59 81.69 77.11
+    source_location: Table A2.1
+  - id: final-mean-lab
+    sample:
+      value: 27
+      unit: participants
+    arm_ref: physical-equipment
+    outcome:
+      construct: Final physics examination
+      source_language: final exam
+      measure: Total score on the course final exam (all topics)
+      scale: 0-100
+      direction: higher-is-better
+      role: distal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: final exam; "approximately two and a half months later" in the design section and "12 weeks
+        later" in the assessment section
+    result:
+      measure_type: mean
+      estimate: 68.98
+      sd: 19.42
+      unit: percent
+      descriptives: median 78.1
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: (N=27) Median 60 80 78.1 Mean 48.89 78.15 68.98
+    source_location: Table A2.1
+  - id: attitude-ease
+    sample:
+      value: 161
+      unit: participants
+    comparison_ref: three-lab-types
+    outcome:
+      construct: Perceived ease of use
+      source_language: How easy was it for you to use the [physical equipment/ simulation / AI]?
+      measure: One Likert item after the lab, collapsed from five to three categories
+      scale: disagree / neutral / agree
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the lab activity
+    result:
+      measure_type: other
+      estimate: 0.475
+      unit: Cramer's V
+      p_value: '7.257e-14'
+      model: Fisher's exact test, lab type by response
+      interpretation: Both simulation groups were more positive than the equipment group; they did not
+        differ from each other (adjusted p = 0.245).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The number answering this item is not printed; 161 is the sum of the group sizes
+      in Table A2.1.
+    source_quote: AQ2 7.257e-14 0.475
+    source_location: Tables VI and VII
+  - id: attitude-perceived-understanding
+    sample:
+      value: 161
+      unit: participants
+    comparison_ref: three-lab-types
+    outcome:
+      construct: Perceived help with understanding electric potential
+      source_language: Do you feel like the [physical equipment/AI/Sim] helped you understand Voltage
+        / Electric Potential?
+      measure: One Likert item after the lab, collapsed from five to three categories
+      scale: disagree / neutral / agree
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the lab activity
+    result:
+      measure_type: other
+      estimate: 0.215
+      unit: Cramer's V
+      p_value: '0.005'
+      model: Fisher's exact test, lab type by response
+      interpretation: Both simulation groups were more positive than the equipment group (adjusted p =
+        0.037 for AI, 0.002 for prebuilt); they did not differ from each other (0.343).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The number answering this item is not printed; 161 is the sum of the group sizes
+      in Table A2.1.
+    source_quote: AQ3 0.005 0.215
+    source_location: Tables VI and VII
+  - id: attitude-enjoyment
+    sample:
+      value: 161
+      unit: participants
+    comparison_ref: three-lab-types
+    outcome:
+      construct: Enjoyment of the lab medium
+      source_language: Did you enjoy working with the [physical equipment/ AI/Simulator]?
+      measure: One Likert item after the lab, collapsed from five to three categories
+      scale: disagree / neutral / agree
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after the lab activity
+    result:
+      measure_type: other
+      estimate: 0.25
+      unit: Cramer's V
+      p_value: '0.002'
+      model: Fisher's exact test, lab type by response
+      interpretation: Both simulation groups were more positive than the equipment group (adjusted p =
+        0.002 each); they did not differ from each other (0.688).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The number answering this item is not printed; 161 is the sum of the group sizes
+      in Table A2.1.
+    source_quote: AQ4 0.002 0.25
+    source_location: Tables VI and VII
+
+not_yet_extracted:
+  - 'Question-by-question conceptual results (Table A3.3): Cramer''s V 0.778, 0.268, 0.2, 0.22 and 0.481
+    for questions 1 to 5; the prebuilt group beat the AI group on question 4 (adjusted p = 0.025).'
+  - Attitude items 1 (compared with last week's lab, V 0.323; prebuilt above AI, adjusted p = 0.035) and
+    5 (do it again, V 0.323).
+  - Normality and variance checks (Appendix 2).

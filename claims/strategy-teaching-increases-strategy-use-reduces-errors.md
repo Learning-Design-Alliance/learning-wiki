@@ -43,10 +43,11 @@ Thirty-two sixth graders at one Turkish school were split into a group taught fo
 
 ## Discussion
 
-
 ## Learner Variables
 - [Proportional Reasoning](../learner-variables/proportional-reasoning.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Alternative-strategy practices are most effective for improving procedural flexibility, with weaker evidence for conceptual and procedural knowledge](alternative-strategies-most-effective-for-procedural-flexibility.md) — the general claim this finding bears on, with the studies behind it
 - [Sixth graders taught several strategies for solving ratio problems scored higher on a proportional reasoning test than classmates taught the regular curriculum](strategy-teaching-improves-proportional-reasoning-posttest.md) — related
 - [Error-tolerant classroom culture training reduces students' fear of making errors in mathematics lessons](error-tolerant-culture-reduces-fear-of-errors.md) — related

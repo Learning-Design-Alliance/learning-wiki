@@ -55,6 +55,19 @@ In the Glosser et al. (2018) RCT, 33.5% of the intervention group versus 18.2% o
 
 > "Received a credential from any source (%) (Glosser et al., 2018)a Full Sample 424 33.5 18.2 15.3 0.49 +19 <.01"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do job-training programmes with built-in support get more adults to an industry-recognized credential?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 quant-synthesis, 1 causal), `q3`–`q4`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| cred-1 | q4 · quant-synthesis · r2 | i2 | this claim |
+| Project QUEST (Quality Employment through Skills Training) Intervention Report | Postsecondary Career and Technical Education Topic Area 2021 | q4 · quant-synthesis · r1 | i?; i2 | [Project QUEST is likely to increase industry-recognized credential, certificate, or licens](project-quest-positive-credential-completion.md) (supports) |
+| Cotner 2021 | q3 · quant-synthesis · r2 | i? | [Career pathways at community colleges have moderate evidence of raising credential attainm](career-pathways-design-moderate-evidence.md) (supports) |
+| credential-completion | q3 · causal · r2 | i? | [Year Up may result in little to no change in industry-recognized credential, certificate, ](year-up-no-effect-credential-completion.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

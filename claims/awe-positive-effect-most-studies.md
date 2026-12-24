@@ -43,8 +43,9 @@ Systematic review following PRISMA guidelines of eight studies testing six AWE s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback on student writing produces moderate gains in writing development compared with control groups, though not among L1-English writers](feedback-results-in-writing-development-gains.md) — the general claim this finding bears on, with the studies behind it
 - [AWE effects on writing quality proper are mixed: several systems improved text quality, but PEG Writing showed no significant quality gains](awe-writing-quality-mixed.md) — related
 - [Effects of AWE feedback are significantly heterogeneous, so automated feedback is not a single-consistent intervention](awe-feedback-heterogeneous-effects.md) — related
 - [A review of 50 studies reports that AWE tools can improve the organization and overall quality of writing and encourage self-directed learning](awe-enhance-organization-quality-self-directed-learning.md) — a broader claim this one bears on

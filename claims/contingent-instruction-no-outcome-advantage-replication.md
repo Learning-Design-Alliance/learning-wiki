@@ -43,8 +43,9 @@ Preregistered one-way ANOVA on posttest outcome scores in a randomized experimen
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Children's activity scores did not significantly differ between instructional conditions in the replication, failing to replicate the higher activity of contingently taught children in 1978](activity-scores-no-condition-difference-replication.md) — related
 - [Posttest performance of the replication's contingent condition was far below the original study's contingent condition, a large unregistered difference not seen for the three control conditions](contingent-condition-mean-discrepancy-1978-replication.md) — related
 - [Efficiency scores showed no overall condition difference in the replication, though children in the demonstration condition were less efficient than children in the swing and verbal conditions](efficiency-scores-replication-null-and-demonstration-contrast.md) — related

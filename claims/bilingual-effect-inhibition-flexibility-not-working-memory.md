@@ -41,8 +41,9 @@ Systematic review (PRISMA) of 53 studies with bilingual and monolingual groups a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Studies comparing bilingual and monolingual people mostly report associations rather than effects of bilingualism, and any benefit of learning a foreign language at school for other subjects is only tentative](bilingual-cognitive-advantage-mixed-evidence.md) — the general claim this finding bears on, with the studies behind it
 - [Gender differences appear in academic achievement and several cognitive parameters but not in inhibition/interference or social skills](gender-differences-aa-cognitive-parameters.md) — related
 - [Inhibition/interference, working memory and processing speed correlate with adolescent academic achievement, while cognitive flexibility and social skills do not](ef-domains-associated-adolescent-academic-achievement.md) — related
 - [Working memory and inhibition both contribute to spontaneous flexibility, whereas only inhibition contributes to reactive flexibility](wm-inhibition-differential-flexibility-contributions.md) — related

@@ -62,8 +62,9 @@ Post hoc comparison of the four groups in the same ANCOVA analysis. The narrowin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Ethnic minority medical students scored lower than white students on the adjusted post-intervention written assessment (main effect of ethnicity)](ethnic-gap-written-assessment-main-effect.md) — related
 - [White and ethnic minority students' essays differed very little in word usage, except that ethnic minority students used significantly more 'hearing' words](liwc-essay-word-differences-ethnicity.md) — related
 - [The self-affirmation intervention significantly improved OSCE performance for both white and ethnic minority students, with no ethnicity by intervention interaction](self-affirmation-osce-both-groups-improved.md) — reports the opposite

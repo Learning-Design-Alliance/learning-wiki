@@ -41,6 +41,20 @@ Opinion article describing a review by Kreijkes and Greatorex: comparison of sub
 
 > "vs. integrated approaches ﬁnds no universal winner; instead, coherence and evidence of learning design appear decisive, and the current evidence base remains uneven in quality"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students learn more from an integrated curriculum than from separate subject courses?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (3 causal, 1 theoretical, 1 review), `q1`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Guerra 2025](https://doi.org/10.3389/feduc.2025.1600009) | q1 · theoretical · r2 | i? | this claim |
+| [Carolyn O Walsh 2011](https://doi.org/10.1186/1472-6920-11-58) | q3 · causal · r2 | i? | [Nutrition knowledge scores do not differ between students from a dedicated versus an integ](integrated-vs-dedicated-nutrition-knowledge-null.md) (supports) |
+| [Köpeczi-Bócz T 2026](https://doi.org/10.3389/feduc.2026.2003384) | q2 · causal · r1 | i? | [Pooled mean student APS development was 1.965 analytical code units under integrated instr](integrated-curriculum-greater-aps-development-pooled.md) (qualifies) |
+| [Khurshid F 2023](https://doi.org/10.3389/feduc.2023.1190672) | q2 · review · r2 | i? | [Multidisciplinary integration of basic science courses improved pharmacology understanding](multidisciplinary-integration-pharmacology-understanding.md) (counts against) |
+| [Sjarif DR 2016](https://doi.org/10.1186/s12909-016-0705-2) | q2 · causal · r2 | i? | [Students taught with the integrated module achieved higher OSCE total scores than control-](integrated-module-higher-osce-scores.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

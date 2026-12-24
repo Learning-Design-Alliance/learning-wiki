@@ -81,6 +81,58 @@
         [
           "probing-feedback-revise-resubmit-evidence",
           "~"
+        ],
+        [
+          "formative-assessment-positive-effect-turkey-meta-analysis",
+          "+"
+        ],
+        [
+          "formative-assessment-increased-achievement-fifth-grade-social-studies",
+          "+"
+        ],
+        [
+          "formative-evaluation-raises-adult-esl-achievement",
+          "+"
+        ],
+        [
+          "formative-assessment-effect-estimates-vary-across-reviews",
+          "~"
+        ],
+        [
+          "fa-intervention-no-achievement-effect",
+          "-"
+        ],
+        [
+          "using-data-no-year1-math-achievement-effect",
+          "-"
+        ],
+        [
+          "teacher-feedback-polling-improves-learning-gains",
+          "+"
+        ],
+        [
+          "mfas-grade1-student-effect-024",
+          "+"
+        ],
+        [
+          "parlo-0-33-sd-algebra-geometry-achievement",
+          "+"
+        ],
+        [
+          "acuity-grades-3-8-significant-math-effects-uniform",
+          "+"
+        ],
+        [
+          "efa-raises-third-grade-science-understanding",
+          "+"
+        ],
+        [
+          "mfas-kindergarten-student-effect-020",
+          "+"
+        ],
+        [
+          "facts-improve-inquiry-skills-teacher-centred",
+          "+"
         ]
       ]
     },
@@ -252,6 +304,10 @@
         ],
         [
           "workflow-condition-self-assessment-confidence-effect",
+          "~"
+        ],
+        [
+          "self-assessment-feedback-reduced-learning-phase-task-selection",
           "~"
         ]
       ]
@@ -437,6 +493,38 @@
         [
           "chatgpt-hint-error-rate-self-consistency",
           "~"
+        ],
+        [
+          "contingency-by-working-time-interaction-achievement",
+          "~"
+        ],
+        [
+          "knowledge-assignment-null-contingency-effects",
+          "-"
+        ],
+        [
+          "adaptive-icap-scaffolding-improves-posttest-logic-tutor",
+          "+"
+        ],
+        [
+          "dynamic-scaffolding-stronger-writing-effects",
+          "+"
+        ],
+        [
+          "adaptive-vs-nonadaptive-scaffolding-no-differences-gbl",
+          "-"
+        ],
+        [
+          "system-control-not-superior-transfer",
+          "-"
+        ],
+        [
+          "contingent-instruction-no-outcome-advantage-replication",
+          "-"
+        ],
+        [
+          "tutor-accuracy-no-posttest-association",
+          "-"
         ]
       ]
     },
@@ -466,6 +554,286 @@
         ],
         [
           "stakeholder-feedback-llm-formative-assessment",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "classroom-quizzing-medium-effect-achievement",
+      "question": "In real courses, do quizzes raise achievement, and when, how often and with what questions should they be given?",
+      "members": [
+        [
+          "classroom-quizzing-improves-exam-performance-across-grades-and-content",
+          "+"
+        ],
+        [
+          "postclass-quizzes-and-longer-duration-larger-gains",
+          "~"
+        ],
+        [
+          "test-repetitions-positive-relationship-classroom",
+          "+"
+        ],
+        [
+          "classroom-pretesting-exam-gains",
+          "+"
+        ],
+        [
+          "hocs-clickers-improve-locs-exam-performance",
+          "~"
+        ],
+        [
+          "any-clicker-pattern-beats-absence-except-lowest-quartile",
+          "~"
+        ],
+        [
+          "quizizz-gamification-better-memorization",
+          "+"
+        ],
+        [
+          "testing-effect-generalizes-education-levels",
+          "+"
+        ],
+        [
+          "format-consistency-moderates-classroom-testing-effect",
+          "~"
+        ],
+        [
+          "low-stakes-quizzes-associated-with-class-performance",
+          "+"
+        ],
+        [
+          "classroom-quizzing-boosts-unit-exams",
+          "+"
+        ],
+        [
+          "testing-benefits-extend-to-classroom",
+          "+"
+        ],
+        [
+          "testing-effect-endodontics-final-exam",
+          "+"
+        ],
+        [
+          "repeated-testing-improves-re-c-achievement-blended",
+          "+"
+        ],
+        [
+          "repeated-review-raises-exam-scores-letter-grade",
+          "+"
+        ],
+        [
+          "quizzes-associated-with-increased-odds-of-passing",
+          "+"
+        ],
+        [
+          "daily-assessments-improved-final-exam-topics",
+          "~"
+        ],
+        [
+          "interim-assessment-raises-formal-examination-score",
+          "+"
+        ],
+        [
+          "responders-higher-raw-summative-scores",
+          "+"
+        ],
+        [
+          "quiz-completion-count-not-associated-outcomes",
+          "-"
+        ],
+        [
+          "retrieval-practice-review-50-classroom-experiments",
+          "+"
+        ],
+        [
+          "quizzes-improve-exam-performance-behavior-analytic-replication",
+          "+"
+        ],
+        [
+          "kahoot-testing-effect-higher-exam-scores",
+          "+"
+        ],
+        [
+          "testing-effect-persists-without-immediate-feedback",
+          "+"
+        ],
+        [
+          "practice-test-frequency-predicts-exam-performance",
+          "+"
+        ],
+        [
+          "measured-self-testing-predicts-course-score",
+          "+"
+        ],
+        [
+          "tel-mcq-no-effect-basic-science-neuroanesthesia",
+          "-"
+        ],
+        [
+          "arps-no-significant-itt-late-effect-mooc",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "ars-positive-moderate-small-pooled-effect-exam-scores",
+      "question": "Do clickers or polling devices themselves raise test scores?",
+      "members": [
+        [
+          "clickers-higher-benchmark-test-scores",
+          "+"
+        ],
+        [
+          "worksheets-clear-effect-clickers-weak",
+          "~"
+        ],
+        [
+          "clickers-no-added-learning-benefit-over-flashcards",
+          "~"
+        ],
+        [
+          "clickers-raise-attendance-not-scores-astronomy",
+          "-"
+        ],
+        [
+          "cps-higher-lecture-exam-improvement",
+          "+"
+        ],
+        [
+          "no-grade-difference-socrative-cohorts",
+          "-"
+        ],
+        [
+          "pb-ars-no-significant-short-term-retention",
+          "-"
+        ],
+        [
+          "ars-eduvote-no-summative-assessment-effect",
+          "-"
+        ],
+        [
+          "computer-assisted-learning-dental-materials",
+          "-"
+        ],
+        [
+          "qfl-prior-studies-positive-effects",
+          "~"
+        ],
+        [
+          "four-course-designs-equally-effective",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "anet-no-overall-achievement-impact-two-years",
+      "question": "Do regular interim tests and coaching teachers to use the data raise state test scores?",
+      "members": [
+        [
+          "cbm-progress-monitoring-improves-outcomes",
+          "-"
+        ],
+        [
+          "acuity-grades-3-8-significant-math-effects-uniform",
+          "-"
+        ],
+        [
+          "random-assignment-study-data-use-coaching-effects",
+          "+"
+        ],
+        [
+          "reading-10th-percentile-significant-differential-effect",
+          "+"
+        ],
+        [
+          "anet-impacts-vary-by-school-readiness",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "formative-assessment-self-regulation-gains-persist-transition",
+      "question": "Does formative assessment strengthen students' self-regulation, self-efficacy or motivation?",
+      "members": [
+        [
+          "fa-intervention-raises-self-efficacy",
+          "+"
+        ],
+        [
+          "formative-assessment-self-efficacy-low-achievers",
+          "+"
+        ],
+        [
+          "formative-assessment-intrinsic-motivation-gains-persist-transition",
+          "+"
+        ],
+        [
+          "fa-autonomy-competence-gains-non-significant",
+          "~"
+        ],
+        [
+          "formative-assessment-no-self-efficacy-condition-time-effect",
+          "-"
+        ],
+        [
+          "formative-assessment-no-significant-self-regulation-effect",
+          "-"
+        ],
+        [
+          "formative-evaluation-ed-intern-self-directed-learning",
+          "+"
+        ],
+        [
+          "kg-feedback-ssr-behavioural-transitions",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "formative-assessment-self-efficacy-low-achievers",
+      "question": "Does formative assessment raise learners' motivation and belief that they can succeed?",
+      "members": [
+        [
+          "fa-autonomy-competence-gains-non-significant",
+          "~"
+        ],
+        [
+          "fa-intervention-raises-self-efficacy",
+          "+"
+        ],
+        [
+          "formative-assessment-intrinsic-motivation-gains-persist-transition",
+          "+"
+        ],
+        [
+          "formative-assessment-no-self-efficacy-condition-time-effect",
+          "-"
+        ],
+        [
+          "formative-assessment-improved-attitudes-toward-lesson",
+          "+"
+        ],
+        [
+          "parlo-no-main-effects-motivation-subcales",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "right-wrong-grading-clicker-questions-no-exam-carryover",
+      "question": "Should a check count towards the grade, or does it teach as much ungraded or for taking part?",
+      "members": [
+        [
+          "grading-omp-worsens-performance",
+          "+"
+        ],
+        [
+          "summative-component-doubles-improvement-scores",
+          "-"
+        ],
+        [
+          "wbh-versus-pph-learning-gains-comparisons",
           "~"
         ]
       ]

@@ -62,8 +62,9 @@ Experienced-participant subgroup analyses (n = 10; 4 video, 6 slides) found no s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Replacing existing teaching with video produces small improvements in student learning in higher education (g = 0.28)](video-replacement-small-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Prior angiography experience, not instructional format, showed the most consistent association with objective performance](experience-most-consistent-performance-predictor.md) — related
 - [For ultrasound-guided venous access procedures, comparative studies show no agreement on whether distance or traditional teaching is more effective](venous-access-teaching-no-agreement.md) — a broader claim this one bears on
 - [Experienced learners reported lower confidence in recognizing complications after video-based teaching, which the authors attribute to videos showing only ideal scenarios](video-lower-complication-confidence-experienced.md) — related

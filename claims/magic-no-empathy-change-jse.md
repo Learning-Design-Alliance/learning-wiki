@@ -43,11 +43,12 @@ Paired pre/post JSE comparison in the 152-participant quasi-experiment found no 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Behavioural empathy interventions for physicians and medical students improve empathy skills with a moderate pooled effect (d = 0.50)](empathy-interventions-physicians-moderate-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Healthcare students' mental health literacy (MHLS) scores rose significantly from pre-test to post-test after MAGIC, in one single-group pre-post study](magic-improved-mental-health-literacy.md) — related
 - [Simulation-based learning is associated with statistically significant improvements in self-efficacy, engagement (vigor, absorption, total), and empathy (compassionate care, total) among undergraduate physiotherapy students, with small effect sizes](sbl-improves-self-efficacy-engagement-empathy-pt-students.md) — related
 - [Third- and fourth-year physiotherapy students reported higher self-efficacy and academic engagement after simulation-based learning than before it, with small effects, while total empathy scores were higher only in the fourth year](sbl-improves-outcomes-advanced-year-students.md) — related

@@ -41,11 +41,24 @@ Experiment 1 randomly assigned 200 undergraduates to listen to two Science Podca
 
 > "There was no significant effect of speed, F(3, 219) = 2.40, p = 0.069, BF01 = 4.83, and Tukey’s post-hoc anal-ysis indicated no differences between the 1x and 2.5x speed groups’ performance, t(396) = 2.57, ptukey = 0.051, BF01 = 0.29."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can learners listen to or watch a lecture faster than normal speed without understanding less?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **4 distinct studies** (4 causal), `q2`–`q3`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Ashley Chen 2024](https://doi.org/10.1007/s10648-024-09917-7) | q2 · causal · r3 | i? | this claim; [Undergraduates understand lecture clips with slides and the instructor's image better than](audio-visual-outperforms-audio-only-at-speed.md) (supports); [Textual slides yield a small comprehension advantage over pictorial slides in narrated lec](textual-beats-pictorial-slides-speeded-lectures.md) (supports) |
+| [Song K 2018](https://doi.org/10.5811/westjem.2017.10.36027) | q3 · causal · r2 | i?; i2 | [Watching a novel lecture at 1.5× speed showed no significant difference in immediate quiz ](one-point-five-speed-no-significant-difference-transducers-quiz.md) (supports); [Watching a novel lecture at 1.5× speed significantly reduced immediate quiz performance co](one-point-five-speed-significant-detriment-artifacts-quiz.md) (counts against) |
+| [Massoud C 2026](https://doi.org/10.1186/s40359-026-04398-5) | q3 · causal · r2 | i? | [Listening to normal-speed speech improves delayed cued recall by 27 percentage points over](normal-speed-beats-2x-compressed-delayed-cued-recall.md) (counts against) |
+| [Jarraya M 2019](https://doi.org/10.3389/fpsyg.2019.02356) | q3 · causal · r2 | i3 | [Slow video presentation speed yields higher game performance scores for medium and high co](slow-speed-improves-game-performance-complex-content.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
 ## Related Claims
-- [Audio-visual lecture clips produce better comprehension than audio-only clips, with no significant interaction between format and playback speed (1x or 2x)](audio-visual-outperforms-audio-only-at-speed.md) — related
+- [Undergraduates understand lecture clips with slides and the instructor's image better than audio-only clips](audio-visual-outperforms-audio-only-at-speed.md) — related
 - [Interest and familiarity positively predict comprehension of speeded audio clips, but the benefit of familiarity decreases as playback speed increases](interest-familiarity-predict-speeded-comprehension.md) — related
 - [Textual slides yield a small comprehension advantage over pictorial slides in narrated lecture clips played at 1x or 2x speed, with no significant effect of speed](textual-beats-pictorial-slides-speeded-lectures.md) — related
 - [Computer-based distractions (phone calls, texts, emails, notifications) do not significantly impair comprehension of lecture videos at 1x or 2x speed](on-screen-distractions-no-comprehension-cost.md) — related

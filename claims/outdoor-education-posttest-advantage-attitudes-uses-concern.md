@@ -45,6 +45,8 @@ Independent samples t-tests on post-test scores of a pretest-posttest study with
 Problems in the article itself, found on checking this page against it: Reports 54 control students at pre-test but only 27 at post-test, with no explanation of the loss.
 
 ## Related Claims
+
+- [Experiential learning significantly improves healthcare students' attitudes towards dementia (WMD = 9.46 on the DAS)](experiential-learning-improves-dementia-attitudes.md) — the general claim this finding bears on, with the studies behind it
 - [Post-test environmental attitudes did not differ significantly between experimental and control groups in the ANCOVA](posttest-eas-ancova-no-significant-difference.md) — reports the opposite
 - [Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness](context-based-ecosystem-design-higher-achievement.md) — related
 - [A 6th-grade class taught social studies with case studies had higher post-test environmental attitude scores than a class taught with the existing curriculum](case-study-teaching-higher-environmental-attitudes.md) — related

@@ -1,0 +1,1318 @@
+# Nesbit & Adesope (2006): a meta-analysis of learning with concept and
+# knowledge maps (55 studies, 67 independent effect sizes).
+#
+# Read from the author manuscript on Zenodo, whose tables come after the
+# references. source_quote gives the table row as the text layer prints it,
+# in the column order N, k, M, SE, lower, upper, Q, df (* = p < .05).
+# The article calls its measure Hedges' unbiased estimate, g.
+#
+# Every map-CONSTRUCTION figure after Table 2 covers U.S. and Canadian studies
+# only (k = 18 of 27); each such observation says so in its note. Map-STUDYING
+# figures cover all locations. Subgroups overlap and are not independent.
+
+schema_version: 2
+
+study:
+  key: nesbit-2006
+  citation: 'Nesbit, J. C., & Adesope, O. O. (2006). Learning with concept and knowledge maps: A meta-analysis.
+    Review of Educational Research, 76(3), 413–448.'
+  doi: 10.3102/00346543076003413
+  design:
+    family: meta-analysis
+    design_detail: Meta-analysis of experimental and quasi-experimental studies in which students learned
+      by constructing, modifying or viewing node-link diagrams, against other learning activities. Effect
+      sizes are Hedges g; statistically dependent effect sizes within a study were averaged into one.
+      Subgroup means are given by category; no moderator test between categories is reported.
+  synthesis:
+    model: Weighted mean effect sizes with inverse variance weights; 95% confidence intervals and a homogeneity
+      test (Q), which assumes one shared population effect size (Lipsey & Wilson, 2001)
+    heterogeneity_statistic: Q
+    search:
+      databases:
+        - ERIC
+        - Web of Science
+        - PsycINFO
+        - PsycARTICLES
+        - Academic Search Elite
+        - Digital Dissertations
+      date_range: Searched May 4, 2005; also AERA and NARST meeting presentations after 1990 and reference
+        lists of review papers
+      records_included: 55
+    inclusion:
+      - Contrasted map studying, construction or manipulation with other learning activities
+      - Measured cognitive or motivational outcomes
+      - Reported enough data to estimate a standardized mean difference
+      - Assigned participants to groups before differing treatments
+      - Randomly assigned participants, or controlled preexisting differences with a pretest or other
+        prior variable correlated with outcome
+    exclusion:
+      - Pretest effect size outside -.40 < d < .40
+      - A treatment intentionally designed to be confusing or difficult to learn from
+    data_handling:
+      - 122 studies read in full; 55 met the criteria
+      - Only the later outcome used when outcomes were repeated
+      - One outlier (g = 5.94) adjusted down to +2.2
+      - Map-construction analyses after Table 2 restricted to the United States and Canada
+    attempted_but_precluded:
+      - analysis: Mean effect sizes for self-report outcomes (affect, self-efficacy, motivation, strategy
+          use)
+        reason: Six studies with a diverse set of treatments and outcome constructs
+      - analysis: Individual differences among learners who constructed maps
+        reason: Theoretically relevant individual difference variables could not be isolated from those
+          studies
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+
+appears_in:
+  - claim: concept-mapping-improves-learning
+    bearing: supports
+    anchor: nesbit-adesope-2006
+  - claim: graphic-organizers-support-novice-comprehension
+    bearing: supports
+    anchor: nesbit-adesope-2006
+
+evidence_base:
+  unit: studies
+  size:
+    value: 55
+    unit: studies
+  additional_sizes:
+    - value: 5818
+      unit: participants
+      note: participants across the 55 studies
+    - value: 67
+      unit: effect-sizes
+      note: statistically independent effect sizes pooled
+    - value: 96
+      unit: effect-sizes
+      note: effect sizes for performance outcomes before resolving statistical dependencies
+  population:
+    description: Students from Grade 4 to postsecondary; almost all studies of preconstructed maps used
+      undergraduates.
+    age_or_stage: Grade 4 to postsecondary
+    age: unreported
+  context:
+    setting: Map construction was studied in classrooms, with no laboratory studies; studying maps mostly
+      in laboratory settings. Domains included science, psychology, statistics and nursing.
+  variation:
+    - dimension: Use of maps
+      distribution: Constructed or modified in 25 studies (27 effect sizes); studied in 30 studies (40
+        effect sizes)
+    - dimension: Location of map-construction studies
+      distribution: U.S. and Canada 18 effect sizes, Africa 7, Taiwan 2
+    - dimension: Educational level, map-construction studies in the U.S. and Canada
+      distribution: 'Grades 4 to 8: 4 effect sizes; Grades 9 to 12: 7; postsecondary: 7'
+  arms:
+    - id: construct-map
+      description: Learners constructed or modified concept maps, individually or in groups.
+      size:
+        value: 25
+        unit: studies
+      elements:
+        - term: concept map
+          anchors:
+            - elements/concept-map
+    - id: study-map
+      description: Learners studied preconstructed concept or knowledge maps, on paper, animated or hyperlinked.
+      size:
+        value: 30
+        unit: studies
+      elements:
+        - term: concept or knowledge map
+          anchors:
+            - elements/concept-map
+    - id: nonmapping-activity
+      description: 'Any comparison activity without maps: group discussions, lectures, or work with outlines,
+        lists or text passages.'
+    - id: lecture-discussion
+      description: Lectures or whole-class discussions.
+    - id: construct-text-outline
+      description: Learners wrote text or outlines.
+    - id: study-text
+      description: Learners studied text passages.
+    - id: study-outline-list
+      description: Learners studied outlines or lists.
+
+comparisons:
+
+  - id: any-map-vs-nonmapping
+    kind: between-groups
+    index_arm:
+      - construct-map
+      - study-map
+    reference_arm:
+      - nonmapping-activity
+    description: 'Any use of concept maps (constructing, modifying or studying) against a nonmapping learning
+      activity: group discussion, lecture, or work with outlines, lists or text passages.'
+
+  - id: construct-vs-nonmapping
+    kind: between-groups
+    index_arm: construct-map
+    reference_arm: nonmapping-activity
+    description: Constructing or modifying maps against any nonmapping learning activity.
+
+  - id: construct-vs-lecture-discussion
+    kind: between-groups
+    index_arm: construct-map
+    reference_arm: lecture-discussion
+    description: Constructing maps against lectures or whole-class discussions; U.S. and Canadian studies.
+
+  - id: construct-vs-construct-text
+    kind: between-groups
+    index_arm: construct-map
+    reference_arm: construct-text-outline
+    description: Constructing maps against writing text or outlines; U.S. and Canadian studies.
+
+  - id: study-map-vs-nonmapping
+    kind: between-groups
+    index_arm: study-map
+    reference_arm: nonmapping-activity
+    description: Studying preconstructed maps against studying nonmap materials (text, outlines or lists;
+      one study used a lecture).
+
+  - id: study-map-vs-text
+    kind: between-groups
+    index_arm: study-map
+    reference_arm: study-text
+    description: Studying maps against studying text passages.
+
+  - id: study-map-vs-outline-list
+    kind: between-groups
+    index_arm: study-map
+    reference_arm: study-outline-list
+    description: Studying maps against studying outlines or lists.
+
+  - id: intercoder-agreement
+    kind: none
+    description: Agreement between the two researchers who coded the studies; no contrast between configurations.
+
+observations:
+
+  - id: overall
+    sample:
+      value: 67
+      unit: effect-sizes
+    comparison_ref: any-map-vs-nonmapping
+    outcome:
+      construct: Learning performance (knowledge retention and transfer)
+      source_language: performance outcomes
+      measure: Posttests of recall, achievement or transfer in the primary studies; one weighted average
+        per set of dependent effect sizes, later outcome used when a test was repeated
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: 0.604
+      ci_lower: 0.55
+      ci_upper: 0.658
+      interval_type: confidence
+      standard_error: 0.028
+      k:
+        value: 67
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 472.729
+        interpretation: df = 66; significant at p < .05, so the effect sizes are heterogeneous
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'All: N = 5,818 participants, k = 67 independent effect sizes'
+      note: One outlying effect size (g = 5.94, Guastello et al. 2000) was adjusted down to +2.2 rather
+        than removed.
+      interpretation: Statistically detectable, favouring concept maps (marked p < .05)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: All 5,818 67 .604* .028 .550 .658 472.729* 66
+    source_location: Table 2
+
+  - id: constructed-all
+    sample:
+      value: 27
+      unit: effect-sizes
+    comparison_ref: construct-vs-nonmapping
+    outcome:
+      construct: Learning performance (knowledge retention and transfer)
+      source_language: performance outcomes
+      measure: Posttests of recall, achievement or transfer in the primary studies; one weighted average
+        per set of dependent effect sizes, later outcome used when a test was repeated
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: 0.819
+      ci_lower: 0.744
+      ci_upper: 0.895
+      interval_type: confidence
+      standard_error: 0.039
+      k:
+        value: 27
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 342.212
+        interpretation: df = 26; significant at p < .05, so the effect sizes are heterogeneous
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'Maps constructed, all locations: N = 3,160 participants, k = 27 independent effect
+        sizes'
+      interpretation: Statistically detectable, favouring concept maps (marked p < .05)
+    moderators:
+      reported:
+        - variable: Geographical location of the study
+          relationship: Much larger mean effect in African studies (1.446, k = 7) than in the U.S. and
+            Canada (.467, k = 18)
+          source_quote: The mean effect size for concept mapping studies conducted in Africa (Nigeria
+            and Egypt) was much higher than for other locations.
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Maps constructed 3,160 27 .819* .039 .744 .895 342.212* 26
+    source_location: Table 2
+
+  - id: constructed-us-canada
+    sample:
+      value: 18
+      unit: effect-sizes
+    comparison_ref: construct-vs-nonmapping
+    outcome:
+      construct: Learning performance (knowledge retention and transfer)
+      source_language: performance outcomes
+      measure: Posttests of recall, achievement or transfer in the primary studies; one weighted average
+        per set of dependent effect sizes, later outcome used when a test was repeated
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: 0.467
+      ci_lower: 0.363
+      ci_upper: 0.571
+      interval_type: confidence
+      standard_error: 0.053
+      k:
+        value: 18
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 123.769
+        interpretation: df = 17; significant at p < .05, so the effect sizes are heterogeneous
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'Maps constructed, U.S. and Canada: N = 1,539 participants, k = 18 independent effect
+        sizes'
+      note: 'U.S. and Canadian studies only: the authors restricted all map-construction analyses after
+        Table 2 to those locations.'
+      interpretation: Statistically detectable, favouring concept maps (marked p < .05)
+    moderators:
+      reported:
+        - variable: Random assignment
+          relationship: Larger mean effect with random assignment (1.092, k = 6) than without (.292, k
+            = 12)
+          source_quote: In the same studies, random assignment of participants to treatment conditions
+            was associated with a high mean effect size, and nonrandom assignment was associated with
+            a lower mean effect size.
+        - variable: Comparison treatment
+          relationship: Large advantage over lecture or discussion, small over other constructive tasks
+          source_quote: Concept mapping appears to compare very favorably with teaching methods in which
+            learners have diffuse responsibility for task completion (e.g., whole-class discussion), but
+            it shows only a small advantage over other constructive tasks
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: U.S. and Canada 1,539 18 .467* .053 .363 .571 123.769* 17
+    source_location: Table 2
+
+  - id: constructed-africa
+    sample:
+      value: 7
+      unit: effect-sizes
+    comparison_ref: construct-vs-nonmapping
+    outcome:
+      construct: Learning performance (knowledge retention and transfer)
+      source_language: performance outcomes
+      measure: Posttests of recall, achievement or transfer in the primary studies; one weighted average
+        per set of dependent effect sizes, later outcome used when a test was repeated
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: 1.446
+      ci_lower: 1.326
+      ci_upper: 1.566
+      interval_type: confidence
+      standard_error: 0.061
+      k:
+        value: 7
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 30.276
+        interpretation: df = 6; significant at p < .05, so the effect sizes are heterogeneous
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'Maps constructed, Africa: N = 1,388 participants, k = 7 independent effect sizes'
+      note: All but one of these studies were conducted in Nigeria by P. A. Okebukola and colleagues.
+      interpretation: Statistically detectable, favouring concept maps (marked p < .05)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Africa 1,388 7 1.446* .061 1.326 1.566 30.276* 6
+    source_location: Table 2
+
+  - id: constructed-vs-lecture-discussion
+    sample:
+      value: 10
+      unit: effect-sizes
+    comparison_ref: construct-vs-lecture-discussion
+    outcome:
+      construct: Learning performance (knowledge retention and transfer)
+      source_language: performance outcomes
+      measure: Posttests of recall, achievement or transfer in the primary studies; one weighted average
+        per set of dependent effect sizes, later outcome used when a test was repeated
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: 0.742
+      ci_lower: 0.591
+      ci_upper: 0.894
+      interval_type: confidence
+      standard_error: 0.077
+      k:
+        value: 10
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 95.665
+        interpretation: df = 9; significant at p < .05, so the effect sizes are heterogeneous
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'Maps constructed, comparison lecture or discussion: N = 766 participants, k = 10
+        independent effect sizes'
+      note: 'U.S. and Canadian studies only: the authors restricted all map-construction analyses after
+        Table 2 to those locations.'
+      interpretation: Statistically detectable. The authors conjecture that many of the elevated effects
+        come from a less effective comparison treatment.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Lecture or discussion 766 10 .742* .077 .591 .894 95.665* 9
+    source_location: Table 6
+
+  - id: constructed-vs-text-outline
+    sample:
+      value: 7
+      unit: effect-sizes
+    comparison_ref: construct-vs-construct-text
+    outcome:
+      construct: Learning performance (knowledge retention and transfer)
+      source_language: performance outcomes
+      measure: Posttests of recall, achievement or transfer in the primary studies; one weighted average
+        per set of dependent effect sizes, later outcome used when a test was repeated
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: 0.194
+      ci_lower: 0.042
+      ci_upper: 0.345
+      interval_type: confidence
+      standard_error: 0.077
+      k:
+        value: 7
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 2.916
+        interpretation: df = 6; not marked significant
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'Maps constructed, comparison writing text or outlines: N = 686 participants, k =
+        7 independent effect sizes'
+      note: 'U.S. and Canadian studies only: the authors restricted all map-construction analyses after
+        Table 2 to those locations.'
+      interpretation: Statistically detectable but small; the authors say the small size raises doubts
+        about its authenticity and pedagogical significance.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Construct text or outline 686 7 .194* .077 .042 .345 2.916 6
+    source_location: Table 6
+
+  - id: constructed-individual
+    sample:
+      value: 5
+      unit: effect-sizes
+    comparison_ref: construct-vs-nonmapping
+    outcome:
+      construct: Learning performance (knowledge retention and transfer)
+      source_language: performance outcomes
+      measure: Posttests of recall, achievement or transfer in the primary studies; one weighted average
+        per set of dependent effect sizes, later outcome used when a test was repeated
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: 0.119
+      ci_lower: -0.065
+      ci_upper: 0.302
+      interval_type: confidence
+      standard_error: 0.094
+      k:
+        value: 5
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 0.879
+        interpretation: df = 4; not marked significant
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'Maps constructed, individual learning: N = 460 participants, k = 5 independent effect
+        sizes'
+      note: 'U.S. and Canadian studies only: the authors restricted all map-construction analyses after
+        Table 2 to those locations.'
+      interpretation: Not statistically detectable; the interval includes zero
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Maps constructed Individual 460 5 .119 .094 -.065 .302 .879 4
+    source_location: Table 5
+
+  - id: constructed-randomized
+    sample:
+      value: 6
+      unit: effect-sizes
+    comparison_ref: construct-vs-nonmapping
+    outcome:
+      construct: Learning performance (knowledge retention and transfer)
+      source_language: performance outcomes
+      measure: Posttests of recall, achievement or transfer in the primary studies; one weighted average
+        per set of dependent effect sizes, later outcome used when a test was repeated
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: 1.092
+      ci_lower: 0.87
+      ci_upper: 1.315
+      interval_type: confidence
+      standard_error: 0.114
+      k:
+        value: 6
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 64.531
+        interpretation: df = 5; significant at p < .05, so the effect sizes are heterogeneous
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'Maps constructed, random assignment: N = 389 participants, k = 6 independent effect
+        sizes'
+      note: 'U.S. and Canadian studies only: the authors restricted all map-construction analyses after
+        Table 2 to those locations.'
+      interpretation: Statistically detectable, favouring concept maps (marked p < .05)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Yes 389 6 1.092* .114 .870 1.315 64.531* 5
+    source_location: Appendix C, Random assignment
+
+  - id: constructed-not-randomized
+    sample:
+      value: 12
+      unit: effect-sizes
+    comparison_ref: construct-vs-nonmapping
+    outcome:
+      construct: Learning performance (knowledge retention and transfer)
+      source_language: performance outcomes
+      measure: Posttests of recall, achievement or transfer in the primary studies; one weighted average
+        per set of dependent effect sizes, later outcome used when a test was repeated
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: 0.292
+      ci_lower: 0.174
+      ci_upper: 0.41
+      interval_type: confidence
+      standard_error: 0.06
+      k:
+        value: 12
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 20.484
+        interpretation: df = 11; significant at p < .05, so the effect sizes are heterogeneous
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'Maps constructed, no random assignment: N = 1,150 participants, k = 12 independent
+        effect sizes'
+      note: 'U.S. and Canadian studies only: the authors restricted all map-construction analyses after
+        Table 2 to those locations.'
+      interpretation: Statistically detectable, favouring concept maps (marked p < .05)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: No 1,150 12 .292* .060 .174 .410 20.484* 11
+    source_location: Appendix C, Random assignment
+
+  - id: studied-all
+    sample:
+      value: 40
+      unit: effect-sizes
+    comparison_ref: study-map-vs-nonmapping
+    outcome:
+      construct: Learning performance (knowledge retention and transfer)
+      source_language: performance outcomes
+      measure: Posttests of recall, achievement or transfer in the primary studies; one weighted average
+        per set of dependent effect sizes, later outcome used when a test was repeated
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: 0.373
+      ci_lower: 0.294
+      ci_upper: 0.451
+      interval_type: confidence
+      standard_error: 0.04
+      k:
+        value: 40
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 65.882
+        interpretation: df = 39; significant at p < .05, so the effect sizes are heterogeneous
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'Maps studied, all locations: N = 2,658 participants, k = 40 independent effect sizes'
+      interpretation: Statistically detectable, favouring concept maps (marked p < .05)
+    moderators:
+      reported:
+        - variable: Relative ability (verbal ability or prior knowledge, median split)
+          relationship: Detectable for lower-ability students, not for higher-ability students; low power
+          source_quote: Table 7 shows a statistically detectable mean ... effect size when maps were presented
+            to students who had relatively low ability (either verbal ability or knowledge).
+        - variable: Map type
+          relationship: Large for animated maps (.739, k = 2), absent for hyperlinked maps (.017, k =
+            6)
+          source_quote: This effect was especially strong in two studies that used animated maps but absent
+            for hyperlinked maps.
+        - variable: Individual or cooperative study
+          relationship: Evident in individual learning, not in dyadic cooperative learning
+          source_quote: The benefits of using preconstructed maps were evident in individual learning
+            but not in dyadic, cooperative learning.
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Maps studied 2,658 40 .373* .040 .294 .451 65.882* 39
+    source_location: Table 2
+
+  - id: studied-vs-text
+    sample:
+      value: 29
+      unit: effect-sizes
+    comparison_ref: study-map-vs-text
+    outcome:
+      construct: Learning performance (knowledge retention and transfer)
+      source_language: performance outcomes
+      measure: Posttests of recall, achievement or transfer in the primary studies; one weighted average
+        per set of dependent effect sizes, later outcome used when a test was repeated
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: 0.388
+      ci_lower: 0.298
+      ci_upper: 0.478
+      interval_type: confidence
+      standard_error: 0.046
+      k:
+        value: 29
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 53.36
+        interpretation: df = 28; significant at p < .05, so the effect sizes are heterogeneous
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'Maps studied, comparison text: N = 2,027 participants, k = 29 independent effect
+        sizes'
+      interpretation: Statistically detectable, favouring concept maps (marked p < .05)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Study text 2,027 29 .388* .046 .298 .478 53.360* 28
+    source_location: Table 6
+
+  - id: studied-vs-outline-list
+    sample:
+      value: 10
+      unit: effect-sizes
+    comparison_ref: study-map-vs-outline-list
+    outcome:
+      construct: Learning performance (knowledge retention and transfer)
+      source_language: performance outcomes
+      measure: Posttests of recall, achievement or transfer in the primary studies; one weighted average
+        per set of dependent effect sizes, later outcome used when a test was repeated
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: 0.278
+      ci_lower: 0.109
+      ci_upper: 0.447
+      interval_type: confidence
+      standard_error: 0.086
+      k:
+        value: 10
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 9.597
+        interpretation: df = 9; not marked significant
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'Maps studied, comparison outline or list: N = 561 participants, k = 10 independent
+        effect sizes'
+      interpretation: Statistically detectable, favouring concept maps (marked p < .05)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Study outline or list 561 10 .278* .086 .109 .447 9.597 9
+    source_location: Table 6
+
+  - id: studied-low-ability
+    sample:
+      value: 5
+      unit: effect-sizes
+    comparison_ref: study-map-vs-nonmapping
+    outcome:
+      construct: Learning performance (knowledge retention and transfer)
+      source_language: performance outcomes
+      measure: Posttests of recall, achievement or transfer in the primary studies; one weighted average
+        per set of dependent effect sizes, later outcome used when a test was repeated
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: 0.404
+      ci_lower: 0.11
+      ci_upper: 0.698
+      interval_type: confidence
+      standard_error: 0.15
+      k:
+        value: 5
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 0.499
+        interpretation: df = 4; not marked significant
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'Low ability students studying maps: N = 188 participants, k = 5 independent effect
+        sizes'
+      note: 'Ability is relative: a median split within each study on a test of prior knowledge or verbal
+        ability.'
+      interpretation: Statistically detectable, favouring concept maps (marked p < .05)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Low ability 188 5 .404* .150 .110 .698 .499 4
+    source_location: Table 7
+
+  - id: studied-high-ability
+    sample:
+      value: 5
+      unit: effect-sizes
+    comparison_ref: study-map-vs-nonmapping
+    outcome:
+      construct: Learning performance (knowledge retention and transfer)
+      source_language: performance outcomes
+      measure: Posttests of recall, achievement or transfer in the primary studies; one weighted average
+        per set of dependent effect sizes, later outcome used when a test was repeated
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: -0.133
+      ci_lower: -0.427
+      ci_upper: 0.161
+      interval_type: confidence
+      standard_error: 0.15
+      k:
+        value: 5
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 2.293
+        interpretation: df = 4; not marked significant
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'High ability students studying maps: N = 186 participants, k = 5 independent effect
+        sizes'
+      note: 'Ability is relative: a median split within each study.'
+      interpretation: Not statistically detectable. The authors say low power and wide intervals mean
+        it cannot be concluded that maps do not benefit higher-ability students.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: High ability 186 5 -.133 .150 -.427 .161 2.293 4
+    source_location: Table 7
+
+  - id: studied-low-prior-knowledge
+    sample:
+      value: 3
+      unit: effect-sizes
+    comparison_ref: study-map-vs-nonmapping
+    outcome:
+      construct: Learning performance (knowledge retention and transfer)
+      source_language: performance outcomes
+      measure: Posttests of recall, achievement or transfer in the primary studies; one weighted average
+        per set of dependent effect sizes, later outcome used when a test was repeated
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: 0.369
+      ci_lower: -0.052
+      ci_upper: 0.791
+      interval_type: confidence
+      standard_error: 0.215
+      k:
+        value: 3
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 0.415
+        interpretation: df = 2; not marked significant
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'Low domain ability students studying maps: N = 93 participants, k = 3 independent
+        effect sizes'
+      note: The table calls this domain ability; the text calls it prior knowledge.
+      interpretation: Not statistically detectable; the interval includes zero
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Low domain ability 93 3 .369 .215 -.052 .791 .415 2
+    source_location: Table 7
+
+  - id: studied-high-prior-knowledge
+    sample:
+      value: 3
+      unit: effect-sizes
+    comparison_ref: study-map-vs-nonmapping
+    outcome:
+      construct: Learning performance (knowledge retention and transfer)
+      source_language: performance outcomes
+      measure: Posttests of recall, achievement or transfer in the primary studies; one weighted average
+        per set of dependent effect sizes, later outcome used when a test was repeated
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: 0.034
+      ci_lower: -0.367
+      ci_upper: 0.436
+      interval_type: confidence
+      standard_error: 0.205
+      k:
+        value: 3
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 0.772
+        interpretation: df = 2; not marked significant
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'High domain ability students studying maps: N = 100 participants, k = 3 independent
+        effect sizes'
+      note: The table calls this domain ability; the text calls it prior knowledge.
+      interpretation: Not statistically detectable; the interval includes zero
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: High domain ability 100 3 .034 .205 -.367 .436 .772 2
+    source_location: Table 7
+
+  - id: studied-low-verbal
+    sample:
+      value: 2
+      unit: effect-sizes
+    comparison_ref: study-map-vs-nonmapping
+    outcome:
+      construct: Learning performance (knowledge retention and transfer)
+      source_language: performance outcomes
+      measure: Posttests of recall, achievement or transfer in the primary studies; one weighted average
+        per set of dependent effect sizes, later outcome used when a test was repeated
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: 0.436
+      ci_lower: 0.026
+      ci_upper: 0.848
+      interval_type: confidence
+      standard_error: 0.21
+      k:
+        value: 2
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 0.041
+        interpretation: df = 1; not marked significant
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'Low verbal ability students studying maps: N = 95 participants, k = 2 independent
+        effect sizes'
+      interpretation: Statistically detectable, favouring concept maps (marked p < .05)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Low verbal ability 95 2 .436* .210 .026 .848 .041 1
+    source_location: Table 7
+
+  - id: studied-high-verbal
+    sample:
+      value: 2
+      unit: effect-sizes
+    comparison_ref: study-map-vs-nonmapping
+    outcome:
+      construct: Learning performance (knowledge retention and transfer)
+      source_language: performance outcomes
+      measure: Posttests of recall, achievement or transfer in the primary studies; one weighted average
+        per set of dependent effect sizes, later outcome used when a test was repeated
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: -0.327
+      ci_lower: -0.759
+      ci_upper: 0.105
+      interval_type: confidence
+      standard_error: 0.22
+      k:
+        value: 2
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 0.079
+        interpretation: df = 1; not marked significant
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'High verbal ability students studying maps: N = 86 participants, k = 2 independent
+        effect sizes'
+      interpretation: Not statistically detectable; the interval includes zero
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: High verbal ability 86 2 -.327 .220 -.759 .105 .079 1
+    source_location: Table 7
+
+  - id: studied-cooperative-dyads
+    sample:
+      value: 8
+      unit: effect-sizes
+    comparison_ref: study-map-vs-nonmapping
+    outcome:
+      construct: Learning performance (knowledge retention and transfer)
+      source_language: performance outcomes
+      measure: Posttests of recall, achievement or transfer in the primary studies; one weighted average
+        per set of dependent effect sizes, later outcome used when a test was repeated
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: 0.192
+      ci_lower: -0.016
+      ci_upper: 0.401
+      interval_type: confidence
+      standard_error: 0.106
+      k:
+        value: 8
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 3.505
+        interpretation: df = 7; not marked significant
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'Maps studied, cooperative dyads: N = 360 participants, k = 8 independent effect sizes'
+      interpretation: Not statistically detectable; the interval includes zero
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Cooperative (dyads) 360 8 .192 .106 -.016 .401 3.505 7
+    source_location: Table 5
+
+  - id: studied-hyperlinked
+    sample:
+      value: 6
+      unit: effect-sizes
+    comparison_ref: study-map-vs-nonmapping
+    outcome:
+      construct: Learning performance (knowledge retention and transfer)
+      source_language: performance outcomes
+      measure: Posttests of recall, achievement or transfer in the primary studies; one weighted average
+        per set of dependent effect sizes, later outcome used when a test was repeated
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: 0.017
+      ci_lower: -0.225
+      ci_upper: 0.259
+      interval_type: confidence
+      standard_error: 0.124
+      k:
+        value: 6
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 2.371
+        interpretation: df = 5; not marked significant
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'Maps studied, hyperlinked maps: N = 299 participants, k = 6 independent effect sizes'
+      interpretation: Not statistically detectable; the interval includes zero
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Hyperlinked 299 6 .017 .124 -.225 .259 2.371 5
+    source_location: Table 4
+
+  - id: studied-central-ideas
+    sample:
+      value: 6
+      unit: effect-sizes
+    comparison_ref: study-map-vs-text
+    outcome:
+      construct: Recall of central ideas
+      source_language: recall of central and detail ideas
+      measure: Recall of central and of detail ideas by the same participants, after semantically equivalent
+        text passages or maps
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: 0.596
+      ci_lower: 0.404
+      ci_upper: 0.787
+      interval_type: confidence
+      standard_error: 0.098
+      k:
+        value: 6
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 26.898
+        interpretation: df = 5; significant at p < .05, so the effect sizes are heterogeneous
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'Central ideas: N = 457 participants, k = 6 independent effect sizes'
+      interpretation: Statistically detectable, favouring concept maps (marked p < .05)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Central ideas 457 6 .596* .098 .404 .787 26.898* 5
+    source_location: Table 8
+
+  - id: studied-detail-ideas
+    sample:
+      value: 6
+      unit: effect-sizes
+    comparison_ref: study-map-vs-text
+    outcome:
+      construct: Recall of detail ideas
+      source_language: recall of central and detail ideas
+      measure: Recall of central and of detail ideas by the same participants, after semantically equivalent
+        text passages or maps
+      scale: standardized mean difference (g), maps minus comparison
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: posttest in the primary studies; the later one where outcomes were repeated
+    result:
+      measure_type: hedges_g
+      estimate: 0.204
+      ci_lower: 0.016
+      ci_upper: 0.392
+      interval_type: confidence
+      standard_error: 0.096
+      k:
+        value: 6
+        unit: effect-sizes
+      heterogeneity:
+        statistic: Q
+        value: 27.349
+        interpretation: df = 5; significant at p < .05, so the effect sizes are heterogeneous
+      model: Weighted mean of Hedges g with inverse variance weights
+      descriptives: 'Detail ideas: N = 457 participants, k = 6 independent effect sizes'
+      interpretation: Statistically detectable, favouring concept maps (marked p < .05)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: partial
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Detail ideas 457 6 .204* .096 .016 .392 27.349* 5
+    source_location: Table 8
+
+  - id: intercoder-agreement
+    sample:
+      value: 122
+      unit: studies
+    comparison_ref: intercoder-agreement
+    outcome:
+      construct: Agreement between coders of the included studies
+      source_language: mean intercoder agreement
+      measure: Two researchers coding each study independently on a predefined form
+      scale: percent agreement
+      direction: higher-is-better
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: coding phase of the review
+    result:
+      measure_type: reliability
+      estimate: 96.2
+      reliability:
+        statistic: percent_agreement
+        over: raters
+        form: mean intercoder agreement
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: partial
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The article does not say whether the mean covers all 122 studies read in full
+      or the 55 coded; the 122 that both researchers read is recorded.
+    source_quote: The mean intercoder agreement was 96.2%.
+    source_location: Results, first paragraph
+
+not_yet_extracted:
+  - 'Table 1: 13 effect sizes for self-reported affect, self-efficacy, motivation and strategy use from
+    six studies, all positive, not pooled.'
+  - 'Tables 3 and 4: means by educational level, setting, subject, duration, adjunct materials and static
+    or animated maps.'
+  - 'Appendix B: means by outcome construct and test format. Appendix C: means by effect-size confidence,
+    treatment fidelity and publication source.'
+  - 'Taiwan subgroup (Table 2): -.003, k = 2.'

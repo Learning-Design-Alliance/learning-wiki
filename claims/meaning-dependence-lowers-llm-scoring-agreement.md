@@ -46,7 +46,7 @@ Meta-regression of 890 QWK observations across a systematic review of LLM short-
 
 
 ## Related Claims
-- [LLM grading performance relative to human graders is mixed: comparable in 12 reviewed cases, worse in 11, with the strongest alignment on short, straightforward tasks](llm-grading-mixed-against-human-raters.md) — related
+- [In a review of 42 studies, generative AI graded comparably to humans in 12 comparisons and worse in 11](llm-grading-mixed-against-human-raters.md) — related
 - [Course Context Raised an LLM Grader's Agreement on Terse Answers and Lowered It on Long Ones](course-context-helps-sparse-items-and-dilutes-rich-ones.md) — related
 - [GPT-style (decoder-only) models agreed less with human scorers than encoder-based models on short-answer items in a meta-regression of eight studies, though the gap was not reliable in every analysis](decoder-only-underperforms-encoders-scoring.md) — related
 - [How well human raters agreed on a short-answer item showed no reliable association with how well language models scored it, while reading items were scored less accurately than science items](human-difficulty-does-not-predict-llm-difficulty.md) — possibly the same claim (merge candidate)

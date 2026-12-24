@@ -43,8 +43,9 @@ Secondary analyses of the same cluster RCT used the same two-level hierarchical 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SEL programs reduce conduct problems and emotional distress by small amounts](sel-programs-reduce-behavior-problems-distress.md) — the general claim this finding bears on, with the studies behind it
 - [The universal SEL program Passport showed no statistically significant intention-to-treat effect on children's internalizing symptoms compared with the usual school curriculum](passport-no-effect-internalizing-symptoms.md) — related
 - [Curriculum-embedded interventions showed non-significant improvements versus controls in mental wellbeing, loneliness, self-compassion and burnout](curriculum-embedded-wellbeing-interventions-null-wellbeing-outcomes.md) — related
 - [Cooperative learning showed no significant main effect on bullying across the full sample](cooperative-learning-no-main-effect-bullying.md) — related

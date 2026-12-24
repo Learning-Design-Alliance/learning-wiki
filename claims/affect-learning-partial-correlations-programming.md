@@ -63,12 +63,13 @@ Partial correlations between significant scaffolded-phase affect transitions and
 
 ## Discussion
 
-
 ## Learner Variables
 - [Achievement Emotions](../learner-variables/achievement-emotions.md) — predictor: learners who differ on it differ in outcomes
 - [Affect Regulation](../learner-variables/affect-regulation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Negative activating academic emotions (confusion, anxiety, anger) can positively affect learning in some observational and intervention contexts](negative-academic-emotions-sometimes-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Confusion and frustration followed incorrect solution submissions and preceded hint requests, while coding was the central activity surrounding all affective states](affect-interaction-event-transitions-programming.md) — related
 - [Five of six predicted affect transitions were significant and aligned with the affect dynamics model, but boredom transitioned to engagement rather than to frustration](affect-transitions-model-test-programming.md) — related
 - [During novices' first programming lesson, engagement, confusion, frustration, boredom, and curiosity are the dominant affective states, collectively accounting for approximately 73% of affect judgments](novice-programming-affect-incidence-five-dominant-states.md) — related

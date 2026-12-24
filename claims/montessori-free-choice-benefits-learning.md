@@ -43,8 +43,9 @@ The review reports the Iyengar and Lepper (1999) experiments, in which children 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Providing meaningful choice during a lesson increases perceived autonomy and triggered situational interest in undergraduates learning statistics](choice-increases-autonomy-triggered-situational-interest.md) — the general claim this finding bears on, with the studies behind it
 - [In a self-regulated solving phase, S JOSs predicted solving success and AS and NS JOSs predicted effort regulation](exp3-s-jos-predictive-self-regulated-solving.md) — related
 - [S JOSs were discriminating but not predictive of later solving success in Experiments 1 and 2](s-jos-not-predictive-of-solving.md) — related
 - [In Experiment 2, assessment condition differentially affected pupils' anagram difficulty choice, with easier anagrams chosen under grading conditions](assessment-condition-affects-anagram-choice.md) — related

@@ -43,10 +43,11 @@ Randomized comparison at the transfer test: the video group watched a five-minut
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video-based teaching interventions significantly improved surgical knowledge or skills in 14 of 22 included studies](video-based-surgical-education-improves-skills-14-of-22.md) — the general claim this finding bears on, with the studies behind it
 - [More than 90% of simulation-trained medical students demonstrate acceptable or better UC performance on their first real patient](over-90-percent-acceptable-uc-performance-on-real-patients.md) — related
 - [An instructional video as a stand-alone first exposure yields higher practical skill scores than unsupervised self-study in last-year medical students](instructional-video-standalone-beats-self-study-first-exposure.md) — related
-- [Just-in-time training videos before procedures yield faster learning and more successful performance than reading textbooks (Level 1b, Grade B)](jitt-videos-faster-learning-procedural-skills.md) — related
+- [A brief video just before splinting beats textbook reading in one study, while results of just-in-time training for infant intubation and lumbar puncture conflict](jitt-videos-faster-learning-procedural-skills.md) — related
 - [UC performance scores showed no significant difference between the simulation posttest and clinical transfer test on real patients, measured within one group](uc-simulation-skills-transfer-to-real-patients.md) — related
 - [UC performance on real patients shows no significant difference between testing one week and six weeks after simulation training](uc-skills-retained-six-weeks-after-simulation.md) — related

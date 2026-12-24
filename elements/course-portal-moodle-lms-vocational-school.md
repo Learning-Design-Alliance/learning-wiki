@@ -41,7 +41,7 @@ Course Portal is a learning management system developed "by the use of MOODLE ve
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Blended Learning Improves Outcomes](../claims/blended-learning-improves-outcomes.md) [+W]
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](../claims/blended-learning-improves-outcomes.md) [+W]
 
 ## Related Elements
 

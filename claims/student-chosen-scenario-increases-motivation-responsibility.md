@@ -44,8 +44,9 @@ Focus-group theme on scenario choice in the qualitative study. Students reported
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Providing meaningful choice during a lesson increases perceived autonomy and triggered situational interest in undergraduates learning statistics](choice-increases-autonomy-triggered-situational-interest.md) — the general claim this finding bears on, with the studies behind it
 - [Interprofessional CPR training with MAES is perceived by nursing and medical students to enhance teamwork and nontechnical skill development](maes-ipe-enhances-teamwork-perceptions.md) — related
 - [Students report that MAES places them at the center of CPR learning and increases perceived knowledge retention and integration](maes-learner-centered-knowledge-retention.md) — a narrower finding that bears on this claim
 - [Students exposed to the layered curriculum chose activities they believed would reinforce learning and reported increased motivation and responsibility](layered-curriculum-student-activity-choice-motivation.md) — a broader claim this one bears on

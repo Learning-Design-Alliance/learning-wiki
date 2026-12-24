@@ -1,0 +1,1268 @@
+# Noetel et al. (2022): overview of 29 systematic reviews of multimedia design principles, with a
+# meta-meta-analysis of their pooled effects.
+#
+# Two kinds of estimate are recorded and `result.model` tells them apart: the overview's own pooled
+# estimates (all principles together, and by pacing and complexity), and the pooled estimate of one
+# included review for one principle. For the second kind the original review is the source, and a record
+# of that review would describe the same result; they should not be counted twice.
+#
+# Read from the authors' prepublication version on OSF, which says it may differ from the version of record.
+# It prints two participant totals (78,177 in the abstract, 79,415 in the Results); both are kept. Its text
+# layer prints R squared as "R22", which the quotes keep. It gives no k for the retention, transfer, pacing
+# and complexity estimates, so those are `pooled_k: unreported`; the number of pooled effects behind each
+# moderation test is in `result.model`.
+#
+# The claim that cognitive overload degrades learning is `qualifies`: the reviews test design that manages
+# load, and never induce overload. Only the larger effect in complex media bears on it, on 4 pooled effects.
+
+schema_version: 2
+study:
+  key: noetel-2022
+  citation: 'Noetel, M., Griffith, S., Delaney, O., Harris, N. R., Sanders, T., Parker, P., del Pozo Cruz,
+    B., & Lonsdale, C. (2022). Multimedia design for learning: An overview of reviews with meta-meta-analysis.
+    Review of Educational Research, 92(3), 413–454.'
+  doi: 10.3102/00346543211052329
+  design:
+    family: meta-analysis
+    design_detail: 'Overview of systematic reviews with meta-meta-analysis: pooled effects of 23 quantitative
+      reviews converted to a common metric, the largest review kept for each design principle so primary
+      studies are not counted twice. Included reviews could hold pre-post and quasi-experimental primary
+      studies.'
+    preregistration:
+      status: unreported
+  synthesis:
+    model: Random-effects multilevel meta-meta-analysis, maximum likelihood, effects clustered within
+      interventions (metasem and msemtools in R)
+    heterogeneity_statistic: R2, share of variance explained by a moderator, with a likelihood ratio test
+    quality_tool: Seven criteria abbreviated from AMSTAR2
+    reporting_guideline: PRISMA 2020 and APA reporting standards (JARS)
+    search:
+      databases:
+      - ERIC
+      - PsycINFO
+      - Scopus
+      - Web of Science
+      date_range: Reviews after 1989; searched January 2020, updated December 2020
+      records_screened: 1526
+      records_included: 29
+    inclusion:
+    - Systematic review, meta-analysis or similar review with reproducible methods
+    - Any modification to multimedia designed to influence learning or cognitive load
+    - Compares multimedia with and without a design feature
+    - Reports learning, achievement or cognitive load
+    - Any participants, context or language
+    exclusion:
+    - Non-systematic or narrative reviews, primary studies and theory papers
+    - Reviews only comparing multimedia with other instructional technologies
+    data_handling:
+    - Pooled effects converted to Hedges's g (compute.es)
+    - Largest review chosen for each design principle, to avoid double-counting primary studies
+    - Where a review gave no participant number, it was estimated from the median participants per study
+    - Screening and extraction done in duplicate, disagreements resolved by discussion or a third person
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+appears_in:
+- claim: captioning-second-language-videos-large-benefits
+  bearing: supports
+  anchor: noetel-2022
+- claim: cognitive-overload-degrades-learning
+  bearing: qualifies
+  anchor: noetel-et-al-2022
+- claim: contiguity-spatial-temporal-large-learning-benefits
+  bearing: supports
+  anchor: noetel-2022
+- claim: contiguity-spatial-temporal-large-learning-benefits
+  bearing: supports
+  anchor: noetel-2022-2
+- claim: design-principle-effects-moderated-by-pacing-and-complexity
+  bearing: supports
+  anchor: noetel-2022
+- claim: design-principle-effects-moderated-by-pacing-and-complexity
+  bearing: supports
+  anchor: noetel-2022-2
+- claim: design-principle-effects-moderated-by-pacing-and-complexity
+  bearing: supports
+  anchor: noetel-2022-3
+- claim: design-principles-improve-cognitive-load-management
+  bearing: supports
+  anchor: noetel-2022
+- claim: design-principles-improve-cognitive-load-management
+  bearing: supports
+  anchor: noetel-2022-2
+- claim: modality-effect-narration-over-text
+  bearing: supports
+  anchor: noetel-2022
+- claim: multimedia-design-principles-improve-learning-overall
+  bearing: supports
+  anchor: noetel-2022
+- claim: multimedia-design-principles-improve-learning-overall
+  bearing: supports
+  anchor: noetel-2022-2
+- claim: signaling-improves-learning
+  bearing: supports
+  anchor: noetel-et-al-2022
+evidence_base:
+  unit: reports
+  size:
+    value: 29
+    unit: reports
+  additional_sizes:
+  - value: 1189
+    unit: studies
+    note: primary studies in the 29 reviews
+  - value: 78177
+    unit: participants
+    note: participants in the 29 reviews as printed in the abstract
+  - value: 79415
+    unit: participants
+    note: participants in the 29 reviews as printed in the Results; the two totals disagree in the article
+  - value: 23
+    unit: reports
+    note: reviews with quantitative data
+  - value: 808
+    unit: effect-sizes
+    note: effect sizes pooled by the 11 largest reviews, from 66,553 participants
+  population:
+    description: 'Any learners in the included reviews: school, university and adult.'
+    age_or_stage: School, university and adult learners; the text prints no age figures
+    age: unreported
+  context:
+    setting: 'Learning with multimedia of any kind: lectures, videos, videoconferences, textbooks, online
+      and face to face'
+  variation:
+  - dimension: Quality of the included reviews (Table 2)
+    distribution: Focused question 28 of 29, clear inclusion criteria 25, comprehensive search 23, duplicate
+      screening 2, formal quality assessment 1, publication bias assessed 20, heterogeneity assessed 22
+  arms:
+  - id: with-principle
+    description: Multimedia with one of the design principles the reviews studied.
+    elements:
+    - term: multimedia design principles
+  - id: without-principle
+    description: The same kind of multimedia without that design feature.
+  - id: captioned-video
+    description: Second-language videos with captions.
+    elements:
+    - term: captioning second-language videos
+  - id: contiguous
+    description: Related material placed close together in space or presented together in time.
+    elements:
+    - term: contiguity (integration)
+      anchors:
+      - principles/contiguity
+  - id: signaled
+    description: Multimedia with cues that direct attention, such as arrows, highlighted text or a laser
+      pointer.
+    elements:
+    - term: signaling
+      anchors:
+      - principles/signaling
+  - id: spoken-words-with-visuals
+    description: Words heard alongside visuals.
+    elements:
+    - term: modality effect
+      anchors:
+      - principles/modality
+  - id: written-words-with-visuals
+    description: The same words read as text alongside visuals.
+  - id: personalised-language
+    description: Language made simpler, more polite or more related to the learner.
+    elements:
+    - term: personalisation
+      anchors:
+      - principles/personalization
+  - id: segmented
+    description: Lesson or video broken into meaningful chunks.
+    elements:
+    - term: segmenting
+      anchors:
+      - principles/segmenting
+  - id: seductive-details-removed
+    description: Seductive, irrelevant details left out.
+    elements:
+    - term: coherence principle
+      anchors:
+      - principles/coherence
+  - id: with-seductive-details
+    description: The same material with seductive, irrelevant details.
+  - id: pedagogical-agent
+    description: Multimedia with an artificial teacher who guides the learner.
+    elements:
+    - term: pedagogical agents
+  - id: verbal-redundancy
+    description: Words given both visually and aurally.
+    elements:
+    - term: verbal redundancy
+      anchors:
+      - principles/redundancy
+  - id: single-channel-words
+    description: The same words given only as text or only as audio.
+comparisons:
+- id: principle-vs-without
+  kind: other
+  index_arm: with-principle
+  reference_arm: without-principle
+  description: Multimedia with against without a design principle, pooled over principles.
+- id: principle-vs-without-system-paced
+  kind: other
+  index_arm: with-principle
+  reference_arm: without-principle
+  description: The same contrast, in system-paced media such as a lecture.
+- id: principle-vs-without-learner-paced
+  kind: other
+  index_arm: with-principle
+  reference_arm: without-principle
+  description: The same contrast, in learner-paced media such as a website.
+- id: principle-vs-without-complex
+  kind: other
+  index_arm: with-principle
+  reference_arm: without-principle
+  description: The same contrast, in complex media (high element interactivity).
+- id: principle-vs-without-simple
+  kind: other
+  index_arm: with-principle
+  reference_arm: without-principle
+  description: The same contrast, in simpler media (low element interactivity).
+- id: captioning
+  kind: other
+  index_arm: captioned-video
+  reference_arm: without-principle
+  description: Second-language videos with against without captions.
+- id: contiguity
+  kind: other
+  index_arm: contiguous
+  reference_arm: without-principle
+  description: Material presented contiguously against separated in space or time.
+- id: contiguity-space
+  kind: other
+  index_arm: contiguous
+  reference_arm: without-principle
+  description: 'Spatial contiguity only: related material close together against spatially distant designs.'
+- id: contiguity-time
+  kind: other
+  index_arm: contiguous
+  reference_arm: without-principle
+  description: 'Temporal contiguity only: connected information presented together in time against not.'
+- id: signaling
+  kind: other
+  index_arm: signaled
+  reference_arm: without-principle
+  description: Multimedia with against without cues.
+- id: modality
+  kind: other
+  index_arm: spoken-words-with-visuals
+  reference_arm: written-words-with-visuals
+  description: Hearing words alongside visuals against reading them alongside visuals.
+- id: personalisation
+  kind: other
+  index_arm: personalised-language
+  reference_arm: without-principle
+  description: Personalised against unmodified language.
+- id: segmenting
+  kind: other
+  index_arm: segmented
+  reference_arm: without-principle
+  description: Segmented against unsegmented material.
+- id: coherence
+  kind: other
+  index_arm: seductive-details-removed
+  reference_arm: with-seductive-details
+  description: Seductive details removed against present.
+- id: agents
+  kind: other
+  index_arm: pedagogical-agent
+  reference_arm: without-principle
+  description: With against without a pedagogical agent.
+- id: redundancy
+  kind: other
+  index_arm: verbal-redundancy
+  reference_arm: single-channel-words
+  description: Words in both channels against one channel.
+observations:
+- id: overall-learning
+  sample:
+    value: 808
+    unit: effect-sizes
+  comparison_ref: principle-vs-without
+  outcome:
+    construct: Learning
+    source_language: learning
+    measure: Learning outcomes as pooled by the reviews (retention, transfer or general learning)
+    scale: Hedges's g, positive favours the design principle
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.38
+    ci_lower: 0.27
+    ci_upper: 0.49
+    interval_type: confidence
+    k:
+      value: 808
+      unit: effect-sizes
+    model: Random-effects multilevel meta-meta-analysis (metasem, msemtools)
+    interpretation: Called moderate by the authors.
+    note: The 11 largest reviews, 66,553 participants.
+  moderators:
+    reported:
+    - variable: Design principle
+      relationship: Explained most of the variance in learning outcomes (16 pooled effects, R2 = 1.00,
+        p < 0.001)
+      source_quote: The specific design principle explained most of the variance in learning outcomes
+        (NPooledEffects = 16, R22 = 1.00, p < 0.001).
+    - variable: Pacing
+      relationship: Larger effects in system-paced than learner-paced media
+      source_quote: Design principles were more important when the multimedia is system-paced, like in
+        a lecture (g = 0.41, 95% CI [0.33, 0.49]), than when learner-paced, like on a website (g = 0.27,
+        95% CI [0.19, 0.35]).
+    - variable: Element interactivity (complexity of the materials)
+      relationship: Larger effects in complex than simple media
+      source_quote: Multimedia design principles were more important in complex media (g = 0.70, 95% CI
+        [0.59, 0.81]) than more simple media (g = 0.20, 95% CI [0.02, 0.39]).
+    - variable: Prior knowledge
+      relationship: No significant moderation (30 pooled effects, R2 = 0.14, p = 0.14)
+      source_quote: The prior knowledge of the learner did not moderate effects (NPooledEffects = 30,
+        R22 = 0.14, p = 0.14).
+    - variable: Education level, presentation format and subject
+      relationship: No consistent moderation (p = 0.95, p = 0.24 and p = 0.22)
+      source_quote: Neither the educational level of learner (NPooledEffects = 30, R22 = 0.05, p = 0.95),
+        the presentation format (NPooledEffects = 8, R22 = 0.98, p = 0.24), nor the subject being studied
+        (NPooledEffects = 60, R22 = 0.15, p = 0.22) consistently moderated results.
+    - variable: Type of learning outcome (retention or transfer)
+      relationship: No significant moderation (23 pooled effects, R2 = 0.12, p = 0.51)
+      source_quote: did not moderate the effects of these design principles (NPooledEffects = 23, R22
+        = 0.12, p = 0.51).
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: The average effect of multimedia design principles on learning was moderate and statistically
+    significant (g = 0.38, 95% CI [0.27, 0.49], k = 808).
+  source_location: Results, Effects of Design Principles on Learning
+- id: retention
+  comparison_ref: principle-vs-without
+  outcome:
+    construct: Retention
+    source_language: measures of retention
+    measure: Retention tests as pooled by the reviews
+    scale: Hedges's g, positive favours the design principle
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.42
+    ci_lower: 0.32
+    ci_upper: 0.52
+    interval_type: confidence
+    model: Random-effects multilevel meta-meta-analysis (metasem, msemtools)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: almost identical for measures of retention (g = 0.42, 95% CI [0.32, 0.52]) and transfer
+    (g = 0.43, 95% CI [0.31, 0.54]).
+  source_location: Results, Effects of Design Principles on Learning
+- id: transfer
+  comparison_ref: principle-vs-without
+  outcome:
+    construct: Transfer
+    source_language: measures of transfer
+    measure: Transfer tests as pooled by the reviews
+    scale: Hedges's g, positive favours the design principle
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.43
+    ci_lower: 0.31
+    ci_upper: 0.54
+    interval_type: confidence
+    model: Random-effects multilevel meta-meta-analysis (metasem, msemtools)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: almost identical for measures of retention (g = 0.42, 95% CI [0.32, 0.52]) and transfer
+    (g = 0.43, 95% CI [0.31, 0.54]).
+  source_location: Results, Effects of Design Principles on Learning
+- id: overall-cognitive-load
+  sample:
+    value: 68
+    unit: effect-sizes
+  comparison_ref: principle-vs-without
+  outcome:
+    construct: Management of cognitive load
+    source_language: management of cognitive load
+    measure: Cognitive load outcomes as pooled by the reviews
+    scale: Hedges's g, positive means better managed (lower) load
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.22
+    ci_lower: 0.04
+    ci_upper: 0.4
+    interval_type: confidence
+    k:
+      value: 68
+      unit: effect-sizes
+    model: Random-effects multilevel meta-meta-analysis (metasem, msemtools)
+  moderators:
+    reported:
+    - variable: Design principle
+      relationship: Moderated the effect (5 pooled effects, R2 = 1.00, p = 0.01)
+      source_quote: effects on cognitive load were moderated by the multimedia design principle (NPooledEffects
+        = 5, R22 = 1.00, p = 0.01).
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: multimedia design interventions led to small improvements in management of cognitive load
+    (g = 0.22, 95% CI [ 0.04, 0.40], k = 68).
+  source_location: Results, Effects of Design Principles on Cognitive Load
+- id: system-paced
+  comparison_ref: principle-vs-without-system-paced
+  outcome:
+    construct: Learning
+    source_language: learning
+    measure: Learning outcomes as pooled by the reviews (retention, transfer or general learning)
+    scale: Hedges's g, positive favours the design principle
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.41
+    ci_lower: 0.33
+    ci_upper: 0.49
+    interval_type: confidence
+    model: 'Moderation test over 22 pooled effects: R2 = 0.34, p = 0.02'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: Design principles were more important when the multimedia is system-paced, like in a lecture
+    (g = 0.41, 95% CI [0.33, 0.49]), than when learner-paced, like on a website (g = 0.27, 95% CI [0.19,
+    0.35]).
+  source_location: Results, Robustness of Other Moderators from Included Reviews
+- id: learner-paced
+  comparison_ref: principle-vs-without-learner-paced
+  outcome:
+    construct: Learning
+    source_language: learning
+    measure: Learning outcomes as pooled by the reviews (retention, transfer or general learning)
+    scale: Hedges's g, positive favours the design principle
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.27
+    ci_lower: 0.19
+    ci_upper: 0.35
+    interval_type: confidence
+    model: 'Moderation test over 22 pooled effects: R2 = 0.34, p = 0.02'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: Design principles were more important when the multimedia is system-paced, like in a lecture
+    (g = 0.41, 95% CI [0.33, 0.49]), than when learner-paced, like on a website (g = 0.27, 95% CI [0.19,
+    0.35]).
+  source_location: Results, Robustness of Other Moderators from Included Reviews
+- id: complex-media
+  comparison_ref: principle-vs-without-complex
+  outcome:
+    construct: Learning
+    source_language: learning
+    measure: Learning outcomes as pooled by the reviews (retention, transfer or general learning)
+    scale: Hedges's g, positive favours the design principle
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.7
+    ci_lower: 0.59
+    ci_upper: 0.81
+    interval_type: confidence
+    model: 'Moderation test over 4 pooled effects: R2 = 1.00, p < 0.001'
+    note: Rests on only 4 pooled effects across complex and simple media.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: Multimedia design principles were more important in complex media (g = 0.70, 95% CI [0.59,
+    0.81]) than more simple media (g = 0.20, 95% CI [0.02, 0.39]).
+  source_location: Results, Robustness of Other Moderators from Included Reviews
+- id: simple-media
+  comparison_ref: principle-vs-without-simple
+  outcome:
+    construct: Learning
+    source_language: learning
+    measure: Learning outcomes as pooled by the reviews (retention, transfer or general learning)
+    scale: Hedges's g, positive favours the design principle
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.2
+    ci_lower: 0.02
+    ci_upper: 0.39
+    interval_type: confidence
+    model: 'Moderation test over 4 pooled effects: R2 = 1.00, p < 0.001'
+    note: Rests on only 4 pooled effects across complex and simple media.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: unreported
+  source_quote: Multimedia design principles were more important in complex media (g = 0.70, 95% CI [0.59,
+    0.81]) than more simple media (g = 0.20, 95% CI [0.02, 0.39]).
+  source_location: Results, Robustness of Other Moderators from Included Reviews
+- id: prior-knowledge-moderation-null
+  sample:
+    value: 30
+    unit: effect-sizes
+  comparison_ref: principle-vs-without
+  outcome:
+    construct: Difference in design-principle effects by learner prior knowledge
+    source_language: expertise reversal effect
+    measure: Learning outcomes as pooled by the reviews (retention, transfer or general learning)
+    scale: R2, share of variance explained by the moderator
+    direction: contextual
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: other
+    estimate: 0.14
+    unit: R2, share of variance in pooled effects explained
+    p_value: '0.14'
+    model: Likelihood ratio test in the meta-meta-analysis, 30 pooled effects
+    interpretation: Not significant. The authors conclude that the expertise reversal hypothesis was not
+      supported; the effect at each level of prior knowledge is not printed in the text, and no equivalence
+      test is reported.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+  source_quote: The prior knowledge of the learner did not moderate effects (NPooledEffects = 30, R22
+    = 0.14, p = 0.14).
+  source_location: Results, Robustness of Other Moderators from Included Reviews
+- id: captioning-comprehension
+  sample:
+    value: 15
+    unit: effect-sizes
+  comparison_ref: captioning
+  outcome:
+    construct: Second-language comprehension
+    source_language: comprehension
+    measure: Comprehension outcomes pooled by Montero Perez et al. (2013)
+    scale: Hedges's g, positive favours the design principle
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.99
+    ci_lower: 0.6
+    ci_upper: 1.38
+    interval_type: confidence
+    k:
+      value: 15
+      unit: effect-sizes
+    model: Pooled estimate of one included review (Montero Perez et al., 2013), converted to a common
+      metric by the overview
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: captioning led to large benefits for both comprehension (g = 0.99, 95% CI [0.60, 1.38],
+    k = 15; Montero Perez et al., 2013)
+  source_location: Results, Effects of Captioning Videos
+- id: captioning-vocabulary
+  sample:
+    value: 10
+    unit: effect-sizes
+  comparison_ref: captioning
+  outcome:
+    construct: Second-language vocabulary acquisition
+    source_language: vocabulary acquisition
+    measure: Vocabulary outcomes pooled by Montero Perez et al. (2013)
+    scale: Hedges's g, positive favours the design principle
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.87
+    ci_lower: 0.58
+    ci_upper: 1.15
+    interval_type: confidence
+    k:
+      value: 10
+      unit: effect-sizes
+    model: Pooled estimate of one included review (Montero Perez et al., 2013), converted to a common
+      metric by the overview
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: vocabulary acquisition (g = 0.87, 95% CI [0.58, 1.15], k = 10; Montero Perez et al., 2013).
+  source_location: Results, Effects of Captioning Videos
+- id: contiguity-overall
+  sample:
+    value: 46
+    unit: effect-sizes
+  comparison_ref: contiguity
+  outcome:
+    construct: Learning
+    source_language: learning
+    measure: Learning outcomes as pooled by the reviews (retention, transfer or general learning)
+    scale: Hedges's g, positive favours the design principle
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.74
+    ci_lower: 0.67
+    ci_upper: 0.82
+    interval_type: confidence
+    k:
+      value: 46
+      unit: effect-sizes
+    model: Pooled estimate of one included review (Ginns, 2006), converted to a common metric by the overview
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: there were large benefits of having materials presented contiguously (g = 0.74, 95% CI
+    [0.67, 0.82], k = 46; Ginns, 2006).
+  source_location: Results, Effects of Contiguity
+- id: contiguity-spatial
+  sample:
+    value: 58
+    unit: effect-sizes
+  comparison_ref: contiguity-space
+  outcome:
+    construct: Learning
+    source_language: learning
+    measure: Learning outcomes as pooled by the reviews (retention, transfer or general learning)
+    scale: Hedges's g, positive favours the design principle
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.63
+    ci_lower: 0.55
+    ci_upper: 0.71
+    interval_type: confidence
+    k:
+      value: 58
+      unit: effect-sizes
+    model: Pooled estimate of one included review (Schroeder & Cenkci, 2018), converted to a common metric
+      by the overview
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: significant improvements in learning compared to spatially distant designs (g = 0.63,
+    95% CI [0.55, 0.71], k = 58; Schroeder & Cenkci, 2018).
+  source_location: Results, Effects of Contiguity
+- id: contiguity-temporal
+  sample:
+    value: 13
+    unit: effect-sizes
+  comparison_ref: contiguity-time
+  outcome:
+    construct: Learning
+    source_language: learning
+    measure: Learning outcomes as pooled by the reviews (retention, transfer or general learning)
+    scale: Hedges's g, positive favours the design principle
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.78
+    ci_lower: 0.64
+    ci_upper: 0.92
+    interval_type: confidence
+    k:
+      value: 13
+      unit: effect-sizes
+    model: Pooled estimate of one included review (Ginns, 2006), converted to a common metric by the overview
+    note: From a moderation analysis inside that review.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: strong benefits of this design principle too (g = 0.78, 95% CI [0.64, 0.92], k = 13; Ginns,
+    2006).
+  source_location: Results, Effects of Contiguity
+- id: signaling-learning
+  sample:
+    value: 209
+    unit: effect-sizes
+  comparison_ref: signaling
+  outcome:
+    construct: Learning
+    source_language: learning
+    measure: Learning outcomes as pooled by the reviews (retention, transfer or general learning)
+    scale: Hedges's g, positive favours the design principle
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.43
+    ci_lower: 0.35
+    ci_upper: 0.5
+    interval_type: confidence
+    k:
+      value: 209
+      unit: effect-sizes
+    model: Pooled estimate of one included review (Schneider et al., 2018), converted to a common metric
+      by the overview
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: was shown to increase learning (g = 0.43, 95% CI [0.35, 0.50], k = 209; Schneider et al.,
+    2018)
+  source_location: Results, Effects of Signaling
+- id: signaling-cognitive-load
+  sample:
+    value: 27
+    unit: effect-sizes
+  comparison_ref: signaling
+  outcome:
+    construct: Management of cognitive load
+    source_language: management of cognitive load
+    measure: Cognitive load outcomes as pooled by the reviews
+    scale: Hedges's g, positive means better managed (lower) load
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.25
+    ci_lower: 0.04
+    ci_upper: 0.45
+    interval_type: confidence
+    k:
+      value: 27
+      unit: effect-sizes
+    model: Pooled estimate of one included review (Schneider et al., 2018), converted to a common metric
+      by the overview
+    note: 'The overview also prints a smaller estimate from a larger review: g = 0.11, 95% CI [0.04, 0.18],
+      k = 32 (Xie et al., 2017).'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: reduce cognitive load (g = 0.25, 95% CI [0.04, 0.45], k = 27; Schneider et al., 2018).
+  source_location: Results, Effects of Signaling
+- id: modality-learning
+  sample:
+    value: 86
+    unit: effect-sizes
+  comparison_ref: modality
+  outcome:
+    construct: Learning
+    source_language: learning
+    measure: Learning outcomes as pooled by the reviews (retention, transfer or general learning)
+    scale: Hedges's g, positive favours the design principle
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.38
+    ci_lower: 0.33
+    ci_upper: 0.43
+    interval_type: confidence
+    k:
+      value: 86
+      unit: effect-sizes
+    model: Pooled estimate of one included review (Reinwein, 2012), converted to a common metric by the
+      overview
+    note: 'The introduction prints the review in its own metric: d = .38, 95% CI [0.27, 0.50], k = 86;
+      and the smaller review, Ginns (2005), as d = 0.72, 95% CI [0.52, 0.92], k = 39.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: found moderate benefits on learning (g = 0.38, 95% CI [0.33, 0.43], k = 86; Reinwein,
+    2012).
+  source_location: Results, Effects of Changing Modality
+- id: modality-learning-bias-adjusted
+  sample:
+    value: 86
+    unit: effect-sizes
+  comparison_ref: modality
+  outcome:
+    construct: Learning
+    source_language: learning
+    measure: Learning outcomes as pooled by the reviews (retention, transfer or general learning)
+    scale: Hedges's g, positive favours the design principle
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.2
+    ci_lower: 0.15
+    ci_upper: 0.25
+    interval_type: confidence
+    k:
+      value: 86
+      unit: effect-sizes
+    model: Pooled estimate of one included review (Reinwein, 2012), converted to a common metric by the
+      overview
+    interpretation: The same effect after a correction for publication bias; the method of correction
+      is not named in the overview.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Effects were smaller, but still significant, when statistically accounting for publication
+    bias (g = 0.20, 95% CI [0.15, 0.25], k = 86; Reinwein, 2012).
+  source_location: Results, Effects of Changing Modality
+- id: modality-cognitive-load
+  sample:
+    value: 2
+    unit: effect-sizes
+  comparison_ref: modality
+  outcome:
+    construct: Management of cognitive load
+    source_language: management of cognitive load
+    measure: Cognitive load outcomes as pooled by the reviews
+    scale: Hedges's g, positive means better managed (lower) load
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.62
+    ci_lower: 0.27
+    ci_upper: 0.96
+    interval_type: confidence
+    k:
+      value: 2
+      unit: effect-sizes
+    model: Pooled estimate of one included review (Ginns, 2005), converted to a common metric by the overview
+    interpretation: Rests on a small number of primary studies.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: the modality effect (g = 0.62, 95% CI [ 0.27, 0.96], k = 2; Ginns, 2005).
+  source_location: Results, Effects of Design Principles on Cognitive Load
+- id: personalisation-cognitive-load
+  sample:
+    value: 4
+    unit: effect-sizes
+  comparison_ref: personalisation
+  outcome:
+    construct: Management of cognitive load
+    source_language: management of cognitive load
+    measure: Cognitive load outcomes as pooled by the reviews
+    scale: Hedges's g, positive means better managed (lower) load
+    direction: higher-is-better
+    role: intermediate-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.62
+    ci_lower: 0.13
+    ci_upper: 1.11
+    interval_type: confidence
+    k:
+      value: 4
+      unit: effect-sizes
+    model: Pooled estimate of one included review (Ginns et al., 2013), converted to a common metric by
+      the overview
+    interpretation: Rests on a small number of primary studies.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: a small number of primary studies found large effects personalisation (g = 0.62, 95% CI
+    [ 0.13, 1.11], k = 4; Ginns et al., 2013)
+  source_location: Results, Effects of Design Principles on Cognitive Load
+- id: personalisation-learning
+  sample:
+    value: 55
+    unit: effect-sizes
+  comparison_ref: personalisation
+  outcome:
+    construct: Learning
+    source_language: learning
+    measure: Learning outcomes as pooled by the reviews (retention, transfer or general learning)
+    scale: Hedges's g, positive favours the design principle
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.33
+    ci_lower: 0.23
+    ci_upper: 0.44
+    interval_type: confidence
+    k:
+      value: 55
+      unit: effect-sizes
+    model: Pooled estimate of one included review (Ginns et al., 2013), converted to a common metric by
+      the overview
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: they increase learning (g = 0.33, 95% CI [0.23, 0.44], k = 55; Ginns et al., 2013)
+  source_location: Results, Effects of Personalisation
+- id: segmenting-learning
+  sample:
+    value: 123
+    unit: effect-sizes
+  comparison_ref: segmenting
+  outcome:
+    construct: Learning
+    source_language: learning
+    measure: Learning outcomes as pooled by the reviews (retention, transfer or general learning)
+    scale: Hedges's g, positive favours the design principle
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.34
+    ci_lower: 0.3
+    ci_upper: 0.38
+    interval_type: confidence
+    k:
+      value: 123
+      unit: effect-sizes
+    model: Pooled estimate of one included review (Rey et al., 2019), converted to a common metric by
+      the overview
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: segmenting had moderate benefits for learning (g = 0.34, 95% CI [0.30, 0.38], k = 123;
+    Rey et al., 2019).
+  source_location: Results, Effects of Segmentation
+- id: seductive-details-learning
+  sample:
+    value: 68
+    unit: effect-sizes
+  comparison_ref: coherence
+  outcome:
+    construct: Learning
+    source_language: learning
+    measure: Learning outcomes as pooled by the reviews (retention, transfer or general learning)
+    scale: Hedges's g, positive favours the design principle
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.33
+    ci_lower: 0.18
+    ci_upper: 0.48
+    interval_type: confidence
+    k:
+      value: 68
+      unit: effect-sizes
+    model: Pooled estimate of one included review (Sundararajan & Adesope, 2020), converted to a common
+      metric by the overview
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Removing these details has moderate benefits for learning (g = 0.33, 95% CI [0.18, 0.48],
+    k = 68; Sundararajan & Adesope, 2020).
+  source_location: Results, Effects of Removing Seductive Details
+- id: pedagogical-agents-learning
+  sample:
+    value: 43
+    unit: effect-sizes
+  comparison_ref: agents
+  outcome:
+    construct: Learning
+    source_language: learning
+    measure: Learning outcomes as pooled by the reviews (retention, transfer or general learning)
+    scale: Hedges's g, positive favours the design principle
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.19
+    ci_lower: 0.12
+    ci_upper: 0.27
+    interval_type: confidence
+    k:
+      value: 43
+      unit: effect-sizes
+    model: Pooled estimate of one included review (Schroeder et al., 2013), converted to a common metric
+      by the overview
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: they increase learning (g = 0.19, 95% CI [0.12, 0.27], k = 43; Schroeder et al., 2013).
+  source_location: Results, Effects of Pedagogical Agents
+- id: verbal-redundancy-learning
+  sample:
+    value: 57
+    unit: effect-sizes
+  comparison_ref: redundancy
+  outcome:
+    construct: Learning
+    source_language: learning
+    measure: Learning outcomes as pooled by the reviews (retention, transfer or general learning)
+    scale: Hedges's g, positive favours the design principle
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; timing not described
+  result:
+    measure_type: hedges_g
+    estimate: 0.15
+    ci_lower: 0.08
+    ci_upper: 0.22
+    interval_type: confidence
+    k:
+      value: 57
+      unit: effect-sizes
+    model: Pooled estimate of one included review (Adesope & Nesbit, 2012), converted to a common metric
+      by the overview
+  moderators:
+    reported:
+    - variable: Which channel is added
+      relationship: Benefit when text is added to audio (g = 0.29, k = 34), none when audio is added to
+        text (g = -0.04, k = 23)
+      source_quote: only when adding text to audio (g = 0.29, 95% CI [0.20, 0.39], k = 34; Adesope & Nesbit,
+        2012), not when adding audio to text (g = -0.04, 95% CI [-0.14, 0.06], k = 23; Adesope & Nesbit,
+        2012).
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Verbal redundancy enhanced learning outcomes overall (g = 0.15, 95% CI [0.08, 0.22], k
+    = 57; Adesope & Nesbit, 2012)
+  source_location: Results, Effects of Verbal Redundancy
+not_yet_extracted:
+- 'Animation against static graphics: g = 0.23 [0.12, 0.33] (Berney & Bétrancourt, 2016); decorational
+  animation g = -0.05 [-0.17, 0.07], k = 17 (Höffler & Leutner, 2007)'
+- 'Pleasant colours or anthropomorphics: g = 0.35 [0.29, 0.42], k = 45 (Brom et al., 2018)'
+- 'Segmenting: cognitive load g = 0.23, k = 20; instructor- vs learner-segmented g = 0.41 vs 0.20; longer
+  learning time g = 0.92, k = 19 (Rey et al., 2019)'
+- Seductive details persistent on screen g = 0.43 vs transient g = 0.12
+- 'Pedagogical agents: gesturing g = 0.28, 3D g = 0.11, 2D g = 0.38; cognitive load g = 0.13 [-0.05, 0.31]'
+- 'Signaling: fixations g = 0.39, motivation g = 0.13'
+- 'Table 1: unconverted effect sizes and participants of each included review'
+- Figures 2 to 4 and supplementary forest plots, not read

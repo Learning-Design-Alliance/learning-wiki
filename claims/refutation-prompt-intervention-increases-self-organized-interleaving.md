@@ -60,6 +60,21 @@ Bonferroni-corrected pairwise comparison after the intervention in the same expe
 
 > "after the intervention, participants ’ use of interleaved practice was signiﬁcantly higher in the intervention condition (M = 0.76, SD = 0.31) than in the control condition (M = 0.55, SD =0 . 3 6 ) , t(89) = −2.98, p = 0.004"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does correcting learners' beliefs about how to study change how they study?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (6 causal), `q3`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Erdem Onan 2024](https://doi.org/10.1038/s41539-024-00245-7) | q3 · causal · r3 | i3; i? | this claim |
+| [Chen 2025](https://doi.org/10.1038/s41539-025-00367-6) | q3 · causal · r2 | i? | [Field experiment: strategic mindset intervention increased academically prepared students'](strategic-mindset-field-intervention-moderated-by-preparedness.md) (qualifies) |
+| [Eskreis-Winkler 2016](https://doi.org/10.1037/pspp0000074) | q3 · causal · r2 | i2; i1 | [In one trial with sixth graders, the expanded intervention improved self-reported practice](intervention-improves-beliefs-and-practice-behavior-one-month.md) (qualifies) |
+| [Roman Abel 2024](https://doi.org/10.1007/s10648-024-09902-0) | q3 · causal · r2 | i2; i1 | [In Experiment 1, telling learners that differences matter increased interleaving only when](interleaving-requires-utility-value-plus-differences-matter-instruction.md) (qualifies) |
+| [Onan 2022](https://doi.org/10.1007/s10648-022-09692-3) | q3 · causal · r2 | i? | [The share of students choosing interleaved practice rose from 13% to 40% across the sessio](vfp-did-not-improve-strategy-choices.md) (counts against) |
+| [Janssen 2023](https://doi.org/10.1007/s10648-023-09797-3) | q3 · causal · r2 | i? | [In Experiment 1, personalized feedback after the test made students significantly more pos](feedback-improves-interleaved-considerations-exp1.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

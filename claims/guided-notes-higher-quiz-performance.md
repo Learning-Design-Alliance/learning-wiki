@@ -43,8 +43,9 @@ The article reports a meta-analytic review of guided notes research including ei
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Guided Notes Improve Note Accuracy](guided-notes-improve-note-accuracy.md) — the general claim this finding bears on, with the studies behind it
 - [Retrieval practice and spaced retrieval improve achievement and retention by medium amounts, while interleaving helps category learning only for some materials and blocking beats it for words](desirable-difficulties-enhance-learning.md) — related
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — related
 - [Practice testing yields transferrable learning relative to a nontesting reexposure control condition (d = 0.40)](testing-yields-transfer-versus-reexposure-control-d-040.md) — related

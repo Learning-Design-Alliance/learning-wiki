@@ -63,6 +63,18 @@ Annual SET assessments by trained assessors blind to condition in all 37 schools
 
 > "both indicated that all SWPBIS schools reached and maintained high- ﬁdelity implementation (eg, 80% on the School-wide Evaluation Tool) 18 by the end of the trial, and no schools in the comparison condition consis- tently reached high ﬁdelity"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Once trained, do schools put PBIS into practice as designed?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Catherine P. Bradshaw 2010](https://doi.org/10.1177/1098300709334798) | q3 · causal · r2 | i3; i? | this claim; [SWPBIS training significantly improved staff-reported implementation fidelity on all four ](swpbis-training-improved-ebs-staff-reports.md) (supports); [The SWPBIS effect on the responding-to-behavioral-violations subscale was significant only](swpbis-behavioral-violations-subscale-mixed.md) (qualifies) |
+| [Catherine P. Bradshaw 2012](https://doi.org/10.1542/peds.2012-0243) | q2 · causal · r2 | i? | this claim |
+| [Watson 2025](https://doi.org/10.1002/rev3.70025) | q2 · review · r2 | i? | [PBIS implementation fidelity was estimated to decline across tiers, from 65% of Tier 1 sch](pbis-tier-implementation-fidelity-declines.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -43,8 +43,9 @@ School outcomes analysis of SWIS-reported OSS rates per month; the article repor
 
 ## Discussion
 
-
 ## Related Claims
+
+- [School-based interventions produce a small but statistically significant reduction in school exclusion](school-based-interventions-small-significant-reduction-exclusion.md) — the general claim this finding bears on, with the studies behind it
 - [Meeting foundations were significantly higher for TIPS-trained teams at follow-up, though both groups began with relatively high foundation scores](tips-pd-meeting-foundations-followup.md) — related
 - [TIPS-trained teams more often documented reductions in office discipline referrals at follow-up than waitlist teams, a difference no longer present once the waitlist teams were also trained](tips-pd-odr-reduction.md) — related
 - [TIPS professional development produces immediate and continuing improvements in school teams' overall problem-solving practices](tips-pd-improves-team-problem-solving.md) — related

@@ -44,11 +44,12 @@ Dosage analysis replaced the treatment indicator with attendance measures; on av
 
 ## Discussion
 
-
 ## Learner Variables
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Tier 2 dosage and scheduling findings are mixed: more frequent kindergarten sessions helped, but first-grade studies found no outcome differences across 16-hour and 32-hour schedules](tier2-dosage-scheduling-mixed-findings.md) — the general claim this finding bears on, with the studies behind it
 - [Air Reading tutoring significantly improved NWEA MAP reading scores in a randomized study of grade 1-6 students (effect size +0.12)](air-reading-rct-texas-map-effect.md) — related
 - [Students receiving 40 or more Air Reading tutoring sessions showed stronger reading impacts (effect size +0.17)](air-reading-dosage-40-sessions-effect.md) — related
 - [Tutoring dosage showed no significant relationship with reading achievement in the full-year implementation](air-reading-dosage-not-significantly-related-to-achievement.md) — related

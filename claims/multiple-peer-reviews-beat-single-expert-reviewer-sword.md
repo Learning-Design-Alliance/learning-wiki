@@ -43,8 +43,9 @@ A systematic review of tools that support peer assessment; it ran no experiment 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer assessment of writing yields outcomes at least as good as teacher assessment and sometimes better](peer-writing-assessment-as-good-as-teacher.md) — the general claim this finding bears on, with the studies behind it
 - [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — a broader claim this one bears on
 - [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](peer-assessment-benefits-assessor.md) — related
 - [Grade improvement after peer assessment did not differ between groups, while the control group received higher draft and final grades and improved more on 'relevance of the situation'](no-group-difference-grade-improvement-control-higher-grades.md) — related

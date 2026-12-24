@@ -41,6 +41,24 @@ Meta-analysis of 78 studies (experimental group 2,648 students, control group 2,
 
 > "Based on the analyses of the 78 studies included in the meta-analytic review, the standard error was .08 and the upper limit for 95% of the confidence interval was 1.29, while the lower limit was .97 and the effect size was 1.13."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching with computer software raise achievement over traditional teaching without it?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **9 distinct studies** (8 causal, 1 quant-synthesis), `q2`–`q3`, 0 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Veli Batdı 2015](https://doi.org/10.12738/estp.2015.5.2491) | q3 · quant-synthesis · r2 | i? | this claim |
+| [Pilli 2013](https://doi.org/10.1016/j.compedu.2012.10.010) | q3 · causal · r1 | i? | [Computer-assisted instruction with Frizbi Mathematics 4 improved fourth-grade mathematics ](frizbi-cai-improved-achievement.md) (supports) |
+| Sivaram and Ramar 2014 | q2 · causal · r1 | i? | [Class XI students with learning disabilities in India taught English through computer-assi](cai-outperforms-lecture-ld-posttest.md) (supports) |
+| Cousins-Cooper 2017 | q2 · causal · r2 | i? | [College algebra students in computer-based math emporium sections scored about 11 to 13 po](emporium-higher-posttest-college-algebra.md) (supports); [No reliable difference in college algebra pass rates was detected between math emporium an](emporium-pass-rate-no-difference.md) (counts against) |
+| Yaghmour 2016 | q2 · causal · r2 | i? | [Third graders taught a number unit with a blend of computer-based and traditional teaching](bonferroni-corrected-means-blended-vs-traditional.md) (supports) |
+| Krupa 2013 | q2 · causal · r2 | i? | [Intermediate algebra students in computer-lab \"emporium\" sections scored about five poin](cb-emporium-higher-final-exam-college-algebra.md) (qualifies) |
+| Gambari 2014 | q3 · causal · r2 | i? | [Animation-with-text CAI did not significantly outperform lecture method on solid geometry ](at-cai-not-significant-vs-lecture.md) (counts against) |
+| Liu 2010 | q2 · causal · r1 | i? | [Multimedia-assisted teaching produces no statistically significant difference in college E](multimedia-no-score-advantage-college-english.md) (counts against) |
+| Yavuzarslan 2019 | q2 · causal · r2 | i? | [Undergraduates taught introductory SQL face to face for two weeks scored higher on the fin](f2f-outperformed-blended-sql-final-test-pilot.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

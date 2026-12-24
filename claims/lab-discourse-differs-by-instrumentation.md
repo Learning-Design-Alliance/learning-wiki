@@ -63,8 +63,9 @@ The author's interpretation of the photogate and tape-timer transcripts: student
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Embodied learning environments using students' own motion immediately linked to its graphical representation are most effective in terms of learning outcomes for graphing motion](immediate-own-motion-most-effective-graphing-motion.md) — the general claim this finding bears on, with the studies behind it
 - [Probeware affords measurement of acceleration at the cart's highest point after an upward push, permitting the fallacy that acceleration is zero there to be addressed](probeware-turning-point-acceleration-affordance.md) — related
 - [What is possible for students to perceive or discern in a laboratory depends on the measurement technology used, even when the object of learning is the same](technology-determines-discernible-critical-features-labs.md) — a broader claim this one bears on
 - [The tape timer affords study of downward motion only, so the direction of acceleration and the acceleration at the turning point cannot be addressed](tape-timer-one-direction-limit.md) — related

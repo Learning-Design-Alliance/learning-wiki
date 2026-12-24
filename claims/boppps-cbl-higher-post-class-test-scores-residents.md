@@ -44,8 +44,9 @@ Randomized controlled trial of 118 resident physicians on cardiology rotation, r
 
 ## Discussion
 
-
 ## Related Claims
+
+- [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](boppps-improves-knowledge-examination-scores-vs-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [A trial reports residents' satisfaction and self-adjustment as higher under BOPPPS-CBL than lecture-based learning, but its own table, scored 1 = best, shows most items favouring lecture](boppps-cbl-higher-satisfaction-self-adjustment.md) — related
 - [Pre-class test scores did not differ between BOPPPS-CBL and LBL groups at baseline](boppps-cbl-lbl-equal-pre-class-scores.md) — related
 - [BOPPPS-CBL raises Mini-CEX clinical competence scores in six of seven dimensions but not physical examination skills](boppps-cbl-mini-cex-six-dimensions-higher.md) — related

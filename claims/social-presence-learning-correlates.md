@@ -60,6 +60,25 @@ The article reports, citing Martin et al. (2022), a six-study meta-analysis show
 
 > "another meta- analysis based on fewer studies (six) showed a weaker relationship (r = 0.20) between social presence and learning performance- related outcomes (Martin et al., 2022)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does feeling that other people are present in an online course go with satisfaction and learning?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **10 distinct studies** (5 causal, 2 associational, 2 review, 1 quant-synthesis), `q2`–`q3`, 5 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Xu 2026](https://doi.org/10.1111/bjet.70006) | q2 · causal · r2 | i3; i2 | this claim |
+| [Cofini Vincenza 2022](https://doi.org/10.3390/ijerph19138214) | q2 · associational · r2 | i? | [Higher social presence is strongly positively correlated with e-learning satisfaction](social-presence-positive-e-learning-satisfaction.md) (supports) |
+| [Martin 2022](https://doi.org/10.24059/olj.v26i1.2604) | q2 / q3 · quant-synthesis · r2 | i3; i2 | [Cognitive presence (r = .586) and teaching presence (r = .510) correlate strongly with sat](presences-correlations-satisfaction.md) (supports); [Cognitive presence is strongly correlated with perceived learning (r = .663), significantl](cognitive-presence-strongest-perceived-learning.md) (qualifies); [Cognitive presence (r = .250) and social presence (r = .199) show small correlations with ](cognitive-social-presence-small-correlation-actual-learning.md) (supports); [Prior meta-analyses found social presence related to satisfaction (r = .56) and perceived ](prior-meta-analyses-social-teaching-presence-outcomes.md) (supports) |
+| [Li Xingqiao; Ye Yinghua 2025](https://doi.org/10.1038/s41598-025-15947-0) | q2 · associational · r2 | i? | [Students who report more teaching, social, and cognitive presence in blended learning also](three-presences-predict-performance-blended.md) (supports) |
+| [Chorianopoulos 2018](https://doi.org/10.19173/irrodl.v19i1.2920) | q2 · review · r2 | i? | [Showing the instructor in a video made no reliable difference to learning in most studies,](human-embodiment-video-presence-effects.md) (qualifies) |
+| [Kühl et al. 2024](https://doi.org/10.1007/s11423-024-10435-0) | q3 · causal · r3 | i0 · negligible, partial η² < 0.003 in the larger experiment | [Showing the instructor in a video made no reliable difference to learning in most studies,](human-embodiment-video-presence-effects.md) (qualifies) |
+| [Heidig et al. 2024](https://doi.org/10.1007/s11423-024-10391-9) | q2 · causal · r1 | i1 · small and not reliable, partial η² = 0.04 for retention in Study 2 | [Showing the instructor in a video made no reliable difference to learning in most studies,](human-embodiment-video-presence-effects.md) (qualifies) |
+| [Gu et al. 2024](https://doi.org/10.1073/pnas.2309054121) | q3 · causal · r2 | i2 · medium to large, partial η² = 0.27 comprehension, 0.09 recall, 0.12 transfer | [Showing the instructor in a video made no reliable difference to learning in most studies,](human-embodiment-video-presence-effects.md) (qualifies) |
+| [Zheng Wei 2025](https://doi.org/10.48550/arxiv.2504.13845) | q2 · review · r2 | i? | [In a review of 78 virtual reality studies, higher social presence tended to go with better](social-presence-learning-outcomes-mixed.md) (qualifies) |
+| [Li 2026](https://doi.org/10.54097/bp841717) | q3 · causal · r2 | i? | [Perceived social presence statistically accounted for the higher satisfaction with a human](social-presence-mediation-fidelity-communication-satisfaction.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

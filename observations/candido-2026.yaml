@@ -1,0 +1,736 @@
+# Candido, Lam, Petko & Cattaneo (2026): modality and redundancy of step instructions in a
+# head-mounted augmented reality lesson on folding a T-shirt. One between-subjects
+# experiment, 104 male vocational students, German-speaking Switzerland.
+#
+# Two questions, two analyses. Redundancy (audio against text and audio) is tested with
+# Bayes factors; they are recorded as `other`, never as an effect size, since the article
+# prints none for it. Modality is tested in a PLS-SEM in which the audio-only and the
+# text-and-audio groups are merged after the first test and set against text only.
+#
+# Two things a user of the record should know. The article's abstract calls the modality
+# effects significant; Table 12 gives two-sided p = .058 (intrinsic load) and p = .076
+# (folding success), so they are significant one-sided only. And the accuracy scores cover
+# only participants who succeeded at that task, so their group sizes (Table 5) are smaller
+# than the 35, 34 and 35 randomised. The record gives those sizes in `descriptives`
+# rather than a summed `sample` the article does not print.
+#
+# Small mismatches in the article itself: 85.6% (Table 5) and 85.7% (Table 7) for 30/35;
+# β = −0.210 (Table 12) and 0.207 (text). Success rates are recorded as means of percent;
+# the SDs beside them are on a 0-1 scale (0.3 to 0.5) and are left out.
+
+schema_version: 2
+
+study:
+  key: candido-2026
+  citation: 'Candido, V., Lam, F., Petko, D., & Cattaneo, A. (2026). No news is good news: Testing
+    modality and redundancy in immersive augmented reality. Journal of Computer Assisted Learning,
+    42(1), e70185.'
+  doi: 10.1002/jcal.70185
+  design:
+    family: randomized-controlled-trial
+    design_detail: Between-subjects experiment; participants randomly assigned to three conditions,
+      tested one to one with the researcher. Bayesian tests for redundancy and accuracy, PLS-SEM
+      for modality. The article calls it a between-subjects experimental design. Its power analyses
+      are post hoc.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: images-animation-eliminate-redundancy-benefit
+    bearing: supports
+    anchor: candido-et-al-2026
+  - claim: redundancy-principle
+    bearing: qualifies
+    anchor: candido-et-al-2026
+  - claim: redundancy-principle-mayer-2008
+    bearing: qualifies
+    anchor: candido-et-al-2026
+  - claim: vr-reverse-modality-effect-recall
+    bearing: qualifies
+    anchor: candido-et-al-2026
+
+evidence_base:
+  unit: participants
+  size:
+    value: 104
+    unit: participants
+  population:
+    description: Male students from two vocational schools in the German-speaking region of Switzerland;
+      none had used head-mounted augmented reality before. Voluntary participation.
+    age_or_stage: Vocational education and training students
+    age:
+      unit: years
+      min: 15
+      max: 37
+      mean: 17.2
+      sd: 2.58
+  context:
+    setting: Experimental setting in separate rooms, one researcher per participant, October 2023
+      to January 2024. Participants watched a video of the procedure in the headset, then followed
+      segmented step-by-step animations on a real T-shirt.
+    geography: Switzerland
+    delivery_mode: Microsoft HoloLens 2 head-mounted augmented reality
+  arms:
+    - id: audio-only
+      description: Animations with the verbal step instructions given only by a human voice.
+      size:
+        value: 35
+        unit: participants
+      elements:
+        - term: modality principle (spoken instructions with animation)
+          anchors:
+            - principles/modality
+    - id: text-only
+      description: The same animations with the verbal step instructions given only as text.
+      size:
+        value: 34
+        unit: participants
+      elements:
+        - term: on-screen text instructions with animation
+          anchors: []
+    - id: text-and-audio
+      description: The same animations with identical text and voice instructions given at the same
+        time.
+      size:
+        value: 35
+        unit: participants
+      elements:
+        - term: fully redundant text and audio
+          anchors:
+            - principles/redundancy
+
+comparisons:
+  - id: audio-vs-text-and-audio
+    kind: between-groups
+    index_arm: text-and-audio
+    reference_arm: audio-only
+    description: 'Redundancy: identical on-screen text added to spoken instructions, against spoken
+      instructions alone.'
+  - id: modality-vs-text
+    kind: between-groups
+    index_arm:
+      - audio-only
+      - text-and-audio
+    reference_arm: text-only
+    description: 'Modality: the two groups that heard the instructions, merged after the redundancy
+      test, against the group that only read them.'
+  - id: audio-vs-text
+    kind: between-groups
+    index_arm: audio-only
+    reference_arm: text-only
+    description: Pairwise contrast within the Bayesian ANOVA.
+  - id: three-conditions
+    kind: between-groups
+    index_arm:
+      - audio-only
+      - text-and-audio
+    reference_arm: text-only
+    description: Omnibus test of any difference among the three conditions; the sides are named only
+      so that all three arms are listed.
+  - id: model-paths
+    kind: none
+    description: Paths between measured variables in the structural equation model, across all participants;
+      no contrast between arms.
+
+observations:
+  - id: retention-accuracy-redundancy
+    comparison_ref: audio-vs-text-and-audio
+    outcome:
+      construct: Folding accuracy, retention
+      source_language: folding accuracy in retention task
+      measure: 'Folding accuracy: 100 minus the mean percentage error over six measured points against
+        an ideally folded T-shirt; scored only for participants who folded it with the taught technique'
+      scale: percent accuracy
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Retention task, unaided, after the cognitive load questionnaire that followed guided
+        learning
+      offset:
+        value: 10
+        unit: minutes
+        from: end of the guided learning phase
+    result:
+      measure_type: other
+      estimate: 3.0
+      unit: Bayes factor BF01 (above 1 favours the null)
+      statistic: Bayesian Mann–Whitney U = 340
+      descriptives: median audio 85.4, median text & audio 84.4; scored for 26 and 30 participants
+      interpretation: 'Article''s scale: 1 < BF01 < 3 anecdotal, BF01 ≥ 3 moderate support for the
+        null hypothesis. Moderate support for no difference.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: RT Mann–Whitney U (340) 3.00 85.4 84.4
+    source_location: Table 6; group sizes from Table 5
+  - id: transfer1-accuracy-redundancy
+    comparison_ref: audio-vs-text-and-audio
+    outcome:
+      construct: Folding accuracy, transfer to a child's T-shirt
+      source_language: folding accuracy in transfer task 1
+      measure: 'Folding accuracy: 100 minus the mean percentage error over six measured points against
+        an ideally folded T-shirt; scored only for participants who folded it with the taught technique'
+      scale: percent accuracy
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Transfer tasks, unaided, straight after the retention task
+    result:
+      measure_type: other
+      estimate: 1.14
+      unit: Bayes factor BF01 (above 1 favours the null)
+      statistic: Bayesian Mann–Whitney U = 435
+      descriptives: median audio 80.3, median text & audio 82.9; scored for 25 and 27 participants
+      interpretation: 'Article''s scale: 1 < BF01 < 3 anecdotal, BF01 ≥ 3 moderate support for the
+        null hypothesis. Anecdotal support for no difference.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: TR1 Mann–Whitney U (435) 1.14 80.3 82.9
+    source_location: Table 6; group sizes from Table 5
+  - id: transfer2-accuracy-redundancy
+    comparison_ref: audio-vs-text-and-audio
+    outcome:
+      construct: Folding accuracy, transfer to a rotated T-shirt
+      source_language: folding accuracy in transfer task 2
+      measure: 'Folding accuracy: 100 minus the mean percentage error over six measured points against
+        an ideally folded T-shirt; scored only for participants who folded it with the taught technique'
+      scale: percent accuracy
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Transfer tasks, unaided, straight after the retention task
+    result:
+      measure_type: other
+      estimate: 3.37
+      unit: Bayes factor BF01 (above 1 favours the null)
+      statistic: Bayesian Mann–Whitney U = 276
+      descriptives: median audio 83.3, median text & audio 81.2; scored for 24 and 24 participants
+      interpretation: 'Article''s scale: 1 < BF01 < 3 anecdotal, BF01 ≥ 3 moderate support for the
+        null hypothesis. Moderate support for no difference.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: TR2 Mann–Whitney U (276) 3.37 83.3 81.2
+    source_location: Table 6; group sizes from Table 5
+  - id: transfer3-accuracy-redundancy
+    comparison_ref: audio-vs-text-and-audio
+    outcome:
+      construct: Folding accuracy, transfer to a larger vertical T-shirt
+      source_language: folding accuracy in transfer task 3
+      measure: 'Folding accuracy: 100 minus the mean percentage error over six measured points against
+        an ideally folded T-shirt; scored only for participants who folded it with the taught technique'
+      scale: percent accuracy
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Transfer tasks, unaided, straight after the retention task
+    result:
+      measure_type: other
+      estimate: 2.62
+      unit: Bayes factor BF01 (above 1 favours the null)
+      statistic: Bayesian Mann–Whitney U = 167
+      descriptives: median audio 86.6, median text & audio 85.1; scored for 17 and 21 participants
+      interpretation: 'Article''s scale: 1 < BF01 < 3 anecdotal, BF01 ≥ 3 moderate support for the
+        null hypothesis. Anecdotal support for no difference.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: TR3 Mann–Whitney U (167) 2.62 86.6 85.1
+    source_location: Table 6; group sizes from Table 5
+  - id: retention-success-redundancy
+    comparison_ref: audio-vs-text-and-audio
+    outcome:
+      construct: Success at folding with the taught technique
+      source_language: Result Retention
+      measure: Whether the T-shirt was folded using the taught technique, within 1 minute; participants
+        who had not completed guided learning did not take the task but stay in the denominator
+      scale: percent of the condition's participants succeeding
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Retention task, unaided, after the cognitive load questionnaire that followed guided
+        learning
+      offset:
+        value: 10
+        unit: minutes
+        from: end of the guided learning phase
+    result:
+      measure_type: other
+      estimate: 1.11
+      unit: Bayes factor BF01 (above 1 favours the null)
+      statistic: Bayesian test on success rates
+      descriptives: audio 74.3% (26/35), text & audio 85.7% (30/35)
+      interpretation: 'Article''s scale: 1 < BF01 < 3 anecdotal, BF01 ≥ 3 moderate support for the
+        null hypothesis. Anecdotal support only: the data hardly discriminate.'
+      note: Table 5 prints the text & audio rate as 85.6%, Table 7 as 85.7%, both for 30/35.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Retention 74.3% (26/35) 85.7% (30/35) 1.11
+    source_location: Table 7
+  - id: intrinsic-load-redundancy
+    comparison_ref: audio-vs-text-and-audio
+    outcome:
+      construct: Intrinsic cognitive load
+      source_language: ICL
+      measure: Intrinsic load items of the Krieglstein et al. (2023) self-report scale
+      scale: 1 to 9
+      direction: lower-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the guided learning phase
+    result:
+      measure_type: other
+      estimate: 2.84
+      unit: Bayes factor BF01 (above 1 favours the null)
+      statistic: Bayesian Mann–Whitney U = 522
+      descriptives: median audio 1.8, median text & audio 2.2
+      interpretation: 'Article''s scale: 1 < BF01 < 3 anecdotal, BF01 ≥ 3 moderate support for the
+        null hypothesis. Anecdotal support for no difference.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: ICL Mann–Whitney U (522) 2.84 1.8 2.2
+    source_location: Table 6
+  - id: retention-success-audio-only
+    sample:
+      value: 35
+      unit: participants
+    arm_ref: audio-only
+    outcome:
+      construct: Success at folding with the taught technique
+      source_language: Result Retention
+      measure: Whether the T-shirt was folded using the taught technique, within 1 minute; participants
+        who had not completed guided learning did not take the task but stay in the denominator
+      scale: percent of the condition's participants succeeding
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Retention task, unaided, after the cognitive load questionnaire that followed guided
+        learning
+      offset:
+        value: 10
+        unit: minutes
+        from: end of the guided learning phase
+    result:
+      measure_type: mean
+      estimate: 74.3
+      unit: percent of participants folding with the taught technique
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Result Retention (0%–100%) Audio only 35 74.3% (26/35)
+    source_location: Table 5
+  - id: retention-success-text-only
+    sample:
+      value: 34
+      unit: participants
+    arm_ref: text-only
+    outcome:
+      construct: Success at folding with the taught technique
+      source_language: Result Retention
+      measure: Whether the T-shirt was folded using the taught technique, within 1 minute; participants
+        who had not completed guided learning did not take the task but stay in the denominator
+      scale: percent of the condition's participants succeeding
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Retention task, unaided, after the cognitive load questionnaire that followed guided
+        learning
+      offset:
+        value: 10
+        unit: minutes
+        from: end of the guided learning phase
+    result:
+      measure_type: mean
+      estimate: 70.6
+      unit: percent of participants folding with the taught technique
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Result Retention (0%–100%) ... Text only 34 70.6% (24/34)
+    source_location: Table 5
+  - id: retention-success-text-and-audio
+    sample:
+      value: 35
+      unit: participants
+    arm_ref: text-and-audio
+    outcome:
+      construct: Success at folding with the taught technique
+      source_language: Result Retention
+      measure: Whether the T-shirt was folded using the taught technique, within 1 minute; participants
+        who had not completed guided learning did not take the task but stay in the denominator
+      scale: percent of the condition's participants succeeding
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Retention task, unaided, after the cognitive load questionnaire that followed guided
+        learning
+      offset:
+        value: 10
+        unit: minutes
+        from: end of the guided learning phase
+    result:
+      measure_type: mean
+      estimate: 85.6
+      unit: percent of participants folding with the taught technique
+      note: Table 7 prints 85.7% for the same 30/35.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Result Retention (0%–100%) ... Text & audio 35 85.6% (30/35)
+    source_location: Table 5
+  - id: intrinsic-load-mean-audio-only
+    sample:
+      value: 35
+      unit: participants
+    arm_ref: audio-only
+    outcome:
+      construct: Intrinsic cognitive load
+      source_language: ICL
+      measure: Intrinsic load items of the Krieglstein et al. (2023) self-report scale
+      scale: 1 to 9
+      direction: lower-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the guided learning phase
+    result:
+      measure_type: mean
+      estimate: 2.2
+      sd: 1.3
+      unit: points on the 1-9 intrinsic load scale
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: ICL (1–9) Audio only 35 2.2 1.3
+    source_location: Table 5
+  - id: intrinsic-load-mean-text-only
+    sample:
+      value: 34
+      unit: participants
+    arm_ref: text-only
+    outcome:
+      construct: Intrinsic cognitive load
+      source_language: ICL
+      measure: Intrinsic load items of the Krieglstein et al. (2023) self-report scale
+      scale: 1 to 9
+      direction: lower-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the guided learning phase
+    result:
+      measure_type: mean
+      estimate: 2.9
+      sd: 1.5
+      unit: points on the 1-9 intrinsic load scale
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: ICL (1–9) ... Text only 34 2.9 1.5
+    source_location: Table 5
+  - id: intrinsic-load-mean-text-and-audio
+    sample:
+      value: 35
+      unit: participants
+    arm_ref: text-and-audio
+    outcome:
+      construct: Intrinsic cognitive load
+      source_language: ICL
+      measure: Intrinsic load items of the Krieglstein et al. (2023) self-report scale
+      scale: 1 to 9
+      direction: lower-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the guided learning phase
+    result:
+      measure_type: mean
+      estimate: 2.4
+      sd: 1.1
+      unit: points on the 1-9 intrinsic load scale
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: ICL (1–9) ... Text & audio 35 2.4 1.1
+    source_location: Table 5
+  - id: modality-to-intrinsic-load
+    sample:
+      value: 104
+      unit: participants
+    comparison_ref: modality-vs-text
+    outcome:
+      construct: Intrinsic cognitive load
+      source_language: ICL
+      measure: Intrinsic load items of the Krieglstein et al. (2023) self-report scale
+      scale: 1 to 9
+      direction: lower-is-better
+      role: intermediate-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Immediately after the guided learning phase
+    result:
+      measure_type: regression_coefficient
+      estimate: -0.21
+      standard_error: 0.11
+      p_value: 0.058 (2-sided); 0.029 (1-sided)
+      statistic: t = −1.89
+      model: PLS-SEM, 5000 bootstrap resamples; ICL items 3 and 4 removed to improve model fit
+      interpretation: Lower intrinsic load with spoken instructions, significant one-sided only.
+      note: The text elsewhere prints β = 0.207, f2 = 0.05 for the same path, and says this beta
+        is below the smallest the study was powered to detect (0.244).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Condition modality → ICL −0.210 0.11 −1.89 0.058 0.029
+    source_location: Table 12
+  - id: modality-to-folding-success
+    sample:
+      value: 104
+      unit: participants
+    comparison_ref: modality-vs-text
+    outcome:
+      construct: Folding success across guided, retention and transfer tasks
+      source_language: Folding success
+      measure: Emergent variable from success in the guided task, the retention task and three transfer
+        tasks
+      scale: standardised path coefficient
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Guided learning, retention and transfer tasks in one session
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.118
+      standard_error: 0.07
+      p_value: 0.076 (2-sided); 0.038 (1-sided)
+      statistic: t = 1.78
+      model: PLS-SEM, 5000 bootstrap resamples; ICL items 3 and 4 removed to improve model fit; indirect
+        effect
+      interpretation: Small advantage of spoken instructions, significant one-sided only.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Condition modality → Folding success 0.118 0.07 1.78 0.076 0.038
+    source_location: Table 12
+  - id: intrinsic-load-to-folding-success
+    sample:
+      value: 104
+      unit: participants
+    comparison_ref: model-paths
+    outcome:
+      construct: Folding success across guided, retention and transfer tasks
+      source_language: Folding success
+      measure: Emergent variable from success in the guided task, the retention task and three transfer
+        tasks
+      scale: standardised path coefficient
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Guided learning, retention and transfer tasks in one session
+    result:
+      measure_type: regression_coefficient
+      estimate: -0.507
+      standard_error: 0.14
+      p_value: < 0.001 (2-sided)
+      statistic: t = −3.54
+      model: PLS-SEM, 5000 bootstrap resamples; ICL items 3 and 4 removed to improve model fit; direct
+        effect
+      interpretation: Learners reporting higher intrinsic load succeeded less; an association between
+        measured variables.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: ICL → Folding success −0.507 0.14 −3.54 < 0.001 < 0.001
+    source_location: Table 12
+  - id: guided-accuracy-audio-vs-text
+    comparison_ref: audio-vs-text
+    outcome:
+      construct: Folding accuracy during guided learning
+      source_language: folding accuracy in the guided task
+      measure: 'Folding accuracy: 100 minus the mean percentage error over six measured points against
+        an ideally folded T-shirt; scored only for participants who folded it with the taught technique'
+      scale: percent accuracy
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: During guided learning with the headset
+    result:
+      measure_type: other
+      estimate: 0.22
+      unit: Bayes factor BF01 (above 1 favours the null)
+      statistic: Bayesian ANOVA, pairwise
+      descriptives: mean audio 89.2, mean text 84.9
+      interpretation: 'Article''s scale: 1 < BF01 < 3 anecdotal, BF01 ≥ 3 moderate support for the
+        null hypothesis. Below 1, so against the null: spoken instructions were folded to more accurately
+        while the headset was in use. The authors say this was not confirmed in the retention and
+        transfer tasks.'
+      note: Table 5 prints the text-only mean as 84.8.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: GD 89.2 84.9 88.1 0.60 0.22 0.58
+    source_location: Table 13
+  - id: retention-accuracy-three-conditions
+    comparison_ref: three-conditions
+    outcome:
+      construct: Folding accuracy, retention
+      source_language: folding accuracy in the retention task
+      measure: 'Folding accuracy: 100 minus the mean percentage error over six measured points against
+        an ideally folded T-shirt; scored only for participants who folded it with the taught technique'
+      scale: percent accuracy
+      direction: higher-is-better
+      role: capability-evidence
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Retention task, unaided, after the cognitive load questionnaire that followed guided
+        learning
+      offset:
+        value: 10
+        unit: minutes
+        from: end of the guided learning phase
+    result:
+      measure_type: other
+      estimate: 5.83
+      unit: Bayes factor BF01 (above 1 favours the null)
+      statistic: Bayesian ANOVA
+      descriptives: 'means: audio 82.5, text 78.2, text & audio 80.4'
+      interpretation: 'Article''s scale: 1 < BF01 < 3 anecdotal, BF01 ≥ 3 moderate support for the
+        null hypothesis. Moderate support for no difference among the three conditions.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: RT 82.5 78.2 80.4 5.83 2.53 3.59
+    source_location: Table 13
+
+not_yet_extracted:
+  - Bayes factors for extraneous load (2.00), germane load (3.16), guided accuracy (3.89), attempts
+    (3.47) and guided time (3.80), audio against text and audio (Table 6)
+  - Transfer success rates and their Bayes factors (Tables 5 and 7)
+  - 'Number of attempts: ICL to attempts β = 0.362, p < 0.001; modality to attempts (indirect) −0.076,
+    p = 0.125 (Table 12)'
+  - Transfer accuracy across the three conditions (Table 13)
+  - Reliability of the load scales, omega 0.82, 0.81, 0.81 (Table 3)

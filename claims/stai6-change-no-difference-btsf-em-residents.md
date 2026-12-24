@@ -43,8 +43,9 @@ Multicenter prospective educational trial at seven Chicago-area EM residency pro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mental training methods for surgical stress management show positive effects on stress experience and technical performance](mental-training-positive-effects-surgical-stress.md) — the general claim this finding bears on, with the studies behind it
 - [No significant difference in EM residents' heart rate variability or heart rate during a simulated resuscitation after brief didactic BTSF mental skills training](hrv-hr-no-difference-btsf-em-residents.md) — related
 - [After exposure, intervention residents rated stress-inoculation training as more relevant and important than control residents did](post-survey-relevance-importance-btsf.md) — related
 - [In one pre-post study, STAI-6 anxiety scores fell from pre-test to post-test in the medical sector but did not significantly change in the nursing sector; self-reported readiness to identify and manage neurological emergencies rose from pre-test to post-test in both sectors](sbme-anxiety-reduction-medical-not-nursing-sector.md) — related

@@ -43,11 +43,12 @@ SEM analysis of the randomized trial at Time 2, with poor self-regulation modele
 
 ## Discussion
 
-
 ## Learner Variables
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](parent-implemented-intervention-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [The KITS school readiness intervention produces a significant direct positive effect on children's self-regulation at the end of kindergarten (d = .29) in children with developmental disabilities and behavioral difficulties](kits-direct-effect-kindergarten-self-regulation.md) — related
 - [Children's flanker-task accuracy improved over the summer and showed the expected congruency effect, regardless of intervention group](flanker-accuracy-time-and-congruency-effects.md) — related
 - [The KITS intervention significantly reduces ineffective parenting (inconsistency and laxness in discipline) across the summer before school entry (d = .21)](kits-reduces-ineffective-parenting-pre-entry.md) — related

@@ -43,12 +43,13 @@ The white paper attributes this finding to Slater (2010), citing it as backgroun
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mentoring relationships in undergraduate research are highly influential in students' campus connection, retention in their major, and persistence to graduation](ur-mentoring-retention-persistence.md) — the general claim this finding bears on, with the studies behind it
 - [Existing structured entry programs (REUs, bridge programs) reach only a small fraction of undergraduates, leaving a support gap](reu-programs-limited-reach-entry-barrier.md) — related
 - [Having a mentor other than one's advisor during graduate school did not affect whether one was working in astronomy or physics after earning a PhD and completing any postdocs](extra-mentor-no-effect-on-retention.md) — related
 - [UAT participation reached 373 students (39% women, ~30% underrepresented groups) and 34 faculty (44% women) over twelve years](uat-participation-373-students-diversity.md) — related
 - [Most undergraduate research experiences arise from local or informal opportunities rather than national agency-sponsored programs](undergrad-research-local-informal-majority.md) — related
 - [Outcomes of remote REU programs were reported as not far from the generally accepted benefits of in-person undergraduate research experiences](remote-reu-outcomes-comparable-to-in-person.md) — related
 - [Five of six interviewed women no longer plan to pursue physics or astronomy research careers or doubt attending graduate school after their undergraduate physics experiences](five-of-six-women-doubt-physics-research-careers.md) — related
-- [Summer research internships and mentoring experiences inspired Native Hawaiian students to persist toward PhDs in astronomy](internships-inspire-native-hawaiian-astronomy-persistence.md) — reports the opposite
+- [In a first-person account, a Native Hawaiian author says a summer research internship inspired pursuing a PhD in astronomy](internships-inspire-native-hawaiian-astronomy-persistence.md) — reports the opposite

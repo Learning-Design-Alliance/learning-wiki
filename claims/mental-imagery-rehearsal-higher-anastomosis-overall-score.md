@@ -43,8 +43,9 @@ Pilot prospective randomized comparative study in which 17 first-semester surgic
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Preoperative mental practice and mental imagery enhance MIS surgical performance](mental-practice-enhances-mis-performance.md) — the general claim this finding bears on, with the studies behind it
 - [The mental imagery advantage was significant for only 6 of the 14 assessed anastomosis gestures, with no benefit on the remaining items](mental-imagery-benefit-limited-six-of-fourteen-items.md) — a narrower finding that bears on this claim
 - [In a randomized controlled trial, novice surgeons who received a 15-minute guided mental imagery session before VRST scored significantly better on the OSATS subscales Respect for Tissue and Use of the Assistant in a porcine cholecystectomy box-trainer exercise](mental-imagery-improves-osats-tissue-respect-and-assistant-use.md) — related
 - [Mental imagery before VRST did not significantly improve novice surgeons' overall OSATS scores or their performance on the Time and motion, Instrument handling, and Instrument knowledge subscales](mental-imagery-no-overall-osats-improvement.md) — related

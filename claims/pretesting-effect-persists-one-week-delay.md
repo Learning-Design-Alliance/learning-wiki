@@ -51,4 +51,4 @@ Experiment 4: 158 undergraduates tested individually, returning after 1 week for
 - [Feedback enhances the testing benefit, with delayed feedback outperforming immediate feedback and low-confidence answers benefiting most (review-reported)](feedback-enhances-testing-benefit.md) — related
 - [The pretesting effect persists when attention to key content is equated by italicizing tested sentences in both conditions](pretesting-effect-persists-with-italicized-attention-control.md) — related
 - [Pretesting before study enhances posttest recall of tested content compared to extended study time, even when pretest answers are unsuccessful](pretesting-enhances-retention-over-extended-study.md) — related
-- [Pretesting enhances learning](pretesting-enhances-learning.md) — a broader claim this one bears on
+- [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](pretesting-enhances-learning.md) — a broader claim this one bears on

@@ -15,7 +15,7 @@ grain_size: unit
 # Epistemic Games
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 21 claims (7 for, 14 mixed) · 21 studies (6 quant-synthesis, 4 qualitative, 3 theoretical, 2 causal, 2 review, 2 associational, 2 design), `q1`–`q4` · 6 of 21 report an effect size · 18 claims rest on one study
+> **Evidence** · 23 claims (9 for, 14 mixed) · 23 studies (7 quant-synthesis, 4 qualitative, 3 review, 3 theoretical, 2 causal, 2 associational, 2 design), `q1`–`q4` · 7 of 23 report an effect size · 20 claims rest on one study
 
 ## Description and scope
 
@@ -105,6 +105,9 @@ Do not rank epistemic games against case-based learning, direct instruction or w
 
 - *Does practising in a simulation improve knowledge and skill more than no simulation or conventional training, and for which skills and horizons?* [Simulation Based Education Improves Outcomes](../claims/simulation-based-education-improves-outcomes.md) [+M]
 - *Can what a learner has learned in an epistemic game be measured reliably from the record of play?* [Defining and quantifying reliability and measurement error is particularly challenging in epistemic games for three principal reasons](../claims/reliability-challenges-epistemic-games.md) [~W]
+- *Does learning through a full game raise capability on a measure outside the game more than non-game instruction?* [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](../claims/serious-games-better-content-knowledge-than-traditional.md) [+W]
+- *Does adding support to a game teach more than the plain game, and does adapting that support to the player help further?* [Theoretically augmented game designs produce better learning outcomes than standard game versions (g = 0.34), with enhanced scaffolding designs showing g = 0.41](../claims/value-added-augmented-designs-benefit-learning.md) [+M]
+- *Do boys and girls, and other groups, gain about equally from learning games and simulations?* [High school students' gains in knowledge and attitudes after playing online clinical trial simulations did not differ reliably by gender or by minority status](../claims/vct-benefits-across-gender-ethnicity.md) [~W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->

@@ -63,8 +63,9 @@ Chi-squared between-group comparisons of benchmark success rates across the thre
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Post-intervention OSCE scores and smoking-knowledge scores do not differ significantly between the SP module and the peer role-play module](no-difference-between-sp-and-role-play-osce-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Knowledge, skills, and self-efficacy in patient-centered communication rose significantly from pre-test to post-test within both standardized patient simulation and role-play groups](both-methods-improve-pcc-components-pre-post.md) — related
 - [Gains in patient-centered communication competence are retained at 6-week follow-up regardless of teaching method](pcc-gains-retained-six-week-follow-up.md) — related
 - [Small post-test to follow-up declines in knowledge, skills, and overall competence are not statistically significant in either group](post-to-retention-declines-not-significant.md) — related

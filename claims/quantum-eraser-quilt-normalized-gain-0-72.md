@@ -62,8 +62,9 @@ Pre-/posttest evaluation in which students worked through the QuILT in class and
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no comparison group for these gains)](electrostatics-tutorials-pre-post-gains.md) — the general claim this finding bears on, with the studies behind it
 - [The MZI single-photon QuILT produced an average normalized pretest-to-posttest gain of 0.63 in a preliminary in-class evaluation with 18 upper-level undergraduate students](mzi-single-photon-quilt-normalized-gain-0-63.md) — related
 - [Upper-level undergraduate and graduate students exhibited the same difficulties with quantum eraser concepts](same-difficulties-undergrad-grad-students.md) — related
 - [First-year physics graduate students improved less than undergraduates (pre 44% to post 73%, normalized gain 0.52), possibly due to lack of grade incentives](quilt-dse-graduate-lower-gain-0-52.md) — related

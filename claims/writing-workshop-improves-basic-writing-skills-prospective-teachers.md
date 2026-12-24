@@ -43,11 +43,12 @@ One-group pre-post quasi-experiment with 40 prospective English teachers taught 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Punctuation scores rose significantly from pre-test to post-test after the writing workshop program, in one uncontrolled pre-post study](writing-workshop-improves-punctuation-component.md) — a narrower finding that bears on this claim
 - [Spelling scores rose from pretest to posttest after the writing workshop program among prospective teachers of English in Egypt, in one uncontrolled pre-post study](writing-workshop-improves-spelling-component.md) — a narrower finding that bears on this claim
 - [Process writing component scores rose from pre-test to post-test after the writing workshop program, in one uncontrolled pre-post study](writing-workshop-improves-process-writing-component.md) — a narrower finding that bears on this claim

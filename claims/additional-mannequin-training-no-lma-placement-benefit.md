@@ -43,8 +43,9 @@ Randomised controlled trial in which 126 Year 4 medical students were randomised
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — the general claim this finding bears on, with the studies behind it
 - [Both training groups improve across all LMA outcomes between their first and fourth patient](lma-improvement-first-to-fourth-patient.md) — related
 - [No significant differences between additional-training and control groups on secondary LMA outcomes including ventilation success, handling ratings, time to task and first-attempt success](lma-secondary-outcomes-null-across-groups.md) — related
 - [Just-in-time simulation training immediately before the procedure improves first-attempt intubation success and reduces attempt duration](jitt-improves-first-attempt-intubation-success.md) — related

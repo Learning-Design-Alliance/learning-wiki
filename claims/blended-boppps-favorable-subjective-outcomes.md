@@ -42,6 +42,24 @@ Meta-analysis pooling questionnaire surveys from 16 studies (2169 students) for 
 
 > "autonomous learning ability (SMD = 0.825; 95% CI = 0.610–1.041; I2 = 81.9%; P < 0.001), learning interest (SMD = 0.735; 95% CI = 0.350–1.119; I2 = 74.1%; P = 0.009)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners taught with BOPPPS rate their own engagement, confidence and independent learning higher?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **9 distinct studies** (7 causal, 2 quant-synthesis), `q2`–`q4`, 3 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Li Shuze 2024](https://doi.org/10.1186/s12909-024-05917-x) | q3 / q4 · quant-synthesis · r2 | i2; i? | this claim; [BOPPPS teaching model improves self-learning ability scores in Fundamentals of Nursing com](boppps-improves-self-learning-ability-scores.md) (supports) |
+| [Zhu Jing 2025](https://doi.org/10.1186/s12909-025-07274-9) | q3 · quant-synthesis · r2 | i2 | [Learning initiative was higher with BOPPPS than with traditional teaching in a review of m](boppps-improves-learning-initiative.md) (supports) |
+| [Cai-Yun Chen 2024](https://doi.org/10.1186/s12909-024-06175-7) | q2 · causal · r1 | i? | [Students taught with BOPPPS plus virtual simulation reported higher learning-method and le](boppps-virtual-simulation-higher-ses-method-emotion.md) (supports) |
+| [Yehua Dai 2026](https://doi.org/10.1038/s41598-026-37120-x) | q2 · causal · r2 | i? | [Nursing students in BOPPPS-based blended classes reported higher learning engagement than ](boppps-blended-higher-learning-engagement.md) (supports); [Nursing students in BOPPPS-based blended classes reported higher academic self-efficacy th](boppps-blended-higher-academic-self-efficacy.md) (supports) |
+| [Xushu Chen 2026](https://doi.org/10.1186/s12909-025-08379-x) | q2 · causal · r1 | i? | [NICU nurses trained in stoma care with SPOC + BOPPPS reported higher stoma-care self-effic](spoc-boppps-higher-stoma-care-self-efficacy-total.md) (supports) |
+| [Kang Hu 2022](https://doi.org/10.1186/s12909-022-03526-0) | q2 · causal · r1 | i? | [Interns rated the BOPPPS model higher than traditional teaching on course satisfaction, st](boppps-higher-questionnaire-ratings-thoracic-surgery.md) (supports) |
+| [Shen Qi-ling 2026](https://doi.org/10.1186/s12909-026-09648-z) | q3 · causal · r2 | i1; i? | [BOPPPS with virtual simulation improves self-directed learning ability overall (d = 0.37),](boppps-virtual-simulation-self-directed-learning.md) (qualifies) |
+| [Yichao He 2026](https://doi.org/10.1186/s12909-026-10994-1) | q3 · causal · r2 | i? | [BOPPPS teaching was associated with higher self-reported academic self-efficacy at the sec](boppps-raises-academic-self-efficacy-session-specific.md) (qualifies) |
+| [Pei et al. 2026](https://doi.org/10.2196/77728) | q2 · causal · r1 | i? | [Self-reported disaster nursing competency rose more in a BOPPPS-based blended disaster-nur](boppps-blended-teaching-disaster-nursing-competency-gains.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -90,7 +108,7 @@ Meta-analysis pooling questionnaire surveys from 16 studies (2169 students) for 
 - [Element-level PBL studies show that problem quality, group functioning and prior knowledge predict interest, and familiar, learning-aligned, critical-reasoning problems raise interest and autonomous motivation](element-level-pbl-studies-predictors-of-interest.md) — related
 - [Students found anatomy teaching by ultrasound innovative, exciting and engaging, and autonomous exercise improved self-criticism](student-engagement-ultrasound-anatomy.md) — related
 - [In Chinese medical education, students taught with BOPPPS scored significantly higher on comprehensive ability than students taught with LBL (SMD 1.22)](boppps-improves-comprehensive-ability-scores-vs-lbl.md) — related
-- [TBL improves some nursing core competencies (clinical competence, self-leadership, communication, self-directed learning) but effects on problem-solving and critical thinking are mixed across trials](tbl-competency-effects-mixed.md) — related
+- [In a review of six studies, TBL was favoured over lectures on some competencies in one trial, while results for problem-solving were mixed](tbl-competency-effects-mixed.md) — related
 - [The FC with TBL blended learning group reported higher learning satisfaction than the traditional lecture group](fc-tbl-improved-learning-satisfaction.md) — related
 - [The FC with TBL blended learning group showed a much larger improvement in problem-solving ability than the traditional lecture group](fc-tbl-improved-problem-solving.md) — related
 - [Students in the micro-video flipped classroom reported significantly higher satisfaction, learning interest, efficiency, and autonomous learning and problem-solving abilities than traditional-class students](micro-video-flipped-classroom-higher-student-satisfaction.md) — related
@@ -99,6 +117,6 @@ Meta-analysis pooling questionnaire surveys from 16 studies (2169 students) for 
 - [DDBOO students rated learning interest, motivation, self-learning skill, knowledge mastery, teamwork, problem-solving and innovation higher than LBL students](ddboo-higher-self-perceived-competence.md) — related
 - [Blended learning students reported significantly greater development of problem-solving skills and ability to work as a team member than online flipped classroom students, both surviving Bonferroni correction](generic-skills-problem-solving-teamwork-higher-blended.md) — related
 - [The review asserts PBL in legal education cultivates problem-solving, self-directed learning, teamwork, interest, and critical thinking](pbl-cultivates-legal-practice-competencies.md) — related
-- [Learners report higher engagement with team-based learning than with lectures, including a large difference in one included non-randomised study](tbl-improves-engagement.md) — related
+- [Health learners respond positively to team-based learning, and in one non-randomised study medical students were more engaged in it than an earlier group was in lectures](tbl-improves-engagement.md) — related
 - [Instructor-rated learning performance differed among the three groups in course engagement, teamwork collaboration, problem-solving ability, and overall performance](mdtbl-instructor-rated-engagement-teamwork-problem-solving-differences.md) — a narrower finding that bears on this claim
 - [BOPPPS-PBL students reported better course experience on problem-solving, analytic skills, teamwork and motivation](boppps-pbl-course-experience-gains.md) — a narrower finding that bears on this claim

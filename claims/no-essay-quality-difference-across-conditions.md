@@ -46,5 +46,5 @@ Two independent raters scored essays with the AP Language and Composition rubric
 
 ## Related Claims
 - [Essay quality was highest for AI-generated drafts and lowest with no AI, negatively correlated with ownership, suggesting an ownership-quality tradeoff.](ai-draft-quality-ownership-tradeoff.md) — reports the opposite
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — related
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — related
 - [Script&Shift participants outperformed the chat-based condition on Evaluation and Knowledge coding categories](scriptshift-evaluation-knowledge-advantage-over-chat.md) — related

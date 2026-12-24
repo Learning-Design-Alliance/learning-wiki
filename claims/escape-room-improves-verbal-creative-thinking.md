@@ -44,11 +44,12 @@ One-way ANCOVA on the Chinese TTCT verbal test in a pretest–posttest control g
 
 ## Discussion
 
-
 ## Learner Variables
 - [Creativity](../learner-variables/creativity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Implicit pedagogical approaches—inquiry, open-ended tasks, cross-disciplinary and student-centered learning—contribute significantly to creativity development](implicit-pedagogies-foster-creativity.md) — the general claim this finding bears on, with the studies behind it
 - [The combined escape room intervention significantly improved figural creative thinking across all four TTCT dimensions versus control, including elaboration](escape-room-improves-figural-creative-thinking.md) — related
 - [Blended learning improves the flexibility skill of verbal creative thinking](blended-learning-improves-flexibility-skill.md) — related
 - [Blended learning develops fifth graders' verbal creative thinking more than traditional instruction](blended-learning-develops-verbal-creative-thinking.md) — related

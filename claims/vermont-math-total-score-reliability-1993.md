@@ -61,6 +61,18 @@ RAND's reliability analysis of the 1992-93 Vermont mathematics portfolio scoring
 
 > "The reliability of total scores(created by averaging scores acrosspieces and dimensions) was fairlyhigh, especially in Grade 8.Interrater correlations of .80 or higher are oftenconsidered reasonably strongfor performance assessments, and the eighth-graderesults nearly reached this level(Table 3)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can different raters score the same portfolios consistently?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (1 design, 1 associational, 1 causal), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Koretz 1993 | q2 · design · r2 | i? | this claim; [Writing portfolio scoring reliability improved only slightly in 1992-93 and remained consi](vermont-writing-reliability-lags-math.md) (counts against) |
+| [Moonen-van Loon 2013](https://doi.org/10.1007/s10459-013-9450-z) | q2 · associational · r2 | i? | [Combining WBA tools in a portfolio reaches a reliability coefficient of 0.80 with seven mi](portfolio-composite-reliability-g08.md) (qualifies) |
+| [Escribano Nuria 2023](https://doi.org/10.1186/s12909-023-04187-3) | q3 · causal · r1 | i? | [Portfolio presentation and content categories show the lowest inter-evaluator agreement re](portfolio-content-presentation-lowest-agreement.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

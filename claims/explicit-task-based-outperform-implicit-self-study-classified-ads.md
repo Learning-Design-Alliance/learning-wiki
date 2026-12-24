@@ -63,12 +63,13 @@ Wilcoxon signed-rank tests on the same 72 participants' pre- and post-classified
 
 ## Discussion
 
-
 ## Learner Variables
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: instruction changes it
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Genre-based instruction produces significantly better post-test writing performance than traditional instruction for Iranian EFL learners](genre-based-instruction-improves-efl-writing-posttest.md) — the general claim this finding bears on, with the studies behind it
 - [Students given implicit genre instruction made fewer abbreviation and discourse errors in classified ads than self-study students, but the difference was not tested directly](implicit-better-than-self-study-move-structure.md) — related
 - [No-instruction (self-study) is insufficient for L2 students learning classified ad features without instruction.](self-study-no-instruction-insufficient-classified-ads.md) — a narrower finding that bears on this claim
 - [Pre-test analysis showed participants across all four groups had inadequate knowledge of English classified ads rules, writing simple sentences instead of omitting articles, conjunctions, prepositions, verbs, and pronouns.](pretest-inadequate-classified-ads-rules.md) — a narrower finding that bears on this claim

@@ -43,8 +43,9 @@ The article reports a controlled study by Lin et al. using the CEBLE multimedia 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Preservice teachers who used a video-based virtual learning environment gained more in multiperspective professional vision of classroom management and instructional support than a non-randomised, untreated control group](vle-improves-multiperspective-professional-vision.md) — the general claim this finding bears on, with the studies behind it
 - [Both constructive-conflict conditions produced substantially more idea editing between design iterations than unsupported self-reflection](constructive-conflict-increases-idea-editing.md) — related
 - [Video-modeling of collaboration, especially with prompted reflection, produced more lasting learning about collaboration than scripted practice once script supports were withdrawn](modeling-outlasts-scripting-after-withdrawal.md) — related
 - [Teachers in the structured-reflection study condition asked significantly more 'Why/How' and 'If/then' questions than the 'What' questions asked by most control teachers](ceble-why-how-if-then-questions.md) — possibly the same claim (merge candidate)

@@ -45,8 +45,9 @@ Design case of a website for a graduate library and information science library.
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Heuristic evaluation was effective in the number and nature of problems identified in a web-based learning application by a complementary team of experienced experts](he-effective-wbl-problem-identification.md) — the general claim this finding bears on, with the studies behind it
 - [Users of a specialised library website had trouble getting back when links took them to the differently designed main library site](special-libraries-web-design-implications.md) — possibly the same claim (merge candidate)
 - [Usability tests with ten UNLV students found the library website was not as conducive to discovery of resources and services as hoped](unlv-student-usability-tests-site-hindered-discovery.md) — related
 - [A specialized three-participant test comparing the library website with Google for Special Collections tasks illustrated discovery difficulties including unfamiliar interfaces and library jargon](special-collections-usability-test-revealed-discovery-difficulties.md) — related

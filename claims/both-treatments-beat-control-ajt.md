@@ -46,6 +46,8 @@ Post-hoc Scheffé contrasts from a two-way repeated-measures ANOVA on acceptabil
 Problems in the article itself, found on checking this page against it: The article prints impossible or contradictory statistics for the production test: Eta2 = .976 with F(2, 42) = 18.46 (which gives about .47), and an interaction F(4, 42) = 3.49 with p = .142.
 
 ## Related Claims
+
+- [Iranian EFL learners taught refusals explicitly had higher ratings after instruction than those taught implicitly, though the two groups were not tested against each other](explicit-outperforms-implicit-refusal-instruction.md) — the general claim this finding bears on, with the studies behind it
 - [Learners taught English request hedges judged request acceptability better after teaching, with no significant loss at the delayed test](ajt-gains-maintained-delayed-posttest.md) — possibly the same claim (merge candidate)
 - [Combined pragmalinguistics- and sociopragmatics-focused input-based instruction (CI) produced significantly better written production of English request hedges than sociopragmatics-focused instruction alone (SI) and a control group](ci-beats-si-control-dct-request-hedges.md) — related
 - [From post-test to delayed post-test the CI group showed further DCT gains while the SI group showed losses](dct-delayed-trends-ci-gains-si-losses.md) — related

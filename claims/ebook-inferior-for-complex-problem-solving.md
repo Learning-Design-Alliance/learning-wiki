@@ -62,8 +62,9 @@ Mann-Whitney U-test comparison in Table 2 of the randomized trial: eCase versus 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CBL improves medical students' case analysis ability more than LBL (pooled SMD 1.29, 3 RCTs)](cbl-improves-case-analysis-smd-1-29.md) — the general claim this finding bears on, with the studies behind it
 - [The eBook group showed higher learning efficiency (improvement per minute) on complex content despite its lower knowledge gains](ebook-higher-learning-efficiency-complex.md) — related
 - [Students spent significantly less time on the eBook than on eCase or classroom teaching, and eCase students spent the most time](time-on-task-varies-by-method.md) — related
 - [Simple recall of factual knowledge improves equally regardless of whether students learn via eBook, eCases, or case-based classroom teaching](simple-recall-independent-of-learning-method.md) — related

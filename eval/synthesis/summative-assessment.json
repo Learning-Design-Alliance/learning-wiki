@@ -13,6 +13,10 @@
         [
           "locs-exam-questions-outperform-hocs",
           "~"
+        ],
+        [
+          "intro-biology-assessments-93-percent-low-bloom",
+          "+"
         ]
       ]
     },
@@ -55,6 +59,286 @@
         [
           "familiarity-no-effect-test-anxiety",
           "~"
+        ]
+      ]
+    },
+    {
+      "hub": "summative-assessment-increases-ecg-diagnosis-odds",
+      "question": "Do learners study more and perform better when an assessment counts towards their result?",
+      "members": [
+        [
+          "summative-component-doubles-improvement-scores",
+          "+"
+        ],
+        [
+          "mandatory-module-summative-exam-ninefold-practice-increase",
+          "+"
+        ],
+        [
+          "graded-irat-improves-irat-performance",
+          "+"
+        ],
+        [
+          "right-wrong-grading-clicker-questions-no-exam-carryover",
+          "~"
+        ],
+        [
+          "low-stress-tbl-higher-isat-scores",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "grades-versus-comments-motivation",
+      "question": "Does putting a grade on learners' work lower their motivation, compared with comments alone or no grade?",
+      "members": [
+        [
+          "grades-detrimental-creative-thinking-retention",
+          "+"
+        ],
+        [
+          "autonomous-motivation-mediation-grading-avoidance",
+          "+"
+        ],
+        [
+          "high-and-no-grade-raise-task-interest-vs-standard",
+          "~"
+        ],
+        [
+          "wagner-valtin-grades-verbal-reports",
+          "~"
+        ],
+        [
+          "grade-expectation-increases-performance-avoidance-goals",
+          "+"
+        ],
+        [
+          "grade-with-comment-still-raises-performance-avoidance",
+          "+"
+        ],
+        [
+          "comments-alone-increase-interest-butler",
+          "+"
+        ],
+        [
+          "high-and-no-grade-raise-continuing-motivation",
+          "~"
+        ],
+        [
+          "honors-pass-fail-higher-intrinsic-motivation",
+          "+"
+        ],
+        [
+          "grade-expectation-no-effect-performance-approach-goals",
+          "-"
+        ],
+        [
+          "grades-versus-no-feedback-koenka",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "meta-analysis-no-resident-performance-difference-tiered-pf",
+      "question": "Do learners perform as well under pass/fail grading as under graded scales?",
+      "members": [
+        [
+          "honors-pass-fail-higher-basic-medical-science-exam-scores",
+          "~"
+        ],
+        [
+          "pass-fail-grading-negative-effect-performance",
+          "-"
+        ],
+        [
+          "pass-fail-higher-fail-rate-than-tiered-grades",
+          "-"
+        ],
+        [
+          "15-point-grading-slightly-higher-appliance-quality-not-significant-overall",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "sanction-threats-short-run-score-gains-gaming-uncertain",
+      "question": "Does attaching consequences for schools or learners to test results raise achievement, or only scores on that test?",
+      "members": [
+        [
+          "missing-ayp-positive-achievement-impacts",
+          "+"
+        ],
+        [
+          "chicago-gate-achievement-rise",
+          "+"
+        ],
+        [
+          "claim-1980s-accountability-score-inflation",
+          "+"
+        ],
+        [
+          "state-naep-gain-discrepancy-test-inflation",
+          "+"
+        ],
+        [
+          "ayp-effects-inconsistent-across-years-and-outcomes",
+          "~"
+        ],
+        [
+          "nclb-interventions-negative-null-effects-iptw",
+          "-"
+        ],
+        [
+          "high-stakes-testing-without-investment-failed",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "policy-reduced-time-social-studies-science",
+      "question": "Do high-stakes tests narrow what gets taught?",
+      "members": [
+        [
+          "naplan-curriculum-narrowing",
+          "+"
+        ],
+        [
+          "macro-testing-policy-misalignment-hinders-adoption",
+          "+"
+        ],
+        [
+          "high-stakes-testing-without-investment-failed",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "test-taking-motivation-negative-score-bias",
+      "question": "Does disengaged test taking (rapid guessing, low effort) distort scores, and when does it matter for the decision?",
+      "members": [
+        [
+          "rapid-guessing-distorts-test-scores-and-measurement",
+          "+"
+        ],
+        [
+          "rapid-guessing-construct-irrelevant-response-process",
+          "+"
+        ],
+        [
+          "differential-rapid-guessing-distorts-content-representation",
+          "+"
+        ],
+        [
+          "proctor-notification-improves-performance-and-validity",
+          "+"
+        ],
+        [
+          "school-means-stable-despite-differential-engagement",
+          "~"
+        ],
+        [
+          "positive-negative-distortion-cancellation",
+          "~"
+        ],
+        [
+          "disengagement-material-individual-summative-scores-minor-aggregations",
+          "+"
+        ],
+        [
+          "small-rapid-guessing-impacts-institutional-rankings",
+          "+"
+        ],
+        [
+          "disengagement-minimal-impact-school-aggregations",
+          "~"
+        ],
+        [
+          "effort-decreases-across-pisa-countries",
+          "+"
+        ],
+        [
+          "disengaged-responding-biases-observed-scores",
+          "+"
+        ],
+        [
+          "time-on-task-correlates-qr-scores",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "hsgpa-predicts-college-graduation-more-than-tests",
+      "question": "Do course grades say more than standardized test scores about how a learner will do later?",
+      "members": [
+        [
+          "act-adds-little-beyond-hsgpa",
+          "+"
+        ],
+        [
+          "hsgpa-not-sat-predicts-graduation",
+          "+"
+        ],
+        [
+          "gpa-outpredicts-act-college-graduation",
+          "+"
+        ],
+        [
+          "grades-predict-enrollment-more-than-act-chicago",
+          "+"
+        ],
+        [
+          "admission-tests-incremental-validity-over-gpa",
+          "-"
+        ],
+        [
+          "admissions-metrics-poor-predictors-of-grades",
+          "~"
+        ],
+        [
+          "gpa-most-predictive-attainment-english-learners",
+          "+"
+        ],
+        [
+          "contextualized-gpa-stronger-than-contextualized-test-scores",
+          "+"
+        ],
+        [
+          "cmi-gpa-and-multiple-choice-similarly-predict-ela-passing",
+          "~"
+        ],
+        [
+          "tms-predicts-preclinical-performance-better-than-gpa",
+          "-"
+        ],
+        [
+          "trial-studying-predictive-validity-equals-high-school-grades",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "retention-associated-smaller-gains-than-promotion-chicago",
+      "question": "Does holding back learners who miss a test cutoff help them catch up?",
+      "members": [
+        [
+          "retained-students-smaller-gains-than-social-promotes",
+          "~"
+        ],
+        [
+          "sixth-grade-retention-lowered-achievement-growth",
+          "+"
+        ],
+        [
+          "third-grade-retention-no-sustained-benefit",
+          "~"
+        ],
+        [
+          "summer-school-retention-net-effect-sixth-grade",
+          "~"
+        ],
+        [
+          "mississippi-retention-sustained-ela-gains",
+          "-"
         ]
       ]
     }

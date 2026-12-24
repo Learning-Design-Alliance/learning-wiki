@@ -63,8 +63,9 @@ Factorial analysis of variance of common unit exam questions across 33 sections,
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classroom has a moderately positive effect on college students' academic performance (SMD = 0.66)](flipped-classroom-moderate-positive-effect-college.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped-section students average significantly more correct answers on the 50 common comprehensive final exam questions than non-flipped students](flipped-higher-common-final-exam.md) — a narrower finding that bears on this claim
 - [Students from flipped sections have a significantly higher 3-year graduation rate (31% vs. 21%) that persists through 4- and 5-year rates](flipped-higher-three-year-graduation-rate.md) — related
 - [Flipped classroom shows a significant pooled advantage over lecture-based learning in dental education (SMD = 0.50)](flipped-classroom-significant-vs-lbl-dental.md) — related

@@ -43,10 +43,25 @@ A conceptual analysis: response precision and associations appear not to require
 
 > "induction and errorful learning take on differential usefulness dependingupon whether we are teaching response precision, simple associations, concepts, rules and principles, or higher-order strategies."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Should a sequence be made so easy that learners hardly ever err?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 theoretical), `q1`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Glaser 1966 | q1 / q2 · theoretical · r3 | i? | this claim; [Errorless discrimination training avoids emotional responses and yields more effective tra](errorless-discrimination-learning-transfer-advantage.md) (supports) |
+| [Teodóra Vékony 2022](https://doi.org/10.1038/s41539-022-00144-9) | q3 · causal · r? | i? | [Near-errorless learning: participants acquiring procedural knowledge under accuracy instru](response-errors-not-needed-procedural-learning.md) (supports) |
+| [Sarah Shi Hui Wong 2026](https://doi.org/10.1007/s11251-026-09819-x) | q3 · causal · r2 | i1; i2 | [Both errorful learning methods (self- and other-generated invalid designs) improve near tr](deliberate-erring-improves-near-transfer-experimental-design.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Both errorful learning methods (self- and other-generated invalid designs) improve near transfer of experimental design principles more than errorless practice, and self-generated deliberate errors yield the best near transfer](deliberate-erring-improves-near-transfer-experimental-design.md) — the general claim this finding bears on, with the studies behind it
+
+- [IEGI students significantly outperformed DEGI students in oral production of English tenses one week after treatment](iegi-outperforms-degi-oral-production.md) — the general claim this finding bears on, with the studies behind it
 - [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](interleaving-improves-inductive-learning.md) — related
 - [Majorities of students believed inductive instruction more effective for simple structures and, conversely, for difficult structures](student-beliefs-inductive-effectiveness-structure-complexity.md) — a narrower finding that bears on this claim
 - [Learning relational categories becomes more difficult as the complexity of the knowledge type increases](knowledge-type-complexity-learning-difficulty.md) — related

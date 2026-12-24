@@ -64,6 +64,8 @@ The review reports van der Kleij et al.'s study of first-year commercial economi
 Problems in the article itself, found on checking this page against it: The review prints d = 0.48 with 95% CI [−0.09 ‐ ‐1.06], an interval that excludes its own estimate (probably a sign misprint).
 
 ## Related Claims
+
+- [A review reports that in three cued-recall studies pretesting helps paired-associate learning only when correct-answer feedback is immediate, but helps trivia-fact learning even when feedback is delayed up to 24 hours](feedback-timing-moderates-pretesting.md) — the general claim this finding bears on, with the studies behind it
 - [ManyClasses study found no effect of delayed versus immediate feedback or study incentives across 38 classrooms](manyclasses-no-feedback-timing-incentive-effect.md) — a narrower finding that bears on this claim
 - [Corrective word-reading feedback effects depend on timing and reader skill: delayed feedback enhanced word-reading accuracy, and phonics feedback helped poor readers while better readers performed best with no feedback](word-reading-corrective-feedback-timing-and-skill.md) — related
 - [Delayed feedback shows superior effects compared to immediate feedback](delayed-feedback-superior-effects.md) — reports the opposite

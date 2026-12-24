@@ -69,6 +69,7 @@ extra_css:
 hooks:
   - docs_hooks/page_metadata.py
   - docs_hooks/situations.py
+  - docs_hooks/questions.py
   - docs_hooks/two_tier.py
 
 # Search is Pagefind's, built over both tiers by scripts/build_site.sh, and reached from the
@@ -92,6 +93,7 @@ markdown_extensions:
 
 nav:
   - Home: index.md
+  - Common Questions: questions/index.md
   - Design for a Situation: situations/index.md
   - Application:
       - Principles: principles/index.md
@@ -110,6 +112,7 @@ nav:
       - Research Methods: research-methods/index.md
   - About:
       - State of the Evidence: evidence.md
+      - Where Studies Disagree: disagreements.md
       - Published Pooled Estimates: pooled-estimates.md
       - How Claims Are Checked: checks.md
       - Schema & Guide: CLAUDE.md

@@ -62,8 +62,9 @@ Post-hoc analysis of only the description-of-malfunction component (maximum aggr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [First-year engineering students who took a single-use camera apart proposed workable redesigns of it more often than students who had a lecture on the same camera](daa-transfer-variant-design-controlled-prior-knowledge.md) — related
 - [Long video-based modelling examples did not improve diagnostic strategy knowledge, skills, self-efficacy, or cognitive load relative to independently practising in a computer simulation](modelling-examples-no-effect-complex-diagnostic-strategy.md) — related
 - [Explanations generated from generic questions were rated significantly better than those generated from random questions, supporting the hypothesis that question selection strategy matters](generic-questions-beat-random-questions-explanations.md) — related

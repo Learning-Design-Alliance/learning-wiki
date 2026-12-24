@@ -62,10 +62,11 @@ Mixed 2 × 4 ANOVA on the four inferential ASC questions (maximum 8 points) in t
 
 ## Discussion
 
-
 ## Learner Variables
 - [Inferencing](../learner-variables/inferencing.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Repeated read-aloud combined with vocabulary teaching and embedded Q&A or EF activities improved preschoolers' oral comprehension more than repeated read-aloud alone](embedded-read-aloud-improves-oral-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Preschoolers hearing stories with embedded vocabulary and comprehension lessons did not score significantly higher on story comprehension than children hearing the stories alone](no-comprehension-effect-asc.md) — possibly the same claim (merge candidate)
 - [Story Friends produced no group differences on distal standardized language measures (PPVT-IV, CELF-P)](no-distal-language-effects-ppvt-celf.md) — related

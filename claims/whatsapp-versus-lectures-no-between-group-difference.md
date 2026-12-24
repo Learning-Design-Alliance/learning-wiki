@@ -45,6 +45,8 @@ Review's account of the Gon et al. randomized crossover study (N = 80 pathology 
 Problems in the article itself, found on checking this page against it: The review gives two durations for the Gon et al. study: 2 months in the text and 5 months in Table 1.
 
 ## Related Claims
+
+- [Online training and taught lectures showed no significant difference in knowledge or practical skills among licensed health professionals, on very low quality evidence](online-vs-lecture-no-difference-hcp.md) — the general claim this finding bears on, with the studies behind it
 - [Blended WhatsApp-plus-lecture conditions produced significantly higher knowledge outcomes than lectures alone, with no difference between two blended configurations](blended-whatsapp-lectures-higher-than-lectures-alone.md) — related
 - [Moderated WhatsApp groups increased professional knowledge among newly graduated nurses relative to an untreated control group](moderated-whatsapp-groups-higher-knowledge-nurses.md) — related
 - [Moderated WhatsApp groups reduced feelings of professional isolation among newly graduated nurses](moderated-whatsapp-reduced-professional-isolation.md) — related

@@ -91,6 +91,120 @@
         [
           "bcirc-potentially-positive-reading-achievement",
           "+"
+        ],
+        [
+          "double-burden-language-of-ai-instruction",
+          "+"
+        ],
+        [
+          "haitian-creole-instruction-french-gains",
+          "~"
+        ],
+        [
+          "mother-tongue-better-start-better-performance",
+          "+"
+        ],
+        [
+          "dual-language-programs-uncertain-math-effects",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "construct-level-transfer-metalinguistic-awareness",
+      "question": "Do language and reading skills in the home language carry over to the school language?",
+      "members": [
+        [
+          "heritage-language-skills-transfer-english-literacy",
+          "+"
+        ],
+        [
+          "l1-decoding-positive-relationship-english-comprehension",
+          "+"
+        ],
+        [
+          "asl-proficiency-correlates-reading-comprehension-deaf",
+          "+"
+        ],
+        [
+          "common-underlying-proficiency-phonological-awareness",
+          "+"
+        ],
+        [
+          "haitian-creole-instruction-french-gains",
+          "+"
+        ],
+        [
+          "pa-only-direct-crossover-transfer-l2-word-reading",
+          "~"
+        ],
+        [
+          "cross-linguistic-transfer-skill-specific",
+          "~"
+        ],
+        [
+          "grade2-setswana-to-grade4-english-treatment-only",
+          "~"
+        ],
+        [
+          "regression-language-associations-nonlanguage-controls",
+          "~"
+        ],
+        [
+          "timing-english-exposure-moderates-vocabulary-reading-effects",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "bilingual-cognitive-advantage-mixed-evidence",
+      "question": "Does growing up with two languages bring advantages in thinking or in awareness of how language works?",
+      "members": [
+        [
+          "bilingual-fluency-enhances-metalinguistic-awareness",
+          "+"
+        ],
+        [
+          "dll-metalinguistic-advantage",
+          "+"
+        ],
+        [
+          "bilingual-effect-inhibition-flexibility-not-working-memory",
+          "+"
+        ],
+        [
+          "psm-no-bilingual-advantage-performance-based-ef",
+          "~"
+        ],
+        [
+          "no-bilingual-advantage-executive-control",
+          "~"
+        ],
+        [
+          "bilingual-advantage-ef-preschoolers",
+          "~"
+        ],
+        [
+          "bilingual-children-inhibitory-control-advantage-faces-task",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "bilingual-per-language-lag-total-knowledge-equal",
+      "question": "Are bilingual children behind in vocabulary, or does testing one language hide what they know?",
+      "members": [
+        [
+          "monolinguals-outperform-bilinguals-single-language-english-vocabulary",
+          "+"
+        ],
+        [
+          "conceptual-scoring-closes-receptive-gap-simultaneous-bilinguals",
+          "~"
+        ],
+        [
+          "dll-catch-up-over-time",
+          "~"
         ]
       ]
     }

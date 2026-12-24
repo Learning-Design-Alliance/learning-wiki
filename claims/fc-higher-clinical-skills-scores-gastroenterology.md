@@ -45,6 +45,8 @@ In the same randomized trial, the clinical skills assessment evaluated core proc
 Problems in the article itself, found on checking this page against it: Table 3 does not add up: the multiple-choice and case means sum to 85.90 (FC) and 83.32 (TC) but the printed totals are 90.98 and 89.16, and the printed p values do not follow from the means and SDs (case analysis p = 0.010 should be below .001).
 
 ## Related Claims
+
+- [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80 across four studies), with very wide variation between studies](flipped-classroom-procedural-skills-medical-education.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped classroom residents score higher on case analysis questions than traditional classroom residents (33.61 ± 2.61 vs. 31.43 ± 3.17, p = 0.010)](fc-higher-case-analysis-scores-gastroenterology.md) — related
 - [Flipped classroom residents report higher perceived teaching effectiveness in clinical skills, learning interest, self-learning, problem-solving, and team collaboration, but not theoretical knowledge](fc-higher-perceived-effectiveness-domains.md) — related
 - [Flipped classroom instruction is associated with higher student satisfaction than traditional instruction in medical education (SMD 0.82), but a trim-and-fill adjustment for publication bias reduces it to SMD 0.07](flipped-classroom-higher-student-satisfaction-medical-education.md) — related

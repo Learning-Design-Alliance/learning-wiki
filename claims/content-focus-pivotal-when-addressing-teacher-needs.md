@@ -43,8 +43,9 @@ The review's discussion conclusion, attributed to Avidov-Ungar, Baker, Rahman an
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Effective CPD programs are tailored to participating teachers' specific needs and grounded in deep understanding of their contexts](cpd-programs-tailored-teacher-needs.md) — the general claim this finding bears on, with the studies behind it
 - [Principal leadership, school orientation toward innovation, and teacher professional community promote professional development quality, with mutual reinforcement](school-supports-promote-pd-quality.md) — related
 - [Professional learning and other teacher supports are perceived as foundational, addressing root causes of many OpenSciEd practitioner challenges across adoption, enactment, and assessment.](openscied-teacher-supports-foundational.md) — related
 - [Relationship-focused PD shifts teacher conceptions of rigor and safety in argumentation instruction](relationship-focused-pd-shifts-teacher-conceptions-of-rigor-and-safety.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Beginning treatment with a speech-generating device within blended JASP+EMT produced more spontaneous communicative utterances than beginning with spoken intervention alone
-description: Beginning treatment with a speech-generating device within blended JASP+EMT produced more spontaneous communicative utterances than beginning with spoken intervention alone
+title: "The week-24 advantage in spontaneous communicative utterances from beginning blended JASP+EMT with a speech-generating device shrank but remained significant when only spoken utterances were counted for that group (effect size 0.51)"
+description: "The week-24 advantage in spontaneous communicative utterances from beginning blended JASP+EMT with a speech-generating device shrank but remained significant when only spoken utterances were counted for that group (effect size 0.51)"
 id: sgd-first-greater-tscu-week-24
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Beginning treatment with a speech-generating device within blended JASP+EMT produced more spontaneous communicative utterances than beginning with spoken intervention alone
+# The week-24 advantage in spontaneous communicative utterances from beginning blended JASP+EMT with a speech-generating device shrank but remained significant when only spoken utterances were counted for that group (effect size 0.51)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
@@ -43,8 +43,9 @@ Additional analysis of the same trial restricted to spoken utterances showed the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AAC interventions yield moderately large average effects on communication outcomes for school-aged participants with ASD and/or ID, with substantial between-study heterogeneity](aac-interventions-moderately-large-effects-asd-id.md) — the general claim this finding bears on, with the studies behind it
 - [The adaptive intervention beginning with JASP+EMT+SGD and intensifying it for slow responders led to the greatest TSCU at week 24](adaptive-intervention-sgd-start-intensify-best.md) — related
 - [Adding an SGD only after slow response to JASP+EMT did not significantly outperform intensifying JASP+EMT for slow responders](late-sgd-augmentation-not-superior-intensification.md) — related
 - [Treatment effects favoring the SGD-start intervention peaked at week 12 for novel words and comments and at week 24 for utterances, with only comments maintained at week 36](sgd-effects-time-course-outcomes.md) — related

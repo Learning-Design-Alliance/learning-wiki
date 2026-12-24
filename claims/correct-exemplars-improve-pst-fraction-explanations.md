@@ -45,12 +45,13 @@ Experiment with elementary preservice teachers (N = 87) in a 2 (within, time poi
 
 ## Discussion
 
-
 ## Learner Variables
 - [Proportional Reasoning](../learner-variables/proportional-reasoning.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Students who accessed exemplar examination answers on the LMS achieved higher grades than those who did not](lms-exemplar-access-associated-with-higher-grades.md) — the general claim this finding bears on, with the studies behind it
 - [Correct exemplars led preservice teachers to notice more omissions in their own explanations than a list of defining features did, though both supports improved the explanations equally](correct-exemplars-beat-defining-features-for-error-detection.md) — related
-- [Erroneous examples improve conceptual understanding by forcing comparison with correct models.](erroneous-examples-build-conceptual-knowledge.md) — a broader claim this one bears on
+- [Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals](erroneous-examples-build-conceptual-knowledge.md) — a broader claim this one bears on
 - [Teachers who focused on knowledge-building principles showed deeper understanding than those focused on surface procedures or technical aspects](principle-focused-teachers-deeper-understanding.md) — related
 - [Explaining one's own potentially incorrect ideas can reduce learning, while explaining known-correct content supports it](explaining-own-incorrect-ideas-reduces-learning.md) — a broader claim this one bears on

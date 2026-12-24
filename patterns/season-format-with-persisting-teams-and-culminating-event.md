@@ -14,7 +14,7 @@ grain_size: unit
 # Season Format with Persisting Teams and Culminating Event
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 26 claims (10 for, 14 mixed, 2 against) · 25 studies (10 causal, 6 design, 3 associational, 3 qualitative, 2 quant-synthesis, 1 review), `q1`–`q3` · 5 of 25 report an effect size · 21 claims rest on one study
+> **Evidence** · 31 claims (15 for, 14 mixed, 2 against) · 29 studies (11 causal, 7 design, 3 quant-synthesis, 3 associational, 3 qualitative, 2 review), `q1`–`q3` · 6 of 29 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 
@@ -82,6 +82,16 @@ Ask for three facts when the brief omits them: **what the learners should be abl
 | The unit is `online-instructor-led` | Use breakout rooms for team practice, a shared sheet for results, and a duty team that officiates by recording and reporting scores | untested proposal |
 | Grades or other stakes attach to the season | Base individual credit on each learner's own performance and role record, not on team rank | untested proposal |
 | Teams progress at very different paces | Let teams move to the next round when they meet a stated milestone instead of a fixed time | [Milestone logic adapts pacing to each team](../claims/milestones-adapt-exercise-pace-per-team.md) [+W], which is an authors' lesson from tabletop exercises, not a tested comparison |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do students learn more in a Sport Education season than in traditionally taught physical education?* [Sport Education and Traditional Teaching both increase students' learning outcomes, but higher values are observed when Sport Education is implemented](../claims/sport-education-higher-learning-gains-than-traditional-teaching.md) [+M]
+- *Does a Sport Education season raise students' motivation over traditional physical education?* [A review finds motivation and autonomy higher in Sport Education seasons than in traditional teaching, while discipline variables show no difference or fall after the season](../claims/se-higher-motivation-autonomy-no-discipline-differences.md) [+M]
+- *Does a Sport Education season improve how students get on with and treat one another?* [A Sport Education Model intervention improved social adjustment, prosocial behavior, and perceived social efficacy in adolescents more than traditional direct instruction, with low effect sizes](../claims/sem-improves-social-adjustment-prosocial-behavior-social-efficacy.md) [+M]
+- *Does teaching through modified games improve tactical decisions over traditional physical education?* [Teaching Games for Understanding improves tactical decision-making more than traditional physical education instruction.](../claims/teaching-games-for-understanding-improves-tactical-decision-making.md) [+M]
+- *Do participants gain skills and confidence from a hackathon or game jam?* [Hackathon participants reported increases in understanding, interest, skills, and confidence, and most expected to apply what they learned within the following year](../claims/hackathon-self-reported-gains-and-adoption.md) [+W]
 
 ## Elements and limits
 

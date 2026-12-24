@@ -44,7 +44,8 @@ The authors report, from supplementary Experiments A and B, that screen-recordin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Observational learning is more effective than no observational learning for students' motor skill learning in physical education (strong evidence)](observational-learning-improves-pe-motor-skills.md) — the general claim this finding bears on, with the studies behind it
 - [In a Web-based teacher education course, screen-capture videos and Flash animations modeling the instructor's internal problem-solving processes were the elements students most strongly associated with cognitive apprenticeship modeling](oms-videos-animations-most-impactful-modeling.md) — related
 - [The developer of a language-lab video tool reports that students attended more to the teacher's model when they heard their own recording first](student-recording-first-increases-attention-to-model.md) — related

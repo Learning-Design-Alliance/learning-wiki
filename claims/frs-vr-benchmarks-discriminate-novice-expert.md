@@ -44,8 +44,9 @@ Known-group standard setting study comparing 16 fourth-year medical students' fi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [HFPS assessment scores showed moderate-to-strong concurrent criteria validity distinguishing early trainees from faculty, but predictive validity was low and discrimination between training levels was inconsistent](hfps-concurrent-validity-predictive-low.md) — the general claim this finding bears on, with the studies behind it
 - [Novice first-attempt total scores were significantly lower than expert median scores on all six FRS VR tasks](frs-vr-novice-scores-lower-than-experts.md) — a narrower finding that bears on this claim
 - [Novice first-attempt completion times were significantly longer than expert times on all six FRS VR tasks](frs-vr-novice-times-longer-than-experts.md) — a narrower finding that bears on this claim
 - [Knot Tying showed the lowest and most variable expert scores on FRS VR, likely due to poor interaction fidelity](frs-vr-knot-tying-poor-interaction-fidelity.md) — related

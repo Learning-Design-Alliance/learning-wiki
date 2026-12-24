@@ -43,8 +43,9 @@ Exploratory mediation analysis with Hayes' PROCESS macro (10,000 bootstrap sampl
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning gains from worked-out examples are substantially predicted by qualitative differences in self-explanation characteristics even when time-on-task is controlled](self-explanation-quality-predicts-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Closed-book self-explanation prompts showed no reliable advantage over open-book prompts on a delayed posttest, even after active processing of instructional explanations, whereas closed-book practice questions in university seminars did improve later test scores](closed-book-no-delayed-posttest-added-value.md) — related
 - [Closed-book self-explanation prompts reduce the number of generated self-explanations when learners are not prompted to actively process the instructional explanations beforehand](closed-book-prompts-reduce-self-explanations-without-active-processing.md) — related
 - [Closed-book prompts reduce immediate posttest performance only when learners were not prompted to actively process the instructional explanations](closed-book-prompts-lower-immediate-posttest-without-active-processing.md) — related

@@ -43,8 +43,9 @@ A 2 (Groups) x 2 (Test Periods) ANOVA on written lighting test scores of 28 firs
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A meta-analysis finds integration helps more with high than low element interactivity materials, but one classroom experiment found a benefit only for low interactivity tasks](element-interactivity-moderates-contiguity-effect.md) — the general claim this finding bears on, with the studies behind it
 - [A diagram-only format is processed faster than integrated or conventional formats when text is redundant, and integrated formats are processed faster than conventional split-source formats](diagram-only-fastest-redundant-text-exp4.md) — related
 - [Apprentices left to study redundant text-diagram material implicitly spent less time processing it and outperformed apprentices explicitly instructed to integrate text with diagram](explicit-integration-instruction-impedes-exp3.md) — related
 - [In an industrial training setting, integrated instructions produced superior written test performance to conventional split-source instructions over a 3-month period when material required mental integration to be understood](integrated-instructions-superior-written-tests-exp1.md) — related

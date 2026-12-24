@@ -43,8 +43,9 @@ Quasi-experimental study in which 131 first-year medical students were randomly 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Concept mapping has a moderate overall positive effect on science achievement for elementary and secondary students (g = 0.776)](concept-maps-moderate-overall-science-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Groups showed equivalent baseline factual recall after a single 5-minute exposure to the passage](baseline-prequiz-equivalence-mm-snt.md) — related
 - [Mind mapping produced no significant changes in critical thinking as measured by HSRT total scores and subscores](mind-mapping-no-hsrt-critical-thinking-change.md) — related
 - [Concept maps suit deep hierarchical integration tasks while mind maps suit organization and rapid recall, with mean score gains of 5–15%](concept-versus-mind-maps-fit-learning-goal.md) — related

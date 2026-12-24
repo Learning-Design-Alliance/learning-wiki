@@ -48,5 +48,5 @@ Qualitative theme appearing "Across both groups": the game introduced concepts a
 ## Related Claims
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
 - [Participants perceive formal training as less effective than informal techniques but still valuable, preferring simulation and didactics combined with hands-on methods over didactics alone](formal-training-valued-but-secondary.md) — related
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — a broader claim this one bears on
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — a broader claim this one bears on
 - [Students perceived computers as web-surfing and calculation devices while researchers perceived them as instruments for exploring natural systems](computer-perception-students-devices-researchers-instruments.md) — related

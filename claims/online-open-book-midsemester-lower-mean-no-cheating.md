@@ -43,8 +43,9 @@ T-test comparison of mid-semester mean scores between the 2020 online open book 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Proctored online exams show no effect on students' exam performance](proctoring-no-effect-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [End-of-semester mean scores were similar between the 2020 take-home online open book assessment (90.9%) and the 2019 invigilated assessment (88.2%), with a non-zero full-mark rate in 2020](end-semester-means-similar-take-home-vs-invigilated.md) — related
 - [No evidence of cheating was found in either online open book assessment by Turnitin collusion review, marking for irrelevant answers, or score-pattern analysis](no-cheating-evidence-online-open-book-radiologic-pathology.md) — related
 - [Proctoring effects on exam performance are mixed, and technical difficulties and cheating were reported in open-book online exams](proctoring-technical-cheating-mixed-findings.md) — related

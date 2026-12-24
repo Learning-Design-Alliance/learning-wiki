@@ -69,5 +69,5 @@ Table 3 reports all four subscale t-tests as significant (e.g., PSCV: APPS M = 3
 - [Counselors without prior training on prostitution/sex trafficking endorsed more stigmatizing beliefs and more rape myths](lack-of-trafficking-training-linked-stigma-rape-myths.md) — related
 - [Male counselors accepted rape myths more than female counselors in both label groups, while age and attitudes predicted acceptance only in the group shown 'prostitute' labels](attitudes-demographics-predict-counselor-rape-myth-acceptance.md) — related
 - [Male counselors reported more rape myth acceptance and lower empathy than female counselors](male-counselors-more-rape-myths-less-empathy.md) — related
-- [Building Empathy Improves Intergroup Attitudes](building-empathy-improves-intergroup-attitudes.md) — related
+- [Inducing empathy or teaching perspective-taking improves self-reported attitudes toward outgroups in several experiments, though publication bias and mostly light-touch tests leave the usual size of the effect uncertain](building-empathy-improves-intergroup-attitudes.md) — related
 - [Lecturers show selective acceptance toward PLHIV, extending more empathy to those seen as innocent victims than to those perceived as responsible for infection](selective-acceptance-plhiv-innocent-victims.md) — related

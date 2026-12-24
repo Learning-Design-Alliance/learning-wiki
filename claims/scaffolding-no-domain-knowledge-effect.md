@@ -43,8 +43,11 @@ Planned comparisons of the control group against both scaffolding conditions on 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Metacognitive and strategic scaffolding show larger effects in PBL-STEM than conceptual scaffolding](scaffolding-intervention-type-moderator-bma.md) — the general claim this finding bears on, with the studies behind it
+
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](metacognitive-prompts-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Problematizing scaffolds produced a small significant positive effect on transfer of individual domain knowledge compared to structuring scaffolds](problematizing-scaffolds-transfer-effect.md) — reports the opposite
 - [Only problematizing scaffolds, not structuring scaffolds, significantly raise domain knowledge](only-problematizing-scaffolds-raise-domain-knowledge.md) — reports the opposite
 - [Problematizing scaffolds produced a small significant positive effect on individual metacognitive knowledge compared to structuring scaffolds](problematizing-scaffolds-metacognitive-knowledge.md) — related

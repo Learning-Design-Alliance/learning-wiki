@@ -43,8 +43,9 @@ Discussing the randomised experiment, the authors report that "Mastery students 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teachers trained in mastery learning reported covering as much material as in prior years, though other studies found mastery classes took longer or spent more days on tests](mastery-learning-did-not-slow-pace-or-scope.md) — the general claim this finding bears on, with the studies behind it
 - [Mastery Learning Raises Chapter Achievement Sailing Seventh Grade](mastery-learning-raises-chapter-achievement-sailing-seventh-grade.md)
 - [Mastery students retain more after four days than nonmastery students, but use more learning time to do so](mastery-learning-higher-retention-more-time-four-days.md) — related
 - [Seventh graders under mastery conditions learn more items per hour than classmates under nonmastery conditions](mastery-learning-more-items-per-hour-sailing-seventh-grade.md) — related

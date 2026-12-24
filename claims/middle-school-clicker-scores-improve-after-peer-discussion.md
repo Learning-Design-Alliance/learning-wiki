@@ -48,5 +48,5 @@ Repeated measures ANOVA on pooled data from 134 middle school students (250 answ
 - [Groups whose scores increased and decreased from Q1 to Q1AD started with similar Q1 scores but differed significantly on the matched-pair question Q2](increase-decrease-groups-differ-on-matched-pair-q2.md) — related
 - [Performance increases were not simply due to one student telling peers the correct answer](answer-telling-concern-not-supported.md) — related
 - [In one upper-level quantum mechanics class, students answered more clicker questions correctly after discussing them with peers (85%) than on their own beforehand (69%)](qm-clicker-gct-improvement-over-ict.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — related

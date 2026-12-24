@@ -80,6 +80,22 @@ A repeated-measures ANOVA across the six traits, each rated once by each of thre
 
 > "Computing effect sizes (standardized mean differences), Trait 3, voice, had a slightly higher mean than the overall (.235 and .146), and conventions mean was slightly lower than the overall (.115 and .152) for the 8th-grade sample."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*When a rater scores several traits of one performance, are the trait scores separate information or one overall impression?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (3 associational, 3 design, 1 theoretical), `q2`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Haladyna and Hess 1999](https://doi.org/10.1207/s15326977ea0602_03) | q2 · associational · r1 | i? | this claim |
+| [Pieris Dilshan 2018](https://doi.org/10.1007/s40037-018-0477-y) | q2 · theoretical · r2 | i? | [High within-station correlations (r = 0.70–0.86) among the four MPI Likert ratings at all ](mpi-within-station-correlations-halo-error.md) (supports) |
+| [Anna Kleppe Moe 2025](https://doi.org/10.1186/s12909-025-08255-8) | q2 · design · r2 | i? | [Mini-CEX scores for separate clinical competencies correlate highly within each student co](mini-cex-competency-scores-highly-intercorrelated-halo.md) (supports) |
+| [Knight 1921](https://doi.org/10.1037/h0073817) | q2 · associational · r1 | i? | [Intercorrelations among analyzed trait ratings show a spread of the general impression, an](trait-rating-spread-method-variable-intercorrelations.md) (qualifies) |
+| [Gilbert R. O. 2025](https://doi.org/10.1186/s12909-025-06896-3) | q2 · associational · r2 | i? | [All SET component questions are highly intercorrelated and relate to grades rather than to](set-component-questions-halo-effect.md) (supports) |
+| [Gerd Kortemeyer 2024](https://doi.org/10.1103/physrevphyseducres.20.020144) | q2 · design · r2 | i? | [AI grades more leniently than teaching assistants and clusters rubric item grades more str](ai-grades-leniently-and-holistically.md) (qualifies) |
+| [Esteves 2021](https://doi.org/10.15766/mep_2374-8265.11169) | q2 · design · r2 | i? | [Both trainees and patients discriminate competencies as distinct rather than showing a hal](claim-trainees-and-patients-discriminate-competencies-distinct.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: The text says adjustment raised grade 8 and lowered grade 10 fail rates, but Tables 9 and 10 show the reverse (grade 8 52.2% to 42.6%, grade 10 44.5% to 50.5%); the text's conjunctive agreement figures (.699, .702, .706, .547) also do not match Table 10's proportions.
 

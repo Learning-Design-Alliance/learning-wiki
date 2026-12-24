@@ -58,8 +58,9 @@ Discussion of the follow-up least-squares mean comparisons from the trial: "the 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Students who used a chatbot-based journaling app for three weeks reported more use of cognitive and metacognitive learning strategies 12 weeks later than before, with no comparison group that did not journal](journaling-system-improves-srl-all-groups.md) — related
 - [During its first seven years, the Kauffman School had substantial positive impacts on student achievement growth in mathematics, English language arts, and science beyond growth in other Kansas City public schools](kauffman-school-seven-year-achievement-impacts.md) — related
 - [SRL strategies show a larger association with science performance (mathematics and physics) than with language performance (Chinese and English) among Chinese students](srl-larger-effect-science-than-language.md) — related

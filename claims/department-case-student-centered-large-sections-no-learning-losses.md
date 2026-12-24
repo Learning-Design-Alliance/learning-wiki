@@ -47,4 +47,4 @@ Secondhand report within Cody's email reply during theoretical sampling; the dep
 ## Related Claims
 - [Practices associated with higher math achievement gains include both student-centered and teacher-directed practices, though some student-centered practices were associated with lower gains](mixed-practice-types-associated-with-math-gains.md) — related
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — related
-- [Learning Space Redesign Alone Insufficient](learning-space-redesign-alone-insufficient.md) — related
+- [In one Australian secondary school, two of three mathematics classes taught in redesigned rooms outperformed matched classes and the third did not, a difference the authors link to how far teachers changed their teaching](learning-space-redesign-alone-insufficient.md) — related

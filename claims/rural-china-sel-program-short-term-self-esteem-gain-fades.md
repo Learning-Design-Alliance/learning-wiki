@@ -44,7 +44,8 @@ Quasi-experiment comparing one programme school with one control school, mixed m
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — the general claim this finding bears on, with the studies behind it
 - [Sel Program Self Esteem Gain Larger For Poorer Children](sel-program-self-esteem-gain-larger-for-poorer-children.md)
 - [Rural China Sel Program No Self Efficacy Difference](rural-china-sel-program-no-self-efficacy-difference.md)

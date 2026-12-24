@@ -46,6 +46,8 @@ Quasi-experimental study of two classes of Level one English Course students at 
 Problems in the article itself, found on checking this page against it: The article is inconsistent: it gives 30 students per class but once says 15 each, names two different universities, and prints no t value for the post-test difference.
 
 ## Related Claims
+
+- [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
 - [A computer program based on the ADDIE model produced significantly higher reading comprehension post-test scores than traditional teaching among Jordanian ninth graders](addie-computer-program-improves-reading-comprehension-ninth-graders.md) — related
 - [Instruction through Telegram groups produces significantly higher intermediate EFL reading comprehension post-test scores than traditional classroom instruction](telegram-group-instruction-improves-reading-comprehension-posttest.md) — related

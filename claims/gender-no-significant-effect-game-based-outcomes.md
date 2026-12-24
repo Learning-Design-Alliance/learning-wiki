@@ -43,8 +43,9 @@ ANCOVA on the 30-student experimental group with pre-test as covariate; Levene's
 
 ## Discussion
 
-
 ## Related Claims
+
+- [High school students' gains in knowledge and attitudes after playing online clinical trial simulations did not differ reliably by gender or by minority status](vct-benefits-across-gender-ethnicity.md) — the general claim this finding bears on, with the studies behind it
 - [After gamified security training, female students gave more positive confidence and format-preference ratings than male students (descriptive survey percentages, no inferential test)](gender-differences-gamified-security-training.md) — related
 - [The game-based learning approach showed no significant gender differences in nutrition knowledge, attitudes, or food and drink habits](no-gender-differences-game-based-nutrition.md) — a narrower finding that bears on this claim
 - [Posttest achievement under jigsaw instruction did not differ significantly by gender](no-gender-difference-posttest-jigsaw.md) — related

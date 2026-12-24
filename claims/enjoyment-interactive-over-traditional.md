@@ -43,8 +43,9 @@ A repeated measures analysis with Greenhouse-Geisser correction found "a signifi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Grade 7 EFL learners in an online digital storytelling class reported higher behavioral, emotional and cognitive engagement than a class given conventional instruction](odst-engagement-dimensions-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Males significantly favored writing interactive stories over traditional stories at school, while females showed no significant difference.](males-favor-interactive-females-no-difference.md) — reports the opposite
 - [63.3% of students would like to write more interactive stories in school versus 34.0% for traditional stories, a significant difference.](preference-interactive-stories.md) — related
 - [Four of six activity groups are rated better in multimedia format, but quizzes and picture descriptions are rated equally across formats](activity-format-moderates-motivational-ratings.md) — related

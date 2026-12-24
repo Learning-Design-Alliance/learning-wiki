@@ -44,8 +44,9 @@ QED with 814 intervention and 2,739 comparison students matched via propensity s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Comprehensive, integrated advising interventions improve progression, academic achievement, and postsecondary degree attainment for postsecondary students](comprehensive-integrated-advising-improves-persistence-and-degree-attainment.md) — the general claim this finding bears on, with the studies behind it
 - [In the Linkow et al. (2017) QED, coaching produced a statistically significant positive effect on cumulative college GPA](linkow-2017-significant-gpa-effect.md) — related
 - [Success Boston Coaching has potentially positive effects on academic achievement, with a significant effect in one study and an indeterminate effect in the other](success-boston-coaching-potentially-positive-academic-achievement.md) — related
 - [The What Works Clearinghouse rates Success Boston Coaching as having potentially positive effects on progressing in college, based on two quasi-experimental studies meeting its standards with reservations](success-boston-coaching-potentially-positive-progressing-in-college.md) — related

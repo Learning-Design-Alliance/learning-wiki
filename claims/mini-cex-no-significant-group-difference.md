@@ -43,8 +43,9 @@ Single post-test (T2) Mini-CEX assessment by a blinded independent evaluator in 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AI-powered PBL/CBL outperforms traditional lectures for knowledge acquisition, but shows no significant advantage over AI-free PBL/CBL](ai-pbl-cbl-knowledge-subgroups.md) — the general claim this finding bears on, with the studies behind it
 - [In a randomized trial of physiotherapy students, AI-supported PBL produced greater two-week knowledge retention than traditional PBL, with a very large within-group effect from post-test to follow-up (Cohen's d = 3.14)](ai-pbl-greater-knowledge-retention-two-weeks.md) — related
 - [Mini-CEX intervention groups achieved significantly higher ward test scores than control groups (Cohen's d = 0.65)](mini-cex-higher-ward-test-scores.md) — related
 - [PBL-DeepSeek students show higher Mini-CEX clinical competence across all seven domains than traditionally taught students](deepseek-pbl-minicex-clinical-gains.md) — reports the opposite

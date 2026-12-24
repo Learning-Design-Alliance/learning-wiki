@@ -61,8 +61,9 @@ Bonferroni post-hoc pairwise comparisons in the same trial: CEG beat DEG (p = 0.
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Blended learning shows an upper-medium positive effect on student performance compared to online learning (SMD = 0.611)](bl-outperforms-ol-meta-analytic-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Conventional instruction produced higher cognitive load than digital-only and hybrid instruction](conventional-instruction-higher-cognitive-load-than-digital.md) — related
 - [The hybrid group reported higher motivation toward instructional materials than the conventional group, while the digital-only group did not](hybrid-model-higher-imms-motivation-than-conventional.md) — related
 - [Theoretical exam scores did not differ between conventional, digital-only, and hybrid instructional groups](theoretical-exam-scores-similar-three-instructional-models.md) — related

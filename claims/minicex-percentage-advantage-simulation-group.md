@@ -43,11 +43,12 @@ Descriptive comparison of post-teaching Mini-CEX means from Table 1, reported in
 
 ## Discussion
 
-
 ## Learner Variables
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Simulation effects vary by complex skill: highest for technical performance, lowest for communication skills](simulation-effects-vary-by-complex-skill.md) — the general claim this finding bears on, with the studies behind it
 - [AI-assisted PBL-CBL combined teaching yields higher Mini-CEX scores than lecture-based teaching in interviewing, physical examination, clinical judgment and communication, with no statistically significant difference in humanistic qualities/professionalism or organization/efficiency](ai-pbl-cbl-improves-mini-cex-clinical-reasoning-domains.md) — related
 - [Orthopaedic postgraduates taught with a BOPPPS-based micro-lecture system outperformed ordinary-teaching peers on most Mini-CEX clinical diagnostic and decision-making domains (p < 0.007 after Bonferroni correction), except humanistic care](boppps-microlecture-mini-cex-diagnostic-advantage.md) — related
 - [After teaching, medical interns taught with practical training scenario simulation score significantly higher on all Mini-CEX clinical-skill dimensions than interns taught with bedside teaching](simulation-teaching-higher-minicex-post-teaching.md) — possibly the same claim (merge candidate)

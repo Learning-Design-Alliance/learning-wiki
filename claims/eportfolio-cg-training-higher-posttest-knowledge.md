@@ -62,6 +62,7 @@ ANCOVA on the same 60-nurse quasi-experiment, with pretest scores as covariate, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Portfolio-based instruction improves EFL learners' reading comprehension scores relative to non-portfolio instruction](portfolio-assessment-improves-efl-reading-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [E-portfolio use was associated with significantly higher post-test performance in all clinical governance standard categories except initial patient assessment](eportfolio-cg-category-gains-except-initial-assessment.md) — related

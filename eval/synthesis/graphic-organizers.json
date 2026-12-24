@@ -21,6 +21,18 @@
         [
           "advance-organizers-improve-learning",
           "~"
+        ],
+        [
+          "emindmap-improves-reading-comprehension-jordan-grade9",
+          "+"
+        ],
+        [
+          "no-single-strongest-strategy",
+          "+"
+        ],
+        [
+          "group-story-mapping-higher-comprehension-scores",
+          "+"
         ]
       ]
     },
@@ -66,6 +78,222 @@
         ],
         [
           "teacher-initiated-and-student-mediated-mapping-no-difference",
+          "~"
+        ],
+        [
+          "concept-maps-moderate-overall-science-achievement-effect",
+          "+"
+        ],
+        [
+          "concept-map-effects-vary-by-science-subject",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "concept-maps-moderate-overall-science-achievement-effect",
+      "question": "Does teaching with concept or mind maps raise test scores over the usual teaching?",
+      "members": [
+        [
+          "concept-mapping-outperforms-tutorial-sheets-achievement",
+          "+"
+        ],
+        [
+          "concept-mapping-beats-lecture-biology-achievement",
+          "~"
+        ],
+        [
+          "concept-mapping-cooperative-learning-beat-conventional-trigonometry",
+          "+"
+        ],
+        [
+          "cm-beats-cml-photosynthesis-achievement",
+          "+"
+        ],
+        [
+          "concept-maps-raise-overall-history-achievement",
+          "+"
+        ],
+        [
+          "concept-mapping-greater-achievement-gains-esl",
+          "+"
+        ],
+        [
+          "mind-mapping-english-posttest-significant",
+          "+"
+        ],
+        [
+          "e-mind-maps-achievement-posttest-advantage",
+          "+"
+        ],
+        [
+          "mind-mapping-greater-kpm-n-gain",
+          "+"
+        ],
+        [
+          "ccm-fc-higher-academic-achievement",
+          "+"
+        ],
+        [
+          "concept-mapping-effective-grade-4-onwards",
+          "+"
+        ],
+        [
+          "concept-mapping-supports-retention-delayed-posttest",
+          "~"
+        ],
+        [
+          "mind-mapping-not-superior-short-term-recall-medical-students",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "semantic-mapping-improves-vocabulary-achievement",
+      "question": "Do word maps and other organizers help language learners learn vocabulary better than usual vocabulary teaching?",
+      "members": [
+        [
+          "go-strategy-improved-efl-vocabulary-building",
+          "+"
+        ],
+        [
+          "semantic-mapping-treatment-larger-vocabulary-size-posttest",
+          "+"
+        ],
+        [
+          "gos-instruction-higher-vks-stage-4-word-knowledge",
+          "+"
+        ],
+        [
+          "semantic-mapping-outperforms-rote-memorisation-l2-vocabulary",
+          "+"
+        ],
+        [
+          "go-prior-research-mixed-positive",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "learner-constructed-graphic-organizers-outperform-provided",
+      "question": "Should learners construct the map themselves, study a provided one, or build it with the teacher or a peer?",
+      "members": [
+        [
+          "concept-mapping-improves-learning",
+          "~"
+        ],
+        [
+          "drawing-improves-learning",
+          "~"
+        ],
+        [
+          "teacher-initiated-and-student-mediated-mapping-no-difference",
+          "+"
+        ],
+        [
+          "interactive-semantic-mapping-outperforms-teacher-initiated-and-student-mediated",
+          "~"
+        ],
+        [
+          "interactive-beats-constructive-concept-mapping",
+          "~"
+        ],
+        [
+          "drawing-beats-text-loses-to-premade-visuals",
+          "~"
+        ],
+        [
+          "concept-mapping-support-age-interaction",
+          "~"
+        ],
+        [
+          "drawing-ineffective-elementary",
+          "~"
+        ],
+        [
+          "self-constructed-beats-provided-representations",
+          "-"
+        ],
+        [
+          "design-your-own-organiser-group-outperformed",
+          "-"
+        ],
+        [
+          "partial-diagram-intervention-worse-quiz-performance",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "providing-diagrams-never-beneficial",
+      "question": "Does putting a ready-made diagram or graph beside a problem help students solve it?",
+      "members": [
+        [
+          "partial-diagram-intervention-worse-quiz-performance",
+          "+"
+        ],
+        [
+          "provided-diagrams-worse-electrostatics-quizzes",
+          "+"
+        ],
+        [
+          "self-constructed-beats-provided-representations",
+          "+"
+        ],
+        [
+          "no-overall-multimedia-effect-vector-calculus",
+          "+"
+        ],
+        [
+          "framework-diagrams-benefit-lowest-performers",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "concept-mapping-effective-pbl-not-significant",
+      "question": "Does concept or mind mapping improve students' critical thinking?",
+      "members": [
+        [
+          "concept-mapping-improves-efl-critical-thinking",
+          "+"
+        ],
+        [
+          "concept-mapping-versus-lecture-critical-review-mixed",
+          "~"
+        ],
+        [
+          "mind-mapping-improved-four-ctdi-dimensions",
+          "~"
+        ],
+        [
+          "mind-mapping-no-hsrt-critical-thinking-change",
+          "-"
+        ],
+        [
+          "no-total-cct-difference-cl-vs-cl-cm",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "concept-maps-large-effect-low-achieving-students",
+      "question": "Do organizers and diagrams help weaker students more than stronger ones?",
+      "members": [
+        [
+          "framework-diagrams-benefit-lowest-performers",
+          "+"
+        ],
+        [
+          "conceptual-map-scaffolding-reduces-novice-variance",
+          "~"
+        ],
+        [
+          "ability-moderates-hierarchical-organization-benefit",
+          "~"
+        ],
+        [
+          "advance-organizers-improve-learning",
           "~"
         ]
       ]

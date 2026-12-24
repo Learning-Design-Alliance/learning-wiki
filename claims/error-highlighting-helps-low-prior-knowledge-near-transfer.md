@@ -81,8 +81,9 @@ Far-transfer GLM in Experiment 1 with prior knowledge as covariate: "no signific
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals](erroneous-examples-build-conceptual-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Mixing correct and incorrect solutions in worked examples fosters far transfer only for learners with high prior knowledge and hinders low-prior-knowledge learners](erroneous-examples-prior-knowledge-interaction.md) — related
 - [Prior knowledge moderates the effectiveness of erroneous and contrasting erroneous examples, with low-prior-knowledge learners benefiting in several studies but findings contradictory](prior-knowledge-moderates-errex-effectiveness.md) — related
 - [Incorrect solutions in worked examples did not affect near transfer in either experiment](incorrect-solutions-no-near-transfer-effect.md) — related

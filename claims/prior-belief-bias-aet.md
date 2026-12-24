@@ -41,6 +41,22 @@ Results of the same 349 per-participant regressions in the AET study, showing be
 
 > "Across the 349 regressions, the mean standardized beta weight for the participant's prior belief scores was .151 {SD — .218). Although low, this mean was significantly different from zero, f(348) = 12.93, p \< .001."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do people judge evidence in favour of what they already believe?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **7 distinct studies** (3 causal, 2 qualitative, 1 associational, 1 review), `q2`–`q3`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Stanovich 1997](https://doi.org/10.1037/0022-0663.89.2.342) | q3 · associational · r2 | i? | this claim |
+| [Iordanou 2020](https://doi.org/10.1007/s11409-020-09240-w) | q2 · qualitative · r3 | i? | [Young adults exhibit my-side bias when writing summaries of contradictory historical accou](my-side-bias-written-summaries-controversial-history.md) (supports) |
+| Woloshyn 1992 | q3 · causal · r2 | i? | [Students recognize more belief-consistent science facts than belief-inconsistent facts, an](belief-consistent-facts-better-recognized.md) (qualifies) |
+| [Iordanou 2025](https://doi.org/10.1016/j.learninstruc.2025.102209) | q2 / q3 · causal · r1 | i? | [Students made more evaluative comments after the dialogic argumentation intervention, but ](more-evaluative-comments-post-intervention-still-biased.md) (supports); [Elementary students expressed significantly more opinion statements supporting the other-s](more-other-side-support-reading-other-side-text.md) (qualifies) |
+| [Farahnaz Sadidi and Thomas Prestel 2025](https://doi.org/10.1007/s44217-025-01071-8) | q2 · qualitative · r2 | i? | [Students with positive prior ChatGPT experience showed confirmation bias, maintaining or i](confirmation-bias-in-chatgpt-evaluation.md) (supports) |
+| [Peter Holtz & Joachim Kimmerle & Ulrike Cress 2018](https://doi.org/10.1007/s11412-018-9285-y) | q2 · review · r2 | i? | [Wikipedia contributors show confirmation bias by preferentially editing articles consisten](wikipedia-contributors-confirmation-bias-editing.md) (supports) |
+| [Jarrett 1953](https://doi.org/10.1037/h0062882) | q2 · causal · r1 | i? | [In debate situations subjects move toward their pre-existing bias](debate-moves-toward-preexisting-bias.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

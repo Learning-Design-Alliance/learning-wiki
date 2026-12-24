@@ -42,7 +42,7 @@ The paper identifies scaffolding as a key teaching skill within the ZPD: "Scaffo
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+S]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+S]
 - [Maternal contingency is the only scaffolding variable related to child performance during scaffolding across all three time-points](../claims/contingency-predicts-child-performance-scaffolding.md) [+W]
 
 ## Related Elements

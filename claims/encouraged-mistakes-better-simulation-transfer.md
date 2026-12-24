@@ -43,8 +43,9 @@ Narrative review attributing this finding to a Danish study of simulation-based 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Both errorful learning methods (self- and other-generated invalid designs) improve near transfer of experimental design principles more than errorless practice, and self-generated deliberate errors yield the best near transfer](deliberate-erring-improves-near-transfer-experimental-design.md) — the general claim this finding bears on, with the studies behind it
 - [Both simulator-based and traditional training significantly improved residents' routine mid-trimester fetal ultrasound performance in a randomized controlled trial](sbme-and-traditional-training-both-improve-obstetric-ultrasound-scores.md) — related
 - [The literature poorly addresses whether simulation-learned obstetric ultrasound skills transfer to clinical practice and are sustained over time](simulation-skill-transfer-to-clinic-poorly-addressed.md) — related
 - [CPR trainees told that errors are part of learning performed chest compressions at least as well a week later as trainees told to avoid errors or told nothing about errors](em-not-detrimental-to-performance.md) — related

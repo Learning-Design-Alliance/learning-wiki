@@ -45,6 +45,8 @@ Bayesian network meta-analysis of practical skills examination scores reported i
 Problems in the article itself, found on checking this page against it: Results text ranks PBL+TBL first on theory, practical skills, interest and efficiency, but the abstract, discussion and conclusion name PBL+CBL as most effective on all of them.
 
 ## Related Claims
+
+- [PBL significantly improves clinical skill scores compared with lecture-based learning in medical education](pbl-improves-clinical-skill-scores-versus-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [For knowledge understanding degree and clinical practice capacity in TACE teaching, PBL combined with CBL ranked best, followed by PBL alone](pbl-cbl-best-knowledge-understanding-practice-capacity-tace.md) — related
 - [In TACE clinical teaching in China, combining PBL and CBL shows more effectiveness than other compared teaching methods across nine measured outcomes](pbl-cbl-combination-most-effective-tace-teaching.md) — related
 - [For questionnaire-rated learning interest and efficiency in TACE teaching, PBL combined with TBL ranked best, followed by PBL combined with CBL, with PBL plus TBL tested in only one study](pbl-tbl-best-learning-interest-efficiency-tace.md) — related

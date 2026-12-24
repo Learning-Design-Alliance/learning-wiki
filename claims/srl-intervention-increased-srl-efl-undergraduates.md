@@ -59,8 +59,9 @@ Bonferroni post-hoc comparisons of SRL in the same quasi-experimental study show
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Extended SRL training programs enhance university students' academic performance, self-reported SRL strategies, and motivation (overall g = .38)](srl-training-university-students-overall-g38.md) — the general claim this finding bears on, with the studies behind it
 - [Engagement decreased significantly in the control group over the academic term during emergency remote teaching](engagement-decreased-control-group-ert-term.md) — related
 - [Self-reported SRL questionnaire scores rose over a five-week goal-setting intervention in all conditions, with no differences between conditions](srl-skills-increase-all-conditions.md) — related
 - [Within the experimental group, motivation and behavior scores rose significantly from pre-test to post-test, while cognition scores did not change significantly](paired-prepost-srl-variables-mixed.md) — related

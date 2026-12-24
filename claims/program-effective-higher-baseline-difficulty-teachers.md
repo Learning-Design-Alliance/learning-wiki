@@ -50,4 +50,4 @@ Exploratory subgroup analysis by median baseline score (< 13 vs >= 13), n = 67 l
 ## Related Claims
 - [Effects of the e-learning program persisted over time on coping difficulty, actual behavior, knowledge of onset timing and probability, and achievement of all program goals](e-learning-program-effects-over-time-teachers.md) — related
 - [A 30-minute video e-learning program significantly reduces elementary schoolteachers' sense of coping difficulty in supporting children of parents with mental illness at one month post-intervention](e-learning-program-reduces-teacher-coping-difficulty.md) — related
-- [Coping versus mastery model benefits depend on task difficulty and observers' prior success](coping-versus-mastery-models-task-difficulty.md) — related
+- [On a fractions task at which they had had few successes, children benefit more from coping models than from mastery models](coping-versus-mastery-models-task-difficulty.md) — related

@@ -43,8 +43,9 @@ Per-session analysis (Table 3, worksheet 10) for the Climate Change topic in the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](pretesting-enhances-learning.md) — the general claim this finding bears on, with the studies behind it
 - [The prequestioning effect was statistically significant in five of ten lecture sessions (d = 0.57 to 1.62) and favored tested concepts in nine of ten](prequestioning-effect-by-session.md) — a broader claim this one bears on
 - [Prequestioning at the end of lecture sessions enhances subsequent test performance on prequestioned versus non-prequestioned concepts in an undergraduate chemistry course (overall d = 2.04)](prequestioning-effect-environmental-chemistry.md) — related
 - [Students reported low confidence and knowledge when answering prequestions, and rated prequestioning less comfortable than retrieval practice (p = .00042)](prequestioning-metacognitive-ratings.md) — related

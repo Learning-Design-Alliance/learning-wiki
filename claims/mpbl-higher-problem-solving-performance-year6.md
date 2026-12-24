@@ -43,8 +43,11 @@ Post-test independent t-test on a sixteen-question problem-solving test administ
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL has a high positive effect on science academic achievement compared to traditional instruction (random-effects g = 1.009)](pbl-high-effect-science-achievement-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
+
+- [PBL is more effective than lecture-based learning for problem-solving and self-learning skills in undergraduate medical education](pbl-superior-problem-solving-self-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Year 6 students taught with the M-PBL method reported significantly higher motivation towards learning mathematics than students taught with conventional methods](mpbl-higher-motivation-year6-mathematics.md) — related
 - [High school students taught with the SSCS model show higher mathematical problem-solving ability than students taught conventionally](sscs-improves-problem-solving-ability.md) — related
 - [Senior secondary students taught Further Mathematics with problem-based learning scored significantly higher on a post-test teacher-made test than students taught with the traditional method](pbl-beats-traditional-method-tmt-further-mathematics.md) — related

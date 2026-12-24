@@ -62,8 +62,9 @@ Same Experiment 1 mediation model; the autonomy contrast (no grade vs. standard 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review reports one experiment with 161 girls in grades 7 to 9 in which intrinsic motivation rose with comments only, and grades alone gave less favourable motivational outcomes than comments](grades-versus-comments-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [In Experiment 1, both the high-grade and no-grade conditions produced higher continuing motivation for the task than the standard-grade condition](high-and-no-grade-raise-continuing-motivation.md) — related
 - [Perceived task autonomy mediated the no-grade condition's higher task interest and continuing motivation for the task relative to standard grading](task-autonomy-mediation-both-motivations.md) — related
 - [Expected tangible rewards reduce later free-choice engagement with a rewarded task, while verbal praise does not](rewards-undermine-intrinsic-motivation.md) — a broader claim this one bears on

@@ -44,16 +44,17 @@ Classroom experiment comparing AI-generated context-personalized vs. standard le
 
 ## Discussion
 
-
 ## Learner Variables
 - [Interest](../learner-variables/interest.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](personalized-problem-contexts-boost-engagement-grades-4-8.md) — the general claim this finding bears on, with the studies behind it
 - [Context-personalized GAI-generated math materials increased primary students' motivation, interest and performance](gai-context-personalized-math-materials-primary-school.md) — possibly the same claim (merge candidate)
 - [Solving context-personalized AI-generated tasks raises intrinsic motivation more than solving standard tasks, with no task-type × group interaction](gai-personalized-tasks-intrinsic-motivation.md) — a narrower finding that bears on this claim
 - [Solving context-personalized AI-generated tasks raises interest more than solving standard tasks](gai-personalized-tasks-interest.md) — a narrower finding that bears on this claim
 - [Using the AI chatbot ADA significantly enhances ninth-graders' situational interest in mathematics compared with conventional differentiation materials](ada-significantly-raises-situational-interest.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Across 11 CORI studies, mean effect sizes ranged from 0.49 for self-efficacy to 1.20 for intrinsic motivation, generally exceeding average motivation-intervention effects](cori-meta-analysis-mean-effect-sizes.md) — related
 - [Performance benefits of UVIs may be limited to the perceived-useful content unless usefulness generalizes or interest develops](uvi-performance-benefits-context-limited.md) — related
 - [Learning with AI-generated explanations raises situational interest compared with textbook materials](ai-explanations-raise-situational-interest.md) — related

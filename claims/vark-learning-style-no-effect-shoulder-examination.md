@@ -43,13 +43,14 @@ Model comparison in the trial: a mixed effects model with Intervention Group and
 
 ## Discussion
 
-
 ## Learner Variables
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — predictor: learners reporting different styles differed here; not a test of matching instruction to style
 
 ## Related Claims
+
+- [Correlational meta-analyses of learning styles and achievement average r = 0.24 but do not test or support the matching hypothesis](learning-style-achievement-correlations-r24.md) — the general claim this finding bears on, with the studies behind it
 - [Training modality had a large main effect on shoulder examination scores among naive medical students (η2 = .449)](group-main-effect-shoulder-examination-scores.md) — related
-- [Aligning instructional modality with learner-stated VARK preference does not significantly improve short-term learning gains](preference-alignment-no-significant-learning-gains.md) — a broader claim this one bears on
+- [In 37 graduate students taught in several modalities, knowledge did not change reliably from pre-test to post-test, and alignment with stated VARK preference did not reliably predict gains](preference-alignment-no-significant-learning-gains.md) — a broader claim this one bears on
 - [Exploratory subgroup analyses suggest modality-matched Visual and Kinesthetic learners showed marginal, uncorrected performance improvements](modality-matched-subgroup-marginal-improvements.md) — related
 - [Statistically significant item-level OSCE gains occur in shoulder and elbow palpation, shoulder active and passive range of motion, patient comfort, and examination organisation after a near-peer tutorial](near-peer-tutorial-significant-osce-item-gains.md) — related
 - [Matching instruction (audiobook vs. e-text) to learners' auditory or visual word style preference does not improve immediate comprehension](style-instruction-match-no-comprehension-benefit.md) — a broader claim this one bears on

@@ -63,8 +63,9 @@ Same experiment's topic main effect on create question generation: more question
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Explicit training in constraint-seeking questions showed only moderate, non-generalizing benefits, whereas prompting explanation supports better question asking](question-asking-interventions-mixed-success.md) — the general claim this finding bears on, with the studies behind it
 - [Explaining and teaching both improve basic comprehension relative to notetaking, but do not differ from each other](explaining-teaching-improve-comprehension-over-notetaking.md) — related
 - [Teaching (writing a verbatim lecture script) produces better create question generation than explaining (writing a textbook explanation)](teaching-beats-explaining-question-generation.md) — a narrower finding that bears on this claim
 - [Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here](generative-processing-improves-learning.md) — a broader claim this one bears on

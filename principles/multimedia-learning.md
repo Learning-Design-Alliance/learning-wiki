@@ -27,7 +27,7 @@ sources:
 # Multimedia Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 149 claims (69 for, 76 mixed, 4 against) · 158 studies (108 causal, 19 review, 16 quant-synthesis, 7 associational, 5 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 59 of 158 report an effect size · 116 claims rest on one study
+> **Evidence** · 152 claims (71 for, 77 mixed, 4 against) · 163 studies (109 causal, 20 review, 19 quant-synthesis, 7 associational, 5 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 61 of 163 report an effect size · 118 claims rest on one study
 
 ## Conditional relationship
 
@@ -101,7 +101,7 @@ Retain learners, assignment, materials, pacing, comparator, instrument and horiz
 
 Each question below links a general claim that gathers the studies behind it into one table, one row per distinct study, with each study's design and effect as recorded and no averaged verdict (`eval/synthesis/multimedia-learning.json`, `scripts/synthesize_claim.py`). The count is of distinct studies across the claim and the narrower claims that bear on it.
 
-- Do words with a relevant picture beat words alone? [Multimedia Principle Improves Learning](../claims/multimedia-principle-improves-learning.md) [+S]: 8 distinct studies.
+- Do words with a relevant picture beat words alone? [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](../claims/multimedia-principle-improves-learning.md) [+S]: 8 distinct studies.
 - How much do the design principles add, and when do they matter most? [Multimedia design principles improve learning by g = 0.38 on average across the 11 largest reviews, an effect the authors call moderate, with large differences between principles](../claims/multimedia-design-principles-improve-learning-overall.md) [~M]: 2 distinct studies.
 - Should words sit next to, and arrive with, the picture they describe? [Split Attention Effect Degrades Learning](../claims/split-attention-effect-degrades-learning.md) [+M]: 5 distinct studies.
 - Should the words be spoken or printed? [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](../claims/modality-effect-narration-over-text.md) [~S]: 7 distinct studies.
@@ -110,6 +110,10 @@ Each question below links a general claim that gathers the studies behind it int
 - Should continuous presentations be segmented, and does learner control of pace help? [Segmenting multimedia instruction into learner-paced segments improves retention and transfer performance with small-to-medium effects](../claims/segmenting-improves-multimedia-learning.md) [+M]: 4 distinct studies.
 - Animation or a static picture? [Animation beats static pictures for identifying motions](../claims/animation-beats-static-pictures-for-identifying-motions.md) [+M] against [a single picture beats animation for spatial arrangements](../claims/single-picture-beats-animation-for-spatial-arrangements.md) [~M] (one experiment), with [a small overall animation advantage](../claims/animation-small-overall-advantage-over-static-graphics.md) [~M] (one meta-analysis). Not yet gathered into a synthesis table.
 - Does an added picture help when it has no stated job? [Instructional visuals did not affect test performance](../claims/instructional-visuals-no-effect-test-performance-or-test-explain-accuracy.md) [-M] and [related decorative pictures did not affect transfer](../claims/related-decorative-pictures-no-transfer-effect.md) [~M]: two studies, not yet gathered into a synthesis table.
+- *Do cues that highlight the essential material improve learning?* [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](../claims/signaling-improves-learning.md) [+M]
+- *Does showing the instructor on screen improve learning from a video?* [On-screen instructor presence does not reliably improve learning performance, retention, or transfer](../claims/instructor-presence-cognitive-outcomes-inconclusive.md) [~W]
+- *Does learning from video beat the lesson, text or slides it replaces?* [Replacing existing teaching with video produces small improvements in student learning in higher education (g = 0.28)](../claims/video-replacement-small-learning-benefit.md) [+M]
+- *Do glosses with a picture or video teach more than text-only glosses in second-language reading?* [Multiple (text+visual) hypertext glosses have a large, positive effect on L2 vocabulary acquisition compared with single (text-only) glosses](../claims/multiple-glosses-large-positive-effect-l2-vocabulary.md) [+M]
 
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-01 (maintainer's decision). Reread 2026-10-19 (wave 2): of the 38 bullets then here and in a linker-added "## Claims" section, 29 claims were worked into the model above (the default design, situation rows, the observation table, the evidence and qualifications, the evidence-by-question list); the nine below stay with a note. -->
@@ -125,7 +129,7 @@ Claims linked to this page later go here until they are read against the model. 
 - [Adding theory annotations to a video model yields no statistically significant additional skill benefit over the same unannotated model](../claims/theory-annotation-no-extra-skill-benefit.md) [~W] — read 2026-10-19: a pre-registered trial of video modelling of a teaching skill (58 trainees); video modelling is scoped out, though the null for added explanatory text is consistent with the coherence row.
 - [Matching modality by conveying complementary information through auditory and visual channels increases retention, transfer, and engagement](../claims/modality-matching-complementary-channels-video.md) [+W] — read 2026-10-19: a practice essay reporting Mayer and Moreno second-hand; the modality and picture rows rest on the primary claims.
 - [Guo et al. found engagement depends on video production style: short videos, talking heads on slides, Khan-style drawing more engaging than slides or coding, classroom recording weak online](../claims/guo-video-style-engagement-findings.md) [+W]
-- [Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall](../claims/human-embodiment-video-presence-effects.md) [~W]
+- [Showing the instructor in a video made no reliable difference to learning in most studies, though one small study with very short lectures found higher scores, and learners preferred human to robot presenters](../claims/human-embodiment-video-presence-effects.md) [~W]
 - [MOOC video styles cluster by discipline: humanities/arts favor speaker-centric, science/engineering favor board-centric](../claims/mooc-video-styles-discipline-clusters.md) [+W]
 - [Screencast design findings: static vs. dynamic screen movement, explicit vs. implicit narration, and handwriting preferred though typefaces judged more legible](../claims/screencast-design-movement-narration-handwriting.md) [+W]
 - [Instructional videos and AI chatbots show complementary rather than redundant functions for science learning](../claims/videos-and-ai-chatbots-complementary-functions.md) [+W]
@@ -219,7 +223,7 @@ A learning-phase preference, immediate recall, explanation of a mechanism, delay
 - [Labeling improves undergraduates' learning about posterior probability from a text-and-table lesson](../claims/labeling-improves-posterior-probability-learning.md) [~W]
 - [A 9th-grade class that also made computer-assisted Roundhouse Diagrams scored higher on a Force and Motion multiple-choice test than a class taught with Context-Based Learning alone](../claims/roundhouse-diagrams-higher-achievement-test-posttest.md) [+W]
 - [Pre-test to post-test gains in learning preposition senses did not differ significantly between planar still-image and animated stereo-image glosses](../claims/no-interaction-image-type-test-occasion.md) [~W]
-- [The multimedia group's adjusted post-test mean (21.01) exceeded the teacher-centred group's (15.07)](../claims/mbio-post-mean-21-vs-15.md) [+W]
+- [The multimedia group's adjusted post-test mean (21.01) exceeded the teacher-centred group's (15.07)](../claims/mbio-higher-achievement-than-tcbio.md) [+W]
 - [Pupils using the audio-and-image (AI) mode significantly outperformed pupils using the audio-image-text (AIT) mode on the music theory post-test](../claims/ai-mode-outperformed-ait-mode-music-theory.md) [+W]
 - [Animation-with-text CAI did not significantly outperform lecture method on solid geometry achievement](../claims/at-cai-not-significant-vs-lecture.md) [~W]
 - [Static and dynamic graphics led to similar gains in children's knowledge of water molecules from a multimedia science lesson](../claims/static-dynamic-graphics-equivalent-gains.md) [~W]
@@ -386,7 +390,7 @@ The article argues that instructional video is one pillar of pedagogical design 
 ### Claims
 
 - [Guo et al. found engagement depends on video production style: short videos, talking heads on slides, Khan-style drawing more engaging than slides or coding, classroom recording weak online](../claims/guo-video-style-engagement-findings.md) [+W]
-- [Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall](../claims/human-embodiment-video-presence-effects.md) [+W]
+- [Showing the instructor in a video made no reliable difference to learning in most studies, though one small study with very short lectures found higher scores, and learners preferred human to robot presenters](../claims/human-embodiment-video-presence-effects.md) [+W]
 - [MOOC video styles cluster by discipline: humanities/arts favor speaker-centric, science/engineering favor board-centric](../claims/mooc-video-styles-discipline-clusters.md) [+W]
 - [Screencast design findings: static vs. dynamic screen movement, explicit vs. implicit narration, and handwriting preferred though typefaces judged more legible](../claims/screencast-design-movement-narration-handwriting.md) [+W]
 - [Instructional videos and AI chatbots show complementary rather than redundant functions for science learning](../claims/videos-and-ai-chatbots-complementary-functions.md) [+W]

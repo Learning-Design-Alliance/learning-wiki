@@ -64,6 +64,8 @@ Same within-group paired analysis for females (n = 12 human, 13 AI); the article
 Problems in the article itself, found on checking this page against it: Group sizes conflict: the text gives AI n = 41 and instructor n = 40, while Tables 2 and 3 give AI n = 40 and instructor n = 41; the article also calls the women's before-after change both significant (p = 0.013) and not significant.
 
 ## Related Claims
+
+- [Students' argumentative essay quality improves substantially from initial to revised drafts regardless of feedback source](essay-quality-improves-from-initial-to-revised.md) — the general claim this finding bears on, with the studies behind it
 - [No gender differences within feedback modalities at baseline or post-feedback, but the instructor advantage on the exam holds within each gender](no-gender-differences-baseline-post-feedback-exam-holds.md) — related
 - [Revised accessibility-audit assignment scores did not differ significantly between students given AI-generated and instructor feedback](ai-feedback-comparable-short-term-accessibility-assignment.md) — related
 - [Test-takers rate LLM-generated feedback as persuasive and useful as human instructor feedback (Wilcoxon signed-rank tests show no significant difference)](llm-feedback-rated-equal-to-human-feedback.md) — related

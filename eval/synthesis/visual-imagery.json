@@ -25,6 +25,14 @@
         [
           "spelling-mastery-significant-vs-visual-imagery",
           "-"
+        ],
+        [
+          "imagery-instructions-improve-paired-associate-recall",
+          "+"
+        ],
+        [
+          "strategy-training-improves-recognition-performance",
+          "+"
         ]
       ]
     },
@@ -58,6 +66,54 @@
         ],
         [
           "graphic-organizers-support-novice-comprehension",
+          "~"
+        ],
+        [
+          "generative-processing-principles-mayer-2008",
+          "+"
+        ],
+        [
+          "congruent-pictures-with-text-facilitate-comprehension",
+          "+"
+        ],
+        [
+          "diagrams-with-text-improved-mental-models",
+          "+"
+        ],
+        [
+          "dual-coding-elucidation-improves-lexical-error-awareness",
+          "+"
+        ],
+        [
+          "labeled-illustrations-transfer-not-recognition-exp1",
+          "~"
+        ],
+        [
+          "visualizing-support-facilitates-explaining",
+          "+"
+        ],
+        [
+          "sketching-animation-best-understanding-photograph-worst",
+          "~"
+        ],
+        [
+          "instructional-visuals-no-effect-test-performance-or-test-explain-accuracy",
+          "-"
+        ],
+        [
+          "provided-visuals-crutch-no-transfer-advantage",
+          "~"
+        ],
+        [
+          "no-diagram-effect-inference-questions-exp1",
+          "-"
+        ],
+        [
+          "genai-inline-images-slight-gain-high-variability",
+          "~"
+        ],
+        [
+          "graphic-novels-improve-literary-device-comprehension",
           "~"
         ]
       ]

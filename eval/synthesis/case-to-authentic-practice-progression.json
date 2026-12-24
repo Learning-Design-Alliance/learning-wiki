@@ -1,0 +1,90 @@
+{
+  "principle": "patterns/case-to-authentic-practice-progression",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "no-sequence-superior-post-intervention",
+      "question": "Does it matter whether learners meet the simulation before or after the teaching that goes with it?",
+      "members": [
+        [
+          "nrp-final-scores-no-order-difference",
+          "+"
+        ],
+        [
+          "otoscopy-simulator-sequence-no-knowledge-difference",
+          "+"
+        ],
+        [
+          "nrp-junior-trainees-sequence-dependent-gains",
+          "~"
+        ],
+        [
+          "simulation-first-better-final-exam-pain-medicine",
+          "-"
+        ],
+        [
+          "text-before-simulated-patient-order-higher-delayed-accuracy",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "simulation-cbl-higher-hands-on-cpr-scores-pediatric-interns",
+      "question": "Does combining cases with simulated practice build clinical skill better than conventional teaching?",
+      "members": [
+        [
+          "cbl-ss-higher-clinical-skills-nursing-interns",
+          "+"
+        ],
+        [
+          "hybrid-cbl-sst-higher-segue-communication-than-lbl",
+          "+"
+        ],
+        [
+          "scenario-simulation-improves-doctor-patient-communication",
+          "+"
+        ],
+        [
+          "integrated-simulation-clinical-practice-no-score-difference",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "case-scenario-simulation-higher-cpr-theoretical-scores",
+      "question": "Does teaching through cases joined to simulation or clinical pathways raise written exam scores over conventional teaching?",
+      "members": [
+        [
+          "clinical-pathway-cbt-higher-theoretical-scores",
+          "+"
+        ],
+        [
+          "hybrid-cbl-sst-no-difference-theoretical-knowledge",
+          "-"
+        ],
+        [
+          "integrated-simulation-clinical-practice-no-score-difference",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "blended-simulation-versus-simulation-alone-mixed",
+      "question": "Does adding other teaching to simulation practice beat simulation alone?",
+      "members": [
+        [
+          "multimodal-active-learning-no-better-composite-cvc",
+          "+"
+        ],
+        [
+          "combined-training-no-benefit-simulator-alone-sufficient",
+          "+"
+        ],
+        [
+          "combined-training-higher-second-theoretical-scores",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

@@ -62,8 +62,9 @@ Tests of between-subject effects in the same pedagogical experiment show the int
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An article on STEAM teaching cites, through another paper, a meta-analysis of 30 studies (Hartzler, 2000) as evidence that integrated instruction raises student achievement, and gives no effect size](hartzler-2000-meta-analysis-integrated-instruction-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Classes taught mathematics with fine art outscored traditionally taught classes most on powers and least on perimeter, a topic the author notes is already visual](art-integration-effect-varies-by-topic-visuality.md) — related
 - [Students successful in fine art (previous-year mark of 5) who received art-integrated mathematics instruction outperformed equally successful fine art students taught traditionally on all four tests](fine-art-successful-students-benefit-most.md) — a narrower finding that bears on this claim
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related

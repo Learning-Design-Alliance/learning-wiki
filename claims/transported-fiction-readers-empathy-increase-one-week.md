@@ -62,8 +62,9 @@ Simple-slopes analysis of the Study 1 interaction: the transportation-empathy re
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reading fiction gives at most a very small gain on theory-of-mind and social-cognition tasks, and the single-passage literary-fiction effect did not replicate](reading-literary-fiction-improves-theory-of-mind.md) — the general claim this finding bears on, with the studies behind it
 - [Saramago Fiction Transportation Empathy Replication](saramago-fiction-transportation-empathy-replication.md)
 - [Low Transportation Fiction Readers Empathy Decrease](low-transportation-fiction-readers-empathy-decrease.md)
 - [No Immediate Fiction Transportation Empathy Effect](no-immediate-fiction-transportation-empathy-effect.md)

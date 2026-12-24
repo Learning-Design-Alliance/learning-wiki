@@ -43,11 +43,12 @@ Group comparison of 0-10 perception scales (Table 4); stress during simulation d
 
 ## Discussion
 
-
 ## Learner Variables
 - [Affect Regulation](../learner-variables/affect-regulation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [In a systematic review of 20 healthcare simulation studies, 11 found poorer performance under stress, eight found no significant difference and one found better performance](high-stress-simulation-impairs-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Clinical level of experience does not correlate with performance on rare pediatric emergency procedures after simulation training.](experience-does-not-predict-pediatric-skill-retention.md) — related
 - [Psychological stress response is negatively correlated with confidence levels, with no association between stress response and performance score](psychological-stress-negatively-correlated-with-confidence-no-performance-association.md) — related
 - [The recently trained group was slower on key procedural steps than all other groups, taking longer for bag-mask ventilation and pulse checking.](recently-trained-group-slower-on-procedural-steps.md) — related

@@ -62,8 +62,9 @@ Multilevel model results for the comparison group of 263 noneducation/nonscience
 
 ## Discussion
 
-
 ## Related Claims
+
+- [IBSE has a demonstrably positive impact on the affective dimensions of learning (systematic review of studies published 2015–2025)](review-ibse-positive-impact-affective-dimensions.md) — the general claim this finding bears on, with the studies behind it
 - [Preservice elementary teachers in inquiry-based science content courses significantly increased their science confidence over two semesters](hos-inquiry-increases-science-confidence.md) — related
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [The review attributes implementation-strategies effectiveness to experiential, interactive, and patient-centered learning methods alongside traditional lectures](interactive-patient-centered-methods-attributed-effectiveness.md) — related

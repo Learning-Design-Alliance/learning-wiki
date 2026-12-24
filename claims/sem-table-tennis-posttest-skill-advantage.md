@@ -44,8 +44,9 @@ Independent-samples t-tests compared post-test scores of two intact first-year h
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Sport Education and Traditional Teaching both increase students' learning outcomes, but higher values are observed when Sport Education is implemented](sport-education-higher-learning-gains-than-traditional-teaching.md) — the general claim this finding bears on, with the studies behind it
 - [Within the Sport Education Model group, skills, sport motivation, and social adaptation all improved significantly from pretest to posttest](sem-within-group-gains-all-outcomes.md) — related
 - [After game-based tennis teaching, the experimental group reported higher motivation than the control group on a questionnaire, most clearly for active input (introjected regulation)](sports-gamification-eg-motivation-better-than-cg.md) — related
 - [In the traditionally taught control group, forehand and backhand drive scores rose significantly over the course, while serve and footwork were reported as not changing significantly](cg-skills-prepost-selective-improvement.md) — related

@@ -42,6 +42,19 @@ Repeated-measures ANOVA (Treatment × Grade × Time × Dimension) on CSTM scores
 
 > "The interaction between Treatment and Time (see Figure 6) indicates that, while both groups showed improvement from pre- to post-teaching, the experimental group's improvement was greater than that of the control group."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do children learn thinking and mathematics skills better when an adult mediates the task than when they practise unaided?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (4 causal), `q2`–`q3`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Tzuriel 2026](https://doi.org/10.1111/bjep.70059) | q3 · causal · r2 | i? | this claim |
+| Nicoleta Laura Popa 2015 | q2 · causal · r1 | i?; i3 | [A preparatory-grade class taught with dynamic assessment for eight weeks scored higher on ](dynamic-assessment-improves-elementary-math-achievement.md) (supports) |
+| [Zbainos D and Tziona A 2019](https://doi.org/10.3389/fpsyg.2019.00733) | q2 · causal · r1 | i? | [Mediation in dynamic assessment significantly improved the DA group's creative potential o](da-mediation-improves-epoc-creative-potential.md) (supports) |
+| [Tzuriel D 2022](https://doi.org/10.3389/feduc.2022.885170) | q3 · causal · r2 | i1; i? | [Self-regulation moderated math gains — only low-self-regulation children improved after me](nins-predicts-math-low-sr-gains.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -63,8 +63,9 @@ Student survey challenge-seeking item (binary choice of easy vs. hard extra-cred
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Iterative generate-then-refine with multi-axis critiques raises the share of generated simulations that pass all of the system's own critiques from 3.5% after first generation to 69.3% after 10 improvement rounds](generate-then-refine-raises-usable-simulations-3-5-to-69-3.md) — the general claim this finding bears on, with the studies behind it
 - [GPT-4 reframings of unsupportive teacher utterances are rated as more growth mindset supportive than the original utterances across all survey dimensions](gpt4-reframings-outperform-original-utterances.md) — related
 - [Teachers and students rated GPT-4's reframings of unsupportive teacher utterances better than two expert teachers' reframings, and students were more likely to say they would choose a harder assignment](model-reframings-beat-expert-teacher-reframings.md) — related
 - [About 22.8% of task-related teacher utterances in the elementary math transcripts contained unsupportive language](high-rate-unsupportive-language-transcripts.md) — related

@@ -1,0 +1,720 @@
+# De Mol et al. (2024): a mastery-learning curriculum in chest tube insertion against usual
+# residency, 17 junior residents, Ghent. Small randomised controlled trial on simulators only.
+#
+# Read from the authors' accepted manuscript in Ghent University's repository, not the journal's layout.
+# The means are per protocol (8 residents per group); one resident of the trained group could not
+# attend the training and counts only in the intention-to-treat analysis, where the interaction is
+# not significant (p = .06). The groups were tested at different times. The article prints no
+# effect size. SDs for two of the trained group's scores differ by 0.1 to 0.3 between passages.
+
+schema_version: 2
+study:
+  key: de-mol-2024
+  citation: De Mol, L., Van Herzeele, I., Van de Voorde, P., Vanommeslaeghe, H., Konge, L., Desender,
+    L., & Willaert, W. (2024). A structured simulation-based mastery learning curriculum in chest tube
+    insertion results in superior skills compared to traditional training programs. World Journal of Surgery,
+    49(1), 89–97.
+  doi: "10.1002/wjs.12439"
+  design:
+    family: randomized-controlled-trial
+    design_detail: Two-group randomised controlled trial with baseline and summative tests. Residents
+      were allocated by an electronic randomisation platform after a baseline test, a theoretical module
+      and a passed knowledge test. Analysed by intention to treat and per protocol. Recordings were scored
+      by blinded raters.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: "2026-12-24"
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+appears_in:
+- claim: simulation-based-education-with-deliberate-practice-improves-clinical-outcomes
+  bearing: supports
+  anchor: de-mol-et-al-2024
+evidence_base:
+  unit: participants
+  size:
+    value: 17
+    unit: participants
+  additional_sizes:
+  - value: 8
+    unit: participants
+    note: residents in each group in the per-protocol results (8/8 and 1/8 are the printed pass counts)
+  population:
+    description: Junior residents in emergency medicine (first postgraduate year), surgery (first year)
+      and pulmonology (fourth year) who had never performed a blunt chest tube insertion; 5 men and 12
+      women.
+    age_or_stage: Postgraduate medical residents
+    age: unreported
+  context:
+    setting: Center for Training and Research in Anatomical Sciences, Ghent University; simulators only,
+      no patients.
+    country: Belgium
+  arms:
+  - id: mastery-curriculum
+    description: After the shared theoretical module, coached practice of chest tube insertion on a porcine
+      rib with direct formative feedback from two experts, whole or by step, until a complete insertion
+      scored at least 44/68.
+    size:
+      value: 8
+      unit: participants
+    elements:
+    - term: deliberate practice
+      anchors:
+      - principles/deliberate-practice
+    - term: mastery learning to a preset standard
+      anchors:
+      - elements/mastery-learning
+      - principles/mastery-learning
+    - term: simulation-based training
+      anchors:
+      - elements/simulation
+    dose:
+      amount: 90
+      unit: minutes
+      detail: about 90 minutes of practice; all passed without remediation
+  - id: usual-residency
+    description: The same theoretical module, then the usual residency programme with relevant literature
+      and no chance to practise chest tube insertion deliberately. Reported no clinical exposure to the
+      procedure between the tests.
+    size:
+      value: 8
+      unit: participants
+comparisons:
+- id: curriculum-vs-usual
+  kind: between-groups
+  index_arm: mastery-curriculum
+  reference_arm: usual-residency
+  description: Mastery curriculum against usual residency with reading.
+- id: trained-pre-post
+  kind: within-subject-baseline
+  index_arm: mastery-curriculum
+  description: Trained group, summative against baseline.
+- id: control-pre-post
+  kind: within-subject-baseline
+  index_arm: usual-residency
+  description: Control group, summative against baseline.
+- id: all-pre-post
+  kind: within-subject-baseline
+  index_arm:
+  - mastery-curriculum
+  - usual-residency
+  description: Both groups together, summative against baseline.
+- id: module-pre-post
+  kind: within-subject-baseline
+  index_arm:
+  - mastery-curriculum
+  - usual-residency
+  description: All residents, after against before the shared theoretical module.
+- id: rib-vs-body
+  kind: other
+  index_arm: mastery-curriculum
+  reference_arm: mastery-curriculum
+  description: The trained group's end-of-training score on the porcine rib against its summative score
+    on the Thiel body.
+- id: scoring
+  kind: none
+  description: Properties of the rating scale; no contrast.
+observations:
+- id: skill-interaction-per-protocol
+  sample:
+    value: 16
+    unit: participants
+  comparison_ref: curriculum-vs-usual
+  outcome:
+    construct: Technical skill in blunt chest tube insertion
+    source_language: technical skills
+    measure: One insertion on a Thiel embalmed body, video scored by blinded raters with the 17-item ACTION
+      rating scale
+    scale: ACTION score, 0-68
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: summative assessment, the week after the training sessions for the trained group and later
+      for the control group
+  result:
+    measure_type: other
+    statistic: F(1,14) = 6.21
+    p_value: ".026"
+    model: Mixed-model repeated measures ANOVA, group by procedure (baseline, summative), rater as a further
+      within factor; per protocol
+    interpretation: "Significant: the trained group gained more."
+    note: The abstract prints F(1,14) = 6.2.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "The two groups were not tested at the same time: 25 September to 6 October 2023\
+    \ (trained) and 22 November to 28 December 2023 (control). Per protocol leaves out one trained-group\
+    \ resident who could not attend the training."
+  source_quote: Using PP analysis, a significant interaction effect for Group*Procedure (F(1,14)=6.21,
+    p=0.026) was observed.
+  source_location: Results, Analysis of technical skills assessment scores
+- id: skill-interaction-intention-to-treat
+  sample:
+    value: 17
+    unit: participants
+  comparison_ref: curriculum-vs-usual
+  outcome:
+    construct: Technical skill in blunt chest tube insertion
+    source_language: technical skills
+    measure: One insertion on a Thiel embalmed body, video scored by blinded raters with the 17-item ACTION
+      rating scale
+    scale: ACTION score, 0-68
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: summative assessment, the week after the training sessions for the trained group and later
+      for the control group
+  result:
+    measure_type: other
+    statistic: F(1,15) = 4.3
+    p_value: ".06"
+    model: Mixed-model repeated measures ANOVA, group by procedure (baseline, summative), rater as a further
+      within factor; intention to treat
+    interpretation: Not significant.
+    note: "Main effects in the same model: group F(1,15) = 9.63, p = .007; procedure F(1,15) = 112.82,\
+      \ p < .001."
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "The two groups were not tested at the same time: 25 September to 6 October 2023\
+    \ (trained) and 22 November to 28 December 2023 (control)."
+  source_quote: using ITT showed no significant interaction effect for Group*Procedure (F(1,15)=4.3, p=0.06)
+  source_location: Results, Analysis of technical skills assessment scores
+- id: skill-summative-contrast
+  sample:
+    value: 16
+    unit: participants
+  comparison_ref: curriculum-vs-usual
+  outcome:
+    construct: Technical skill in blunt chest tube insertion
+    source_language: technical skills
+    measure: One insertion on a Thiel embalmed body, video scored by blinded raters with the 17-item ACTION
+      rating scale
+    scale: ACTION score, 0-68
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: summative assessment, the week after the training sessions for the trained group and later
+      for the control group
+  result:
+    measure_type: other
+    p_value: "<.001"
+    model: Bonferroni-corrected post-hoc comparison, per protocol
+    descriptives: mastery curriculum 57.6 ± 5.7 vs usual residency 43.6 ± 8.1
+    interpretation: The trained group scored higher.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "The two groups were not tested at the same time: 25 September to 6 October 2023\
+    \ (trained) and 22 November to 28 December 2023 (control). No difference with an interval, and no\
+    \ standardised effect, is printed."
+  source_quote: the control group scored significantly lower at summative assessment (43.6±8.1 vs. 57.6±5.7,
+    p<0.001)
+  source_location: Results, Analysis of technical skills assessment scores
+- id: skill-gain-trained
+  sample:
+    value: 8
+    unit: participants
+  comparison_ref: trained-pre-post
+  outcome:
+    construct: Technical skill in blunt chest tube insertion
+    source_language: technical skills
+    measure: One insertion on a Thiel embalmed body, video scored by blinded raters with the 17-item ACTION
+      rating scale
+    scale: ACTION score, 0-68
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: summative assessment, the week after the training sessions for the trained group and later
+      for the control group
+  result:
+    measure_type: other
+    p_value: "<.001"
+    model: Bonferroni-corrected post-hoc comparison, per protocol
+    descriptives: "33.2 ± 7.7 to 57.6 ± 5.7"
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: both the control (28.0±8.2 vs. 43.6±8.1, p<0.001) and the intervention group (33.2±7.7
+    vs. 57.6±5.7, p<0.001) significantly increased their scores
+  source_location: Results, Analysis of technical skills assessment scores
+- id: skill-gain-control
+  sample:
+    value: 8
+    unit: participants
+  comparison_ref: control-pre-post
+  outcome:
+    construct: Technical skill in blunt chest tube insertion
+    source_language: technical skills
+    measure: One insertion on a Thiel embalmed body, video scored by blinded raters with the 17-item ACTION
+      rating scale
+    scale: ACTION score, 0-68
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: summative assessment, the week after the training sessions for the trained group and later
+      for the control group
+  result:
+    measure_type: other
+    p_value: "<.001"
+    model: Bonferroni-corrected post-hoc comparison, per protocol
+    descriptives: "28.0 ± 8.2 to 43.6 ± 8.1"
+    interpretation: The control group improved too, although it reported no clinical exposure to chest
+      tube insertion between the tests.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: both the control (28.0±8.2 vs. 43.6±8.1, p<0.001) and the intervention group (33.2±7.7
+    vs. 57.6±5.7, p<0.001) significantly increased their scores
+  source_location: Results, Analysis of technical skills assessment scores
+- id: skill-mean-baseline-mastery-curriculum
+  sample:
+    value: 8
+    unit: participants
+  arm_ref: mastery-curriculum
+  outcome:
+    construct: Technical skill in blunt chest tube insertion
+    source_language: technical skills
+    measure: One insertion on a Thiel embalmed body, video scored by blinded raters with the 17-item ACTION
+      rating scale
+    scale: ACTION score, 0-68
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: baseline, before the theoretical module and randomisation
+  result:
+    measure_type: mean
+    estimate: 33.2
+    sd: 7.7
+    unit: ACTION points out of 68
+    note: Per protocol. The methods say scores are given as mean ± SD.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: both the control (28.0±8.2 vs. 43.6±8.1, p<0.001) and the intervention group (33.2±7.7
+    vs. 57.6±5.7, p<0.001) significantly increased their scores
+  source_location: Results, Analysis of technical skills assessment scores
+- id: skill-mean-baseline-usual-residency
+  sample:
+    value: 8
+    unit: participants
+  arm_ref: usual-residency
+  outcome:
+    construct: Technical skill in blunt chest tube insertion
+    source_language: technical skills
+    measure: One insertion on a Thiel embalmed body, video scored by blinded raters with the 17-item ACTION
+      rating scale
+    scale: ACTION score, 0-68
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: baseline, before the theoretical module and randomisation
+  result:
+    measure_type: mean
+    estimate: 28.0
+    sd: 8.2
+    unit: ACTION points out of 68
+    note: Per protocol. The methods say scores are given as mean ± SD.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: both the control (28.0±8.2 vs. 43.6±8.1, p<0.001) and the intervention group (33.2±7.7
+    vs. 57.6±5.7, p<0.001) significantly increased their scores
+  source_location: Results, Analysis of technical skills assessment scores
+- id: skill-mean-summative-mastery-curriculum
+  sample:
+    value: 8
+    unit: participants
+  arm_ref: mastery-curriculum
+  outcome:
+    construct: Technical skill in blunt chest tube insertion
+    source_language: technical skills
+    measure: One insertion on a Thiel embalmed body, video scored by blinded raters with the 17-item ACTION
+      rating scale
+    scale: ACTION score, 0-68
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: summative assessment, the week after the training sessions for the trained group and later
+      for the control group
+  result:
+    measure_type: mean
+    estimate: 57.6
+    sd: 5.7
+    unit: ACTION points out of 68
+    note: Per protocol. The methods say scores are given as mean ± SD.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the control group scored significantly lower at summative assessment (43.6±8.1 vs. 57.6±5.7,
+    p<0.001)
+  source_location: Results, Analysis of technical skills assessment scores
+- id: skill-mean-summative-usual-residency
+  sample:
+    value: 8
+    unit: participants
+  arm_ref: usual-residency
+  outcome:
+    construct: Technical skill in blunt chest tube insertion
+    source_language: technical skills
+    measure: One insertion on a Thiel embalmed body, video scored by blinded raters with the 17-item ACTION
+      rating scale
+    scale: ACTION score, 0-68
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: summative assessment, the week after the training sessions for the trained group and later
+      for the control group
+  result:
+    measure_type: mean
+    estimate: 43.6
+    sd: 8.1
+    unit: ACTION points out of 68
+    note: Per protocol. The methods say scores are given as mean ± SD.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the control group scored significantly lower at summative assessment (43.6±8.1 vs. 57.6±5.7,
+    p<0.001)
+  source_location: Results, Analysis of technical skills assessment scores
+- id: pass-rate-mastery-curriculum
+  sample:
+    value: 8
+    unit: participants
+  arm_ref: mastery-curriculum
+  outcome:
+    construct: Reaching the pass standard for chest tube insertion
+    source_language: achieved the pass/fail score
+    measure: One insertion on a Thiel embalmed body, video scored by blinded raters with the 17-item ACTION
+      rating scale
+    scale: percent of residents scoring at least 47/68
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: summative assessment, the week after the training sessions for the trained group and later
+      for the control group
+  result:
+    measure_type: probability
+    estimate: 100
+    unit: percent of residents (8/8)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: All participants in the intervention group (100% (8/8)) and 13% (1/8) of the control group
+    achieved the pass/fail score.
+  source_location: Results, Analysis of technical skills assessment scores
+- id: pass-rate-usual-residency
+  sample:
+    value: 8
+    unit: participants
+  arm_ref: usual-residency
+  outcome:
+    construct: Reaching the pass standard for chest tube insertion
+    source_language: achieved the pass/fail score
+    measure: One insertion on a Thiel embalmed body, video scored by blinded raters with the 17-item ACTION
+      rating scale
+    scale: percent of residents scoring at least 47/68
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: summative assessment, the week after the training sessions for the trained group and later
+      for the control group
+  result:
+    measure_type: probability
+    estimate: 13
+    unit: percent of residents (1/8)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: No test of the difference in pass rates is printed.
+  source_quote: All participants in the intervention group (100% (8/8)) and 13% (1/8) of the control group
+    achieved the pass/fail score.
+  source_location: Results, Analysis of technical skills assessment scores
+- id: transfer-rib-to-body
+  sample:
+    value: 8
+    unit: participants
+  comparison_ref: rib-vs-body
+  outcome:
+    construct: Carry-over of skill from the training model to the test model
+    source_language: technical skills
+    measure: One insertion on a Thiel embalmed body, video scored by blinded raters with the 17-item ACTION
+      rating scale
+    scale: ACTION score, 0-68
+    direction: contextual
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: summative assessment, the week after the training sessions for the trained group and later
+      for the control group
+  result:
+    measure_type: other
+    p_value: ".22"
+    model: Paired-sample t-test
+    descriptives: porcine rib 54.4 ± 6.5 vs Thiel body 57.6 ± 5.8
+    interpretation: No significant difference. The authors read this as skill transfer between the simulators;
+      with 8 residents it does not show the scores to be equal.
+    note: The same scores are printed elsewhere as 54.4 ± 6.8 and 57.6 ± 5.7.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The intervention group achieved similar scores on the porcine rib model and the summative
+    test (54.4±6.5 vs. 57.6±5.8, p=0.22).
+  source_location: Results, Analysis of technical skills assessment scores
+- id: knowledge-gain-after-module
+  sample:
+    value: 17
+    unit: participants
+  comparison_ref: module-pre-post
+  outcome:
+    construct: Knowledge of chest tube insertion
+    source_language: cognitive skills
+    measure: Online test of 40 three-option multiple-choice questions
+    scale: items correct out of 40
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the theoretical module, before randomisation
+  result:
+    measure_type: other
+    statistic: F(1,15) = 58.7
+    p_value: "<.001"
+    model: Mixed ANOVA, intention to treat, main effect of test
+    descriptives: "27.1 ± 3.3 to 34.9 ± 2.1 out of 40"
+    interpretation: All residents learned from the module, which came before randomisation, so this is
+      no effect of the training. The group by test interaction was F(1,15) = 0.00, p = .99.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: a main effect of Test was observed (F(1,15)=58.7, p<0.001) ... (27.1±3.3/40 vs. 34.9±2.1/40,
+    p<0.001)
+  source_location: Results, Theoretical assessment
+- id: perceived-competence-change
+  sample:
+    value: 16
+    unit: participants
+  comparison_ref: all-pre-post
+  outcome:
+    construct: Perceived competence
+    source_language: perceived competence
+    measure: Intrinsic Motivation Inventory subscale
+    scale: seven-point Likert scale
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: summative assessment, the week after the training sessions for the trained group and later
+      for the control group
+  result:
+    measure_type: other
+    statistic: F(1,14) = 34.8
+    p_value: "<.001"
+    model: Mixed ANOVA, per protocol, main effect of procedure
+    descriptives: "2.8 ± 1.3 (baseline) to 4.4 ± 1.3 (summative), both groups together"
+    interpretation: Rose in both groups; the only significant effects on the inventory were main effects
+      of procedure on this subscale and on perceived pressure.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: ‘perceived competence’ (2.8±1.3 (baseline) vs. 4.4±1.3 (summative), F(1,14)=34.8, p<0.001)
+  source_location: Results, Intrinsic Motivation Inventory
+- id: action-internal-consistency
+  comparison_ref: scoring
+  outcome:
+    construct: Reliability of the ACTION rating scale (internal consistency)
+    source_language: Reliability of the assessment
+    measure: One insertion on a Thiel embalmed body, video scored by blinded raters with the 17-item ACTION
+      rating scale
+    scale: reliability coefficient
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: over the study's technical assessments
+  result:
+    measure_type: reliability
+    estimate: 0.89
+    reliability:
+      statistic: cronbach_alpha
+      over: items
+      form: Cronbach's alpha across the 17 procedural steps
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: partial
+    effect_size: unreported
+  observability_notes: The number of recordings behind the coefficient is not printed.
+  source_quote: Internal consistency of the technical skills assessment was high (α=0.89).
+  source_location: Results, Reliability of the assessment
+- id: action-inter-rater
+  comparison_ref: scoring
+  outcome:
+    construct: Reliability of the ACTION rating scale (inter rater)
+    source_language: Reliability of the assessment
+    measure: One insertion on a Thiel embalmed body, video scored by blinded raters with the 17-item ACTION
+      rating scale
+    scale: reliability coefficient
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: over the study's technical assessments
+  result:
+    measure_type: reliability
+    estimate: 0.93
+    reliability:
+      statistic: icc
+      over: raters
+      form: two-way mixed, absolute agreement, average measures ICC
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: partial
+    effect_size: unreported
+  observability_notes: The number of recordings behind the coefficient is not printed.
+  source_quote: inter-rater reliability (ICC=0.93) were excellent
+  source_location: Results, Reliability of the assessment
+- id: action-intra-rater
+  comparison_ref: scoring
+  outcome:
+    construct: Reliability of the ACTION rating scale (intra rater)
+    source_language: Reliability of the assessment
+    measure: One insertion on a Thiel embalmed body, video scored by blinded raters with the 17-item ACTION
+      rating scale
+    scale: reliability coefficient
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: over the study's technical assessments
+  result:
+    measure_type: reliability
+    estimate: 0.95
+    reliability:
+      statistic: other
+      over: occasions
+      form: Pearson's r between one rater's live and video scores
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: partial
+    effect_size: unreported
+  observability_notes: The number of recordings behind the coefficient is not printed.
+  source_quote: Both intra-rater reliability (Pearson’s r=0.95, p<0.001)
+  source_location: Results, Reliability of the assessment
+not_yet_extracted:
+- Perceived pressure fell from baseline to summative test in both groups; interest and perceived choice
+  did not change (Results, Intrinsic Motivation Inventory)
+- Per-protocol version of the knowledge result (same means)
+- Development figures for the knowledge test (Methods)

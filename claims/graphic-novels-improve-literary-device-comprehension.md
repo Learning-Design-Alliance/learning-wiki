@@ -45,5 +45,7 @@ Post-test-only study with 56 10th-grade IB students in Turkey; one intact class 
 Problems in the article itself, found on checking this page against it: Printed statistics do not agree with each other: for setting, M 8.04 (SD .92, n 26) against 5.47 (SD .97, n 30) gives t near 10, not 6.194; vocabulary t is 5.227 in the text and 6.255 in Table 4; critical thinking means are identical for both groups in the text (23.54) but differ in Table 5 with a significant t. Directions are consistent throughout.
 
 ## Related Claims
+
+- [Adding relevant pictures or graphics to text improves learning from it, with a small pooled effect on reading comprehension, though whether dual coding explains the benefit is disputed](dual-coding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [An EFL class that read Macbeth as a graphic novel scored higher on a vocabulary question than a class that read the plain text](graphic-novels-improve-vocabulary-learning.md) — related
 - [Explicit teaching of literary heuristics improves novices' literary analytic skills](explicit-literary-heuristics-improve-novice-analysis.md) — a broader claim this one bears on

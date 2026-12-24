@@ -69,6 +69,62 @@
         [
           "adding-explanation-prompts-to-free-recall-retrieval-has-mixed-effects",
           "~"
+        ],
+        [
+          "self-explanation-and-instruction-improve-procedural-learning",
+          "+"
+        ],
+        [
+          "self-explanation-prompts-improve-conceptual-fraction-division-learning",
+          "+"
+        ],
+        [
+          "answer-items-no-difference-self-explanation-tutor",
+          "~"
+        ],
+        [
+          "self-explanation-prompts-no-added-benefit",
+          "-"
+        ],
+        [
+          "self-explanation-prompts-no-learning-benefit-controlled-time",
+          "-"
+        ],
+        [
+          "self-explanation-no-benefit-over-extra-practice",
+          "-"
+        ],
+        [
+          "learning-phase-accuracy-gains",
+          "+"
+        ],
+        [
+          "self-explanation-prompts-geometry-tutor-robust-learning",
+          "+"
+        ],
+        [
+          "supported-self-explaining-improves-magnitude-comparison-accuracy",
+          "+"
+        ],
+        [
+          "self-explanation-advantage-near-transfer-controlling-levels",
+          "~"
+        ],
+        [
+          "prompted-self-explanation-outperforms-rereading-biology",
+          "+"
+        ],
+        [
+          "self-explanation-mixed-elementary",
+          "~"
+        ],
+        [
+          "neither-manipulation-improved-conceptual-knowledge",
+          "-"
+        ],
+        [
+          "self-explanation-alone-no-comprehension-gain",
+          "-"
         ]
       ]
     },
@@ -127,6 +183,66 @@
         [
           "belief-consistent-facts-better-recognized",
           "~"
+        ],
+        [
+          "refutation-text-moderate-overall-effect",
+          "+"
+        ],
+        [
+          "refutation-texts-greater-conceptual-change-than-standard",
+          "+"
+        ],
+        [
+          "refutation-texts-combined-score-advantage",
+          "+"
+        ],
+        [
+          "refutational-text-light-conceptual-change-fifth-grade",
+          "+"
+        ],
+        [
+          "biology-cc-interventions-large-effects-refutational-text-best",
+          "+"
+        ],
+        [
+          "conceptual-change-texts-concept-maps-beat-traditional-air-pressure-posttest",
+          "+"
+        ],
+        [
+          "cct-posttest-favors-experimental-group",
+          "+"
+        ],
+        [
+          "tecct-greater-conceptual-change-than-traditional",
+          "+"
+        ],
+        [
+          "personalized-refutation-text-conceptual-change-misconception-holders",
+          "~"
+        ],
+        [
+          "refutation-expository-short-term-fraction-gains",
+          "-"
+        ],
+        [
+          "energy-knowledge-gains-maintained-regardless-of-text-type",
+          "-"
+        ],
+        [
+          "misconception-targeting-associated-with-gains",
+          "+"
+        ],
+        [
+          "refutation-texts-explanation-knowledge-revision-adults",
+          "+"
+        ],
+        [
+          "refutation-texts-no-tf-effect",
+          "-"
+        ],
+        [
+          "refutation-text-think-sheet-compensate-misconception-comprehension",
+          "+"
         ]
       ]
     }

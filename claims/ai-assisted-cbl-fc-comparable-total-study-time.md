@@ -45,6 +45,8 @@ A post-hoc survey quantified pre- and post-learning time for both groups. The ar
 Problems in the article itself, found on checking this page against it: The article reports a post-hoc survey quantifying pre- and post-class time, but its limitations say exact pre-class time was not measured; the times themselves are only in Supplementary Table S2.
 
 ## Related Claims
+
+- [Flipped-classroom students reported more burden and pressure and spent more preparation time than lecture-based students](flipped-classroom-burden-pressure-preparation-time.md) — the general claim this finding bears on, with the studies behind it
 - [AI-assisted CBL+FC residents significantly outperform lecture-based controls on post-course theoretical knowledge tests](ai-assisted-cbl-fc-higher-theoretical-scores.md) — related
 - [AI-assisted CBL+FC residents achieve higher OSCE total scores than lecture controls, driven by history collection and physical examination stations](ai-assisted-cbl-fc-osce-total-scores.md) — related
 - [AI-assisted CBL+FC residents show superior overall clinical competence on Mini-CEX compared with lecture controls](ai-assisted-cbl-fc-minicex-overall-competence.md) — related

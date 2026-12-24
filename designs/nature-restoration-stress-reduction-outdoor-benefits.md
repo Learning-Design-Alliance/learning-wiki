@@ -17,7 +17,7 @@ sources:
 # Attention restoration theory and stress reduction theory as accounts of added benefits of green outdoor settings
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 7 claims (4 for, 3 mixed) · 5 studies (3 review, 2 causal), `q2`–`q3` · 2 of 5 report an effect size · 6 claims rest on one study
+> **Evidence** · 7 claims (4 for, 3 mixed) · 5 studies (3 review, 2 causal), `q2`–`q3` · 2 of 5 report an effect size · 5 claims rest on one study
 
 ## Description
 The article uses two accounts to explain why green outdoor settings may add developmental benefits: attention restoration theory, "according to which the natural environment could help in supporting skills in the cognitive domain", and stress reduction theory, which "argues that exposure to a green environment would help in reducing stress levels at both physiological (e.g., decrease in heart rate) and cognitive levels (e.g., higher concentration)". These accounts motivated the hypothesis that outdoor delivery of the motor program would be especially beneficial.

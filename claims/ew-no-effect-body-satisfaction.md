@@ -43,8 +43,9 @@ Repeated measures ANOVA on 140 female university students randomised to life goa
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Expressive Writing Improves Health Outcomes](expressive-writing-improves-health-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Body satisfaction scores decreased from baseline to follow-up across all three writing conditions](biss-decreased-all-conditions.md) — related
 - [A single-session expressive writing task produced no significant change in positive affect among female university students exposed to thin-ideal images](ew-no-effect-positive-affect.md) — related
 - [Positive affect subscale scores, including active positive affect, increased descriptively from baseline to follow-up](tpas-subscales-increased-descriptively.md) — related

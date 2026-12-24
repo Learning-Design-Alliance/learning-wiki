@@ -51,5 +51,5 @@ This interpretive finding comes from the article's CLT-informed discussion of ho
 ## Related Claims
 - [Collaborative writing and rubric-guided peer feedback were experienced as meaningful learning experiences supporting engagement with persuasive essay writing](collaborative-writing-peer-feedback-meaningful.md) — related
 - [Participants experienced instructional design and materials as supporting engagement with outlining, drafting, editing, and revising persuasive essays](experienced-materials-support-essay-engagement.md) — related
-- [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — a broader claim this one bears on
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — a broader claim this one bears on
 - [Learning platform and setting conditions influence online peer feedback processes and outcomes](platform-and-setting-influence-peer-feedback.md) — related

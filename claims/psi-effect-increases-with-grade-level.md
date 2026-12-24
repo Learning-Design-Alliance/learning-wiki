@@ -42,6 +42,20 @@ Subgroup analysis of the meta-analysis by learner grade level (2nd–5th graders
 
 > "The pooled effect size estimate for younger students (2nd to 5th graders) was negative, and these estimates increased (or became more positive) with the age range."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does attempting a problem first pay off less for children in the early grades than for older learners?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 quant-synthesis), `q2`–`q4`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Tanmay Sinha and Manu Kapur 2021](https://doi.org/10.3102/00346543211019105) | q4 · quant-synthesis · r2 | i? | this claim |
+| [Bethany Rittle-Johnson 2016](https://doi.org/10.1111/bjep.12124) | q3 · causal · r2 | i0 | [Order of instruction (before vs. after problem-solving) did not affect knowledge outcomes ](instruction-order-no-effect-math-equivalence-second-grade.md) (supports) |
+| [Claudia Mazziotti 2019](https://doi.org/10.1038/s41539-019-0041-5) | q2 · causal · r2 | i? | [In young elementary students with a comparing-and-contrasting activity in instruction, pro](pf-no-advantage-young-students-conceptual-knowledge.md) (supports) |
+| [Ashman et al. 2020](https://doi.org/10.1007/s10648-019-09500-5) | q3 · causal · r2 | i2 | [Experiment 1: explicit instruction first was superior to problem-solving first on similar ](exp1-explicit-first-superior-similar-questions.md) (supports) |
+| [DeCaro 2012](https://doi.org/10.1016/j.jecp.2012.06.009) | q3 · causal · r2 | i? | [Solving unfamiliar problems before explicit instruction improves children's conceptual kno](solve-before-instruct-better-conceptual-knowledge.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 ## Learner Variables

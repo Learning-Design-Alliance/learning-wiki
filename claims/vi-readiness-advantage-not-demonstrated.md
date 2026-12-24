@@ -41,6 +41,18 @@ The authors' overall conclusion from the 59-candidate comparative UHTRUST assess
 
 > "This study has been unable to demonstrate that vertically integrated curricula prepare their graduates better for clinical practice. But there is no reason to jump to the conclusion that the trend towards vertical integration is not the right direction."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does integrating basic science and clinical teaching across the years leave graduates better prepared for practice?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (2 associational, 1 causal), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Wijnen-Meijer M 2015](https://doi.org/10.1186/s12909-015-0514-z) | q3 · associational · r1 | i?; i2 | this claim; [VI graduates are judged more entrustable than non-VI graduates for solving a management pr](vi-graduates-higher-epa-management-problem.md) (qualifies) |
+| [Harendza Sigrid 2019](https://doi.org/10.1186/s12909-018-1438-1) | q3 · associational · r1 | i? | [No difference in GAP-test competence scores between vertically integrated and non-vertical](no-curriculum-type-difference-gap-test.md) (supports) |
+| [Peng Shuang 2026](https://doi.org/10.1186/s12909-026-09680-z) | q2 · causal · r2 | i? | [A hematuria-focused vertically integrated teaching program is associated with higher modif](hematuria-integrated-program-higher-osce-total.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

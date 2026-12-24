@@ -43,6 +43,7 @@ Meta-analysis of 13 quasi-experimental studies (2008-2020) comparing TPR-organiz
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Embodied learning significantly improves vocabulary learning outcomes compared with non-embodied conditions in between-subject designs (Hedges' g = 0.65)](embodied-learning-between-subject-vocabulary-g-0-65.md) — the general claim this finding bears on, with the studies behind it
 - [Vocabulary development interventions have a large average positive effect on cognitive vocabulary outcomes (g = 1.179) compared with traditional teaching methods](vocabulary-interventions-large-average-effect-g-1179.md) — related

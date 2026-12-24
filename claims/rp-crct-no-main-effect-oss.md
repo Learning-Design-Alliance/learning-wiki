@@ -45,8 +45,9 @@ Preregistered multilevel linear probability model from the CRCT of 18 K-12 schoo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [School-based interventions produce a small but statistically significant reduction in school exclusion](school-based-interventions-small-significant-reduction-exclusion.md) — the general claim this finding bears on, with the studies behind it
 - [The RP intervention reduced the likelihood of out-of-school suspension for students with a prior suspension history](rp-reduced-oss-prior-suspension-students.md) — related
 - [In the same sample, the RP intervention reduced discipline incident records (ODRs) even though suspensions did not decline overall](rp-reduced-odr-same-sample.md) — related
 - [The effect of the RP intervention on out-of-school suspensions did not vary by student gender, race/ethnicity, or disability status](rp-oss-effect-no-demographic-moderation.md) — related

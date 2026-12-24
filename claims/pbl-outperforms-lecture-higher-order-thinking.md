@@ -43,11 +43,12 @@ Quasi-experimental comparison of problem-based learning against lecture-based le
 
 ## Discussion
 
-
 ## Learner Variables
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](pbl-null-basic-knowledge-positive-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Problem-based learning lagged behind lecture-based learning in maintaining students' lower-order thinking skills](pbl-lags-lower-order-thinking-skills.md) — related
 - [Problem-based learning outperforms lecture-based learning in enhancing self-regulated learning of highly passive learners in a Financial Management class](pbl-outperforms-lecture-self-regulated-learning-passive-learners.md) — related
 - [Problem-based learning received positive acceptance from the class of highly passive learners](pbl-positive-class-acceptance.md) — related

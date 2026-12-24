@@ -81,8 +81,9 @@ Moderation analysis (Figure 1, bottom right) found the intervention group had ag
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SEL program effects vary by student risk level, sometimes larger for those least at risk and sometimes larger for those most at risk](sel-effects-vary-by-risk-level.md) — the general claim this finding bears on, with the studies behind it
 - [Behavioral performance EF measures (walk-a-line slowly, task orientation) moderate REDI intervention effects: children with lower initial behavioral EF benefit more](behavioral-ef-moderates-redi-benefit.md) — related
 - [Head Start REDI increased the likelihood of following the low-decreasing aggressive-oppositional behavior trajectory through third grade (OR = 1.88)](redi-aggressive-oppositional-low-decreasing-trajectory.md) — related
 - [The REDI preschool SEL enrichment reduced high school behavior problems (d = 0.27) and emotional symptoms (d = 0.41) 14 years later in an RCT of Head Start classrooms.](redi-preschool-sel-reduced-high-school-symptoms.md) — related

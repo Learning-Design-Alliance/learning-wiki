@@ -41,8 +41,9 @@ One-way ANOVA within the same online randomized experiment (N = 121) testing ret
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Schematic visual games show larger learning effects than realistic games, which show no significant benefit over nongame conditions](schematic-visuals-outperform-realistic.md) — the general claim this finding bears on, with the studies behind it
 - [A VR-based avatar video leads to significantly better transfer scores on work-process problem solving than a schematic voice-over-slides video](vra-video-better-transfer-than-vos.md) — related
 - [Learners rated a VR-based avatar video higher on attention, relevance and satisfaction than a schematic voice-over-slides video](vra-video-higher-attention-relevance-satisfaction.md) — related
 - [Agent appearance (iconic vs realistic) shows no significant difference in retention, transfer, or interest](apa-appearance-null-effect.md) — related

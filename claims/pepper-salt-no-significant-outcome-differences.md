@@ -45,8 +45,9 @@ Three-level hierarchical linear model (students nested in sections nested in sem
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CUREs develop students' critical thinking, experimental design, and quantitative analysis skills and provide a more inclusive research environment](cures-develop-skills-inclusive-environment.md) — the general claim this finding bears on, with the studies behind it
 - [Exploratory estimated marginal means show no meaningful differential effects of lab condition across demographic groups](no-differential-lab-effects-demographic-groups.md) — related
 - [Under listwise deletion, PEPPER students scored significantly lower than SALT students on the PLIC](plic-negative-effect-listwise-deletion.md) — related
 - [Physics majors in the PEPPER condition scored lower than physics majors in SALT on the PLIC](physics-majors-pepper-lower-plic.md) — related

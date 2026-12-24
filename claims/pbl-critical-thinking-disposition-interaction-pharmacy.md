@@ -45,11 +45,12 @@ Mixed-design ANOVA in a quasi-experimental pre-test–post-test study of 65 fina
 
 ## Discussion
 
-
 ## Learner Variables
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [PBL intervention has a moderate overall positive effect on critical thinking in higher education (SMD = 0.640, p < 0.001)](pbl-overall-positive-effect-critical-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [At baseline the control group had significantly higher critical thinking disposition than the PBL group, while baseline social problem-solving did not differ](baseline-group-differences-pharmacy-pbl-study.md) — related
 - [Critical thinking disposition scores increased significantly from pre-test to post-test across both groups over the semester](critical-thinking-disposition-time-main-effect.md) — related
 - [A 14-week community-pharmacy PBL intervention was associated with a significantly different pattern of change in social problem-solving scores than lecture-based instruction](pbl-social-problem-solving-interaction-pharmacy.md) — related

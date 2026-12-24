@@ -48,5 +48,5 @@ Quasi-experimental study in one elementary school in Cologne, Germany, with 42 p
 - [Attention](../learner-variables/attention.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Behavioral parent training yields its strongest proximal effect on parenting behaviors (SMD = 0.70, parent rater) among ADHD psychosocial treatments](behavioral-parent-training-parenting-behaviors-smd-070.md) — related
+- [Behavioral parent training improves parenting behaviors, by more in parents' own ratings (SMD 0.70) than in observations (0.41)](behavioral-parent-training-parenting-behaviors-smd-070.md) — related
 - [In a 12-week RCT, the treatment group's rate of decline in real-time Moments of Stress was significantly steeper than the control group's](mhelp-treatment-steeper-decline-moments-of-stress.md) — related

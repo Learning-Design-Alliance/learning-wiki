@@ -43,8 +43,9 @@ One-sample t test on standardized Instructional Strategy (IS) Counts change scor
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher coaching programs improve teachers' instructional practice by a pooled 0.49 SD across 43 causal studies](coaching-pooled-instruction-effect-0-49-sd.md) — the general claim this finding bears on, with the studies behind it
 - [Delayed CSC coaching significantly improved waitlist control teachers' standardized behavior management strategy counts (d = .42)](csc-coaching-improved-behavior-management-counts.md) — related
 - [CSC coaching significantly reduced teachers' need for change in instructional practices (IS discrepancy scores, d = .88)](csc-reduced-instructional-discrepancy-scores.md) — related
 - [CSC coaching significantly reduced teachers' need for change in behavior management practices (BMS discrepancy scores, d = .68)](csc-reduced-behavior-management-discrepancy-scores.md) — related

@@ -32,7 +32,7 @@ grain_size: lesson
 # Structured Peer Review
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 69 claims (40 for, 29 mixed) · 81 studies (31 causal, 14 quant-synthesis, 12 associational, 8 review, 7 design, 5 qualitative, 4 theoretical), `q1`–`q4` · 19 of 81 report an effect size · 50 claims rest on one study
+> **Evidence** · 70 claims (41 for, 29 mixed) · 82 studies (31 causal, 14 quant-synthesis, 12 associational, 9 review, 7 design, 5 qualitative, 4 theoretical), `q1`–`q4` · 19 of 82 report an effect size · 51 claims rest on one study
 
 ## Description and scope
 
@@ -138,6 +138,9 @@ Do not rank structured peer review against teacher comments from these claims: t
 - *Does the reviewer gain from giving comments?* [The assessor benefit](../claims/peer-assessment-benefits-assessor.md) [+M] (correlational within the studies that separate roles); [giving suggestions predicts the giver's project score](../claims/giving-suggestions-predicts-assessor-performance.md) [+W]
 - *Do several peer reviews help the revision more than one expert's?* Only one small experiment in the wiki: [SWoRD](../claims/multiple-peer-reviews-beat-single-expert-reviewer-sword.md) [+W]
 - *Can peer scores be trusted, and what biases them?* [Peer accuracy in secondary writing](../claims/peer-feedback-accuracy-depends-on-expertise.md) [~M]; [MOOC grader bias by attainment](../claims/grader-grade-relates-to-grading-reliability.md) [~W]; [own-country favouritism](../claims/in-group-favoritism-peer-grading-country.md) [~W]
+- *Does training or scripting reviewers improve the feedback they give and what authors do with it?* [Feedback provision support improves quality of feedback provision (g = 0.72) and quality of feedback reception (g = 0.69) but not subject-matter-related knowledge](../claims/provision-support-improves-both-process-qualities.md) [+M]
+- *Do peers' marks agree with the teacher's closely enough to use?* [Peer marks and grades show acceptably high reliability with teachers' marks in most comparison studies, but a substantial minority report low reliability](../claims/peer-assessment-adequate-reliability-most-studies.md) [+M]
+- *How many peer reviews does each piece of work need?* [Increasing the number of peer reviews per submission generally enhances grading accuracy, but returns diminish beyond roughly five to six reviewers](../claims/more-reviewers-improve-accuracy-with-diminishing-returns.md) [+W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -274,7 +277,7 @@ The pattern works best when the review process is designed carefully. Unstructur
 #### Supporting
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [~S]
 - [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [+M]
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M]
 #### Contradicting
 - [Specific, difficult goals lead to higher performance than easy or vague "do your best" goals.](../claims/specific-difficult-goals-lead-to-higher-performance.md) [~M]
 

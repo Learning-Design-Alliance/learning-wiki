@@ -62,8 +62,9 @@ Colleague interview (Francesca, 2024) triangulated with facilitator observations
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Meeting agenda setting shifted from researchers providing all agenda items to teachers providing the majority](streamline-teacher-agenda-setting-shift.md) — the general claim this finding bears on, with the studies behind it
 - [In the case of Sally, exploring physics through legitimate peripheral practice led to declaring a physics major and a shift from moratorium to identity achieved status](sally-moratorium-to-achieved.md) — related
 - [Sustained positive affect and increasing acceptance in a research group accompany a student's growing commitment to a physics identity](sally-positive-affect-research-group.md) — related
 - [Pedagogical agency enacted leadership: micro-sequencing, macro-sequencing, and systems-thinking changes in instruction](pedagogical-agency-sequencing-systems-thinking.md) — related

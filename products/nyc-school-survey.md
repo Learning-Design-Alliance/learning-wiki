@@ -13,7 +13,7 @@ generated:
 # NYC School Survey
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size
+> **Evidence** · 1 claim (1 for) · 3 studies (3 causal), `q3` · 2 of 3 report an effect size
 
 ## Description
 An annual district-administered school climate and quality survey run by the New York City Department of Education, including parent measures of family engagement, communication, trust, and inclusive leadership.

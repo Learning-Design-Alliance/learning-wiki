@@ -49,6 +49,42 @@
         [
           "interleaving-larger-in-university-student-samples",
           "~"
+        ],
+        [
+          "interleaving-effect-category-learning-paintings",
+          "+"
+        ],
+        [
+          "interleaved-practice-better-auscultation-than-blocked",
+          "+"
+        ],
+        [
+          "interleaving-memory-benefit-meta-analysis",
+          "+"
+        ],
+        [
+          "spacing-interleaving-subadditive-interaction",
+          "~"
+        ],
+        [
+          "interleaving-outcome-benefit-nonsignificant-exp2",
+          "~"
+        ],
+        [
+          "interleaving-fraction-operations-beats-blocked-order",
+          "+"
+        ],
+        [
+          "interleaved-representations-better-learning",
+          "~"
+        ],
+        [
+          "increasing-practice-no-advantage",
+          "~"
+        ],
+        [
+          "blocked-interleaved-representations-fractions-its",
+          "-"
         ]
       ]
     },
@@ -63,6 +99,294 @@
         [
           "interleaving-rule-based-learning-boundary",
           "~"
+        ],
+        [
+          "category-structure-moderates-interleaving-benefit",
+          "+"
+        ],
+        [
+          "massing-better-high-discriminability-interleaving-low",
+          "+"
+        ],
+        [
+          "blocked-beats-interleaved-low-similarity-both-modes",
+          "+"
+        ],
+        [
+          "interleaving-effectiveness-low-discriminability",
+          "+"
+        ],
+        [
+          "simultaneous-presentation-eliminates-blocking-advantage-low-similarity",
+          "~"
+        ],
+        [
+          "interleaved-practice-doubled-delayed-test-scores-grade7",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "interleaved-practice-higher-delayed-test-scores-rcts",
+      "question": "Does mixing problem types in mathematics practice raise scores on a later test?",
+      "members": [
+        [
+          "interleaved-practice-beats-blocked-delayed-test-rohrer-2019",
+          "+"
+        ],
+        [
+          "interleaved-practice-doubled-delayed-test-scores-grade7",
+          "+"
+        ],
+        [
+          "interleaved-practice-higher-math-test-scores",
+          "+"
+        ],
+        [
+          "interleaving-benefits-volume-formula-learning",
+          "+"
+        ],
+        [
+          "interleaving-not-spacing-persists-over-delay",
+          "+"
+        ],
+        [
+          "interleaving-fraction-operations-beats-blocked-order",
+          "+"
+        ],
+        [
+          "interleaving-final-exam-main-effect",
+          "+"
+        ],
+        [
+          "interleaving-limited-for-math-texts-and-words",
+          "~"
+        ],
+        [
+          "interleaving-benefit-by-problem-type-and-delay",
+          "~"
+        ],
+        [
+          "interleaving-benefit-low-skilled-students",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "interleaving-beats-blocking-across-stem-classes",
+      "question": "Does mixing topics in homework or practice raise scores in real science and health courses?",
+      "members": [
+        [
+          "interleaving-criterial-test-benefit-physics",
+          "+"
+        ],
+        [
+          "interleaved-practice-better-auscultation-than-blocked",
+          "+"
+        ],
+        [
+          "interleaving-no-midterm-benefit-cramming",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "interleaving-lasting-learning-delayed-posttests",
+      "question": "In language, spelling and reading practice, does mixing rules beat practising one rule at a time?",
+      "members": [
+        [
+          "interleaved-practice-improves-retention-mixed-domains",
+          "~"
+        ],
+        [
+          "blocking-advantage-recall-test-pronunciation",
+          "-"
+        ],
+        [
+          "blocked-interleaved-gpc-null",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "ci-no-long-term-gain-difference",
+      "question": "Does practising movement skills in random order give more lasting skill than practising them in blocks?",
+      "members": [
+        [
+          "random-vs-blocked-practice-no-significant-difference",
+          "+"
+        ],
+        [
+          "random-practice-retention-negligible-applied",
+          "~"
+        ],
+        [
+          "ci-small-post-retention-advantage",
+          "~"
+        ],
+        [
+          "ci-fewer-retention-errors-random-group",
+          "-"
+        ],
+        [
+          "ci-random-acquisition-better-transfer",
+          "-"
+        ],
+        [
+          "random-practice-best-transfer-stage-volleyball-serve",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "interleaving-not-spacing-persists-over-delay",
+      "question": "Does mixing help because it spaces practice out, or because it puts different kinds side by side?",
+      "members": [
+        [
+          "interrupting-juxtaposition-impairs-inductive-learning",
+          "+"
+        ],
+        [
+          "temporal-spacing-alone-insufficient-for-induction",
+          "+"
+        ],
+        [
+          "interleaving-not-temporal-spacing-critical-induction",
+          "+"
+        ],
+        [
+          "larger-spacing-better-interleaved-induction",
+          "~"
+        ],
+        [
+          "spacing-interleaving-subadditive-interaction",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "metacognitive-illusion-blocking-interleaving",
+      "question": "Do learners recognise that mixed practice teaches them more than blocked practice?",
+      "members": [
+        [
+          "jol-outcome-dissociation-interleaved-exp1",
+          "+"
+        ],
+        [
+          "interleaved-homework-worse-performance-metacognitive-judgments",
+          "+"
+        ],
+        [
+          "massing-judged-more-effective-despite-performance",
+          "+"
+        ],
+        [
+          "perceived-learning-increases-over-time-interleaved",
+          "~"
+        ],
+        [
+          "judgments-of-learning-no-differences",
+          "~"
+        ],
+        [
+          "metacognitive-belief-blocking-better-pronunciation",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "refutation-prompt-intervention-increases-self-organized-interleaving",
+      "question": "Does correcting learners' beliefs about how to study change how they study?",
+      "members": [
+        [
+          "strategic-mindset-field-intervention-moderated-by-preparedness",
+          "~"
+        ],
+        [
+          "intervention-improves-beliefs-and-practice-behavior-one-month",
+          "~"
+        ],
+        [
+          "interleaving-requires-utility-value-plus-differences-matter-instruction",
+          "~"
+        ],
+        [
+          "vfp-did-not-improve-strategy-choices",
+          "-"
+        ],
+        [
+          "feedback-improves-interleaved-considerations-exp1",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "interleaved-practice-lower-practice-performance",
+      "question": "Does mixing make performance during practice itself look worse?",
+      "members": [
+        [
+          "blocking-better-during-training",
+          "+"
+        ],
+        [
+          "interleaved-homework-worse-performance-metacognitive-judgments",
+          "+"
+        ],
+        [
+          "ci-random-practice-slows-acquisition",
+          "+"
+        ],
+        [
+          "blocking-better-study-phase-performance",
+          "+"
+        ],
+        [
+          "ci-no-acquisition-advantage-difference",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "prior-knowledge-moderates-interleaving",
+      "question": "Do weaker students gain more from mixed practice than stronger ones?",
+      "members": [
+        [
+          "interleaving-benefit-low-skilled-students",
+          "+"
+        ],
+        [
+          "interleaving-disproportionately-benefits-lower-midterm-scores",
+          "+"
+        ],
+        [
+          "schedule-effect-depends-prior-knowledge",
+          "+"
+        ],
+        [
+          "learning-techniques-benefit-low-ability-not-high-ability-students",
+          "+"
+        ],
+        [
+          "aptitude-treatment-interaction-prior-knowledge-lasting-learning",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "int-types-beats-int-reps-representational-effectiveness",
+      "question": "When a course uses several diagrams for one idea, should the diagrams be mixed or kept in blocks?",
+      "members": [
+        [
+          "blocked-interleaved-representations-fractions-its",
+          "+"
+        ],
+        [
+          "interleaving-graphical-representations-enhances-benefit",
+          "-"
+        ],
+        [
+          "interleaved-representations-better-learning",
+          "-"
         ]
       ]
     }

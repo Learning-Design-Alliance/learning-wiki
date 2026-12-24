@@ -66,6 +66,6 @@ Theoretical design conjecture MR2, distinguishing intra-representational and int
 ## Related Claims
 - [Tasks cuing students to extract physical implications from mathematical expressions facilitate generation and connection of ideas and seeking coherence between them](physical-interpretation-of-mathematics-facilitates-sensemaking.md) — related
 - [A theoretical argument holds that tasks which together cue real-world contexts, mechanistic explanation, multiple representations, and physical interpretation of mathematics increase the likelihood of student sensemaking in physics](task-features-increase-likelihood-sensemaking-physics.md) — a broader claim this one bears on
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — related
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
 - [Tasks cuing a real-world context are conjectured, on theoretical grounds, to be more likely to invoke students' everyday and curricular knowledge and to lead them to generate and connect diverse ideas](real-world-context-cues-everyday-and-curricular-knowledge.md) — related

@@ -43,10 +43,23 @@ Non-randomized study of second-year physiotherapy students in one Dutch programm
 
 > "There was no statistical difference between average scores in both conditions on either knowledge or performance assessment at the end of year two. Average scores on the knowledge test was 6.3 (SD 0.67) in the SDL compared to 6.2 (SD 0.71) in the IBL condition (T = 0.4, ns)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners who direct their own study learn as much as learners who are taught?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (3 causal), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [van Lankveld W 2019](https://doi.org/10.1186/s12909-019-1484-3) | q2 · causal · r2 | i? | this claim |
+| [Han Jeong-won 2025](https://doi.org/10.1186/s12909-025-07316-2) | q3 · causal · r2 | i? | [A chatbot-based self-directed learning program produces no statistically significant knowl](chatbot-sdl-no-knowledge-difference.md) (supports) |
+| [Wang X 2026](https://doi.org/10.3389/feduc.2026.1955702) | q3 · causal · r2 | i?; i3 | [Self-directed GenAI use does not significantly differ from traditional instruction on post](self-directed-genai-no-literacy-gain.md) (supports); [Pre-service teachers in a class given teacher-guided GenAI use had higher adjusted GenAI l](teacher-guided-genai-higher-literacy.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [In a meta-analysis of 14 studies, medical students taught with self-directed learning had slightly higher mean exam scores than those taught didactically, with results varying widely between studies](sdl-outperforms-tdl-exam-scores-medical-education.md) — the general claim this finding bears on, with the studies behind it
 - [Study-related self-efficacy (PsyCap) and eagerness to study do not change over the year and do not differ between SDL and IBL conditions](psycap-eagerness-no-change-no-group-difference.md) — related
 - [Self-directed learning by video did not produce a statistically significant difference in total OSATS score between surgery resident groups](sdl-video-no-significant-osats-difference.md) — related
 - [A chatbot-based self-directed learning program produces no statistically significant knowledge gain over video lectures alone for mechanical ventilation nursing](chatbot-sdl-no-knowledge-difference.md) — related

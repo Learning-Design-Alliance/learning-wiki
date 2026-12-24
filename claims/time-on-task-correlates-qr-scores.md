@@ -43,8 +43,9 @@ Correlational analysis in Study 2 of recorded time spent on the pre and post tes
 
 ## Discussion
 
-
 ## Related Claims
+
+- [One measurement article argues that low test-taking motivation biases an individual student's achievement test score downward](test-taking-motivation-negative-score-bias.md) — the general claim this finding bears on, with the studies behind it
 - [Post-test scores correlate with motivation, response time, reading time and in-game accuracy](correlations-post-test-game-measures.md) — related
 - [Higher response time, accuracy, and motivation correlate with higher post-test scores; reading time of explanations does not](correlations-post-test-behavioral-measures.md) — related
 - [Feedback checks correlate moderately positively with project scores (cor = 0.273)](feedback-checks-correlate-with-project-scores.md) — a narrower finding that bears on this claim

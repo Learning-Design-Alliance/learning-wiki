@@ -45,6 +45,8 @@ Raw-data pre/post analysis of 25 first-semester veterinary medicine students usi
 Problems in the article itself, found on checking this page against it: The article says 80% rated the room concept very important and that 40% rated it just moderately important; the two cannot both hold for a single-choice item. The claim that uses the 80% is marked for removal.
 
 ## Related Claims
+
+- [Reviewed studies, most of them single-group, report higher engagement, motivation, knowledge and confidence among medical students after educational escape rooms](er-engagement-motivation-knowledge-gains.md) — the general claim this finding bears on, with the studies behind it
 - [On the USA alternating-current frequency question, 16 players (72%) who did not know the answer pretest chose the correct 60 Hz after the escape room](eerp-60hz-question-gain.md) — a narrower finding that bears on this claim
 - [After a physics escape room, on average about 0.44 ± 0.15 of the answers students had not known beforehand were correct at posttest (0.47 ± 0.13 without the heat-engine efficiency question)](eerp-normalized-knowledge-increase-means.md) — related
 - [Students scored higher on a database test right after a remote educational escape room than right before it (r=0.69), in a study with no comparison group](remote-escape-room-database-learning-gains.md) — related

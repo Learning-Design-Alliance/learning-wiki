@@ -41,7 +41,7 @@ Based on their findings, the authors recommend peer-led debriefing, "with the pr
 
 - [Both peer-led and instructor-led debriefing groups made significant knowledge gains from pre-test to post-test](../claims/knowledge-gains-both-debriefing-groups.md) [+W]
 - [Peer-led and instructor-led groups showed no significant differences in knowledge, debriefing experience, satisfaction, or self-confidence after simulation](../claims/no-group-differences-debriefing-outcomes.md) [+W]
-- [Nursing students in the peer-led debriefing group showed better simulation performance than those in the instructor-led group](../claims/peer-led-better-simulation-performance.md) [+W]
+- [One study reports better simulation performance among nursing students debriefed by peers than by instructors, but its printed test statistic does not support the significance it claims](../claims/peer-led-better-simulation-performance.md) [+W]
 - [Peer tutors reported adopting a teacher's viewpoint, enhancing comprehensive abilities, and facing higher pressure in the facilitator role](../claims/peer-tutor-role-transition-and-pressure.md) [~W]
 - [Students in the peer-led group reported positive experiences with peer-led simulated teaching, citing a better atmosphere but a lack of professional authority](../claims/positive-student-experience-peer-led-debriefing.md) [~W]
 

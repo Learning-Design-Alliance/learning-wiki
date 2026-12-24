@@ -43,8 +43,9 @@ Repeated measures ANOVA and post-hoc paired t-tests on intermediate declarative 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual patients and traditional education show no significant difference in knowledge outcomes (pooled SMD=0.11, 95% CI −0.17 to 0.39)](vp-traditional-knowledge-no-difference.md) — the general claim this finding bears on, with the studies behind it
 - [Conceptual clinical knowledge showed no significant pre-post or between-group differences after the first learning activity](conceptual-ck-no-significant-effects.md) — related
-- [Neither learning activity sequence was superior for post-intervention isomorphic, near transfer, or far transfer CK and CRS outcomes](no-sequence-superior-post-intervention.md) — related
+- [In one randomised study, doing the simulation before or after instruction made no detectable difference to knowledge or near-transfer clinical reasoning scores](no-sequence-superior-post-intervention.md) — related
 - [In the intermediate testing scenario, the CVE-I group significantly outperformed the I-CVE group on averaged clinical reasoning skills scores](cvei-outperforms-icve-intermediate-crs.md) — reports the opposite

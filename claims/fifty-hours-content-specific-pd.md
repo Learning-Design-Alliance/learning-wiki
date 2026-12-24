@@ -103,7 +103,7 @@ This meta-analysis pooled 87 effect sizes from 20 studies of professional develo
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How much professional development, over how long, before teaching and student results change?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **8 distinct studies** (3 associational, 2 quant-synthesis, 2 causal, 1 review), `q2`–`q3`, 3 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How much professional development, over how long, before teaching and student results change?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **10 distinct studies** (4 quant-synthesis, 3 associational, 2 causal, 1 review), `q2`–`q4`, 3 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -115,6 +115,8 @@ This meta-analysis pooled 87 effect sizes from 20 studies of professional develo
 | [Peters 2018](https://doi.org/10.51388/20.500.12265/53) | q2 · associational · r2 | i? | [Students whose teachers attended one or two PLI professional learning courses gained more ](pli-pd-dose-associated-with-student-gains.md) (supports) |
 | Mark A. Smylie 2001 | q2 · associational · r3 | i? | [Professional development frequency shows no significant relationship to didactic teaching,](pd-frequency-null-didactic-quality-content-positive.md) (qualifies) |
 | [belief-shift](https://doi.org/10.51388/20.500.12265/171) | q2 · associational · r2 | i? | [Professional learning experiences shift teachers' beliefs away from traditional views towa](openscied-pd-shifts-teacher-beliefs-confidence.md) (qualifies) |
+| [Lynch 2019](https://doi.org/10.3102/0162373719849044) | q4 · quant-synthesis · r? | i? | [Professional development contact hours and timespan show no significant association with s](pd-contact-hours-no-significant-association.md) (supports) |
+| [Carl J. Dunst 2015](https://doi.org/10.5897/err2015.2306) | q2 · quant-synthesis · r2 | i? | [One reviewed synthesis found studies with more than 14 hours of professional development s](pd-more-than-14-hours-significant-student-achievement.md) (qualifies); [In-service training of sufficient duration and intensity (roughly 15 to 80+ hours) was ass](pd-duration-intensity-15-to-80-hours.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

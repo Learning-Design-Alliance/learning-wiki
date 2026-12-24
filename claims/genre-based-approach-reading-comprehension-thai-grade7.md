@@ -45,8 +45,9 @@ Randomized control group pretest-posttest study with two groups of seventh grade
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prior studies report positive relationships between genre awareness or genre-based instruction and reading comprehension](prior-gbi-reading-studies-positive-findings.md) — the general claim this finding bears on, with the studies behind it
 - [Seventh-grade Thai students taught with the genre-based approach reported significantly higher motivation to read English than students taught with the teacher's manual](genre-based-approach-reading-motivation-thai-grade7.md) — related
 - [The control group taught with the teacher's manual showed no statistically significant within-group gain in reading comprehension from pre-test to post-test](teachers-manual-no-significant-within-group-gain.md) — related
 - [Experimental group's reading scores improved significantly from pretest to posttest under genre-based instruction](gbi-pre-post-gain-experimental-group.md) — related

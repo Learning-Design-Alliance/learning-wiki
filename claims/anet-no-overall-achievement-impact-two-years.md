@@ -41,6 +41,19 @@ Matched-pair school-randomized trial of ANet (interim assessments, data reports 
 
 > "After two years, we found no overall impact of ANet on student achievement in math or reading in either the full or reduced student impact samples"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do regular interim tests and coaching teachers to use the data raise state test scores?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 review), `q2`–`q3`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| West et al. 2016 | q3 · causal · r2 | i0; i1 | this claim; [A programme of interim assessments and data coaching (ANet) lowered math and reading score](anet-impacts-vary-by-school-readiness.md) (qualifies) |
+| [Fletcher 2009](https://doi.org/10.1111/j.1750-8606.2008.00072.x) | q2 · review · r3 | i? | [Curriculum-based measurement progress monitoring is associated with improved academic outc](cbm-progress-monitoring-improves-outcomes.md) (counts against) |
+| Konstantopoulos 2015 | q3 · causal · r2 | i0 | [In grades 3-8, schools randomly given online interim assessments scored about 0.16 to 0.20](acuity-grades-3-8-significant-math-effects-uniform.md) (counts against); [Interim assessments produced no reliable reading gains for most pupils in a randomised tri](reading-10th-percentile-significant-differential-effect.md) (supports) |
+| Philip Gleason 2019 | q3 · causal · r? | i? | [In a randomized trial in 102 schools, half-time data coaches and support for using student](random-assignment-study-data-use-coaching-effects.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

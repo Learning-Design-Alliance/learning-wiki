@@ -18,7 +18,7 @@ sources:
 # Minimize student frustration by making feedback clear, legible, focused, and transparent
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (15 for, 12 mixed, 1 against) · 29 studies (8 review, 6 qualitative, 5 causal, 4 design, 3 quant-synthesis, 2 associational, 1 theoretical), `q1`–`q4` · 5 of 29 report an effect size · 25 claims rest on one study
+> **Evidence** · 30 claims (17 for, 12 mixed, 1 against) · 31 studies (9 review, 6 causal, 6 qualitative, 4 design, 3 quant-synthesis, 2 associational, 1 theoretical), `q1`–`q4` · 6 of 31 report an effect size · 27 claims rest on one study
 
 ## Conditional relationship
 
@@ -112,6 +112,9 @@ The limiting evidence, in one line: feedback can lower performance (more than a 
 
 - *Does the amount of feedback a learner receives at once overwhelm some learners, and what reduces it?* [Some students struggled to use Ecree's and MI Write's automated feedback](../claims/some-students-struggled-automated-feedback-use.md) [~W]
 - *Do learners rate clearer, more specific, more structured feedback as easier to understand and use?* [AI multimodal feedback is rated higher than educator feedback on specificity, clarity, simplicity, motivation, satisfaction, and lower mental effort, with comparable correctness, trust, and acceptance](../claims/ai-feedback-higher-perceived-quality-value.md) [+M]
+- *Does written correction aimed at one or two kinds of error improve later writing, and does correcting everything do the same?* [Written feedback focused on two uses of English articles has a large positive effect on second-language writers' article accuracy about a month later](../claims/focused-feedback-large-beneficial-long-term-effect.md) [+W]
+- *Does training or guiding students make their comments on each other's work more specific and useful?* [Coached peer review improves the specificity of reviewer comments and receivers' uptake of feedback](../claims/coached-peer-review-improves-comment-quality-and-uptake.md) [+W]
+- *Does mostly negative feedback lower learners' confidence, mood and motivation?* [Feedback valence affects post-task self-efficacy, challenge, and threat: negative feedback lowers self-efficacy and challenge and raises threat (Experiments 1 and 2)](../claims/feedback-valence-affects-self-efficacy-challenge-threat.md) [+M]
 
 ## Further evidence, not yet read against this model
 

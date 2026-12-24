@@ -43,8 +43,9 @@ Null secondary outcome from the CLASS attitude survey, given pre and post only t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students' expert-like beliefs about physics fell on average in ordinary physics courses and rose in courses focused on model-building or on developing beliefs](physics-instruction-belief-shifts-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 - [The two active-learning environments differed on two of seven CLASS-Bio attitude scales, with graphic-organizer/worksheet students showing more expert-like Enjoyment and Real-World Connections shifts](attitude-shifts-differ-two-class-bio-scales.md) — reports the opposite
 - [CLASP students' expert-like epistemologies (MPEX-II) were statistically unchanged over the quarter, unlike the declines reported for most standard and many reformed physics classes](clasp-mpex-epistemologies-unchanged.md) — related
 - [Students in the Extensive section show a significantly greater expert shift in views about biology and learning biology than Moderate-section students](extensive-section-greater-expert-shift-vass.md) — related

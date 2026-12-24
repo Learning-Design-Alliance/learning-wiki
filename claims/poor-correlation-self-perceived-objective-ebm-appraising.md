@@ -43,11 +43,12 @@ Same cross-sectional study of 45 final-year Malaysian medical students. Pearson 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Student self-assessments correlate moderately with expert ratings, with correlations varying widely across educational contexts](self-assessment-accuracy-correlations-vary-context.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students' self-perceived competence in EBM correlates poorly with objectively measured EBM competence in the searching domain (r = 0.13, p = 0.4)](poor-correlation-self-perceived-objective-ebm-searching.md) — related
 - [Students rated themselves higher than their actual performance in both EBM domains assessed](self-ratings-exceed-objective-ebm-performance.md) — related
 - [The adapted Fresno test demonstrated high inter-rater reliability (r = 0.90) in this study](adapted-fresno-test-inter-rater-reliability.md) — related

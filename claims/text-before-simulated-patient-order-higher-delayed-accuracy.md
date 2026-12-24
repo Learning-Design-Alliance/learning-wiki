@@ -43,8 +43,9 @@ Between-group order effect in the one-month accuracy model: "participants tested
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one randomised study, doing the simulation before or after instruction made no detectable difference to knowledge or near-transfer clinical reasoning scores](no-sequence-superior-post-intervention.md) — the general claim this finding bears on, with the studies behind it
 - [Standardized Patient Interview Beats Narrated Text One Month Accuracy](standardized-patient-interview-beats-narrated-text-one-month-accuracy.md)
 - [Adults are more likely to report complete certainty in their answers one month after learning from a live simulated patient than after learning from a narrated text](simulated-patient-learning-more-absolute-confidence-one-month.md) — related
 - [Students trained with simulated patients before bedside teaching scored significantly better on the final practical examination than students trained in reverse order](simulation-first-better-final-exam-pain-medicine.md) — reports the opposite

@@ -63,11 +63,12 @@ Poisson-regression follow-up χ2 tests of proportions on maximum comment level. 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Statistical Reasoning](../learner-variables/statistical-reasoning.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Students' argumentative essay quality improves substantially from initial to revised drafts regardless of feedback source](essay-quality-improves-from-initial-to-revised.md) — the general claim this finding bears on, with the studies behind it
 - [After comparison-cycle instruction, students were far more likely to identify and correctly interpret disagreements between their data and a physical model, sustained into a sophomore lab course](comparison-cycles-model-critique.md) — related
 - [After repeatedly instructed and graded comparison cycles in an introductory physics lab, over half of students kept proposing or making changes to their experimental methods once instructions were removed, against almost none in the previous year's cohort](comparison-cycles-sustained-method-changes.md) — related
 - [The sophomore-lab gains appear not to be selection effects: continuing students were not exceptional in first-year behaviours, and continuing experimental and control students did not differ significantly on MBT or BEMA](sophomore-gains-not-selection-effects.md) — related

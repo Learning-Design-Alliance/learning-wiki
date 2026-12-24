@@ -44,12 +44,13 @@ Meta-analysis of five non-randomized studies (727 participants) assessing profes
 
 ## Discussion
 
-
 ## Learner Variables
 - [English-Learner Status](../learner-variables/english-learner-status.md) — outcome: instruction changes it
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Sixth-graders taught three science lessons in English scored higher on the lessons' English vocabulary than classes taught in their first language, though the difference was reliable in only one of two small experiments](clil-better-than-l1-for-l2-vocabulary.md) — the general claim this finding bears on, with the studies behind it
 - [Evidence for bilingual immunology teaching rests on few, mostly moderate-quality non-randomized studies with substantial heterogeneity](bilingual-immunology-evidence-base-limited-heterogeneous.md) — related
 - [Bilingual immunology teaching significantly increases the percentage of Chinese undergraduates achieving course scores above 80](bilingual-immunology-teaching-improves-course-performance.md) — related
 - [Bilingual immunology teaching significantly improves undergraduates' competence in English application](bilingual-immunology-teaching-improves-english-application.md) — related

@@ -61,13 +61,34 @@ The review reports this randomized first-grade scheduling study comparing three 
 
 > "In contrast, Denton et al. (2011) found no differences in reading outcomes when first grade students at risk for reading difficulties were randomized to receive small group Tier 2 intervention in 30-min sessions (a) four times per week for 16 weeks (32 hr), (b) four times per week for 8 weeks (16 hr), or (c) two times per week for 16 weeks (16 hr)."
 
-## Discussion
+## Studies bearing on this claim
 
+<!-- synthesis:start -->
+*Do learners gain more when they get more tutoring sessions or hours?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **11 distinct studies** (4 causal, 4 associational, 2 quant-synthesis, 1 review), `q2`–`q3`, 1 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Denton Carolyn A 2012](https://doi.org/10.1177/0022219412442155) | q2 · review · r3 | i? | this claim |
+| Neitzel 2025 | q2 · causal · r2 | i? | [Tutoring dosage showed no significant relationship with reading achievement in the full-ye](air-reading-dosage-not-significantly-related-to-achievement.md) (supports) |
+| Neitzel 2026 | q2 · causal · r2 | i1 | [Air Reading students outscored controls whether they attended 56 or more tutoring sessions](air-reading-dosage-related-to-gains.md) (supports) |
+| [Austin 2017](https://doi.org/10.1177/0731948717714446) | q3 · quant-synthesis · r2 | i? | [In Wanzek and Vaughn (2008), neither one nor two daily 30-min Tier 3 sessions improved wor](wanzek-vaughn-2008-tier3-dosage-mixed.md) (supports) |
+| Pilchen 2024 | q2 · associational · r3 | i? | [Among students who started the year most at risk for reading difficulties, none of the thr](ontrack-no-implementation-feature-progress-association.md) (supports) |
+| Lord 2015 | q2 · associational · r1 | i? | [In the Perry Beeches Coaching Programme, more coaching time was associated with higher rea](perry-beeches-coaching-dosage-outcome-relationship.md) (qualifies) |
+| [María de los Ángeles Sánchez-Trujillo 2026](https://doi.org/10.3390/educsci16111780) | q2 · associational · r2 | i? | [Attendance was positively associated with achievement among treated students (0.041 SD per](attendance-achievement-association-generative-tutoring.md) (qualifies) |
+| [Chang 2025](https://doi.org/10.1007/s10648-025-09997-z) | q3 · quant-synthesis · r3 | i? | [Cross-age tutoring effects on tutees do not significantly differ by number of sessions, tu](cross-age-tutoring-tutee-moderators-null.md) (supports) |
+| [Fricke 2017](https://doi.org/10.1111/jcpp.12737) | q2 · causal · r2 | i? | [The number of intervention sessions delivered showed no significant relationship with the ](no-dose-response-neli-sessions.md) (supports) |
+| [Villiger 2019](https://doi.org/10.1016/j.learninstruc.2018.11.004) | q3 · causal · r2 | i? | [The number of training sessions did not predict or moderate reading gains](training-sessions-not-predicting-reading-gains.md) (supports) |
+| Styles 2014 | q2 · associational · r? | i? | [Attending more Chatterbooks sessions was not reliably associated with reading scores](chatterbooks-dosage-null.md) (supports) |
+<!-- synthesis:end -->
+
+## Discussion
 
 ## Learner Variables
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects](tier2-moderators-not-significant.md) — the general claim this finding bears on, with the studies behind it
 - [Both a scripted direct-instruction program and a more flexible small-group first-grade intervention outperformed typical practice on multiple reading indicators](flexible-and-scripted-first-grade-interventions-both-effective.md) — related
 - [No specific coaching dosage is established as necessary; coaching outcomes appear more sensitive to coaching quality than dosage, with sustained duration favoring comprehensive coaching](coaching-dosage-quality-over-quantity.md) — related
 - [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — related

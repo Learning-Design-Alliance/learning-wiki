@@ -44,8 +44,9 @@ Randomized controlled simulation-based trial with 35 EMS professionals (interven
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Spaced CPR training is associated with improved skill retention compared with single-session massed instruction](spaced-cpr-training-improves-retention.md) — the general claim this finding bears on, with the studies behind it
 - [An independent blinded supplementary rating confirms higher performance in the low-dose high-frequency group](ldhf-als-blinded-supplementary-validation.md) — related
 - [Defibrillation-related and CPR-related domain scores are also significantly higher after low-dose high-frequency ALS training](ldhf-als-defibrillation-cpr-domain-gains.md) — a narrower finding that bears on this claim
 - [The largest 12-month between-group difference in ALS performance is in non-technical skills, favouring low-dose high-frequency training](ldhf-als-largest-gain-non-technical-skills.md) — a narrower finding that bears on this claim

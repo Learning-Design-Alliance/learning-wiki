@@ -43,11 +43,12 @@ Sub-group analyses of the same trial, which randomised 45 schools to PATHS or us
 
 ## Discussion
 
-
 ## Learner Variables
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
+
+- [SEL program effects vary by student risk level, sometimes larger for those least at risk and sometimes larger for those most at risk](sel-effects-vary-by-risk-level.md) — the general claim this finding bears on, with the studies behind it
 - [In a trial in 45 English primary schools, PATHS made no reliable difference to Year 5 maths or reading or Year 6 maths, and Year 6 English slightly favoured the control schools](paths-no-academic-attainment-impact-uk-rct.md) — a broader claim this one bears on
 - [No reliable difference in literacy was detected for pupils eligible for free school meals offered the SHINE in Secondaries Saturday school](shine-secondaries-fsm-subgroup-no-differential-benefit.md) — related
 - [No reliable difference in the effect of Catch Up Numeracy or equal-time one-to-one teaching was detected by gender or free school meal eligibility](catch-up-numeracy-no-subgroup-differential-effects.md) — related

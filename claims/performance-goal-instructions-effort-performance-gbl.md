@@ -44,7 +44,8 @@ In the randomized 2×2 experiment (N = 450), robust regression controlling for t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mastery-approach goals lead to better task performance than performance-approach goals, particularly without anticipated feedback and without time pressure](mastery-approach-beats-performance-approach-no-feedback-no-pressure.md) — the general claim this finding bears on, with the studies behind it
 - [Prior mastery-approach goals moderate the effect of performance-approach goal instructions on mental effort](prior-mastery-goals-moderate-effort-effect.md) — related
 - [Mastery-approach goal instructions do not induce mastery-approach goals and show no effects on learning outcomes in secondary school game-based learning](mastery-goal-instructions-no-effect-secondary-gbl.md) — related

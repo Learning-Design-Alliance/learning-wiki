@@ -44,8 +44,9 @@ Double-blind randomized controlled trial of 78 medical interns randomized to VFB
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In surgical training, video-based coaching produces significantly larger improvement in technical skill from baseline to final assessment than control conditions](vbc-larger-change-scores-baseline.md) — the general claim this finding bears on, with the studies behind it
 - [Both video feedback and group discussion workshops produced significant within-group improvements in patient education performance](both-workshops-improved-osler-within-group.md) — related
 - [The VFB and GD groups were statistically comparable at baseline on demographics and OSLER scores](vfb-gd-baseline-equivalence.md) — related
 - [Scenario-based simulation ward rounds combined with video feedback improve teaching ward round assessment scores in gastroenterology residents](simulation-ward-rounds-video-feedback-improve-ward-round-performance.md) — related

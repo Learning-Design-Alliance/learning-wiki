@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Captioning second-language videos produces large benefits for comprehension and vocabulary acquisition
-description: Captioning second-language videos produces large benefits for comprehension and vocabulary acquisition
+title: "Captions improve second-language learners' comprehension and vocabulary from video, by a large amount on average but with wide variation between studies"
+description: "Captions improve second-language learners' comprehension and vocabulary from video, by a large amount on average but with wide variation between studies"
 id: captioning-second-language-videos-large-benefits
 status: review
 generated:
@@ -38,11 +38,11 @@ sources:
     rigour: 2
 ---
 
-# Captioning second-language videos produces large benefits for comprehension and vocabulary acquisition
+# Captions improve second-language learners' comprehension and vocabulary from video, by a large amount on average but with wide variation between studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 quant-synthesis `r2`–`r3`, 1 causal `r2` · `q2`–`q3` · `i3` large
-> **Currency** · newest study 2024 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` Captioning videos improved second-language comprehension (g = 0.99) and vocabulary acquisition (g = 0.87). [→ Noetel 2022](#noetel-2022)
@@ -81,6 +81,25 @@ In this quasi-experiment, 250 Catalan/Spanish university students in eight intac
 
 > "participants in the CG consistently outperformed participants in the UG up to the C2 level, at which point differences were no longer significant"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do captions help language learners understand and learn from video?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **10 distinct studies** (5 causal, 2 quant-synthesis, 2 review, 1 theoretical), `q1`–`q3`, 2 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Noetel 2022](https://doi.org/10.3102/00346543211052329) | q3 · quant-synthesis · r3 | i3 | this claim |
+| [Reynolds et al. 2022](https://doi.org/10.3390/systems10050133) | q3 · quant-synthesis · r2 | i3 · large effect, d = 0.884 | this claim |
+| [Pujadas & Muñoz 2024](https://doi.org/10.14746/ssllt.38036) | q2 · causal · r2 | i? | this claim |
+| [Gernsbacher 2015](https://doi.org/10.1177/2372732215602130) | q3 · review · r1 | i? | [Same-language captions improve second-language learners' listening comprehension across la](captions-improve-l2-listening-comprehension-across-genres.md) (supports) |
+| Murphy 2020 | q2 · review · r3 | i? | [School-aged foreign language learners who watched videos with captions in the target langu](judicious-technology-use-fl-learning.md) (supports) |
+| [Behroozizad and Majidi 2015](https://doi.org/10.7575/aiac.alls.v.6n.4p.115) | q3 · causal · r2 | i? | [Captioning mode significantly affected listening comprehension, with full captions outperf](caption-mode-anova-full-beats-keyword-beats-none.md) (supports) |
+| [BavaHarji 2014](https://doi.org/10.5539/elt.v7n5p1) | q2 / q3 · causal · r2 | i? | [EFL undergraduates in a class that watched captioned instructional videos scored higher on](captions-improve-vocabulary-acquisition-efl.md) (supports); [Viewing captioned instructional videos does not significantly improve EFL learners' conten](captions-no-effect-content-comprehension-efl.md) (counts against) |
+| Sirmandi and Sardareh 2016 | q2 · causal · r2 | i? | [Intermediate EFL learners who watched BBC World clips with bimodal English subtitles signi](bimodal-subtitles-outperform-vocabulary-posttest.md) (supports) |
+| [Maha F. Alfahad 2025](https://doi.org/10.17507/tpls.1505.26) | q2 · causal · r1 | i? | [Saudi female EFL students taught with captioned film clips showed greater incidental learn](captioned-film-clips-improve-incidental-collocation-learning.md) (supports) |
+| [Darcy 2018](https://doi.org/10.5070/b5.35963) | q1 · theoretical · r3 | i? | [Bimodal captioned input improved L2 listening skills, generalizing to unfamiliar sentences](bimodal-captioned-input-improves-segmentation.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 A second meta-analysis agrees that on-screen text has a large average effect on vocabulary, but it measured only immediate, receptive knowledge of meaning and pooled first-language subtitles with captions. The size is not settled: a narrative review (Wi & Boers, 2025) reports a larger meta-analysis of incidental learning from captioned video (Kurokawa et al., 2024) with a moderate effect, which could not be read directly. For comprehension, a study across nine episodes found that captions helped most learners but made no reliable difference for the few at C2 level, so the benefit should not be assumed for near-native learners.
@@ -99,7 +118,7 @@ A second meta-analysis agrees that on-screen text has a large average effect on 
 - [Earlier meta-analyses, as reported second-hand, find that glosses improve L2 vocabulary learning and that text-and-picture glosses outperform single-mode glosses](glossing-medium-large-effects-l2-vocabulary.md) — related
 - [Incidental vocabulary exposure produces reliable learning, but learners pick up only a small share of the unknown words they meet](incidental-vocabulary-exposure-limited.md) — related
 - [Students perceived AI as helping their text comprehension in Greek language class](students-perceived-ai-text-comprehension-help.md) — related
-- [Providing captions of any type improved general listening comprehension of EFL students compared with no captions](captions-any-type-effective-listening.md) — a narrower finding that bears on this claim
+- [Providing captions of any type improved general listening comprehension of EFL students compared with no captions](caption-mode-anova-full-beats-keyword-beats-none.md) — a narrower finding that bears on this claim
 - [Full captions significantly improved EFL learners' general listening comprehension from pre-test to post-test](full-captions-improve-listening-comprehension.md) — a narrower finding that bears on this claim
 - [EFL undergraduates in a class that watched captioned instructional videos scored higher on vocabulary tests than a class that watched the same videos without captions](captions-improve-vocabulary-acquisition-efl.md) — a narrower finding that bears on this claim
 - [EFL learners who watched captioned videos all felt captions increased their vocabulary, and most did not feel they missed the story, but few felt captions improved their understanding](captions-perceived-as-vocabulary-aid-not-distraction.md) — related

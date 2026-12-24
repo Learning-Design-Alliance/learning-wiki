@@ -43,8 +43,11 @@ Single-group study of 79 dental students completing the Cochrane risk-of-bias to
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Some courses in evidence-based practice show large effects on total test scores that combine knowledge and skills](ebp-teaching-large-effects-total-test-scores-some-studies.md) — the general claim this finding bears on, with the studies behind it
+
+- [A single two-hour EBM literature searching workshop did not significantly improve medical students' overall EBM literature searching skills at one week (10.51 vs. 10.50, P=0.99)](single-workshop-no-literature-searching-gain.md) — the general claim this finding bears on, with the studies behind it
 - [After EBD training, most student responses demonstrate acquired and applied critical appraisal knowledge, though gaps persist](ebd-secondary-outcomes-acquired-applied-responses.md) — related
 - [Student–expert agreement on bias assessment improves significantly after EBD training](student-expert-agreement-improves-post-ebd-training.md) — related
 - [Subgroup analysis finds no significant differences in outcomes by training duration or prior EBD education](ebd-subgroup-no-differences-duration-prior-education.md) — related

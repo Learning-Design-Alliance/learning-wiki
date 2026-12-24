@@ -43,8 +43,9 @@ Cited experiment by Corbalan, Kester and van Merriënboer on shared versus syste
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adaptive scaffolding shows descriptively higher effects than adaptable scaffolding in simulation-based learning, though the difference is not statistically significant](adaptive-scaffolding-descriptively-higher-than-adaptable.md) — the general claim this finding bears on, with the studies behind it
 
 - [System-controlled adaptive instruction does not necessarily yield higher transfer than nonadaptive static approaches](system-control-not-superior-transfer.md)
 - [Advanced learners may benefit from learner-controlled selection of learning tasks and levels of generality](learner-control-advanced-learners-flexibility.md)

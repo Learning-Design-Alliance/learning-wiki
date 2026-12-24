@@ -1,0 +1,688 @@
+# Hoang, Hepburn, Morawska & Sanders (2025): self-reflection prompts added to a
+# short online clinical skills module. Randomised trial, 88 students, one session.
+#
+# The article's Table 3 heads its last column "Effect size" and prints a d with
+# an unlabelled bracket; the brackets are recorded as confidence intervals on
+# that reading. Every d is for the post-training ANCOVA, in favour of the
+# reflection group when positive.
+#
+# The article disagrees with itself in places, and the record follows Table 3:
+# the abstract claims better procedural performance (the total was p = .052);
+# the text says both that the interview total was significant and that it only
+# approached significance; and the text gives the experimental group more men,
+# where Table 2 gives the control group more. The dose is printed as 18 and 10
+# minutes in Table 1, and the discussion calls the module 27 minutes.
+
+schema_version: 2
+study:
+  key: hoang-2025
+  citation: 'Hoang, A., Hepburn, S.-J., Morawska, A., & Sanders, M. R. (2025). The effect of self-reflection
+    on the outcomes of online clinical skills training: a comparative study. Advances in Health Sciences
+    Education, 30(5), 1621–1639.'
+  doi: 10.1007/s10459-025-10425-8
+  design:
+    family: randomized-controlled-trial
+    design_detail: 2 (self-reflection prompt or none) x 2 (pre, post) randomized controlled trial with
+      block randomization in blocks of 20. Post-training outcomes compared by ANCOVA controlling for the
+      baseline score.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: reflective-practice-evidence-mixed-in-professional-education
+  bearing: supports
+  anchor: hoang-et-al-2025
+evidence_base:
+  unit: participants
+  size:
+    value: 88
+    unit: participants
+  additional_sizes:
+  - value: 132
+    unit: participants
+    note: registered for the study
+  - value: 109
+    unit: participants
+    note: completed the baseline survey
+  population:
+    description: Undergraduate and postgraduate health, behavioural and social science students, recruited
+      through one university; 86.36% female, 72.72% undergraduate; psychology (30.68%) and education (19.31%)
+      the largest fields among them.
+    age_or_stage: University students, most aged 20-24 years (63.64%); ages are given only in bands
+    age: unreported
+  context:
+    setting: One session of about 70 minutes over Zoom, timed by a research assistant who also played
+      the simulated parent; February to August 2023. Single module adapted from the Triple P - Positive
+      Parenting Program on conducting an initial interview.
+  arms:
+  - id: self-reflection
+    description: Pre-recorded lecture with self-reflective verbal prompts, written materials, then written
+      self-reflection worksheets and a five-minute guided mindfulness (breathing) exercise.
+    size:
+      value: 44
+      unit: participants
+    elements:
+    - term: self-reflection prompts and written reflection
+      anchors:
+      - elements/reflection
+    - term: guided mindfulness meditation
+    dose:
+      amount: 18 + 10
+      unit: minutes
+      detail: 18 min lecture and materials, 10 min worksheet and mindfulness (Table 1)
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: no-reflection
+    description: The same pre-recorded lecture without prompts and the written materials, then reading
+      and reviewing the materials.
+    size:
+      value: 44
+      unit: participants
+    dose:
+      amount: 18 + 10
+      unit: minutes
+      detail: 18 min lecture and materials, 10 min reading and reviewing materials (Table 1)
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+comparisons:
+- id: reflection-vs-none
+  kind: between-groups
+  index_arm: self-reflection
+  reference_arm: no-reflection
+  description: The training module with the reflection and mindfulness package against the same module
+    with time to review the materials. The parts of the package are not separated.
+- id: observer-scoring
+  kind: none
+  description: Agreement of the two observers who scored the role plays; no contrast.
+observations:
+- id: knowledge-quiz
+  sample:
+    value: 88
+    unit: participants
+  comparison_ref: reflection-vs-none
+  outcome:
+    construct: Knowledge of evidence-based parenting consultation
+    source_language: Theoretical Knowledge Quiz
+    measure: Quiz of four single-choice questions used in Triple P accreditation
+    scale: quiz score, four questions
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after training, same session
+    offset:
+      value: 0
+      unit: days
+      from: end of the training module
+  result:
+    measure_type: cohens_d
+    estimate: 0.59
+    ci_lower: 0.07
+    ci_upper: 1.11
+    interval_type: confidence
+    p_value: <.05
+    statistic: F(1,86) = 6.98
+    descriptives: reflection 1.61 (0.81) to 2.39 (0.65); control 1.86 (0.77) to 1.93 (0.82)
+    model: ANCOVA controlling for the baseline score of the same outcome
+    interpretation: Significant
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Knowledge 1.61 (0.81) 2.39 (0.65) 1.86 (0.77) 1.93 (0.82) t(86)=-1.48, p >.05 F(1,86)
+    = 6.98, p <.05* 0.59 [0.07, 1.11]
+  source_location: Table 3
+- id: interview-total
+  sample:
+    value: 88
+    unit: participants
+  comparison_ref: reflection-vs-none
+  outcome:
+    construct: Clinical interview competency, total
+    source_language: overall Interview Competency Score
+    measure: Role-play intake interview with a simulated parent, recorded and scored by two trained research
+      assistants
+    scale: sum of the interpersonal and procedural scores
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after training, same session
+    offset:
+      value: 0
+      unit: days
+      from: end of the training module
+  result:
+    measure_type: cohens_d
+    estimate: 0.46
+    ci_lower: 0.0
+    ci_upper: 1.0
+    interval_type: confidence
+    p_value: <.05
+    statistic: F(1,86) = 4.12
+    descriptives: reflection 32.19 (14.00) to 49.93 (14.29); control 23.73 (11.85) to 38.89 (13.98)
+    model: ANCOVA controlling for the baseline score of the same outcome
+    interpretation: Significant
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The reflection group already scored higher before training, t(86) = 3.06, p < .05.
+    The text also describes this score as having only approached significance.
+  source_quote: 49.93 (14.29) 23.73 (11.85) 38.89 (13.98) t(86) = 3.06, p <.05 F(1,86) = 4.12, p = < 0.05
+    0.46 [0.00, 1.00]
+  source_location: Table 3
+- id: interpersonal-total
+  sample:
+    value: 88
+    unit: participants
+  comparison_ref: reflection-vs-none
+  outcome:
+    construct: Interpersonal consultation skills
+    source_language: Interpersonal skills - total
+    measure: Role-play intake interview with a simulated parent, recorded and scored by two trained research
+      assistants
+    scale: sum of 2 checklist items
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after training, same session
+    offset:
+      value: 0
+      unit: days
+      from: end of the training module
+  result:
+    measure_type: cohens_d
+    estimate: 0.46
+    ci_lower: -0.05
+    ci_upper: 0.97
+    interval_type: confidence
+    p_value: <.05
+    statistic: F(1,86) = 4.33
+    descriptives: reflection 8.92 (4.70) to 12.43 (4.57); control 6.31 (4.19) to 9.03 (4.50)
+    model: ANCOVA controlling for the baseline score of the same outcome
+    interpretation: Significant
+    note: The F test is marked significant although the printed interval for d includes zero.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The reflection group scored higher before training, t(86) = 2.75; the p value is
+    printed as "<.5".
+  source_quote: Interpersonal skills - total 8.92 (4.70) 12.43 (4.57) 6.31 (4.19) 9.03 (4.50) t(86) =
+    2.75, p <.5 F(1,86) = 4.33; p <.05* 0.46 [-0.05, 0.97]
+  source_location: Table 3
+- id: interpersonal-confidence-to-deliver
+  sample:
+    value: 88
+    unit: participants
+  comparison_ref: reflection-vs-none
+  outcome:
+    construct: Observed confidence in delivering a consultation
+    source_language: Confidence to deliver
+    measure: Role-play intake interview with a simulated parent, recorded and scored by two trained research
+      assistants
+    scale: checklist item
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after training, same session
+    offset:
+      value: 0
+      unit: days
+      from: end of the training module
+  result:
+    measure_type: cohens_d
+    estimate: 0.59
+    ci_lower: 0.07
+    ci_upper: 1.11
+    interval_type: confidence
+    p_value: <.05
+    statistic: F(1,86) = 7.22
+    descriptives: reflection 4.47 (2.09) to 6.59 (2.28); control 3.23 (1.92) to 4.62 (2.29)
+    model: ANCOVA controlling for the baseline score of the same outcome
+    interpretation: Significant
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Rated by observers, not self-reported. The reflection group scored higher before
+    training.
+  source_quote: Confidence to deliver 4.47 (2.09) 6.59 (2.28) 3.23 (1.92) 4.62 (2.29) t(86) = 2.89, p
+    <.05 F(1,86) = 7.22, p <.05* 0.59 [0.07, 1.11]
+  source_location: Table 3
+- id: procedural-total
+  sample:
+    value: 88
+    unit: participants
+  comparison_ref: reflection-vs-none
+  outcome:
+    construct: Procedural interview skills
+    source_language: Procedure skills- Total
+    measure: Role-play intake interview with a simulated parent, recorded and scored by two trained research
+      assistants
+    scale: sum of 8 checklist items, each 0-10
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after training, same session
+    offset:
+      value: 0
+      unit: days
+      from: end of the training module
+  result:
+    measure_type: cohens_d
+    estimate: 0.41
+    ci_lower: -0.1
+    ci_upper: 0.92
+    interval_type: confidence
+    p_value: '.052'
+    statistic: F(1,86) = 3.886
+    descriptives: reflection 23.27 (10.05) to 37.50 (10.70); control 17.42 (8.70) to 29.85 (10.57)
+    model: ANCOVA controlling for the baseline score of the same outcome
+    interpretation: Not significant
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The abstract says procedural performance improved significantly more in the reflection
+    group; the results section says the total did not reach significance.
+  source_quote: Procedure skills- Total 23.27 (10.05) 37.50 (10.70) 17.42 (8.70) 29.85 (10.57) t(86) =
+    2.92, p <.05 F(1,86) = 3.886, p =.052 0.41 [-0.10, 0.92]
+  source_location: Table 3
+- id: procedural-specific-description
+  sample:
+    value: 88
+    unit: participants
+  comparison_ref: reflection-vs-none
+  outcome:
+    construct: Helping a parent describe a problem behaviour specifically
+    source_language: Helped the parent come up with a specific description of the problem behaviour
+    measure: Role-play intake interview with a simulated parent, recorded and scored by two trained research
+      assistants
+    scale: checklist item, 0-10
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after training, same session
+    offset:
+      value: 0
+      unit: days
+      from: end of the training module
+  result:
+    measure_type: cohens_d
+    estimate: 0.55
+    ci_lower: 0.03
+    ci_upper: 1.07
+    interval_type: confidence
+    p_value: <.05
+    statistic: F(1,86) = 6.81
+    descriptives: reflection 3.42 (2.36) to 5.80 (2.22); control 2.67 (2.14) to 4.33 (2.33)
+    model: ANCOVA controlling for the baseline score of the same outcome
+    interpretation: Significant
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: One of eight procedural items, each tested separately; no correction for multiple
+    tests is mentioned.
+  source_quote: 4.33 (2.33) t(86) = 1.56, p >.05 F(1,86) = 6.81, p <.05* 0.55 [0.03, 1.07]
+  source_location: Table 3
+- id: procedural-identify-consequences
+  sample:
+    value: 88
+    unit: participants
+  comparison_ref: reflection-vs-none
+  outcome:
+    construct: Questioning to identify the consequences of a behaviour
+    source_language: Used more specific questioning techniques to identify the consequences of the behaviour
+    measure: Role-play intake interview with a simulated parent, recorded and scored by two trained research
+      assistants
+    scale: checklist item, 0-10
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after training, same session
+    offset:
+      value: 0
+      unit: days
+      from: end of the training module
+  result:
+    measure_type: cohens_d
+    estimate: 0.7
+    ci_lower: 0.18
+    ci_upper: 1.22
+    interval_type: confidence
+    p_value: <.05
+    statistic: F(1,86) = 10.162
+    descriptives: reflection 0.83 (1.24) to 4.06 (2.46); control 0.86 (1.48) to 2.47 (2.21)
+    model: ANCOVA controlling for the baseline score of the same outcome
+    interpretation: Significant
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: One of eight procedural items, each tested separately; no correction for multiple
+    tests is mentioned.
+  source_quote: 2.47 (2.21) t(86)=-0.12, p >.05 F(1,86) = 10.162, p <.05* 0.70 [0.18, 1.22]
+  source_location: Table 3
+- id: self-rated-confidence
+  sample:
+    value: 88
+    unit: participants
+  comparison_ref: reflection-vs-none
+  outcome:
+    construct: Self-rated confidence in consultations
+    source_language: Confidence
+    measure: Practitioner Consultation Skills Checklist, six items used across confidence and self-evaluation
+    scale: 7-point Likert items
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after training, same session
+    offset:
+      value: 0
+      unit: days
+      from: end of the training module
+  result:
+    measure_type: cohens_d
+    estimate: 0.46
+    ci_lower: -0.05
+    ci_upper: 0.97
+    interval_type: confidence
+    p_value: '>.05'
+    statistic: F(1,86) = 1.908
+    descriptives: reflection 6.27 (3.08) to 9.41 (2.07); control 5.14 (2.46) to 9.50 (2.32)
+    model: ANCOVA controlling for the baseline score of the same outcome
+    interpretation: Not significant
+    note: The printed d is positive although the control group has the slightly higher post-training mean;
+      the article does not explain it or say which way the adjusted difference runs.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Confidence 6.27 (3.08) 9.41 (2.07) 5.14 (2.46) 9.50 (2.32) t(86) = 1.91, p >.05 F(1,86)
+    1.908, p >.05 0.46 [-0.05, 0.97]
+  source_location: Table 3
+- id: self-efficacy
+  sample:
+    value: 88
+    unit: participants
+  comparison_ref: reflection-vs-none
+  outcome:
+    construct: Self-efficacy for consultation skills
+    source_language: Self-efficacy
+    measure: Practitioner Consultation Skills Checklist, six items used across confidence and self-evaluation
+    scale: 7-point Likert items
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after training, same session
+    offset:
+      value: 0
+      unit: days
+      from: end of the training module
+  result:
+    measure_type: cohens_d
+    estimate: 0.0
+    ci_lower: -0.51
+    ci_upper: 0.51
+    interval_type: confidence
+    p_value: '>.05'
+    statistic: F(1,86) = 0.79
+    descriptives: reflection 13.66 (5.96) to 18.02 (4.12); control 11.82 (5.59) to 19.45 (4.42)
+    model: ANCOVA controlling for the baseline score of the same outcome
+    interpretation: Not significant
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Self-efficacy 13.66 (5.96) 18.02 (4.12) 11.82 (5.59) 19.45 (4.42) t(86) = 1.49, p >.5
+    F(1,86) 0.79, p >.05 0.00 [-0.51, 0.51]
+  source_location: Table 3
+- id: mean-knowledge-reflection
+  sample:
+    value: 44
+    unit: participants
+  arm_ref: self-reflection
+  outcome:
+    construct: Knowledge of evidence-based parenting consultation
+    source_language: Theoretical Knowledge Quiz
+    measure: Quiz of four single-choice questions used in Triple P accreditation
+    scale: quiz score, four questions
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after training, same session
+    offset:
+      value: 0
+      unit: days
+      from: end of the training module
+  result:
+    measure_type: mean
+    estimate: 2.39
+    sd: 0.65
+    unit: quiz score, four questions
+    note: Unadjusted post-training mean
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Knowledge 1.61 (0.81) 2.39 (0.65) 1.86 (0.77) 1.93 (0.82) t(86)=-1.48, p >.05 F(1,86)
+    = 6.98, p <.05* 0.59 [0.07, 1.11]
+  source_location: Table 3
+- id: mean-knowledge-control
+  sample:
+    value: 44
+    unit: participants
+  arm_ref: no-reflection
+  outcome:
+    construct: Knowledge of evidence-based parenting consultation
+    source_language: Theoretical Knowledge Quiz
+    measure: Quiz of four single-choice questions used in Triple P accreditation
+    scale: quiz score, four questions
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after training, same session
+    offset:
+      value: 0
+      unit: days
+      from: end of the training module
+  result:
+    measure_type: mean
+    estimate: 1.93
+    sd: 0.82
+    unit: quiz score, four questions
+    note: Unadjusted post-training mean
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Knowledge 1.61 (0.81) 2.39 (0.65) 1.86 (0.77) 1.93 (0.82) t(86)=-1.48, p >.05 F(1,86)
+    = 6.98, p <.05* 0.59 [0.07, 1.11]
+  source_location: Table 3
+- id: mean-interview-reflection
+  sample:
+    value: 44
+    unit: participants
+  arm_ref: self-reflection
+  outcome:
+    construct: Clinical interview competency, total
+    source_language: overall Interview Competency Score
+    measure: Role-play intake interview with a simulated parent, recorded and scored by two trained research
+      assistants
+    scale: sum of the interpersonal and procedural scores
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after training, same session
+    offset:
+      value: 0
+      unit: days
+      from: end of the training module
+  result:
+    measure_type: mean
+    estimate: 49.93
+    sd: 14.29
+    unit: total interview competency score
+    note: Unadjusted post-training mean
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 49.93 (14.29) 23.73 (11.85) 38.89 (13.98) t(86) = 3.06, p <.05 F(1,86) = 4.12, p = < 0.05
+    0.46 [0.00, 1.00]
+  source_location: Table 3
+- id: mean-interview-control
+  sample:
+    value: 44
+    unit: participants
+  arm_ref: no-reflection
+  outcome:
+    construct: Clinical interview competency, total
+    source_language: overall Interview Competency Score
+    measure: Role-play intake interview with a simulated parent, recorded and scored by two trained research
+      assistants
+    scale: sum of the interpersonal and procedural scores
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after training, same session
+    offset:
+      value: 0
+      unit: days
+      from: end of the training module
+  result:
+    measure_type: mean
+    estimate: 38.89
+    sd: 13.98
+    unit: total interview competency score
+    note: Unadjusted post-training mean
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: 49.93 (14.29) 23.73 (11.85) 38.89 (13.98) t(86) = 3.06, p <.05 F(1,86) = 4.12, p = < 0.05
+    0.46 [0.00, 1.00]
+  source_location: Table 3
+- id: observer-agreement-icc
+  comparison_ref: observer-scoring
+  outcome:
+    construct: Interrater reliability of the observed interview scores
+    source_language: Interrater reliability
+    measure: Two research assistants independently scoring every pre- and post-training recording
+    scale: intraclass correlation
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: pre- and post-training recordings
+  result:
+    measure_type: reliability
+    estimate: 0.89
+    reliability:
+      statistic: icc
+      over: raters
+      form: The ICC model is not stated
+    note: Pearson correlation between the raters' scores r = .80, p < .001.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The ICC indicated excellent reliability between raters, with a value of 0.89.
+  source_location: Method, Observational data
+not_yet_extracted:
+- Six other procedural items and the empathy item in Table 3, none significant
+- Baseline differences by gender on self-efficacy, confidence and observed scores
+- Cronbach's alpha of 0.95 for the self-report checklist

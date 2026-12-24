@@ -65,9 +65,9 @@ Subgroup analysis of subject discipline under the random-effects model: science 
 
 ## Related Claims
 - [Digital game-based instruction outperformed both traditional and multimedia control treatments, with no statistically significant difference between the two control types](control-treatment-traditional-multimedia-no-difference.md) — related
-- [Digital game-based STEM education showed a moderate overall positive effect on students' learning achievement compared with non-digital game instruction (ES = 0.667)](digital-games-moderate-overall-effect-stem-achievement.md) — related
+- [Digital game-based STEM education had a moderate positive effect on students' learning achievement compared with traditional or multimedia instruction (ES = 0.667)](digital-games-moderate-overall-effect-stem-achievement.md) — related
 - [Computer-based and mobile digital games both significantly enhanced STEM learning, with no significant difference between the two platforms](gaming-platform-computer-mobile-no-difference.md) — related
-- [Digital game-based learning benefited primary education most, with a large effect (ES = 0.835) significantly exceeding secondary and higher education](primary-education-largest-dgbl-effect.md) — related
+- [In a meta-analysis of digital game-based STEM learning, the effect was largest in primary education (ES = 0.835, against 0.487 and 0.492 in secondary and higher education), but the overall test of differences between levels was not significant](primary-education-largest-dgbl-effect.md) — related
 - [Science-related subject areas (mathematics, science, medical science) show larger effects than programming technology and other fields](subject-area-moderates-cps-critical-thinking-effects.md) — related
 - [Digital technology-assisted STEM education shows a significantly larger effect on science achievement (d=2.838) than on mathematics achievement (d=1.255)](stem-digital-effect-science-larger-than-math.md) — related
 - [Digital game-based STEM learning outperforms traditional STEM learning with a larger-than-medium pooled effect (g = 0.624)](meta1-dgbl-stem-medium-large-general-effect.md) — related

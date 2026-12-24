@@ -1,0 +1,114 @@
+{
+  "principle": "patterns/stress-inoculation-training",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "mental-training-positive-effects-surgical-stress",
+      "question": "Does training in coping skills beforehand make people feel less stressed when they perform a pressured task?",
+      "members": [
+        [
+          "task-focusing-instruction-reduces-cpr-stress",
+          "~"
+        ],
+        [
+          "stai6-change-no-difference-btsf-em-residents",
+          "-"
+        ],
+        [
+          "mental-imagery-lower-stress-vas-not-significant",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "perceived-stress-decreases-across-simulations",
+      "question": "Do learners feel less stressed or anxious as they repeat a simulation?",
+      "members": [
+        [
+          "stress-decreases-second-simulation",
+          "+"
+        ],
+        [
+          "no-anxiety-reduction-repeated-simulation-exposure",
+          "-"
+        ],
+        [
+          "simulation-training-no-change-perceived-stress-bronchoscopy",
+          "-"
+        ],
+        [
+          "simulation-no-between-group-anxiety-stress-reduction",
+          "~"
+        ],
+        [
+          "hfs-initial-anxiety-eased-by-instructors-and-repetition",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "high-stress-simulation-impairs-performance",
+      "question": "Does stress during a simulation hurt performance?",
+      "members": [
+        [
+          "stress-overload-negatively-correlated-hands-on-time",
+          "+"
+        ],
+        [
+          "vr-stress-training-lower-accuracy",
+          "+"
+        ],
+        [
+          "psychological-stress-negatively-correlated-with-confidence-no-performance-association",
+          "-"
+        ],
+        [
+          "higher-perceived-stress-in-recently-trained-group",
+          "-"
+        ],
+        [
+          "no-stress-association-hrv-or-performance",
+          "-"
+        ],
+        [
+          "negative-emotions-inversely-correlated-performance-simulated-acute-care",
+          "+"
+        ],
+        [
+          "moderate-stress-anxiety-facilitates-simulation-learning",
+          "~"
+        ],
+        [
+          "stress-anxiety-predominant-sbe-review",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "mp-improves-surgical-performance-majority",
+      "question": "Does rehearsing a procedure in the mind improve how well people then perform it?",
+      "members": [
+        [
+          "mental-imagery-improves-first-cystoscopy-performance-novice-residents",
+          "+"
+        ],
+        [
+          "mental-imagery-as-effective-as-haptic-simulator",
+          "+"
+        ],
+        [
+          "mental-imagery-cognitive-aid-improves-nontechnical-skills-cpr-simulation",
+          "~"
+        ],
+        [
+          "mental-imagery-no-overall-osats-improvement",
+          "-"
+        ],
+        [
+          "mental-imagery-no-technical-skills-difference-acat1",
+          "-"
+        ]
+      ]
+    }
+  ]
+}

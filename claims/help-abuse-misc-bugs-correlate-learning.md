@@ -63,9 +63,8 @@ Per-category correlations with post-test scores, pre-test partialed out, from th
 
 ## Related Claims
 
-- [Students' tutor actions conformed to the help-seeking model only 27% of the time, with Clicking Through Hints the most frequent bug (33%)](73-percent-help-seeking-errors-log-analysis.md) — related
-- [Frequency of meta-cognitive bugs strongly predicts lower post-test scores (partial r = -0.65), but the relation is correlational](bug-rate-correlates-with-learning-partial-r-065.md) — a broader claim this one bears on
+- [Students' tutor actions conformed to the help-seeking model only 27% of the time, with Clicking Through Hints the most frequent bug (33%)](help-seeking-error-rate-73-percent.md) — related
+- [Frequency of meta-cognitive bugs strongly predicts lower post-test scores (partial r = -0.65), but the relation is correlational](help-seeking-bug-rate-correlates-lower-posttest.md) — a broader claim this one bears on
 - [The help-seeking model's real-time assessment of help-seeking behavior correlates with independent measures of help seeking](help-seeking-model-construct-validity.md) — related
 - [After partialling out prior knowledge, errors remain a negative correlate of outcomes while slower operation predicts better outcomes](partialled-process-measures-reverse-associations.md) — related
-- [The frequency of students' help-seeking bugs strongly predicts lower post-test performance, but meta-cognitive success adds no significant variance beyond cognitive success](help-seeking-bug-rate-correlates-lower-posttest.md) — a broader claim this one bears on
 - [Try-Step Abuse (fast solution attempts) was not correlated with learning, and fast attempts were almost as often correct as deliberate ones](try-step-abuse-not-correlated-with-learning.md) — a narrower finding that bears on this claim

@@ -45,6 +45,8 @@ Prospective study of 46 novice residents guided through the SIMULATE curriculum;
 Problems in the article itself, found on checking this page against it: The abstract prints different p values (0.004 semi-rigid, 0.007 flexible) from the results section (0.0006, 0.0003) for the same OSATS improvement.
 
 ## Related Claims
+
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — the general claim this finding bears on, with the studies behind it
 - [Adding fresh frozen cadaver training to the curriculum shows no significant difference in OR performance versus VR-plus-bench training](ffc-addition-no-or-performance-difference.md) — related
 - [Three studies in a review of neurosurgical training reported better live-patient outcomes for residents trained on XR simulators than for residents not trained with XR](xr-training-transfers-to-live-patient-outcomes.md) — a broader claim this one bears on
 - [Most studies in a review found that simulation-based training shortened laparoscopic performance time in the operating room or on a porcine model](simulation-training-improves-performance-time.md) — a broader claim this one bears on

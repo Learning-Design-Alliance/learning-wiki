@@ -62,8 +62,9 @@ Mentor focus group account. Mentors reported that some educators initially misre
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Preschool teachers receiving coaching and communities of practice report faster growth in classroom management self-efficacy than waitlist teachers](pyramid-model-coaching-teacher-self-reported-efficacy-growth.md) — the general claim this finding bears on, with the studies behind it
 - [Ongoing professional development is described as critical to coaches' growth and confidence in their coaching skills, and coaches also benefit from mentorship](ongoing-pd-mentorship-critical-coach-growth.md) — possibly the same claim (merge candidate)
 - [Mentorship in the responsive PD community was bidirectional: both novice and veteran teachers benefited from interactions, transcending the typical mentor-mentee dyad](bidirectional-mentorship-in-responsive-cop.md) — related
 - [Recognition from faculty and research mentors fostered students' self-efficacy, choice, and persistence in astronomy](faculty-recognition-astronomy-persistence.md) — related

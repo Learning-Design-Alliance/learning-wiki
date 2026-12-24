@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Classroom Design Affects Learning Progress
-description: Physical classroom design factors — light, air quality, temperature, ownership, flexibility, and visual stimulation — account for a measurable share of variation in pupils' academic progress.
+title: "In English primary schools, pupils' yearly progress is associated with the physical features of their classrooms"
+description: "In English primary schools, pupils' yearly progress is associated with the physical features of their classrooms"
 status: review
 generated:
   by: claude/unspecified
@@ -39,7 +39,7 @@ evidence_strength: moderate
 newest_evidence: 2015
 ---
 
-# Classroom Design Affects Learning Progress
+# In English primary schools, pupils' yearly progress is associated with the physical features of their classrooms
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 associational `r2`, 1 review `r?` · `q2`
@@ -88,16 +88,21 @@ A review synthesising the classroom-environment literature into two channels. **
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does the physical design of a classroom (light, air, temperature, layout, displays) change how much learners progress?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **6 distinct studies** (3 review, 2 associational, 1 causal), `q2`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does the physical design of a classroom (light, air, temperature, layout, displays) change how much learners progress?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **11 distinct studies** (5 review, 3 associational, 3 causal), `q2`–`q3`, 1 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Barrett et al. 2015](https://doi.org/10.1016/j.buildenv.2015.02.013) | q2 · associational · r2 | i? | this claim |
 | [Barrett et al. 2013](https://doi.org/10.1016/j.buildenv.2012.09.016) | q2 · associational · r? | i? | this claim |
 | [Cheryan et al. 2014](https://doi.org/10.1177/2372732214548677) | q2 · review · r? | i? | this claim |
-| [Imms and Byers 2016](https://doi.org/10.1007/s10984-016-9210-0) | q2 · causal · r? | i2 · medium-to-very-large positive effects for two classes, small negative effects for a third (d range -0.46 to +1.98) | [Learning Space Redesign Alone Insufficient](learning-space-redesign-alone-insufficient.md) (qualifies) |
+| [Imms and Byers 2016](https://doi.org/10.1007/s10984-016-9210-0) | q2 · causal · r? | i2 · medium-to-very-large positive effects for two classes, small negative effects for a third (d range -0.46 to +1.98) | [In one Australian secondary school, two of three mathematics classes taught in redesigned ](learning-space-redesign-alone-insufficient.md) (qualifies) |
 | Digital Promise and the Institute for Applied Neuroscience 2019 | q2 · review · r2 | i? | [Physical environment elements — sunlight, nature views, temperature, and lighting — affect](physical-environment-affects-learning.md) (supports) |
 | Perez 2024 | q2 · review · r1 | i? | [Research reviewed in a WestEd brief links natural light to better mood, concentration and ](daylight-green-views-benefit-students.md) (supports) |
+| [Angeline S. Lillard 2019](https://doi.org/10.1007/s10648-019-09483-3) | q2 · review · r1 | i? | [Cluttered classroom walls distract children and reduce learning, while intermediate-stimul](orderly-classroom-environments-support-learning.md) (supports) |
+| [Paas 2020](https://doi.org/10.1177/0963721420922183) | q2 · review · r2 | i? | [Decorated classroom environments consume children's working memory resources and lower tes](decorated-classroom-consumes-wm-lowers-scores.md) (supports) |
+| [Stoltzfus JR 2016](https://doi.org/10.1187/cbe.16-03-0126) | q2 · causal · r1 | i? | [Students taught with identical flipped active-learning instruction show no performance dif](scale-up-classroom-no-performance-advantage.md) (counts against) |
+| [Ibukunoluwa Bukola 2025](https://doi.org/10.1119/perc.2025.pr.bukola) | q2 · associational · r1 | i? | [Class size and classroom layout do not seem related to conceptual learning gains in this P](class-size-layout-not-related-to-gains.md) (counts against) |
+| [Gary Rance 2023](https://doi.org/10.1038/s41539-023-00157-y) | q3 · causal · r2 | i? | [Reading fluency development is greater during enclosed-classroom phases than open-plan pha](enclosed-classroom-faster-reading-fluency-development.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -108,7 +113,7 @@ A review synthesising the classroom-environment literature into two channels. **
 
 **Stimulation is curvilinear, and this is the most frequently misread finding.** The HEAD result does not say that colourful classrooms help; it says that rooms of intermediate visual complexity (layout, ceiling and displays together) outperform both very plain and very complex ones. Excess display competes for attention in exactly the way irrelevant graphics do in multimedia materials — see [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](seductive-details-effect.md) and [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md). The design implication is purposeful display, not maximal display.
 
-**Design does not substitute for instruction.** The variance attributable to the room is small next to the variance attributable to teaching, and redesigning space without changing pedagogy reliably produces nothing — see [Learning Space Redesign Alone Insufficient](learning-space-redesign-alone-insufficient.md). Flexible furniture that is used to seat pupils in rows is a layout change, not an instructional one.
+**Design does not substitute for instruction.** The variance attributable to the room is small next to the variance attributable to teaching, and redesigning space without changing pedagogy reliably produces nothing — see [In one Australian secondary school, two of three mathematics classes taught in redesigned rooms outperformed matched classes and the third did not, a difference the authors link to how far teachers changed their teaching](learning-space-redesign-alone-insufficient.md). Flexible furniture that is used to seat pupils in rows is a layout change, not an instructional one.
 
 **Generalisation limits.** The HEAD sample is English primary schools, where pupils spend most of the day in one room with one teacher; that design maximises the exposure through which a room could plausibly act. Secondary, higher-education, and workplace settings, where learners move between spaces, should not be assumed to show the same magnitude. The measures are also year-long progress in reading, writing, and mathematics — not attitudes, attendance, or behaviour, each of which may respond differently.
 
@@ -116,7 +121,7 @@ A review synthesising the classroom-environment literature into two channels. **
 
 ## Related Claims
 
-- [Learning Space Redesign Alone Insufficient](learning-space-redesign-alone-insufficient.md) — the necessary counterweight: design effects do not materialise without matching changes to teaching
+- [In one Australian secondary school, two of three mathematics classes taught in redesigned rooms outperformed matched classes and the third did not, a difference the authors link to how far teachers changed their teaching](learning-space-redesign-alone-insufficient.md) — the necessary counterweight: design effects do not materialise without matching changes to teaching
 - [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](seductive-details-effect.md) — the same attention cost that makes over-decorated classrooms underperform
 - [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) — the mechanism behind the stimulation factor's upper bound
 - [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — a separate route by which what happens in the room affects learning
@@ -127,5 +132,5 @@ A review synthesising the classroom-environment literature into two channels. **
 - [Research reviewed in a WestEd brief links natural light to better mood, concentration and sleep, and window views of green space to better test performance and faster recovery from stress](daylight-green-views-benefit-students.md) — related
 - [Cluttered classroom walls distract children and reduce learning, while intermediate-stimulation orderly classrooms support it](orderly-classroom-environments-support-learning.md) — a narrower finding that bears on this claim
 - [In a same-teacher study of different math classes, student characteristics contributed 7–13% of variance in instructional quality across individual lessons](student-characteristics-7-13-percent-variance-instructional-quality.md) — related
-- [Classroom views of greenery improve children's concentration compared with built views or windowless classrooms](green-classroom-views-boost-concentration.md) — a narrower finding that bears on this claim
+- [Classroom views of greenery improve children's concentration compared with built views or windowless classrooms](green-exposure-secondary-school-attention.md) — a narrower finding that bears on this claim
 - [Observed cognitive score differences favouring the natural environment reflect a practice effect from condition sequence, not the environment](practice-effect-condition-sequence-inflates-natural-environment-scores.md) — related

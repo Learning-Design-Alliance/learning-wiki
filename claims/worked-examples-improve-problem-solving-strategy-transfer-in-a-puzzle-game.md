@@ -45,11 +45,12 @@ Same randomized two-group SafeCracker experiment with 72 students. "The worked e
 
 ## Discussion
 
-
 ## Learner Variables
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Worked examples show positive average effects on learning, but findings about their effects on transfer are mixed and depend on specific instructional practices](worked-example-transfer-effects-inconclusive.md) — the general claim this finding bears on, with the studies behind it
 - [Worked Examples Improve Problem Solving Strategy Retention In A Puzzle Game](worked-examples-improve-problem-solving-strategy-retention-in-a-puzzle-game.md)
 - [Worked Examples With Practice Improve Transfer](worked-examples-with-practice-improve-transfer.md)
 - [Studying worked examples between two rounds of a computer puzzle game produced significantly greater knowledge map improvement than no worked examples for adult players](worked-examples-improve-knowledge-map-content-understanding-in-a-puzzle-game.md) — related

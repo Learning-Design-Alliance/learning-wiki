@@ -60,6 +60,20 @@ Meta-regression within the same meta-analysis: the standard difference in means 
 
 > "Meta-regression standard difference in means revealed no difference in tiered system residents’ overall performance in residency compared to P/F applicants (0.0001 fixed, p > 0.05; -0.0047 random, p > 0.015)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners perform as well under pass/fail grading as under graded scales?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 quant-synthesis), `q2`–`q3`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Wang A 2023](https://doi.org/10.1186/s12909-023-04770-8) | q3 · quant-synthesis · r1 | i? | this claim |
+| [Kim Min-Kyeong 2024](https://doi.org/10.3352/jeehp.2024.21.20) | q2 · causal · r1 | i? | [Medical students graded under criterion-referenced honors/pass/fail grading scored higher ](honors-pass-fail-higher-basic-medical-science-exam-scores.md) (qualifies) |
+| [Cheung YYH 2023](https://doi.org/10.3389/feduc.2023.1160430) | q3 · causal · r2 | i? | [Opting for Pass/Fail grading has a significantly negative effect on all five assessment me](pass-fail-grading-negative-effect-performance.md) (counts against) |
+| [Modrau B 2025](https://doi.org/10.2196/74975) | q3 · causal · r2 | i? | [Pass/Fail exams in undergraduate medical education show a higher fail rate than Tiered gra](pass-fail-higher-fail-rate-than-tiered-grades.md) (counts against) |
+| [Bialas MJ 2025](https://doi.org/10.1002/jdd.13815) | q3 · causal · r2 | i? | [Appliance quality was slightly higher under 15-point grading than pass/fail in all three c](15-point-grading-slightly-higher-appliance-quality-not-significant-overall.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

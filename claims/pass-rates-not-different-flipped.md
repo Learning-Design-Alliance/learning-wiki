@@ -43,8 +43,9 @@ Comparison of registrar-recorded pass rates (C or better) for 378 flipped and 41
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classroom has a moderately positive effect on college students' academic performance (SMD = 0.66)](flipped-classroom-moderate-positive-effect-college.md) — the general claim this finding bears on, with the studies behind it
 - [Pass rates for first-generation and Hispanic students do not differ significantly between flipped and non-flipped sections](demographic-subgroup-pass-rates-null.md) — a narrower finding that bears on this claim
 - [Students from flipped sections earn significantly more A grades in subsequent biology courses taught in traditional format](flipped-more-a-grades-subsequent-courses.md) — related
 - [Students in flipped active-learning sections score significantly higher on common exam questions in general biology, with the gap widening across the semester](flipped-sections-higher-common-exam-questions.md) — reports the opposite

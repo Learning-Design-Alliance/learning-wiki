@@ -37,6 +37,46 @@
         [
           "worked-examples-reduce-novice-search",
           "+"
+        ],
+        [
+          "no-prior-knowledge-wmc-moderation-worked-examples",
+          "-"
+        ],
+        [
+          "problem-solving-trend-experts-not-significant",
+          "~"
+        ],
+        [
+          "we-intervention-effective-across-prior-knowledge-gender",
+          "-"
+        ],
+        [
+          "fading-pace-effect-depends-on-prior-knowledge",
+          "+"
+        ],
+        [
+          "redundancy-effect-problem-solving-superior-experienced-learners",
+          "+"
+        ],
+        [
+          "expertise-reversal-effect-worked-examples-redundant",
+          "+"
+        ],
+        [
+          "delayed-test-three-way-interaction-element-interactivity-guidance-expertise",
+          "~"
+        ],
+        [
+          "expertise-reversal-conceptual-understanding-statistics",
+          "+"
+        ],
+        [
+          "prior-knowledge-moderates-worked-example-benefit",
+          "+"
+        ],
+        [
+          "prior-knowledge-math-moderate-example-reflection-benefits",
+          "~"
         ]
       ]
     },
@@ -63,6 +103,14 @@
         [
           "adaptive-fading-worked-examples-benefits",
           "+"
+        ],
+        [
+          "fading-largest-prepost-gain-g108",
+          "+"
+        ],
+        [
+          "fading-pace-effect-depends-on-prior-knowledge",
+          "~"
         ]
       ]
     }

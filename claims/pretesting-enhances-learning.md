@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Pretesting enhances learning
+title: "Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong"
 status: review
 generated:
   by: claude/unspecified
@@ -38,11 +38,11 @@ sources:
     rigour: 3
 ---
 
-# Pretesting enhances learning
+# Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r1`, 1 review `r3` · `q2`–`q3` · `i2`–`i3`
-> **Currency** · newest study 2023 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 Attempting to answer questions about material before it has been taught — even when those attempts fail — improves later retention of that material relative to studying for the same time without a pretest, provided the attempt is followed by the answer or the instruction. The two multi-experiment laboratory studies recorded here (undergraduates; expository text, fictional trivia and word pairs) test retention, not transfer.
 <!-- deprecated wording (2026-10-05, overstated its evidence): ...improves retention and transfer of that material relative to studying without a pretest. --> The claim covers pre-instruction testing on *not-yet-learned* material; it is distinct from retrieval practice on already-learned material.
@@ -112,7 +112,7 @@ Narrative review of research on testing before instruction. This finding comes f
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does attempting questions on material before studying it improve later memory of the questioned content, and under what conditions on the answer and the material?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **13 distinct studies** (10 causal, 2 review, 1 quant-synthesis), `q2`–`q4`, 7 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does asking questions on the material before it is taught improve later learning of it?* This table gathers the studies behind this claim and the 18 narrower claims that bear on it: **18 distinct studies** (14 causal, 2 review, 1 quant-synthesis, 1 theoretical), `q2`–`q4`, 11 of 18 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -129,6 +129,11 @@ Narrative review of research on testing before instruction. This finding comes f
 | [Metcalfe 2017](https://doi.org/10.1146/annurev-psych-010416-044022) | q2 · review · r? | i? | [High-confidence errors are more likely than low-confidence errors to be corrected on a lat](high-confidence-errors-improve-retention.md) (qualifies) |
 | [Fazio & Marsh 2009](https://doi.org/10.3758/pbr.16.1.88) | q3 · causal · r? | i? | [High-confidence errors are more likely than low-confidence errors to be corrected on a lat](high-confidence-errors-improve-retention.md) (qualifies) |
 | [Mahir Akgun and Sacip Toker 2026](https://doi.org/10.48550/arxiv.2606.22328) | q3 · causal · r2 | i3 | [After adaptive AI-assisted pretesting, adaptive and fixed spaced retrieval both drew more ](condition-multivariate-effect-posttest-effort.md) (supports) |
+| [Latimier 2019](https://doi.org/10.1038/s41539-019-0053-1) | q3 · causal · r2 | i1 | [Pre-testing before reading produces a smaller but significant retention benefit over re-re](pre-testing-effect-trained-questions-latimier.md) (supports) |
+| [Lima 2020](https://doi.org/10.1016/j.jarmac.2020.08.005) | q3 · causal · r2 | i3 | [In 5th graders, both prequestions and postquestions yield greater delayed cued recall and ](prequestions-postquestions-beat-restudy-children-exp1.md) (supports) |
+| [Pan 2024](https://doi.org/10.48550/arxiv.2403.02788) | q2 · causal · r1 | i3; i? | [Prequestioning at the end of lecture sessions enhances subsequent test performance on preq](prequestioning-effect-environmental-chemistry.md) (supports); [Prequestioning showed no significant benefit for the Climate Change topic](prequestioning-null-climate-change-topic.md) (qualifies) |
+| [Butowska-Buczyńska E. 2025](https://doi.org/10.3758/s13421-024-01608-6) | q3 · causal · r2 | i0 | [Errorful learning shows no memory advantage over long reading when total study time is equ](errorful-learning-no-benefit-equated-time-trivia.md) (counts against); [Guessing an answer to a related question provides no memory benefit over short reading of ](related-question-guessing-no-benefit-over-short-reading.md) (qualifies) |
+| [Dillon H. Murphy 2023](https://doi.org/10.1007/s10648-023-09808-3) | q3 · theoretical · r2 | i? | [Pretesting before instruction enhances learning of subsequently presented material even wh](pretesting-enhances-learning-mc-beats-cued-recall.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

@@ -64,8 +64,9 @@ Repeated measures ANOVA on the two final exam subscores of the same 81 students 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom testing (quizzing) significantly boosts student academic achievement to a medium extent (g = 0.499).](classroom-quizzing-medium-effect-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Cognitive engagement, emotional engagement, and testing perceptions did not correlate with exam scores, and cognitive engagement and testing perceptions did not moderate the testing effect](engagement-scales-no-correlation-exam-scores.md) — related
 - [Most students scored higher on tested material, and the tested and non-tested exam subscores were strongly correlated](tested-nontested-subscore-correlation-86-percent.md) — possibly the same claim (merge candidate)
 - [The endodontic testing effect remains significant after adjusting for prior course grade and sex, with a homogeneous effect across students](testing-effect-robust-to-prior-grade-sex.md) — related

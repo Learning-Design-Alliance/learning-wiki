@@ -43,8 +43,9 @@ Programme audit data from the nine-month TTT pilot across 17 care homes in the E
 
 ## Discussion
 
-
 ## Related Claims
+
+- [After train-the-trainer workshops, 44% of attendees reported scheduled or actual implementation of research mentor training at their institutions (58% responding)](rmt-implementation-forty-four-percent.md) — the general claim this finding bears on, with the studies behind it
 - [Care homes with stable leadership and staffing trained significantly more learners than unstable homes during a train-the-trainer end of life care programme](care-home-stability-associated-with-training-uptake.md) — related
 - [Programme completion was not associated with care home ownership, type, size, prior end of life care training, or resident characteristics](no-association-home-characteristics-training-uptake.md) — related
 - [Expert facilitator support alone did not predict programme uptake and could not compensate for unvolunteered trainers or organisational disruption](facilitation-alone-insufficient-for-uptake.md) — related

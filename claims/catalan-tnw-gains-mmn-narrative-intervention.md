@@ -63,11 +63,12 @@ Between-group contrast from the same linear mixed-effects model (Model A) on Cat
 
 ## Discussion
 
-
 ## Learner Variables
 - [Oral Language](../learner-variables/oral-language.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [In two small studies, third- and fourth-graders answered comprehension questions or identified story elements more accurately after story-map instruction](story-mapping-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Gains in Catalan lexical diversity were driven by greater language productivity: when TNW was controlled, the experimental group's rate of lexical diversity decreased](catalan-ndw-length-controlled-gains-productivity-driven.md) — related
 - [The intervention significantly increased raw counts of different words (NDW) in Catalan pre-to-post, with an uncertain medium effect](catalan-ndw-raw-counts-increase.md) — related
 - [No significant change in Spanish narrative productivity or lexical diversity was detected after the Catalan intervention, but the tests had very low power (7–13%)](spanish-output-unchanged-language-specific-gains.md) — related

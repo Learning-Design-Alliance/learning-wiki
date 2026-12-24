@@ -43,8 +43,9 @@ Cluster-randomized trial of the Chicago School Readiness Project with Head Start
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Only three reviewed SEL studies measured classroom-level outcomes, and effects on CLASS-measured classroom environments ranged from moderate to large](sel-classroom-level-class-effects.md) — the general claim this finding bears on, with the studies behind it
 - [The CSRP intervention improved low-income preschoolers' attention/impulse control and executive function from fall to spring of the Head Start year, but not effortful control](csrp-improved-attention-impulse-control-and-ef-not-ec.md) — related
 - [CSRP significantly reduced low-income preschoolers' internalizing and externalizing behavior problems by spring of the Head Start year](csrp-reduced-child-behavior-problems.md) — related
 - [The socioemotionally oriented CSRP intervention significantly improved low-income preschoolers' vocabulary, letter-naming, and math skills without any academic instruction](csrp-improved-preacademic-skills.md) — related

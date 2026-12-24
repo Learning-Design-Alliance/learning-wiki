@@ -43,8 +43,9 @@ Trial in 10 secondary schools in which the schools themselves randomised 433 Yea
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Phonics instruction has a small but statistically confirmed effect for children with reading disabilities, while Orton-Gillingham structured-literacy programs show positive but non-significant effects](structured-literacy-interventions-help-struggling-readers.md) — the general claim this finding bears on, with the studies behind it
 - [Fresh Start pupils eligible for free school meals gained more in reading than similar control pupils (effect size 0.24), in a small and unequal sub-group](fresh-start-fsm-subgroup-effect.md) — a narrower finding that bears on this claim
 - [No reliable difference in reading was detected between struggling Year 3 readers given Switch-on and similar pupils in schools carrying on as usual](switch-on-no-reading-effect-effectiveness-trial.md) — related
 - [Pupils offered the Future Foundations summer school gained slightly more in English than control pupils (effect size 0.17), but heavy dropout means the result is not definitive](future-foundations-summer-school-english-gain.md) — related

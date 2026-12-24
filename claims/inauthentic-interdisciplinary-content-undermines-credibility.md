@@ -43,8 +43,9 @@ In an interview with physics professor PCS (pseudonym), the professor recounted 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interviewed biology students at one university welcomed physics and mathematics applications when they saw them as relevant to biology, and some resisted when they did not](authentic-relevance-drives-life-science-student-engagement.md) — the general claim this finding bears on, with the studies behind it
 - [Students and non-physics professors want active interdisciplinary applications in the course, while physics professors identify risks in implementing such interdisciplinarity](stakeholder-divergence-interdisciplinary-teaching-implications.md) — related
 - [Stakeholders (students, physics faculty, non-physics faculty) generally align on the interdisciplinary role of physics in a non-major introductory physics course, with divergence in articulation](stakeholder-alignment-interdisciplinary-role-physics-non-majors.md) — related
 - [In one interdisciplinary course reform, the designers adopted biological authenticity as a problem-selection criterion: a physics problem is valuable when solving it gives a deeper understanding of why a biological system behaves as it does (an author case study, not a test of benefits).](biological-authenticity-criterion-interdisciplinary-problems.md) — related

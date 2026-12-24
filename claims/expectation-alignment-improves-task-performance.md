@@ -67,4 +67,4 @@ Post-hoc linear mixed-effects contrast on task performance. The match-versus-mis
 - [Full alignment of recording, expected, and task angles yields significantly higher task performance than any non-full-alignment configuration](full-three-angle-alignment-higher-performance.md) — related
 - [Mental rotation ability moderates the alignment benefit: higher-ability participants benefit more from recording–expected angle alignment](mental-rotation-moderates-alignment-benefit.md) — related
 - [Mismatch between recording angle and expected angle increases cognitive load both during video observation and during task execution](expectation-mismatch-increases-cognitive-load.md) — related
-- [First-person video modeling examples yield better task performance than third-person videos regardless of expected or task angle, supporting the Embodied Resonance Hypothesis](first-person-recording-angle-performance-advantage.md) — related
+- [In one experiment, undergraduates recreated circuits slightly better after first-person than third-person demonstration videos](first-person-recording-angle-performance-advantage.md) — related

@@ -43,8 +43,9 @@ Observational analysis of test volumes and average RIT scores by school year (Fi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A 1910 paper argues, without data, that norms are useful only for groups of the same general type with equal opportunity to acquire what is measured](norms-valid-only-for-comparable-groups.md) — the general claim this finding bears on, with the studies behind it
 - [Course-specific test volumes dropped sharply in spring 2020 and hit record highs in 2021/22](test-volume-pandemic-drop-and-record-high.md) — related
 - [Pandemic-period gains from fall 2019 to fall 2021 fell short of pre-pandemic growth norms](pandemic-gains-fall-2019-fall-2021-below-norms.md) — related
 - [Student achievement at the start of the 2021-22 school year lagged pre-pandemic norms, especially in math](fall-2021-achievement-lagged-pre-pandemic-norms-especially-math.md) — related

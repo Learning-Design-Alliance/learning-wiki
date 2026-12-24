@@ -52,7 +52,7 @@ Kohlberg's theory has drawn sustained criticism. **Carol Gilligan**, a former st
 
 ## Claims
 
-- [A meta-analysis of 55 studies found Kohlberg's dilemma discussion approach had a moderate to significant effect on moral education, and Just Community Schools provided a moral culture](../claims/dilemma-discussion-meta-analysis-moderate-effect.md) [+M]
+- [A review cites a meta-analysis of 55 studies finding that dilemma discussion has a moderate effect on moral education](../claims/dilemma-discussion-meta-analysis-moderate-effect.md) [+M]
 
 ## Related Theories
 

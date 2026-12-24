@@ -44,8 +44,9 @@ Descriptive results of the N = 77 experiment (Table 1). The MLM's visual design 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Animation produces a small overall learning advantage over static graphics in multimedia instruction](animation-small-overall-advantage-over-static-graphics.md) — the general claim this finding bears on, with the studies behind it
 - [All four original multimedia experiments showed a main effect favoring the dynamic visualization, especially for transfer tasks](four-experiments-dynamic-visualization-main-effect.md) — reports the opposite
 - [In the mental integration task, low-span and high-span groups showed no significant static-vs-dynamic differences (d = 0.09 and d = 0.03)](low-high-span-no-design-difference-study1.md) — a narrower finding that bears on this claim
 - [In the mental integration task, the static-vs-dynamic difference was descriptively largest for the medium-span group but only marginal (d = 0.20, p = .062)](medium-span-largest-descriptive-difference-study1.md) — related

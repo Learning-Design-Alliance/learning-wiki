@@ -44,6 +44,8 @@ Multicenter prospective study in which 60 participants across three experience g
 
 ## Discussion
 ## Related Claims
+
+- [HFPS assessment scores showed moderate-to-strong concurrent criteria validity distinguishing early trainees from faculty, but predictive validity was low and discrimination between training levels was inconsistent](hfps-concurrent-validity-predictive-low.md) — the general claim this finding bears on, with the studies behind it
 - [Experts outperform intermediates on mean non-zero force, maximum impulse and force volume in robotic suturing](experts-better-than-intermediates-force-parameters.md) — a narrower finding that bears on this claim
 - [Force parameters decrease over trials for novices and experts but not intermediates](force-decrease-learning-curve-novices-experts-only.md) — related
 - [Linear regression shows robotic surgery experience predicts task time clearly and force parameters partially across trials](regression-experience-predicts-robotic-suturing-performance.md) — related

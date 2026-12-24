@@ -24,7 +24,7 @@ The Intrinsic Motivation Inventory is a self-report questionnaire measuring enjo
 
 ### Claims
 
-- [Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence and effort/importance, and a significant pressure/tension change that the authors read as decreased tension although the reported scores rose, while the traditional class did not improve and declined significantly in effort/importance and pressure/tension](../claims/se-motivation-gains-kuwaiti-students.md) [+M]
+- [Kuwaiti sixth graders in a Sport Education class gained in interest-enjoyment, perceived competence and effort from before to after, while the traditional class did not improve; their pressure/tension scores rose, which the authors read as decreased tension](../claims/se-motivation-gains-kuwaiti-students.md) [+M]
 - [Intrinsic motivation one week after training does not differ between in situ and off-site simulation participants](../claims/iss-oss-motivation-no-difference.md) [~W]
 - [No significant group differences emerged on IMI effort/importance or pressure/tension after a single 20-minute play session](../claims/tpr-mmf-no-difference-effort-tension.md) [~W]
 - [Neither intervention changed self-efficacy, motivation or anxiety relative to control, though all groups increased perceived competence over time](../claims/imi-outcomes-unchanged-perceived-competence-increase.md) [~W]

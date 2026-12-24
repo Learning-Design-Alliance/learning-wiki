@@ -45,6 +45,8 @@ Null finding from the theoretical examination component analysis in the randomiz
 Problems in the article itself, found on checking this page against it: Table 3 does not add up: the multiple-choice and case means sum to 85.90 (FC) and 83.32 (TC) but the printed totals are 90.98 and 89.16, and the printed p values do not follow from the means and SDs (case analysis p = 0.010 should be below .001).
 
 ## Related Claims
+
+- [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped classroom teaching improves medical students' multiple-choice question scores compared to traditional teaching](flipped-classroom-improves-mcq-scores-medical-students.md) — reports the opposite
 - [Flipped classroom instruction is associated with higher final knowledge scores than traditional instruction in medical education (SMD 0.90).](flipped-classroom-higher-knowledge-scores-medical-education.md) — related
 - [Team-based learning shows no clear difference in multiple-choice question scores from traditional teaching in two pooled comparisons](team-based-learning-no-significant-difference-mcq-scores.md) — related

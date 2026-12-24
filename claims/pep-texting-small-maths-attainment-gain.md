@@ -43,8 +43,9 @@ Trial in 36 English secondary schools (15,697 pupils in Years 7, 9 and 11) that 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher-to-parent communication increases the probability that students earn course credit in a summer credit recovery program](teacher-parent-communication-increases-credit-earning.md) — the general claim this finding bears on, with the studies behind it
 - [No reliable difference in science attainment was detected for the Texting Parents programme](pep-no-science-attainment-impact.md) — related
 - [The Texting Parents programme reduced pupil absence very slightly, by about half a day, although no texts were about attendance](pep-texting-reduced-absenteeism.md) — related
 - [No reliable difference in English was detected for the Texting Parents programme: a very small gain in the first analysis disappeared in further checks](pep-english-effect-bias-risk.md) — related

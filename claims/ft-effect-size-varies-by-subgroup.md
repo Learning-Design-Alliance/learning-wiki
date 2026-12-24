@@ -44,11 +44,12 @@ Cohen's d compared laboratory grades of the two flipped-year cohorts with those 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Age and Developmental Stage](../learner-variables/age-and-developmental-stage.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [In one course, flipped teaching raised homework attempts and accuracy before exams more for lower-GPA than for higher-GPA students](lower-gpa-students-gain-more-in-flipped-format.md) — the general claim this finding bears on, with the studies behind it
 - [Individual normalized gains of analogous students show significant low-vs-high subgroup differences, with higher gain for low-grade Physics and high-grade Electricity groups.](analogous-students-gain-subgroup-differences.md) — related
 - [Engineering cohorts taught laboratory sessions with flip teaching earned higher laboratory grades than earlier cohorts taught traditionally, in both Physics and Electricity](flipped-lab-teaching-higher-lab-grades.md) — related
 - [The effect of flip teaching on laboratory grades does not interact with students' final-grade level (high vs low).](no-method-by-grade-level-interaction.md) — reports the opposite

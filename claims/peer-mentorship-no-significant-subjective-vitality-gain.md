@@ -43,8 +43,9 @@ Paired pre-post comparison within the same quasi-experimental study using the Su
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer mentoring increased self-confidence of operating room students compared with traditional clinical training](peer-mentoring-raises-self-confidence-or-students.md) — the general claim this finding bears on, with the studies behind it
 - [Same-class peer mentorship did not significantly improve mentees' overall university engagement relative to controls](peer-mentorship-no-significant-overall-engagement-gain.md) — related
 - [A 6-month same-class peer mentorship programme significantly improved continuous assessment test scores of academically underperforming medical students while control scores slightly declined](same-class-peer-mentorship-improved-cat-scores-underperforming-medical-students.md) — related
 - [After the intervention, the CAT score gap between mentees and high-performing same-class mentors narrowed and was no longer statistically significant](mentee-mentor-cat-gap-narrowed-post-intervention.md) — related

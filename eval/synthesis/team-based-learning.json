@@ -17,6 +17,38 @@
         [
           "tbl-module-prepares-independent-projects",
           "~"
+        ],
+        [
+          "grat-scores-higher-than-irat-tbl-meta-analysis",
+          "+"
+        ],
+        [
+          "tbl-trat-exceeds-irat-across-themes",
+          "+"
+        ],
+        [
+          "t-rat-exceeds-i-rat-interdisciplinary-tbl",
+          "+"
+        ],
+        [
+          "tbl-grat-outperforms-irat",
+          "+"
+        ],
+        [
+          "trat-significantly-higher-than-irat",
+          "+"
+        ],
+        [
+          "tbl-trat-scores-significantly-higher-than-irat",
+          "+"
+        ],
+        [
+          "assembly-bonus-effect-in-unfamiliar-teams",
+          "+"
+        ],
+        [
+          "tbl-sbl-clinic-knowledge-gain-whole-class",
+          "+"
         ]
       ]
     },
@@ -34,6 +66,22 @@
         ],
         [
           "rat-module-high-scores-no-distinction",
+          "~"
+        ],
+        [
+          "irat-preparation-predicts-exam-performance",
+          "+"
+        ],
+        [
+          "tbl-readiness-scores-predict-summative-performance",
+          "+"
+        ],
+        [
+          "tbl-participation-correlates-assessment-performance",
+          "+"
+        ],
+        [
+          "tbl-team-involvement-indicative-of-course-gain",
           "~"
         ]
       ]
@@ -127,6 +175,10 @@
         [
           "role-design-facilitates-higher-order-behavior-transitions",
           "~"
+        ],
+        [
+          "mcscl-individual-rewards-significant",
+          "~"
         ]
       ]
     },
@@ -161,6 +213,298 @@
         [
           "nd-coping-failure-avoidance-public-presentations",
           "~"
+        ]
+      ]
+    },
+    {
+      "hub": "tbl-higher-post-test-scores-than-lbl",
+      "question": "Do students taught with team-based learning score higher on knowledge exams than students taught by lecture?",
+      "members": [
+        [
+          "tbl-superior-lecture-short-term-cognitive",
+          "+"
+        ],
+        [
+          "tbl-higher-academic-knowledge-clinical-performance-nursing",
+          "+"
+        ],
+        [
+          "tbl-increases-theoretical-examination-scores-china",
+          "+"
+        ],
+        [
+          "heterogeneity-sources-tbl-meta-regression",
+          "~"
+        ],
+        [
+          "tbl-higher-theoretical-knowledge-scores-neurology-china",
+          "+"
+        ],
+        [
+          "tbl-higher-theoretical-test-scores-than-lbl-chinese-pharmacy",
+          "+"
+        ],
+        [
+          "tbl-effective-learning-outcomes-nursing",
+          "+"
+        ],
+        [
+          "tbl-improves-academic-performance-health-professions",
+          "+"
+        ],
+        [
+          "tbl-iran-better-learning-outcomes-vs-lecture",
+          "~"
+        ],
+        [
+          "tbl-clinical-knowledge-acquisition-mixed-retention",
+          "~"
+        ],
+        [
+          "tbl-exam-scores-higher-than-lecture-two-studies",
+          "+"
+        ],
+        [
+          "tbl-improves-nursing-knowledge-analysis-items",
+          "~"
+        ],
+        [
+          "fc-tbl-higher-lab-exam-scores",
+          "+"
+        ],
+        [
+          "fc-tbl-improved-knowledge-nursing",
+          "+"
+        ],
+        [
+          "tbl-benefits-vary-by-academic-standing",
+          "~"
+        ],
+        [
+          "team-based-learning-no-significant-difference-mcq-scores",
+          "~"
+        ],
+        [
+          "tbl-noninferior-lecture-chest-radiograph-interpretation",
+          "-"
+        ],
+        [
+          "tbl-itt1-no-immediate-advantage",
+          "-"
+        ],
+        [
+          "active-learning-no-consistent-shelf-improvement",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "tbl-retention-mixed",
+      "question": "Do students remember more, weeks to years later, after team-based learning than after lectures?",
+      "members": [
+        [
+          "tbl-clinical-knowledge-acquisition-mixed-retention",
+          "+"
+        ],
+        [
+          "tbl-improves-ethics-knowledge-retention",
+          "~"
+        ],
+        [
+          "tbl-itt2-retention-advantage-over-lbl",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "tbl-iran-mixed-vs-other-active-methods",
+      "question": "Does team-based learning beat other active methods such as problem-based learning or group discussion?",
+      "members": [
+        [
+          "tbl-equivalent-to-group-discussions-critical-appraisal",
+          "+"
+        ],
+        [
+          "tbl-pbl-comparable-exam-scores-pilot",
+          "+"
+        ],
+        [
+          "tbl-cohort-better-progress-tests-than-pbl",
+          "~"
+        ],
+        [
+          "tbl-cohort-worse-semester-tests-than-pbl",
+          "+"
+        ],
+        [
+          "tbl-not-proven-superior-other-methods-nursing",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "tbl-clinical-decision-making-mixed-effects",
+      "question": "Does team-based learning improve clinical reasoning more than lectures?",
+      "members": [
+        [
+          "tbl-higher-clinical-reasoning-than-lbl-midwifery",
+          "~"
+        ],
+        [
+          "tbl-better-clinical-reasoning-questions-difficulty-index",
+          "+"
+        ],
+        [
+          "supplementary-tbl-improves-key-feature-examination-neurology",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "tbl-improves-engagement",
+      "question": "Are students more engaged in team-based learning than in lectures?",
+      "members": [
+        [
+          "tbl-higher-engagement-peer-interaction-than-lecture",
+          "+"
+        ],
+        [
+          "tbl-higher-classroom-engagement-than-lbl",
+          "+"
+        ],
+        [
+          "tbl-higher-student-engagement-than-lectures",
+          "+"
+        ],
+        [
+          "tbl-increases-classroom-engagement-nursing",
+          "~"
+        ],
+        [
+          "tbl-engagement-not-better-outcomes",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "tbl-feeling-of-learning-satisfaction-mixed",
+      "question": "Are students more satisfied with team-based learning than with lectures?",
+      "members": [
+        [
+          "tbl-higher-student-satisfaction-neurology",
+          "+"
+        ],
+        [
+          "tbl-clinical-student-satisfaction-positive-limited-comparators",
+          "~"
+        ],
+        [
+          "tbl-increases-ethics-satisfaction-engagement",
+          "+"
+        ],
+        [
+          "students-prefer-tbl-team-application-clinical-reasoning",
+          "+"
+        ],
+        [
+          "fc-tbl-improved-learning-satisfaction",
+          "+"
+        ],
+        [
+          "tbl-pre-reading-burden-dissatisfaction",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "tbl-competency-effects-mixed",
+      "question": "Does team-based learning build self-directed learning, communication and problem solving more than lectures do?",
+      "members": [
+        [
+          "tbl-improves-self-directed-learning-nursing",
+          "+"
+        ],
+        [
+          "tbl-improves-problem-solving-high-risk-pregnancy",
+          "~"
+        ],
+        [
+          "tbl-no-communication-effect-three-sessions",
+          "-"
+        ],
+        [
+          "tbl-increases-learning-skill",
+          "+"
+        ],
+        [
+          "tbl-improves-self-study-communication-teamwork",
+          "+"
+        ],
+        [
+          "tbl-increases-self-study-ability-questionnaires",
+          "+"
+        ],
+        [
+          "tbl-enhances-communication-skills-questionnaires",
+          "+"
+        ],
+        [
+          "fc-tbl-improved-problem-solving",
+          "~"
+        ],
+        [
+          "team-based-learning-large-class-higher-self-reported-self-monitoring-than-lecture",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "tbl-requires-more-preparation-time-than-lbl",
+      "question": "Does team-based learning ask more preparation of students, and do they do it?",
+      "members": [
+        [
+          "tbl-increases-learning-time-and-method-diversity",
+          "+"
+        ],
+        [
+          "tbl-pre-reading-burden-dissatisfaction",
+          "+"
+        ],
+        [
+          "tbl-implementation-barriers",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "tbl-faculty-workload-development-limited",
+      "question": "Does team-based learning take more or less staff time than the teaching it replaces?",
+      "members": [
+        [
+          "tbl-teacher-workload-and-attitudes",
+          "+"
+        ],
+        [
+          "tbl-reduces-staff-and-room-burden-maintains-satisfaction",
+          "~"
+        ],
+        [
+          "tbl-more-engaging-enjoyable-teaching-role-for-staff",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "tbl-peer-evaluation-challenge",
+      "question": "Do students find the peer evaluation step of team-based learning hard or of little value?",
+      "members": [
+        [
+          "peer-evaluation-least-valued-tbl-component",
+          "+"
+        ],
+        [
+          "tbl-improves-teamwork-attitudes-except-peer-assessment",
+          "+"
         ]
       ]
     }

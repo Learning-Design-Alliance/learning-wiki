@@ -44,8 +44,9 @@ Comparison of a traditional session and the differentiated session that followed
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher PD on differentiated instruction produced a small significant positive effect on mathematics achievement growth in Year 1 (β = 0.15, p = .007)](pd-differentiation-year1-positive-growth-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Second-year vocational pharmacy students scored higher on application exercises after a differentiated session than after the traditional session that preceded it (r = 0.52)](di-application-exercises-second-year-largest-effect.md) — related
 - [Second-year students reported significantly higher learning engagement following differentiated instruction than following traditional instruction](di-higher-engagement-second-year.md) — related
 - [Second-year vocational pharmacy students scored higher on knowledge quizzes after a differentiated session than after the traditional session that preceded it (r = 0.42)](di-higher-quiz-scores-second-year-vocational-pharmacy.md) — related

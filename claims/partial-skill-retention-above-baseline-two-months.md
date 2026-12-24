@@ -43,8 +43,9 @@ Wilcoxon signed-rank follow-up comparison in 14 novices: DLT GRS rose from 2.4 �
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](skill-decay-6-months-after-simulation.md) — the general claim this finding bears on, with the studies behind it
 - [Lung isolation insertion time increased from post-test to 2-month follow-up in one group with no comparison group](lung-isolation-insertion-time-decay-two-months.md) — related
 - [After about 90 minutes of video or simulator training, 93% of novices correctly placed lung isolation devices on an airway simulator, close to the rate of five experts](novices-trained-to-basic-lung-isolation-proficiency-simulator.md) — related
 - [Resuscitation skills were retained four months after training, with all residents passing the OSCE](osce-four-month-skill-retention.md) — related

@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: The text
 
 ## Related Claims
 - [The effect of simulation on academic achievement does not differ significantly by application time (QB = 1.423, p = 0.922) or course/subject area (QB = 4.293, p = 0.508)](simulation-effect-no-time-or-subject-difference.md) — related
-- [Third graders in blended-teaching classes scored higher on a mathematics test than those in traditionally taught classes, after adjusting for pretest scores](blended-teaching-third-grade-maths-achievement.md) — related
+- [Third graders in blended-teaching classes scored higher on a mathematics test than those in traditionally taught classes, after adjusting for pretest scores](bonferroni-corrected-means-blended-vs-traditional.md) — related
 - [Medical students taught under the reformed biochemistry model (stomatology cohorts) earned significantly higher final-exam grades than traditionally taught peers (clinical medicine cohorts) across 2020–2022, with mean differences of 2.76–3.92 points](biochem-reform-higher-exam-scores-three-cohorts.md) — related
 - [Semi-flipped classroom students achieved significantly higher weighted final-exam scores than traditional-course controls](sfc-improved-final-exam-scores-oral-medicine.md) — related
 - [Students taught with multi-sensory VR simulation gained more in spatial understanding and reconstruction accuracy than traditionally instructed students (Cohen's d = 0.91)](vr-multisensory-spatial-understanding-gains.md) — a narrower finding that bears on this claim

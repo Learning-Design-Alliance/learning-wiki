@@ -44,8 +44,9 @@ Two-factorial quasi-experimental study in which 75 vocational students gave peer
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback provision support improves quality of feedback provision (g = 0.72) and quality of feedback reception (g = 0.69) but not subject-matter-related knowledge](provision-support-improves-both-process-qualities.md) — the general claim this finding bears on, with the studies behind it
 - [FAS support does not increase detection of missing information or improvement suggestions in students' internal feedback on their own drafts](fas-no-gain-missing-info-suggestions-own-draft.md) — related
 - [FAS support partially improves internal feedback: more comments on and fewer ignored erroneous elements in students' own drafts](fas-partially-improves-internal-feedback.md) — related
 - [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — a broader claim this one bears on

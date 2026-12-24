@@ -43,8 +43,9 @@ Coded presence of supporting citations in introductions across the three cohorts
 
 ## Discussion
 
-
 ## Related Claims
+
+- [EFL students taught paper-and-pencil concept mapping before writing raised their argumentative essay scores significantly on five writing aspects, while the randomly assigned control group did not](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — the general claim this finding bears on, with the studies behind it
 - [The benefits of argument diagramming for citation relevance and opposing evidence are robust across diagramming framework, with no difference between the domain-general and domain-specific frameworks on those measures](diagramming-benefits-robust-across-frameworks.md) — related
 - [A psychology-specific diagramming framework produces trend-level increases in writing about the validity of supporting citations, compared with no support](psychology-specific-framework-validity-writing.md) — related
 - [Argument diagramming tools increase relevant citations and opposing evidence in college writing, with domain-specific diagrams adding citation validity](argument-diagramming-increases-citations-opposing-evidence.md) — related

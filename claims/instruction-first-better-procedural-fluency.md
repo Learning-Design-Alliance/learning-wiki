@@ -43,8 +43,9 @@ ANCOVA in a randomized 2×2 experiment (N = 181, prior mathematics score as cova
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PS-I shows no pooled benefit for procedural knowledge (g = −0.03, nonsignificant)](psi-procedural-knowledge-null-pooled-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — reports the opposite
 - [Instruction before problem solving leads students to generate fewer but higher-quality solution attempts than problem solving before instruction](instruction-first-fewer-better-solution-attempts.md) — related
 - [Guidance during initial problem solving does not translate into better learning from subsequent instruction](initial-guidance-does-not-improve-learning-from-instruction.md) — related

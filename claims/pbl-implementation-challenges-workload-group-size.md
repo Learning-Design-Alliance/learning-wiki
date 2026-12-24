@@ -41,6 +41,23 @@ Narrative synthesis of reviewed PBL implementation reports. The review reports c
 
 > "various challenges have also been reported, including increased workload for both students and faculty, larger group sizes than those recommended for PBL, and the need for specialized training or institutional commitment to facilitate the transition to PBL"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*What makes problem-based learning hard to run?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (4 review, 1 associational, 1 quant-synthesis, 1 qualitative, 1 causal), `q1`–`q2`, 0 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Marta Ramírez de Dampierre 2024](https://doi.org/10.3390/educsci14101107) | q2 · review · r2 | i? | this claim |
+| [Li Yidan 2025](https://doi.org/10.1186/s12909-025-07474-3) | q1 · associational · r1 | i? | [Teachers identified limited clinical time, passive learning, and static case exposure as k](teacher-identified-lbl-pbl-problems-dermatology.md) (supports) |
+| [Griffin A 2025](https://doi.org/10.1111/jhn.13378) | q2 · review · r2 | i? | [Dietetic students face specific challenges with PBL, particularly online: finding solution](pbl-challenges-dietetic-students-online.md) (supports) |
+| [Pu Zhao 2025](https://doi.org/10.5539/jel.v14n3p328) | q2 · review · r1 | i? | [The review identifies educator resistance and resource constraints as PBL implementation c](pbl-legal-implementation-challenges-countermeasures.md) (supports) |
+| [Ma Yimei MM 2019](https://doi.org/10.1097/md.0000000000014052) | q1 · quant-synthesis · r2 | i? | [Applying PBL widely in Chinese pediatric medical education is constrained by time demands,](pbl-adoption-barriers-chinese-pediatric-education.md) (supports) |
+| [Tefera Aklile Semu 2024](https://doi.org/10.1186/s12909-024-05252-1) | q2 · qualitative · r2 | i? | [Tutor-related barriers including lack of motivation, work overload from a shortage of trai](dbu-pbl-tutor-related-barriers.md) (supports) |
+| [Frambach 2019](https://doi.org/10.1007/s10459-019-09930-4) | q2 · review · r2 | i? | [Implementing and sustaining PBL poses financial, physical, human-resource and organization](pbl-implementation-cost-challenges-low-income.md) (supports) |
+| [Han F 2026](https://doi.org/10.3389/feduc.2026.1670780) | q2 · causal · r2 | i? | [Chinese faculty who do not use PBL most often cite habitual pedagogical dependence and ins](teacher-non-adoption-barriers-pbl-china.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

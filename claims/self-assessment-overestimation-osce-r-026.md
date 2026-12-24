@@ -43,8 +43,9 @@ Questionnaire-based self-assessment (170 of 214 participants, 79.4%) compared wi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student self-assessments correlate moderately with expert ratings, with correlations varying widely across educational contexts](self-assessment-accuracy-correlations-vary-context.md) — the general claim this finding bears on, with the studies behind it
 - [Most students scoring insufficiently on the OSCE over-estimated their own performance (81.3% of those who self-assessed)](insufficient-scorers-overestimate-performance.md) — a narrower finding that bears on this claim
 - [Both educators' evaluations and students' self-assessments correlate weakly but significantly with first-year OSCE communication scores](weak-osce-correlations-self-and-educator-ratings.md) — related
 - [Self-assessed clinical skills confidence correlates only weakly with objectively assessed performance, though it predicts OSCE performance better than year group or examiner allocation](self-assessed-confidence-weakly-correlates-osce-performance.md) — related

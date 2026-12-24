@@ -43,8 +43,9 @@ Two-sample t-tests of fall-to-spring GPA and good academic standing (GPA at or a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across six randomized trials, one-semester learning communities for community college students in developmental English or math added about half a credit in the targeted subject and had no detectable effect on persistence](learning-communities-short-term-pooled-modest-impacts.md) — the general claim this finding bears on, with the studies behind it
 - [No reliable difference in retention was detected between undecided students who took a first-year seminar, alone or with cohort-enrolled courses, and undecided students who took neither](no-significant-retention-difference-interventions.md) — related
 - [The GPA and good-standing advantages of undecided students who took a one-semester first-year seminar, alone or with cohort-enrolled courses, were no longer statistically significant after one academic year](significant-gains-vanish-fall-to-fall.md) — related
 - [Paired-course students achieved an 84% success rate in environmental science and an 84% fall-to-spring retention rate versus 73% for a similar-SAT comparison group](paired-course-success-and-retention-rates.md) — related

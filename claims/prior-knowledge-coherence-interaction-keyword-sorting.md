@@ -43,8 +43,9 @@ Pretest and posttest keyword sorting analysis in Experiment 1 (40 undergraduates
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Organized texts are better remembered when readers are aware of their structure, and high-level information is more likely to be recalled than details](organized-text-high-structure-recall-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Adult readers who read a high-coherence text answered multiple-choice questions more accurately than readers of a low-coherence text, and high-knowledge readers outperformed low-knowledge readers](high-coherence-text-greater-multiple-choice-accuracy.md) — related
 - [Participants with more knowledge about the topic, whether from prior knowledge or pretraining, spent more time processing the low-coherence text](knowledge-increases-processing-time-low-coherence-text.md) — related
 - [Participants given the pretraining packet achieved higher overall keyword sorting scores than control participants](pretraining-improves-keyword-sorting-scores.md) — related

@@ -43,8 +43,9 @@ Prospective randomized single-blinded study of 96 fourth-year medical students r
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, with exceptions for full-time faculty and expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — the general claim this finding bears on, with the studies behind it
 - [Most ViST participants deemed a student or faculty tutor necessary in addition to the teaching videos](tutor-support-needed-beyond-videos.md) — related
 - [No significant differences between ViST and faculty-led courses in any examined basic or advanced ultrasound skill subtask or standard view](vist-no-subtask-standard-view-differences.md) — related
 - [Peer-assisted ultrasound instruction is comparably effective to faculty-led instruction in most comparative studies](peer-teaching-ultrasound-comparable-to-faculty.md) — a broader claim this one bears on

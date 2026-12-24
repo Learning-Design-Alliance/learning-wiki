@@ -41,8 +41,8 @@ The paper's teaching pattern pairs numerical simulations with physical optical d
 
 - [2D Spatial Signals Clearer For Convolution Teaching](../claims/2d-spatial-signals-clearer-for-convolution-teaching.md) [+W]
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](../claims/manipulatives-require-connection-to-concept.md) [+W]
-- [Multiple representations improve learning](../claims/multiple-representations-improve-learning.md) [+M]
-- [Physical Experience Enhances Science Learning](../claims/physical-experience-enhances-science-learning.md) [+M]
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](../claims/multiple-representations-improve-learning.md) [+M]
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](../claims/physical-experience-enhances-science-learning.md) [+M]
 - [Manipulatives Improve Math Learning](../claims/manipulatives-improve-math-learning.md) [+M]
 
 ## Sequence

@@ -63,8 +63,9 @@ In the algebra-based course, all three intervention groups outperformed the comp
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [First-year physics graduate students largely succeed on the three-step putty problem without scaffolding, providing an upper-limit benchmark of 9.2 out of 10](graduate-benchmark-putty-problem.md) — related
 - [Without scaffolding, the three-step putty problem is challenging for calculus-based students (6.4/10) and nearly impossible for algebra-based students (2.3/10)](putty-problem-unscaffolded-low-scores.md) — related
 - [In calculus-based introductory physics, providing a solved isomorphic two-step problem with scaffolding does not significantly improve performance on a three-step isomorphic quiz problem](scaffolding-two-to-three-step-transfer-null-calculus.md) — a narrower finding that bears on this claim

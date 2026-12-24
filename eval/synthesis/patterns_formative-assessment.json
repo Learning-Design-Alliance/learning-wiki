@@ -81,6 +81,58 @@
         [
           "probing-feedback-revise-resubmit-evidence",
           "~"
+        ],
+        [
+          "formative-assessment-positive-effect-turkey-meta-analysis",
+          "+"
+        ],
+        [
+          "formative-assessment-increased-achievement-fifth-grade-social-studies",
+          "+"
+        ],
+        [
+          "formative-evaluation-raises-adult-esl-achievement",
+          "+"
+        ],
+        [
+          "formative-assessment-effect-estimates-vary-across-reviews",
+          "~"
+        ],
+        [
+          "fa-intervention-no-achievement-effect",
+          "-"
+        ],
+        [
+          "using-data-no-year1-math-achievement-effect",
+          "-"
+        ],
+        [
+          "teacher-feedback-polling-improves-learning-gains",
+          "+"
+        ],
+        [
+          "mfas-grade1-student-effect-024",
+          "+"
+        ],
+        [
+          "parlo-0-33-sd-algebra-geometry-achievement",
+          "+"
+        ],
+        [
+          "acuity-grades-3-8-significant-math-effects-uniform",
+          "+"
+        ],
+        [
+          "efa-raises-third-grade-science-understanding",
+          "+"
+        ],
+        [
+          "mfas-kindergarten-student-effect-020",
+          "+"
+        ],
+        [
+          "facts-improve-inquiry-skills-teacher-centred",
+          "+"
         ]
       ]
     },
@@ -252,6 +304,140 @@
         ],
         [
           "workflow-condition-self-assessment-confidence-effect",
+          "~"
+        ],
+        [
+          "self-assessment-feedback-reduced-learning-phase-task-selection",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "feedback-type-after-reading-ef-kcr-beat-kor",
+      "question": "Does feedback that explains, or gives the correct answer, teach more than being told right or wrong?",
+      "members": [
+        [
+          "elaborate-feedback-larger-effects-than-corrective-cba",
+          "+"
+        ],
+        [
+          "feedback-explanation-more-powerful-than-correctness",
+          "+"
+        ],
+        [
+          "elaborated-feedback-beats-right-wrong-transfer",
+          "+"
+        ],
+        [
+          "elaborated-not-superior-to-kr-feedback",
+          "-"
+        ],
+        [
+          "no-overall-difference-elaborative-vs-kor-feedback-l2-reading",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "diagnostic-cues-improve-teacher-judgment-accuracy",
+      "question": "Do teachers judge what students understand more accurately when they see students' work or other diagnostic evidence?",
+      "members": [
+        [
+          "accurate-cue-manifestation-judgment-improves-teacher-monitoring",
+          "~"
+        ],
+        [
+          "teacher-diagram-access-improves-regulation-not-monitoring",
+          "~"
+        ],
+        [
+          "teacher-intra-individual-monitoring-accuracy-low-not-improved-by-cue-prompts",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "formative-assessment-self-regulation-gains-persist-transition",
+      "question": "Does formative assessment strengthen students' self-regulation, self-efficacy or motivation?",
+      "members": [
+        [
+          "fa-intervention-raises-self-efficacy",
+          "+"
+        ],
+        [
+          "formative-assessment-self-efficacy-low-achievers",
+          "+"
+        ],
+        [
+          "formative-assessment-intrinsic-motivation-gains-persist-transition",
+          "+"
+        ],
+        [
+          "fa-autonomy-competence-gains-non-significant",
+          "~"
+        ],
+        [
+          "formative-assessment-no-self-efficacy-condition-time-effect",
+          "-"
+        ],
+        [
+          "formative-assessment-no-significant-self-regulation-effect",
+          "-"
+        ],
+        [
+          "formative-evaluation-ed-intern-self-directed-learning",
+          "+"
+        ],
+        [
+          "kg-feedback-ssr-behavioural-transitions",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "mct-pd-more-complete-contingent-teaching-cycles",
+      "question": "Does training teachers in formative or contingent teaching change what they do in class?",
+      "members": [
+        [
+          "tefa-pd-year-one-observable-practice-changes",
+          "+"
+        ],
+        [
+          "formative-assessment-training-improves-information-on-results",
+          "+"
+        ],
+        [
+          "teachers-adapt-tefa-to-own-terms",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "formative-assessment-implementation-barriers",
+      "question": "What stops formative assessment working in practice: stakes, grading, time and class size?",
+      "members": [
+        [
+          "openscied-formative-assessment-feasibility-challenges",
+          "+"
+        ],
+        [
+          "formative-feedback-constraints-gateway-math",
+          "+"
+        ],
+        [
+          "ai-formative-assessment-capacity-demand",
+          "+"
+        ],
+        [
+          "low-stress-tbl-higher-isat-scores",
+          "~"
+        ],
+        [
+          "automated-ai-assessment-high-impact-moderate-challenge",
+          "~"
+        ],
+        [
+          "stakeholder-feedback-llm-formative-assessment",
           "~"
         ]
       ]

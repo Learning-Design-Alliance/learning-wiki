@@ -62,6 +62,6 @@ The article reports that participants described excessive explanation as condesc
 ## Related Claims
 - [Prior knowledge and trust calibration moderate GenAI learning effects: fluent output is most persuasive when learners least can challenge it](prior-knowledge-trust-calibration-moderators.md) — related
 - [Undergraduate computing students evaluate GenAI analogies by structural correspondence between source and target domain, flagging specific mapping breakdowns rather than judging holistically](students-audit-genai-analogy-structural-correspondence.md) — related
-- [Most participants described interest-personalized GenAI analogies as more engaging or memorable than generic technical explanations](personalized-analogies-more-engaging-memorable.md) — related
+- [In interviews with ten computing students, some say a personalised analogy that fits makes a concept more memorable or intuitive](personalized-analogies-more-engaging-memorable.md) — related
 - [Trust in personalized analogies moved in no single direction, while critical scrutiny tracked domain expertise more consistently than personal interest](trust-mixed-scrutiny-tracks-expertise.md) — related
 - [An instructor reports that student groups draw on members' varied backgrounds, such as language or art history, when dating artworks](background-knowledge-cues-art-dating.md) — related

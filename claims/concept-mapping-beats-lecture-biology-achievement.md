@@ -45,6 +45,8 @@ Quasi-experimental pre-test post-test non-equivalent control group study of 122 
 Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: Table 1 gives F(1,119) = 2.567 with p = 0.00 (it would be about .11), partial eta squared 0.398 where the sums of squares give about 0.09, and an error mean square of 2843 where SS/df is 36.2; the authors also reject the null by comparing p with F. No group means are printed.
 
 ## Related Claims
+
+- [Concept mapping has a moderate overall positive effect on science achievement for elementary and secondary students (g = 0.776)](concept-maps-moderate-overall-science-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
 - [The paired t-test on the two groups' achievement scores showed a statistically significant difference favouring the experimental group](paired-ttest-significant-difference-elearning-groups.md) — related
 - [Peer tutoring produced significantly higher overall biology posttest achievement than lecture demonstration at secondary level](peer-tutoring-biology-posttest-achievement.md) — related
 - [Concept mapping outperformed lecture instruction for first-year nursing students' critical review skills in one study, but showed no significant advantage over lecture for junior nursing students in another](concept-mapping-versus-lecture-critical-review-mixed.md) — related

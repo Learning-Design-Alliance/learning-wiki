@@ -23,7 +23,7 @@ sources:
 # Always report and interpret effect sizes alongside p values for primary outcomes
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 37 claims (22 for, 15 mixed) · 39 studies (16 quant-synthesis, 12 causal, 5 review, 5 theoretical, 1 associational), `q1`–`q4` · 14 of 39 report an effect size · 35 claims rest on one study
+> **Evidence** · 39 claims (24 for, 15 mixed) · 41 studies (17 quant-synthesis, 12 causal, 6 theoretical, 5 review, 1 associational), `q1`–`q4` · 14 of 41 report an effect size · 37 claims rest on one study
 
 ## Conditional relationship
 
@@ -121,6 +121,10 @@ None of these claims measures what a reader does differently with an effect size
 ## The evidence by question
 
 - *Does the kind of outcome measure (a researcher-made or aligned test against a standardized one) change the size of the effect a study reports?* [ITS evaluation results depend strongly on test type: effects are large on locally developed tests (ES = 0.73) and small on standardized tests (ES = 0.13)](../claims/test-type-moderates-its-effects.md) [+M]
+- *Does correcting for publication bias shrink the average effect a review reports?* [Publication-bias adjustment via limit meta-analysis lowers the overall STEM benchmarks to 0.14, 0.32, and 0.59](../claims/stem-benchmarks-publication-bias-adjusted.md) [+M]
+- *Do effects get smaller as programmes and study samples get larger?* [Pooled tutoring effects are smaller in larger programs, from 0.55 SD for programs under 100 students to 0.25 SD at 400-999 and a non-significant 0.14 SD at 1,000 or more](../claims/tutoring-effects-decline-with-program-scale.md) [+M]
+- *Can one set of cut-offs, such as Cohen's small, medium and large, be used to judge an effect size in education?* [Cohen's generic small, medium, and large conventions mislead for education outcomes; by appropriate norms an effect size of .25 on standardized achievement tests is large and .50 is huge](../claims/cohen-benchmarks-misleading-education-effects.md) [+W]
+- *Do significant results stay significant once clustering and multiple comparisons are corrected for?* [Author-reported statistically significant program effects did not remain significant after WWC corrections for clustering and multiple comparisons](../claims/wwc-corrections-eliminate-author-reported-significance.md) [+M]
 
 ## Further evidence, not yet read against this model
 
@@ -131,8 +135,8 @@ None of these claims measures what a reader does differently with an effect size
 - [STEM field benchmarks differ markedly: science shows the largest quartiles and mathematics the smallest](../claims/stem-field-benchmark-heterogeneity.md) [+W] — attached 2026-10-21 from Mehmet Bicakci et al. (2026), which proposed "Interpret STEM education intervention effects against empirically derived, context-sensitive benchmark distributions rather than Cohen's universal thresholds".
 - [Normalized gain g is positively biased in favor of populations with higher pretest scores](../claims/normalized-gain-biased-favoring-high-pretest-populations.md) [+W] — attached 2026-11-17 from Jayson M. Nissen et al. (2018), which proposed "Researchers should avoid normalized gain and report Cohen's d with descriptive statistics when measuring student learning gains".
 - [Normalized gain g overestimates gender inequities in student learning compared to Cohen's d](../claims/normalized-gain-overestimates-gender-inequities.md) [+W] — attached 2026-11-17 from Jayson M. Nissen et al. (2018), which proposed "Researchers should avoid normalized gain and report Cohen's d with descriptive statistics when measuring student learning gains".
-- [Annual academic growth varies considerably across domains, grade levels, and school types in Germany, implying the same intervention effect would be judged differently by target outcome and population](../claims/german-growth-benchmark-heterogeneity.md) [+W] — attached 2026-12-02 from Brunner et al. (2023), which proposed "Interpret intervention effects against empirical benchmarks matched to the intervention's target population and outcome".
-- [Normalized gain is correlated with pretest mean and pretest standard deviation while Cohen's d is not, indicating bias in favor of high pretest populations](../claims/g-correlated-with-pretest-statistics.md) [+M] — attached 2026-12-14 from Jayson M. Nissen et al. (2016), which proposed "Report Cohen's d with full descriptive statistics rather than normalized gain when analyzing concept inventory gains".
+- [Annual academic growth varies considerably across domains, grade levels, and school types in Germany, implying the same intervention effect would be judged differently by target outcome and population](../claims/growth-benchmarks-heterogeneous-across-domains-grades-school-types.md) [+W] — attached 2026-12-02 from Brunner et al. (2023), which proposed "Interpret intervention effects against empirical benchmarks matched to the intervention's target population and outcome".
+- [Normalized gain is correlated with pretest mean and pretest standard deviation while Cohen's d is not, indicating bias in favor of high pretest populations](../claims/normalized-gain-biased-favoring-high-pretest-populations.md) [+M] — attached 2026-12-14 from Jayson M. Nissen et al. (2016), which proposed "Report Cohen's d with full descriptive statistics rather than normalized gain when analyzing concept inventory gains".
 
 ## Objective and learner-valued goal
 

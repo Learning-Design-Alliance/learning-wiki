@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The evidence base for school mindfulness interventions is promising but too variable for definitive practice recommendations
-description: The evidence base for school mindfulness interventions is promising but too variable for definitive practice recommendations
+title: "School mindfulness programmes share common practices but vary a lot in how they are carried out, for example in length"
+description: "School mindfulness programmes share common practices but vary a lot in how they are carried out, for example in length"
 id: mbi-evidence-base-variability-limitation
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-09
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-12-24
 sources:
   - id: browning-2020
     resource: "https://californias3.wested.org/wp-content/uploads/Mindfulness-Based-Practices-for-Schools.pdf"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# The evidence base for school mindfulness interventions is promising but too variable for definitive practice recommendations
+# School mindfulness programmes share common practices but vary a lot in how they are carried out, for example in length
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` MBIs are a promising approach for supporting students, but implementation varies widely (e.g., program length) and the child/youth evidence base is not developed enough for definitive recommendations about specific practices, citing Renshaw et al. (2017), Felver et al. (2016), and Zenner et al. (2014). [→ Browning 2020](#browning-2020)
@@ -45,7 +44,7 @@ Narrative review statement in the brief's universal supports section. It notes t
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do school and youth mindfulness programmes improve students' regulation, wellbeing and academic outcomes?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **7 distinct studies** (3 quant-synthesis, 2 review, 1 design, 1 causal), `q1`–`q4`, 3 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do school and youth mindfulness programmes improve students' regulation, wellbeing and academic outcomes?* This table gathers the studies behind this claim and the 22 narrower claims that bear on it: **11 distinct studies** (4 review, 4 quant-synthesis, 2 causal, 1 design), `q1`–`q4`, 5 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -54,8 +53,12 @@ Narrative review statement in the brief's universal supports section. It notes t
 | Tingey 2023 | q2 · design · r2 | i? | [Co-regulation strategies were reported to create a safe, positive classroom climate and to](co-regulation-supports-climate-and-youth-emotion-regulation.md) (supports) |
 | [Charlotte Zenner 2014](https://doi.org/10.3389/fpsyg.2014.00603) | q3 · quant-synthesis · r3 | i2; i3; i? | [School-based mindfulness interventions show overall effect sizes of g = 0.40 between group](mindfulness-schools-overall-effect-g-040.md) (supports); [Mindfulness interventions in schools show the largest between-group effects for cognitive ](mindfulness-domain-effects-cognitive-stress-resilience.md) (supports); [The evidence base for school mindfulness interventions is heterogeneous and many studies a](mindfulness-schools-heterogeneous-underpowered.md) (supports) |
 | [Carsley 2018](https://doi.org/10.1007/s12671-017-0839-2) | q3 / q4 · quant-synthesis · r? | i1; i? | [School-based mindfulness interventions produce small-to-moderate significant pre-post impr](school-mindfulness-small-moderate-effect-youth-mental-health.md) (supports); [Mindfulness interventions delivered during late adolescence (15–18) show the largest effec](mindfulness-late-adolescence-largest-effects.md) (qualifies); [Mindfulness interventions consisting of combinations of various mindfulness activities sho](mindfulness-activity-combinations-largest-effects.md) (qualifies); [Effects of school-based mindfulness interventions differ according to whether delivery is ](mindfulness-facilitator-type-moderates-effects.md) (qualifies); [The mental health effects of school mindfulness programs varied with students' age, the ki](individual-differences-program-characteristics-shape-mindfulness-effectiveness.md) (qualifies) |
-| [Dunning 2019](https://doi.org/10.1111/jcpp.12980) | q3 · quant-synthesis · r3 | i2 | [When only RCTs with active control groups are analysed, MBI benefits are restricted to Min](active-control-rcts-benefits-restricted.md) (qualifies) |
-| [Rief 2026](https://doi.org/10.48550/arxiv.2609.02611) | q3 · causal · r2 | i? | [The mindfulness interventions did not significantly change anticipatory or executive state](no-condition-difference-state-ma.md) (counts against) |
+| [Dunning 2019](https://doi.org/10.1111/jcpp.12980) | q3 · quant-synthesis · r3 | i2; i0 · overall d = .19 | [When only RCTs with active control groups are analysed, MBI benefits are restricted to Min](active-control-rcts-benefits-restricted.md) (qualifies); [Across all RCTs, mindfulness-based interventions significantly improve mindfulness, execut](mbis-small-positive-effects-all-rcts-youth.md) (supports) |
+| [Rief 2026](https://doi.org/10.48550/arxiv.2609.02611) | q3 · causal · r2 | i? | [The mindfulness interventions did not significantly change anticipatory or executive state](no-condition-difference-state-ma.md) (counts against); [Math learning gains did not differ between the Mindful and Cognitive conditions](no-condition-difference-math-learning.md) (qualifies) |
+| [Madeline B. Harms and Sherona D. Garrett-Ruffin 2023](https://doi.org/10.1038/s41539-023-00199-2) | q2 / q3 · review · r2 | i? | [Isolated school mindfulness programs show mixed results, with one multi-site trial showing](school-mindfulness-mixed-results.md) (supports) |
+| Pandey A 2018 | q3 · quant-synthesis · r2 | i? | [Mindfulness and yoga interventions improved self-regulation in 4 of 8 interventions (50%),](mindfulness-yoga-interventions-improved-sr-4-of-8.md) (supports) |
+| [Lea Waters 2015](https://doi.org/10.1007/s10648-014-9258-2) | q2 / q3 · review · r2 | i2; i?; i3 | [School meditation studies show significant improvements on several cognitive functioning m](meditation-improves-cognitive-functioning-measures.md) (supports); [School meditation programmes foster small improvements in well-being, more consistently re](meditation-small-wellbeing-gains-negative-outcomes.md) (supports) |
+| [Britton Willoughby B. 2014](https://doi.org/10.1016/j.jsp.2014.03.002) | q3 · causal · r2 | i3; i1 | [Classroom mindfulness meditation and a matched active control produced equally large reduc](mindfulness-rct-ysr-improvements-both-groups.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

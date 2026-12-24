@@ -84,6 +84,10 @@ ANCOVA analysis of clinical procedural skills (abdominal paracentesis and focuse
 Problems in the article itself, found on checking this page against it: SDLRS totals do not fit together: baseline about 80 in both groups (Table 1) but 154.2 and 140.0 at post-test (Table 4), so the lecture group would have gained 60 points on a 40-200 scale. The abstract also gives control satisfaction as 34.3%-54.3%, while Table 5 shows 36.7%-55.0%.
 
 ## Related Claims
+
+- [Flipped classrooms are associated with improved procedural/technical skills in medical education (pooled SMD = 1.80 across four studies), with very wide variation between studies](flipped-classroom-procedural-skills-medical-education.md) — the general claim this finding bears on, with the studies behind it
+
+- [BOPPPS teaching significantly improves skill scores compared with lecture-based learning in Chinese medical education (SMD 1.15)](boppps-improves-skill-scores-vs-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [The randomized trial assigned 70 residents equally to BOPPPS-plus-flipped-classroom or traditional teaching with no significant baseline differences](boppps-flipped-og-trial-baseline-comparable.md) — related
 - [Flipped classroom residents score higher on clinical skills assessment than traditional classroom residents (89.23 ± 2.71 vs. 86.11 ± 3.59, p = 0.001)](fc-higher-clinical-skills-scores-gastroenterology.md) — related
 - [Residents in the BOPPPS + flipped classroom group report higher teaching satisfaction than lecture-based control residents across all seven surveyed domains](boppps-flipped-higher-teaching-satisfaction.md) — related

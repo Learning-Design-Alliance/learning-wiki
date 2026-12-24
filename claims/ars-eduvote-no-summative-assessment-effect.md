@@ -44,8 +44,9 @@ Controlled crossover field study during regular Human genetics seminars at the U
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students taught with audience response systems (ARS) score slightly higher on examinations than control groups (pooled g = 0.29)](ars-positive-moderate-small-pooled-effect-exam-scores.md) — the general claim this finding bears on, with the studies behind it
 - [Students evaluate the audience response system eduVote very positively, reporting stronger engagement and motivation](ars-eduvote-positive-student-perception.md) — related
 - [Students who feel uncomfortable answering questions in front of others especially profit from an anonymous audience response system](ars-benefits-uncomfortable-students.md) — related
 - [Students tend to ask more questions in seminars without an audience response system than with one](ars-fewer-student-questions.md) — related

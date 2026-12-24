@@ -14,7 +14,7 @@ grain_size: lesson
 # Collaborative Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 76 claims (28 for, 44 mixed, 4 against) · 67 studies (27 causal, 9 review, 8 associational, 7 quant-synthesis, 7 theoretical, 6 qualitative, 3 design), `q1`–`q4` · 17 of 67 report an effect size · 71 claims rest on one study
+> **Evidence** · 78 claims (30 for, 44 mixed, 4 against) · 70 studies (28 causal, 9 quant-synthesis, 9 review, 8 associational, 7 theoretical, 6 qualitative, 3 design), `q1`–`q4` · 19 of 70 report an effect size · 71 claims rest on one study
 
 ## Description and scope
 
@@ -100,9 +100,17 @@ Ask for three facts when the brief omits them: **how much experience the learner
 
 ## The evidence by question
 
-- *Does working jointly on a task raise achievement over working alone or instruction without group work?* [Collaborative Learning Improves Outcomes](../claims/collaborative-learning-improves-outcomes.md) [+M]
+- *Does working jointly on a task raise achievement over working alone or instruction without group work?* [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](../claims/collaborative-learning-improves-outcomes.md) [+M]
 - *Does what the group achieves together show what each member has learned?* [Co-construction of shared understanding needed to be accompanied by students' personal construction and sense making for conceptual change to be stable over time](../claims/personal-construction-required-stable-conceptual-change.md) [~M]
-- *What makes joint work fail: the task, group size and composition, or how members take part?* [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](../claims/collaborative-situations-often-fail-productive.md) [~W]
+- *What makes joint work fail: the task, group size and composition, or how members take part?* [One presentation asserts, without data, that collaborative situations often fail to be productive](../claims/collaborative-situations-often-fail-productive.md) [~W]
+- *Does mixing individual with collaborative work teach more than either alone, and does the order matter?* [In a fractions tutoring study, students who mixed collaborative and individual work had higher learning gains than students who did only one, mainly in 4th grade](../claims/mixed-condition-higher-learning-gains-than-either-alone.md) [~W]
+- *Do groups that have already practised, or been taught, how to work together get more out of group work?* [Groups with prior collaborative experience on similar tasks outperform inexperienced groups on individual retention tests after collaborative learning of complex tasks](../claims/zambrano-2019-experienced-groups-outperform-inexperienced.md) [+M]
+- *Does scripting how a group works together online improve what its members learn about the subject?* [CSCL scripts have a small significant positive effect on domain learning compared to unstructured collaborative learning](../claims/cscl-scripts-small-positive-domain-learning-effect.md) [+M]
+- *Does showing a group what its members know, do or feel change how the group works together?* [Visualizing group awareness information strongly impacts dyads' joint regulation of the collaborative process](../claims/group-awareness-visualization-impacts-joint-regulation.md) [+W]
+- *Do groups plan and check their joint work together without being helped to?* [Co-regulation and socially shared regulation occur rarely in synchronous online collaborative learning](../claims/corl-ssrl-rare-synchronous-cscl.md) [~W]
+- *How large can a learning group be before the benefit shrinks?* [Mixed courses show the largest effect among teaching types (ES = 1.34), and effects decline as group size increases beyond 2–3 members](../claims/mixed-courses-and-small-groups-strongest-cps-effects.md) [~M]
+- *Do learners feel better about a task when they work on it together rather than alone?* [Students who collaborated (in collaborative and combined conditions) reported higher situational interest in the fractions activity](../claims/collaborating-students-higher-situational-interest.md) [+W]
+- *Are learners less satisfied with group work when members take part unevenly?* [More unequal distribution of participation in online collaboration groups is associated with lower satisfaction with the collaboration](../claims/unequal-participation-lower-satisfaction.md) [~M]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -152,7 +160,7 @@ This pattern is scoped to pairs and small groups where each member's individual 
 - [Collaborative versus individual problem solving during PF showed no significant benefit for young students' conceptual knowledge or number of generated solution ideas](../claims/collaboration-null-effects-pf-young-students.md) [~W]
 - [Pairing several children per computer did not lower learning gains despite weaker individualisation](../claims/two-children-per-computer-gains-not-lower.md) [+W]
 - [Collaborative features of Lab4CE saw very little use in the exploratory study](../claims/lab4ce-collaboration-low-usage.md) [~W]
-- [Students learning fractions with an AIED system achieved the best outcomes in a condition mixing individual and collaborative work rather than wholly either mode](../claims/combined-individual-collaborative-its-best-outcomes.md) [~W]
+- [Students learning fractions with an AIED system achieved the best outcomes in a condition mixing individual and collaborative work rather than wholly either mode](../claims/combined-condition-higher-gains-grade-four-restricted.md) [~W]
 - [Co-regulation and socially shared regulation occur rarely in synchronous online collaborative learning](../claims/corl-ssrl-rare-synchronous-cscl.md) [~W]
 - [Collaborative dyads marginally outperform individuals on hypervideo product quality](../claims/dyads-marginally-higher-hypervideo-quality.md) [+W]
 - [Knowledge gains occur in all conditions; collaboration shows no significant advantage, and the no-tool control group outperforms both tool conditions on interrelations and the annotation condition on transfer](../claims/enhanced-tools-no-conceptual-understanding-advantage.md) [-W]
@@ -200,4 +208,3 @@ Collaborative learning is the short-form canonical pattern for shared work, disc
 - [Embodied collaborative construction can build shared geometric reasoning](../claims/embodied-collaborative-construction-can-build-shared-geometric-reasoning.md) [+W]
 
 -->
-

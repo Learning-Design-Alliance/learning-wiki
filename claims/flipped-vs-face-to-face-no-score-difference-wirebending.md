@@ -49,5 +49,5 @@ Blinded rubric-based assessment of four wire components (maximum overall score 4
 - [Active processors score higher than reflective processors in both formats, and sequential learners score higher in the flipped classroom](learning-style-wirebending-score-differences.md) — related
 - [Pre-service teachers taught with flipped learning scored significantly higher than lecture-taught peers on the first, second and final exams, but not on final grade](flipped-learning-higher-exam-scores-preservice-teachers.md) — reports the opposite
 - [Female participants outperformed males in appliance quality across all three courses (p = 0.0207)](female-students-better-orthodontic-appliance-quality.md) — related
-- [Flipping an undergraduate epidemiology course produced no significant difference between pre-test and final exam scores](flipped-epidemiology-no-score-difference.md) — related
+- [In one flipped undergraduate epidemiology course, students' final exam scores did not differ significantly from their pre-test scores; the study did not compare flipped with lecture teaching on scores](flipped-epidemiology-no-score-difference.md) — related
 - [Live demonstration produces higher manual construction scores than video-recorded demonstration in orthodontic wire bending](live-demonstration-higher-bcr-construction-scores-than-video.md) — related

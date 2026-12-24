@@ -42,7 +42,7 @@ A reusable course pattern in which lectures on lean theory are delivered in a sm
 
 ### Claims
 - Eye Tracker Layout Redesign Time Reduction [+M]
-- [Student Feedback Learning Factory Mixed Eye Tracker](../claims/student-feedback-learning-factory-mixed-eye-tracker.md) [+M]
+- [Student Feedback Learning Factory Mixed Eye Tracker](../claims/student-feedback-learning-factory-mixed-eye-tracker.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

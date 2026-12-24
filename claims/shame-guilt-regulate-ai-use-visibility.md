@@ -43,8 +43,9 @@ Interview study of 19 computing students: in the results on hiding behaviors and
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Survey figures cited in one review say 70% of students use AI for brainstorming but only 12% of them tell their teachers](covert-ai-use-disclosure-gap-undergraduates.md) — the general claim this finding bears on, with the studies behind it
 - [Shame and guilt coexist with continued AI use, creating self-reinforcing cycles of reliance, concealment, and self-critique rather than behavior change](shame-guilt-cycles-continued-ai-use.md) — a broader claim this one bears on
 - [Students spontaneously use language and metaphors of addiction to describe their AI use, framed as loss of control rather than enjoyment](addiction-metaphors-ai-use.md) — related
 - [Students shame themselves, peers, and in one case a faculty member for using AI](shaming-self-peers-faculty-ai-use.md) — related

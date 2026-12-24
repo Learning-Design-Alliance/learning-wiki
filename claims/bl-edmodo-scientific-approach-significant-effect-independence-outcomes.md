@@ -81,8 +81,9 @@ Findings-section contrast naming both conditions: BL with the Edmodo-assisted sc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Online or blended learning beat face-to-face instruction on average for undergraduates and for graduate and professional learners, but no reliable difference was detected for K–12 students](learner-type-moderator-nonsignificant-k12-null.md) — the general claim this finding bears on, with the studies behind it
 - [Students' learning independence correlates positively with science learning outcomes (r = 0.563 school A; r = 0.717 school B)](independence-outcomes-positive-correlation-grade-viii-medan.md) — related
 - [Normalized gains in independence and learning outcomes are higher in the Edmodo blended-learning experiment class than the control class in both schools](edmodo-bl-n-gain-experiment-higher-than-control.md) — possibly the same claim (merge candidate)
 - [Under conventional teaching, science gains were smallest on the evaluating and creating items (normalized gains of 23-36%)](conventional-learning-n-gain-best-c3-low-c4-c6.md) — related

@@ -79,6 +79,18 @@
         [
           "openscied-pd-shifts-teacher-beliefs-confidence",
           "~"
+        ],
+        [
+          "pd-contact-hours-no-significant-association",
+          "+"
+        ],
+        [
+          "pd-more-than-14-hours-significant-student-achievement",
+          "~"
+        ],
+        [
+          "pd-duration-intensity-15-to-80-hours",
+          "~"
         ]
       ]
     }

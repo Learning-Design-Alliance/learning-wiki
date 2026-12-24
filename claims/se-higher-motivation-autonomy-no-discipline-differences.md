@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Motivation and autonomy were consistently higher in Sport Education seasons, while discipline-related variables showed no differences between models
-description: Motivation and autonomy were consistently higher in Sport Education seasons, while discipline-related variables showed no differences between models
+title: "A review finds motivation and autonomy higher in Sport Education seasons than in traditional teaching, while discipline variables show no difference or fall after the season"
+description: "A review finds motivation and autonomy higher in Sport Education seasons than in traditional teaching, while discipline variables show no difference or fall after the season"
 id: se-higher-motivation-autonomy-no-discipline-differences
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Motivation and autonomy were consistently higher in Sport Education seasons, while discipline-related variables showed no differences between models
+# A review finds motivation and autonomy higher in Sport Education seasons than in traditional teaching, while discipline variables show no difference or fall after the season
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r3` · `q3`
@@ -60,11 +60,25 @@ The review reports a tendency of no between-model differences, or decreases afte
 
 > "Moreover, there was a tendency of not finding differences between both models (or finding a decrease after a SE season) in variables associated with discipline (i.e., following rules, respect or helping others)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a Sport Education season raise students' motivation over traditional physical education?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 review), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Bessa et al 2021](https://doi.org/10.52082/jssm.2021.110) | q3 · review · r3 | i? | this claim |
+| [Tang J 2026](https://doi.org/10.3389/fpsyg.2026.1756123) | q2 · causal · r2 | i? | [The Sport Education Model group scored significantly higher than the control group on all ](sem-intrinsic-motivation-posttest-advantage.md) (supports); [No significant between-group difference in amotivation after the Sport Education Model int](sem-amotivation-no-between-group-difference.md) (counts against) |
+| [Bilgin and Dalkiran 2017](https://doi.org/10.11114/jets.v5i12.2718) | q2 · causal · r1 | i? | [The sports education model raises students' interest/enjoyment in physical education lesso](sem-raises-interest-enjoyment-over-direct-teaching.md) (supports) |
+| [Albaloul O 2024](https://doi.org/10.3389/fpsyg.2024.1334066) | q2 · causal · r1 | i3; i1; i0 | [Kuwaiti sixth graders in a Sport Education class gained in interest-enjoyment, perceived c](se-motivation-gains-kuwaiti-students.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [A Sport Education Model intervention improved social adjustment, prosocial behavior, and perceived social efficacy in adolescents more than traditional direct instruction, with low effect sizes](sem-improves-social-adjustment-prosocial-behavior-social-efficacy.md) — the general claim this finding bears on, with the studies behind it
 - [Junior high classes taught with hybrid TGfU-SE reported higher sport enjoyment than classes taught with TGfU alone on all four enjoyment components](tgfu-se-better-sport-enjoyment-tgfu.md) — related
 - [The sports education model raises students' interest/enjoyment in physical education lessons more than the direct teaching model](sem-raises-interest-enjoyment-over-direct-teaching.md) — related
-- [Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence and effort/importance, and a significant pressure/tension change that the authors read as decreased tension although the reported scores rose, while the traditional class did not improve and declined significantly in effort/importance and pressure/tension](se-motivation-gains-kuwaiti-students.md) — related
+- [Kuwaiti sixth graders in a Sport Education class gained in interest-enjoyment, perceived competence and effort from before to after, while the traditional class did not improve; their pressure/tension scores rose, which the authors read as decreased tension](se-motivation-gains-kuwaiti-students.md) — related
 - [Sport Education and Traditional Teaching both increase students' learning outcomes, but higher values are observed when Sport Education is implemented](sport-education-higher-learning-gains-than-traditional-teaching.md) — related

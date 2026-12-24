@@ -43,6 +43,7 @@ One-year follow-up of a randomized trial, one-minute speeded reading: "a signifi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Long-term effects of systematic phonics are short-lived, reducing from d = 0.29 immediately after training to d = 0.07 after about a year](suggate-phonics-long-term-effects-short-lived.md) — the general claim this finding bears on, with the studies behind it
 - [One To One Phonics Word Reading Advantage Fades After One Year Swedish](one-to-one-phonics-word-reading-advantage-fades-after-one-year-swedish.md)

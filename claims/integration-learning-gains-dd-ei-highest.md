@@ -81,8 +81,9 @@ In the same models on integration learning, "the interaction between measurement
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Dialogic argumentation practice increases overall counterargument usage in sixth graders on both the intervention topic and the nonintervention topic across domains](im-dialogue-raises-counterargument-usage-both-domains.md) — the general claim this finding bears on, with the studies behind it
 - [Instructional program (explicit instruction, guide, or both) had no direct effect on socio-scientific content learning in either topic](no-direct-instructional-effect-content-learning.md) — related
 - [Explicit information mediated PI's superiority over PBI on interpretation: PI-EI and PBI-EI performed equally, so the PI+EI advantage was attributed to EI, not structured input alone](ei-mediates-pi-advantage-interpretation.md) — related
 - [Adding explicit information did not help either processing or production-based instruction, and the production-based group given it scored lower on immediate interpretation](ei-no-within-instruction-effect.md) — related

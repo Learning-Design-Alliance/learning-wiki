@@ -43,8 +43,9 @@ Schools were not randomly assigned: they joined the Challenge, which supported a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reformed elementary schools made significant test-score improvements versus matched comparison schools, with gains growing gradually over four years](chicago-turnaround-elementary-test-score-gains-gradual.md) — the general claim this finding bears on, with the studies behind it
 - [After three years of Chicago Annenberg school-improvement grants, no reliable difference was detected between funded elementary schools and comparable unfunded ones in test-score gains, engagement or classroom behavior](annenberg-itbs-gains-engagement-declines.md) — related
 - [Students in Annenberg Challenge schools in Chicago reported engagement, self-efficacy, classroom behavior and social competence that did not differ reliably from those in similar schools without the programme](annenberg-social-outcomes-no-difference-some-weakened.md) — related
 - The 12 Annenberg sample schools performed below Chicago system averages on ITBS math and reading norms — related

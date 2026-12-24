@@ -43,7 +43,8 @@ Cross-study comparison reported in the Findings/Results section of this effectiv
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Pooled tutoring effects are smaller in larger programs, from 0.55 SD for programs under 100 students to 0.25 SD at 400-999 and a non-significant 0.14 SD at 1,000 or more](tutoring-effects-decline-with-program-scale.md) — the general claim this finding bears on, with the studies behind it
 - [Number Rockets participation significantly improves grade 1 at-risk students' TEMA-3 mathematics scores in a large-scale effectiveness trial](number-rockets-tema3-effect-034.md) — related
 - [LD prevalence hovered at 4% under validated Tier 2 small-group tutoring mathematics interventions, a small reduction versus the discrepancy system](rti-math-prevalence-4-percent.md) — related

@@ -42,7 +42,7 @@ The article recommends having students solve the multiple-body motion equations 
 
 - [Numerical exercises empower beginning quantum students to solve real problems without analytic solutions](../claims/computational-aspect-empowers-quantum-students.md) [+W]
 - [Students reacted positively to the Modellus workshops and preferred team work with guidance, and Modellus enabled students to act as authors of models](../claims/modellus-workshops-positive-student-reactions.md) [+W]
-- [Students remain confused when changes of referential are needed to understand astronomical phenomena such as moon phases, seasons, eclipses and orbital motion around a common centre of mass](../claims/referential-change-difficulty-astronomy-students.md) [~W]
+- [One article, citing earlier literature, names frames of reference as a main cause of students' difficulty interpreting motions in astronomy](../claims/referential-change-difficulty-astronomy-students.md) [~W]
 
 ## Related Strategies
 

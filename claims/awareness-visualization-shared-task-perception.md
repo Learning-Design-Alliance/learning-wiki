@@ -62,8 +62,9 @@ In the same study, groups given the awareness visualization differed from groups
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Visualizing group awareness information strongly impacts dyads' joint regulation of the collaborative process](group-awareness-visualization-impacts-joint-regulation.md) — the general claim this finding bears on, with the studies behind it
 - [Across the special issue, all four levels of coupling minds correlate with task performance](all-four-levels-coupling-correlate-task-performance.md) — related
 - [Homogeneous problem perceptions predict better regulation outcomes in collaborative groups](homogeneous-problem-perceptions-predict-regulation-success.md) — a broader claim this one bears on
 - [Awareness of heterogeneous problem perceptions does not by itself predict successful regulation](awareness-of-heterogeneity-does-not-predict-regulation-success.md) — related

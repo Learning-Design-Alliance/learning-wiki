@@ -86,5 +86,5 @@ Correlational analysis of whether learners explicated differences between proble
 ## Related Claims
 - [Mixing correct and incorrect solutions in worked examples fosters far transfer only for learners with high prior knowledge and hinders low-prior-knowledge learners](erroneous-examples-prior-knowledge-interaction.md) — related
 - [Incorrect solutions in worked examples did not affect near transfer in either experiment](incorrect-solutions-no-near-transfer-effect.md) — related
-- [Erroneous examples improve conceptual understanding by forcing comparison with correct models.](erroneous-examples-build-conceptual-knowledge.md) — related
+- [Comparing incorrect with correct examples can improve understanding more than studying correct examples only, as in one experiment on decimals](erroneous-examples-build-conceptual-knowledge.md) — related
 - [Highlighting the specific error enhanced near transfer for low-prior-knowledge learners but not for high-prior-knowledge learners, and did not foster far transfer](error-highlighting-helps-low-prior-knowledge-near-transfer.md) — related

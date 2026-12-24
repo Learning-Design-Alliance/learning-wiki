@@ -43,6 +43,7 @@ One-tailed Mann-Whitney U test compared post-test achievement of the problem pos
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Problem posing interventions show a large positive effect on problem-solving skill outcomes (mean Hedges' g = 0.83)](problem-posing-positive-effect-skill-based.md) — the general claim this finding bears on, with the studies behind it
 - [The problem posing learning model had a significant positive effect on students' learning motivation](pp-model-significant-motivation-effect.md) — related

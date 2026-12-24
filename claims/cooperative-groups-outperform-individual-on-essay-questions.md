@@ -43,7 +43,10 @@ Quasi-experiment: two sections of the same nonmajors biology course taught by th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [On 17 of 59 essay concepts, a higher share of students in the cooperative section than in the individual section included the concept; the other 42 showed no significant difference](seventeen-of-fifty-nine-rubric-items-favor-cooperative.md) — a narrower finding that bears on this claim
 - [Cooperative-group and individual implementation of active-learning exercises produce no significant difference on low-level multiple-choice assessments.](no-group-individual-difference-multiple-choice.md) — related

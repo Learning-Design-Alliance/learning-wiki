@@ -44,8 +44,9 @@ Qualitative analysis of Student B's written comments on the MPEX question sheet.
 
 ## Discussion
 
-
 ## Related Claims
+
+- [When SRL is measured at a fine grain size (specific strategies), self-reports show low calibration with behavioral measures](fine-grained-srl-self-reports-low-calibration.md) — the general claim this finding bears on, with the studies behind it
 - [False favorable MPEX responses led to an incorrect prediction of Student B's gains, whose FMCE performance was the worst in the course](false-favorables-mpex-student-b-misprediction.md) — a broader claim this one bears on
 - [Students in the Descriptive Physics course enter with roughly 50% unfavorable and 25% favorable expectations about conceptual learning on MPEX 2](mpex-unfavorable-expectations-50-percent.md) — related
 - [The MPEX is an incomplete predictor of gains on standardized concept tests such as the FMCE](mpex-incomplete-predictor-fmce-gains.md) — related

@@ -45,6 +45,8 @@ Factorial repeated measures ANOVA (N = 77) testing the Trial × Debriefing inter
 Problems in the article itself, found on checking this page against it: values printed as SD for the posttest differences (0.24, 0.33, 0.088, 0.057, 0.043) can only be standard errors given the printed mean differences and Cohen's d
 
 ## Related Claims
+
+- [The review reports that embedded analytics, timely feedback, and structured reflection strengthen conceptual consolidation and learning gains](analytics-feedback-reflection-strengthen-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Children's traffic knowledge and pedestrian behavior scores rose from before to after an IVR pedestrian safety session, with and without debriefing](ivr-experience-improves-childrens-pedestrian-knowledge-and-behavior.md) — related
 - [Group effect sizes for learning gains are higher with debriefing, and the moderating effect on behavior is far greater than on knowledge](debriefing-moderating-effect-greater-on-behavior-than-knowledge.md) — related
 - [Debriefing improves pedestrian behavior in the peer-influence and backing-vehicle challenges but not significantly in the flashing-light challenge](debriefing-behavior-gains-vary-by-challenge-difficulty.md) — a narrower finding that bears on this claim

@@ -13,7 +13,7 @@ generated:
 # Proficiency-based progression (PBP) training methodology
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 18 claims (18 for) · 10 studies (5 causal, 2 design, 1 quant-synthesis, 1 associational, 1 theoretical), `q2`–`q4` · 0 of 10 report an effect size · 18 claims rest on one study
+> **Evidence** · 18 claims (18 for) · 11 studies (5 causal, 2 design, 1 quant-synthesis, 1 review, 1 associational, 1 theoretical), `q2`–`q4` · 0 of 11 report an effect size · 17 claims rest on one study
 
 ## Description
 A structured surgical-skills training methodology developed by its proponents that decomposes procedures into validated binary performance metrics and uses metric-based formative feedback to guide trainees toward proficiency.

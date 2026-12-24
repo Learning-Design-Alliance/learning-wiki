@@ -63,7 +63,8 @@ Same quasi-experimental pre/post design with two intact section-based groups: "I
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Post-test scientific-writing knowledge differences by gender and age were not statistically significant in the gamified platform study](no-gender-age-differences-writing-knowledge-gains.md) — related
 - [Students reported in open-ended responses that the platform helps improve their scientific writing through real-article examples and a structured approach](open-ended-perceived-writing-improvement-platform.md) — related

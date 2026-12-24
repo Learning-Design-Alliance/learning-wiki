@@ -43,8 +43,11 @@ Independent t-tests across four ACE domains showed the intervention group scored
 
 ## Discussion
 
-
 ## Related Claims
+
+- [After an evidence-based practice course, scores for searching, choosing sources and judging internal validity rise but stay low](modest-search-appraisal-gains.md) — the general claim this finding bears on, with the studies behind it
+
+- [In one cluster trial of 147 third-year medical students, blended and didactic teaching of evidence-based medicine showed no reliable difference on the Berlin Questionnaire a month later](bl-vs-dl-no-competency-difference-berlin.md) — the general claim this finding bears on, with the studies behind it
 - [Both game-based blended learning and interactive lecture produce significant pre-to-post EBM competency gains](both-groups-significant-ebm-gains.md) — related
 - [Game-based blended learning produces higher post-intervention total EBM competency scores than traditional lecture after covariate adjustment](game-based-blended-learning-superior-ebm-competency.md) — related
 - [Intervention group achieved significantly higher post-intervention total EBM scores than control group (13.11 vs 10.12)](intervention-group-higher-post-test-total-ebm.md) — related

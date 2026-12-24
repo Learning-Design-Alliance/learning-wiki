@@ -44,8 +44,9 @@ The review reports Wineburg's (1991a) thinking-aloud study of "eight historians 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Expert and novice literary readers share basic meaning-making processes but differ in depth of knowledge and conception of the interpretive task](expert-novice-literary-reading-differences.md) — the general claim this finding bears on, with the studies behind it
 - [Civic Online Reasoning Instruction Improves Evaluation](civic-online-reasoning-instruction-improves-evaluation.md) — related
 - [One-session checklist (CRAAP) instruction in source evaluation did no better than the alternative methods it was compared with in two quasi-experiments](checklist-evaluation-ineffective-online.md) — related
 - [Academic historians' epistemic processes extend well beyond source analysis and writing](historians-epistemic-processes-extend-beyond-source-analysis.md) — related

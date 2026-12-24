@@ -43,8 +43,9 @@ Narrative review synthesis of implementation case studies and concern papers fro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL implementation challenges include increased workload, larger-than-recommended group sizes, and need for specialized training (review-reported)](pbl-implementation-challenges-workload-group-size.md) — the general claim this finding bears on, with the studies behind it
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [Cost, equipment availability, maintenance and faculty training are reported implementation barriers for laparoscopic simulation, especially in resource-constrained settings](laparoscopic-simulation-implementation-barriers.md) — related
 - [Contextual resource constraints in low- and middle-income settings may limit implementation of structured, feedback-intensive clinical teaching models](resource-constraints-limit-model-transferability.md) — related

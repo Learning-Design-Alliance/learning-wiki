@@ -62,8 +62,9 @@ Bonferroni-adjusted pairwise comparisons from the same ANCOVA, including "a very
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across the reviewed corpus, explanation-first and solution-withholding designs, graduated hints, and test- and rubric-grounded assessment are consistently associated with more positive reported outcomes than unconstrained chat interfaces](genai-design-patterns-outcome-valence.md) — the general claim this finding bears on, with the studies behind it
 - [Unguided LLM use showed the predicted intermediate outcome pattern only for writing quality, not for perceived mental health or academic engagement](unguided-llm-intermediate-outcomes-partial.md) — related
 - [Theory-guided five-step prompting of AI interaction improves open-ended explanation performance in construction education review, while unprompted AI access alone does not](structured-prompting-improves-open-ended-ai-learning.md) — related
 - [Guided use of a multiple document reading application yields higher multiple document comprehension than access-only, unguided, or traditional pdf viewer use](liquidtext-guidance-comprehension-advantage.md) — related

@@ -62,8 +62,9 @@ In the logistic regression with all controls, the advising odds ratio was 2.05 (
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Comprehensive, integrated advising interventions improve progression, academic achievement, and postsecondary degree attainment for postsecondary students](comprehensive-integrated-advising-improves-persistence-and-degree-attainment.md) — the general claim this finding bears on, with the studies behind it
 - [Among business students with failing midterm grades, a higher prior GPA was associated with higher odds of passing the course](prior-gpa-predicts-passing-at-risk.md) — related
 - [Teachers' weekly OUA dashboard usage is associated with higher odds of students passing their course](oua-usage-predicts-pass.md) — related
 - [Descriptive passing rates were higher for advised at-risk students (57.7%) than non-advised students (33.3%), while the withdrawal difference was not statistically significant](descriptive-passing-rate-advising-gap.md) — related

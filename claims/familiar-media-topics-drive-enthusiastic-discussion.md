@@ -44,8 +44,9 @@ The authors' interpretation of their experience teaching the course and of discu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one lower-secondary genetics class, most of the everyday resources that students brought into talk came up in exchanges among several participants](positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) — the general claim this finding bears on, with the studies behind it
 - [During classroom observation, think-talk-write students appeared more enthusiastic and confident in mathematics than expository-taught students](ttw-classroom-observation-enthusiasm-confidence.md) — related
 - [Active (enthusiastic) instructor emotion improves some instructor perceptions beyond valence alone.](enthusiasm-principle-partial-support.md) — related
 - [Final student ratings of all instructor descriptors except strict correlate significantly with perceived student learning, with strong positive associations for confident, engaging, enthusiastic, organized, relate, relaxed, respect, and understanding](descriptor-ratings-correlate-learning.md) — related

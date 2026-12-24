@@ -68,4 +68,4 @@ Retrospective confidence survey at four national Facilitating Entering Mentoring
 - [Mentors trained by facilitators trained in the workshop rate the facilitators as effective](mentors-rate-trained-facilitators-effective.md) — related
 - [After train-the-trainer workshops, 44% of attendees reported scheduled or actual implementation of research mentor training at their institutions (58% responding)](rmt-implementation-forty-four-percent.md) — related
 - [Retrospective pre/post confidence rose on all four course learning objectives with large rank-biserial effects (N=159)](retrospective-confidence-gains-me373.md) — related
-- [Trainees feel more ready to cascade MECC training when delivery fulfils their role and goals they helped set, and many attendees are not prepared to become trainers](preparedness-role-goals-mecc-cascade.md) — related
+- [People trained to pass on MECC training feel readier to deliver it when it fits their role and strategic goals, and are less motivated by goals imposed on them](preparedness-role-goals-mecc-cascade.md) — related

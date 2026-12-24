@@ -43,8 +43,9 @@ Final behavioral-strategy HLM on literacy (Table 4), where help-seeking slopes w
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AHS is frequently positively associated with academic performance among preservice teachers, but one study found a negative association explained by help-abuse](ahs-academic-performance-mixed-pst.md) — the general claim this finding bears on, with the studies behind it
 - [Effort regulation positively predicts 6th-graders' literacy and math achievement both within and between schools](effort-regulation-predicts-elementary-achievement.md) — related
 - [ITS effects are lower in studies including rural schools than urban or suburban settings](its-lower-effects-rural-schools.md) — related
 - [Associations with school belonging are generally stronger in rural than urban locations](belonging-effects-stronger-rural-than-urban.md) — related

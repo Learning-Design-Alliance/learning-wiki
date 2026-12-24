@@ -62,8 +62,9 @@ Pseudo-R² calculation comparing the school-level variance in discipline-point g
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SEL programs reduce conduct problems and emotional distress by small amounts](sel-programs-reduce-behavior-problems-distress.md) — the general claim this finding bears on, with the studies behind it
 - [Grade averages rose slightly faster over four semesters in Texas charter middle-grade schools that used the Second Step social-emotional curriculum than in schools of the same system that did not](second-step-improves-gpa-growth.md) — related
 - [No reliable difference in the growth of teacher-recorded prosocial behavior was detected between Texas charter schools that used the Second Step curriculum and schools of the same system that did not](second-step-no-effect-prosocial-behavior-growth.md) — related
 - [SWPBIS produces a very small reduction in teacher-rated aggressive and disruptive behavior among elementary school children over 4 years (ES = 0.12)](swpbis-reduces-disruptive-behavior.md) — related

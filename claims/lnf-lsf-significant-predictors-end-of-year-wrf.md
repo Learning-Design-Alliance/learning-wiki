@@ -44,11 +44,12 @@ Multiple regression analysis of longitudinal data from 412 Arabic-speaking kinde
 
 ## Discussion
 
-
 ## Learner Variables
 - [Reading and Language](../learner-variables/reading-and-language.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Literacy screener benchmarks predict which grade 3 students will not meet MCAS ELA expectations, but not necessarily who will meet them](screeners-predict-mcas-failure-not-success.md) — the general claim this finding bears on, with the studies behind it
 - [In hierarchical regression controlling for prior word reading, mid-year LNF added unique variance for kindergarten, and PSF2 showed a small significant contribution for grade 1](hierarchical-regression-unique-contributions-wrf.md) — related
 - [Phoneme Segmentation Fluency added little to predicting end-of-year Word Reading Fluency: non-significant in the multiple regressions, with one grade 1 mid-year hierarchical model at p = .032](psf-limited-predictive-value-wrf.md) — related
 - [Mid-year assessments explain substantially more variance in end-of-year Word Reading Fluency than fall assessments](mid-year-assessments-greater-predictive-variance.md) — related

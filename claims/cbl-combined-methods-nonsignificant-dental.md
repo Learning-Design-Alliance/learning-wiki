@@ -39,14 +39,15 @@ Pang Xuefei, Li Ling, Liu Xu, Wang Yan, Yang Bo. (2024). Application of Emerging
 
 `q4 · i?` · `quant-synthesis · r3`
 
-Subgroup analysis by teaching method (Figure 3B) in the meta-analysis of 29 RCTs. The article states these subgroups "are also superior to LBL, but the results are not significant"; no effect-size magnitude beyond the SMD point estimates is interpretable as significant.
+Subgroup analysis by teaching method (Figure 3B) in the meta-analysis of 29 RCTs. The article states these subgroups "are also superior to LBL, but the results are not significant". The printed figures do not agree with each other: both 95% confidence intervals exclude zero, while both P values are above .05.
 
 > "CBL (SMD = 0.52, 95% CI = 0.18-0.86, P = .060) and combined methods (using more than 2 kinds of emerging teaching methods) (SMD = 0.54, 95% CI = 0.04-1.04, P = .077) are also superior to LBL, but the results are not significant"
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped classroom shows a significant pooled advantage over lecture-based learning in dental education (SMD = 0.50)](flipped-classroom-significant-vs-lbl-dental.md) — related
 - [PBL-CBL improves physical examination and case analysis performance relative to LBL](pbl-cbl-physical-exam-case-analysis.md) — related
 - [Problem-based learning shows a small but significant pooled advantage over lecture-based learning in dental education (SMD = 0.33)](pbl-small-significant-advantage-dental.md) — related

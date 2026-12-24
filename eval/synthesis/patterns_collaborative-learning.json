@@ -77,6 +77,58 @@
         [
           "prior-practices-mediate-class-interaction-appropriation",
           "~"
+        ],
+        [
+          "collaborative-inquiry-outperforms-individual-overall",
+          "+"
+        ],
+        [
+          "collaborative-learning-higher-posttest-knowledge-enteral-nutrition",
+          "+"
+        ],
+        [
+          "jpa-group-outperformed-traditional-group-post-test",
+          "+"
+        ],
+        [
+          "enhanced-tools-no-conceptual-understanding-advantage",
+          "-"
+        ],
+        [
+          "pf-collaborative-individual-no-conceptual-knowledge-difference",
+          "-"
+        ],
+        [
+          "collaboration-null-effects-pf-young-students",
+          "-"
+        ],
+        [
+          "collaborative-its-equal-conceptual-gains-elementary",
+          "-"
+        ],
+        [
+          "no-knowledge-difference-jigsaw-vs-tt",
+          "-"
+        ],
+        [
+          "group-work-no-significant-misconception-difference-newton-laws",
+          "-"
+        ],
+        [
+          "chen-2018-meta-analysis-cscl-positive-effects",
+          "+"
+        ],
+        [
+          "collaborative-learning-large-effect-turkish",
+          "+"
+        ],
+        [
+          "dyadic-self-study-beats-individual-inverted-classroom",
+          "+"
+        ],
+        [
+          "lo-modes-no-significant-difference-three-of-four-units",
+          "-"
         ]
       ]
     },
@@ -184,6 +236,258 @@
         ],
         [
           "structured-peer-tutoring-outperforms-unstructured",
+          "~"
+        ],
+        [
+          "dyadic-domination-unequal-engagement",
+          "+"
+        ],
+        [
+          "low-exclusion-reports-competency-predicts",
+          "~"
+        ],
+        [
+          "group-size-three-or-four-avoid-freeloading",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "mixed-condition-higher-learning-gains-than-either-alone",
+      "question": "Does mixing individual with collaborative work teach more than either alone, and does the order matter?",
+      "members": [
+        [
+          "combined-condition-higher-gains-grade-four-restricted",
+          "+"
+        ],
+        [
+          "ic-structure-better-recall-than-ci-and-individual",
+          "+"
+        ],
+        [
+          "collaborate-first-then-individual-more-successful-vrl",
+          "~"
+        ],
+        [
+          "wip-significant-types-of-cross-links",
+          "~"
+        ],
+        [
+          "wip-no-difference-concepts-domains-crosslinks",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "zambrano-2019-experienced-groups-outperform-inexperienced",
+      "question": "Do groups that have already practised, or been taught, how to work together get more out of group work?",
+      "members": [
+        [
+          "collaboration-training-increases-inference-drawing-at-transfer",
+          "+"
+        ],
+        [
+          "exploratory-talk-improves-reasoning-achievement",
+          "+"
+        ],
+        [
+          "knowledge-asymmetry-prior-experience-harm-collaboration",
+          "+"
+        ],
+        [
+          "zambrano-2019-efficiency-advantage-only-high-density",
+          "~"
+        ],
+        [
+          "instruction-alone-limited-joint-reflection-tool-values",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "cscl-scripts-small-positive-domain-learning-effect",
+      "question": "When learners work together online, does scripting who does what raise what they learn about the subject?",
+      "members": [
+        [
+          "external-scripts-improve-cscl-discourse",
+          "~"
+        ],
+        [
+          "conversational-agent-prompts-improve-individual-and-dyad-outcomes",
+          "+"
+        ],
+        [
+          "optimal-external-scripting-level-overscripting",
+          "~"
+        ],
+        [
+          "script-no-effect-objective-crm-skills-test",
+          "-"
+        ],
+        [
+          "cscl-scripts-improve-learning-outcomes",
+          "+"
+        ],
+        [
+          "interdependence-type-no-achievement-effect-asynchronous",
+          "-"
+        ],
+        [
+          "script-no-direct-effect-learning-gains",
+          "-"
+        ],
+        [
+          "prestudy-ddr-perspective-integration",
+          "+"
+        ],
+        [
+          "specific-activity-combinations-domain-learning-moderator",
+          "~"
+        ],
+        [
+          "combined-transactivity-scripts-interfere",
+          "~"
+        ],
+        [
+          "maximal-cscl-script-outperformed-minimal-domain-specific-mas",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "group-awareness-visualization-impacts-joint-regulation",
+      "question": "Does showing a group what its members know, do or feel change how the group works together?",
+      "members": [
+        [
+          "s-reg-tool-increased-co-regulation",
+          "+"
+        ],
+        [
+          "gaze-awareness-tool-more-effective-than-explicit-agent-jigsaw-dyads",
+          "+"
+        ],
+        [
+          "awareness-visualization-shared-task-perception",
+          "+"
+        ],
+        [
+          "combined-cognitive-behavioral-ga-positive-cognitive-behavioral",
+          "~"
+        ],
+        [
+          "tentative-support-equal-participation",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "corl-ssrl-rare-synchronous-cscl",
+      "question": "Do groups plan and check their joint work together without being helped to?",
+      "members": [
+        [
+          "explicit-regulation-infrequent-challenge-responsive",
+          "+"
+        ],
+        [
+          "deep-level-shared-regulation-rare-despite-script",
+          "+"
+        ],
+        [
+          "accepted-interaction-dominant-co-construction-rare",
+          "+"
+        ],
+        [
+          "s-reg-tool-increased-co-regulation",
+          "~"
+        ],
+        [
+          "genai-shifts-ssrl-to-hybrid-coregulation",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "mixed-courses-and-small-groups-strongest-cps-effects",
+      "question": "How large can a learning group be before the benefit shrinks?",
+      "members": [
+        [
+          "forum-collaborative-learning-small-group-sizes",
+          "+"
+        ],
+        [
+          "large-group-size-limited-participation-confidence",
+          "+"
+        ],
+        [
+          "pairs-better-than-triads-in-stellar-inquiry",
+          "+"
+        ],
+        [
+          "cmc-small-group-sizes-largest-effect",
+          "+"
+        ],
+        [
+          "partner-work-most-successful-primary",
+          "+"
+        ],
+        [
+          "small-group-size-three-or-four-responsibility",
+          "~"
+        ],
+        [
+          "mcscl-group-size-moderator",
+          "-"
+        ],
+        [
+          "group-formation-and-size-moderate-small-group-effects",
+          "-"
+        ],
+        [
+          "group-size-no-effect-skills-transfer",
+          "-"
+        ],
+        [
+          "group-cohesion-density-correlate-with-performance",
+          "+"
+        ],
+        [
+          "group-size-three-or-four-avoid-freeloading",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "collaborating-students-higher-situational-interest",
+      "question": "Do learners feel better about a task when they work on it together rather than alone?",
+      "members": [
+        [
+          "cooperative-learning-more-effective-than-competitive-structures",
+          "+"
+        ],
+        [
+          "group-work-higher-prospective-negative-affect",
+          "-"
+        ],
+        [
+          "distributed-pair-programming-lowers-programming-skills",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "unequal-participation-lower-satisfaction",
+      "question": "Are learners less satisfied with group work when members take part unevenly?",
+      "members": [
+        [
+          "satisfaction-gini-correlation",
+          "+"
+        ],
+        [
+          "groupwork-unequal-participation-frustration",
+          "+"
+        ],
+        [
+          "positive-interdependence-responsibility-no-free-riding",
           "~"
         ]
       ]

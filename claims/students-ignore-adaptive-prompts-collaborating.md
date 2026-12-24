@@ -43,7 +43,8 @@ The article reports this second-hand from Kumar et al. (2007); no effect size or
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Scaffold compliance varied significantly: compliers engaged in more frequent metacognitive processes than non-compliers](scaffold-compliance-metacognitive-processes.md) — the general claim this finding bears on, with the studies behind it
 - [ACLS has shown benefits compared to individual work, unsupported collaboration, and non-adaptive support](acls-benefits-over-individual-and-non-adaptive.md) — related
 - [The S-Reg tool prompting groups' awareness of motivational, emotional, and cognitive conditions increased co-regulation, especially early in collaboration](s-reg-tool-increased-co-regulation.md) — related

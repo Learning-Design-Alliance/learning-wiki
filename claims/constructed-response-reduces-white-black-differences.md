@@ -43,8 +43,9 @@ The review reports, citing Arthur, Edwards, and Barrett (2002), a comparison of 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Scores on open-ended and multiple-choice assessments are highly correlated, with correlations of 0.92 for stem-equivalent items and 0.85 for non-stem-equivalent items across published studies](mcq-open-ended-high-score-correlations.md) — the general claim this finding bears on, with the studies behind it
 - [Using alternative predictor measurement methods such as interviews and assessment centers is among the most effective strategies for reducing subgroup differences](alternative-predictor-methods-reduce-subgroup-differences.md) — a broader claim this one bears on
 - [SJT reductions in subgroup differences depend on the subgroup of interest: Asians score lower than Whites on SJTs but higher on cognitive ability](sjt-differences-depend-on-subgroup.md) — related
 - [In one German secondary-school chemistry test, multiple-choice single-select items were less difficult than open-ended items, and delayed perceived task difficulty ratings related more strongly to relative item difficulty for open-ended items](answer-format-availability-affects-difficulty-and-ratings.md) — related

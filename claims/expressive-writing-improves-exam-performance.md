@@ -66,7 +66,7 @@ A meta-analysis of the single-session expressive-writing literature (the paradig
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a brief regulation exercise before an evaluation (writing about worries, relabelling the feeling) protect anxious learners' performance?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **9 distinct studies** (3 quant-synthesis, 3 associational, 2 causal, 1 theoretical), `q1`–`q4`, 6 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a brief regulation exercise before an evaluation (writing about worries, relabelling the feeling) protect anxious learners' performance?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **12 distinct studies** (5 causal, 3 quant-synthesis, 3 associational, 1 theoretical), `q1`–`q4`, 7 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -79,6 +79,9 @@ A meta-analysis of the single-session expressive-writing literature (the paradig
 | [Caviola 2022](https://doi.org/10.1007/s10648-021-09618-5) | q4 · quant-synthesis · r3 | i2 | [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28)](math-anxiety-degrades-performance.md) (qualifies) |
 | [Kircanski et al. 2012](https://doi.org/10.1177/0956797612443830) | q3 · causal · r2 | i2 · medium-to-large effect, d=0.64–0.85 at 1-week follow-up | [Putting fear into words during exposure reduces later physiological fear more than reappra](emotion-labeling-improves-regulation.md) (supports) |
 | [François PARLANT 2025](https://doi.org/10.35542/osf.io/bmh7k_v1) | q1 · theoretical · r2 | i? | [Micro-interventions work by targeting the cognitive appraisal sequence: altering primary a](micro-intervention-targets-cognitive-appraisal-sequence.md) (qualifies) |
+| [Rozek Christopher S. 2019](https://doi.org/10.1073/pnas.1808589116) | q3 · causal · r2 | i2 | [Brief pre-exam emotion regulation writing exercises significantly improve final examinatio](pre-exam-emotion-regulation-boosts-lower-income-exam-performance.md) (qualifies) |
+| [Harris Rebecca B. 2019](https://doi.org/10.1187/cbe.18-05-0083) | q2 · causal · r2 | i? | [Combined expressive writing and arousal reappraisal interventions raised exam points for a](test-anxiety-interventions-raise-exam-points-for-all-students.md) (qualifies) |
+| [Usichenko Taras 2020](https://doi.org/10.1371/journal.pone.0238307) | q3 · causal · r2 | i? | [Exam performance (pass or fail) was comparable across the auricular stimulation, expressiv](exam-performance-comparable-three-conditions.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -106,7 +109,7 @@ A meta-analysis of the single-session expressive-writing literature (the paradig
 - [Active learning improves exam performance.](active-learning-improves-exam-performance.md) — an alternative lever on the same exam-performance outcome
 - [Expressive Writing Improves Health Outcomes](expressive-writing-improves-health-outcomes.md) — a broader claim this one bears on
 - [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — related
-- [Writing To Learn Improves Understanding](writing-to-learn-improves-understanding.md) — related
+- [Writing about content during instruction gives a small gain in achievement over conventional teaching](writing-to-learn-improves-understanding.md) — related
 - [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](growth-mindset-improves-achievement.md) — related
 - [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](math-anxiety-degrades-performance.md) — related
 - [Micro-interventions work by targeting the cognitive appraisal sequence: altering primary appraisal of threat and bolstering secondary appraisal of coping resources](micro-intervention-targets-cognitive-appraisal-sequence.md) — a broader claim this one bears on

@@ -64,6 +64,6 @@ Narrative review reporting the Australian National Implementation Study, a four-
 
 
 ## Related Claims
-- [Implementation level was not significantly associated with most student and staff climate outcomes or any administrative outcomes](implementation-not-associated-most-outcomes.md) — related
+- [In Alaska schools, how fully trauma-engaged practices were implemented was not significantly associated with most student climate outcomes, or with any staff climate or administrative outcomes](implementation-not-associated-most-outcomes.md) — related
 - [High implementation of trauma-engaged practices was associated with higher elementary students' caring-others perceptions](implementation-associated-elementary-caring-others.md) — related
 - [An evaluation of the Healthy Environments and Response to Trauma in Schools programme found significant increases in educators' self-reported trauma knowledge, ability to help, and use of trauma-sensitive practices](hearts-evaluation-educator-knowledge-gains.md) — related

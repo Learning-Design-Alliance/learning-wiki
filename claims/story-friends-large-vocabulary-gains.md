@@ -62,8 +62,9 @@ Cohen's d computed from gain scores in the same randomized group design (n = 9 p
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Dialogic reading styles significantly increase children's word learning from shared storybook reading relative to non-dialogic styles](dialogic-reading-style-moderates-word-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Embedded vocabulary lessons in prerecorded storybooks produce large vocabulary learning gains relative to hearing the same stories without lessons](embedded-lessons-vocabulary-gains-story-friends.md) — possibly the same claim (merge candidate)
 - [Vocabulary learning under embedded instruction declined over the course of the school year](vocabulary-learning-decline-over-units.md) — related
 - [Preschoolers learn almost no challenging vocabulary from hearing stories without embedded lessons](storybook-exposure-alone-little-learning.md) — related

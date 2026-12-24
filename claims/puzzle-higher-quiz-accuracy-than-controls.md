@@ -45,6 +45,8 @@ Educational intervention study with three intervention and two control groups am
 Problems in the article itself, found on checking this page against it: Several t-tests do not fit the printed means and SDs (Group A final exam: 89.86 +/- 46.64 vs 78.79 +/- 41.62 with t(58) = 4.73, although 72 students are listed and those SDs would give t near 1), so the SDs or the unit of analysis are unclear.
 
 ## Related Claims
+
+- [The jigsaw classroom overall leads to positive effects, but findings vary depending on the academic subjects and psychosocial variables measured](jigsaw-overall-positive-effects-vary-by-subject-and-variable.md) — the general claim this finding bears on, with the studies behind it
 - [Nursing cohorts offered a voluntary jigsaw-style activity on antibiotics scored higher on antibiotic exam questions than cohorts not offered it, though most of their students did not take part](puzzle-higher-final-exam-accuracy-than-controls.md) — possibly the same claim (merge candidate)
 - [Puzzle intervention groups achieve significantly higher midterm exam accuracy than control groups](puzzle-higher-midterm-accuracy-than-controls.md) — related
 - [Accuracy differs significantly among the three intervention groups on the quiz, with graded values across groups](puzzle-intervention-groups-graded-quiz-accuracy.md) — related

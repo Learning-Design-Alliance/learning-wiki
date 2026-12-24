@@ -58,7 +58,8 @@ Between-group posttest comparison on social participation: students "who were in
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](service-learning-improves-civic-and-personal-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [SL outcomes vary by study cycle, area of study, and prior participation in university service activities](sl-outcome-moderators-cycle-area-prior-service.md) — a narrower finding that bears on this claim
 - [Self-reported teamwork rose only among service-learning students, while self-reported leadership rose in both groups and civic-social competences show no between-group differences at posttest](sl-teamwork-gain-eg-only-leadership-both-groups.md) — related

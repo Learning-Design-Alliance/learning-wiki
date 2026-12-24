@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Dynamic assessment had a statistically significant immediate effect on EFL reading comprehension, with a large eta squared of 0.215
-description: Dynamic assessment had a statistically significant immediate effect on EFL reading comprehension, with a large eta squared of 0.215
+title: "EFL students' reading comprehension scores rose significantly from before to immediately after dynamic assessment (eta squared 0.215), a gain within one group rather than a comparison with a control group"
+description: "EFL students' reading comprehension scores rose significantly from before to immediately after dynamic assessment (eta squared 0.215), a gain within one group rather than a comparison with a control group"
 id: dynamic-assessment-immediate-effect-large-eta-squared
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: "?"
 ---
 
-# Dynamic assessment had a statistically significant immediate effect on EFL reading comprehension, with a large eta squared of 0.215
+# EFL students' reading comprehension scores rose significantly from before to immediately after dynamic assessment (eta squared 0.215), a gain within one group rather than a comparison with a control group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2` · `i3` large

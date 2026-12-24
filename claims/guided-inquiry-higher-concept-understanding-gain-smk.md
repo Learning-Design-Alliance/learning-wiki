@@ -45,6 +45,8 @@ Quasi-experiment that the author labels a randomized pretest-posttest control gr
 Problems in the article itself, found on checking this page against it: The first rows of Tables 4 and 5 (concept understanding and critical thinking, two different tests) are identical to five decimals (mean difference 4.60714, SD 3.05916, t = 7.969), and the "independent sample" comparisons of two different classes are printed as paired tests with df = 27.
 
 ## Related Claims
+
+- [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [A guided inquiry class scored higher than a conventional class on interpreting, exemplifying, inferring, and explaining physics concepts, but not significantly on comparing](guided-inquiry-concept-indicators-null-comparing.md) — a narrower finding that bears on this claim
 - [A class taught geometry with structured inquiry scored significantly higher on a concept test than a conventionally taught class](structured-inquiry-higher-geometry-concept-understanding.md) — related
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related

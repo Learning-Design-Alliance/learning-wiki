@@ -47,5 +47,5 @@ Synthesis of mindfulness (FFMQ/KIMS) and self-compassion (SCS) outcomes across t
 ## Related Claims
 - [Across all RCTs, mindfulness-based interventions significantly improve mindfulness, executive functioning, attention, depression, anxiety/stress and negative behaviours in youth, with small effect sizes](mbis-small-positive-effects-all-rcts-youth.md) — related
 - [A practice brief reviewing self-regulation interventions reports substantial benefits of mindfulness programs for cognitive and emotional regulation, stress and mental health in adolescents and young adults](mindfulness-programs-benefit-adolescent-regulation.md) — a broader claim this one bears on
-- [The evidence base for school mindfulness interventions is promising but too variable for definitive practice recommendations](mbi-evidence-base-variability-limitation.md) — a broader claim this one bears on
+- [School mindfulness programmes share common practices but vary a lot in how they are carried out, for example in length](mbi-evidence-base-variability-limitation.md) — a broader claim this one bears on
 - [Effects of MBIs on teacher self-efficacy are weak and inconsistent, with significant benefits reported for only 29% of results and no effects on classroom management](mbis-weak-inconsistent-teacher-self-efficacy.md) — related

@@ -41,6 +41,20 @@ Quasi-experimental pretest-posttest between-group study with 50 first-year stude
 
 > "Overall, although both groups got a relatively comparable score in the pretest, COG outperformed TRAD in the posttest. In particular, COG improved by 6.96 points from the pretest to the posttest, but TRAD's mean score increased by only 2.08 points."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does explaining the meaning behind a second-language form teach it better than standard rules or translation?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 theoretical), `q1`–`q2`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Hung 2018](https://doi.org/10.12973/iji.2018.11323a) | q2 · causal · r1 | i? | this claim; [CL-based teaching yields larger gains for spatial meanings than for metaphorical meanings ](cl-gains-spatial-exceed-metaphorical.md) (qualifies) |
+| [Ansari 2016](https://doi.org/10.7575/aiac.alls.v.7n.1p.185) | q2 · causal · r1 | i? | [Intermediate Iranian EFL students taught phrasal verbs through cognitive-linguistic explan](cognitive-linguistics-outperforms-translation-exposed-pvs.md) (supports); [Students taught phrasal verbs through cognitive-linguistic explanation scored higher than ](cognitive-linguistics-transfer-unexposed-pvs.md) (supports) |
+| Sáez 2014 | q1 · theoretical · r2 | i? | [Advanced L2 learners taught the core senses of to, for and at with diagrams show pre- to p](cl-core-sense-preposition-instruction-improves-use.md) (qualifies) |
+| Bielak et al. 2013 | q1 / q2 · causal · r1 | i?; i3 | [Students taught the English active and passive voice with cognitive grammar explanations s](cg-based-voice-instruction-significant-gains.md) (qualifies); [Students taught the English passive voice with standard rules scored higher on a timed ora](traditional-instruction-superior-oral-spontaneous.md) (counts against) |
+| [Bielak 2011](https://doi.org/10.14746/ssllt.2011.1.3.4) | q2 · causal · r1 | i? | [Cognitive-grammar-based instruction raised Polish senior high school students' mostly expl](cg-instruction-effective-explicit-grammar-knowledge.md) (counts against); [CG-based instruction's gains continued increasing between the immediate and delayed postte](cg-gains-kept-increasing-delayed-posttest.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

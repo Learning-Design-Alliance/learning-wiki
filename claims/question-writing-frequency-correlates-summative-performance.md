@@ -41,10 +41,23 @@ Observational correlation analysis of two undergraduate medical cohorts (n=603) 
 
 > "There were significant correlations between writing, answering and commenting frequency with summative examination performance (p<0.001, R=0.24, 0.13 and 0.15, respectively)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners who write or ask more questions do better in the course exam?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 associational, 1 causal), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Walsh Jason L 2018](https://doi.org/10.1136/postgradmedj-2017-135018) | q2 · associational · r1 | i2 | this claim |
+| [Bailey E. G. 2018](https://doi.org/10.1187/cbe.17-12-0259) | q3 · causal · r2 | i? | [The number of questions a student asked during TQ sessions significantly predicted final e](questions-asked-predict-final-exam.md) (supports) |
+| [Guilding C 2021](https://doi.org/10.1002/prp2.833) | q2 · associational · r2 | i? | [Question authoring and rating are not significant predictors of Stage 4 exam performance o](peerwise-authoring-rating-not-significant-predictors.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Student-generated MCQ writing shows mostly positive effects on medical students' learning in terms of both perception and performance, with some countervailing results](mcq-writing-positive-learning-medical-students.md) — the general claim this finding bears on, with the studies behind it
 - [Summative score rose stepwise with writing and commenting frequency, while answering showed a threshold effect only for prolific answerers](peerwise-frequency-group-threshold-answering.md) — related
 - [PeerWise activity spikes before examinations and students report using it to reinforce knowledge close to exams](peerwise-activity-spikes-before-exams.md) — related
 - [PeerWise users performed significantly better on summative examinations than non-users](peerwise-users-outperform-non-users-summative.md) — related

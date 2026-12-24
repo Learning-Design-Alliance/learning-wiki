@@ -61,6 +61,21 @@ In both experiments, ANOVAs showed challenge and threat differed significantly b
 
 > "participants in the negative feedback condition reported significantly higher levels of threat and significantly lower levels of challenge compared to participants in the positive feedback condition"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does mostly negative feedback lower learners' confidence, mood and motivation?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **6 distinct studies** (3 causal, 2 qualitative, 1 review), `q2`–`q3`, 2 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Tamara van Gog 2024](https://doi.org/10.1007/s10648-024-09861-6) | q3 · causal · r2 | i3; i?; i2 | this claim; [With reduced construct overlap and a no-feedback control, feedback did not significantly a](challenge-effect-absent-revised-measures.md) (qualifies); [Feedback valence had no significant effect on willingness to invest effort in four experim](feedback-willingness-indirect-challenge-threat.md) (qualifies) |
+| [Van der Beek 2025](https://doi.org/10.1016/j.learninstruc.2025.102169) | q3 · causal · r2 | i1 · small indirect effect (β = -.11), as the authors label it | [Negative normative feedback lowered math performance indirectly via reduced hope](negative-feedback-indirect-lowered-performance-hope.md) (supports) |
+| Saedon H 2012 | q2 · review · r3 | i? | [Feedback perceived as strongly negative can evoke emotional responses including anger and ](negative-feedback-emotional-responses-detrimental-consequences.md) (supports) |
+| [Bearman et al. 2024](https://doi.org/10.1080/02602938.2024.2307332) | q2 · qualitative · r3 | i? | [PhD candidates reported strongly negative emotional reactions such as distress when receiv](emotional-responses-critical-feedback-phd-candidates.md) (supports) |
+| [Eun Jung Kim and Kyeong Ryong Lee 2019](https://doi.org/10.1186/s12909-019-1595-x) | q2 · causal · r2 | i? | [Positive feedback produces higher self-efficacy for learning and performance than negative](positive-feedback-higher-self-efficacy.md) (supports) |
+| [Kamali D 2018](https://doi.org/10.1136/bmjopen-2017-017935) | q2 · qualitative · r3 | i? | [All trainees reported significant and unjustified negative feedback that they felt adverse](negative-feedback-harms-performance-wellbeing.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -62,8 +62,9 @@ The authors interpret the trained-group reliability gain as notable for experien
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief frame-of-reference rater training made raters grade more stringently, closer to observers' overall level, but did not improve rating accuracy](rater-training-increases-stringency-toward-observers.md) — the general claim this finding bears on, with the studies behind it
 - [Reviewer experience does not directly affect rating scale accuracy and does not interact with training condition](reviewer-experience-no-accuracy-effect.md) — related
 - [A brief training video increases grant reviewers' correct selection of NIH rating scale values compared to no training](training-video-increases-rating-scale-accuracy.md) — related
 - [Facilitator experience moderates scoring: novices rated mixed and negative videos higher than intermediate and experienced raters, qualified by a two-way interaction (F(4200) = 2.43, p = 0.049)](fbat-experience-interaction-scoring.md) — related

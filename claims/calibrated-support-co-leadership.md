@@ -68,6 +68,8 @@ Contrast finding from the same reflection analysis: when staff assumed too much 
 
 ## Related Claims
 
+- [Meeting agenda setting shifted from researchers providing all agenda items to teachers providing the majority](streamline-teacher-agenda-setting-shift.md) — the general claim this finding bears on, with the studies behind it
+
 - [Interviews after the Inclusive Innovation pilots identified multi-level buy-in, implementation iteration, embedding in existing systems, and demonstrating benefits as key lessons for sustaining district-community solutions](inclusive-innovation-sustainability-factors.md) — the general claim this finding bears on, with the studies behind it
 - [The modern principal's job has expanded from administrative oversight to instructional leadership and staff collaboration](principal-role-expanded-beyond-administrative-oversight.md) — related
 - [Four implementation themes emerged from UK process evaluations: intervention format, policy consistency, staff buy-in, and perceived effectiveness](four-implementation-themes-exclusion-interventions.md) — related

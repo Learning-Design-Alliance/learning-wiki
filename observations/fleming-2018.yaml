@@ -1,0 +1,757 @@
+# Fleming et al. (2018): U-Pace instruction (mastery requirement plus instructor-initiated support), each part alone,
+# and face-to-face teaching, in introductory psychology. A randomized controlled trial, as the source calls it.
+# Two things in the source do not agree and are recorded as printed. Group sizes: Table 1 gives 231, 224, 231 and 228,
+# while the withdrawal figures use 231, 221, 234 and 228 (both total 914); the arms carry Table 1's. Exam scale:
+# the highest possible score is given as 50, yet every mean is above 50, so the means are probably percentages.
+# No SDs, interval or number of exam takers are printed.
+
+schema_version: 2
+study:
+  key: fleming-2018
+  citation: 'Fleming, R., Pedrick, L. E., Stoiber, L., Kienzler, S., Fleming, R. R., & Reddy, D. M. (2018).
+    Increasing undergraduate success: A randomized controlled trial of U-Pace instruction. Online Learning,
+    22(3), 175-191.'
+  doi: 10.24059/olj.v22i3.1317
+  design:
+    family: randomized-controlled-trial
+    design_detail: Students randomly assigned to four conditions, stratified to spread at-risk students
+      evenly. Two instructors each taught all four; content and textbook held constant. Sections held
+      at most 60 students; the analyses do not model section.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext (ERIC copy, eric-ej1191485)
+  verification: unverified
+appears_in:
+- claim: mastery-learning-effects-larger-for-lower-aptitude-students
+  bearing: qualifies
+  anchor: fleming-et-al-2018
+- claim: mastery-learning-improves-outcomes
+  bearing: qualifies
+  anchor: fleming-et-al-2018
+- claim: self-paced-mastery-programs-reduce-college-course-completion
+  bearing: qualifies
+  anchor: fleming-et-al-2018
+- claim: u-pace-greater-final-grades-ab-than-face-to-face
+  bearing: supports
+  anchor: fleming-2018
+- claim: u-pace-greater-final-grades-ab-than-face-to-face
+  bearing: supports
+  anchor: fleming-2018-2
+evidence_base:
+  unit: participants
+  size:
+    value: 914
+    unit: participants
+  additional_sizes:
+  - value: 1128
+    unit: participants
+    note: consented to take part; 914 met the eligibility requirements
+  - value: 576
+    unit: participants
+    note: at risk for college noncompletion, as given in the abstract
+  population:
+    description: Undergraduates taking Introduction to Psychology for the first time at a public doctorate-granting
+      university in the US Midwest; 64.6% at risk for noncompletion, 61.6% female, 78.2% freshmen or sophomores,
+      64.5% first-generation. None had used U-Pace before.
+    age:
+      unit: years
+      mean: 20.5
+      sd: 4.5
+      note: Table 1; face-to-face students were younger (19.5) than concept mastery and amplified assistance
+        students
+  context:
+    setting: A semester-long gateway course; three conditions online, one in a classroom. Participants
+      were paid $150, even if they withdrew.
+  arms:
+  - id: u-pace
+    description: Online self-paced units with at least 90% required on each quiz before moving on (retakes
+      with new questions after an hour), plus weekly tailored support emails started by the instructor.
+    size:
+      value: 231
+      unit: participants
+    elements:
+    - term: concept mastery (90% on each quiz before moving on, retakes allowed)
+      anchors:
+      - elements/mastery-learning
+    - term: amplified assistance (weekly tailored support emails sent without being asked)
+      anchors: []
+    dose:
+      amount: 24
+      unit: content units, each with a 10-item quiz
+      detail: one semester course, online
+    delivery:
+      grouping: self-paced
+      role: core-curriculum
+      basis: stated
+  - id: concept-mastery
+    description: The same units and mastery requirement without instructor-initiated support; instructors
+      answered requests for help.
+    size:
+      value: 224
+      unit: participants
+    elements:
+    - term: concept mastery (90% on each quiz before moving on, retakes allowed)
+      anchors:
+      - elements/mastery-learning
+    dose:
+      amount: 24
+      unit: content units, each with a 10-item quiz
+      detail: one semester course, online
+    delivery:
+      grouping: self-paced
+      role: core-curriculum
+      basis: stated
+  - id: amplified-assistance
+    description: The same units and quizzes with the weekly support emails but no mastery requirement.
+    size:
+      value: 231
+      unit: participants
+    elements:
+    - term: amplified assistance (weekly tailored support emails sent without being asked)
+      anchors: []
+    dose:
+      amount: 24
+      unit: content units, each with a 10-item quiz
+      detail: one semester course, online
+    delivery:
+      grouping: individual
+      role: core-curriculum
+      basis: inferred
+  - id: face-to-face
+    description: Two 75-minute classes a week of lecture, discussion and interactive activities, with
+      four exams and review sessions; no mastery requirement or amplified assistance.
+    size:
+      value: 228
+      unit: participants
+    dose:
+      amount: 2
+      unit: 75-minute class periods per week
+      detail: one semester
+    delivery:
+      grouping: whole-class
+      role: core-curriculum
+      basis: stated
+comparisons:
+- id: up-vs-ff
+  kind: between-groups
+  index_arm: u-pace
+  reference_arm: face-to-face
+  description: u-pace against face-to-face; randomised.
+- id: cm-vs-ff
+  kind: between-groups
+  index_arm: concept-mastery
+  reference_arm: face-to-face
+  description: concept-mastery against face-to-face; randomised.
+- id: aa-vs-ff
+  kind: between-groups
+  index_arm: amplified-assistance
+  reference_arm: face-to-face
+  description: amplified-assistance against face-to-face; randomised.
+- id: up-vs-cm
+  kind: between-groups
+  index_arm: u-pace
+  reference_arm: concept-mastery
+  description: u-pace against concept-mastery; randomised.
+- id: up-vs-aa
+  kind: between-groups
+  index_arm: u-pace
+  reference_arm: amplified-assistance
+  description: u-pace against amplified-assistance; randomised.
+- id: cm-vs-aa
+  kind: between-groups
+  index_arm: concept-mastery
+  reference_arm: amplified-assistance
+  description: concept-mastery against amplified-assistance; randomised.
+- id: omnibus-by-risk
+  kind: other
+  index_arm:
+  - u-pace
+  - concept-mastery
+  - amplified-assistance
+  reference_arm: face-to-face
+  description: Omnibus test over the four conditions, and its interaction with risk status.
+- id: at-risk-vs-not
+  kind: none
+  description: At-risk students against students not at risk, over all conditions. A pre-existing characteristic,
+    not an assigned condition.
+observations:
+- id: grade-ab-up-vs-ff
+  comparison_ref: up-vs-ff
+  outcome:
+    construct: Final course grade of A or B
+    source_language: final grades of A or B (academic success)
+    measure: 'Objectively scored final grade: units mastered on quizzes (U-Pace, concept mastery), mean
+      of high scores on 24 quizzes (amplified assistance), mean of four exams (face-to-face)'
+    scale: A or B against B- through F, withdrawals counted as below B
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: at the end of the course
+  result:
+    measure_type: odds_ratio
+    estimate: 8.62
+    statistic: Wald χ2 = 65.482
+    p_value: <.001
+    model: Binary logistic regression on condition and risk status
+    note: 'Grades were worked out differently in the conditions: mastery students could retake quizzes,
+      face-to-face students took each exam once.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: No confidence interval is printed.
+  source_quote: The odds of earning a final grade of A or B were 8.62 times higher for U-Pace students
+    than face-to-face students (Wald χ2 = 65.482, p < .001, Exp(B) = 8.62)
+  source_location: Results
+- id: grade-ab-cm-vs-ff
+  comparison_ref: cm-vs-ff
+  outcome:
+    construct: Final course grade of A or B
+    source_language: final grades of A or B (academic success)
+    measure: 'Objectively scored final grade: units mastered on quizzes (U-Pace, concept mastery), mean
+      of high scores on 24 quizzes (amplified assistance), mean of four exams (face-to-face)'
+    scale: A or B against B- through F, withdrawals counted as below B
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: at the end of the course
+  result:
+    measure_type: odds_ratio
+    estimate: 5.68
+    statistic: Wald χ2 = 39.71
+    p_value: <.001
+    model: Binary logistic regression on condition and risk status
+    note: 'Grades were worked out differently in the conditions: mastery students could retake quizzes,
+      face-to-face students took each exam once.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: No confidence interval is printed.
+  source_quote: higher for concept mastery (Wald χ2 = 39.71, p < .001, Exp(B) = 5.68)
+  source_location: Results
+- id: grade-ab-aa-vs-ff
+  comparison_ref: aa-vs-ff
+  outcome:
+    construct: Final course grade of A or B
+    source_language: final grades of A or B (academic success)
+    measure: 'Objectively scored final grade: units mastered on quizzes (U-Pace, concept mastery), mean
+      of high scores on 24 quizzes (amplified assistance), mean of four exams (face-to-face)'
+    scale: A or B against B- through F, withdrawals counted as below B
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: at the end of the course
+  result:
+    measure_type: odds_ratio
+    estimate: 5.692
+    statistic: Wald χ2 = 41.089
+    p_value: <.001
+    model: Binary logistic regression on condition and risk status
+    note: 'Grades were worked out differently in the conditions: mastery students could retake quizzes,
+      face-to-face students took each exam once.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: No confidence interval is printed.
+  source_quote: amplified assistance students (Wald χ2 = 41.089, p < .001, Exp(B) = 5.692) than face-to-face
+    students
+  source_location: Results
+- id: grade-ab-up-vs-cm
+  comparison_ref: up-vs-cm
+  outcome:
+    construct: Final course grade of A or B
+    source_language: final grades of A or B (academic success)
+    measure: 'Objectively scored final grade: units mastered on quizzes (U-Pace, concept mastery), mean
+      of high scores on 24 quizzes (amplified assistance), mean of four exams (face-to-face)'
+    scale: A or B against B- through F, withdrawals counted as below B
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: at the end of the course
+  result:
+    measure_type: odds_ratio
+    estimate: 1.51
+    statistic: Wald χ2 = 2.669
+    p_value: '.102'
+    model: Binary logistic regression on condition and risk status
+    note: No interval printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: No confidence interval is printed.
+  source_quote: did not differ for U-Pace students and concept mastery students (Wald χ2 = 2.669, p =
+    .102, Exp(B) = 1.51)
+  source_location: Results
+- id: grade-ab-up-vs-aa
+  comparison_ref: up-vs-aa
+  outcome:
+    construct: Final course grade of A or B
+    source_language: final grades of A or B (academic success)
+    measure: 'Objectively scored final grade: units mastered on quizzes (U-Pace, concept mastery), mean
+      of high scores on 24 quizzes (amplified assistance), mean of four exams (face-to-face)'
+    scale: A or B against B- through F, withdrawals counted as below B
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: at the end of the course
+  result:
+    measure_type: odds_ratio
+    estimate: 1.53
+    statistic: Wald χ2 = 2.99
+    p_value: '.083'
+    model: Binary logistic regression on condition and risk status
+    note: No interval printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: No confidence interval is printed.
+  source_quote: did not differ for U-Pace students and amplified assistance students (Wald χ2 = 2.99,
+    p = .083, Exp(B) = 1.53)
+  source_location: Results
+- id: grade-ab-cm-vs-aa
+  comparison_ref: cm-vs-aa
+  outcome:
+    construct: Final course grade of A or B
+    source_language: final grades of A or B (academic success)
+    measure: 'Objectively scored final grade: units mastered on quizzes (U-Pace, concept mastery), mean
+      of high scores on 24 quizzes (amplified assistance), mean of four exams (face-to-face)'
+    scale: A or B against B- through F, withdrawals counted as below B
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: at the end of the course
+  result:
+    measure_type: odds_ratio
+    estimate: 0.988
+    statistic: Wald χ2 = 0.003
+    p_value: '.959'
+    model: Binary logistic regression on condition and risk status
+    note: No interval printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: No confidence interval is printed.
+  source_quote: did not differ between concept mastery students and amplified assistance students (Wald
+    χ2 = 0.003, p = .959, Exp(B) = .988)
+  source_location: Results
+- id: grade-ab-condition-by-risk
+  comparison_ref: omnibus-by-risk
+  outcome:
+    construct: Final course grade of A or B
+    source_language: final grades of A or B (academic success)
+    measure: 'Objectively scored final grade: units mastered on quizzes (U-Pace, concept mastery), mean
+      of high scores on 24 quizzes (amplified assistance), mean of four exams (face-to-face)'
+    scale: A or B against B- through F, withdrawals counted as below B
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: at the end of the course
+  result:
+    measure_type: other
+    statistic: Wald χ2 = 1.961
+    p_value: '.581'
+    model: Binary logistic regression on condition and risk status, with their interaction
+    interpretation: No interaction found.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: No interaction was found between instructional condition and risk status (Wald χ2 = 1.961,
+    p = .581)
+  source_location: Results
+- id: exam-condition-effect
+  comparison_ref: omnibus-by-risk
+  outcome:
+    construct: Introductory psychology knowledge on a common proctored exam
+    source_language: performance on a cumulative proctored exam (a measure of learning independent of
+      final grades)
+    measure: Proctored cumulative exam written by subject matter experts, testing application; did not
+      count toward grades
+    scale: not stated with the means; the source gives a highest possible score of 50 but prints means
+      above 50
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: at the end of the course
+  result:
+    measure_type: eta_squared
+    estimate: 0.101
+    statistic: F(3, 572) = 21.38
+    p_value: <.001
+    model: Analysis of variance, condition by risk status
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The number who took the exam is not printed. All students could take it, for $25.
+  source_quote: F(3,572) = 21.38, p < .001, η2= .101
+  source_location: Results
+- id: exam-condition-by-risk
+  comparison_ref: omnibus-by-risk
+  outcome:
+    construct: Introductory psychology knowledge on a common proctored exam
+    source_language: performance on a cumulative proctored exam (a measure of learning independent of
+      final grades)
+    measure: Proctored cumulative exam written by subject matter experts, testing application; did not
+      count toward grades
+    scale: not stated with the means; the source gives a highest possible score of 50 but prints means
+      above 50
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: at the end of the course
+  result:
+    measure_type: eta_squared
+    estimate: 0.001
+    statistic: F(3, 572) = 0.13
+    p_value: '.942'
+    model: Analysis of variance, condition by risk status
+    interpretation: The effect of condition did not depend on risk status. At risk means low income, an
+      ethnic minority group with lower graduation rates, ACT below 19 or a grade point average below 2.0.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The number who took the exam is not printed.
+  source_quote: No interaction between instructional condition and risk status was found, F(3, 572) =
+    0.13, p = .942, η2=.001
+  source_location: Results
+- id: mean-exam-up
+  arm_ref: u-pace
+  outcome:
+    construct: Introductory psychology knowledge on a common proctored exam
+    source_language: performance on a cumulative proctored exam (a measure of learning independent of
+      final grades)
+    measure: Proctored cumulative exam written by subject matter experts, testing application; did not
+      count toward grades
+    scale: not stated with the means; the source gives a highest possible score of 50 but prints means
+      above 50
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: at the end of the course
+  result:
+    measure_type: mean
+    estimate: 66.92
+    unit: exam score as printed (scale unclear, see outcome)
+    interpretation: 'Scheffe tests: higher than each of the other three conditions (p < .001).'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: No SD or group n is printed.
+  source_quote: U-Pace students (M = 66.92) scored significantly higher on the proctored cumulative exam
+    than the concept mastery (M = 59.2, p < .001), amplified assistance (M = 55.30, p < .001), and face-to-face
+    (M = 58.38, p < .001) students
+  source_location: Results
+- id: mean-exam-cm
+  arm_ref: concept-mastery
+  outcome:
+    construct: Introductory psychology knowledge on a common proctored exam
+    source_language: performance on a cumulative proctored exam (a measure of learning independent of
+      final grades)
+    measure: Proctored cumulative exam written by subject matter experts, testing application; did not
+      count toward grades
+    scale: not stated with the means; the source gives a highest possible score of 50 but prints means
+      above 50
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: at the end of the course
+  result:
+    measure_type: mean
+    estimate: 59.2
+    unit: exam score as printed (scale unclear, see outcome)
+    interpretation: 'Scheffe tests: the three conditions other than U-Pace did not differ (all p > .05).'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: No SD or group n is printed.
+  source_quote: U-Pace students (M = 66.92) scored significantly higher on the proctored cumulative exam
+    than the concept mastery (M = 59.2, p < .001), amplified assistance (M = 55.30, p < .001), and face-to-face
+    (M = 58.38, p < .001) students
+  source_location: Results
+- id: mean-exam-aa
+  arm_ref: amplified-assistance
+  outcome:
+    construct: Introductory psychology knowledge on a common proctored exam
+    source_language: performance on a cumulative proctored exam (a measure of learning independent of
+      final grades)
+    measure: Proctored cumulative exam written by subject matter experts, testing application; did not
+      count toward grades
+    scale: not stated with the means; the source gives a highest possible score of 50 but prints means
+      above 50
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: at the end of the course
+  result:
+    measure_type: mean
+    estimate: 55.3
+    unit: exam score as printed (scale unclear, see outcome)
+    interpretation: 'Scheffe tests: the three conditions other than U-Pace did not differ (all p > .05).'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: No SD or group n is printed.
+  source_quote: U-Pace students (M = 66.92) scored significantly higher on the proctored cumulative exam
+    than the concept mastery (M = 59.2, p < .001), amplified assistance (M = 55.30, p < .001), and face-to-face
+    (M = 58.38, p < .001) students
+  source_location: Results
+- id: mean-exam-ff
+  arm_ref: face-to-face
+  outcome:
+    construct: Introductory psychology knowledge on a common proctored exam
+    source_language: performance on a cumulative proctored exam (a measure of learning independent of
+      final grades)
+    measure: Proctored cumulative exam written by subject matter experts, testing application; did not
+      count toward grades
+    scale: not stated with the means; the source gives a highest possible score of 50 but prints means
+      above 50
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: at the end of the course
+  result:
+    measure_type: mean
+    estimate: 58.38
+    unit: exam score as printed (scale unclear, see outcome)
+    interpretation: 'Scheffe tests: the three conditions other than U-Pace did not differ (all p > .05).'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: No SD or group n is printed.
+  source_quote: U-Pace students (M = 66.92) scored significantly higher on the proctored cumulative exam
+    than the concept mastery (M = 59.2, p < .001), amplified assistance (M = 55.30, p < .001), and face-to-face
+    (M = 58.38, p < .001) students
+  source_location: Results
+- id: exam-condition-effect-preselected-sample
+  comparison_ref: omnibus-by-risk
+  outcome:
+    construct: Introductory psychology knowledge on a common proctored exam
+    source_language: performance on a cumulative proctored exam (a measure of learning independent of
+      final grades)
+    measure: Proctored cumulative exam written by subject matter experts, testing application; did not
+      count toward grades
+    scale: not stated with the means; the source gives a highest possible score of 50 but prints means
+      above 50
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: at the end of the course
+  result:
+    measure_type: other
+    statistic: F(3, 263) = 6.35
+    p_value: <.001
+    descriptives: 'means: U-Pace 67.00, concept mastery 60.31, amplified assistance 58.47, face-to-face
+      59.28'
+    model: Analysis of variance, only students randomly selected in advance to take the exam
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The robustness check for students choosing whether to take the exam.
+  source_quote: U-Pace = 67.00, concept mastery = 60.31, amplified assistance = 58.47, and face-to-face
+    = 59.28, F(3, 263) = 6.35, p < .001
+  source_location: Results
+- id: withdrawal-by-condition
+  sample:
+    value: 914
+    unit: participants
+  comparison_ref: omnibus-by-risk
+  outcome:
+    construct: Course withdrawal
+    source_language: student withdrawals
+    measure: Students who withdrew from the course
+    scale: percentage withdrawing
+    direction: lower-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the course
+  result:
+    measure_type: other
+    statistic: χ2 = 2.216
+    p_value: '.53'
+    descriptives: U-Pace 3.46% (8/231), concept mastery 4.98% (11/221), amplified assistance 2.56% (6/234),
+      face-to-face 4.82% (11/228)
+    model: Chi-square test
+    interpretation: Withdrawal did not differ by condition; it was rare throughout (3.94%, 36/914).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: Students were paid $150 to take part even if they withdrew.
+  source_quote: 'Student withdrawals did not differ across instructional condition, χ2 = 2.216, p = .53:
+    U-Pace withdrawals = 3.46%, 8/231 students'
+  source_location: Results
+- id: at-risk-grade-ab
+  comparison_ref: at-risk-vs-not
+  outcome:
+    construct: Final course grade of A or B
+    source_language: final grades of A or B (academic success)
+    measure: 'Objectively scored final grade: units mastered on quizzes (U-Pace, concept mastery), mean
+      of high scores on 24 quizzes (amplified assistance), mean of four exams (face-to-face)'
+    scale: A or B against B- through F, withdrawals counted as below B
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: at the end of the course
+  result:
+    measure_type: odds_ratio
+    estimate: 0.375
+    statistic: Wald χ2 = 8.218
+    p_value: '.004'
+    model: Binary logistic regression on condition and risk status
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: At-risk students were significantly less likely to earn a final grade of A or B (Wald
+    χ2 = 8.218, p = .004, Exp(B) = 0.375) than students not at risk
+  source_location: Results
+- id: at-risk-exam
+  comparison_ref: at-risk-vs-not
+  outcome:
+    construct: Introductory psychology knowledge on a common proctored exam
+    source_language: performance on a cumulative proctored exam (a measure of learning independent of
+      final grades)
+    measure: Proctored cumulative exam written by subject matter experts, testing application; did not
+      count toward grades
+    scale: not stated with the means; the source gives a highest possible score of 50 but prints means
+      above 50
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: at the end of the course
+  result:
+    measure_type: eta_squared
+    estimate: 0.025
+    statistic: F(1, 572) = 14.65
+    p_value: <.001
+    descriptives: at risk M = 58.39, not at risk M = 62.32
+    model: Analysis of variance, condition by risk status
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: At-risk students (M = 58.39) scored significantly lower on the proctored cumulative exam
+    than students not at risk (M = 62.32; F(1, 572) = 14.65, p < .001, η2=.025)
+  source_location: Results
+not_yet_extracted:
+- Percentages earning A or B and exam means by condition and risk status, shown only in Figures 1 and
+  2.
+- Share of at-risk students after withdrawals did not differ by condition (χ2 = 2.83, p = .419).

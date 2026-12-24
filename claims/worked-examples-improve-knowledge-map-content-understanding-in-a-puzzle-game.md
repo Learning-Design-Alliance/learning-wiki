@@ -46,19 +46,20 @@ Randomized two-group experiment (72 undergraduate or graduate students) with the
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do modelling, tutoring or bridging instruction added around play raise what learners take from a game?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **2 distinct studies** (1 causal, 1 review), `q2`–`q3`, 0 of 2 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do modelling, tutoring or bridging instruction added around play raise what learners take from a game?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **3 distinct studies** (2 review, 1 causal), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Shen 2006 | q3 · causal · r2 | i? | this claim; [Adult players who studied worked examples scored significantly higher on a game-based prob](worked-examples-improve-problem-solving-strategy-retention-in-a-puzzle-game.md) (supports); [Adult players who studied worked examples scored significantly higher on a game-based prob](worked-examples-improve-problem-solving-strategy-transfer-in-a-puzzle-game.md) (supports); [Worked-example gains in a puzzle game remained small relative to expert performance, with ](worked-example-gains-in-a-puzzle-game-remain-small-relative-to-expert-knowledge-maps.md) (qualifies) |
 | Roschelle 2017 | q2 · review · r? | i? | [A 2017 cyberlearning community report states that students learn more from games when brid](bridging-activities-connect-game-learning-to-instruction.md) (supports) |
+| [Nian-Shing Chen • Gwo-Jen Hwang 2014](https://doi.org/10.1007/s11423-014-9332-y) | q2 · review · r1 | i? | [Worked-example effects in a 3D role-playing game for chemical formulas: significant on kno](worked-example-effect-3d-game-chemical-formulas.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
 
 ## Related Claims
 
-- [Example-based sequences outperform problem-only practice for novices, and fading support is argued to aid transfer](worked-examples-with-practice-improve-transfer.md) — the general claim this finding bears on, with the studies behind it
+- [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](worked-examples-with-practice-improve-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Worked Example Gains In A Puzzle Game Remain Small Relative To Expert Knowledge Maps](worked-example-gains-in-a-puzzle-game-remain-small-relative-to-expert-knowledge-maps.md)
 - [Worked Examples Reduce Novice Search](worked-examples-reduce-novice-search.md)
 - [In one drug information course that used game-based learning, pharmacy students' average literature searching scores rose from 79.9% to 90.6% between 2021 and 2023](game-based-learning-improves-literature-searching-scores-pharmacy.md) — related

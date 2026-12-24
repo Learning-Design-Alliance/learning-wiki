@@ -44,12 +44,13 @@ Meta-analysis (k = 14) of comparative SCMC–FTF studies. The review reports "a 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does the channel learners interact through (face to face, video, text chat, discussion board) change the interaction and what language learners gain from it?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **2 distinct studies** (1 quant-synthesis, 1 causal), `q2`–`q3`, 0 of 2 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does the channel learners interact through (face to face, video, text chat, discussion board) change the interaction and what language learners gain from it?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **3 distinct studies** (2 quant-synthesis, 1 causal), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Nicole Ziegler 2016](https://doi.org/10.1017/s027226311500025x) | q3 · quant-synthesis · r? | i? | this claim; [No significant differences between SCMC and FTF interaction on L2 development overall](no-significant-scmc-ftf-differences-l2-development.md) (qualifies); [Interaction in both SCMC and FTF contexts has a significant impact on L2 development (meta](scmc-ftf-interaction-significant-l2-development.md) (supports) |
+| [Nicole Ziegler 2016](https://doi.org/10.1017/s027226311500025x) | q3 · quant-synthesis · r? | i? | this claim; [No significant differences between SCMC and FTF interaction on L2 development overall](no-significant-scmc-ftf-differences-l2-development.md) (qualifies); [Interaction in both SCMC and FTF contexts has a significant impact on L2 development (meta](scmc-ftf-interaction-significant-l2-development.md) (supports); [Mode-specific advantages: SCMC favors productive and written L2 outcomes; FTF favors recep](mode-specific-advantages-productive-written-vs-receptive-oral.md) (qualifies) |
 | [Sarré 2011](https://doi.org/10.14705/rpnet.2011.000012) | q2 · causal · r1 | i? | [Videoconferencing sessions contained a higher proportion of negotiated turns than text cha](videoconferencing-more-negotiated-turns-than-chat-and-board.md) (qualifies); [In one study, discussion board interactions produced no negative feedback, which the autho](discussion-board-no-negative-feedback-synchrony-required.md) (qualifies) |
+| [Lin 2012](https://doi.org/10.14705/rpnet.2012.000048) | q3 · quant-synthesis · r1 | i? | [A majority of CMC studies (79%) produced effect sizes favoring CMC, while 21% favored face](cmc-79-percent-positive-21-negative.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

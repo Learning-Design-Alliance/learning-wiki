@@ -60,10 +60,25 @@ Taylor, K., & Rohrer, D. (2010). The effects of interleaved practice. *Applied C
 
 Twenty-four fourth-graders (aged 10–11) were randomly assigned to interleaved or blocked practice of four kinds of prism problem in one session. The authors' aim was to remove the confound in earlier interleaving studies, including their own, where interleaved practice was also spaced and blocked practice massed: the blocked group did a filler task between problems so that same-kind problems were separated by the same time (on average 30 seconds in the first phase, 75 seconds in the second) under both schedules. On a test of new problems one day later the interleaved group scored 77% and the blocked group 38% (t(22) = 2.96, p < .01, d = 1.21), while during practice the blocked group was more accurate. The delay was one day only, the sample was small, and group sizes are not printed, so this entry bears on the first half of the claim (not spacing), not on longer delays.
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does mixing help because it spaces practice out, or because it puts different kinds side by side?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 quant-synthesis), `q2`–`q3`, 3 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Jonathan Firth 2021](https://doi.org/10.1002/rev3.3266) | q2 · quant-synthesis · r2 | i? | this claim |
+| [Taylor & Rohrer 2010](https://doi.org/10.1002/acp.1598) | q3 · causal · r1 | i3 · large effect, d = 1.21 | this claim |
+| [Monica S. Birnbaum 2013](https://doi.org/10.3758/s13421-012-0272-7) | q3 · causal · r2 | i3; i2; i1 | [Inserting trivia questions between interleaved exemplars impairs inductive learning when i](interrupting-juxtaposition-impairs-inductive-learning.md) (supports); [When exemplars are already interleaved, larger temporal spacing between same-category exem](larger-spacing-better-interleaved-induction.md) (qualifies); [When trivia questions space out exemplars, spacing and interleaving are subadditive: inter](spacing-interleaving-subadditive-interaction.md) (qualifies) |
+| [Kang and & Pashler 2012](https://doi.org/10.1002/acp.1801) | q3 · causal · r2 | i? | [Increasing temporal spacing between paintings while keeping a blocked-by-artist sequence p](temporal-spacing-alone-insufficient-for-induction.md) (supports) |
+| [Zulkiply 2012](https://doi.org/10.3758/s13421-012-0238-9) | q3 · causal · r2 | i3 | [Interleaving, not temporal spacing, drove the spacing effect in inductive category learnin](interleaving-not-temporal-spacing-critical-induction.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [A greater dose of interleaved mathematics practice produces higher final-test scores than blocked practice across more than a dozen randomized controlled studies](interleaved-practice-higher-delayed-test-scores-rcts.md) — the general claim this finding bears on, with the studies behind it
 - [Interleaved practice still gave higher mathematics test scores than blocked practice 30 days after a review (d = 0.79), with no significant change in the benefit from 1 day to 30 days](interleaving-benefit-persists-thirty-days.md) — a narrower finding that bears on this claim
 - [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](interleaving-improves-inductive-learning.md) — a broader claim this one bears on
 - [Interleaved practice produces higher mathematics test scores than blocked practice in a classroom experiment](interleaved-practice-higher-math-test-scores.md) — a narrower finding that bears on this claim

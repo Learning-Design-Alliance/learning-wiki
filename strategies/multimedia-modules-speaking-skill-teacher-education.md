@@ -42,7 +42,7 @@ The article recommends introducing multimedia modular approaches in colleges of 
 
 ## Claims
 
-- [Audio-visual lecture clips produce better comprehension than audio-only clips, with no significant interaction between format and playback speed (1x or 2x)](../claims/audio-visual-outperforms-audio-only-at-speed.md) [+W]
+- [Undergraduates understand lecture clips with slides and the instructor's image better than audio-only clips](../claims/audio-visual-outperforms-audio-only-at-speed.md) [+W]
 
 ## Related Strategies
 

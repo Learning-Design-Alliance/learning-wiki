@@ -44,11 +44,12 @@ Primary outcome of a cluster-randomised trial with 20 rotation groups, on a self
 
 ## Discussion
 
-
 ## Learner Variables
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [BOPPPS shows no significant improvement in problem-solving or critical thinking skills compared with traditional teaching](boppps-no-gain-problem-solving-critical-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [Boppps Empathy Mapping Ward Rounds Self Reported Empathy Communication](boppps-empathy-mapping-ward-rounds-self-reported-empathy-communication.md)
 - [Nursing interns taught with BOPPPS ward rounds and empathy mapping reported higher self-directed learning than interns in routine ward rounds](boppps-empathy-mapping-ward-rounds-self-directed-learning.md) — related
 - [Nursing interns were more satisfied with ward rounds built on BOPPPS and empathy mapping than with routine ward rounds](boppps-empathy-mapping-ward-rounds-satisfaction-higher.md) — related

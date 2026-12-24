@@ -64,8 +64,9 @@ Energy expenditure assessed in a volunteer sample of students (17 boys, 15 girls
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Physically active lessons produce large, significant increases in lesson-time physical activity compared to control lessons](active-lessons-large-increase-lesson-time-pa.md) — the general claim this finding bears on, with the studies behind it
 - [A+PAAC lessons were delivered at an average of 55 min/week, below the 100 min/week target, with delivery declining across years](apaac-delivery-dose-below-target.md) — related
 - [A+PAAC physically active academic lessons produced no significant improvement in academic achievement over 3 years compared with control](apaac-no-academic-achievement-effect-3-year-trial.md) — related
 - [Teacher participation in PAAC lessons was positively associated with students' physical activity levels during lessons](teacher-modeling-associated-with-student-activity.md) — related

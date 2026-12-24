@@ -43,8 +43,9 @@ Survey item from the 179-student study contrasting two attitudes: support for VR
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — the general claim this finding bears on, with the studies behind it
 - [Students overwhelmingly favored a hybrid approach combining VDTs with cadaveric dissection over full replacement](students-favor-hybrid-vdt-cadaver-approach.md) — possibly the same claim (merge candidate)
 - [Students perceived the educational value of HoloLens as dependent on usability, learner control, and curricular integration](hololens-value-depends-on-implementation.md) — related
 - [Students perceived benefits for review and recall with HoloLens, but not as a stand-alone learning solution](hololens-review-recall-supplementary.md) — related

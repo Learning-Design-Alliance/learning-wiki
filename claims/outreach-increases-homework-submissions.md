@@ -43,8 +43,9 @@ All nine 8th grade English classes of three teachers in one low-income middle sc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher-to-parent communication increases the probability that students earn course credit in a summer credit recovery program](teacher-parent-communication-increases-credit-earning.md) — the general claim this finding bears on, with the studies behind it
 - [When teachers sent messages and called parents about interactive homework, far more 8th grade parents had a five-minute conversation with the teacher than when the homework went home alone](teacher-outreach-increases-bidirectional-communication.md) — related
 - [Completing the follow-up homework assignment modestly boosted exam question performance](follow-up-homework-modestly-boosts-exam-performance.md) — related
 - [LA-based personalized feedback increased the proportion of students attempting practice problems during the intervention phase compared to generic messages](la-personalized-feedback-increased-practice-attempt-proportion.md) — related

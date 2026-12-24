@@ -45,7 +45,9 @@ Theoretical/editorial exposition of alpha's properties, citing prior psychometri
 Problems in the article itself, found on checking this page against it: The article's worked example (reliability 0.80 squared, giving 0.36 error variance) cannot be right: a reliability coefficient is not squared, so error variance is 0.20. The claim resting on it is marked remove although it quotes the article correctly.
 
 ## Related Claims
+
+- [Alpha of knowledge tests is substantially related to the number of items in the test](knowledge-test-alpha-test-length.md) — the general claim this finding bears on, with the studies behind it
 - [A high Cronbach's alpha across items measuring distinct knowledge aspects indicates the test is not working as intended](high-alpha-indicates-domain-knowledge-test-failure.md) — related
 - [Adding items to a knowledge test can increase reliability without requiring the added items to be redundant with existing items](adding-items-increases-reliability-without-redundancy.md) — related
 - [The BDF/PCC instrument showed high internal consistency, with Cronbach's α of 0.98 for the full scale](bdf-pcc-cronbach-alpha-0-98.md) — related
-- [Cronbach's alpha does not generally indicate the reliability of knowledge tests because knowledge is a heterogeneous construct](alpha-not-reliability-knowledge-tests.md) — related
+- [A commentary argues that a low Cronbach's alpha on a test of heterogeneous knowledge need not mean high measurement error](alpha-not-reliability-knowledge-tests.md) — related

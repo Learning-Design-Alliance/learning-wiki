@@ -43,8 +43,9 @@ Cluster-randomized classroom experiment with 220 seventh-graders in 10 classroom
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](worked-examples-with-practice-improve-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [The learning benefit of the worked-example textbook was greater for students with lower pretest proportional reasoning skills](worked-examples-benefit-lower-proportional-reasoners.md) — related
 - [Prior proportional reasoning knowledge predicts later probabilistic knowledge even after controlling for prior probability knowledge](proportional-reasoning-predicts-probability-learning.md) — related
 - [Explaining one's own potentially incorrect ideas can reduce learning, while explaining known-correct content supports it](explaining-own-incorrect-ideas-reduces-learning.md) — related

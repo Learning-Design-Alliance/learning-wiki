@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipping an undergraduate epidemiology course produced no significant difference between pre-test and final exam scores
-description: Flipping an undergraduate epidemiology course produced no significant difference between pre-test and final exam scores
+title: "In one flipped undergraduate epidemiology course, students' final exam scores did not differ significantly from their pre-test scores; the study did not compare flipped with lecture teaching on scores"
+description: "In one flipped undergraduate epidemiology course, students' final exam scores did not differ significantly from their pre-test scores; the study did not compare flipped with lecture teaching on scores"
 id: flipped-epidemiology-no-score-difference
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Flipping an undergraduate epidemiology course produced no significant difference between pre-test and final exam scores
+# In one flipped undergraduate epidemiology course, students' final exam scores did not differ significantly from their pre-test scores; the study did not compare flipped with lecture teaching on scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`

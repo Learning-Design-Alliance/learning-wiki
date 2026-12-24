@@ -41,8 +41,9 @@ The article reports, citing the meta-analysis by Cai et al. (2022), that "GBL sc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Theoretically augmented game designs produce better learning outcomes than standard game versions (g = 0.34), with enhanced scaffolding designs showing g = 0.41](value-added-augmented-designs-benefit-learning.md) — the general claim this finding bears on, with the studies behind it
 - [GBL shows a moderate-to-large effect on cognitive outcomes (g = 0.67) but no significant improvement in metacognitive outcomes (reported by Barz et al., 2024)](barz-2024-gbl-cognitive-g-0-67-no-metacognitive-gain.md) — related
 - [In Study 2, scaffolded prompts before error-based self-explanation improved explanation quality over standard and no prompts, and monitoring accuracy over no prompts only, with no comprehension differences](scaffolded-prompts-error-based-self-explanation-study2.md) — related
 - [Flipped learning shows a small overall advantage over traditional instruction (g = 0.37) with very large heterogeneity across studies](flipped-learning-overall-effect-heterogeneity.md) — related

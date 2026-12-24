@@ -40,6 +40,19 @@ Random-effects meta-analysis (DerSimonian-Laird) of 13 controlled studies, 1,396
 
 > "the analysis revealed a significant overall mean difference (MD) in critical thinking scores of 26.39 (95% CI 18.71 to 34.06). Individual study contributions varied, with MD ranging from a low of 3.13 to a high of 57.20"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a term of case-based learning raise students' disposition to think critically?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 quant-synthesis), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Xiang Y 2025](https://doi.org/10.3389/fmed.2025.1452051) | q3 · quant-synthesis · r3 | i? | this claim |
+| [Zhu Xinhong 2020](https://doi.org/10.1002/nop2.642) | q2 · causal · r2 | i? | [Undergraduate nursing students in a class taught by CBL combined with the STEM education c](cbl-stem-improved-ctdi-cv-overall.md) (supports) |
+| [Yuji Wang 2024](https://doi.org/10.1186/s12909-024-05127-5) | q2 · causal · r1 | i? | [A \"typical case discussion and scenario simulation\" teaching mode raises total critical ](ctdi-cv-total-higher-typical-case-scenario-mode.md) (supports) |
+| [Zhang Y 2024](https://doi.org/10.1186/s12909-024-06251-y) | q2 · causal · r1 | i? | [Midwifery students' critical thinking disposition (CTDI-CV) scores showed no statistically](bcbl-no-significant-ctdi-cv-change.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

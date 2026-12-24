@@ -1,0 +1,62 @@
+{
+  "principle": "patterns/linked-course-learning-community",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "learning-communities-short-term-pooled-modest-impacts",
+      "question": "Do students who take linked courses as a group earn more credits, stay enrolled and get better grades than students who take the courses separately?",
+      "members": [
+        [
+          "linked-learning-communities-no-discernible-effects-five-domains",
+          "~"
+        ],
+        [
+          "linked-learning-communities-academic-achievement-no-effect",
+          "+"
+        ],
+        [
+          "kingsborough-learning-communities-six-year-degree-impact",
+          "~"
+        ],
+        [
+          "no-significant-retention-difference-interventions",
+          "+"
+        ],
+        [
+          "fys-and-fys-lc-higher-good-standing-fall-to-spring",
+          "~"
+        ],
+        [
+          "significant-gains-vanish-fall-to-fall",
+          "~"
+        ],
+        [
+          "paired-course-success-and-retention-rates",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "si-offer-raises-grades-rct",
+      "question": "Does a study-support course or group session attached to a content course raise grades in that course?",
+      "members": [
+        [
+          "il-course-higher-psychology-final-grades",
+          "~"
+        ],
+        [
+          "il-biology-outperformed-biology-only",
+          "+"
+        ],
+        [
+          "supplemental-course-focal-students-improve-exam1-to-exam2",
+          "~"
+        ],
+        [
+          "si-urm-subgroup-positive-ite",
+          "+"
+        ]
+      ]
+    }
+  ]
+}

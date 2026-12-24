@@ -45,5 +45,7 @@ Post-test only comparison on the 16-item Student Opinion Scale (reliability 0,94
 Problems in the article itself, found on checking this page against it: The ANCOVA in Table 2 gives the group effect 2 degrees of freedom for two groups, yet the text reports F(1,45) = 62.947. That F does not test the difference between the two adjusted means; the printed means and error term suggest a much smaller, still significant, F of about 20.
 
 ## Related Claims
+
+- [Post-intervention academic motivation was significantly higher for dental students taught with the jigsaw method than for those taught with tutorials, with no baseline difference between groups](jigsaw-tutorial-academic-motivation-postintervention.md) — the general claim this finding bears on, with the studies behind it
 - [Jigsaw group students reported mostly positive opinions, most commonly easier experiments, exchange of ideas, and shorter experiment duration](jigsaw-positive-student-opinions.md) — related
 - [Teaching physics in a science teaching laboratory practice course via the Jigsaw method based on cooperative learning yields higher achievement than the confirmatory laboratory method](jigsaw-lab-higher-physics-achievement-than-confirmatory.md) — related

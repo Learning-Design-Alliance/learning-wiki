@@ -58,11 +58,12 @@ Null main effect on accuracy in the same cluster RCT; the article adds that the 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Processing Speed](../learner-variables/processing-speed.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Tools of the Mind effects are mixed across randomised evaluations: none in a larger prekindergarten trial, substantial in high-poverty kindergarten schools](tools-of-the-mind-mixed-evaluation-results.md) — the general claim this finding bears on, with the studies behind it
 - [MindUP children respond faster but no less accurately than BAU children on demanding executive function tasks after the 4-month intervention](mindup-faster-ef-reaction-times.md) — related
 - [Acute moderate aerobic exercise speeds children's reaction times without improving accuracy, with greater speed gains on choice than simple reaction time tasks](acute-exercise-speeds-reaction-time-not-accuracy.md) — related
 - [Brief mindfulness meditation speeds overall ANT reaction times without compromising accuracy](bmm-faster-reaction-time-no-accuracy-cost.md) — related

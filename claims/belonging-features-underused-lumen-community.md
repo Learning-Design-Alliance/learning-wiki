@@ -66,6 +66,6 @@ In general, students did not navigate to or mention the Introduce Yourself modul
 ## Related Claims
 - [Interviewed statistics students used and valued the courseware's ungraded practice checks more than its other features](students-value-ungraded-formative-practice-lumen-one.md) — related
 - [Sync feature uptake declined between survey and interview, with non-users citing unawareness, technical difficulties, or single-device viewing](splash-bubbles-sync-feature-uptake-and-barriers.md) — related
-- [Learners underuse effective learning strategies such as spacing and retrieval practice](learners-underuse-effective-learning-strategies.md) — related
+- [Most surveyed undergraduates say they test themselves, but many also reread and cram, about half do not space their study, and few quiz themselves in order to learn](learners-underuse-effective-learning-strategies.md) — related
 - [About half of 50 interviewed statistics students said their instructor helped them connect the courseware's guidance to their own understanding](instructor-involvement-supports-courseware-use.md) — related
 - [In interviews, statistics students in online sections reported less instructor guidance and more frustration with the courseware than students in face-to-face sections](modality-moderates-courseware-experience.md) — related

@@ -43,8 +43,9 @@ Heart-rate monitoring (Polar RS400) in a subset of eight participants across all
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Physically active lessons produce large, significant increases in lesson-time physical activity compared to control lessons](active-lessons-large-increase-lesson-time-pa.md) — the general claim this finding bears on, with the studies behind it
 - [Physically active learning weeks increase children's cumulative weekly step counts compared with non-active learning weeks](pal-increases-weekly-steps.md) — related
 - [Children's time on task is about 10 percentage points higher during PAL lessons (97%) than NAL lessons (87%)](pal-raises-time-on-task.md) — related
 - [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related

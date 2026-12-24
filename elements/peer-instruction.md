@@ -26,7 +26,7 @@ Peer instruction is the element in which learners explain, compare, and revise a
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Peer Discussion Improves Conceptual Understanding](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](../claims/peer-discussion-improves-conceptual-understanding.md) [+M]
 - [A BOPPPS-based peer instruction approach was associated with higher final physiology examination scores than lecture-based teaching in a class-based quasi-experiment](../claims/boppps-peer-instruction-higher-physiology-exam-scores.md) [+M] — attached 2026-12-23 from Zhifang Zhao et al. (2026), which proposed "BOPPPS-based peer instruction model supported by the Chaoxing Xuexitong platform"; tests this page's relationship.
 
 ## Related Elements

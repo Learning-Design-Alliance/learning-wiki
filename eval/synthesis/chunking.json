@@ -61,6 +61,42 @@
         [
           "segmentation-improves-learning-dynamic-visualizations",
           "+"
+        ],
+        [
+          "shorter-segmented-videos-improve-learning",
+          "+"
+        ],
+        [
+          "signaling-segmenting-positive-effects",
+          "+"
+        ],
+        [
+          "segmented-interactive-video-technical-component-significant",
+          "+"
+        ],
+        [
+          "continuous-beats-segmented-objective-knowledge",
+          "-"
+        ],
+        [
+          "segmented-interactive-video-competence-level-descriptive-advantage",
+          "-"
+        ],
+        [
+          "exp2-part-part-transfer-advantage",
+          "+"
+        ],
+        [
+          "segmentation-effect-cause-unclear",
+          "~"
+        ],
+        [
+          "phased-listening-no-difference-activity1",
+          "-"
+        ],
+        [
+          "system-pacing-beats-self-pacing-with-narration",
+          "~"
         ]
       ]
     },
@@ -169,6 +205,46 @@
         [
           "pacing-calendars-standardized-assessments-impediments",
           "+"
+        ],
+        [
+          "learner-controlled-homework-comparable-exam-performance",
+          "~"
+        ],
+        [
+          "learner-control-improves-transfer-animated-instruction",
+          "+"
+        ],
+        [
+          "pacing-control-video-model-understanding",
+          "+"
+        ],
+        [
+          "learner-control-no-retention-benefit",
+          "~"
+        ],
+        [
+          "learner-control-pace-versus-pedagogical",
+          "~"
+        ],
+        [
+          "participant-computer-controller-no-recall-difference",
+          "~"
+        ],
+        [
+          "design-moderators-unadjusted-only-hypothesis-generating",
+          "~"
+        ],
+        [
+          "guiding-questions-and-video-control-improve-learning",
+          "+"
+        ],
+        [
+          "system-pacing-beats-self-pacing-with-narration",
+          "-"
+        ],
+        [
+          "navigation-features-no-learning-benefit-controlled-time",
+          "~"
         ]
       ]
     },
@@ -186,6 +262,108 @@
         ],
         [
           "deliberate-practice-expands-memory-capacity",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "ptt-overall-transfer-cost",
+      "question": "Does practising or studying a task as a whole beat taking it in parts first?",
+      "members": [
+        [
+          "whole-method-study-beats-part-method",
+          "+"
+        ],
+        [
+          "hdpe-whole-task-higher-intrinsic-load-better-diagnostic-reasoning",
+          "+"
+        ],
+        [
+          "rats-whole-method-time-errors-advantage",
+          "~"
+        ],
+        [
+          "ptt-fractionation-cost-segmentation-null",
+          "~"
+        ],
+        [
+          "id-ptt-experience-moderator",
+          "~"
+        ],
+        [
+          "part-task-practice-reduces-load-for-novices",
+          "~"
+        ],
+        [
+          "whole-vs-part-practice-no-significant-difference",
+          "-"
+        ],
+        [
+          "difficult-problems-part-method-massed",
+          "-"
+        ],
+        [
+          "exp1-part-whole-transfer-advantage",
+          "-"
+        ],
+        [
+          "exp1-high-element-interactivity-superiority",
+          "-"
+        ],
+        [
+          "exp4-no-benefit-expert-learners",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "adult-working-memory-limit-3-4-chunks",
+      "question": "How many separate new items can a learner hold in mind at once?",
+      "members": [
+        [
+          "adult-3-4-chunks-children-2-2-5-items",
+          "~"
+        ],
+        [
+          "short-term-storage-capacity-two-to-four-units",
+          "~"
+        ],
+        [
+          "working-memory-3-5-slots-30-seconds",
+          "+"
+        ],
+        [
+          "four-dimensions-parallel-soft-limit",
+          "+"
+        ],
+        [
+          "practice-raises-digit-span-7-to-80",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "expert-memory-advantage-disappears-random-arrangement",
+      "question": "Does what a learner already knows decide how much material fits in one chunk?",
+      "members": [
+        [
+          "chess-skill-recall-coherent-positions-gradient",
+          "+"
+        ],
+        [
+          "chunk-size-larger-for-skilled-players-chunk-count-not-invariant",
+          "+"
+        ],
+        [
+          "expert-chunking-realistic-circuits",
+          "+"
+        ],
+        [
+          "chi-chess-knowledge-effect",
+          "+"
+        ],
+        [
+          "chess-random-positions-masters-slight-advantage",
           "~"
         ]
       ]

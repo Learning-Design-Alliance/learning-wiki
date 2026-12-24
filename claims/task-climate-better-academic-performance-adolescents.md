@@ -62,8 +62,9 @@ The female structural model shows a positive direct task climate to academic per
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mastery-approach goals lead to better task performance than performance-approach goals, particularly without anticipated feedback and without time pressure](mastery-approach-beats-performance-approach-no-feedback-no-pressure.md) — the general claim this finding bears on, with the studies behind it
 - [Ego-involving motivational climate is negatively associated with adolescent academic performance](ego-climate-worse-academic-performance-adolescents.md) — related
 - [Ego-involving motivational climate is positively associated with adolescent life stress](ego-climate-higher-life-stress-adolescents.md) — related
 - [Task-involving motivational climate is negatively associated with adolescent life stress](task-climate-lower-life-stress-adolescents.md) — related

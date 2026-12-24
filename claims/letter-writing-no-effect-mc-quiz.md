@@ -43,8 +43,11 @@ Counterbalanced pre-test/post-test experiment in a lower-division child developm
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Writing about content during instruction gives a small gain in achievement over conventional teaching](writing-to-learn-improves-understanding.md) — the general claim this finding bears on, with the studies behind it
+
+- [Non-traditional letter writing improved 9th graders' conceptual understanding of a chemistry mixture unit more than traditional writing, with a small effect](non-traditional-writing-beats-traditional-writing-mixture-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [The informal letter-writing assignment significantly improved scores on a midterm exam containing both multiple-choice and essay components](letter-writing-improves-mc-essay-midterm.md) — related
 - [Both instructional groups improved significantly from pre-test to post-test, with larger gains in the generative AI-supported group](genai-geometry-within-group-gains.md) — related
 - [Students scored higher on exam essays about topics they had practised with individual writing, with or without discussion, than with peer discussion only](writing-treatments-higher-exam-essay-than-discussion-only.md) — related

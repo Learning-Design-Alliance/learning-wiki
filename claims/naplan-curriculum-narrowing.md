@@ -43,7 +43,10 @@ The report cites Thompson's research with 961 teachers across two Australian sta
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Approximately 40 percent of educators reported spending less time on social studies and science as a result of the promotion policy](policy-reduced-time-social-studies-science.md) — the general claim this finding bears on, with the studies behind it
+
+- [When high-stakes exams did not change along with a communicative English curriculum, teachers reported teaching towards the exams instead](macro-testing-policy-misalignment-hinders-adoption.md) — the general claim this finding bears on, with the studies behind it
 - [NAPLAN implementation is associated with an uptrend in reading and numeracy scores among Australian primary school students](naplan-primary-reading-numeracy-uptrend.md) — related
 - [NAPLAN testing elevates student stress and anxiety, with feelings intense among older students](naplan-student-anxiety-stress.md) — related

@@ -44,8 +44,9 @@ Single-blind cluster randomized trial with intention-to-treat analysis at an Aus
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Post-intervention OSCE scores and smoking-knowledge scores do not differ significantly between the SP module and the peer role-play module](no-difference-between-sp-and-role-play-osce-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Masked Ed No Effect Practical Written Exams](masked-ed-no-effect-practical-written-exams.md)
 - [Small and similar proportions of both groups failed to demonstrate APP competency and repeated their rehabilitation placement (9% control, 5% experimental)](masked-ed-app-competency-failure-rates-similar.md) — related
 - [Students reported MASK-ED™ simulation was an enjoyable way to learn and more realistic than practising on peers, though some found the character unrealistic](masked-ed-enjoyable-realistic-themes.md) — related

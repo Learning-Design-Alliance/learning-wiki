@@ -75,8 +75,9 @@ The repeated-measures model also showed that "the main effect of time was signif
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer mentoring increased self-confidence of operating room students compared with traditional clinical training](peer-mentoring-raises-self-confidence-or-students.md) — the general claim this finding bears on, with the studies behind it
 - [Peer mentoring did not significantly reduce anxiety or depression in operating room students](peer-mentoring-no-anxiety-depression-reduction-or-students.md) — related
 - [GAD-7 and PSS declined significantly over time in both groups, but treatment-by-time interactions were not significant](gad7-pss-time-decline-no-group-interaction.md) — related
 - [K-means++ clustering of first-year students' spring-semester CES-D scores identifies four depressive symptom trajectory groups: low-stable, increasing, decreasing, and high-stable](four-depression-trajectory-groups-first-year-spring.md) — related

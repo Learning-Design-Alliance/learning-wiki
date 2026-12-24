@@ -43,8 +43,9 @@ An observational analysis of district administrative data on 3,521 SDP students 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Nearly half of US children who start kindergarten in the bottom fifth in reading or maths are still there in third grade, and more than half of those who start in the top fifth stay there](kindergarten-scores-predict-third-grade-trajectories.md) — the general claim this finding bears on, with the studies behind it
 - [Students with higher spring reading assessment scores in kindergarten through grade 3 also had higher KEI and grade 3 PSSA ELA scores](spring-reading-assessments-align-kei-pssa.md) — related
 - [The KEI threshold was accurate for the cohort despite large individual-level prediction errors (53% of proficient and 73% of non-proficient students correctly classified)](kei-threshold-individual-prediction-errors-large.md) — a narrower finding that bears on this claim
 - [A threshold of 6 on a 1–10 index of two KEI dimensions matched the cohort's actual 37 percent grade 3 ELA proficiency rate](kei-index-threshold-6-matches-cohort-proficiency-rate.md) — a narrower finding that bears on this claim

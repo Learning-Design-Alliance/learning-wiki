@@ -44,8 +44,9 @@ G-DINA DIF analysis of FCI pre-test responses from the US LASSO cohort (N = 4,75
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Only eight of 2773 questions (0.29%) in a high-stakes postgraduate medical examination showed notable DIF after multiple-comparison correction, seven with medium and one with large effects](eight-of-2773-questions-notable-dif-mrcpuk.md) — the general claim this finding bears on, with the studies behind it
 - [Cohen's d over-estimates item-level DIF effect sizes compared with Cohen's h for proportional success rates](cohens-d-overestimates-fci-dif-effect-sizes.md) — related
 - [Of 217 questions exhibiting DIF at the .01 alpha level, the effects were almost always negligible](217-dif-questions-almost-always-negligible.md) — related
 - [Most Spanish test items show negligible differential item functioning across gender and Hispanic–White comparisons](spanish-dif-negligible-most-items.md) — related

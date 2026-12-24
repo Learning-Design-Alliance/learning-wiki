@@ -62,11 +62,12 @@ The review reports instructional attempts (citing Schoenfeld, 1985, pp. 71-74) t
 
 ## Discussion
 
-
 ## Learner Variables
 - [Domain Context](../learner-variables/domain-context.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Schema-based instruction beats general-strategy instruction on third graders' word problems in one randomised trial and does not differ from it in another](schema-based-instruction-outperforms-general-strategy.md) — the general claim this finding bears on, with the studies behind it
 - [Contextualized heuristic instruction with metacognitive control yields dramatic problem-solving gains, and reciprocal teaching yields large reading gains with in-class transfer](contextualized-heuristic-instruction-yields-gains.md) — reports the opposite
 - [When experts face atypical problems, general Polya-like heuristics play a prominent role alongside domain knowledge](experts-deploy-general-heuristics-on-atypical-problems.md) — a narrower finding that bears on this claim
 - [Problem solvers rely on experience-built heuristics, including some that engage the unconscious mind](problem-solving-heuristics-experience-built.md) — related

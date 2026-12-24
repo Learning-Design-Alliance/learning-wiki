@@ -43,7 +43,8 @@ Table 3 results for the SWST secondary outcome in the same regression analysis: 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Phonics instruction shows a small but statistically significant effect on spelling performance in children and adolescents with reading disabilities](phonics-instruction-significant-spelling-effect.md) — the general claim this finding bears on, with the studies behind it
 - [The MSDS curriculum showed no statistically significant effects on word recognition, spelling, fluency, or comprehension outcomes](msds-no-effects-other-reading-measures.md) — related
 - [For first-grade nonresponders, PALS showed no statistically significant effects on seven alphabetics outcomes compared with adult tutoring](pals-first-grade-alphabetics-indeterminate-versus-adult-tutoring.md) — related

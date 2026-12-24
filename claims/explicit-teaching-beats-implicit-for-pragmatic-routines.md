@@ -60,6 +60,21 @@ Table 2 reports mean ranks (explicit 42.89 at pre-test and 47.57 at post-test; i
 
 > "while there was an increase in the scores of the students in the explicit teaching group in the post-test, the scores of the students in the implicit teaching group decreased"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do second-language learners pick up polite routines such as refusals and apologies better when taught them explicitly?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (6 causal), `q2`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Üstünbaş 2017 | q2 · causal · r1 | i2; i? | this claim |
+| [Farrokhi and Atashian 2012](https://doi.org/10.5430/wje.v2n4p85) | q3 · causal · r1 | i? | [Iranian EFL learners taught refusals explicitly had higher ratings after instruction than ](explicit-outperforms-implicit-refusal-instruction.md) (supports); [Implicit instruction of refusals also significantly improves pragmatic performance, but le](implicit-refusal-instruction-significant-smaller-gain.md) (qualifies) |
+| [Rajabi et al. 2015](https://doi.org/10.7575/aiac.alls.v.6n.4p.53) | q2 · causal · r2 | i? | [Iranian EFL classes given extra explicit instruction in apologies wrote more appropriate a](explicit-apology-instruction-improves-pragmatic-appropriateness.md) (supports) |
+| Ebadi and Pourzandi 2015 | q2 · causal · r1 | i? | [The study could not determine which instruction type was better; per Figure 2 the implicit](instruction-type-comparison-inconclusive-implicit-slight-edge.md) (counts against) |
+| [Ghaedrahmat 2016](https://doi.org/10.5294/laclil.2016.9.2.7) | q2 · causal · r1 | i? | [Iranian intermediate EFL learners taught the speech act of thanking explicitly scored high](explicit-instruction-thanking-outperforms-implicit-iranian-efl.md) (supports) |
+| [Masouleh et al. 2014](https://doi.org/10.13189/ujer.2014.020702) | q2 · causal · r2 | i? | [Explicit metapragmatic instruction on requests raises request speech act awareness of inte](explicit-metapragmatic-instruction-improves-request-awareness.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

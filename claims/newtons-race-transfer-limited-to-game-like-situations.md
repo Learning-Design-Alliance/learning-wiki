@@ -44,11 +44,12 @@ Posttest paired comparison of two game-situation questions versus two different-
 
 ## Discussion
 
-
 ## Learner Variables
 - [Domain Context](../learner-variables/domain-context.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Introductory students can reproduce a just-studied solved isomorphic problem yet still fail to transfer that learning to a three-step isomorphic quiz problem](reproduction-does-not-imply-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [After a lesson built around the game Newton's Race, students' scores on transfer questions did not differ significantly from their scores on matched game-related questions](embedded-game-lesson-transfer-matches-game-related-performance.md) — reports the opposite
 - [Ninth graders scored much higher on game-related force and motion questions after a lesson built around the game Newton's Race than before it](embedded-newtons-race-lesson-large-learning-gain.md) — related
 - [Fifteen minutes of playing Newton's Race produces a small but statistically significant improvement in children's conceptual understanding of Newtonian mechanics](newtons-race-small-significant-learning-effect.md) — related

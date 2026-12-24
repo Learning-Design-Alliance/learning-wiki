@@ -42,6 +42,21 @@ ANCOVA on posttest extraneous cognitive load with teaching experience and VR exp
 
 > "The VR group (EMM = 1.74, SE = 0.07) reported higher extraneous cognitive load than the video group (EMM = 1.47, SE = 0.07), F(1, 87) = 8.28, p = 0.005, η2 = 0.08 (medium to large effect size)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does teaching in virtual reality load learners more than video, a screen or an ordinary lesson?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (3 causal, 2 review, 1 quant-synthesis), `q2`–`q3`, 2 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Yizhen Huang 2023](https://doi.org/10.1111/bjet.13254) | q3 · causal · r2 | i2 | this claim |
+| Muhammad Shahzad 2026 | q2 · review · r2 | i3 | [A university science-lab experiment found higher presence (d = 1.30) with lower learning (](ivr-presence-higher-learning-lower-science-lab.md) (supports) |
+| [Hamilton et al. 2021](https://doi.org/10.1007/s40692-020-00169-2) | q2 · review · r3 | i? | [Two science studies found I-VR produced significantly poorer test scores than non-immersiv](ivr-detrimental-cognitive-load-studies.md) (supports) |
+| [Kaplan-Rakowski 2026](https://doi.org/10.1007/s11423-026-10676-1) | q3 · causal · r2 | i? | [VR and video instruction groups reported comparable cognitive load in the anatomy lesson](vr-video-comparable-cognitive-load.md) (counts against) |
+| [Huda S. Alazmi · Ghader M. Alemtairy 2024](https://doi.org/10.1007/s10639-024-12682-3) | q2 · causal · r1 | i? | [Students learning social studies via IVR experienced significantly lower overall cognitive](ivr-lower-cognitive-load-social-studies.md) (counts against) |
+| [José Gabriel Soriano-Sánchez 2025](https://doi.org/10.3390/educsci15101289) | q2 · quant-synthesis · r1 | i? | [An immersive virtual reality classroom in Primary Education significantly improved student](ivr-classroom-primary-science-motivation-performance.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: The ANCOVA on extraneous cognitive load reports F(1, 87), but the measure was taken once from 47 participants, which allows about 43 error degrees of freedom; the test appears to count each participant twice, so its p value and eta squared are doubtful.
 

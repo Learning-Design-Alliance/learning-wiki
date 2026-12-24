@@ -43,8 +43,9 @@ Quasi-experiment with 240 JS2 students in intact classes from four schools, two 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [High school students' gains in knowledge and attitudes after playing online clinical trial simulations did not differ reliably by gender or by minority status](vct-benefits-across-gender-ethnicity.md) — the general claim this finding bears on, with the studies behind it
 - [Nigerian junior secondary students taught algebraic expressions with card games and algebra tic-tac-toe scored higher on an algebra test than students taught by lecture, in a non-randomised comparison](games-enhance-algebraic-expressions-achievement-js2.md) — related
 - [Gender disparities in CT education show a very small but statistically significant overall effect favoring males (g = 0.106)](small-significant-gender-gap-ct-overall.md) — a broader claim this one bears on
 - [Pedagogical tool significantly moderates the CT gender gap, with programming and robots associated with male-favoring gaps and other tools (e.g., web-based) showing a negative significant effect](pedagogical-tool-moderates-ct-gender-gap.md) — a broader claim this one bears on

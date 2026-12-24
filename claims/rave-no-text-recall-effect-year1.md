@@ -44,8 +44,9 @@ Mixed analysis of oral recall scores for two expository texts, one containing RA
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teaching word meanings improves comprehension of texts that contain those words, with little effect on standardised comprehension tests](vocabulary-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Sixth graders taught with RAVE scored higher than control students on a researcher-designed test of the taught academic words](rave-improves-word-knowledge-year1.md) — related
 - [RAVE instruction did not improve standardized general reading comprehension in Year 1](rave-no-gmrt-effect-year1.md) — related
 - [No treatment effects transferred to independent reading: treatment groups performed no better than controls on the transfer passage](no-transfer-to-independent-reading.md) — related

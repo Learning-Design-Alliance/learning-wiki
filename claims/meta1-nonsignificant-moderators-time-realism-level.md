@@ -43,8 +43,13 @@ Omnibus moderator tests within meta-analysis 1's three-level mixed-effects model
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — the general claim this finding bears on, with the studies behind it
+
+- [School level moderates cognitive effects of game-based learning in STEM: games are less effective for secondary than primary school students](school-level-moderates-game-cognitive-effects.md) — the general claim this finding bears on, with the studies behind it
+
+- [Multi-session game interventions show significantly larger learning benefits than single-session interventions, while total play duration shows no association with effect size](multiple-sessions-moderator-games.md) — the general claim this finding bears on, with the studies behind it
 - [Meta1 Dgbl Stem Medium Large General Effect](meta1-dgbl-stem-medium-large-general-effect.md)
 - [Grade level, instrument type, intervention length, and country did not significantly moderate mathematics game-based learning effects](gbl-math-null-moderators-grade-instrument-length-country.md) — related
 - [Game type significantly moderates the effect of game-based STEM learning, with strategy games showing extremely large effects (g = 1.841)](moderator-game-type-meta1.md) — related

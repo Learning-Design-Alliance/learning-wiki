@@ -1,0 +1,722 @@
+# Ma, Yan, Wang et al. (2024): simulation-based against problem-based learning in
+# surgical nursing, 318 nursing undergraduates in China, tested on a patient
+# simulator before, right after, two weeks after and one month after.
+#
+# The article's statistics are untidy, and are recorded as printed:
+# - The effect sizes are one run of 15 pairs, "d and r". They are read here as five
+#   skills (separated by semicolons) by three tests, which is the reading the means
+#   and SDs of the first skill fit. The abstract instead labels the first four pairs
+#   clinical performance, critical thinking, professional attitude and communication;
+#   that labelling is not used.
+# - The r beside the first d is 6.39023, impossible for such a measure.
+# - The d values for general clinical performance at retention and follow-up (3.61029,
+#   3.87875) are far larger than the printed means and SDs would give.
+# - The text says two-week scores were higher than post-test scores in the simulation
+#   group; the printed means are lower.
+# - P values for the skills are printed once per skill, for the three tests together.
+
+schema_version: 2
+study:
+  key: ma-2024
+  citation: 'Ma, L., Yan, R., Wang, X., Gao, X., Fan, N., Liu, L., & Kang, H. (2024). Enhancing surgical nursing
+    student performance: Comparative study of simulation-based learning and problem-based learning. Journal of Multidisciplinary
+    Healthcare, 17, 991-1005.'
+  doi: 10.2147/jmdh.s440333
+  design:
+    family: randomized-controlled-trial
+    design_detail: Pretest/post-test design with students distributed into two intervention groups by a computer-generated
+      randomization list, tested four times (pre, post, two weeks, one month) by a blinded evaluator. No untreated
+      or traditional group. The article does not itself use the term randomized controlled trial.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: sbl-highest-ranked-student-satisfaction-nma
+  bearing: supports
+  anchor: ma-et-al-2024
+- claim: simulation-larger-application-gains
+  bearing: supports
+  anchor: ma-et-al-2024
+evidence_base:
+  unit: participants
+  size:
+    value: 318
+    unit: participants
+  population:
+    description: Third-year undergraduate nursing students at one local university in China who had finished all
+      theoretical courses; 38 males and 280 females. Table 2 lists 5 students as year 4.
+    age_or_stage: Undergraduate, third year of four
+    age:
+      unit: years
+      min: 21
+      max: 23
+      mean: 21.53
+      sd: 0.62
+  context:
+    setting: Surgical nursing practice course, 40 class hours, three sessions around one case of haemorrhagic shock
+      from a ruptured spleen, in small groups of 5 to 6 with two instructors at different locations.
+    country: China
+  arms:
+  - id: simulation-based
+    description: 'Simulation-based learning: pre-briefing, practice in a replica surgical ward with a high-fidelity
+      patient simulator, each student in a medical team role, facilitated debriefing with video of their own and
+      other groups’ performances, then repetition.'
+    size:
+      value: 159
+      unit: participants
+    elements:
+    - term: simulation-based learning
+      anchors:
+      - elements/simulation
+    - term: video-assisted debriefing
+      anchors: []
+    dose:
+      amount: 40
+      unit: class hours
+      detail: equal contact hours in both groups
+    delivery:
+      grouping: small-group
+      role: core-curriculum
+      basis: inferred
+  - id: problem-based
+    description: 'Problem-based learning in a classroom on the same case: instructor-designed situational questions,
+      independent study, group discussion, slide presentations, tutor-led reflection and a feedback sheet; no video
+      and no simulator practice described.'
+    size:
+      value: 159
+      unit: participants
+    elements:
+    - term: problem-based learning
+      anchors:
+      - elements/problem-based-learning
+    dose:
+      amount: 40
+      unit: class hours
+      detail: equal contact hours in both groups
+    delivery:
+      grouping: small-group
+      role: core-curriculum
+      basis: inferred
+comparisons:
+- id: sbl-vs-pbl
+  kind: between-groups
+  index_arm: simulation-based
+  reference_arm: problem-based
+  description: Randomised contrast of simulation-based with problem-based learning at equal contact hours. All performance
+    tests were on the patient simulator.
+observations:
+- id: specific-performance-post
+  sample:
+    value: 318
+    unit: participants
+  comparison_ref: sbl-vs-pbl
+  outcome:
+    construct: Specific clinical nursing performance on a simulator
+    source_language: specific clinical performance
+    measure: Korean Nurses’ Core Competence Scale (KNCCS), 9-item subscale, scored from video by one evaluator blind
+      to group; 15 minutes caring for a high-fidelity patient simulator
+    scale: sum of items rated 1 to 5
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test, right after the lessons, same case
+  result:
+    measure_type: cohens_d
+    estimate: 0.84767
+    p_value: P < 0.0001
+    descriptives: SBL 31.26 (SD 4.83) vs PBL 27.17 (SD 4.82)
+    note: 'Printed beside it as effect size (r): 6.39023, which is impossible for a correlation-type effect size'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The Cohen’s d and effect size (r) specific clinical performance, general clinical performance, critical
+    thinking, professional attitude, and human understanding and communication skills are ... 0.84767 and 6.39023,
+    0.31017 and 0.15325, 0.85868 and 0.39452
+  source_location: Results, Evaluation of Nurses’ Core Competence
+- id: mean-specific-post-sbl
+  sample:
+    value: 159
+    unit: participants
+  arm_ref: simulation-based
+  outcome:
+    construct: Specific clinical nursing performance on a simulator
+    source_language: specific clinical performance
+    measure: Korean Nurses’ Core Competence Scale (KNCCS), 9-item subscale, scored from video by one evaluator blind
+      to group; 15 minutes caring for a high-fidelity patient simulator
+    scale: sum of items rated 1 to 5
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test, right after the lessons, same case
+  result:
+    measure_type: mean
+    estimate: 31.26
+    sd: 4.83
+    unit: KNCCS specific clinical performance points
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The scores of specific clinical performance (31.26±4.83; 27.18±4.97; 29.84±4.53; P < 0.0001)
+  source_location: Results, Evaluation of Nurses’ Core Competence
+- id: mean-specific-post-pbl
+  sample:
+    value: 159
+    unit: participants
+  arm_ref: problem-based
+  outcome:
+    construct: Specific clinical nursing performance on a simulator
+    source_language: specific clinical performance
+    measure: Korean Nurses’ Core Competence Scale (KNCCS), 9-item subscale, scored from video by one evaluator blind
+      to group; 15 minutes caring for a high-fidelity patient simulator
+    scale: sum of items rated 1 to 5
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test, right after the lessons, same case
+  result:
+    measure_type: mean
+    estimate: 27.17
+    sd: 4.82
+    unit: KNCCS specific clinical performance points
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: were significantly higher than those in the PBL group (27.17±4.82, 25.64±4.96, 25.92±4.6;
+  source_location: Results, Evaluation of Nurses’ Core Competence
+- id: specific-performance-retention
+  sample:
+    value: 318
+    unit: participants
+  comparison_ref: sbl-vs-pbl
+  outcome:
+    construct: Specific clinical nursing performance on a simulator
+    source_language: specific clinical performance
+    measure: Korean Nurses’ Core Competence Scale (KNCCS), 9-item subscale, scored from video by one evaluator blind
+      to group; 15 minutes caring for a high-fidelity patient simulator
+    scale: sum of items rated 1 to 5
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: retention test, two weeks later, same case
+    offset:
+      value: 2
+      unit: weeks
+      from: the practice
+  result:
+    measure_type: cohens_d
+    estimate: 0.31017
+    p_value: P < 0.0001
+    descriptives: SBL 27.18 (SD 4.97) vs PBL 25.64 (SD 4.96)
+    note: 'Printed beside it as effect size (r): 0.15325'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The Cohen’s d and effect size (r) specific clinical performance, general clinical performance, critical
+    thinking, professional attitude, and human understanding and communication skills are ... 0.84767 and 6.39023,
+    0.31017 and 0.15325, 0.85868 and 0.39452
+  source_location: Results, Evaluation of Nurses’ Core Competence
+- id: specific-performance-follow-up
+  sample:
+    value: 318
+    unit: participants
+  comparison_ref: sbl-vs-pbl
+  outcome:
+    construct: Specific clinical nursing performance on a simulator
+    source_language: specific clinical performance
+    measure: Korean Nurses’ Core Competence Scale (KNCCS), 9-item subscale, scored from video by one evaluator blind
+      to group; 15 minutes caring for a high-fidelity patient simulator
+    scale: sum of items rated 1 to 5
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: follow-up test, one month later, a different case (perforation with peritonitis), no feedback
+    offset:
+      value: 1
+      unit: months
+      from: the practice
+  result:
+    measure_type: cohens_d
+    estimate: 0.85868
+    p_value: P < 0.0001
+    descriptives: SBL 29.84 (SD 4.53) vs PBL 25.92 (SD 4.6)
+    note: 'Printed beside it as effect size (r): 0.39452'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The Cohen’s d and effect size (r) specific clinical performance, general clinical performance, critical
+    thinking, professional attitude, and human understanding and communication skills are ... 0.84767 and 6.39023,
+    0.31017 and 0.15325, 0.85868 and 0.39452
+  source_location: Results, Evaluation of Nurses’ Core Competence
+- id: general-performance-post
+  sample:
+    value: 318
+    unit: participants
+  comparison_ref: sbl-vs-pbl
+  outcome:
+    construct: General clinical nursing performance on a simulator
+    source_language: general clinical performance
+    measure: Korean Nurses’ Core Competence Scale (KNCCS), 13-item subscale, scored from video by one evaluator
+      blind to group; 15 minutes caring for a high-fidelity patient simulator
+    scale: sum of items rated 1 to 5
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test, right after the lessons, same case
+  result:
+    measure_type: cohens_d
+    estimate: 1.55149
+    p_value: P < 0.0001
+    descriptives: SBL 48.83 (SD 5.91) vs PBL 40.58 (SD 4.65)
+    note: 'Printed beside it as effect size (r): 0.61294'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The Cohen’s d and effect size (r) specific clinical performance, general clinical performance, critical
+    thinking, professional attitude, and human understanding and communication skills are ... 1.55149 and 0.61294,
+    3.61029 and 0.87474, 3.87875 and 0.8888
+  source_location: Results, Evaluation of Nurses’ Core Competence
+- id: general-performance-follow-up
+  sample:
+    value: 318
+    unit: participants
+  comparison_ref: sbl-vs-pbl
+  outcome:
+    construct: General clinical nursing performance on a simulator
+    source_language: general clinical performance
+    measure: Korean Nurses’ Core Competence Scale (KNCCS), 13-item subscale, scored from video by one evaluator
+      blind to group; 15 minutes caring for a high-fidelity patient simulator
+    scale: sum of items rated 1 to 5
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: follow-up test, one month later, a different case (perforation with peritonitis), no feedback
+    offset:
+      value: 1
+      unit: months
+      from: the practice
+  result:
+    measure_type: cohens_d
+    estimate: 3.87875
+    p_value: P < 0.0001
+    descriptives: SBL 47.16 (SD 6.23) vs PBL 39.25 (SD 4.43)
+    note: 'Printed beside it as effect size (r): 0.8888'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The printed d does not agree with the means and SDs printed for this test, so it needs checking
+    against the authors before use.
+  source_quote: The Cohen’s d and effect size (r) specific clinical performance, general clinical performance, critical
+    thinking, professional attitude, and human understanding and communication skills are ... 1.55149 and 0.61294,
+    3.61029 and 0.87474, 3.87875 and 0.8888
+  source_location: Results, Evaluation of Nurses’ Core Competence
+- id: critical-thinking-post
+  sample:
+    value: 318
+    unit: participants
+  comparison_ref: sbl-vs-pbl
+  outcome:
+    construct: Critical thinking shown in simulated care
+    source_language: critical thinking
+    measure: Korean Nurses’ Core Competence Scale (KNCCS), 14-item subscale, scored from video by one evaluator
+      blind to group; 15 minutes caring for a high-fidelity patient simulator
+    scale: sum of items rated 1 to 5
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test, right after the lessons, same case
+  result:
+    measure_type: cohens_d
+    estimate: 2.50152
+    p_value: P < 0.0001
+    descriptives: SBL 53.21 (SD 4.64) vs PBL 40.67 (SD 5.36)
+    note: 'Printed beside it as effect size (r): 0.78105'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The Cohen’s d and effect size (r) specific clinical performance, general clinical performance, critical
+    thinking, professional attitude, and human understanding and communication skills are ... 2.50152 and 0.78105,
+    2.32168 and 0.75827, 2.61059 and 0.79382
+  source_location: Results, Evaluation of Nurses’ Core Competence
+- id: critical-thinking-follow-up
+  sample:
+    value: 318
+    unit: participants
+  comparison_ref: sbl-vs-pbl
+  outcome:
+    construct: Critical thinking shown in simulated care
+    source_language: critical thinking
+    measure: Korean Nurses’ Core Competence Scale (KNCCS), 14-item subscale, scored from video by one evaluator
+      blind to group; 15 minutes caring for a high-fidelity patient simulator
+    scale: sum of items rated 1 to 5
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: follow-up test, one month later, a different case (perforation with peritonitis), no feedback
+    offset:
+      value: 1
+      unit: months
+      from: the practice
+  result:
+    measure_type: cohens_d
+    estimate: 2.61059
+    p_value: P < 0.0001
+    descriptives: SBL 52.96 (SD 4.73) vs PBL 39.11 (SD 5.47)
+    note: 'Printed beside it as effect size (r): 0.79382'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The Cohen’s d and effect size (r) specific clinical performance, general clinical performance, critical
+    thinking, professional attitude, and human understanding and communication skills are ... 2.50152 and 0.78105,
+    2.32168 and 0.75827, 2.61059 and 0.79382
+  source_location: Results, Evaluation of Nurses’ Core Competence
+- id: professional-attitude-post
+  sample:
+    value: 318
+    unit: participants
+  comparison_ref: sbl-vs-pbl
+  outcome:
+    construct: Professional attitude shown in simulated care
+    source_language: professional attitude
+    measure: Korean Nurses’ Core Competence Scale (KNCCS), 13-item subscale, scored from video by one evaluator
+      blind to group; 15 minutes caring for a high-fidelity patient simulator
+    scale: sum of items rated 1 to 5
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test, right after the lessons, same case
+  result:
+    measure_type: cohens_d
+    estimate: 1.32262
+    p_value: P < 0.0001
+    descriptives: SBL 46.52 (SD 5.36) vs PBL 39.84 (SD 4.21)
+    note: 'Printed beside it as effect size (r): 0.5516'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The Cohen’s d and effect size (r) specific clinical performance, general clinical performance, critical
+    thinking, professional attitude, and human understanding and communication skills are ... 1.32262 and 0.5516,
+    1.44213 and 0.58487, 1.5396 and 0.60999
+  source_location: Results, Evaluation of Nurses’ Core Competence
+- id: professional-attitude-follow-up
+  sample:
+    value: 318
+    unit: participants
+  comparison_ref: sbl-vs-pbl
+  outcome:
+    construct: Professional attitude shown in simulated care
+    source_language: professional attitude
+    measure: Korean Nurses’ Core Competence Scale (KNCCS), 13-item subscale, scored from video by one evaluator
+      blind to group; 15 minutes caring for a high-fidelity patient simulator
+    scale: sum of items rated 1 to 5
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: follow-up test, one month later, a different case (perforation with peritonitis), no feedback
+    offset:
+      value: 1
+      unit: months
+      from: the practice
+  result:
+    measure_type: cohens_d
+    estimate: 1.5396
+    p_value: P < 0.0001
+    descriptives: SBL 46.02 (SD 5.53) vs PBL 38.21 (SD 4.57)
+    note: 'Printed beside it as effect size (r): 0.60999'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The Cohen’s d and effect size (r) specific clinical performance, general clinical performance, critical
+    thinking, professional attitude, and human understanding and communication skills are ... 1.32262 and 0.5516,
+    1.44213 and 0.58487, 1.5396 and 0.60999
+  source_location: Results, Evaluation of Nurses’ Core Competence
+- id: communication-post
+  sample:
+    value: 318
+    unit: participants
+  comparison_ref: sbl-vs-pbl
+  outcome:
+    construct: Human understanding and communication shown in simulated care
+    source_language: human understanding and communication skills
+    measure: Korean Nurses’ Core Competence Scale (KNCCS), 21-item subscale, scored from video by one evaluator
+      blind to group; 15 minutes caring for a high-fidelity patient simulator
+    scale: sum of items rated 1 to 5
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test, right after the lessons, same case
+  result:
+    measure_type: cohens_d
+    estimate: 1.30902
+    p_value: P < 0.0001
+    descriptives: SBL 87.35 (SD 4.21) vs PBL 81.74 (SD 4.36)
+    note: 'Printed beside it as effect size (r): 0.54764'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The Cohen’s d and effect size (r) specific clinical performance, general clinical performance, critical
+    thinking, professional attitude, and human understanding and communication skills are ... 1.30902 and 0.54764,
+    1.00006 and 0.44723, 1.39207 and 0.57128
+  source_location: Results, Evaluation of Nurses’ Core Competence
+- id: communication-follow-up
+  sample:
+    value: 318
+    unit: participants
+  comparison_ref: sbl-vs-pbl
+  outcome:
+    construct: Human understanding and communication shown in simulated care
+    source_language: human understanding and communication skills
+    measure: Korean Nurses’ Core Competence Scale (KNCCS), 21-item subscale, scored from video by one evaluator
+      blind to group; 15 minutes caring for a high-fidelity patient simulator
+    scale: sum of items rated 1 to 5
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: follow-up test, one month later, a different case (perforation with peritonitis), no feedback
+    offset:
+      value: 1
+      unit: months
+      from: the practice
+  result:
+    measure_type: cohens_d
+    estimate: 1.39207
+    p_value: P < 0.0001
+    descriptives: SBL 86.71 (SD 4.52) vs PBL 80.27 (SD 4.73)
+    note: 'Printed beside it as effect size (r): 0.57128'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The Cohen’s d and effect size (r) specific clinical performance, general clinical performance, critical
+    thinking, professional attitude, and human understanding and communication skills are ... 1.30902 and 0.54764,
+    1.00006 and 0.44723, 1.39207 and 0.57128
+  source_location: Results, Evaluation of Nurses’ Core Competence
+- id: group-by-test-interaction
+  sample:
+    value: 318
+    unit: participants
+  comparison_ref: sbl-vs-pbl
+  outcome:
+    construct: Difference between groups in change over the four tests
+    source_language: interaction between the test and group
+    measure: KNCCS at pre-test, post-test, retention and follow-up
+    scale: KNCCS scores
+    direction: contextual
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: pre-test to one-month follow-up
+  result:
+    measure_type: other
+    p_value: P > 0.05
+    model: Two-way mixed factorial ANOVA, tests within and group between
+    interpretation: Reported as not significant with no statistic, although the groups start alike and differ at
+      every later test in the printed means; the article does not explain this.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: However, no significant interaction between the test and group was found (P > 0.05).
+  source_location: Results, Evaluation of Nurses’ Core Competence
+- id: satisfaction-instructor
+  sample:
+    value: 318
+    unit: participants
+  comparison_ref: sbl-vs-pbl
+  outcome:
+    construct: Satisfaction with how the instructor taught
+    source_language: I enjoyed how my instructor taught the simulation
+    measure: Student Satisfaction and Self-confidence in learning Scale (SSS), one item
+    scale: rating, 1 to 5
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the follow-up test
+  result:
+    measure_type: other
+    p_value: '0.0039'
+    descriptives: SBL 4.53 (SD 0.596) vs PBL 4.32 (SD 0.689)
+    model: Two independent samples t-test
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The item is worded for a simulation although the problem-based group had none.
+  source_quote: I enjoyed how my instructor taught the simulation. 4.53±0.596 4.32±0.689 0.0039
+  source_location: Table 3
+- id: satisfaction-methods
+  sample:
+    value: 318
+    unit: participants
+  comparison_ref: sbl-vs-pbl
+  outcome:
+    construct: Satisfaction with the teaching methods
+    source_language: The teaching methods used in this simulation were helpful and effective.
+    measure: Student Satisfaction and Self-confidence in learning Scale (SSS), one item
+    scale: rating, 1 to 5
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the follow-up test
+  result:
+    measure_type: other
+    p_value: '0.0236'
+    descriptives: SBL 4.30 (SD 0.628) vs PBL 4.13 (SD 0.703)
+    model: Two independent samples t-test
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The teaching methods used in this simulation were helpful and effective. 4.30±0.628 4.13±0.703 0.0236
+  source_location: Table 3
+- id: self-confidence-skills
+  sample:
+    value: 318
+    unit: participants
+  comparison_ref: sbl-vs-pbl
+  outcome:
+    construct: Self-confidence in developing skills and knowledge
+    source_language: I am confident that I am developing the skills and obtaining the required knowledge from this
+      simulation
+    measure: Student Satisfaction and Self-confidence in learning Scale (SSS), one item
+    scale: rating, 1 to 5
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after the follow-up test
+  result:
+    measure_type: other
+    p_value: '0.0018'
+    descriptives: SBL 4.47 (SD 0.611) vs PBL 4.25 (SD 0.632)
+    model: Two independent samples t-test
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: from this simulation to perform necessary tasks in a clinical setting. 4.47±0.611 4.25±0.632 0.0018
+  source_location: Table 3
+not_yet_extracted:
+- 'Retention-test d for the other four subscales: general 3.61029, critical thinking 2.32168, professional attitude
+  1.44213, communication 1.00006. The general and professional-attitude values do not agree with the printed means
+  and SDs.'
+- Baseline KNCCS subscale scores by group (all P > 0.05) and within-group change from pre-test (P < 0.0001).
+- 'Table 3: the other ten satisfaction and self-confidence items, all with P below 0.05.'
+- 'Tables 4 and 5: the simulation group’s ratings of simulation design and educational practices.'
+- 'Cronbach’s alpha: KNCCS 0.97, SDS 0.89, SSS 0.94, EPSS 0.82.'

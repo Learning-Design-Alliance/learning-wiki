@@ -62,8 +62,9 @@ Descriptive comparison of pre-test to retention-test mean gain scores in the qua
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students taught with the Learning Together technique retained significantly more psychology knowledge on a delayed test than lecture-taught students](learning-together-greater-knowledge-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Both Jigsaw II and ICI groups improved from pre-test to post-test, indicating both benefited from computer-assisted instruction.](both-groups-improved-cai.md) — related
 - [Students taught physics with computer-assisted Jigsaw II cooperative learning scored significantly higher on the post-test than students taught with individualized computer instruction](caj2-achievement-gains-over-ici.md) — related
 - [Jigsaw cooperative learning produces greater knowledge retention than lecture-based teaching in delayed testing](jigsaw-greater-retention-vietnam-mae.md) — related

@@ -43,8 +43,9 @@ Post-course perception survey compared across tutor conditions using Kruskal–W
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Positive LLM tutor perceptions do not necessarily translate to learning gains, creating an over-reliance risk](llm-scaffolding-over-reliance-paradox.md) — the general claim this finding bears on, with the studies behind it
 - [By session 3, SG-tutor students achieved significantly greater pre-to-post learning gains than PR-tutor students despite lower pre-test scores](sg-greater-learning-gains-session3.md) — related
 - [Students like problem solving more than erroneous examples and find its interface easier, though it yields weaker delayed learning](liking-is-not-learning-decimals-tutor.md) — related
 - [SG-tutor students initially showed significantly lower task performance than PR-tutor students in session 1, with no condition differences in sessions 2 and 3](sg-lower-initial-task-performance.md) — related

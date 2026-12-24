@@ -44,10 +44,11 @@ Paired samples t-test within the posttest of the same case study, comparing thre
 
 ## Discussion
 
-
 ## Learner Variables
 - [Domain Context](../learner-variables/domain-context.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [The review reports that simulation games support near transfer of knowledge but evidence for long-term or far transfer is less robust](simulation-near-transfer-robust-far-transfer-weak.md) — the general claim this finding bears on, with the studies behind it
 - [Ninth graders scored much higher on game-related force and motion questions after a lesson built around the game Newton's Race than before it](embedded-newtons-race-lesson-large-learning-gain.md) — related
 - [After playing Newton's Race, players scored lower on questions about different situations than on paired questions about game-like situations](newtons-race-transfer-limited-to-game-like-situations.md) — reports the opposite

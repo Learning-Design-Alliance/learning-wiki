@@ -1,0 +1,889 @@
+# Heidig, Beege, Rey & Schneider (2024): lecture videos with or without a visible
+# instructor, three small field experiments in German university courses, in one record.
+#
+# Each study's arms and comparisons carry the prefix s1-, s2- or s3-; nothing is pooled across
+# studies, because the article pools nothing. The evidence base is therefore counted in studies.
+#
+# The article does not say whether its t-tests are one- or two-sided. Its p-values are recorded as
+# printed. This matters for the Study 1 social presence result, printed as t(16) = 1.80, p = .045:
+# t(16) = 1.80 is below the two-sided .05 critical value, so the p-value looks one-sided.
+
+schema_version: 2
+study:
+  key: heidig-2024
+  citation: 'Heidig, S., Beege, M., Rey, G. D., & Schneider, S. (2024). Instructor presence in instructional videos
+    in higher education: three field experiments in university courses. Educational Technology Research and Development,
+    72(6), 3047-3074.'
+  doi: 10.1007/s11423-024-10391-9
+  design:
+    family: randomized-controlled-trial
+    design_detail: Three small online field experiments (the authors' term), students randomly assigned to a lecture
+      video with or without a visible instructor. Study 1, called exploratory, and Study 3 have two groups; Study
+      2 is a 2 x 2 with a second, non-randomised factor (video embedded in the student's course or not). Analysed
+      by t-tests (Studies 1 and 3) and two-factor ANOVAs (Study 2).
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: human-embodiment-video-presence-effects
+  bearing: supports
+  anchor: heidig-et-al-2024
+- claim: visible-instructor-social-presence-study1
+  bearing: supports
+  anchor: steffi-heidig-2024
+- claim: visible-instructor-wellbeing-study3
+  bearing: supports
+  anchor: steffi-heidig-2024
+evidence_base:
+  unit: studies
+  size:
+    value: 3
+    unit: studies
+  additional_sizes:
+  - value: 18
+    unit: participants
+    note: Study 1, of 28 enrolled in the course
+  - value: 53
+    unit: participants
+    note: 'Study 2: 29 enrolled in the course and 24 from other social science programmes'
+  - value: 38
+    unit: participants
+    note: Study 3
+  population:
+    description: 'Students at German universities. Study 1: psychology majors at a university of applied sciences
+      (15 female, 3 male). Study 2: psychology majors and other social science students at a university of applied
+      sciences (47 female, 4 male, 2 diverse). Study 3: media communication majors at another university (29 female,
+      8 male, 1 diverse).'
+    age_or_stage: University students; mean age 22.4 years (SD 2.91) in Study 1, 21.8 (SD 3.81) in Study 2 and 21.53
+      (SD 3.51) in Study 3. Printed per study only, so no single age figure is recorded.
+  context:
+    setting: Online surveys with the lecture video inside 14-week lecture courses. Study 1 ran in a fully online
+      semester during the COVID-19 pandemic, Studies 2 and 3 in the following, predominantly face-to-face semester.
+      Participation in Study 1 was voluntary.
+  arms:
+  - id: s1-visible
+    description: 'Study 1: 34-minute social psychology lecture video on group conflicts, slides with audio explanation,
+      plus the synchronized video of the instructor (head only, lower right corner, always visible).'
+    size:
+      value: 10
+      unit: participants
+    elements:
+    - term: visible instructor (video of the lecturer beside the slides)
+    dose:
+      amount: 34
+      unit: minutes of video, system-paced
+      detail: watched once online
+    delivery:
+      grouping: individual
+      role: core-curriculum
+      basis: inferred
+  - id: s1-not-visible
+    description: 'Study 1: The same slides and audio explanation without the instructor''s video.'
+    size:
+      value: 8
+      unit: participants
+    dose:
+      amount: 34
+      unit: minutes of video, system-paced
+      detail: watched once online
+    delivery:
+      grouping: individual
+      role: core-curriculum
+      basis: inferred
+  - id: s2-embedded-visible
+    description: 'Study 2: the Study 1 video with visible instructor, watched as part of the students'' own exam-relevant
+      course by a lecturer they knew.'
+    size:
+      value: 12
+      unit: participants
+    elements:
+    - term: visible instructor (video of the lecturer beside the slides)
+    dose:
+      amount: 34
+      unit: minutes of video, system-paced
+      detail: watched once online
+    delivery:
+      grouping: individual
+      role: core-curriculum
+      basis: inferred
+  - id: s2-embedded-not-visible
+    description: 'Study 2: the same video without the instructor, embedded in the students'' course.'
+    size:
+      value: 17
+      unit: participants
+    dose:
+      amount: 34
+      unit: minutes of video, system-paced
+      detail: watched once online
+    delivery:
+      grouping: individual
+      role: core-curriculum
+      basis: inferred
+  - id: s2-not-embedded-visible
+    description: 'Study 2: the video with visible instructor, watched as a stand-alone video by students not enrolled
+      in the course, who did not know the lecturer.'
+    size:
+      value: 12
+      unit: participants
+    elements:
+    - term: visible instructor (video of the lecturer beside the slides)
+    dose:
+      amount: 34
+      unit: minutes of video, system-paced
+      detail: watched once online
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: s2-not-embedded-not-visible
+    description: 'Study 2: the video without the instructor, as a stand-alone video.'
+    size:
+      value: 12
+      unit: participants
+    dose:
+      amount: 34
+      unit: minutes of video, system-paced
+      detail: watched once online
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: s3-visible
+    description: 'Study 3: 48-minute lecture video on design recommendations for multimedia learning, slides and
+      audio with the instructor integrated by green screen (head only, lower right corner).'
+    size:
+      value: 21
+      unit: participants
+    elements:
+    - term: visible instructor (video of the lecturer beside the slides)
+    dose:
+      amount: 48
+      unit: minutes of video, system-paced
+      detail: watched once online
+    delivery:
+      grouping: individual
+      role: core-curriculum
+      basis: inferred
+  - id: s3-not-visible
+    description: 'Study 3: the same slides and audio without the instructor''s video.'
+    size:
+      value: 17
+      unit: participants
+    dose:
+      amount: 48
+      unit: minutes of video, system-paced
+      detail: watched once online
+    delivery:
+      grouping: individual
+      role: core-curriculum
+      basis: inferred
+comparisons:
+- id: s1-visible-vs-not
+  kind: between-groups
+  index_arm: s1-visible
+  reference_arm: s1-not-visible
+  description: 'Study 1: visible against no visible instructor.'
+- id: s2-visible-vs-not
+  kind: between-groups
+  index_arm:
+  - s2-embedded-visible
+  - s2-not-embedded-visible
+  reference_arm:
+  - s2-embedded-not-visible
+  - s2-not-embedded-not-visible
+  description: 'Study 2: main effect of instructor presence across both learning settings.'
+- id: s2-embedded-vs-not
+  kind: between-groups
+  index_arm:
+  - s2-embedded-visible
+  - s2-embedded-not-visible
+  reference_arm:
+  - s2-not-embedded-visible
+  - s2-not-embedded-not-visible
+  description: 'Study 2: main effect of learning setting, a comparison of two existing student groups.'
+- id: s3-visible-vs-not
+  kind: between-groups
+  index_arm: s3-visible
+  reference_arm: s3-not-visible
+  description: 'Study 3: visible against no visible instructor.'
+- id: s3-scoring
+  kind: none
+  description: 'Study 3: agreement between the two raters of the open-ended answers; no contrast between arms.'
+observations:
+- id: s1-social-presence
+  sample:
+    value: 18
+    unit: participants
+  comparison_ref: s1-visible-vs-not
+  outcome:
+    construct: Perceived social presence of the instructor
+    source_language: social presence
+    measure: Eight contrasting adjectives on a semantic differential, adopted from Gunawardena and Zittle (1997)
+    scale: 1 to 7
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, in the same online session
+  result:
+    measure_type: cohens_d
+    estimate: 0.85
+    p_value: '.045'
+    statistic: t(16) = 1.80
+    descriptives: visible instructor 5.46 (SD 0.63) vs no visible instructor 4.83 (SD 0.87)
+    interpretation: Described by the authors as a large effect
+    note: The article does not say whether its t-tests were one- or two-sided; the p-value is as printed. No interval
+      is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: They showed a significant difference for social presence (t (16) = 1.80, p = .045) with a large
+    effect size (d = 0.85)
+  source_location: Study 1, Affective post-test measures, pp. 3058-3059; means from Table 4
+- id: s1-well-being
+  sample:
+    value: 18
+    unit: participants
+  comparison_ref: s1-visible-vs-not
+  outcome:
+    construct: Well-being during the lecture
+    source_language: well-being
+    measure: 'One self-rating item: How comfortable did you feel during the lecture?'
+    scale: 1 to 7
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, in the same online session
+  result:
+    measure_type: cohens_d
+    estimate: 0.79
+    p_value: '.057'
+    statistic: t(16) = 1.67
+    descriptives: visible instructor 5.60 (SD 1.58) vs no visible instructor 4.63 (SD 0.52)
+    interpretation: Not significant; the authors later call it a trend
+    note: The article does not say whether its t-tests were one- or two-sided; the p-value is as printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: well-being (t (16) = 1.67, p = .057, d = .79)
+  source_location: Study 1, Affective post-test measures, pp. 3058-3059; means from Table 4
+- id: s1-motivation
+  sample:
+    value: 18
+    unit: participants
+  comparison_ref: s1-visible-vs-not
+  outcome:
+    construct: Motivation after the video
+    source_language: current motivation
+    measure: Six self-rating items, related to flow
+    scale: 1 to 7
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, in the same online session
+  result:
+    measure_type: cohens_d
+    estimate: 0.5
+    p_value: '.16'
+    statistic: t(16) = 1.05
+    descriptives: visible instructor 4.83 (SD 1.07) vs no visible instructor 4.38 (SD 0.69)
+    interpretation: Not significant
+    note: The article does not say whether its t-tests were one- or two-sided; the p-value is as printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: current moti- vation (t (16) = 1.05, p = .16, d = 0.50)
+  source_location: Study 1, Affective post-test measures, pp. 3058-3059; means from Table 4
+- id: s1-retention
+  sample:
+    value: 18
+    unit: participants
+  comparison_ref: s1-visible-vs-not
+  outcome:
+    construct: Retention of the lecture content
+    source_language: retention
+    measure: Eight single-select and five multiple-select multiple-choice questions
+    scale: 0 to 20 points
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, in the same online session
+  result:
+    measure_type: cohens_d
+    estimate: 0.65
+    p_value: '.10'
+    statistic: t(16) = 1.36
+    descriptives: visible instructor 16.5 (SD 1.27) vs no visible instructor 15.5 (SD 1.85)
+    interpretation: Not significant
+    note: The article does not say whether its t-tests were one- or two-sided; the p-value is as printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The t-test conducted revealed no significant difference between the experimental conditions (t (16)
+    = 1.36, p = .10, d = 0.65)
+  source_location: Study 1, Cognitive post-test measures, p. 3059; SDs from Table 4
+- id: s1-extraneous-load
+  sample:
+    value: 18
+    unit: participants
+  comparison_ref: s1-visible-vs-not
+  outcome:
+    construct: Extraneous cognitive load
+    source_language: extraneous processing
+    measure: Three self-rating items (Klepsch et al., 2017)
+    scale: 1 to 7
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, in the same online session
+  result:
+    measure_type: other
+    statistic: t(16) = -0.07
+    p_value: '.94'
+    descriptives: visible instructor 1.97 (SD 1.14) vs no visible instructor 2.00 (SD 0.76)
+    interpretation: Not significant
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the subjective ratings of extraneous processing did not dif- fer significantly between the experimental
+    groups (t (16) = − 0.07, p = .94)
+  source_location: Study 1, Cognitive post-test measures, p. 3059; SDs from Table 4
+- id: s2-social-presence
+  sample:
+    value: 53
+    unit: participants
+  comparison_ref: s2-visible-vs-not
+  outcome:
+    construct: Perceived social presence of the instructor
+    source_language: social presence
+    measure: Eight contrasting adjectives on a semantic differential, adopted from Gunawardena and Zittle (1997)
+    scale: 1 to 7
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, in the same online session
+  result:
+    measure_type: other
+    statistic: F(1, 49) = 1.04
+    p_value: '.31'
+    model: Two-factor ANOVA, instructor presence by learning setting; main effect of instructor presence
+    descriptives: embedded/visible 5.25 (SD 0.70); embedded/not visible 4.81 (SD 0.90); not embedded/visible 5.02
+      (SD 1.01); not embedded/not visible 4.96 (SD 0.90)
+    interpretation: Not significant
+  moderators:
+    reported:
+    - variable: Learning setting (video embedded in the course or not)
+      relationship: No interaction with instructor presence
+      source_quote: no interaction between learning setting and instructor presence (F(1, 49) = .59, p = .45)
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: no main effect of instructor presence (F(1, 49) = 1.04, p = .31)
+  source_location: Study 2, Affective post-test measures, p. 3063; means from Table 5
+- id: s2-well-being
+  sample:
+    value: 53
+    unit: participants
+  comparison_ref: s2-visible-vs-not
+  outcome:
+    construct: Well-being during the lecture
+    source_language: well-being
+    measure: 'One self-rating item: How comfortable did you feel during the lecture?'
+    scale: 1 to 7
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, in the same online session
+  result:
+    measure_type: other
+    statistic: F(1, 49) = 0.59
+    p_value: '.45'
+    model: Two-factor ANOVA, instructor presence by learning setting; main effect of instructor presence
+    descriptives: embedded/visible 4.92 (SD 1.24); embedded/not visible 4.88 (SD 1.22); not embedded/visible 4.92
+      (SD 1.56); not embedded/not visible 5.50 (SD 1.09)
+    interpretation: Not significant
+  moderators:
+    reported:
+    - variable: Learning setting (video embedded in the course or not)
+      relationship: No interaction with instructor presence
+      source_quote: no interaction effect (F(1, 49) = 0.75, p = .39)
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: instructor presence (F(1, 49) = 0.59, p = .45) and no interaction effect (F(1, 49) = 0.75, p = .39)
+  source_location: Study 2, Affective post-test measures, p. 3063; means from Table 5
+- id: s2-motivation
+  sample:
+    value: 53
+    unit: participants
+  comparison_ref: s2-visible-vs-not
+  outcome:
+    construct: Motivation after the video
+    source_language: intrinsic motivation
+    measure: Seven self-rating items (Isen and Reeve, 2005)
+    scale: 1 to 7
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, in the same online session
+  result:
+    measure_type: other
+    statistic: F(1, 49) = 0.45
+    p_value: '.51'
+    model: Two-factor ANOVA, instructor presence by learning setting; main effect of instructor presence
+    descriptives: embedded/visible 5.25 (SD 0.88); embedded/not visible 4.95 (SD 0.93); not embedded/visible 4.75
+      (SD 1.06); not embedded/not visible 4.68 (SD 1.02)
+    interpretation: Not significant
+  moderators:
+    reported:
+    - variable: Learning setting (video embedded in the course or not)
+      relationship: No interaction with instructor presence
+      source_quote: no interaction between learning setting and instructor pres- ence (F(1, 49) = 0.16, p = .69)
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: instructor presence (F(1, 49) = 0.45, p = .51)
+  source_location: Study 2, Affective post-test measures, p. 3063; means from Table 5
+- id: s2-extraneous-load
+  sample:
+    value: 53
+    unit: participants
+  comparison_ref: s2-visible-vs-not
+  outcome:
+    construct: Extraneous cognitive load
+    source_language: extraneous processing
+    measure: Three self-rating items (Klepsch et al., 2017)
+    scale: 1 to 7
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, in the same online session
+  result:
+    measure_type: other
+    statistic: F(1,49) = 0.33
+    p_value: '.57'
+    model: Two-factor ANOVA, instructor presence by learning setting; main effect of instructor presence
+    descriptives: embedded/visible 2.75 (SD 1.27); embedded/not visible 3.53 (SD 1.20); not embedded/visible 3.42
+      (SD 1.73); not embedded/not visible 3.08 (SD 1.42)
+    interpretation: Not significant
+  moderators:
+    reported:
+    - variable: Learning setting (video embedded in the course or not)
+      relationship: No significant interaction with instructor presence (partial eta squared 0.04)
+      source_quote: no interaction between learning setting and instructor presence (F(1,49) = 2.05, p = .16, ηp
+        2 = 0.04)
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: instructor presence (F(1,49) = 0.33, p = .57)
+  source_location: Study 2, Cognitive post-test measures, p. 3063; means from Table 5
+- id: s2-retention
+  sample:
+    value: 53
+    unit: participants
+  comparison_ref: s2-visible-vs-not
+  outcome:
+    construct: Retention of the lecture content
+    source_language: retention
+    measure: Five single-select and three multiple-select multiple-choice questions
+    scale: 0 to 12 points
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, in the same online session
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.04
+    statistic: F(1,49) = 1.96
+    p_value: '.17'
+    model: Two-factor ANOVA, instructor presence by learning setting; main effect of instructor presence
+    descriptives: embedded/visible 9.67 (SD 1.56); embedded/not visible 8.24 (SD 2.08); not embedded/visible 8.25
+      (SD 1.86); not embedded/not visible 8.00 (SD 2.89)
+    interpretation: Not significant
+  moderators:
+    reported:
+    - variable: Learning setting (video embedded in the course or not)
+      relationship: No interaction with instructor presence
+      source_quote: no interaction effect (F(1,49) = 0.98, p = .33)
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: no main effect of instructor presence (F(1,49) = 1.96, p = .17, ηp 2 = 0.04)
+  source_location: Study 2, Cognitive post-test measures, p. 3063; means from Table 5
+- id: s2-transfer
+  sample:
+    value: 53
+    unit: participants
+  comparison_ref: s2-visible-vs-not
+  outcome:
+    construct: Transfer of the lecture content
+    source_language: transfer performance
+    measure: Four single-select and three multiple-select multiple-choice questions
+    scale: 0 to 11 points
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, in the same online session
+  result:
+    measure_type: other
+    statistic: F(1,49) = 0.68
+    p_value: '.41'
+    model: Two-factor ANOVA, instructor presence by learning setting; main effect of instructor presence
+    descriptives: embedded/visible 7.83 (SD 2.04); embedded/not visible 7.00 (SD 2.67); not embedded/visible 6.83
+      (SD 1.90); not embedded/not visible 6.67 (SD 1.72)
+    interpretation: Not significant
+  moderators:
+    reported:
+    - variable: Learning setting (video embedded in the course or not)
+      relationship: No interaction with instructor presence
+      source_quote: no interaction effect (F(1,49) = 0.30, p = .58)
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: no main effect of instruc- tor presence (F(1,49) = 0.68, p = .41)
+  source_location: Study 2, Cognitive post-test measures, p. 3063; means from Table 5
+- id: s2-retention-learning-setting
+  sample:
+    value: 53
+    unit: participants
+  comparison_ref: s2-embedded-vs-not
+  outcome:
+    construct: Retention of the lecture content
+    source_language: retention
+    measure: Five single-select and three multiple-select multiple-choice questions
+    scale: 0 to 12 points
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, in the same online session
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.04
+    statistic: F(1,49) = 1.92
+    p_value: '.17'
+    model: Two-factor ANOVA, instructor presence by learning setting; main effect of learning setting
+    descriptives: embedded/visible 9.67 (SD 1.56); embedded/not visible 8.24 (SD 2.08); not embedded/visible 8.25
+      (SD 1.86); not embedded/not visible 8.00 (SD 2.89)
+    interpretation: Not significant
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: 'Learning setting was not randomised: embedded students were psychology majors enrolled in
+    the course, the others came from other programmes in the same faculty and did not know the instructor.'
+  source_quote: no main effect of learning setting (F(1,49) = 1.92, p = .17, ηp 2 = 0.04)
+  source_location: Study 2, Cognitive post-test measures, p. 3063; means from Table 5
+- id: s3-social-presence
+  sample:
+    value: 38
+    unit: participants
+  comparison_ref: s3-visible-vs-not
+  outcome:
+    construct: Perceived social presence of the instructor
+    source_language: social presence
+    measure: Eight contrasting adjectives on a semantic differential, adopted from Gunawardena and Zittle (1997)
+    scale: 1 to 7
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, in the same online session
+  result:
+    measure_type: cohens_d
+    estimate: 0.36
+    p_value: '.14'
+    statistic: t(36) = 1.10
+    descriptives: visible instructor 4.74 (SD 0.97) vs no visible instructor 4.38 (SD 1.07)
+    interpretation: Not significant
+    note: The article does not say whether its t-tests were one- or two-sided; the p-value is as printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: social presence (t (36) = 1.10, p = .14, d = 0.36)
+  source_location: Study 3, Affective post-test measures, p. 3067; means from Table 6
+- id: s3-well-being
+  sample:
+    value: 38
+    unit: participants
+  comparison_ref: s3-visible-vs-not
+  outcome:
+    construct: Well-being during the lecture
+    source_language: well-being
+    measure: 'One self-rating item: How comfortable did you feel during the lecture?'
+    scale: 1 to 7
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, in the same online session
+  result:
+    measure_type: cohens_d
+    estimate: 1.01
+    p_value: '.002'
+    statistic: t(36) = 3.11
+    descriptives: visible instructor 5.10 (SD 1.22) vs no visible instructor 3.88 (SD 1.17)
+    interpretation: Described by the authors as a large effect
+    note: The article does not say whether its t-tests were one- or two-sided; the p-value is as printed. No interval
+      is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: For well-being, the t-test showed a significant difference between the experimental groups (t (36)
+    = 3.11, p = .002) with a large effect size (d = 1.01).
+  source_location: Study 3, Affective post-test measures, p. 3067; means from Table 6
+- id: s3-motivation
+  sample:
+    value: 38
+    unit: participants
+  comparison_ref: s3-visible-vs-not
+  outcome:
+    construct: Motivation after the video
+    source_language: intrinsic motivation
+    measure: Seven self-rating items (Isen and Reeve, 2005)
+    scale: 1 to 7
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, in the same online session
+  result:
+    measure_type: other
+    statistic: t(36) = 0.15
+    p_value: '.44'
+    descriptives: visible instructor 4.01 (SD 1.11) vs no visible instructor 3.95 (SD 1.25)
+    interpretation: Not significant
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: intrinsic motivation (t (36) = 0.15, p = .44)
+  source_location: Study 3, Affective post-test measures, p. 3067; means from Table 6
+- id: s3-extraneous-load
+  sample:
+    value: 38
+    unit: participants
+  comparison_ref: s3-visible-vs-not
+  outcome:
+    construct: Extraneous cognitive load
+    source_language: extraneous processing
+    measure: Three self-rating items (Klepsch et al., 2017)
+    scale: 1 to 7
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, in the same online session
+  result:
+    measure_type: cohens_d
+    estimate: 0.57
+    p_value: '.088'
+    statistic: t(36) = -1.76
+    descriptives: visible instructor 2.35 (SD 1.08) vs no visible instructor 3.04 (SD 1.34)
+    interpretation: Not significant; the authors describe a trend toward lower extraneous load with a visible instructor
+    note: d is printed without a sign although t is negative; the visible-instructor group reported the lower load.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: no significant differences between the experimental conditions (t (36) = − 1.76, p = .088, d = 0.57)
+  source_location: Study 3, Cognitive post-test measures, p. 3067; means from Table 6
+- id: s3-retention
+  comparison_ref: s3-visible-vs-not
+  outcome:
+    construct: Retention of the lecture content
+    source_language: retention
+    measure: 13 multiple-choice questions and one open-ended question
+    scale: 0 to 64 points
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, in the same online session
+  result:
+    measure_type: other
+    statistic: t(35) = -0.29
+    p_value: '.39'
+    descriptives: visible instructor 46.48 (SD 4.93) vs no visible instructor 47.00 (SD 5.92)
+    interpretation: Not significant
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The t-test has 35 degrees of freedom and the article says one participant with exceptionally
+    high prior knowledge was excluded, but prints no analysed n for this test, so none is recorded.
+  source_quote: no significant difference between the experimental conditions in retention (t (35) = − 0.29, p =
+    .39)
+  source_location: Study 3, Cognitive post-test measures, p. 3067; means from Table 6
+- id: s3-transfer
+  comparison_ref: s3-visible-vs-not
+  outcome:
+    construct: Transfer of the lecture content
+    source_language: transfer performance
+    measure: Four multiple-choice and five open-ended questions
+    scale: 0 to 28 points
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediately after the video, in the same online session
+  result:
+    measure_type: other
+    statistic: t(35) = -0.36
+    p_value: '.36'
+    descriptives: visible instructor 16.14 (SD 3.81) vs no visible instructor 16.60 (SD 4.15)
+    interpretation: Not significant
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The t-test has 35 degrees of freedom and the article says one participant with exceptionally
+    high prior knowledge was excluded, but prints no analysed n for this test, so none is recorded.
+  source_quote: transfer performance (t (35) = − 0.36, p = .36)
+  source_location: Study 3, Cognitive post-test measures, p. 3067; means from Table 6
+- id: s3-scoring-reliability
+  comparison_ref: s3-scoring
+  outcome:
+    construct: Agreement of two raters scoring open-ended answers
+    source_language: interrater reliability
+    measure: Open-ended questions of the prior knowledge and learning tests
+    scale: intraclass correlation
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: scoring of the pretest and post-test answers
+  result:
+    measure_type: reliability
+    estimate: 0.89
+    ci_lower: 0.85
+    ci_upper: 0.92
+    interval_type: confidence
+    reliability:
+      statistic: icc
+      over: raters
+      form: mean rating (k = 2), absolute agreement, 2-way random effects model
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: The interrater reliability was ICC = 0.89 with 95% confidence interval = 0.85–0.92
+  source_location: Study 3, Measures, p. 3066
+not_yet_extracted:
+- 'Preference for videos with a visible instructor: 66.67% (Study 1), 76.6% (Study 2), 52.6% (Study 3); no difference
+  between conditions.'
+- Study 2 main effects of learning setting on social presence, motivation, well-being, extraneous load and transfer,
+  none significant.
+- Pretest means and tests; no significant baseline difference in any study.
+- Cronbach's alpha of the rating scales (0.74 to 0.91).

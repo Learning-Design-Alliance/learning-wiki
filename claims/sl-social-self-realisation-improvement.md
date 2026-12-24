@@ -45,6 +45,8 @@ Wilcoxon pretest–posttest comparison of the experimental group (n = 98) on the
 Problems in the article itself, found on checking this page against it: Table 3 prints d=0.512 for social self-realisation, but its own means and SDs (3.681, SD 0.29 to 4.267, SD 0.45) would give a d well above 1; the d may have been derived from the Wilcoxon Z.
 
 ## Related Claims
+
+- [Service-learning is reported to improve students' self-efficacy, self-esteem and social responsibility, but controlled school studies give mixed and often unreliable results](service-learning-improves-civic-and-personal-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Service-learning does not produce statistically significant changes in PETE students' academic self-efficacy](sl-academic-self-efficacy-no-significant-change.md) — related
 - [Service-learning produces a small but statistically significant global improvement in PETE students' Effective Personality](sl-global-ep-improvement.md) — a broader claim this one bears on
 - [Service-learning does not produce statistically significant changes in PETE students' self-esteem](sl-self-esteem-no-significant-change.md) — related

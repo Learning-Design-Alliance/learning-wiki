@@ -13,7 +13,7 @@ generated:
 # Exercise Breaks
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 40 claims (19 for, 18 mixed, 3 against) · 27 studies (10 causal, 8 quant-synthesis, 5 review, 2 design, 1 associational, 1 qualitative), `q1`–`q3` · 8 of 27 report an effect size · 37 claims rest on one study
+> **Evidence** · 39 claims (18 for, 18 mixed, 3 against) · 27 studies (10 causal, 8 quant-synthesis, 5 review, 2 design, 1 associational, 1 qualitative), `q1`–`q3` · 8 of 27 report an effect size · 36 claims rest on one study
 
 ## Description
 Exercise breaks are brief (typically 4–20 minute) episodes of moderate-to-vigorous physical activity — movement games, stretching, jumping, or walking — inserted between instructional segments. They function as attention-restoration and consolidation opportunities rather than as fitness interventions, though regular classroom physical activity also contributes to health outcomes.
@@ -77,7 +77,7 @@ Short aerobic activity reliably improves subsequent attention and on-task behavi
 - [Dose-response evidence suggests 10-minute active breaks, moderate intensity, and twice-daily frequency favour academic-related outcomes](../claims/active-break-dose-response-academic-outcomes.md) [+W]
 - [Acute on-task behaviour improvements from classroom-based physical activity may dissipate over time, with no chronic between-group difference in behaviour incidents](../claims/behaviour-gains-dissipate-chronic-follow-up.md) [~W]
 - [Chronic physical activity shows a medium positive effect on academic achievement while acute physical activity shows a null effect](../claims/chronic-pa-medium-acute-pa-null-effect.md) [~W]
-- [Classroom-based physical activity improves on-task behaviour and reduces off-task behaviour in primary school children (pooled SMD = 0.60)](../claims/classroom-physical-activity-improves-on-task-behaviour.md) [+W]
+- [Classroom-based physical activity improves on-task behaviour and reduces off-task behaviour in primary school children (pooled SMD = 0.60)](../claims/classroom-physical-activity-improves-attention.md) [+W]
 - [Acute PA before mathematics testing shows mixed effects: 10- and 20-min exercise breaks raised math scores but 5-min breaks did not, and pre-test PA sessions helped in two of four studies](../claims/acute-pa-timing-dose-math-performance.md) [~W]
 - [Whether PA itself causes the positive mathematics effects remains unclear, with engagement, attention from adults and innovative teaching proposed as alternative explanations](../claims/pa-math-causality-alternative-explanations.md) [~W]
 - [Concentration levels increased in all three in-class break intervention groups (BALANCE, CARDIO and MENTAL) after 5 weeks of daily 15-min sessions in primary school children](../claims/in-class-breaks-increase-concentration-all-formats.md) [+W] — attached 2026-11-05 from Leukel Christian et al. (2026), which proposed "Three classroom break intervention programs: BALANCE (balance training), CARDIO (aerobic/anaerobic circuit) and MENTAL (desk-based cognitive training)"; tests this page's relationship.

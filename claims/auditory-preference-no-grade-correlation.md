@@ -43,11 +43,12 @@ Observational comparison of average grades across strong, neutral, and low audit
 
 ## Discussion
 
-
 ## Learner Variables
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — predictor: learners reporting different styles differed here; not a test of matching instruction to style
 
 ## Related Claims
+
+- [Correlational meta-analyses of learning styles and achievement average r = 0.24 but do not test or support the matching hypothesis](learning-style-achievement-correlations-r24.md) — the general claim this finding bears on, with the studies behind it
 - [Science achievements correlated significantly and positively with preferences for visual, auditory, and agency-support means, but not sensorimotor means, with low coefficients](achievement-correlates-visual-auditory-agency-preferences.md) — reports the opposite
 - [In hierarchical regression, gender and LD status contributed 6.4% to science achievements, and auditory learning preference contributed a further significant 3.1% beyond them](auditory-preference-predicts-achievement-beyond-gender-ld.md) — reports the opposite
 - [Learning style preference for individual, group, or team environments shows little difference in final physics course grade in either SCALE-UP or traditional sections](lsp-social-preference-no-grade-correlation.md) — related

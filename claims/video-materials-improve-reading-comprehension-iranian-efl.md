@@ -43,8 +43,9 @@ Quasi-experiment with 30 male high-school learners in Chabahar, Iran, split into
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Replacing existing teaching with video produces small improvements in student learning in higher education (g = 0.28)](video-replacement-small-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [The video-instructed experimental group improved significantly from pre-test to post-test](experimental-group-significant-pre-post-reading-gain.md) — related
 - [Authentic-video instruction produced significantly higher post-test prosodic ability than traditional instruction for Iranian intermediate EFL learners](authentic-videos-improve-prosodic-ability.md) — related
 - [Reciprocal teaching improves reading comprehension of intermediate Iranian EFL learners more than conventional reading instruction](rtp-improves-reading-comprehension-iranian-efl.md) — related

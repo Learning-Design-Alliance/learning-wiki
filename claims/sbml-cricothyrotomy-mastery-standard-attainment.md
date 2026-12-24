@@ -62,8 +62,9 @@ Posttest attempt counts among the 37 learners: "Twenty-eight out of 37 (76%) lea
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Proficiency-based training, including mastery learning, is effective for achieving competence in neuraxial access](proficiency-based-training-effective-neuraxial-competence.md) — the general claim this finding bears on, with the studies behind it
 - [In one uncontrolled pretest–posttest study, simulated cricothyrotomy checklist scores rose from a 70% median at pretest to 100% at posttest](sbml-cricothyrotomy-checklist-improvement.md) — related
 - [In one single-group pre-post study, all participating hospitalists reached the minimum passing standard immediately after one-on-one 60-minute SBML](sbml-immediate-mastery-hospitalists.md) — related
 - [Most credentialed hospitalists fail to meet minimum passing standards on LP and AP simulators at baseline](hospitalists-low-baseline-procedural-competence.md) — related

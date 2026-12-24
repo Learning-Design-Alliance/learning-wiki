@@ -43,8 +43,9 @@ Observational study (propensity score optimal full matching within schools) of 2
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AHS is frequently positively associated with academic performance among preservice teachers, but one study found a negative association explained by help-abuse](ahs-academic-performance-mixed-pst.md) — the general claim this finding bears on, with the studies behind it
 - [Mediation analysis estimates that hint availability lowers the CTA1 treatment effect, with an average indirect effect of -0.04 standard deviations](mediation-indirect-hint-effect-negative.md) — related
 - [The estimated direct effect of CTA1 assignment holding hint usage at control levels is 0.18 standard deviations when covariate-adjusted, with confidence intervals crossing zero](mediation-direct-effect-cta1.md) — related
 - [Principal stratification finds students with higher latent hint-requesting proclivity may have experienced larger CTA1 treatment effects, contradicting the other two analyses](principal-stratification-hint-proclivity-larger-effects.md) — reports the opposite

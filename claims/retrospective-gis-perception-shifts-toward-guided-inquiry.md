@@ -62,8 +62,9 @@ Table 4 of the retrospective GIS survey with 14 teachers prints for the value-of
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reviewed studies describe teachers in mathematics learning communities giving students more of the talk and gaining insight into students' mathematical thinking](plc-participation-changes-teacher-norms-understanding-practice.md) — the general claim this finding bears on, with the studies behind it
 - [Case study: a novice out-of-field teacher's shift in perceptions within the CoP led to a first guided-inquiry exoplanet lab she intends to repeat.](dawn-case-first-guided-inquiry-exoplanet-lab.md) — a narrower finding that bears on this claim
 - [In feedback on a guided-inquiry simulation lesson, one student comment called the worksheet insufficiently thought-provoking and another called the data exchange troublesome](students-criticize-inquiry-worksheets-low-thinking.md) — related
 - [Retrospective self-efficacy survey shows gains in instructional decision-making and higher-order thinking constructs after joining the CoP](tebs-self-efficacy-gains-after-cop-joining.md) — related

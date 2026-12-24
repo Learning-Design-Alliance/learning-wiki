@@ -47,6 +47,8 @@ Final assessment scores compared between the 2019 (control) and 2020 (experiment
 Problems in the article itself, found on checking this page against it: Table 2 prints an early departure rate of 11.1% as 6/72, which is 8.3% (11.1% is 8/72), and its chi-square values do not reproduce from the printed counts. The abstract attaches d = 0.89, a satisfaction item, to communication skills.
 
 ## Related Claims
+
+- [The review reports that role-playing exercises significantly enhanced students' 21st-century skills including communication, collaboration, and critical thinking](role-play-enhances-21st-century-skills.md) — the general claim this finding bears on, with the studies behind it
 - [International medical students receiving peer role-play and peer assessment report significantly higher course satisfaction across all measured dimensions than students in traditional collaborative group learning](peer-roleplay-higher-course-satisfaction-gynecology.md) — related
 - [Narrative medicine education improves residents' humanistic care ability and doctor-patient communication compared with lecture-based learning](narrative-medicine-improves-care-and-communication.md) — related
 - [Case-based learning combined with multidisciplinary team teaching yields superior OSCE clinical skills scores, particularly in treatment planning and doctor-patient communication, but not in physical examination.](cbl-mdt-superior-osce-clinical-skills-treatment-planning-communication.md) — related

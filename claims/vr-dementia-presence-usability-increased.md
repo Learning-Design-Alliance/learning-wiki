@@ -64,5 +64,7 @@ Simplified SUS (5-point, rescaled 0–100) and SEQ (7-point) administered after 
 Problems in the article itself, found on checking this page against it: Printed statistics conflict: r(6) = 0.534 cannot have p = 0.001, nor r(6) = 0.118 p = 0.069, at 6 degrees of freedom; and the test values for the two exercises in the text are swapped or differ from Tables 2 and 4.
 
 ## Related Claims
+
+- [Students rated a user-centred redesign prototype of a university information system about 6 points more usable than the current system, though still below the acceptable level](ucd-redesign-significant-sus-improvement-ais.md) — the general claim this finding bears on, with the studies behind it
 - [Patients completed the exercises more quickly in later prototypes, with the largest drop when body trackers replaced controllers and a further drop when visual feedback was added](vr-dementia-exercise-time-decreased.md) — related
 - [Task performance on the seated exercises improved across the three VR prototypes as interactions were simplified and visual feedback added](vr-dementia-task-performance-improved.md) — related

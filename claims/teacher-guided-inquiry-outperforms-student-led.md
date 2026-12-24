@@ -64,7 +64,7 @@ This synthesis analyzed 138 studies conducted between 1984 and 2002 addressing t
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*If inquiry or discovery is chosen, how much should the teacher or system guide it?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **13 distinct studies** (6 quant-synthesis, 5 causal, 1 theoretical, 1 review), `q2`–`q4`, 8 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*If inquiry or discovery is chosen, how much should the teacher or system guide it?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **19 distinct studies** (6 quant-synthesis, 6 causal, 3 qualitative, 2 review, 1 theoretical, 1 design), `q1`–`q4`, 10 of 19 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -81,6 +81,12 @@ This synthesis analyzed 138 studies conducted between 1984 and 2002 addressing t
 | Sao Pedro et al. 2014 | q3 · causal · r2 | i? | [Guidance during inquiry learning produces a medium-to-large improvement in learners' use o](guidance-improves-inquiry-learning-activities.md) (supports) |
 | [Manu Kapur 2016](https://doi.org/10.1080/00461520.2016.1155457) | q2 · theoretical · r3 | i? | [Guided discovery outperformed both unguided discovery and direct instruction in classic st](guided-discovery-outperformed-both-extremes.md) (qualifies) |
 | [Hansol Lee 2026](https://doi.org/10.1186/s40561-026-00461-1) | q2 · review · r3 | i? | [More teacher support in AI-based instruction is not always better; a review found support ](teacher-support-benefits-conditional-on-autonomy-balance.md) (qualifies) |
+| [Ganajová M 2025](https://doi.org/10.3389/feduc.2025.1708139) | q2 · review · r2 | i? | [Guided inquiry-based teaching yields greater cognitive and affective benefits than complet](guided-inquiry-outperforms-open-inquiry-review.md) (supports) |
+| [Siswa van Riesen 2018](https://doi.org/10.1007/s11423-017-9568-4) | q3 · causal · r2 | i1 | [Low prior knowledge learners gained significantly more conceptual knowledge with the Exper](edt-benefits-low-prior-knowledge-learners.md) (qualifies) |
+| [Schwarz et al. 2024](https://doi.org/10.1080/10508406.2024.2344809) | q2 · qualitative · r2 | i? | [Subtle teacher guidance, not imposition, enables interdisciplinary integration in small-gr](subtle-teacher-guidance-not-imposition-enables-interdisciplinary-integration.md) (qualifies) |
+| [Krange 2008](https://doi.org/10.1007/s11412-007-9030-4) | q2 · design · r2 | i? | [One student asked for a disciplinary explanation twelve times during a 53-minute problem-s](twelve-unanswered-conceptual-questions.md) (supports) |
+| [Wisittanawat & Lehrer 2024](https://doi.org/10.1080/07370008.2024.2397969) | q2 · qualitative · r2 | i1 | [Dialogic teacher support cultivates all four aspects of statistical modeling practice over](dialogic-teacher-support-cultivates-statistical-modeling-practice.md) (supports) |
+| [Trninic 2018](https://doi.org/10.1007/s11251-017-9443-z) | q1 · qualitative · r? | i? | [In a taiji teaching case, directed repetition of a movement led up to a student's own disc](martial-arts-instruction-case-practice-discovery.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -130,7 +136,7 @@ This synthesis analyzed 138 studies conducted between 1984 and 2002 addressing t
 - [Guidance increases the effectiveness of inquiry-based learning, and all six guidance types were equally effective](guidance-boosts-inquiry-half-sd.md) — related
 - [Instructional approaches that include inquiry learning are more effective than direct instruction for acquiring conceptual knowledge, per the review's synthesis of meta-analyses](inquiry-more-effective-than-direct-conceptual-knowledge.md) — related
 - [A review of PISA 2015 analyses reports that science scores rise with inquiry activities only up to a point and most where inquiry goes with direct instruction, but in six English-speaking countries the overall relation was negative](pisa-curvilinear-inquiry-achievement.md) — related
-- [Well-controlled comparison studies show clear advantages of inquiry-based instruction over direct instruction for science conceptual learning](controlled-studies-advantage-guided-inquiry-over-direct-instruction.md) — related
+- [In one research synthesis, 55% of 42 science studies comparing levels of inquiry found a significant advantage for more inquiry-based instruction, and one (2%) favoured less](controlled-studies-advantage-guided-inquiry-over-direct-instruction.md) — related
 - [Controlled studies comparing exploration-based investigation with explicit instruction overwhelmingly favor explicit instruction for science content learning](controlled-studies-favor-explicit-instruction-over-inquiry.md) — related
 - [In an analysis of PISA 2015, highly student-driven inquiry, especially investigation activities, was the dimension of inquiry least often associated with high science achievement](student-led-inquiry-least-effective-instructional-element.md) — related
 - [Scaffolding effectiveness depends on knowledge base: high-guidance scaffolding suits less advanced learners, high-self-regulation scaffolding suits advanced learners](scaffolding-guidance-self-regulation-moderated-by-knowledge-base.md) — related

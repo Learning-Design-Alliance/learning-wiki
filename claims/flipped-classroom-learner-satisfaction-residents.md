@@ -63,8 +63,9 @@ Learner-group subgroup analysis for satisfaction (Fig. 6B): undergraduates SMD =
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students in the SCL group report greater satisfaction than those in the LBL group](scl-greater-student-satisfaction.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped classrooms are associated with improved case analysis/problem-solving ability in medical education (pooled SMD = 1.50), though statistical significance was not retained in all leave-one-out analyses](flipped-classroom-case-analysis-problem-solving.md) — related
 - [Heterogeneity across flipped-classroom studies was consistently high (I² > 90%) and was largely not explained by prespecified subgroup analyses, indicating context-dependent effects](flipped-classroom-high-heterogeneity-context-dependent.md) — a broader claim this one bears on
 - [Undergraduate health professional students report more positive satisfaction with flipped class learning than with traditional class learning (SMD = 0.48), at low certainty](flipped-classroom-student-satisfaction-positive.md) — related

@@ -62,8 +62,9 @@ Robustness checks in the Results section replicate the hierarchical models using
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In asynchronous online courses, students who interacted more often had higher posttest scores or grades, though not in every case](interaction-quantity-correlates-posttest-online-groups.md) — the general claim this finding bears on, with the studies behind it
 - [Low high-school GPA first-year students are exposed to more content-intensive forum posts, and exposure to high content-intensity posts yields the strongest node-degree–GPA relation](content-intensive-exposure-disadvantaged-students.md) — related
 - [Greater forum co-participation does not benefit the academic performance of third-year students enrolled before 2018 who are repeating subjects](forum-node-degree-null-overdue-subjects.md) — related
 - [Access to redundant information in forums shows divergent validity: clustering in close groups has a small negative effect on GPA, and Burt's constraint has no significant effect](redundant-information-centrality-divergent-validity.md) — related

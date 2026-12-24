@@ -29,7 +29,7 @@ The article structures its synthesis around Mayer's evidence-based research fram
 - [Theoretically augmented game designs produce better learning outcomes than standard game versions (g = 0.34), with enhanced scaffolding designs showing g = 0.41](../claims/value-added-augmented-designs-benefit-learning.md) [+W]
 - [Adding a narrative theme to the Cache 17 game did not improve transfer posttest performance](../claims/narrative-theme-cache17-no-transfer-gain.md) [~W]
 - [Digital game conditions produce significantly better learning outcomes than nongame conditions (g = 0.33) in media comparisons](../claims/digital-games-outperform-nongame-media-comparisons.md) [+W]
-- [Multi-session game conditions outperform nongame conditions while single-session games do not, though total play duration shows no association with effect size](../claims/multiple-sessions-benefit-single-session-null.md) [~W]
+- [Multi-session game conditions outperform nongame conditions while single-session games do not, though total play duration shows no association with effect size](../claims/multiple-sessions-moderator-games.md) [~W]
 - [Game benefits are similar in magnitude for cognitive and intrapersonal outcomes, while the single interpersonal outcome was not significant](../claims/cognitive-intrapersonal-similar-interpersonal-null.md) [~W]
 
 ## Related Research Methods

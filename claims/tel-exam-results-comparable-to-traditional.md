@@ -43,8 +43,9 @@ Multiple-choice exam held two weeks after the course, 20 questions with 12 neede
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Online training and taught lectures showed no significant difference in knowledge or practical skills among licensed health professionals, on very low quality evidence](online-vs-lecture-no-difference-hcp.md) — the general claim this finding bears on, with the studies behind it
 - [Students in the technology-enhanced learning group are significantly less confident in passing the exam than traditional-group students, despite equal results](tel-group-lower-exam-confidence.md) — related
 - [Combining spaced education with face-to-face lectures levels learning-style-related differences in examination results](spaced-education-levels-learning-style-exam-correlations.md) — related
 - [Online and classroom PBL statistics students achieved similar examination results, with no meaningful difference between groups](online-pbl-statistics-similar-exam-outcomes.md) — related

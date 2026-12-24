@@ -68,5 +68,5 @@ Same binned free-response item: "9 students indicated that they enjoyed the hand
 - [AI-supported lab manual design increased students' confidence in troubleshooting and data analysis](ai-lab-manual-design-increased-confidence-troubleshooting.md) — related
 - [Troubleshooting was a significant part of UREs, often cited as where the most learning occurred, and the most common response for needed preparation](troubleshooting-central-ure-learning.md) — related
 - [After a 1-day ECMO simulation course, most delegates reported perceived gains in technical skills such as circuit troubleshooting and pump familiarity](ecmo-simulation-course-technical-skill-gains.md) — related
-- [Troubleshooting in the lab can become rapid model-based reasoning cycles of qualitative prediction and test](model-based-troubleshooting-episodes.md) — related
+- [In think-aloud interviews, some physics students' troubleshooting in the lab took the form of rapid cycles of qualitative prediction and measurement](model-based-troubleshooting-episodes.md) — related
 - [Low-cost cell-free, lyophilized education kits support short classroom activities, with reported gains in student confidence about antibiotic resistance and CRISPR-Cas9 mechanisms](cell-free-lyophilized-kits-classroom.md) — related

@@ -46,6 +46,8 @@ Two-way mixed ANOVA in the randomized trial (n = 31 junior doctors) tested educa
 Problems in the article itself, found on checking this page against it: The article prints identical ANOVA statistics (F = 3.06, F = 39.6, partial eta squared .095 and .421) for knowledge and practical skills, and its abstract gives the knowledge means as the practical skills means and an interaction p < 0.001 as non-significant; one set is probably a copying error.
 
 ## Related Claims
+
+- [In one trial, Grade 11 students taught with Teams-Games-Tournament score higher in mathematics understanding after five weeks than a conventionally taught group](tgt-improves-mathematics-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [No statistically significant main effect of educational approach on mean theoretical knowledge or practical skills scores irrespective of time measures](no-main-effect-educational-approach-pocus.md) — related
 - [Theoretical knowledge and practical skills scores improved significantly across pre-test, post-test and 2 months post-training (main effect of time) in both arms](pocus-scores-improved-main-effect-time.md) — related
 - [No statistically significant difference between post-test and 2 months post-training scores for theoretical knowledge or practical skills](no-difference-post-test-2-month-pocus-scores.md) — related

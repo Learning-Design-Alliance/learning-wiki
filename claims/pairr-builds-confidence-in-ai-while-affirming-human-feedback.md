@@ -39,6 +39,19 @@ The authors' initial 2024 study of PAIRR in 10 courses with 654 students, includ
 
 > "After participating, the majority of students (57.6%) preferred peer and AI feedback together. A smaller proportion (35.7%) preferred peer review alone, and just 6.7% preferred AI feedback alone."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students prefer feedback from both AI and people over feedback from one source?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 design, 1 associational), `q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [MacArthur M 2025](https://doi.org/10.3389/fcomm.2025.1615752) | q2 · design · r2 | i? | this claim |
+| [Sperber 2025](https://doi.org/10.1016/j.compcom.2025.102921) | q2 · design · r2 | i? | [Most students preferred combined peer and AI feedback over either source alone, and rated ](students-prefer-combined-peer-and-ai-feedback.md) (supports) |
+| [Alpay Suha 2025](https://doi.org/10.1186/s12909-025-08358-2) | q2 · design · r2 | i? | [A majority of students (53.1%) preferred a combination of AI and expert feedback over eith](majority-prefer-combined-ai-expert-feedback.md) (supports) |
+| [Reza Farzi 2026](https://doi.org/10.18192/olbij.v15i1.7773) | q2 · associational · r1 | i? | [First-year EAP students prefer a hybrid feedback model combining AI-generated comments wit](students-prefer-hybrid-ai-instructor-feedback.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -51,7 +64,7 @@ The authors' initial 2024 study of PAIRR in 10 courses with 654 students, includ
 - [Students found AI feedback helpful and actionable more often than not across a semester of reflective writing](students-find-ai-feedback-helpful-more-often-than-not.md) — related
 - [Most students preferred combined peer and AI feedback over either source alone, and rated peer and ChatGPT feedback as similarly useful](students-prefer-combined-peer-and-ai-feedback.md) — possibly the same claim (merge candidate)
 - [Frequency of AI use predicts AI feedback preference, while comfort with technology and frequency of human feedback predict relative preference for AI over human grading](regression-predictors-of-ai-assessment-preferences.md)
-- [AI and peer feedback differed in complementary ways: AI gave general, rubric-driven, actionable feedback while peers gave more specific, contextual feedback](ai-and-peer-feedback-complementary.md) — related
+- [In one study, students often described AI feedback as generic and peer feedback as more specific, contextual and supportive](ai-and-peer-feedback-complementary.md) — related
 - [Students who continued feedback conversations with ChatGPT perceived more utility in AI feedback than one-shot users](continued-ai-conversations-linked-to-perceived-utility.md) — related
 - [A majority of students (53.1%) preferred a combination of AI and expert feedback over either source alone](majority-prefer-combined-ai-expert-feedback.md) — related
 - [Combining student feedback with teacher self-assessment provides more useful clinical teaching feedback than either alone](combined-student-feedback-self-assessment-more-effective.md) — related

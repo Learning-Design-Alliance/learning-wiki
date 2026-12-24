@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Course participants achieved EBM competence-test scores statistically comparable to trained undergraduate health sciences students
-description: Course participants achieved EBM competence-test scores statistically comparable to trained undergraduate health sciences students
+title: "After a course in evidence-based medicine, patient and consumer representatives scored 14.7 of 19.5 on a competence test, not significantly different from 14.4 for health sciences students; there was no test before the course"
+description: "After a course in evidence-based medicine, patient and consumer representatives scored 14.7 of 19.5 on a competence test, not significantly different from 14.4 for health sciences students; there was no test before the course"
 id: ebm-scores-comparable-to-students
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Course participants achieved EBM competence-test scores statistically comparable to trained undergraduate health sciences students
+# After a course in evidence-based medicine, patient and consumer representatives scored 14.7 of 19.5 on a competence test, not significantly different from 14.4 for health sciences students; there was no test before the course
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`

@@ -62,8 +62,9 @@ Progress data taken five times throughout the experiment showed experimental stu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-determination skills instruction for students with disabilities increases self-determination on some measures but not others](self-determination-instruction-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Middle school students with disabilities and problem behavior who were taught to set and adjust their own goals, with family support, gained more in academic engagement than students not given the program](family-involved-sdlmi-improves-academic-engagement.md) — related
 - [Students taught with the Self-Determined Learning Model of Instruction gain in self-determination, but not significantly more than a delayed-treatment control group](self-determined-learning-model-of-instruction-improves-self-determination.md) — a broader claim this one bears on
 - [All students in the self-determination skill intervention achieved their goals at better than average levels](students-achieved-goals-better-than-average.md) — related

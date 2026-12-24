@@ -47,7 +47,6 @@ Pearson correlation analysis in the exploratory data analysis stage of the case 
 
 ## Related Claims
 - [A multiple linear regression on normalised video features explains little engagement variance, with duration the most influential feature and word count unexpectedly positive](regression-duration-most-influential-word-count-positive.md) — related
-- [Completion rates of viewing videos per learner negatively correlate with average video length across eight MOOCs](video-length-negative-correlation-completion-rate.md) — related
-- [MOOC video engagement declines with video length, with median engagement under half the duration for videos longer than nine minutes](mooc-engagement-declines-with-video-length.md) — related
+- [Completion rates of viewing videos per learner negatively correlate with average video length across eight MOOCs](mooc-engagement-declines-with-video-length.md) — related
 - [LOESS curves reveal non-linear feature–engagement patterns: shorter videos and moderate speaking speed and scene values are associated with higher retention](loess-nonlinear-video-feature-engagement-patterns.md) — related
 - [Speaking speed, scene count and scene change rate show minimal or weak linear correlations with engagement](speaking-speed-scene-features-minimal-correlation.md) — related

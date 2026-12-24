@@ -43,8 +43,9 @@ Randomized controlled study of 80 medical students randomized to feedback (n = 4
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In surgical training, video-based coaching produces significantly larger improvement in technical skill from baseline to final assessment than control conditions](vbc-larger-change-scores-baseline.md) — the general claim this finding bears on, with the studies behind it
 - [The feedback group achieves the critical view of safety more often than the control group across all four laparoscopic cholecystectomies](cvs-annotation-increases-cvs-achievement.md) — related
 - [Performance scores are comparable after the first LC, with the feedback advantage emerging from the second LC onward](feedback-advantage-emerges-after-first-lc.md) — related
 - [The feedback group has fewer complications despite performing more difficult laparoscopic cholecystectomies](video-debriefing-fewer-complications-despite-difficulty.md) — related

@@ -89,6 +89,14 @@
         [
           "self-efficacy-accuracy-lower-in-learning-settings",
           "~"
+        ],
+        [
+          "se-academic-engagement-moderate-pooled-effect",
+          "+"
+        ],
+        [
+          "competence-beliefs-cognitive-emotional-engagement-stem",
+          "~"
         ]
       ]
     },
@@ -179,6 +187,10 @@
         [
           "cc-self-train-gains-by-expertise-level",
           "~"
+        ],
+        [
+          "goal-setting-no-effect-elementary-math-self-efficacy",
+          "-"
         ]
       ]
     },

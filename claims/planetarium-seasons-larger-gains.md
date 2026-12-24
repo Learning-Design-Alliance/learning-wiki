@@ -60,6 +60,18 @@ Figure 3 plots gains from the pre-quiz to the quiz soon after instruction (Cont-
 
 > "From Figure 3, the Group III CI does not overlap with either the Group I or II CIs, meaning that p<0.01 when considering the null hypothesis that either the Group I or II mean is outside the Group III CI"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students learn more astronomy in a planetarium dome than in the classroom?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (3 causal), `q2`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Yu et al. 2015 | q2 · causal · r2 | i? | this claim |
+| Yu 2016 | q2 · causal · r2 | i? | [Undergraduates taught about Solar System moons in a fulldome planetarium kept more of thei](fulldome-immersion-greater-retention-moons.md) (qualifies) |
+| [Bekaert 2025](https://doi.org/10.32374/2025.5.1.084ra) | q2 · causal · r1 | i? | [Students who added a planetarium visit gained most on the daily motion of stars, while stu](per-question-gain-differences-daily-vs-annual-star-motion.md) (qualifies); [Students taught with a school module and students taught with a school-plus-planetarium se](taste-similar-limited-learning-gains-both-treatments.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

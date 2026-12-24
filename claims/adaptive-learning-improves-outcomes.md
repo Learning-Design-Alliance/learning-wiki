@@ -66,7 +66,7 @@ A meta-analysis of 50 controlled evaluations of intelligent computer tutoring sy
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does adaptive instruction raise achievement over non-individualised instruction or the same content in a fixed sequence?* This table gathers the studies behind this claim and the 30 narrower claims that bear on it: **29 distinct studies** (13 causal, 8 review, 5 quant-synthesis, 2 associational, 1 qualitative), `q1`–`q4`, 16 of 29 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does adaptive instruction raise achievement over non-individualised instruction or the same content in a fixed sequence?* This table gathers the studies behind this claim and the 38 narrower claims that bear on it: **37 distinct studies** (18 causal, 9 review, 6 quant-synthesis, 2 associational, 1 qualitative, 1 theoretical), `q1`–`q4`, 21 of 37 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -99,6 +99,14 @@ A meta-analysis of 50 controlled evaluations of intelligent computer tutoring sy
 | [Pane et al. 2017](https://doi.org/10.7249/rr2042) | q2 · causal · r2 | i0 · negligible-to-small, overall effect size 0.09 SD (math, sig.) / 0.07 SD (reading, n.s.) | [One evaluation suggests personalized learning works better where schools implement it more](personalized-learning-effects-vary-with-fidelity.md) (qualifies) |
 | Gegenheimer et al. 2024 | q2 · associational · r1 | i0 · correlations generally less than a tenth of a point | [One evaluation suggests personalized learning works better where schools implement it more](personalized-learning-effects-vary-with-fidelity.md) (qualifies) |
 | [Eames et al. 2026](https://doi.org/10.1073/pnas.2507708123) | q2 · causal · r2 | i0 · projected +0.085 SD at the recommended 18 hours a year | [One evaluation suggests personalized learning works better where schools implement it more](personalized-learning-effects-vary-with-fidelity.md) (qualifies) |
+| [Antonija Mitrovic & Pramuditha Suraweera 2016](https://doi.org/10.1007/s40593-015-0084-6) | q2 · causal · r? | i2 | [Students receiving adaptive tutorial dialogues in EER-Tutor outperformed peers receiving n](adaptive-tutorial-dialogues-effect-size-069.md) (supports) |
+| [Létourneau 2025](https://doi.org/10.1038/s41539-025-00320-7) | q2 · review · r3 | i? | [Intelligent tutoring systems show mixed results against non-intelligent tutoring systems: ](its-vs-non-intelligent-ts-mitigated.md) (qualifies) |
+| [Kalyuga 2004](https://doi.org/10.1037/0022-0663.96.3.558) | q3 · causal · r1 | i? | [Learner-adapted instruction based on rapid diagnostic monitoring produced significantly hi](learner-adapted-format-higher-gains.md) (supports) |
+| Mettler et al. 2011 | q2 · causal · r2 | i2 | [Online-school third graders who practised multiplication facts in a program adapting to ac](arts-outperforms-standard-instruction-multiplication.md) (supports) |
+| [Fontaine G 2019](https://doi.org/10.1136/bmjopen-2018-025252) | q3 · quant-synthesis · r3 | i2 | [The pooled effect of adaptive e-learning on knowledge is moderate-to-large but not statist](aee-knowledge-effect-not-significant.md) (qualifies) |
+| [Sibley 2025](https://doi.org/10.1016/j.learninstruc.2025.102141) | q3 · causal · r2 | i2 | [Technology-enhanced adaptive teaching improves delayed but not immediate learning outcomes](adaptive-teaching-delayed-learning-benefit.md) (qualifies) |
+| Hauk and Matlen 2017 | q3 · causal · r2 | i0 | [Adaptive web-based system treatment showed a small, statistically non-significant advantag](adaptive-system-small-nonsignificant-algebra-posttest-effect.md) (counts against) |
+| [Slava Kalyuga 2010](https://doi.org/10.1007/s10648-010-9132-9) | q2 · theoretical · r2 | i? | [System-controlled adaptive instruction does not necessarily yield higher transfer than non](system-control-not-superior-transfer.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -113,7 +121,7 @@ A meta-analysis of 50 controlled evaluations of intelligent computer tutoring sy
 
 ## Related Claims
 
-- [Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group](mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) — the general claim this finding bears on, with the studies behind it
+- [Across studies, larger mastery learning effects go with group pacing, higher standards and locally made tests, but one trial found no effect of the standard](mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) — the general claim this finding bears on, with the studies behind it
 
 - [Mastery learning improves achievement.](../elements/adaptive-mastery-learning.md) — mastery-based adaptation is the classic mechanism by which adaptive sequencing helps
 - [Cognitive load theory](../principles/cognitive-load-theory.md) — adaptation aims to keep load within learners' working-memory limits
@@ -121,11 +129,11 @@ A meta-analysis of 50 controlled evaluations of intelligent computer tutoring sy
 - [Feedback improves learning](../elements/assessment.md) — adaptive feedback delivery is a common implementation of adaptation
 - [Adaptive learning](../principles/adaptive-learning.md) — the design principle this claim evaluates empirically
 - [Adaptive difficulty](../elements/adaptive-difficulty.md) — difficulty adjustment is the most common adaptation target in practice
-- [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — related
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md) — related
 - [Human tutoring has a medium effect over no tutoring, and one small study found no reliable difference in learning when tutors only prompted students instead of explaining and giving feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) — related
 - [The survey reports, citing Lee and Brunskill, that individualized BKT in an intelligent tutoring system could cut by about half the questions required for 20% of students to achieve mastery.](individualized-bkt-reduces-questions-needed-for-mastery.md) — related
 - [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — related
-- [Scaffolding improves learning](scaffolding-improves-learning.md) — related
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — related
 - [The survey reports, citing Long and Aleven, that students who used DragonBox enjoyed the experience more, while students who used the Lynnette intelligent tutoring system performed significantly better on the test.](intelligent-tutor-lynnette-outperformed-dragonbox-on-test.md) — related
 - [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — related
 - [The measured advantage of computer-based instruction over conventional teaching shrinks when the same teacher teaches both versions](cbi-advantage-shrinks-same-teacher-comparisons.md) — related
@@ -155,10 +163,10 @@ A meta-analysis of 50 controlled evaluations of intelligent computer tutoring sy
 - [ITS significantly outperform large-group human instruction, individual computer-based instruction, and textbooks or workbooks, but not small-group or individual human tutoring](its-beats-large-group-cbi-textbooks-not-human-tutoring.md) — possibly the same claim (merge candidate)
 - [Learning with intelligent tutoring systems yields a moderate, statistically significant overall advantage in achievement over non-ITS modes of instruction](its-meta-analysis-overall-effect-0-41.md) — possibly the same claim (merge candidate)
 - [Intelligent tutoring raised test scores by a median of 0.66 standard deviations over conventional instruction across 50 controlled evaluations](its-meta-analysis-median-es-066-sd.md) — related
-- [Adaptive fading of worked examples based on current skill level produced better learning outcomes than fixed fading or tutored problem solving](adaptive-fading-worked-examples-benefits.md) — related
+- [In two experiments with high school geometry students, adaptively faded worked examples lead to better delayed test scores than fixed fading or tutored problem solving, though not on the classroom study's immediate test](adaptive-fading-worked-examples-benefits.md) — related
 - [AI-enabled personalized STEM education yields a statistically significant overall effect of g = 0.455, which its authors class as small, compared with traditional non-AI instruction in K-12 schools](ai-personalized-stem-overall-effect-g0455.md) — related
 - [Intelligent tutoring systems have been shown to improve upon typical classroom instruction](its-improve-upon-typical-classroom-instruction.md) — possibly the same claim (merge candidate)
-- [Intelligent tutoring systems show moderate learning benefits but are less effective than human tutoring](its-moderate-effect-less-than-human-tutoring.md) — possibly the same claim (merge candidate)
+- [A review reports a 2014 meta-analysis in which intelligent tutoring systems had a moderate effect on learning, smaller than human tutoring but larger than other instruction](its-moderate-effect-less-than-human-tutoring.md) — possibly the same claim (merge candidate)
 - [Sixth-grade girls in one class using an adaptive AI-based STEM program scored higher on a deep learning test than a class taught traditionally, though with one class per condition the program cannot be separated from class differences](adaptive-ai-stem-deep-learning-gains-sixth-grade.md) — a narrower finding that bears on this claim
 - [Adaptive versus non-adaptive ITS condition showed no significant differences in mental effort, subjective difficulty, or enjoyment](adaptive-its-no-difference-cognitive-load-enjoyment.md) — related
 - [Meta-analytic evidence reviewed reports medium-to-large positive effects of AI-enabled adaptive learning on cognitive outcomes (g = 0.50–0.70)](ai-adaptive-learning-medium-large-effects-reviewed.md) — related

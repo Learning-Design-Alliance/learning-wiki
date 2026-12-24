@@ -43,8 +43,9 @@ Summary of Starch's grade-reliability study: the same papers graded by "142 teac
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Raters differed significantly in severity/leniency in the MFRM analysis](raters-differed-severity-mfrm.md) — the general claim this finding bears on, with the studies behind it
 - [Teachers' geometry marks usually bear a positive relation to the four fundamental abilities](teachers-marks-relate-to-geometry-abilities.md) — related
 - [Starch's arithmetic scale shows decided grade-to-grade overlap: about 33% of any grade reach or exceed the median of the grade above, with a strong sex difference favoring boys](starch-arithmetic-scale-overlap-sex-difference.md) — related
 - [Marks on a geometry paper vary even more widely than marks on English papers, with a probable error of 7.5 versus 4.0 and 4.8 for the English papers](geometry-marks-vary-more-than-english.md) — a narrower finding that bears on this claim

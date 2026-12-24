@@ -62,8 +62,9 @@ Post-hoc Tukey comparisons found the Sentence-use Group mean (M = 11.46, SD = 3.
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that role-playing exercises significantly enhanced students' 21st-century skills including communication, collaboration, and critical thinking](role-play-enhances-21st-century-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Post hoc pairwise comparisons show role-playing outperformed both group discussion and traditional teaching, and group discussion outperformed traditional teaching on post-intervention self-efficacy](posthoc-role-playing-outperforms-discussion-and-lecture.md) — related
 - [IPI differs significantly across achievement levels and continents, with Tukey posthoc tests identifying specific pairwise contrasts](ipi-achievement-and-continent-anova.md) — related
 - [First-year English teaching students sent picture messages and mini tests on 40 idioms through WhatsApp for four weeks scored higher on the posttest than students given paper handouts](whatsapp-mms-idiom-instruction-outperforms-paper-activities.md) — related

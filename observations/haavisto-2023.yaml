@@ -1,0 +1,671 @@
+# Haavisto, Jaakkola & Lepola (2023): narrated video against illustrated text for
+# two science topics, 54 Finnish fifth graders, children controlling the pace.
+# 
+# Modality is within subjects, counterbalanced over two topics by random group, so
+# `family: other` with the detail rather than a randomised controlled trial, a
+# label the article does not use. B values are the article's own standardised mean
+# differences ("similar to Cohen's d"). Two printed oddities are kept as they are:
+# the cognitive-load B is positive although load was lower with the video, and the
+# standard errors of the percentage means are on a proportion scale.
+# 
+# There was no system-paced version, so on the pacing claim the study speaks only
+# to its second half: narration still helped retention when learners set the pace.
+
+schema_version: 2
+study:
+  key: haavisto-2023
+  citation: 'Haavisto, M., Jaakkola, T., & Lepola, J. (2023). Video outperforms illustrated text:
+    Do old explanations for the modality effect apply in a learner-paced fifth-grade classroom context?
+    Computers & Education, 199, 104775.'
+  doi: 10.1016/j.compedu.2023.104775
+  design:
+    family: other
+    design_detail: Within-subjects classroom experiment with a completely confounded factorial design.
+      Children were randomly assigned to group A (illustrated text on climate change, then video
+      on balance in nature) or group B (the reverse), so each child studied one topic in each modality.
+      Scores were standardised within topic and combined.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: modality-effect-moderated-by-pacing
+  bearing: supports
+  anchor: haavisto-et-al-2023
+- claim: voice-media-outperform-picture-text-overall
+  bearing: supports
+  anchor: haavisto-et-al-2023
+evidence_base:
+  unit: participants
+  size:
+    value: 54
+    unit: participants
+  additional_sizes:
+  - value: 3
+    unit: classes
+    note: fifth-grade classes in one school
+  population:
+    description: 54 fifth graders (26 boys, 28 girls), 76% of all fifth graders in a public suburban
+      middle-class primary school in Southwest Finland; low prior knowledge of the topics (19.4%
+      correct at pre-test).
+    age_or_stage: Grade 5
+    age:
+      unit: years
+      mean: 11.9
+      sd: 0.4
+  context:
+    setting: Children's own classroom, working individually on their personal tablets, two consecutive
+      45-minute lessons taught by the first author; tests on paper.
+  arms:
+  - id: video
+    description: Narrated video with the same pictures, watched on YouTube with pause, rewind, fast-forward
+      and a timeline.
+    elements:
+    - term: video (pictures and narration)
+      anchors:
+      - principles/modality
+      - elements/video-viewing
+    dose:
+      amount: 12
+      unit: minutes
+      detail: Videos of 5 min 55 s and 5 min 37 s; children told to go back and review in the time
+        left
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+  - id: illustrated-text
+    description: Slideshow in Google Slides with the same pictures beside the same words as written
+      text; children moved between slides freely.
+    dose:
+      amount: 12
+      unit: minutes
+      detail: 16 slides (climate change) and 15 slides (balance in nature); 474 and 466 words
+    delivery:
+      grouping: individual
+      role: other
+      basis: inferred
+comparisons:
+- id: video-vs-illustrated-text
+  kind: other
+  index_arm: video
+  reference_arm: illustrated-text
+  description: Each child's learning from the video on one topic against the illustrated text on
+    the other topic, counterbalanced by randomly assigned group.
+observations:
+- id: immediate-retention
+  sample:
+    value: 54
+    unit: participants
+  comparison_ref: video-vs-illustrated-text
+  outcome:
+    construct: Retention of science content
+    source_language: retention
+    measure: Multiple-choice, pictorial and closed-ended questions on information in the material
+    scale: standardised within topic
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after learning
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.345
+    unit: standard deviations (B from models on standardised scores)
+    standard_error: 0.102
+    p_value: '.001'
+    statistic: χ2(1) = 10.35
+    model: Linear mixed-effects model with random intercepts for participants; modality tested by
+      likelihood ratio test; marginal R2 = .030, conditional R2 = .721
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: with the video condition outperforming the illustrated text condition in immediate
+    retention, χ2(1) = 10.35, p = .001, B = 0.345 (SE = 0.102)
+  source_location: Section 3.1, Modality effect in learning
+- id: delayed-retention
+  comparison_ref: video-vs-illustrated-text
+  outcome:
+    construct: Retention of science content
+    source_language: delayed retention
+    measure: Multiple-choice, pictorial and closed-ended questions on information in the material;
+      identical to the post-test questions
+    scale: standardised within topic
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Delayed test one week later
+    offset:
+      value: 7
+      unit: days
+      from: the lessons
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.481
+    unit: standard deviations (B from models on standardised scores)
+    standard_error: 0.119
+    p_value: <.001
+    statistic: χ2(1) = 14.07
+    model: Linear mixed-effects model with random intercepts for participants; modality tested by
+      likelihood ratio test; marginal R2 = .060, conditional R2 = .638
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Table 1 gives 51 (climate change) and 49 (balance in nature) children at the
+    delayed test; the number in the model is not printed.
+  source_quote: delayed retention, χ2(1) = 14.07, p < .001, B = 0.481 (SE = 0.119)
+  source_location: Section 3.1, Modality effect in learning
+- id: transfer
+  sample:
+    value: 54
+    unit: participants
+  comparison_ref: video-vs-illustrated-text
+  outcome:
+    construct: Transfer of science content
+    source_language: transfer
+    measure: Open-ended questions applying the information to novel contexts
+    scale: standardised within topic
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after learning
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.242
+    unit: standard deviations (B from models on standardised scores)
+    standard_error: 0.142
+    p_value: '.093'
+    statistic: χ2(1) = 2.82
+    model: Linear mixed-effects model with random intercepts for participants; modality tested by
+      likelihood ratio test; conditional R2 = .451
+    interpretation: Same direction as retention, not statistically significant.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Transfer was measured only at the post-test, so there is no delayed transfer
+    result.
+  source_quote: the difference between the conditions on transfer scores was not statistically significant,
+    χ2(1) = 2.82, p = .093, B = 0.242 (SE = 0.142)
+  source_location: Section 3.1, Modality effect in learning
+- id: cognitive-load
+  comparison_ref: video-vs-illustrated-text
+  outcome:
+    construct: Cognitive load while learning
+    source_language: cognitive load
+    measure: Nine-point mental effort self-rating (Paas, 1992) given once, straight after learning
+    scale: standardised within topic
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after learning
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.527
+    unit: standard deviations (B from models on standardised scores)
+    standard_error: 0.14
+    p_value: <.001
+    statistic: χ2(1) = 12.47
+    model: Linear mixed-effects model with random intercepts for participants; modality tested by
+      likelihood ratio test; marginal R2 = .070, conditional R2 = .506
+    note: Printed as a positive B although load was LOWER with the video (4.30 against 5.04 on the
+      nine-point scale). Sign kept as printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Table 1 gives 52 and 50 load ratings for the two topics; the number in the
+    model is not printed.
+  source_quote: Cognitive load was significantly lower in the video condition compared to the illustrated
+    text condition, χ2(1) = 12.47, p < .001, B = 0.527 (SE = 0.140)
+  source_location: Section 3.2
+- id: efficiency-retention
+  comparison_ref: video-vs-illustrated-text
+  outcome:
+    construct: Learning efficiency, immediate retention
+    source_language: efficiency
+    measure: Difference between standardised performance and standardised cognitive load, divided
+      by the square root of two
+    scale: efficiency score
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after learning
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.635
+    unit: standard deviations (B from models on standardised scores)
+    standard_error: 0.133
+    p_value: <.001
+    statistic: χ2(1) = 19.13
+    model: Linear mixed-effects model with random intercepts for participants; modality tested by
+      likelihood ratio test; marginal R2 = .107
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: in retention, χ2(1) = 19.13, p < .001, B = 0.635 (SE = 0.133)
+  source_location: Section 3.4
+- id: efficiency-delayed-retention
+  comparison_ref: video-vs-illustrated-text
+  outcome:
+    construct: Learning efficiency, delayed retention
+    source_language: efficiency
+    measure: Difference between standardised performance and standardised cognitive load, divided
+      by the square root of two
+    scale: efficiency score
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Delayed test one week later
+    offset:
+      value: 7
+      unit: days
+      from: the lessons
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.735
+    unit: standard deviations (B from models on standardised scores)
+    standard_error: 0.149
+    p_value: <.001
+    statistic: χ2(1) = 19.79
+    model: Linear mixed-effects model with random intercepts for participants; modality tested by
+      likelihood ratio test; marginal R2 = .139
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: delayed retention χ2(1) = 19.79, p < .001, B = 0.735 (SE = 0.149)
+  source_location: Section 3.4
+- id: efficiency-transfer
+  comparison_ref: video-vs-illustrated-text
+  outcome:
+    construct: Learning efficiency, transfer
+    source_language: efficiency
+    measure: Difference between standardised performance and standardised cognitive load, divided
+      by the square root of two
+    scale: efficiency score
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after learning
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.586
+    unit: standard deviations (B from models on standardised scores)
+    standard_error: 0.157
+    p_value: <.001
+    statistic: χ2(1) = 12.54
+    model: Linear mixed-effects model with random intercepts for participants; modality tested by
+      likelihood ratio test; marginal R2 = .088
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: transfer χ2(1) = 12.54, p < .001, B = 0.586 (SE = 0.157)
+  source_location: Section 3.4
+- id: cognitive-load-learning-correlations
+  arm_ref:
+  - video
+  - illustrated-text
+  outcome:
+    construct: Association of cognitive load with retention, delayed retention and transfer
+    source_language: cognitive load and learning outcomes
+    measure: Nine-point mental effort self-rating (Paas, 1992) given once, straight after learning,
+      against test scores
+    scale: correlation
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Post-test and one-week delayed test
+  result:
+    measure_type: correlation
+    bound:
+      operator: <
+      value: 0.081
+    p_value: '> .457 for adding cognitive load to each learning model'
+    interpretation: Cognitive load did not account for the learning difference between conditions.
+    note: The bound is on the absolute size of every correlation, in each condition analysed separately;
+      the individual correlations are not printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: partial
+  source_quote: the correlations between cognitive load and learning outcomes were low in both conditions
+    (|correlations| < .081)
+  source_location: Section 3.3
+- id: mean-retention-video
+  arm_ref: video
+  outcome:
+    construct: Retention of science content
+    source_language: retention
+    measure: Multiple-choice, pictorial and closed-ended questions on information in the material
+    scale: percent of questions correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after learning
+  result:
+    measure_type: mean
+    estimate: 64.5
+    unit: percent of questions correct
+    note: Standard error printed as (.02), apparently as a proportion while the mean is a percentage;
+      no SD per condition is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Post-test retention questions 64.5 (.02) .366 (.121) 56.7 (.03) -.284 (.141)
+  source_location: Table 2
+- id: mean-retention-text
+  arm_ref: illustrated-text
+  outcome:
+    construct: Retention of science content
+    source_language: retention
+    measure: Multiple-choice, pictorial and closed-ended questions on information in the material
+    scale: percent of questions correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after learning
+  result:
+    measure_type: mean
+    estimate: 56.7
+    unit: percent of questions correct
+    note: Standard error printed as (.03), apparently as a proportion while the mean is a percentage;
+      no SD per condition is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Post-test retention questions 64.5 (.02) .366 (.121) 56.7 (.03) -.284 (.141)
+  source_location: Table 2
+- id: mean-delayed-retention-video
+  arm_ref: video
+  outcome:
+    construct: Retention of science content
+    source_language: delayed retention
+    measure: Multiple-choice, pictorial and closed-ended questions on information in the material
+    scale: percent of questions correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Delayed test one week later
+    offset:
+      value: 7
+      unit: days
+      from: the lessons
+  result:
+    measure_type: mean
+    estimate: 57.4
+    unit: percent of questions correct
+    note: Standard error printed as (.03), apparently as a proportion while the mean is a percentage;
+      no SD per condition is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Table 1 gives 51 (climate change) and 49 (balance in nature) children at the
+    delayed test; the number in the model is not printed.
+  source_quote: Delayed test retention questions 57.4 (.03) .396 (.137) 48.2 (.03) -.345 (.134)
+  source_location: Table 2
+- id: mean-delayed-retention-text
+  arm_ref: illustrated-text
+  outcome:
+    construct: Retention of science content
+    source_language: delayed retention
+    measure: Multiple-choice, pictorial and closed-ended questions on information in the material
+    scale: percent of questions correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Delayed test one week later
+    offset:
+      value: 7
+      unit: days
+      from: the lessons
+  result:
+    measure_type: mean
+    estimate: 48.2
+    unit: percent of questions correct
+    note: Standard error printed as (.03), apparently as a proportion while the mean is a percentage;
+      no SD per condition is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Table 1 gives 51 (climate change) and 49 (balance in nature) children at the
+    delayed test; the number in the model is not printed.
+  source_quote: Delayed test retention questions 57.4 (.03) .396 (.137) 48.2 (.03) -.345 (.134)
+  source_location: Table 2
+- id: mean-transfer-video
+  arm_ref: video
+  outcome:
+    construct: Transfer of science content
+    source_language: transfer
+    measure: Open-ended questions applying the information to novel contexts
+    scale: percent of questions correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after learning
+  result:
+    measure_type: mean
+    estimate: 41.5
+    unit: percent of questions correct
+    note: Standard error printed as (.03), apparently as a proportion while the mean is a percentage;
+      no SD per condition is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Post-test transfer questions 41.5 (.03) .333 (.135) 36.0 (.03) -.260 (.135)
+  source_location: Table 2
+- id: mean-transfer-text
+  arm_ref: illustrated-text
+  outcome:
+    construct: Transfer of science content
+    source_language: transfer
+    measure: Open-ended questions applying the information to novel contexts
+    scale: percent of questions correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after learning
+  result:
+    measure_type: mean
+    estimate: 36.0
+    unit: percent of questions correct
+    note: Standard error printed as (.03), apparently as a proportion while the mean is a percentage;
+      no SD per condition is printed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Post-test transfer questions 41.5 (.03) .333 (.135) 36.0 (.03) -.260 (.135)
+  source_location: Table 2
+- id: mean-cognitive-load-video
+  arm_ref: video
+  outcome:
+    construct: Cognitive load while learning
+    source_language: cognitive load
+    measure: Nine-point mental effort self-rating (Paas, 1992) given once, straight after learning
+    scale: points on a 9-point scale
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after learning
+  result:
+    measure_type: mean
+    estimate: 4.3
+    unit: points on a 9-point scale
+    standard_error: 0.22
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Cognitive load while learning 4.30 (.22) 5.04 (.18)
+  source_location: Table 2
+- id: mean-cognitive-load-text
+  arm_ref: illustrated-text
+  outcome:
+    construct: Cognitive load while learning
+    source_language: cognitive load
+    measure: Nine-point mental effort self-rating (Paas, 1992) given once, straight after learning
+    scale: points on a 9-point scale
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Immediately after learning
+  result:
+    measure_type: mean
+    estimate: 5.04
+    unit: points on a 9-point scale
+    standard_error: 0.18
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Cognitive load while learning 4.30 (.22) 5.04 (.18)
+  source_location: Table 2
+- id: test-scale-alpha
+  arm_ref:
+  - video
+  - illustrated-text
+  outcome:
+    construct: Internal consistency of the retention and transfer scales
+    source_language: Domain knowledge scale reliability
+    measure: Post-test and delayed test scales for both topics
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: Post-test and delayed test
+  result:
+    measure_type: reliability
+    estimate_range:
+      lower: 0.67
+      upper: 0.83
+      over:
+        value: 6
+        unit: scales
+    reliability:
+      statistic: cronbach_alpha
+      over: items
+    note: 'Six scales in Table 1: retention, transfer and delayed retention for each of two topics.
+      Pre-test alphas were .16 and .26, and pre-test scores were left out of the models.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: Post- and delayed test retention and transfer scale Cronbach’s alphas were in the
+    range .67–.83 (Table 1)
+  source_location: Section 2.3.2; Table 1
+not_yet_extracted:
+- Efficiency means per condition (Table 2) and descriptive statistics by topic (Table 1)
+- Pre-test to post-test and delayed-test gains within each condition (p-values < .001)

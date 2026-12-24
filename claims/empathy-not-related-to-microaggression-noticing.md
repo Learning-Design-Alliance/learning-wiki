@@ -43,11 +43,12 @@ Null finding from the Study 2 regression models (N = 184) testing H3a and H3b, i
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Teachers with more positive multicultural attitudes and higher perspective taking abilities report engaging more frequently in both culturally and socially sensitive teaching](teacher-attitudes-perspective-taking-linked-crt.md) — the general claim this finding bears on, with the studies behind it
 - [Higher self-reported critical reflection predicts higher perceived microaggression in classroom vignettes (Study 2)](critical-reflection-predicts-microaggression-noticing.md) — related
 - [Implicit prejudice is negatively related to attending microaggressions in Study 1 but does not replicate in Study 2](implicit-prejudice-noticing-association-not-replicated.md) — related
 - [Subtle prejudice is unexpectedly positively related to perceiving microaggressions in normative scenarios (Study 1)](subtle-prejudice-positively-related-perceiving-microaggressions.md) — related

@@ -42,6 +42,21 @@ The article states it "builds on prior research showing that greater linguistic 
 
 > "It builds on prior research showing that greater linguistic complexity increases the difficulty of Englishlanguage math items for ELLs compared to non-ELLs of equivalent math proficiency."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does the language of a test lower the scores of learners still learning that language, beyond the skill being tested?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **6 distinct studies** (2 associational, 2 review, 1 theoretical, 1 quant-synthesis), `q2`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Maria Martiniello 2008](https://doi.org/10.17763/haer.78.2.70783570r1111t32) | q2 · associational · r? | i? | this claim |
+| [Townend G 2025](https://doi.org/10.3389/feduc.2025.1536485) | q2 · review · r3 | i? | [Curriculum-Based Language Assessment showed linguistic and content bias that did not accur](cbla-linguistic-content-bias-eald-mathematics.md) (supports) |
+| Rolla 2024 | q2 · review · r2 | i? | [Spanish–English bilinguals performed better on kindergarten mathematics assessments when t](bilinguals-better-math-tested-in-spanish.md) (supports) |
+| [anchor-lang](https://doi.org/10.51388/20.500.12265/206) | q2 · theoretical · r2 | i? | [Linguistic simplification of math word problems can improve performance, particularly amon](linguistic-simplification-improves-math-performance.md) (supports) |
+| [Allensworth 2026](https://doi.org/10.1080/19345747.2026.2636957) | q2 · associational · r2 | i? | [Assessments not designed for MLLs fail to differentiate ELA skills for students with very ](non-mll-assessments-low-access-differentiation.md) (qualifies) |
+| [Kieffer 2009](https://doi.org/10.3102/0034654309332490) | q2 / q3 · quant-synthesis · r3 | i?; i0 | [English dictionaries or glossaries are the only accommodation with a statistically signifi](english-dictionaries-glossaries-small-positive-effect-ells.md) (qualifies); [Effects of Spanish-language assessments on ELLs differ by language of instruction, positiv](spanish-language-assessment-effect-instruction-language-moderated.md) (qualifies); [Simplified English accommodation shows no statistically significant effect on ELLs' test p](simplified-english-accommodation-null-effect.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

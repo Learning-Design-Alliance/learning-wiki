@@ -60,6 +60,25 @@ School-tier subgroup analysis within the same RCT, classifying schools by Compre
 
 > "As shown in Fig. 3, estimated effects are positive for both school types, with larger gains in lower-tier schools (0.173 SD, p= 0.045 ) and a smaller, statistically insignificant estimate in higher-tier schools (0.039 SD, p= 0.752 )."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners who start furthest behind gain most from personalized or adaptive instruction?* This table gathers the studies behind this claim and the 11 narrower claims that bear on it: **10 distinct studies** (6 causal, 1 theoretical, 1 quant-synthesis, 1 associational, 1 review), `q1`–`q3`, 1 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Angel Tsai-Hsuan Chung 2026](https://doi.org/10.2139/ssrn.6423358) | q3 · causal · r3 | i1 | this claim |
+| [Lachner 2024](https://doi.org/10.1007/s10648-024-09876-z) | q1 · theoretical · r3 | i? | [Students' knowledge scores rose from pretest to posttest across technology-supported adapt](adaptive-teaching-units-learning-gains-moderated.md) (supports) |
+| Walter L. Leite 2025 | q3 · quant-synthesis · r3 | i? | [ITS effects are similar for low-achieving students and the general student population](its-effects-similar-low-achievers-general-population.md) (counts against) |
+| [John F. Pane 2015](https://doi.org/10.7249/rr1365) | q2 · causal · r2 | i? | [In mathematics, personalized-learning students in the lowest baseline quintile were the mo](pl-lowest-baseline-students-greatest-growth.md) (supports) |
+| [Tithi 2026](https://doi.org/10.48550/arxiv.2602.07308) | q3 · causal · r2 | i? | [BKT scaffolding significantly benefits low prior knowledge students, who outperformed low ](bkt-benefits-low-prior-knowledge-students.md) (supports); [DRL scaffolding significantly benefits high prior knowledge students while BKT does not, a](drl-benefits-high-prior-knowledge-students.md) (counts against) |
+| [Elkins 2022](https://doi.org/10.1007/978-3-031-11647-6_121) | q2 · causal · r1 | i? | [Beginner-level students given question variants matched to their level had a 19% lower ult](beginners-benefit-most-from-matched-question-variants.md) (supports) |
+| [Bach 2025](https://doi.org/10.1038/s41539-025-00358-7) | q3 · causal · r2 | i? | [Adaptive task difficulty had no significant main effect on students' fraction knowledge, b](adaptive-task-difficulty-benefits-unfavorable-profile.md) (supports); [Adaptive task difficulty had no significant main effect on students' fraction performance,](adaptive-task-difficulty-benefits-nonacademic-track.md) (supports) |
+| [Brini Stefano 2026](https://doi.org/10.2196/89367) | q2 · associational · r2 | i? | [Exploratory aptitude-treatment interaction: benefits of high-intensity AMTES practice appe](ati-baseline-ability-moderates-amtes-intensity-benefit.md) (counts against) |
+| [Benedict du Boulay 2015](https://doi.org/10.1007/s40593-015-0060-1) | q2 · review · r2 | i? | [Steenbergen-Hu and Cooper found smaller ITS effects in K-12 school settings where lower-ac](steenbergen-hu-cooper-school-vs-university-its-effects.md) (counts against) |
+| [Sibley 2026](https://doi.org/10.1016/j.caeo.2026.100420) | q3 · causal · r3 | i? | [Latent learner profiles did not moderate the effectiveness of the adaptive ITS](learner-profiles-no-moderation-adaptive-its.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

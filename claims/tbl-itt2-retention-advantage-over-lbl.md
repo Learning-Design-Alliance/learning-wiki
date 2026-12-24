@@ -43,8 +43,9 @@ Randomized controlled trial of diagnostics teaching in which 111 third-year medi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Evidence on TBL's long-term knowledge retention is mixed](tbl-retention-mixed.md) — the general claim this finding bears on, with the studies behind it
 - [In a trial with one school per arm, team-based learning students reported significantly higher classroom engagement than lecture students in all three class sessions](tbl-higher-classroom-engagement-than-lbl.md) — related
 - [Midwifery students taught postpartum hemorrhage via team-based learning show significantly higher clinical reasoning scores than lecture-based learning students at post-test and 2 weeks post-test](tbl-higher-clinical-reasoning-than-lbl-midwifery.md) — related
 - [Active learning and team-based learning interventions have not consistently improved shelf exam scores](active-learning-no-consistent-shelf-improvement.md) — related

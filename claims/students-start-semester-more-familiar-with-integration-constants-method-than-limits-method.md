@@ -47,6 +47,6 @@ Qualitative analysis of videotaped miniviews and a group quiz in intermediate me
 ## Related Claims
 - [Two groups of mechanics students first left the variable out of their velocity integration limits, using only numerical values, which suggests that variable ('running') limits are unfamiliar](students-initially-omit-variables-from-integration-limits.md) — related
 - [Two groups of mechanics students using the limits method first chose unphysical integration limits, failing to consider how the limits on either side of the equal sign relate](students-choose-unphysical-limits-ignoring-functional-relationship-across-equal-sign.md) — related
-- [Alternative conceptions persist alongside scientific conceptions and resist change even after instruction](alternative-conceptions-persist-coexist.md) — related
+- [A theoretical review of earlier behavioural and brain-imaging work argues that learning science suppresses earlier intuitions rather than replacing them](alternative-conceptions-persist-coexist.md) — related
 - [A starburst pattern showed students using both limits and an integration constant were throwing all techniques at the problem rather than transitioning toward the limits method](starburst-kitchen-sink-not-stepping-stone.md) — related
 - [Many students in a sophomore mechanics class incorrectly insert a minus sign in front of the ma term when setting up a scalar net-force equation.](students-incorrect-minus-sign-ma-term-scalar-equation.md) — related

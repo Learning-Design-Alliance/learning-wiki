@@ -43,8 +43,9 @@ Meta-analysis of 8 RCTs (1477 participants) comparing CPR training with correcti
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback-based CPR training is associated with more accurate chest compression performance than standard instruction](feedback-based-cpr-training-improves-compression-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Training with corrective feedback devices improves retention of chest compression depth at 3 months, with a pooled mean difference of 17.99% in depth score](cpr-feedback-devices-retention-3-months.md) — related
 - [CPR feedback devices during training lower mean compression rate immediately after training (SMD −0.29)](feedback-devices-lower-mean-compression-rate-acquisition.md) — related
 - [CPR feedback devices during training improve compression depth compliance immediately after training (SMD 0.98)](feedback-devices-improve-depth-compliance-acquisition.md) — related

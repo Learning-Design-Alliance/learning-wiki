@@ -62,11 +62,12 @@ Zero-inflated Poisson analysis of the Parenting Stress Index parent domain in th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Behavioral parent training improves parenting behaviors, by more in parents' own ratings (SMD 0.70) than in observations (0.41)](behavioral-parent-training-parenting-behaviors-smd-070.md) — the general claim this finding bears on, with the studies behind it
 - [JASPER parent coaching produces significantly greater increases in parent-child joint engagement than a psychoeducational parent intervention, with a large effect maintained at follow-up](jasper-joint-engagement-large-effect-maintained.md) — related
 - [JASPER improves functional play diversity and highest play level at post-treatment, but these gains do not maintain at follow-up](jasper-play-gains-not-maintained.md) — related
 - [JASPER gains in joint engagement generalize to the classroom, with children engaging their teachers significantly more than PEI children](jasper-classroom-generalization-joint-engagement.md) — related
 - [Both treatment groups made large developmental language gains over the study, with no differences between JASPER and PEI](language-gains-both-groups-no-treatment-difference.md) — related
 - [The AI-personalized group was associated with larger stress reduction than standardized and control groups (PSS d = 1.42)](ai-personalized-stress-reduction-pss.md) — related
-- [Parent Implemented Intervention Improves Outcomes](parent-implemented-intervention-improves-outcomes.md) — a broader claim this one bears on
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](parent-implemented-intervention-improves-outcomes.md) — a broader claim this one bears on

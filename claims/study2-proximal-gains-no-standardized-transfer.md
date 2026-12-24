@@ -81,8 +81,9 @@ No reliable difference was detected on Woodcock-Johnson III Passage Comprehensio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [About 28 hours of small-group read-aloud and text discussion improved struggling middle-school readers' knowledge of taught words (d = .78), with no reliable difference detected on comprehension measures](study1-vocabulary-gain-no-standardized-transfer.md) — related
 - [The intervention showed an initial significant effect on the TLC-2 Reasoning subtest that did not survive multiple-comparison correction](tlc-reasoning-effect-not-retained-after-correction.md) — related
 - [In a 13-student randomised pilot, students with high-functioning autism taught word meanings and main ideas in small groups progressed more than controls in vocabulary, main ideas and comprehension, but no significance test was run](comprehension-moderate-effect-hfasd-pilot.md) — related

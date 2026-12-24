@@ -43,8 +43,9 @@ Preliminary first-year result of an experiment that randomly assigned 60 schools
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [After one year of training school teams to analyse student data together, teachers in schools randomly assigned to the programme reported working with data with colleagues more often than teachers in control schools](using-data-collaborative-data-use-increase.md) — related
 - [A trial that randomised 48 elementary schools to Everyday Mathematics or their usual maths curriculum detected no reliable difference in maths achievement in either of two years](em-scale-up-no-significant-overall-impact.md) — related
 - [After one year at scale, schools assigned to Everyday Mathematics showed no reliable difference in kindergarten and grade 3 maths achievement from schools keeping their usual curriculum](em-year1-no-significant-itt-impact.md) — related

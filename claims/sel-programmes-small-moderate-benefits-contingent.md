@@ -46,7 +46,7 @@ The review's synthesis of the social-emotional learning and behaviour programmes
 
 ## Related Claims
 - [Critical studies argue manual-based programmes in Nordic ECEC can normalise behaviour, subordinate professional knowledge, and reproduce inequalities](critical-perspectives-manual-based-programmes-normalising.md) — related
-- [Program and delivery characteristics moderate SEL effects: implementation quality, duration, skill practice, and delivery agent](sel-effects-moderators-implementation-delivery.md) — related
+- [In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects](sel-effects-moderators-implementation-delivery.md) — related
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — related
 - [Whole school interventions yield small but statistically significant post-intervention improvements in social and emotional adjustment, behavioural adjustment, and internalising symptoms](whole-school-small-significant-sel-effects.md) — related
 - [SEL programs implemented well show positive impacts on targeted skills and academic outcomes, including meta-analytic support](sel-programs-academic-outcomes.md) — related

@@ -43,8 +43,11 @@ Metasynthesis dose findings from 14 syntheses reporting duration information; ei
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CPD programs extending beyond short-term interventions, with follow-up sessions and embedded support, are more likely to impact teaching practices](cpd-long-term-engagement-impact.md) — the general claim this finding bears on, with the studies behind it
+
+- [Roughly 50 hours of professional development in a specific area is often recommended, but the studies read here do not show that 50 hours is a threshold](fifty-hours-content-specific-pd.md) — the general claim this finding bears on, with the studies behind it
 - [In-service professional development including trainer introduction/demonstration, active authentic learning, reflection, and coaching or feedback is associated with positive teacher and student outcomes, with literal replication in all 15 research syntheses](pd-core-features-replication-all-15-syntheses.md) — related
 - [Extended follow-up supports reinforcing in-service learning were associated with positive teacher and student outcomes, with replication in 13 of 15 research syntheses](pd-extended-follow-up-supports-positive-outcomes.md) — related
 - [Training durations varied widely, most commonly 1–5 days/sessions (22%), ranging from one-off lectures to content embedded across four-year degrees](cst-duration-variation-one-to-five-days-common.md) — related

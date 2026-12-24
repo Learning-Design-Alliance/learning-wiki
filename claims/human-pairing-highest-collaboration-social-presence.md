@@ -61,6 +61,20 @@ Daryanto, T., Ding, X., Ping, K., Wilhelm, L. T., Chen, Y., Brown, C., & Rho, E.
 
 > "participants in both HHAI conditions reported significantly higher social presence"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does an AI partner or companion give learners the sense of company that a human partner does?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **5 distinct studies** (3 causal, 2 qualitative), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Fan 2025](https://doi.org/10.1186/s40594-025-00537-3) | q2 · causal · r2 | i1 | this claim |
+| [Daryanto et al. 2026](https://doi.org/10.1145/3772318.3791773) | q3 · causal · r2 | i? | this claim |
+| [Qian Xu 2026](https://doi.org/10.3390/educsci16020278) | q3 · causal · r1 | i? | [Learners using the learning-pal feature did not differ significantly in perceived social p](learning-pal-did-not-increase-social-presence.md) (qualifies) |
+| [social-shared](https://doi.org/10.1145/3816972) | q2 · qualitative · r2 | i? | [Both students and teachers believe AI cannot capture social dynamics and emotional feeling](ai-cannot-capture-social-emotional-dynamics.md) (supports) |
+| [Annamalai N 2026](https://doi.org/10.3389/fpsyg.2026.1875727) | q2 · qualitative · r3 | i? | [Students experience a perceived sense of support and connectedness through conversational ](chatgpt-perceived-relatedness-support.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 A second, much smaller experiment used the same questionnaires and also found that people felt more collaboration and social presence with a human partner than with AI alone. Its human pairs always had an AI helper, so it does not test the ranking of human pairs without AI. It suggests that the human partner matters, and that adding AI to a pair need not remove the benefit. Both studies rely on self-ratings straight after the work, and neither shows that a stronger sense of presence led to more learning.

@@ -46,5 +46,5 @@ Coded analysis of the 12 transcripts from four recorded teams; Figure 2 shows av
 
 ## Related Claims
 - [In a TBL physiology course, higher-cognitive-level questions were associated with significantly more conceptual explanations in team discussions than lower-level questions](higher-level-questions-more-conceptual-explanations.md) — related
-- [Positioning students as sources increases productive participation in science discourse](positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) — related
+- [In one lower-secondary genetics class, most of the everyday resources that students brought into talk came up in exchanges among several participants](positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) — related
 - [In the case discourse, failure to integrate individuals' ideas with sound verification was linked to low-level inquiry outcomes, while successful high-level grounding enabled groups to integrate ideas and negotiate shared knowledge](idea-integration-linked-to-grounding-quality-in-case-discourse.md) — related

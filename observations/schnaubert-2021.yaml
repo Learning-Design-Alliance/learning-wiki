@@ -1,0 +1,690 @@
+# Schnaubert, Krukowski & Bodemer (2021): what learners do with a partner's
+# answers and stated confidence. One within-subject laboratory experiment, N = 60,
+# German university, computer-generated "learning partner".
+#
+# Things to know about how it was recorded:
+# - Every contrast is within subject. The arms are the learner's own answers before
+#   seeing the partner, the answers after, whether the partner agreed or disagreed
+#   on a statement, and the partner's confidence level on a text.
+# - Table 2's row labels are swapped against the text: it prints "Changes to agree
+#   1.13 1.44 / Changes to disagree 2.30 1.57", while the text says 1.13 times to
+#   disagree and 2.3 times to agree, which is also what the counts (138 changes to
+#   agree, 68 to disagree) and the test show. The text is followed.
+# - Correlations in H1b, H1c, H3a and H3b are the MEAN of within-person
+#   point-biserial rank correlations, tested against zero across learners. They
+#   say on which items a learner acts, not which learners act.
+# - Degrees of freedom vary because learners with no variance dropped out of a
+#   test. The article prints no n for those tests, so `sample` is omitted there and
+#   the df is in `statistic`.
+# - d is recorded as printed, unsigned; the direction is in `interpretation`.
+
+schema_version: 2
+study:
+  key: schnaubert-2021
+  citation: 'Schnaubert, L., Krukowski, S., & Bodemer, D. (2021). Assumptions and confidence of others:
+    the impact of socio-cognitive information on metacognitive self-regulation. Metacognition and Learning.'
+  doi: 10.1007/s11409-021-09269-5
+  design:
+    family: other
+    design_detail: Within-subject laboratory experiment. Partner agreement (yes or no) varied within each
+      text and partner confidence (low, medium, high) varied across four texts; topics were given in random
+      order and randomly assigned to confidence levels. The learning partner's answers were computer generated
+      from each learner's own first answers. No condition without partner information.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: direction-change-more-often-to-agree
+  bearing: supports
+  anchor: schnaubert-2021
+- claim: low-own-confidence-drives-assumption-change
+  bearing: supports
+  anchor: schnaubert-2021
+- claim: partner-confidence-no-effect-on-change
+  bearing: supports
+  anchor: schnaubert-2021
+- claim: partner-confidence-raises-perceived-competence
+  bearing: supports
+  anchor: schnaubert-2021
+evidence_base:
+  unit: participants
+  size:
+    value: 60
+    unit: participants
+  additional_sizes:
+  - value: 61
+    unit: participants
+    note: took part; one excluded for a server error
+  - value: 24
+    unit: items
+    note: true-false statements per learner, six on each of four texts
+  - value: 412
+    unit: items
+    note: answers in conflict with the partner before adjustment, over all learners
+  population:
+    description: Adults at a German university, 34 female and 26 male, 86.67% students, recruited mainly
+      through Facebook and a psychology and applied cognitive and media science programme; self-rated
+      German 4.73 (SD 0.52) of 5.
+    age_or_stage: University students, mostly
+    age:
+      unit: years
+      median: 23
+      note: IQR = 5
+  context:
+    setting: Research laboratory, everything on a computer, about 25 minutes (M = 24.63, SD = 4.60), no
+      time limits
+    content: Short expository texts (223 to 335 words) on decoherence, electrophoresis, economics of fertility
+      and praxeology
+    language: German
+    period: December 2016 to February 2017
+  arms:
+  - id: own-answers-before
+    description: The learner's own true or false judgements with confidence after reading, before any
+      partner information.
+  - id: answers-after-partner
+    description: The same statements judged again with the partner's judgement and confidence visible.
+    elements:
+    - term: socio-cognitive information on a learning partner
+    implementation_notes:
+    - Learners were told the partner was another participant; the answers were computer generated.
+    - No instruction on how to use the information and no other social cues.
+    - The article ran no check of whether participants believed the partner was real.
+  - id: partner-disagrees
+    description: Statements on which the displayed partner answer was the opposite of the learner's (about
+      half within each text).
+  - id: partner-agrees
+    description: Statements on which the displayed partner answer matched the learner's (about half within
+      each text).
+  - id: partner-uncertain
+    description: One text on which the partner answered with confidence 0 or 1.
+  - id: partner-medium
+    description: Two texts on which the partner answered with confidence 2 or 3; the two ratings were
+      averaged.
+  - id: partner-certain
+    description: One text on which the partner answered with confidence 4 or 5.
+comparisons:
+- id: after-vs-before-partner
+  kind: within-subject-baseline
+  index_arm: answers-after-partner
+  reference_arm: own-answers-before
+  description: Answers after seeing the partner's against the same learner's answers before. No group
+    answered twice without partner information.
+- id: disagreement-vs-agreement
+  kind: other
+  index_arm: partner-disagrees
+  reference_arm: partner-agrees
+  description: 'Within subject: reversals of an answer when the partner disagreed (ending in agreement)
+    against reversals when the partner agreed (ending in disagreement).'
+- id: partner-confidence-levels
+  kind: other
+  index_arm:
+  - partner-medium
+  - partner-certain
+  reference_arm: partner-uncertain
+  description: 'Within subject: three levels of partner confidence, tested together and as a linear trend.'
+- id: own-confidence-and-change
+  kind: none
+  description: Relation, within each learner, between the learner's own first confidence and changing
+    an answer the partner disagreed with. Confidence was measured, not varied.
+- id: partner-confidence-and-change
+  kind: none
+  description: Relation, within each learner, between the partner's displayed confidence and changing
+    an answer the partner disagreed with.
+- id: perceived-competence-and-change
+  kind: none
+  description: Relation between rated partner competence and the share of disagreements changed.
+- id: information-requests
+  kind: none
+  description: Relation, within each learner, between confidence or conflict on a statement and asking
+    for more information about it.
+observations:
+- id: convergence-distance-d
+  sample:
+    value: 60
+    unit: participants
+  comparison_ref: after-vs-before-partner
+  outcome:
+    construct: Distance between own and partner answers
+    source_language: the absolute distance between own and partner answers
+    measure: Mean absolute distance over 24 true-false statements on the combined assumption and confidence
+      scale
+    scale: 0 to 10
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test, directly after seeing the partner's answers on a text
+  result:
+    measure_type: cohens_d
+    estimate: 0.78
+    p_value: <.001
+    statistic: t(59) = 6.15
+    descriptives: before 3.02 (SD 0.52), after 2.62 (SD 0.58), difference 0.41 (SD 0.51)
+    interpretation: Answers moved closer to the partner's.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: a paired t-test revealed that the difference between the values was statistically significant
+    (t(59) = 6.15, p < 0.001, d = 0.78)
+  source_location: Results, Hypothesis 1a; Table 1
+- id: mean-distance-before
+  sample:
+    value: 60
+    unit: participants
+  arm_ref: own-answers-before
+  outcome:
+    construct: Distance between own and partner answers
+    source_language: the absolute distance between own and partner answers
+    measure: Mean absolute distance over 24 true-false statements on the combined assumption and confidence
+      scale
+    scale: 0 to 10
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: pre-test, before seeing the partner's answers
+  result:
+    measure_type: mean
+    estimate: 3.02
+    sd: 0.52
+    unit: points of absolute distance (0 to 10)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Pre adjustment 3.02 0.52
+  source_location: Table 1
+- id: mean-distance-after
+  sample:
+    value: 60
+    unit: participants
+  arm_ref: answers-after-partner
+  outcome:
+    construct: Distance between own and partner answers
+    source_language: the absolute distance between own and partner answers
+    measure: Mean absolute distance over 24 true-false statements on the combined assumption and confidence
+      scale
+    scale: 0 to 10
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test, directly after seeing the partner's answers on a text
+  result:
+    measure_type: mean
+    estimate: 2.62
+    sd: 0.58
+    unit: points of absolute distance (0 to 10)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Post adjustment 2.62 0.58
+  source_location: Table 1
+- id: change-to-agree-vs-disagree-d
+  sample:
+    value: 60
+    unit: participants
+  comparison_ref: disagreement-vs-agreement
+  outcome:
+    construct: Changing the direction of an answer
+    source_language: change of the direction of an assumption
+    measure: Number of statements on which the true or false judgement was reversed after seeing the partner's
+      answer
+    scale: count per learner
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test, directly after seeing the partner's answers on a text
+  result:
+    measure_type: cohens_d
+    estimate: 0.58
+    p_value: <.001
+    statistic: t(59) = 4.44
+    descriptives: changed to agree 2.3 times and to disagree 1.13 times on average, mean difference 1.17
+      (SD 2.04)
+    interpretation: More changes that ended in agreement than changes that ended in disagreement.
+    note: Table 2 prints the two means against the opposite labels; the text and the counts agree with
+      each other and are followed.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: people changing their assumptions significantly more often to agree with a partner than
+    to disagree (t(59) = 4.44, p < 0.001, d = 0.58)
+  source_location: Results, Hypothesis 1a
+- id: share-of-conflicts-changed-to-agree
+  sample:
+    value: 60
+    unit: participants
+  arm_ref: partner-disagrees
+  outcome:
+    construct: Changing the direction of an answer
+    source_language: change of the direction of an assumption
+    measure: Number of statements on which the true or false judgement was reversed after seeing the partner's
+      answer
+    scale: percent of initially conflicting answers
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test, directly after seeing the partner's answers on a text
+  result:
+    measure_type: probability
+    estimate: 33.5
+    unit: percent of the 412 conflicts before adjustment
+    descriptives: 138 of 412 conflicts
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: there were 412 conflicts pre adjustment and 138 times learners changed their answer to
+    agree with the partner (33.50% of the conflicting cases)
+  source_location: Results, Hypothesis 1a
+- id: share-of-agreements-changed-to-disagree
+  sample:
+    value: 60
+    unit: participants
+  arm_ref: partner-agrees
+  outcome:
+    construct: Changing the direction of an answer
+    source_language: change of the direction of an assumption
+    measure: Number of statements on which the true or false judgement was reversed after seeing the partner's
+      answer
+    scale: percent of initially agreeing answers
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test, directly after seeing the partner's answers on a text
+  result:
+    measure_type: probability
+    estimate: 9.4
+    unit: percent of the 710 initial agreements
+    descriptives: 68 of 710 agreements, as printed
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: learners changed their answers to disagree 68 times in total (out of 710; 9.40%)
+  source_location: Results, Hypothesis 1a
+- id: own-confidence-change-correlation
+  comparison_ref: own-confidence-and-change
+  outcome:
+    construct: Link between own initial confidence and changing an answer under disagreement
+    source_language: confidence and change in the face of disagreements
+    measure: Per learner, correlation between initial confidence (0 to 5) and changing the answer (0,
+      1) over statements where the partner disagreed
+    scale: correlation, -1 to 1
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test, directly after seeing the partner's answers on a text
+  result:
+    measure_type: correlation
+    estimate: -0.43
+    p_value: <.001
+    statistic: t(47) = -8.03 against zero, 10,000 percentile bootstrap
+    descriptives: SD of the coefficients 0.37; d = 1.16 for the difference from zero
+    interpretation: Learners changed mainly the answers they had been less sure of.
+    note: mean within-person point-biserial rank correlation
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: found the mean coefficient to be negative (M = -0.43, SD = 0.37) ... (t(47) = − 8.03,
+    p < 0.001, d = 1.16)
+  source_location: Results, Hypothesis 1b
+- id: own-confidence-changed-vs-persisted-d
+  comparison_ref: own-confidence-and-change
+  outcome:
+    construct: Own initial confidence on answers later changed or kept
+    source_language: mean confidence for answers that were changed ... persisted
+    measure: Mean initial confidence over statements where the partner disagreed
+    scale: 0 uncertain to 5 completely certain
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: pre-test confidence, split by what the learner did at post-test
+  result:
+    measure_type: cohens_d
+    estimate: 1.01
+    p_value: <.001
+    statistic: t(50) = -7.71
+    descriptives: changed 2.13 (SD 1.17), persisted 3.39 (SD 1.02), difference -1.26 (SD 1.17)
+    interpretation: Confidence was lower on changed answers than on kept ones.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: revealed a significant difference between the measures (t(50) = − 7.71, p < 0.001, d =
+    1.01); mean difference was − 1.26
+  source_location: Results, Hypothesis 1b; Table 3
+- id: partner-confidence-change-correlation
+  comparison_ref: partner-confidence-and-change
+  outcome:
+    construct: Link between partner confidence and changing an answer under disagreement
+    source_language: partner confidence and change in the face of disagreements
+    measure: Per learner, correlation between the partner's displayed confidence (0 to 5) and changing
+      the answer (0, 1) over statements where the partner disagreed
+    scale: correlation, -1 to 1
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test, directly after seeing the partner's answers on a text
+  result:
+    measure_type: correlation
+    estimate: 0.04
+    p_value: '.490'
+    statistic: t(50) = 0.70 against zero
+    descriptives: SD of the coefficients 0.43; d = 0.09 for the difference from zero
+    interpretation: No significant deviation from zero. Equivalence was not tested for this correlation.
+    note: mean within-person point-biserial rank correlation
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The mean coefficient was slightly positive (M = 0.04, SD = 0.43). ... no significant deviation
+    from zero (t(50) = 0.70, p = 0.490, d = 0.09)
+  source_location: Results, Hypothesis 1c
+- id: partner-confidence-changed-vs-persisted-d
+  comparison_ref: partner-confidence-and-change
+  outcome:
+    construct: Partner confidence on answers the learner changed or kept
+    source_language: mean partner confidence values
+    measure: Mean partner confidence over statements where the partner disagreed
+    scale: 0 uncertain to 5 completely certain
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test, directly after seeing the partner's answers on a text
+  result:
+    measure_type: cohens_d
+    estimate: 0.12
+    p_value: '.408'
+    statistic: t(50) = 0.83
+    descriptives: changed 2.99 (SD 0.81), persisted 2.85 (SD 0.68), difference 0.16 (SD 1.16)
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: no significant difference between the measures (t(50) = 0.83, p = 0.408, d = 0.12)
+  source_location: Results, Hypothesis 1c; Table 3
+- id: perceived-competence-by-partner-confidence
+  sample:
+    value: 60
+    unit: participants
+  comparison_ref: partner-confidence-levels
+  outcome:
+    construct: Perceived competence of the partner
+    source_language: the competence estimation
+    measure: One rating per text of the partner's competence, rank-transformed before the ANOVA
+    scale: 11-point scale, 0 not competent to 10 highly competent
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after viewing the partner's answers on a text, before the post-test
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.56
+    p_value: <.001
+    statistic: F(1.79, 105.32) = 73.49
+    model: Within-subject ANOVA on rank-transformed ratings, Huynh-Feldt corrected
+    note: Mean ranks by level are shown only in Figure 4 and are not read off.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: highly significant effect of the partners' confidence level on the competence estimation
+    (F(1.79,105.32) = 73.49, p < 0.001, ηp 2 = 0.56)
+  source_location: Results, Hypothesis 2a
+- id: perceived-competence-linear-trend
+  sample:
+    value: 60
+    unit: participants
+  comparison_ref: partner-confidence-levels
+  outcome:
+    construct: Perceived competence of the partner
+    source_language: the competence estimation
+    measure: One rating per text of the partner's competence, rank-transformed before the ANOVA
+    scale: 11-point scale, 0 not competent to 10 highly competent
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: after viewing the partner's answers on a text, before the post-test
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.65
+    p_value: <.001
+    statistic: F(1, 59) = 109.39
+    model: Planned linear contrast over the three confidence levels
+    interpretation: Perceived competence rose with partner confidence.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: a linear trend (F(1,59) = 109.39, p < 0.001, ηp 2 = 0.65)
+  source_location: Results, Hypothesis 2a
+- id: perceived-competence-on-answer-change
+  sample:
+    value: 60
+    unit: participants
+  comparison_ref: perceived-competence-and-change
+  outcome:
+    construct: Share of disagreements the learner resolved by changing
+    source_language: percentage of changes of the general direction of the answer
+    measure: Per learner and text, share of initial disagreements that ended in agreement
+    scale: proportion
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test, directly after seeing the partner's answers on a text
+  result:
+    measure_type: regression_coefficient
+    bound:
+      operator: <
+      value: 0.01
+    ci_lower: -0.01
+    ci_upper: 0.02
+    interval_type: confidence
+    p_value: '.246'
+    statistic: F = 1.36, t = 1.16, df2 = 146.83
+    model: Mixed model with perceived competence as fixed effect, REML; pseudo R2 = 0.02
+    unit: change in proportion per point of rated competence
+    interpretation: No significant effect. The slope is printed only as "< 0.01".
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: perception of partner competence has no impact on the percentage of changes of the general
+    direction of the answer (β < 0.01, p = 0.246)
+  source_location: Results, Hypothesis 2b; Table 4
+- id: confidence-based-information-requests
+  comparison_ref: information-requests
+  outcome:
+    construct: Requesting information on answers held with low confidence
+    source_language: decision to request additional information
+    measure: Yes or no request for additional information on each of the 24 statements (no information
+      was actually supplied)
+    scale: correlation, -1 to 1
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test, directly after seeing the partner's answers on a text
+  result:
+    measure_type: correlation
+    estimate: -0.44
+    p_value: <.001
+    statistic: t(50) = -11.21 against zero
+    descriptives: SD of the coefficients 0.28; d = 1.57 for the difference from zero
+    interpretation: Learners asked for information mainly on answers they were unsure of after seeing
+      the partner.
+    note: mean within-person point-biserial rank correlation
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: − 0.44 (SD = 0.28). A one sample t-test (tested against zero) showed a highly significant
+    result (t(50) = − 11.21, p < 0.001, d = 1.57)
+  source_location: Results, Hypothesis 3a
+- id: conflict-based-requests-after-adjustment
+  comparison_ref: information-requests
+  outcome:
+    construct: Requesting information on answers still in conflict with the partner's
+    source_language: decision to request additional information
+    measure: Yes or no request for additional information on each of the 24 statements (no information
+      was actually supplied)
+    scale: correlation, -1 to 1
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: post-test, directly after seeing the partner's answers on a text
+  result:
+    measure_type: correlation
+    estimate: 0.04
+    p_value: '.193'
+    statistic: t(50) = 1.32 against zero
+    descriptives: SD of the coefficients 0.20; d = 0.20 for the difference from zero
+    interpretation: 'Not different from zero, and not shown equivalent to zero: against bounds of d =
+      -0.20 and 0.20 the lower test was significant (p = .004) and the upper was not (p = .457).'
+    note: mean within-person point-biserial rank correlation; conflict is the degree of distance after
+      adjustment
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The mean correlation coefficient across the sample was at 0.04 (SD = 0.20). ... showed
+    no significant deviation (t(50) = 1.32, p = 0.193, d = 0.20)
+  source_location: Results, Hypothesis 3b; Table 5
+- id: conflict-based-requests-before-adjustment
+  comparison_ref: information-requests
+  outcome:
+    construct: Requesting information on answers that first conflicted with the partner's
+    source_language: decision to request additional information
+    measure: Yes or no request for additional information on each of the 24 statements (no information
+      was actually supplied)
+    scale: correlation, -1 to 1
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: conflict as it stood at pre-test; request made at post-test
+  result:
+    measure_type: correlation
+    estimate: 0.06
+    p_value: '.059'
+    statistic: t(51) = 1.94 against zero
+    descriptives: SD of the coefficients 0.23; d = 0.26 for the difference from zero
+    interpretation: Not significant for degree of conflict. The same analysis with conflict coded present
+      or absent was significant before adjustment (M = 0.07, p = .032).
+    note: mean within-person point-biserial rank correlation
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: was close to zero (M = 0.06, SD = 0.23) ... there was no significant deviation (t(51)
+    = 1.94, p = 0.059, d = 0.26)
+  source_location: Results, Hypothesis 3b
+not_yet_extracted:
+- 'Conflict coded present or absent: M = 0.07 (SD 0.24) before and M = 0.06 (SD 0.20) after adjustment,
+  with equivalence tests (Table 5).'
+- 'Paired comparison of conflict-based requests before and after adjustment: t(50) = 0.954, p = .345,
+  d = 0.12.'
+- Counts of learners who changed more often to agree (36), to disagree (12) or equally (12).

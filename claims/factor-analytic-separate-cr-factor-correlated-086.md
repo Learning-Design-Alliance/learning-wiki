@@ -43,8 +43,9 @@ The review's synthesis of nine factor analytic studies. It reports four confirma
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Scores on open-ended and multiple-choice assessments are highly correlated, with correlations of 0.92 for stem-equivalent items and 0.85 for non-stem-equivalent items across published studies](mcq-open-ended-high-score-correlations.md) — the general claim this finding bears on, with the studies behind it
 - [Factor-analytic studies generally find open-ended and multiple-choice formats load on a single construct in precise-science domains, though two-factor models fit better in English and government assessments](single-construct-factor-analysis-formats.md) — related
 - [Integrated testlet and constructed-response scores correlate more closely with each other than ITs correlate among themselves, suggesting the formats measure the same construct](it-cr-measure-same-construct.md) — related
 - [Across sixteen spatial tests, a three-factor hierarchical model (Navigation, Object Manipulation, Visualization) fit best, with factors correlated r = 0.73–0.95 loading on a general Spatial Ability factor](hierarchical-three-factor-spatial-structure.md) — related

@@ -45,8 +45,9 @@ Qualitative analysis of student–AI interaction logs and Moodle answers for the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students frequently accepted misleading AI recommendations (overreliance) while rarely rejecting correct ones (underreliance)](overreliance-frequent-underreliance-rare.md) — the general claim this finding bears on, with the studies behind it
 - [On a question the AI answered incorrectly, the change in students' correct/incorrect responses between attempts was not statistically significant (McNemar p = 0.146)](mcnemar-no-significant-change-type-conversion-question.md) — related
 - [Copy & paste was the most used interaction strategy with ChatGPT, and 62% of final answers were extracted directly from ChatGPT](copy-paste-dominant-chatgpt-strategy.md) — related
 - [Student narratives complicated the educator assumption that copied AI answers imply no learning, revealing invisible post-AI learning activities](invisible-learning-beyond-ai-answers.md) — related

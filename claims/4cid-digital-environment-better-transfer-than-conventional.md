@@ -43,8 +43,9 @@ Quasi-experiment with 125 9th-graders in five natural classes randomly assigned 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](whole-task-performance-improves-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [A companion quasi-experimental study attributed greater performance and lower perceived mental effort to the 4C/ID digital environment, especially on transfer](melo-miranda-2015-efficiency-findings-attributed.md) — possibly the same claim (merge candidate)
 - [The advantage of the 4C/ID-based environment over conventional instruction was much larger on learning transfer than on knowledge reproduction](4cid-transfer-advantage-exceeds-reproduction-advantage.md) — possibly the same claim (merge candidate)
 - [During training sessions, experimental-group students were more focused and autonomous while control-group students were more dispersed and often did not complete transfer tasks](4cid-session-engagement-and-task-completion-observations.md) — related

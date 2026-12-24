@@ -43,8 +43,9 @@ Pre-test/post-test quasi-experiment with 87 seventh-grade male students (46 expe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Creative drama has a large significant positive effect on academic achievement (overall weighted ES = 1.68 under a random effects model across 40 studies)](creative-drama-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [The effect of drama-based teaching on attitudes towards science learning did not interact with achievement level](drama-attitude-gains-no-achievement-interaction.md) — related
 - [The effect of drama-based teaching on concept understanding did not interact with students' achievement level, benefiting high, average, and low achievers alike](drama-concept-gains-no-achievement-interaction.md) — related
 - [Drama-based science teaching improved students' attitudes towards science learning compared with traditional teaching](drama-teaching-improved-attitudes-towards-science.md) — related

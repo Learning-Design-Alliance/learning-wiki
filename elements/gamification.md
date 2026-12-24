@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 152 claims (114 for, 31 mixed, 7 against) · 97 studies (73 causal, 8 review, 7 quant-synthesis, 5 design, 2 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 33 of 97 report an effect size · 151 claims rest on one study
+> **Evidence** · 152 claims (114 for, 31 mixed, 7 against) · 98 studies (73 causal, 9 review, 7 quant-synthesis, 5 design, 2 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 33 of 98 report an effect size · 150 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.

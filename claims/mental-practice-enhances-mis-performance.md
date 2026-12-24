@@ -43,6 +43,24 @@ Review synthesis of three mental practice studies (Komesu et al. 2009; Arora et 
 
 > "All three studies who aimed to explore the impact of mental practice on MIS performance, both in simulated and real-life environment, found mental practice and its form of mental imagery to enhance surgical performance if used pre-operatively"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does rehearsing a procedure in the mind improve how it is performed?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **9 distinct studies** (7 causal, 2 review), `q1`–`q3`, 2 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Vajsbaher Tina 2018](https://doi.org/10.1186/s12893-018-0416-1) | q2 · review · r2 | i? | this claim |
+| [Nelskamp Arne 2021](https://doi.org/10.1186/s12909-021-02603-0) | q2 · causal · r2 | i3 | [Thirty minutes of supervised practice plus mental rehearsal led to better facial examinati](mental-training-beats-sodo-immediate-facial-examination.md) (supports) |
+| [Komesu Yuko 2009](https://doi.org/10.1016/j.ajog.2009.04.008) | q3 · causal · r2 | i? | [Preoperative mental imagery produces higher first-cystoscopy surgical performance scores t](mental-imagery-improves-first-cystoscopy-performance-novice-residents.md) (supports) |
+| [Souiki Tarik 2021](https://doi.org/10.1186/s12909-021-02987-z) | q3 · causal · r1 | i? | [Novice surgeons who performed a mental imagery rehearsal before physical practice achieved](mental-imagery-rehearsal-higher-anastomosis-overall-score.md) (supports) |
+| [Boulet N 2026](https://doi.org/10.5334/pme.2069) | q3 · causal · r2 | i1 | [A pre-procedural guided mental imagery session increases uncomplicated first-puncture succ](mental-imagery-first-puncture-success-pvc.md) (supports) |
+| [Mahoney B 2021](https://doi.org/10.1016/j.anclin.2021.08.001) | q2 · causal · r? | i? | [Mental imagery training developed epidural anesthesia technical skills as effectively as l](mental-imagery-as-effective-as-haptic-simulator.md) (qualifies) |
+| [Levy Manon 2025](https://doi.org/10.1186/s12909-025-07782-8) | q2 · causal · r1 | i? | [Novice anesthesia residents who were assigned repeated mental imagery of a cognitive aid s](mental-imagery-cognitive-aid-improves-nontechnical-skills-cpr-simulation.md) (qualifies) |
+| [Snelgrove Huon; Gabbott Ben 2020](https://doi.org/10.1186/s12909-020-02131-3) | q1 · review · r3 | i? | [Evidence for transfer and long-term impact of mental practice is sparse but includes posit](mp-transfer-evidence-sparse-positive.md) (qualifies) |
+| [Sparn Moritz B. 2025](https://doi.org/10.1007/s00464-025-12012-9) | q3 · causal · r2 | i? | [Mental imagery before VRST did not significantly improve novice surgeons' overall OSATS sc](mental-imagery-no-overall-osats-improvement.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

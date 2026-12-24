@@ -43,8 +43,9 @@ Narrative synthesis; the reviewers pool no effects. Among 118 grade 8 learners i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Captions improve second-language learners' comprehension and vocabulary from video, by a large amount on average but with wide variation between studies](captioning-second-language-videos-large-benefits.md) — the general claim this finding bears on, with the studies behind it
 - [Exposure to TV-series video clips did not produce a statistically significant advantage in immediate learning of formulaic sequences](tv-clips-no-significant-fs-learning-difference.md) — related
 - [Personal, out-of-school experiences serve as real resources for sense making in classroom discussion](personal-experiences-as-classroom-learning-resources.md) — related
 - [Students reported that communication technologies made the unit's topics more understandable and supported knowledge retention, with some reporting behavior change](students-report-technologies-aided-understanding-and-retention.md) — a broader claim this one bears on

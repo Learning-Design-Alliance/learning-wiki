@@ -44,6 +44,7 @@ The review reports, citing Newkirk-Turner and Johnson (2018), United States find
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Greater linguistic complexity increases the difficulty of English-language math items for ELLs compared to non-ELLs of equivalent math proficiency](linguistic-complexity-increases-ell-math-item-difficulty.md) — the general claim this finding bears on, with the studies behind it
 - [Assessing multilingual learners for disabilities is hampered by a shortage of valid, linguistically appropriate measures and by testing only in English, so observations, language samples and portfolios are recommended alongside tests](assessment-barriers-young-multilingual-learners.md) — a broader claim this one bears on

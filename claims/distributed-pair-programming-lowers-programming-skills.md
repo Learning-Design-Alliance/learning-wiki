@@ -44,7 +44,8 @@ Independent samples t-tests comparing pooled distributed pair programming (G1, G
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students who collaborated (in collaborative and combined conditions) reported higher situational interest in the fractions activity](collaborating-students-higher-situational-interest.md) — the general claim this finding bears on, with the studies behind it
 - [The combined intervention of peer-facilitated learning and distributed pair programming does not outperform other conditions](combined-intervention-no-added-benefit.md) — related
 - [Online peer-facilitated learning significantly improves programming skills, enjoyment of learning, and intention to learn compared to non-peer-facilitated learning](peer-facilitated-learning-improves-programming-outcomes.md) — related

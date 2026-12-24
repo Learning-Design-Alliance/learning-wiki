@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: The tabl
 - [Syntax](../learner-variables/syntax.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [G-DA instruction improved L2 writing performance: the experimental group outperformed the control group on the posttest](gda-outperformed-control-writing-posttest.md) — the general claim this finding bears on, with the studies behind it
 - [Dynamic task-type vocabulary instruction produces significantly better vocabulary gains than static task-type instruction among intermediate EFL learners](dynamic-task-type-better-vocabulary-gains.md) — related
 - [Grammar consciousness-raising activities produce significantly higher grammar posttest scores than deductive grammar teaching for young EFL learners](gcr-activities-significant-posttest-advantage-young-efl.md) — related
 - [Novice L2 learners using MUDT-Tutor syntax-aware feedback achieved significantly higher learning gains (13.73 points) than a no-feedback control group (7.88 points), t(29)=2.51, p=0.018, d=0.90](mudt-tutor-syntax-aware-feedback-higher-gains.md) — related

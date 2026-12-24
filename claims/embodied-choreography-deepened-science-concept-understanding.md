@@ -42,10 +42,27 @@ Qualitative focus-group and reflective-paper study of the shared science-dance s
 
 > "But surprisingly, working out how to move our bodies in a way to portray a polymer's behaviour in certain situations actually accelerated my understanding of the topics themselves."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners and teachers say that acting a concept out helped understanding?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **7 distinct studies** (4 qualitative, 2 design, 1 causal), `q1`–`q3`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Baljon 2021](https://doi.org/10.48550/arxiv.2106.03992) | q2 · qualitative · r2 | i? | this claim; [A minority of science students reported no learning benefit from teaching concepts through](some-science-students-no-benefit-from-movement.md) (qualifies) |
+| [B. D. M. Hatin 2020](https://doi.org/10.1038/s41539-020-00077-1) | q2 · design · r2 | i? | [Students rated their understanding of, and ability to explain, key neural communication co](embodied-nerf-activities-increase-self-reported-understanding-neural-communication.md) (supports) |
+| [Carol Marie Webster 2022](https://doi.org/10.48550/arxiv.2208.08441) | q1 · qualitative · r1 | i? | [The authors report that acting out a dance-physics video with gestures and poses helped th](bodily-activation-deepened-physics-understanding-digital-performance.md) (supports) |
+| [Barber et al. 2007](https://doi.org/10.48550/arxiv.0706.2717) | q1 · design · r2 | i? | [The authors report that the kinesthetic experience enhances student understanding and that](kinesthetic-experience-enhances-understanding-physics-of-dance.md) (supports) |
+| [Solomon et al. 2022](https://doi.org/10.1080/10508406.2021.2023543) | q2 · qualitative · r2 | i? | [Embodied dance improvisation supports physics engagement and sense-making](embodied-dance-improvisation-supports-physics-engagement-and-sensemaking.md) (supports) |
+| [Simard 2023](https://doi.org/10.1371/journal.pone.0294422) | q1 · qualitative · r3 | i? | [Teachers perceive that combining movement with academic content consolidates learning, par](pal-movement-academic-consolidates-learning-perceived.md) (supports) |
+| [Dowlati 2016](https://doi.org/10.11114/jets.v4i9.1603) | q3 · causal · r2 | i? | [Self-reported confidence in knowledge increased in both groups after dramatization](dramatization-increases-student-confidence.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that role-playing exercises significantly enhanced students' 21st-century skills including communication, collaboration, and critical thinking](role-play-enhances-21st-century-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Embodied dance improvisation supports physics engagement and sense-making](embodied-dance-improvisation-supports-physics-engagement-and-sensemaking.md) — related
 - [Students rated their understanding of, and ability to explain, key neural communication concepts higher after a seminar of embodied Nerf-gun activities than before it (one group, no comparison)](embodied-nerf-activities-increase-self-reported-understanding-neural-communication.md) — related
 - [Science students tended to translate scientific concepts literally into choreography while dance students sought creative exploration, creating a disconnect](literal-translation-versus-choreographic-exploration-disconnect.md) — related

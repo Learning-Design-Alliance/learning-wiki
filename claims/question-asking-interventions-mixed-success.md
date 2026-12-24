@@ -42,6 +42,20 @@ The review reports, citing Courage (1989), that explicit training in generating 
 
 > "Most children did not improve their performance, and the modest training benefits, when present, did not generalize to other sets of stimuli or domains and were no longer apparent just a few days later."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*What gets learners to ask more or better questions: training, prompts, or a changed activity?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (3 causal, 1 review, 1 associational), `q1`–`q3`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Azzurra Ruggeri 2022](https://doi.org/10.1177/09637214221112114) | q1 · review · r3 | i? | this claim |
+| [Park 2025](https://doi.org/10.1038/s41539-025-00384-5) | q3 · causal · r3 | i? | [Question-asking practice does not increase prompted question generation on a novel-animal ](no-transfer-to-prompted-question-generation.md) (supports) |
+| [Sarah Shi Hui Wong 2026](https://doi.org/10.1007/s10648-025-10097-1) | q3 · causal · r2 | i2; i? | [Writing teaching scripts or textbook explanations improves university students' create-lev](generating-for-others-beats-notetaking-question-generation.md) (supports) |
+| Siko 2013 | q2 · associational · r? | i? | [Students who created games twice did not write significantly more higher-order questions t](repeat-game-design-no-significant-question-gain.md) (qualifies) |
+| [Hyoungwook Jin 2026](https://doi.org/10.48550/arxiv.2609.28918) | q3 · causal · r2 | i3 | [HelpCoach increased spontaneous question specificity during chatbot problem-solving compar](helpcoach-increased-spontaneous-question-specificity.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -67,5 +67,5 @@ Follow-up contrasts in the meta-analysis 1 moderator analysis: "studies involvin
 - [Meta1 Dgbl Stem Medium Large General Effect](meta1-dgbl-stem-medium-large-general-effect.md)
 - [Game time, game realism, and participants' educational level were not statistically significant moderators of game-based STEM learning effects](meta1-nonsignificant-moderators-time-realism-level.md) — related
 - [STEM subject area significantly moderates game-based learning effects: very large for computer courses (g = 1.077), small for mathematics (g = 0.179) and engineering (g = 0.271)](moderator-subject-area-meta1.md) — related
-- [Digital game-based learning benefited primary education most, with a large effect (ES = 0.835) significantly exceeding secondary and higher education](primary-education-largest-dgbl-effect.md) — related
+- [In a meta-analysis of digital game-based STEM learning, the effect was largest in primary education (ES = 0.835, against 0.487 and 0.492 in secondary and higher education), but the overall test of differences between levels was not significant](primary-education-largest-dgbl-effect.md) — related
 - [Learning outcome type significantly moderates game-based STEM learning effects: cognitive-skills outcomes (g = 0.91) exceed knowledge outcomes (g = 0.538)](moderator-learning-outcome-meta1.md) — related

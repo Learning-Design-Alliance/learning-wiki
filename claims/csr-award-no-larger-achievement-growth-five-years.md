@@ -43,8 +43,9 @@ Quasi-experimental comparison of Title I schools that received three-year CSR gr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reformed elementary schools made significant test-score improvements versus matched comparison schools, with gains growing gradually over four years](chicago-turnaround-elementary-test-score-gains-gradual.md) — the general claim this finding bears on, with the studies behind it
 - [Among US middle schools with comprehensive school reform grants, those adopting reform models with a limited research base gained in mathematics over three years, while no reliable gain was detected overall for models with a stronger research base](middle-school-csr-limited-research-base-gains.md) — related
 - [No relationship existed between elementary reading achievement gains and selection of a model with a scientific research base](elementary-reading-no-relationship-research-model.md) — related
 - [Low-performing CSR elementary schools that adopted models with scientific research bases gained in mathematics achievement after three years](low-performing-elementary-csr-math-gains-research-models.md) — related

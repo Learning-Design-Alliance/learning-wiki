@@ -33,6 +33,54 @@
         [
           "mastery-learning-effects-larger-for-lower-aptitude-students",
           "~"
+        ],
+        [
+          "mastery-learning-improves-circle-geometry-achievement",
+          "+"
+        ],
+        [
+          "mastery-learning-better-mole-concept-achievement-nigeria",
+          "+"
+        ],
+        [
+          "mathematics-mastery-year1-small-nonsignificant-positive-effect",
+          "-"
+        ],
+        [
+          "maths-mastery-secondary-itt-effect-non-significant",
+          "-"
+        ],
+        [
+          "mastery-learning-effect-size-levels",
+          "+"
+        ],
+        [
+          "mastery-benefit-near-transfer-only",
+          "~"
+        ],
+        [
+          "no-difference-calculus-friction-trial",
+          "-"
+        ],
+        [
+          "no-difference-newtons-laws-trial",
+          "-"
+        ],
+        [
+          "mastery-learning-higher-quantitative-chemistry-posttest",
+          "+"
+        ],
+        [
+          "mastery-learning-raises-chapter-achievement-sailing-seventh-grade",
+          "+"
+        ],
+        [
+          "u-pace-greater-final-grades-ab-than-face-to-face",
+          "~"
+        ],
+        [
+          "mathematics-mastery-combined-meta-analysis-one-month",
+          "~"
         ]
       ]
     },
@@ -42,6 +90,18 @@
       "members": [
         [
           "mastery-improves-retention",
+          "+"
+        ],
+        [
+          "mastery-learning-higher-retention-more-time-four-days",
+          "+"
+        ],
+        [
+          "mastery-learning-retention-decline-circle-geometry",
+          "~"
+        ],
+        [
+          "instructional-strategies-little-retention-benefit",
           "+"
         ]
       ]
@@ -61,6 +121,22 @@
         [
           "sex-advantage-diminishes-under-mastery-learning",
           "+"
+        ],
+        [
+          "mastery-learning-levels-scoring-students-equally",
+          "~"
+        ],
+        [
+          "mathematics-mastery-no-differential-effect-by-prior-achievement",
+          "~"
+        ],
+        [
+          "mathematics-mastery-quantile-regression-little-heterogeneity",
+          "-"
+        ],
+        [
+          "maths-mastery-no-differential-effect-by-attainment",
+          "~"
         ]
       ]
     },
@@ -83,6 +159,18 @@
         [
           "adaptive-learning-improves-outcomes",
           "~"
+        ],
+        [
+          "effort-score-threshold-tradeoff",
+          "+"
+        ],
+        [
+          "threshold-0-95-reasonable-compromise",
+          "~"
+        ],
+        [
+          "mastery-learning-feasible-usg-pvc-no-extra-time",
+          "-"
         ]
       ]
     },
@@ -123,6 +211,14 @@
         [
           "adaptive-mastery-versus-coverage-tension-null-result",
           "-"
+        ],
+        [
+          "mastery-learning-almost-doubles-learning-time-four-chapters",
+          "~"
+        ],
+        [
+          "time-reallocated-across-instructional-functions",
+          "+"
         ]
       ]
     },
@@ -188,6 +284,62 @@
         ],
         [
           "rasch-infit-rater-selection-increases-reliability",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "proficiency-based-training-effective-neuraxial-competence",
+      "question": "Does training clinicians until they meet a set standard bring them to competence in a procedure?",
+      "members": [
+        [
+          "sbml-improves-medical-student-ppe-donning-doffing",
+          "+"
+        ],
+        [
+          "mastery-learning-sessions-to-mps-echocardiography",
+          "~"
+        ],
+        [
+          "sbml-cricothyrotomy-mastery-standard-attainment",
+          "+"
+        ],
+        [
+          "sbml-immediate-mastery-hospitalists",
+          "+"
+        ],
+        [
+          "21-of-24-attain-abdominal-us-mastery-median-2h38",
+          "+"
+        ],
+        [
+          "lisa-at-mastery-six-attempts",
+          "+"
+        ],
+        [
+          "gerull-curriculum-improved-roscore-reduced-workload",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "benchmark-retention-mixed-at-12-months",
+      "question": "Do clinicians trained to a set standard in simulation still meet it months later?",
+      "members": [
+        [
+          "skills-decay-unannounced-retest-12-24-months",
+          "+"
+        ],
+        [
+          "sbml-skill-decay-hospitalists-7-months",
+          "+"
+        ],
+        [
+          "osce-four-month-skill-retention",
+          "~"
+        ],
+        [
+          "pvc-subunit-decline-limited-to-fixation",
           "~"
         ]
       ]

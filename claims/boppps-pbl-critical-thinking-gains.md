@@ -44,8 +44,11 @@ Pre/post CTDI-CV administration to all 162 BOPPPS-PBL and 156 LBL students; pair
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL intervention has a moderate overall positive effect on critical thinking in higher education (SMD = 0.640, p < 0.001)](pbl-overall-positive-effect-critical-thinking.md) — the general claim this finding bears on, with the studies behind it
+
+- [BOPPPS shows no significant improvement in problem-solving or critical thinking skills compared with traditional teaching](boppps-no-gain-problem-solving-critical-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [PBL-CBL teaching was associated with higher critical thinking disposition scores than LBL across CCTDI-adapted questionnaire traits](pbl-cbl-higher-critical-thinking-dispositions.md) — related
 - [Critical thinking gains favour TA+CBL rounds on six of seven dimensions, with no significant difference on cognitive maturity](ta-cbl-critical-thinking-dimensions-cognitive-maturity-null.md) — related
 - [BOPPPS-PBL students earned significantly higher total course scores than LBL students in clinical pharmacotherapeutics](boppps-pbl-higher-total-course-scores.md) — related

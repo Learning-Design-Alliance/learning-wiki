@@ -63,8 +63,9 @@ Same validation phase comparing metrics, task-specific checklist and global rati
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Global rating scales by expert practitioners are as reliable as item-specific checklists and less labour intensive to devise](global-rating-scales-as-reliable-as-checklists.md) — the general claim this finding bears on, with the studies behind it
 - [Validated intraoperative CRT performance metrics reliably distinguish novice from experienced implanters and differentiate performance within similar-experience groups](pbp-metrics-distinguish-novice-expert-crt.md) — related
 - [Three trained graders agreed well when scoring simulated laparoscopic crural repair with task-specific metrics (ICC = 0.85)](tsm-excellent-inter-rater-reliability-crural-repair.md) — related
 - [PBP-trained trainees show a lower clinical learning-curve failure rate than simulation-only trainees across their first 10 epidurals](pbp-learning-curve-failure-rate-lower.md) — related

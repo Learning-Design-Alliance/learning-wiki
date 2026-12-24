@@ -62,8 +62,9 @@ Between-groups ANOVAs on change scores found no condition differences in gains; 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual simulations and real persons show no significant difference in enhancing communication skills](vs-rp-no-difference-communication-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Students evaluated the traditional nursing home placement more favourably than the virtual patient placement, and the standardised patient placement more favourably than the virtual one](placement-evaluations-favour-traditional-over-virtual.md) — related
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — a broader claim this one bears on
 - [The virtual patient placement was rated less realistic, natural, engaging and enjoyable than the simulated and traditional placements, and both simulation groups reported more pre-placement anxiety, with no differences in perceived learning](vle-rated-less-realistic-engaging-more-anxiety.md) — related

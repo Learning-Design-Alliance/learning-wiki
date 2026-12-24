@@ -46,6 +46,8 @@ Quasi-experiment with two intact classes of 36 vocational students in China (n=7
 Problems in the article itself, found on checking this page against it: Not retracted. Levene's test is reported two ways: F = 9.21, p = .004 with Welch's t-test in the methods, and F = 0.047, p = .829 with equal variances in the results (the table's df2 is 66, the text's 70). The within-group d of 2.84 does not follow from its t of 24.90 with n = 36 (about 4.15), while 3.82 does follow from 22.94. The between-class d = 0.70 checks out.
 
 ## Related Claims
+
+- [Learning-by-design shows medium- to large-sized positive effects on student achievement in K-12 STEM education, per meta-analysis cited by the review](learning-by-design-medium-large-effects-stem.md) — the general claim this finding bears on, with the studies behind it
 - [Second-year vocational students' engineering drawing ability was significantly higher after than before learning through the traditional approach, measured within the control class](traditional-approach-raises-vocational-engineering-drawing-ability.md) — related
 - [Among second-year vocational students learning through design thinking and VR technology, engineering drawing ability was significantly higher at post-test than at pre-test within that group](design-thinking-vr-raises-vocational-engineering-drawing-ability.md) — related
 - [VR improves motivation and performance of civil engineering students in a concrete structures course compared with traditional 2D drawings](vr-improves-motivation-performance-concrete-structures.md) — related

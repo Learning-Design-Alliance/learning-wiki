@@ -42,6 +42,19 @@ Repeated-measures ANOVA manipulation check showed a significant condition by mea
 
 > "The results of the repeated-measures ANOVA showed that there was a signiﬁcant interaction effect of condition and measurement occasion on teachers’ contingency (F(1,28) = 17.72, p = .00) (Fig. 1). The effect size can be considered large; gp2 was .39"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can training teachers make their support more contingent on what learners understand?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (4 causal), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [van de Pol 2015](https://doi.org/10.1007/s11251-015-9351-z) | q3 · causal · r2 | i3 | this claim |
+| [J. van de Pol 2014](https://doi.org/10.1080/10508406.2013.805300) | q3 · causal · r1 | i? | [Teachers who worked with the model of contingent teaching increased their teaching quality](mct-pd-increased-teaching-quality-more-than-control.md) (supports); [Program teachers showed more complete cycles of contingent teaching at postmeasurement tha](mct-pd-more-complete-contingent-teaching-cycles.md) (supports) |
+| [Calor et al. 2022](https://doi.org/10.1080/10508406.2021.2024834) | q3 · causal · r1 | i? | [Group-level scaffolding training increases teacher process support and student participati](group-level-scaffolding-training-increases-teacher-process-support-and-student-participation.md) (qualifies) |
+| [Smit 2025](https://doi.org/10.1037/edu0000965) | q2 · causal · r3 | i? | [Trained tutors following a contingent-help rule applied it correctly in 68.9% of intervent](tutor-adherence-contingency-rule-replicated.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -56,5 +69,5 @@ Repeated-measures ANOVA manipulation check showed a significant condition by mea
 - [Program teachers showed more complete cycles of contingent teaching at postmeasurement than the other teachers](mct-pd-more-complete-contingent-teaching-cycles.md) — related
 - [Group-level scaffolding training increases teacher process support and student participation](group-level-scaffolding-training-increases-teacher-process-support-and-student-participation.md) — related
 - [Teachers who worked with the model of contingent teaching increased their teaching quality more than teachers who did not participate, especially on the contingent-teaching steps](mct-pd-increased-teaching-quality-more-than-control.md) — possibly the same claim (merge candidate)
-- [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — a broader claim this one bears on
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](contingent-scaffolding-improves-learning.md) — a broader claim this one bears on
 - [Teaching practices increase in both intervention conditions as a manipulation check](teaching-practices-increase-both-intervention-conditions.md) — related

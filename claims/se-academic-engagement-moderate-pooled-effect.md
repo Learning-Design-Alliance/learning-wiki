@@ -64,5 +64,7 @@ Publication-bias checks of the same 24-study corpus using funnel plots and trim-
 Problems in the article itself, found on checking this page against it: The printed heterogeneity statistics cannot be right: QB = 1376.40 on 5 df and QB = 675.88 on 3 df (74.81 in the text) are both given as p > 0.05 but would be p < 0.001. Effects labelled d have standard errors that fit Fisher's z (0.03 at N = 900), so the pooled 0.54 may be a z value, not a d.
 
 ## Related Claims
+
+- [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — the general claim this finding bears on, with the studies behind it
 - [Reduced efficacy shows the largest negative correlation with academic achievement (rc+ = −.39)](reduced-efficacy-largest-negative-achievement.md) — related
 - [Interventions show a significant positive overall effect on teacher self-efficacy](interventions-significant-positive-overall-effect-teacher-self-efficacy.md) — related

@@ -47,7 +47,7 @@ Problems in the article itself, found on checking this page against it: Some pri
 ## Related Claims
 - [Students in traditional lecture STEM courses are 1.5 times more likely to fail than students in active-learning courses](lecturing-increases-stem-failure-rates.md) — related
 - [Students in POGIL classrooms have roughly twice the odds of passing a course as students in standard lecture classrooms (OR = 2.02)](pogil-doubles-course-pass-odds.md) — related
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — related
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — related
 - [Students taught with POGIL score slightly but significantly higher on achievement measures than students in standard lecture (g = 0.29)](pogil-small-achievement-effect.md) — related
 - [Active learning reduced the failure rate by 66% overall, with students on average 2.98 times more likely to fail under traditional teaching](active-learning-mena-failure-rate-reduction.md) — related
 - [MENA students showed a considerably larger failure-rate reduction (36% greater) than reported in developed-country meta-analyses under comparable active-learning approaches](active-learning-mena-greater-failure-reduction-than-developed-countries.md) — related

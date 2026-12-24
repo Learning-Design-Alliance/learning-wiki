@@ -44,7 +44,8 @@ Pre-to-post comparison in one lecture-taught class: "The post-test English pronu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Explicit pronunciation instruction improves controlled production of targeted sounds and prosody, with smaller and less certain gains in spontaneous speech](explicit-communicative-pronunciation-instruction-works.md) — the general claim this finding bears on, with the studies behind it
 - [Chinese non-English-major undergraduates in a flipped pronunciation class scored higher on a pronunciation post-test than a class taught by lecture](flipped-pronunciation-module-higher-posttest-than-lecture-class.md) — related
 - [Instructional software alone significantly improved general pronunciation quality over two weeks for young Chinese EFL learners](software-alone-improves-pronunciation-young-efl.md) — related

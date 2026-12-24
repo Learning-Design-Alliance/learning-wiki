@@ -43,8 +43,9 @@ Retrospective cohort logistic regression in 1667 medical students (818 global, 8
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Candidates from minority ethnic backgrounds, especially Black or Black British candidates, are significantly less likely to pass postgraduate medical examinations at first attempt](minority-ethnic-lower-first-attempt-pass-odds.md) — the general claim this finding bears on, with the studies behind it
 - [After adjustment, significant ethnicity-related grade differences appear in global assessment but not in broadly sampled assessment](adjusted-ors-significant-global-not-broad-sampled.md) — related
 - [Average bachelor grade positively predicts supervisor upgrades and is itself lower for some ethnic minority groups](bachelor-grade-predicts-upgrades-and-varies-by-ethnicity.md) — related
 - [Allowing supervisors to deviate from algorithm-derived broadly sampled scores reintroduces ethnicity-related differences, favouring native Dutch students](supervisor-deviation-reintroduces-ethnic-differences.md) — related

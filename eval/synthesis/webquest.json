@@ -1,0 +1,50 @@
+{
+  "principle": "patterns/webquest",
+  "note": "Groupings by agents from the claims they read (install_synthesis_specs.py).",
+  "findings": [
+    {
+      "hub": "analytical-strategy-training-improves-online-reading-performance",
+      "question": "Does teaching or prompting students in how to search help them find and judge information online?",
+      "members": [
+        [
+          "sourcing-intervention-improves-search-queries",
+          "+"
+        ],
+        [
+          "online-tutorials-outperform-control-database-searching",
+          "+"
+        ],
+        [
+          "training-improves-search-strategy-design",
+          "+"
+        ],
+        [
+          "information-skills-elective-task-gains",
+          "+"
+        ],
+        [
+          "scaffolding-improves-information-seeking-in-collaborative-inquiry",
+          "+"
+        ],
+        [
+          "website-reliability-evaluation-similar-across-groups",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "web-based-collaborative-inquiry-significant-knowledge-gains",
+      "question": "Do students know more, and inquire better, after a web-based inquiry project than before it?",
+      "members": [
+        [
+          "cscl-lesson-series-improves-climate-knowledge-inquiry-skills",
+          "+"
+        ],
+        [
+          "scy-missions-prepost-gains",
+          "+"
+        ]
+      ]
+    }
+  ]
+}

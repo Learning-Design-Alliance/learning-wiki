@@ -48,6 +48,8 @@ Pre-post paired comparison, with no comparison group, of self-reported PTSQ scor
 Problems in the article itself, found on checking this page against it: Printed Cohen's d = 0.26 for the post-test comparison cannot be right: t(1208) = 0.44, p = 0.66, and means 33.4 (SD 9.6) against 33.1 (SD 10.0) give d ≈ 0.03.
 
 ## Related Claims
+
+- [Perceived professional learning scores rose significantly from pre-test to post-test in four of six IMAPS-AFD-FI dimensions in the experimental group after service learning](sl-improves-professional-learning-pete.md) — the general claim this finding bears on, with the studies behind it
 - [Twenty-three medical students scored higher on a cancer knowledge test, and rated their cancer literacy higher, after training for and teaching school cancer lessons than before, with no comparison group](medical-student-cancer-knowledge-literacy-gains.md) — related
 - [Both teaching self-efficacy and student-focused orientation increased over the course, but the curriculum's contribution could not be isolated](pre-post-gains-without-between-arm-isolation.md) — related
 - [A retrospective pre-post survey of 30 BS/MD students found that self-rated scores for distinguishing CBL roles, interpreting case components, and formulating a differential diagnosis rose significantly from before to after a student-led CBL workshop, in one group without a comparison group](cbl-workshop-significant-competency-gains-bsmd.md) — related

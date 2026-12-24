@@ -60,6 +60,21 @@ Subgroup analysis by intervention duration (Table 4): 1–4 weeks (4 effect quan
 
 > "The effect sizes related to this variable showed a tendency to increase with longer intervention durations. The improvement in critical thinking reached a significant level (ES = 0.85, P < 0.01) after more than 12 weeks of training."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*When learners work in groups, does support from the teacher or a trained leader improve what they learn?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (2 quant-synthesis, 1 causal, 1 theoretical, 1 qualitative, 1 associational), `q2`–`q3`, 2 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Xu 2023](https://doi.org/10.1057/s41599-023-01508-1) | q3 · quant-synthesis · r2 | i2 | this claim |
+| [Yixuan Liu and Yiming Cao 2025](https://doi.org/10.3390/bs15030377) | q2 · causal · r1 | i? | [Grade 7 classes whose teachers intervened during open-ended collaborative mathematics task](teacher-intervention-classes-higher-collaborative-math-task-scores.md) (supports) |
+| Zha 2019 | q3 · quant-synthesis · r2 | i1; i? | [Peer-led learning in college courses showed larger achievement effects in studies where st](pbl-facilitation-moderates-pll-effect.md) (supports) |
+| [Gerry Stahl 2012](https://doi.org/10.1007/s11412-012-9142-3) | q2 · theoretical · r3 | i? | [Teacher guidance plays a significant mediating role in collaborative-learning classroom ou](teacher-guidance-mediation-cscl.md) (supports) |
+| [Schwarz et al. 2024](https://doi.org/10.1080/10508406.2024.2344809) | q2 · qualitative · r2 | i? | [Subtle teacher guidance, not imposition, enables interdisciplinary integration in small-gr](subtle-teacher-guidance-not-imposition-enables-interdisciplinary-integration.md) (qualifies) |
+| [Hampton 2025](https://doi.org/10.51388/20.500.12265/249) | q2 · associational · r? | i? | [Teacher control over small-group dialogue is inversely related to groups' socially shared ](teacher-control-inverse-ssrl-physics.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

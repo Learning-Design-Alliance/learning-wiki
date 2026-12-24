@@ -44,6 +44,8 @@ Robustness analysis reported in the Supplementary Materials of Study 3, rescorin
 
 ## Discussion
 ## Related Claims
+
+- [Large language models scoring ten NAEP maths items showed no meaningful demographic bias relative to human scores](no-meaningful-demographic-bias-naep-scoring-models.md) — the general claim this finding bears on, with the studies behind it
 - [In PISA 2022-like creativity items, low-SES students scored slightly higher than high-SES students when enumerators read the prompts, and no SES gap appeared when students read them](pisa-items-ses-gap-reverses-without-reading.md) — related
 - [Prompt quality and detailed scoring rubrics significantly influence the accuracy and consistency of LLM-generated grades](prompt-rubric-quality-drives-llm-grading.md) — a broader claim this one bears on
 - [When enumerators read the prompts aloud, the SES gap in standard creativity measures was about half as large and no longer significant](rct-reading-requirements-eliminate-ses-gap.md) — possibly the same claim (merge candidate)

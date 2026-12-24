@@ -45,6 +45,8 @@ Mann–Whitney U comparison of revised-assignment scores after the one-week revi
 Problems in the article itself, found on checking this page against it: Group sizes conflict: the text gives AI n = 41 and instructor n = 40, while Tables 2 and 3 give AI n = 40 and instructor n = 41; the article also calls the women's before-after change both significant (p = 0.013) and not significant.
 
 ## Related Claims
+
+- [AI-generated feedback was statistically equivalent to teacher feedback on revised-essay quality within a prespecified ±0.35 SD margin](ai-feedback-equivalent-to-teacher-on-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Students who received instructor feedback scored higher on a delayed accessibility exam than students who received AI-generated feedback](instructor-feedback-beats-ai-feedback-delayed-accessibility-exam.md) — related
 - [In one small programming course, instructor feedback improved lab scores more than AI feedback; trials in other subjects find a teacher advantage on some outcomes and equivalence on others](instructor-feedback-greater-lab-score-improvements-than-ai-feedback.md) — reports the opposite
 - [Falsifiable hypothesis: unrestricted AI use on deep-processing tasks will produce a product–process dissociation—higher-rated assignments but lower unaided delayed transfer](h3-product-process-dissociation-hypothesis.md) — related

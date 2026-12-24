@@ -44,8 +44,9 @@ Descriptive analysis of the study's dataset: 23 runs over 5 courses with 245,255
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A discussion article on music education asserts that MOOC completion is typically under 10% and that embodied musical learning resists short video lectures and self-graded quizzes](moocs-low-completion-embodied-music-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Machine learning models predict MOOC certificate purchasing with accuracies of 0.82–0.91 using only time spent on each course step](ml-predicts-mooc-purchase-time-spent.md) — related
 - [The run number (delivery iteration) is among the most representative features for predicting MOOC purchasing behaviour](run-number-top-purchase-predictor.md) — related
 - [A University of Pennsylvania study found only about half of MOOC registrants viewed a lecture and only about four percent finished a course entirely](mooc-completion-four-percent.md) — related

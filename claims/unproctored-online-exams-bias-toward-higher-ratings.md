@@ -43,7 +43,8 @@ Comparison of the unproctored versus proctored online exam conditions in the stu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Proctored online exams show no effect on students' exam performance](proctoring-no-effect-exam-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Students' online exam marks depend on the way the online exam is performed (proctored, unproctored, or homework)](online-mark-depends-on-exam-administration-mode.md) — related
 - [Unproctored online exams show greater dispersion of results than proctored online exams](unproctored-online-exams-greater-dispersion.md) — related

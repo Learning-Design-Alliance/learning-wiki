@@ -63,8 +63,9 @@ Same mediation analysis testing H5 with 10,000 bootstrap samples: neither the me
 
 ## Discussion
 
-
 ## Related Claims
+
+- [High-authenticity simulations show larger average effects than low-authenticity ones across studies, but direct trials of realistic against simple manikins give mixed results](high-authenticity-simulations-higher-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Observing scientist versus peer models has no direct or authenticity-mediated effect on students' situational interest](model-authenticity-no-effect-situational-interest.md) — related
 - [Tenth graders perceive scientist video models as more authentic than peer models, specifically regarding the models themselves but not other authenticity dimensions](scientist-models-perceived-more-authentic-than-peer-models.md) — related
 - [Perceived authenticity of the observed models significantly affects triggered but not maintained situational interest](perceived-authenticity-affects-triggered-not-maintained-interest.md) — related

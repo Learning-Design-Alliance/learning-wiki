@@ -46,6 +46,8 @@ Secondary outcome measured post-semester with the 17-item Learning Engagement Sc
 Problems in the article itself, found on checking this page against it: Total semester performance cannot be right as printed: 89.73 lies outside its own 95% CI [88.00, 89.61] and 84.24 outside [84.47, 86.19], and the stated weights give about 81.4 and 76.6.
 
 ## Related Claims
+
+- [Chinese medical students taught with blended BOPPPS rate their autonomous learning, teamwork and problem-solving higher than students in lecture-based classes](blended-boppps-favorable-subjective-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Attendance does not differ significantly between BOPPPS-based blended and conventional lecture-based teaching groups](boppps-blended-attendance-no-difference.md) — related
 - [Nursing students in BOPPPS-based blended classes reported higher academic self-efficacy than those in lecture-based classes, for both learning ability and learning behavior](boppps-blended-higher-academic-self-efficacy.md) — related
 - [Nursing students in BOPPPS-based blended classes had higher final exam grades than those in lecture-based classes (78.18 vs 73.09)](boppps-blended-higher-semester-performance.md) — related

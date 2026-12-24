@@ -43,8 +43,9 @@ Wick Katharina, Faude Oliver, Manes Susanne, Zahner Lukas, Donath Lars. (2018). 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Short-term studies of standing desks report mixed effects on pupils' engagement and attention](short-term-standing-desk-benefits-mixed-engagement-evidence.md) — the general claim this finding bears on, with the studies behind it
 - [Stroop reaction time decreased in both groups across all three phases, with no difference between standing desk and control classes](stroop-reaction-time-time-effect-no-group-difference.md) — related
 - [Cognitive performance improved significantly within all four intervention groups over the 12-week intervention](cognitive-improvement-all-groups-flanker.md) — reports the opposite
 - [A 16-week classroom standing desk intervention did not improve cognitive performance or academic achievement in 6th-grade students more than traditional sitting classes](standing-desk-16wk-no-cognitive-academic-advantage.md) — possibly the same claim (merge candidate)

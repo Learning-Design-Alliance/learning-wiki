@@ -43,6 +43,7 @@ The review's synthesis applying Council for Exceptional Children criteria (at le
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reading interventions produce a large effect on trained reading for students with disorders of intellectual development (g = 0.95)](reading-interventions-large-trained-reading-effect-id.md) — the general claim this finding bears on, with the studies behind it
 - [No single instructional strategy is a significant moderator of shared text reading effects on listening comprehension](no-significant-instructional-strategy-moderator.md) — related

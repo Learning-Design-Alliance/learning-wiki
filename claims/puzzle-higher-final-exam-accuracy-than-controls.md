@@ -46,6 +46,8 @@ Final exam conducted January 2025; only antibiotic-related questions analyzed. I
 Problems in the article itself, found on checking this page against it: Several t-tests do not fit the printed means and SDs (Group A final exam: 89.86 +/- 46.64 vs 78.79 +/- 41.62 with t(58) = 4.73, although 72 students are listed and those SDs would give t near 1), so the SDs or the unit of analysis are unclear.
 
 ## Related Claims
+
+- [Jigsaw cooperative learning produces greater knowledge retention than lecture-based teaching in delayed testing](jigsaw-greater-retention-vietnam-mae.md) — the general claim this finding bears on, with the studies behind it
 - [Puzzle intervention groups achieve significantly higher midterm exam accuracy than control groups](puzzle-higher-midterm-accuracy-than-controls.md) — related
 - [Puzzle participants outperform intra-group controls on final exam accuracy in two of three intervention groups](puzzle-participants-outperform-intragroup-final.md) — related
 - [Puzzle participants outperform intra-group controls on midterm exam accuracy in two of three intervention groups](puzzle-participants-outperform-intragroup-midterm.md) — related

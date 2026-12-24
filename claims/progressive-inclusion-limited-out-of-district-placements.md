@@ -45,6 +45,7 @@ Case description of Tacoma Public Schools' progressive inclusion system, develop
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom placement was highly stable across K–3, with no children moving between autism-labeled and inclusive settings, and initial placement was driven by district policy rather than child characteristics](placement-stability-district-policy-driven.md) — the general claim this finding bears on, with the studies behind it
 - [After Colorado introduced financial incentives for community alternatives and an interagency agreement, residential placements fell by 7% in 1981 and 1982, then rose slightly in 1983](colorado-deinstitutionalization-incentives-declined-placements.md) — related

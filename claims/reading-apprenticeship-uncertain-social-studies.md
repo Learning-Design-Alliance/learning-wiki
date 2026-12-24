@@ -46,7 +46,7 @@ WWC synthesis of 1 study meeting standards (Somers et al., 2010; 447 grade 9 stu
 
 ## Related Claims
 - [Dual language programs showed uncertain effects on science achievement](dual-language-programs-uncertain-science-effects.md) — related
-- [Reading Apprenticeship® shows uncertain effects on literacy achievement across five studies](reading-apprenticeship-uncertain-literacy-achievement.md) — related
+- [Reading Apprenticeship® shows uncertain effects on literacy achievement across three studies that met What Works Clearinghouse standards](reading-apprenticeship-uncertain-literacy-achievement.md) — related
 - [Reading Apprenticeship® shows uncertain effects on reading comprehension across five studies](reading-apprenticeship-uncertain-reading-comprehension.md) — related
 - [Reading Apprenticeship® shows uncertain effects on mathematics achievement, with one significant negative finding](reading-apprenticeship-uncertain-mathematics-achievement.md) — related
 - [Reading Apprenticeship® shows uncertain effects on life sciences achievement in one study](reading-apprenticeship-uncertain-life-sciences.md) — related

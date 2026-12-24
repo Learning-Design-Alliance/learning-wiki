@@ -47,4 +47,4 @@ Post-test pairwise comparison in Results §3.3.3 of the mixed MANOVA on 144 stud
 
 ## Related Claims
 - [At post-test, both the direct contact and multicomponent intervention groups held more favourable general and specific attitudes towards inclusion than the control group](contact-and-multicomponent-beat-control-post-test.md) — related
-- [Neither learning activity sequence was superior for post-intervention isomorphic, near transfer, or far transfer CK and CRS outcomes](no-sequence-superior-post-intervention.md) — related
+- [In one randomised study, doing the simulation before or after instruction made no detectable difference to knowledge or near-transfer clinical reasoning scores](no-sequence-superior-post-intervention.md) — related

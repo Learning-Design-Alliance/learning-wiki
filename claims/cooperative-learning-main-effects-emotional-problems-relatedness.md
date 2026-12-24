@@ -42,6 +42,19 @@ Because interaction terms for emotional problems and relatedness were non-signif
 
 > "Thus, we evaluated models for these two outcomes that did not contain the interaction effect, and found that the main effect of the intervention was significant in both cases, indicating that the intervention promoted lower levels of emotional problems and higher levels of relatedness at follow-up across the sample rather than being found mainly among the marginalized students."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does cooperative learning improve how learners get on with each other and how they feel?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **4 distinct studies** (3 causal, 1 review), `q2`–`q3`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Van Ryzin 2018](https://doi.org/10.1037/edu0000265) | q3 · causal · r2 | i?; i3 | this claim; [Cooperative learning significantly reduced perceived stress among marginalized middle scho](cooperative-learning-reduces-perceived-stress-marginalized.md) (qualifies); [Cooperative learning showed no significant main effect on bullying across the full sample](cooperative-learning-no-main-effect-bullying.md) (counts against) |
+| [Juvonen 2019](https://doi.org/10.1080/00461520.2019.1655645) | q2 · review · r2 | i? | [Cooperative learning is associated with greater peer acceptance and cross-group friendship](cooperative-learning-promotes-inclusion.md) (supports) |
+| [Engels ES 2020](https://doi.org/10.1371/journal.pone.0243608) | q3 · causal · r2 | i1 | [Cooperative games increase students' feeling of social relatedness in physical education c](cooperative-games-increase-social-relatedness.md) (supports) |
+| [Feng Wanyun 2026](https://doi.org/10.3389/fpubh.2026.1829856) | q3 · causal · r2 | i? | [Cooperative learning swimming teaching produced the largest improvements in adolescent emo](cooperative-learning-swimming-emotion-regulation.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -42,6 +42,25 @@ Meta-analytic moderator analysis across 40 effect sizes for games used as a supp
 
 > "when simulation games were used as a supplement to other instructional methods, the simulation game group had higher knowledge levels than the comparison group (d = .51). However, when simulation games were used as standalone instruction, trainees in the comparison group learned more than trainees in the simulation game group (d =− .12)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Should a learning game sit beside other instruction or replace it?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **10 distinct studies** (8 causal, 2 quant-synthesis), `q2`–`q3`, 4 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Traci Sitzmann 2011](https://doi.org/10.1111/j.1744-6570.2011.01190.x) | q3 · quant-synthesis · r2 | i2 | this claim |
+| [Ahsen Demirhan Kayacık 2026](https://doi.org/10.1186/s12909-026-10417-1) | q3 · causal · r2 | i2 | [Adding a web-based branching PPH serious game to standard theoretical instruction yields h](pph-serious-game-higher-posttest-knowledge.md) (supports) |
+| [Deldar Kolsoum 2026](https://doi.org/10.1186/s12909-026-09970-6) | q3 · causal · r2 | i3 | [Medical students given a serious burn-management game on top of standard training were rat](serious-game-all-seven-mini-cex-domains.md) (supports) |
+| [Dankbaar Mary E.W. 2017](https://doi.org/10.1097/sih.0000000000000194) | q2 · causal · r2 | i2 | [Adding a serious game to manual-based preparation improves residents' clinical emergency c](serious-game-preparation-higher-clinical-competency.md) (supports) |
+| [Blanié Antonia 2020](https://doi.org/10.1186/s12909-020-1939-6) | q3 · causal · r2 | i? | [Serious-game simulation and traditional teaching produce no significant immediate differen](sg-vs-tt-no-immediate-sct-difference.md) (supports) |
+| [Wrzesien 2010](https://doi.org/10.1016/j.compedu.2010.01.003) | q3 · causal · r1 | i? | [A serious virtual world class does not produce statistically significant differences in le](svw-no-learning-effectiveness-difference-e-junior.md) (supports) |
+| [Clark 2016](https://doi.org/10.3102/0034654315582065) | q3 · quant-synthesis · r3 | i? | [No evidence that learning effects differ by variety of player actions or by inclusion of a](variety-actions-and-supplemental-instruction-null.md) (counts against) |
+| [Bora 2025](https://doi.org/10.1007/s11145-024-10551-6) | q3 · causal · r2 | i? | [Adding GraphoLearn-Rime to classroom phonics instruction produced no significant additiona](grapholearn-no-transfer-oral-paper-measures.md) (counts against) |
+| [Nasirzade Amirreza 2024](https://doi.org/10.1186/s12911-024-02558-4) | q3 · causal · r2 | i? | [BAM game group achieved higher burn-assessment knowledge scores than the feedback lecture ](bam-game-higher-burn-assessment-knowledge.md) (counts against) |
+| [Louis-Baptiste Jaunay 2019](https://doi.org/10.2196/12669) | q3 · causal · r2 | i? | [GPs given a week of access to the Hygie serious game showed a significantly larger pretest](hygie-dq5-gain-superior-to-article-reading.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

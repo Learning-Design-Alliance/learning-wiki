@@ -42,7 +42,7 @@ The review distills teaching practices that research suggests foster math motiva
 ## Claims
 
 - [Students and faculty value real-world examples in gateway math, but limited resources and training often lead to procedural instruction](../claims/real-world-relevance-gateway-math-procedural-instruction.md) [+W]
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](../claims/task-value-increases-motivation-and-engagement.md) [+M]
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](../claims/task-value-increases-motivation-and-engagement.md) [+M]
 - [Students valued the independence, real-world relevance, hands-on work, and collaboration in challenge based lessons](../claims/students-valued-independence-and-real-world-relevance.md) [+W]
 - [After a physics course built around life science examples, 9 of 15 interviewed students could give specific, physically correct examples linking physics to their interests](../claims/life-science-examples-increase-interest-and-relevance.md) [+W]
 - [Students want curriculum connected to real life, careers, and life skills, and report that the majority of the high school curriculum lacks real-world application](../claims/students-want-curricular-relevance-and-life-skills.md) [+W]

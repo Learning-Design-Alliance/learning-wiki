@@ -44,7 +44,8 @@ Comparison of achievement gains on New York's high-stakes state assessment with 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Sanction threats on low-performing schools can raise student test scores in the short run, but the role of gaming behavior versus genuine reform has been uncertain](sanction-threats-short-run-score-gains-gaming-uncertain.md) — the general claim this finding bears on, with the studies behind it
 - [New Mexico's 8th-grade score progress stalled while the state relied on high-stakes testing without investment, and instruction narrowed toward the tests](high-stakes-testing-without-investment-failed.md) — related
 - [Performance under high-stakes archival SAT conditions exceeded laboratory study performance by 52.09 points on average](lab-sat-performance-below-high-stakes-records.md) — related

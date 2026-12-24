@@ -43,11 +43,12 @@ Two separate trials, one randomising 286 pupils in six schools to mindset or stu
 
 ## Discussion
 
-
 ## Learner Variables
 - [Mindset](../learner-variables/mindset.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [A two-session growth mindset intervention reduced students' self-reported fixed-mindset beliefs in a national randomized experiment (0.33 SD)](growth-mindset-reduces-fixed-mindset-beliefs.md) — the general claim this finding bears on, with the studies behind it
 - [Many teachers in the control schools of the Changing Mindsets teacher training trial already used practices close to growth mindset, which the evaluators think may have weakened the measured impact](control-teachers-already-using-mindset-approaches.md) — related
 - [Pupils eligible for free school meals agreed less that intelligence is fixed when their teachers had Changing Mindsets training (effect size 0.78), but no reliable difference in their attainment was detected](fsm-pupils-teacher-training-malleability-understanding.md) — related
 - [Mind-set interventions show weak overall effects on achievement, with some support that low-SES or academically at-risk students might benefit](mindset-intervention-effects-weak-subgroup-benefit.md) — a broader claim this one bears on

@@ -38,7 +38,7 @@ The article recommends that reading teachers use authentic texts drawn from the 
 
 ## Claims
 
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](../claims/task-value-increases-motivation-and-engagement.md) [+W]
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](../claims/task-value-increases-motivation-and-engagement.md) [+W]
 
 ## Related Strategies
 - 

@@ -62,6 +62,7 @@ Two-stage least squares instrumental variable analysis of the same randomized tr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom testing (quizzing) significantly boosts student academic achievement to a medium extent (g = 0.499).](classroom-quizzing-medium-effect-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [MOOC learners who chose to use the retrieval practice tool earned higher grades and more certificates than the whole control group, but the authors attribute no effect to the tool because users were a self-selected, highly motivated group](per-protocol-selection-effect-arps.md) — related

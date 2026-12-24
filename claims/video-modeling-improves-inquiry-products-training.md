@@ -107,6 +107,8 @@ Two classes of fifth and sixth graders in one Spanish school (24 and 20 pupils) 
 The original finding is that university students who saw video modeling examples wrote better hypotheses and arguments during an inquiry than students left without guidance. Two studies with school pupils do not repeat that comparison, because their control groups were also guided. They narrow the claim: with prompts and feedback already in place, a video example did not reliably improve what pupils wrote (Kaiser & Mayer 2019), and in a small two-class study hypotheses did not improve with video examples although planning did (Solé-Llussà et al. 2022). Both have weak comparisons.
 
 ## Related Claims
+
+- [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](guidance-improves-inquiry-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Unguided inquiry students overestimate their hypothesis quality in the transfer task more than video modeling students](control-overestimates-hypothesis-quality-transfer.md) — related
 - [Adding metacognitive prompts to video modeling examples yields no added benefit for inquiry products](metacognitive-prompts-no-added-benefit-video-modeling.md) — related
 - [Video modeling and prompts do not improve scientific reasoning ability as measured by a multiple-choice posttest](no-effect-scientific-reasoning-ability-posttest.md) — related

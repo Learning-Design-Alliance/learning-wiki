@@ -62,8 +62,11 @@ Fisher's exact tests within Groups 2 and 3 (Table 8) yielded p = 0.057 and p = 0
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Face-to-face peer-led learning is associated with higher achievement in college courses than comparison conditions without it, with an average effect of g = 0.36 across 28 studies](pll-moderate-positive-effect-cognitive-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Drop-in one-to-one tutorial attendees improved P1X-to-P1Y marks while the class average declined](drop-in-tutorials-improve-p1y-marks.md) — the general claim this finding bears on, with the studies behind it
 - [Grouping introductory psychology students with a latent class forest on background and prior-achievement data gave three groups with D, F or withdrawal rates of 28%, 12% and 6%, a wider spread than three other clustering methods gave](lcf-three-risk-groups-dfw-rates.md) — related
 - [Seeking tutoring and attending supplemental instruction sessions are associated with significantly higher academic engagement](tutoring-si-attendance-engage-stem-students.md) — related
 - [Classes with Learning Assistants had lower WFD (withdrawal, D-grade, F-grade) rates than non-LA classes in each of ten introductory STEM courses, with differences significant at P=0.05 for six of the ten courses](la-classes-lower-wfd-rates-introductory-courses.md) — related

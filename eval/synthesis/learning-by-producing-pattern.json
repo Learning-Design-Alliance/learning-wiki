@@ -25,6 +25,30 @@
         [
           "interactive-beats-constructive-concept-mapping",
           "~"
+        ],
+        [
+          "drawing-beats-text-loses-to-premade-visuals",
+          "~"
+        ],
+        [
+          "concept-mapping-support-age-interaction",
+          "~"
+        ],
+        [
+          "drawing-ineffective-elementary",
+          "~"
+        ],
+        [
+          "self-constructed-beats-provided-representations",
+          "-"
+        ],
+        [
+          "design-your-own-organiser-group-outperformed",
+          "-"
+        ],
+        [
+          "partial-diagram-intervention-worse-quiz-performance",
+          "-"
         ]
       ]
     },
@@ -54,6 +78,132 @@
         ],
         [
           "personal-connection-to-data-supports-critical-data-literacy-stance-taking",
+          "~"
+        ],
+        [
+          "writing-scores-differ-by-audience",
+          "+"
+        ],
+        [
+          "blogging-improved-writing-skills-writer-identities",
+          "~"
+        ],
+        [
+          "blogging-pen-paper-no-posttest-overall-difference",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "digital-story-high-positive-effect-academic-achievement",
+      "question": "Do students learn more in lessons built on digital stories or media they make than in ordinary lessons?",
+      "members": [
+        [
+          "video-production-experiential-teaching-improves-theoretical-knowledge",
+          "+"
+        ],
+        [
+          "digital-posters-improve-efl-reading-comprehension",
+          "+"
+        ],
+        [
+          "podcast-listening-comprehension-gain-saudi-efl",
+          "+"
+        ],
+        [
+          "odst-authentic-listening-comprehension-gains",
+          "+"
+        ],
+        [
+          "podcasting-co-creation-outperformed-previous-years",
+          "+"
+        ],
+        [
+          "dst-flipped-classroom-improved-physics-achievement",
+          "~"
+        ],
+        [
+          "digital-storytelling-math-posttest-no-significant-difference",
+          "-"
+        ],
+        [
+          "ppt-games-no-performance-difference-studies",
+          "-"
+        ],
+        [
+          "dstnca-skills-knowledge-mixed-effects",
+          "-"
+        ],
+        [
+          "eds-higher-posttest-mean-economics",
+          "~"
+        ],
+        [
+          "ai-sbl-posttest-cognitive-gains",
+          "+"
+        ],
+        [
+          "digital-storytelling-math-delayed-posttest-no-significant-difference",
+          "-"
+        ],
+        [
+          "ds-posttest-tema3-higher-control",
+          "+"
+        ],
+        [
+          "talking-story-books-manova-omnibus-significant",
+          "+"
+        ],
+        [
+          "genai-storytelling-higher-engagement-and-cross-cultural-outcomes",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "odst-engagement-dimensions-gains",
+      "question": "Are students more engaged or motivated when they make digital media than in ordinary lessons or written work?",
+      "members": [
+        [
+          "digital-posters-improve-efl-engagement",
+          "+"
+        ],
+        [
+          "enjoyment-interactive-over-traditional",
+          "+"
+        ],
+        [
+          "vlogs-improved-trainee-teacher-motivational-beliefs",
+          "+"
+        ],
+        [
+          "dstnca-ideal-l2-self-motivation",
+          "+"
+        ],
+        [
+          "sglm-mixed-enjoyment-and-stress",
+          "~"
+        ],
+        [
+          "dstnca-ought-to-self-no-change",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "sglm-difficulties-time-material-indecision",
+      "question": "Do students run into trouble with time, tools or choosing a topic when they make media to learn?",
+      "members": [
+        [
+          "dst-flipped-implementation-difficulties",
+          "+"
+        ],
+        [
+          "dst-implementation-challenges-immigrant-groups",
+          "+"
+        ],
+        [
+          "five-themes-video-creation-reflections",
           "~"
         ]
       ]

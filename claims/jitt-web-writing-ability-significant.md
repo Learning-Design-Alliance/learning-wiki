@@ -46,6 +46,8 @@ Pretest-posttest control-group experiment with 40 Thai vocational students in tw
 Problems in the article itself, found on checking this page against it: The between-group 'difference scores' in Table 2 (26.10 vs 22.40 writing; 24.95 vs 23.05 reading) equal pretest plus posttest, not gains, so t2 does not test the treatment effect; the text also calls p = .119 (reading) significant at .05 and p = .019 (attitudes) significant at .01, and says control attitudes rose when the table shows 3.68 to 3.58.
 
 ## Related Claims
+
+- [Studies cited in a medical physics teaching report link just-in-time teaching to larger cognitive gains than traditional teaching, and to lower failure and attrition rates](jitt-improves-gains-decreases-failure-attrition.md) — the general claim this finding bears on, with the studies behind it
 - [Vocational students taught with JiTT through web technologies reported more positive attitudes toward learning English than a conventionally taught class](jitt-web-attitudes-significant.md) — related
 - [Reading ability differed significantly between the JiTT and control groups at the .05 level as reported](jitt-web-reading-ability-significant.md) — related
 - [Vocational high school students who wrote Instagram captions through a process approach scored higher in recount writing than a conventionally taught class](instagram-caption-process-approach-writing-effect.md) — related

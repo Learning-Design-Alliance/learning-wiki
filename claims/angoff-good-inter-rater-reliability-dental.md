@@ -41,6 +41,18 @@ The review's synthesis of reliability findings across included primary studies r
 
 > "Indeed, the inter-rater reliability for the Angoff standard-setting process varied from 0.65 to 0.88, indicating good agreement among the panels [32, 33]."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do the judges who set a pass mark agree closely enough for it to be dependable?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (1 review, 1 associational, 1 design), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Lin Galvin Sim Siang 2026](https://doi.org/10.1186/s12903-026-08195-9) | q2 · review · r3 | i? | this claim |
+| [Dalum Jesper 2024](https://doi.org/10.1371/journal.pone.0313476) | q3 · associational · r2 | i? | [Reference panel set slightly higher pass marks (73–75%) than external panel (72–74%), a no](angoff-pass-mark-reference-higher-nonsignificant.md) (supports) |
+| [Salah Eldin Kassab; Shadan Mariam; Ziganshina Arina; Khanday Shifan; Hamdy Hossam 2026](https://doi.org/10.2196/98766) | q2 · design · r2 | i? | [Reliability of the modified Angoff procedure increases as the number of raters increases f](angoff-reliability-increases-with-rater-number.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

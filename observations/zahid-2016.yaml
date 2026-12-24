@@ -1,0 +1,739 @@
+# Zahid, Varghese, Mohammed & Ayed (2016): problem-based against lecture-based
+# teaching of an 8-week psychiatry rotation, one medical school in Kuwait.
+#
+# Two year groups, before and after a curriculum change, compared on their own
+# examinations. The papers differ between the years (number of questions, question
+# types, OSCE stations), so the comparison is recorded as `historical` and the
+# family as `observational`: the article calls it a "cross-sectional descriptive
+# study design".
+#
+# The K1 and K2 results are tests over exam ITEMS, not students, and are recorded
+# with items as their unit. The article prints no combined n for the two years;
+# 160 students, 180 K2 items and 265 K1 items are the sums of its printed counts.
+#
+# Inconsistencies in the article itself: the OSCE p-value is 0.025 in Table 2 and
+# the abstract but 0.05 in the text; the sex split "48 males; 43 females" is
+# printed for both the year of 91 and the year of 69; 104 of 225 is called 79.6%
+# and 144 of 220 is called 80.0%. The counts and Table values are used.
+
+schema_version: 2
+
+study:
+  key: zahid-2016
+  citation: Zahid, M. A., Varghese, R., Mohammed, A. M., & Ayed, A. K. (2016). Comparison of the problem
+    based learning-driven with the traditional didactic-lecture-based curricula. International Journal
+    of Medical Education, 7, 181-187.
+  doi: 10.5116/ijme.5749.80f5
+  design:
+    family: observational
+    design_detail: '"A cross-sectional descriptive study design was used": existing examination results
+      of the 2009-10 year (lecture-based curriculum) compared with those of the 2011-12 year (problem-based
+      curriculum). No assignment and no adjustment for differences between the years; the older year included
+      16 students re-sitting, and 25 students had dropped out of the newer class.'
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: pbl-higher-excellence-rates-chinese-medical-courses
+    bearing: qualifies
+    anchor: zahid-et-al-2016
+  - claim: pbl-null-basic-knowledge-positive-transfer
+    bearing: supports
+    anchor: zahid-et-al-2016
+
+evidence_base:
+  unit: participants
+  size:
+    value: 160
+    unit: participants
+  additional_sizes:
+    - value: 69
+      unit: participants
+      note: 2011-12 year, problem-based curriculum
+    - value: 91
+      unit: participants
+      note: 2009-10 year, lecture-based curriculum; included 16 re-sits
+    - value: 225
+      unit: items
+      note: multiple-choice questions in the 2011-12 examination (121 K1, 104 K2)
+    - value: 220
+      unit: items
+      note: multiple-choice questions in the 2009-10 examination (144 K1, 76 K2)
+  population:
+    description: Medical students of Kuwait University taking the psychiatry rotation in the clinical
+      years of a 7-year undergraduate programme.
+    age_or_stage: Undergraduate medical students, clinical phase (5th to 7th years); no ages printed
+    age: unreported
+  context:
+    setting: 8-week psychiatry rotation, School of Medicine, Kuwait University, before and after the curriculum
+      reform that replaced lectures with small-group problem-based learning
+  arms:
+    - id: pbl-2011-12
+      description: 'Problem-based curriculum: seven psychiatric cases, each discussed in two tutor-facilitated
+        group meetings six days apart with self-directed learning between them, plus daily case conferences
+        and tutor-supervised clerkship sessions.'
+      size:
+        value: 69
+        unit: participants
+      elements:
+        - term: problem-based learning (PBL)
+          anchors:
+            - elements/problem-based-learning
+      dose:
+        amount: 14
+        unit: PBL group meetings
+        detail: 2 for each of 7 cases, over the 8-week rotation; 28 case conference meetings
+      delivery:
+        grouping: small-group
+        role: replacement
+        basis: stated
+      implementation_notes:
+        - Groups of 5 to 6 students with a subject-specialist facilitator.
+        - The authors note that the scores may reflect the accompanying clerkship sessions, teaching OSCEs
+          and case conferences, not the PBL meetings alone.
+    - id: lecture-2009-10
+      description: Traditional teacher-centred curriculum with didactic lectures.
+      size:
+        value: 91
+        unit: participants
+      elements:
+        - term: didactic lecture-based teaching
+          anchors: []
+      dose:
+        amount: 24
+        unit: lectures
+        detail: the didactic lectures later replaced by PBL meetings
+
+comparisons:
+  - id: pbl-vs-lecture-year
+    kind: historical
+    index_arm: pbl-2011-12
+    reference_arm: lecture-2009-10
+    description: The 2011-12 year taught by problem-based learning against the 2009-10 year taught by
+      lectures, on different examination papers.
+  - id: item-type-within-lecture-year
+    kind: none
+    index_arm: lecture-2009-10
+    description: K1 (recall) against K2 (most correct explanation) questions in the 2009-10 paper; no
+      contrast between ways of teaching.
+  - id: item-type-within-pbl-year
+    kind: none
+    index_arm: pbl-2011-12
+    description: K1 (recall) against K2 (most correct explanation) questions in the 2011-12 paper; no
+      contrast between ways of teaching.
+
+observations:
+  - id: mcq-mean-pbl
+    sample:
+      value: 69
+      unit: participants
+    arm_ref: pbl-2011-12
+    outcome:
+      construct: Theoretical knowledge of psychiatry
+      source_language: mean MCQ scores
+      measure: 'Single best answer multiple-choice examination: 220 questions in 2009-10, 225 in 2011-12
+        (different papers)'
+      scale: MCQ score, as printed; the article does not state the maximum
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: examinations of each academic year; the 2009-10 group was examined once at the end of the
+        year, the 2011-12 group after the 8-week rotation and again in the annual examination
+    result:
+      measure_type: mean
+      estimate: 67.92
+      sd: 9.7
+      unit: MCQ score
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The article does not say whether the 2011-12 figures come from the end-of-rotation
+      examination, the annual one or both.
+    source_quote: MCQ 67.92±9.7 61.11±6.8 0.001
+    source_location: Table 2
+  - id: mcq-mean-lecture
+    sample:
+      value: 91
+      unit: participants
+    arm_ref: lecture-2009-10
+    outcome:
+      construct: Theoretical knowledge of psychiatry
+      source_language: mean MCQ scores
+      measure: 'Single best answer multiple-choice examination: 220 questions in 2009-10, 225 in 2011-12
+        (different papers)'
+      scale: MCQ score, as printed; the article does not state the maximum
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: examinations of each academic year; the 2009-10 group was examined once at the end of the
+        year, the 2011-12 group after the 8-week rotation and again in the annual examination
+    result:
+      measure_type: mean
+      estimate: 61.11
+      sd: 6.8
+      unit: MCQ score
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: MCQ 67.92±9.7 61.11±6.8 0.001
+    source_location: Table 2
+  - id: mcq-contrast
+    sample:
+      value: 160
+      unit: participants
+    comparison_ref: pbl-vs-lecture-year
+    outcome:
+      construct: Theoretical knowledge of psychiatry
+      source_language: mean MCQ scores
+      measure: 'Single best answer multiple-choice examination: 220 questions in 2009-10, 225 in 2011-12
+        (different papers)'
+      scale: MCQ score, as printed; the article does not state the maximum
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: examinations of each academic year; the 2009-10 group was examined once at the end of the
+        year, the 2011-12 group after the 8-week rotation and again in the annual examination
+    result:
+      measure_type: other
+      p_value: '0.001'
+      model: Student's t-test for independent samples
+      descriptives: PBL year 67.92 (SD 9.7) vs lecture year 61.11 (SD 6.8)
+      interpretation: The PBL year scored higher. The two years sat different papers, and most items of
+        the newer paper were K2 type while most of the older were K1 type.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The analysed n is the sum of the two printed counts (69 and 91); the article
+      prints no total. The article does not say whether the 2011-12 figures come from the end-of-rotation
+      examination, the annual one or both.
+    source_quote: MCQ 67.92±9.7 61.11±6.8 0.001
+    source_location: Table 2; Results, Comparison of grades
+  - id: osce-mean-pbl
+    sample:
+      value: 69
+      unit: participants
+    arm_ref: pbl-2011-12
+    outcome:
+      construct: Clinical skills and professional competency in psychiatry
+      source_language: OSCE scores
+      measure: 'Objective Structured Clinical Examination, 7-minute couplet stations: eight in 2009-10,
+        ten in 2011-12'
+      scale: OSCE score, as printed; the article does not state the maximum
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: examinations of each academic year; the 2009-10 group was examined once at the end of the
+        year, the 2011-12 group after the 8-week rotation and again in the annual examination
+    result:
+      measure_type: mean
+      estimate: 79.91
+      sd: 5.1
+      unit: OSCE score
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The article does not say whether the 2011-12 figures come from the end-of-rotation
+      examination, the annual one or both.
+    source_quote: OSCE 79.91±5.1 76.91±10.1 0.025
+    source_location: Table 2
+  - id: osce-mean-lecture
+    sample:
+      value: 91
+      unit: participants
+    arm_ref: lecture-2009-10
+    outcome:
+      construct: Clinical skills and professional competency in psychiatry
+      source_language: OSCE scores
+      measure: 'Objective Structured Clinical Examination, 7-minute couplet stations: eight in 2009-10,
+        ten in 2011-12'
+      scale: OSCE score, as printed; the article does not state the maximum
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: examinations of each academic year; the 2009-10 group was examined once at the end of the
+        year, the 2011-12 group after the 8-week rotation and again in the annual examination
+    result:
+      measure_type: mean
+      estimate: 76.91
+      sd: 10.1
+      unit: OSCE score
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: OSCE 79.91±5.1 76.91±10.1 0.025
+    source_location: Table 2
+  - id: osce-contrast
+    sample:
+      value: 160
+      unit: participants
+    comparison_ref: pbl-vs-lecture-year
+    outcome:
+      construct: Clinical skills and professional competency in psychiatry
+      source_language: OSCE scores
+      measure: 'Objective Structured Clinical Examination, 7-minute couplet stations: eight in 2009-10,
+        ten in 2011-12'
+      scale: OSCE score, as printed; the article does not state the maximum
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: examinations of each academic year; the 2009-10 group was examined once at the end of the
+        year, the 2011-12 group after the 8-week rotation and again in the annual examination
+    result:
+      measure_type: other
+      p_value: '0.025'
+      model: Student's t-test for independent samples
+      descriptives: PBL year 79.91 (SD 5.1) vs lecture year 76.91 (SD 10.1)
+      interpretation: The PBL year scored higher. The authors say this may simply reflect growing familiarity
+        with the OSCE, introduced two years earlier.
+      note: p = 0.025 in Table 2 and the abstract; the Results and Discussion text print p = 0.05 for
+        the same comparison.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The analysed n is the sum of the two printed counts (69 and 91); the article
+      prints no total. The article does not say whether the 2011-12 figures come from the end-of-rotation
+      examination, the annual one or both.
+    source_quote: OSCE 79.91±5.1 76.91±10.1 0.025
+    source_location: Table 2
+  - id: grade-a-share
+    sample:
+      value: 160
+      unit: participants
+    comparison_ref: pbl-vs-lecture-year
+    outcome:
+      construct: Share of students reaching a grade band
+      source_language: comparison of grades
+      measure: Overall grade band in the psychiatry assessment
+      scale: percent of the year group
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: examinations of each academic year; the 2009-10 group was examined once at the end of the
+        year, the 2011-12 group after the 8-week rotation and again in the annual examination
+    result:
+      measure_type: other
+      p_value: '0.941'
+      model: Chi-square test
+      descriptives: 'grade A (90%-100%): 3 students, 4.35% (PBL year) vs 3 students, 3.30% (lecture year)'
+      interpretation: No difference in the share reaching the top band.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The analysed n is the sum of the two printed counts (69 and 91); the article
+      prints no total. The article does not say whether the 2011-12 figures come from the end-of-rotation
+      examination, the annual one or both.
+    source_quote: A 90%-100% 3 4.35 3 3.30 0.941
+    source_location: Table 1
+  - id: grade-b-share
+    sample:
+      value: 160
+      unit: participants
+    comparison_ref: pbl-vs-lecture-year
+    outcome:
+      construct: Share of students reaching a grade band
+      source_language: comparison of grades
+      measure: Overall grade band in the psychiatry assessment
+      scale: percent of the year group
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: examinations of each academic year; the 2009-10 group was examined once at the end of the
+        year, the 2011-12 group after the 8-week rotation and again in the annual examination
+    result:
+      measure_type: other
+      p_value: '0.035'
+      model: Chi-square test
+      descriptives: 'grade B (80-89%): 23 students, 33.3% (PBL year) vs 16 students, 18.4% (lecture year)'
+      interpretation: A larger share of the PBL year reached 80-89%.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The analysed n is the sum of the two printed counts (69 and 91); the article
+      prints no total. The article does not say whether the 2011-12 figures come from the end-of-rotation
+      examination, the annual one or both.
+    source_quote: B 80-89% 23 33.3 16 18.4 0.035
+    source_location: Table 1
+  - id: grade-c-share
+    sample:
+      value: 160
+      unit: participants
+    comparison_ref: pbl-vs-lecture-year
+    outcome:
+      construct: Share of students reaching a grade band
+      source_language: comparison of grades
+      measure: Overall grade band in the psychiatry assessment
+      scale: percent of the year group
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: examinations of each academic year; the 2009-10 group was examined once at the end of the
+        year, the 2011-12 group after the 8-week rotation and again in the annual examination
+    result:
+      measure_type: other
+      p_value: '0.001'
+      model: Chi-square test
+      descriptives: 'grade C (60-69%): 5 students, 7.2% (PBL year) vs 26 students, 29% (lecture year)'
+      interpretation: A smaller share of the PBL year scored 60-69%. Four students failed in the lecture
+        year.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The analysed n is the sum of the two printed counts (69 and 91); the article
+      prints no total. The article does not say whether the 2011-12 figures come from the end-of-rotation
+      examination, the annual one or both.
+    source_quote: C 60-69% 5 7.2 26 29 0.001
+    source_location: Table 1
+  - id: k2-mean-pbl
+    sample:
+      value: 104
+      unit: items
+    arm_ref: pbl-2011-12
+    outcome:
+      construct: Explaining clinical manifestations (higher cognitive level questions)
+      source_language: 'K2 type questions: select the reasons or identify the most correct explanation
+        for the given clinical manifestations'
+      measure: Measured item difficulty of K2 multiple-choice items; the article reads it as the share
+        answered correctly
+      scale: mean item difficulty, 0 to 1, higher = more answered correctly
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: examinations of each academic year; the 2009-10 group was examined once at the end of the
+        year, the 2011-12 group after the 8-week rotation and again in the annual examination
+    result:
+      measure_type: mean
+      estimate: 0.64
+      sd: 0.25
+      unit: mean item difficulty (share correct)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: New 225 121 0.67 ± 0.26 104 0.64 ± 0.25 0.545
+    source_location: Table 3
+  - id: k2-mean-lecture
+    sample:
+      value: 76
+      unit: items
+    arm_ref: lecture-2009-10
+    outcome:
+      construct: Explaining clinical manifestations (higher cognitive level questions)
+      source_language: 'K2 type questions: select the reasons or identify the most correct explanation
+        for the given clinical manifestations'
+      measure: Measured item difficulty of K2 multiple-choice items; the article reads it as the share
+        answered correctly
+      scale: mean item difficulty, 0 to 1, higher = more answered correctly
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: examinations of each academic year; the 2009-10 group was examined once at the end of the
+        year, the 2011-12 group after the 8-week rotation and again in the annual examination
+    result:
+      measure_type: mean
+      estimate: 0.56
+      sd: 0.26
+      unit: mean item difficulty (share correct)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: Old 220 144 0.68 ± 0.24 76 0.56 ± 0.26 0.001
+    source_location: Table 3
+  - id: k2-contrast
+    sample:
+      value: 180
+      unit: items
+    comparison_ref: pbl-vs-lecture-year
+    outcome:
+      construct: Explaining clinical manifestations (higher cognitive level questions)
+      source_language: 'K2 type questions: select the reasons or identify the most correct explanation
+        for the given clinical manifestations'
+      measure: Measured item difficulty of K2 multiple-choice items; the article reads it as the share
+        answered correctly
+      scale: mean item difficulty, 0 to 1, higher = more answered correctly
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: examinations of each academic year; the 2009-10 group was examined once at the end of the
+        year, the 2011-12 group after the 8-week rotation and again in the annual examination
+    result:
+      measure_type: other
+      p_value: '0.036'
+      model: Student's t-test for independent samples
+      descriptives: PBL year 0.64 (SD 0.25, 104 items) vs lecture year 0.56 (SD 0.26, 76 items)
+      interpretation: The PBL year did better on questions asking for the most correct explanation. The
+        test compares items, not students, and the items differ between years.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The analysed n is the sum of the two printed counts (104 and 76 items); the article
+      prints no total. The article does not say whether the 2011-12 figures come from the end-of-rotation
+      examination, the annual one or both.
+    source_quote: 56% of the old and 64% of the new curricula students answered the K2 type questions
+      correctly (p = 0.036) while 68% of the old and 67% of the new curricula students answered the KI
+      type questions correctly.
+    source_location: Results, Comparison of MCQ scores; Table 3
+  - id: k1-mean-pbl
+    sample:
+      value: 121
+      unit: items
+    arm_ref: pbl-2011-12
+    outcome:
+      construct: Recall of facts and basic comprehension
+      source_language: KI type questions test simple recall of facts or basic comprehension
+      measure: Measured item difficulty of K1 multiple-choice items; the article reads it as the share
+        answered correctly
+      scale: mean item difficulty, 0 to 1, higher = more answered correctly
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: examinations of each academic year; the 2009-10 group was examined once at the end of the
+        year, the 2011-12 group after the 8-week rotation and again in the annual examination
+    result:
+      measure_type: mean
+      estimate: 0.67
+      sd: 0.26
+      unit: mean item difficulty (share correct)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: New 225 121 0.67 ± 0.26 104 0.64 ± 0.25 0.545
+    source_location: Table 3
+  - id: k1-mean-lecture
+    sample:
+      value: 144
+      unit: items
+    arm_ref: lecture-2009-10
+    outcome:
+      construct: Recall of facts and basic comprehension
+      source_language: KI type questions test simple recall of facts or basic comprehension
+      measure: Measured item difficulty of K1 multiple-choice items; the article reads it as the share
+        answered correctly
+      scale: mean item difficulty, 0 to 1, higher = more answered correctly
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: examinations of each academic year; the 2009-10 group was examined once at the end of the
+        year, the 2011-12 group after the 8-week rotation and again in the annual examination
+    result:
+      measure_type: mean
+      estimate: 0.68
+      sd: 0.24
+      unit: mean item difficulty (share correct)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: Old 220 144 0.68 ± 0.24 76 0.56 ± 0.26 0.001
+    source_location: Table 3
+  - id: k1-contrast
+    sample:
+      value: 265
+      unit: items
+    comparison_ref: pbl-vs-lecture-year
+    outcome:
+      construct: Recall of facts and basic comprehension
+      source_language: KI type questions test simple recall of facts or basic comprehension
+      measure: Measured item difficulty of K1 multiple-choice items; the article reads it as the share
+        answered correctly
+      scale: mean item difficulty, 0 to 1, higher = more answered correctly
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: examinations of each academic year; the 2009-10 group was examined once at the end of the
+        year, the 2011-12 group after the 8-week rotation and again in the annual examination
+    result:
+      measure_type: other
+      p_value: '0.693'
+      model: Student's t-test for independent samples
+      descriptives: PBL year 0.67 (SD 0.26, 121 items) vs lecture year 0.68 (SD 0.24, 144 items)
+      interpretation: No difference on recall questions between the two years.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    observability_notes: The analysed n is the sum of the two printed counts (121 and 144 items); the
+      article prints no total. The article does not say whether the 2011-12 figures come from the end-of-rotation
+      examination, the annual one or both.
+    source_quote: p-value 0.693 0.036
+    source_location: Table 3
+  - id: k1-vs-k2-lecture
+    sample:
+      value: 220
+      unit: items
+    comparison_ref: item-type-within-lecture-year
+    outcome:
+      construct: Gap between recall and explanation questions
+      source_language: found K2-questions to be more difficult than K1-questions
+      measure: Measured item difficulty of K1 against K2 multiple-choice items in the same paper
+      scale: mean item difficulty, 0 to 1, higher = more answered correctly
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: examinations of each academic year; the 2009-10 group was examined once at the end of the
+        year, the 2011-12 group after the 8-week rotation and again in the annual examination
+    result:
+      measure_type: other
+      p_value: '0.001'
+      model: Student's t-test for independent samples
+      descriptives: K1 items 0.68 (SD 0.24) vs K2 items 0.56 (SD 0.26)
+      interpretation: The lecture-taught year found explanation questions harder than recall questions.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: Old 220 144 0.68 ± 0.24 76 0.56 ± 0.26 0.001
+    source_location: Table 3
+  - id: k1-vs-k2-pbl
+    sample:
+      value: 225
+      unit: items
+    comparison_ref: item-type-within-pbl-year
+    outcome:
+      construct: Gap between recall and explanation questions
+      source_language: found K2-questions to be more difficult than K1-questions
+      measure: Measured item difficulty of K1 against K2 multiple-choice items in the same paper
+      scale: mean item difficulty, 0 to 1, higher = more answered correctly
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: examinations of each academic year; the 2009-10 group was examined once at the end of the
+        year, the 2011-12 group after the 8-week rotation and again in the annual examination
+    result:
+      measure_type: other
+      p_value: '0.545'
+      model: Student's t-test for independent samples
+      descriptives: K1 items 0.67 (SD 0.26) vs K2 items 0.64 (SD 0.25)
+      interpretation: No difference between question types in the PBL year.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: partial
+      effect_size: unreported
+    source_quote: New 225 121 0.67 ± 0.26 104 0.64 ± 0.25 0.545
+    source_location: Table 3
+
+not_yet_extracted:
+  - 'Grade C+ (70-79%): 38 students, 55% vs 42 students, 46%, p = 0.338.'
+  - 'Reliability: MCQ (KR-20) 0.8 for the new and 0.72 for the old paper; OSCE Cronbach''s alpha 0.75
+    (new) and 0.82 (old).'
+  - Female students scored higher than males in both years, not significantly; no figures printed.

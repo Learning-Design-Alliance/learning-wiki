@@ -15,7 +15,7 @@ grain_size: lesson
 # Programmed Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (7 for, 18 mixed, 3 against) · 36 studies (18 causal, 9 quant-synthesis, 4 associational, 2 review, 2 theoretical, 1 qualitative), `q1`–`q4` · 13 of 36 report an effect size · 18 claims rest on one study
+> **Evidence** · 26 claims (7 for, 16 mixed, 3 against) · 35 studies (18 causal, 9 quant-synthesis, 3 associational, 2 review, 2 theoretical, 1 qualitative), `q1`–`q4` · 13 of 35 report an effect size · 16 claims rest on one study
 
 ## Description and scope
 
@@ -115,6 +115,10 @@ Do not rank programmed instruction against teacher-led instruction, worked examp
 
 - *Self-paced or group-paced progression through small units, at what criterion, measured how?* [Mastery learning effects vary with the mastery standard, pacing, test type and the control group's feedback](../claims/mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) [~M]
 - *Does confirming or correcting each response add to learning from making the response?* [Feedback Enhances Retrieval Practice](../claims/feedback-enhances-retrieval-practice.md) [+M]
+- *Must learners write or say each answer, or is thinking it enough?* [Overt retrieval practice produces higher delayed recall of definitions than covert retrieval practice for learners studying declarative concepts](../claims/overt-beats-covert-retrieval-definitions.md) [+M]
+- *Does letting learners control the pace, order or feedback of a program improve learning over program control?* [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](../claims/learner-paced-beats-system-paced-complex-material.md) [~M]
+- *Should a sequence be made so easy that learners hardly ever err?* [The usefulness of induction and errorful learning varies with the type of terminal task being taught](../claims/task-type-moderates-induction-error-usefulness.md) [~W]
+- *Does adaptive instruction raise achievement over non-individualised instruction or the same content in a fixed sequence?* [Intelligent tutoring systems improve achievement over non-individualised instruction](../claims/adaptive-learning-improves-outcomes.md) [~S]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -154,10 +158,7 @@ This pattern is scoped to well-defined content whose steps have checkable answer
 - [Final recall does not differ reliably between participant-controlled and computer-controlled feedback skipping](../claims/participant-computer-controller-no-recall-difference.md) [~W]
 - [Participants' feedback-skipping decisions diverge from the optimal computer algorithm: they skip after some incorrect responses and fail to skip after many correct responses](../claims/skipping-decisions-diverge-from-computer.md) [~W]
 - [In a voluntary mobile mathematics service, the number of questions answered was only very slightly correlated with Grade 10 attainment (r = 0.13) and with the shift in attainment from Grade 9 (r = 0.10)](../claims/weak-correlation-questions-attainment-shift.md) [~W]
-- [Adding explicit information did not help either processing or production-based instruction, and the production-based group given it scored lower on immediate interpretation](../claims/ei-no-within-instruction-effect.md) [~W]
-- [No significant differences emerged among the four instructional groups on the oral production task, despite PI learners never producing the target form during instruction](../claims/pi-pbi-equal-oral-production.md) [~W]
 - [Teachers and pupils were generally positive about the LRS, valuing instant feedback and self-paced work, although the trial found no gain in maths or reading](../claims/lrs-positive-teacher-pupil-perceptions.md) [~W]
-- [Nursing students' professional identity (PI), perception of educator competence, and willingness to engage in geriatric nursing are pairwise positively correlated](../claims/pairwise-correlations-pi-competence-willingness.md) [+W]
 - [Teachers and pupils said wrongly programmed answers, no way to show working and small handsets weakened the Learner Response System](../claims/lrs-implementation-weaknesses.md) [-W]
 - [Online-school third graders who practised multiplication facts in a program adapting to accuracy and response time gained more in accuracy and speed than matched students given standard maths lessons](../claims/arts-outperforms-standard-instruction-multiplication.md) [+W]
 

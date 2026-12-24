@@ -50,5 +50,5 @@ Review synthesis of studies testing the signaling and segmenting principles in t
 - [Segmentation reduces overall cognitive load during multimedia learning](segmenting-reduces-cognitive-load.md) — related
 - [Signaling with on-screen text, color, contrast, or symbols improves retention and transfer from animations and video](signaling-improves-retention-transfer-video.md) — related
 - [Segmenting Improves Multimedia Learning](segmenting-improves-multimedia-learning.md) — a narrower finding that bears on this claim
-- [Signaling Improves Learning](signaling-improves-learning.md) — related
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — related
 - [Multimedia learning principles are almost exclusively tested in traditional environments; only five VR studies and no AR studies exist](vr-ar-principle-testing-gap.md) — related

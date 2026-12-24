@@ -44,7 +44,8 @@ In the same two-way ANOVA of the 120-student quasi-experiment, the assessment-ty
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Portfolio-based instruction improves EFL learners' reading comprehension scores relative to non-portfolio instruction](portfolio-assessment-improves-efl-reading-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Learning model and assessment type interacted significantly on civic education learning outcomes](model-assessment-interaction-civic-outcomes.md) — related
 - [Students learning civic education with the conflict resolution learning model outperformed students taught with the conventional model](conflict-resolution-model-beats-conventional-civic-outcomes.md) — related

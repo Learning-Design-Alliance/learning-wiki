@@ -54,7 +54,7 @@ The authors recommend integrating GPT-4 classification and rephrasing into templ
 - [For Reacting to Errors, GPT-4 rephrasings were rated more accurate than human rephrasings (few-shot p < 0.01, zero-shot p < 0.05) with no significant responsiveness difference](../claims/gpt4-rephrasing-reacting-to-errors-accuracy.md) [+M]
 - [GPT-4o's final-turn correctness labeling on CoMTA is only slightly less accurate than expert human annotators, which the authors read as close to human-level performance on a challenging task.](../claims/gpt-4o-final-turn-correctness-labeling-is-close-to-human-level.md) [+M]
 - [In zero-shot evaluation, GPT-4's multi-label classification results were similar to what might be expected of fine-tuned classifiers, with SetFit and GPT-3.5 showing contrasting precision/recall patterns](../claims/gpt4-zero-shot-comparable-finetuned-classifiers.md) [+W]
-- [AI scoring shows a quality-conditioned pattern: strong agreement on fully correct and fully incorrect responses but substantial degradation on mid-range responses](../claims/ai-mid-range-scoring-degradation-u-shape.md) [~M]
+- [On two test items, AI graders agree well with the gold label on most of the best and worst answers and are usually more than two categories off on mid-range answers](../claims/ai-mid-range-scoring-degradation-u-shape.md) [~M]
 
 ## Related Strategies
 

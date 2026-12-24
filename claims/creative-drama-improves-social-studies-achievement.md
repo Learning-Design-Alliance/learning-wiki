@@ -43,8 +43,9 @@ Quasi-experimental ANCOVA with 42 experimental and 39 control 4th-grade students
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Creative drama has a large significant positive effect on academic achievement (overall weighted ES = 1.68 under a random effects model across 40 studies)](creative-drama-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Fourth graders taught with creative drama reported more positive attitudes towards social studies than traditionally taught classes, after adjusting for pre-test attitudes](creative-drama-improves-attitude-towards-social-studies.md) — related
 - [Creative drama instruction shows no statistically significant effect on retention of social studies knowledge five weeks after instruction](creative-drama-no-significant-retention-effect.md) — related
 - [Descriptively, the creative drama group's retention scores were higher than the control group's despite the non-significant test](creative-drama-descriptive-retention-advantage.md) — related

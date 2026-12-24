@@ -44,5 +44,6 @@ Scheffe post-hoc analysis in the same experiment compared AT with lecture; print
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Computer-based teaching has a large, positive, significant effect on students' academic success compared with traditional teaching methods in Turkish studies from 2006-2014](cbt-large-positive-effect-academic-success-turkey-meta-analysis.md) — the general claim this finding bears on, with the studies behind it

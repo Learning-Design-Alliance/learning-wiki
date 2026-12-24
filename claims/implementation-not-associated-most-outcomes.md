@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Implementation level was not significantly associated with most student and staff climate outcomes or any administrative outcomes
-description: Implementation level was not significantly associated with most student and staff climate outcomes or any administrative outcomes
+title: "In Alaska schools, how fully trauma-engaged practices were implemented was not significantly associated with most student climate outcomes, or with any staff climate or administrative outcomes"
+description: "In Alaska schools, how fully trauma-engaged practices were implemented was not significantly associated with most student climate outcomes, or with any staff climate or administrative outcomes"
 id: implementation-not-associated-most-outcomes
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Implementation level was not significantly associated with most student and staff climate outcomes or any administrative outcomes
+# In Alaska schools, how fully trauma-engaged practices were implemented was not significantly associated with most student climate outcomes, or with any staff climate or administrative outcomes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`

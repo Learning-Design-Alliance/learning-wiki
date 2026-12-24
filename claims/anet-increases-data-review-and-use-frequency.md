@@ -44,8 +44,9 @@ Year 2 survey results from a trial in which one school of each matched pair was 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Sporadic, disconnected professional learning does not change practice long term, whereas well-structured programs can build differentiation skills with positive student outcomes](structured-professional-learning-builds-differentiation-skills.md) — the general claim this finding bears on, with the studies behind it
 - [No reliable difference in state math or reading scores was detected after two years of a programme of interim assessments and data coaching (ANet), compared with schools using their districts' own assessments](anet-no-overall-achievement-impact-two-years.md) — related
 - [Over 96 percent of surveyed low-performing schools adopted three SIG-promoted improvement practices: data-informed differentiated instruction, expanded technology access or computer-assisted instruction, and collaborative or leader-facilitated ongoing professional development](sig-schools-adopt-three-improvement-practices.md) — related
 - [Schools whose teachers reported using data more often to inform instruction had higher adjusted math and reading scores, while time spent reviewing data had no reliable association once use was held constant](teacher-data-use-frequency-predicts-achievement.md) — related

@@ -49,7 +49,7 @@ Authors' comparative characterization of the three models across Experiments 1-3
 - [LLMs perform at or below random-choice levels when given unstructured full-page exam images on the 2025 CSAT Earth Science I](llms-below-random-full-page-csat-earth-science.md) — related
 - [LLMs exhibit Process Hallucination, skipping visual verification and applying plausible but unverified background knowledge](process-hallucination-skipped-visual-verification.md) — related
 - [Even under optimized multimodal input eliminating OCR errors, a large performance gap persists between LLMs on CSAT Earth Science I](optimized-input-persistent-llm-gap-csat.md) — related
-- [LLMs differ systematically in grading strictness, forming liberal, restrictive, and balanced grading styles on programming assignments](llms-differ-liberal-restrictive-balanced-grading-styles.md) — related
+- [Eighteen LLMs differed in how strictly they graded programming submissions, and all gave lower average grades than the teachers](llms-differ-liberal-restrictive-balanced-grading-styles.md) — related
 - [On the CDLE benchmark, DeepSeek-R1, GPT-5 Thinking, Gemini 2.5 Pro, and OpenAI o3 significantly outperform GPT-4o in overall accuracy, with Gemini 2.5 Pro highest at 91.67%](cdle-four-llms-outperform-gpt4o-overall.md) — related
 - [Perception Errors are the dominant LLM error type under optimized conditions, accounting for 43.06% of errors](perception-errors-dominant-llm-failures.md) — related
 - [Claude, Copilot, and Gemini showed model-specific topic strengths and weaknesses and lower cross-attempt reliability than GPT-4o](claude-copilot-gemini-topic-strengths-reliability.md) — related

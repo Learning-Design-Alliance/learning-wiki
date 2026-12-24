@@ -46,5 +46,7 @@ Advanced EFL learners, all male, in two Tehran institutes. The article says both
 Problems in the article itself, found on checking this page against it: The article contradicts itself on assignment (intact classes and random assignment) and on group sizes (73 participants, but 40 + 36, then 36 + 27 analysed). The printed pretest t of 1.49 does not follow from its means and SDs (about 1.15), and the pretest and post-test are on different scales.
 
 ## Related Claims
+
+- [Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one non-randomised study comprehension-monitoring training raised low achievers' reading scores](self-monitoring-comprehension-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [EFL students whose writing was assessed by portfolio, with feedback and revision, scored higher on a final writing test than students graded essay by essay](portfolio-assessment-higher-efl-writing-exam-scores.md) — related
 - [Genre-based instruction produces significantly better post-test writing performance than traditional instruction for Iranian EFL learners](genre-based-instruction-improves-efl-writing-posttest.md) — related

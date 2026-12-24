@@ -62,8 +62,9 @@ Logistic regression of pass status on instruction method and covariates after di
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Computer-based teaching has a large, positive, significant effect on students' academic success compared with traditional teaching methods in Turkish studies from 2006-2014](cbt-large-positive-effect-academic-success-turkey-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 - [College algebra students in computer-based math emporium sections scored about 11 to 13 points higher on a common posttest than students in lecture sections, in a non-randomised comparison](emporium-higher-posttest-college-algebra.md) — related
 - [Intermediate algebra students in computer-lab "emporium" sections scored about five points higher on a common final exam than students in lecture sections, before adjusting for prior achievement](cb-emporium-higher-final-exam-college-algebra.md) — related
 - [In intermediate algebra, students with higher SAT math scores tended to do better in computer-lab \"emporium\" sections, and those with lower scores in lecture sections](sat-math-moderates-delivery-mode-effect.md) — related

@@ -44,7 +44,8 @@ In a non-equivalent group quasi-experiment with 128 fourth-year university stude
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](peer-assessment-benefits-assessor.md) — the general claim this finding bears on, with the studies behind it
 - [Doing both reviewing and receiving peer feedback gave the best business plans among students whose families had run a business, while no reliable difference between assessment roles was detected for other students](family-experience-by-mode-interaction.md) — related
 - [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — a broader claim this one bears on

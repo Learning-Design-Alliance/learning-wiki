@@ -43,8 +43,9 @@ Two-way ANOVA on post-test scores in the classroom experiment; an ANCOVA with pr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](personalized-problem-contexts-boost-engagement-grades-4-8.md) — the general claim this finding bears on, with the studies behind it
 - [Solving context-personalized AI-generated tasks raises interest more than solving standard tasks](gai-personalized-tasks-interest.md) — related
 - [Solving context-personalized AI-generated tasks raises intrinsic motivation more than solving standard tasks, with no task-type × group interaction](gai-personalized-tasks-intrinsic-motivation.md) — related
 - [Treatment-by-test-type interactions in Knowledge scores significantly favor the generation condition's improvement from pre-test to post-tests](generation-knowledge-interaction-advantage.md) — related

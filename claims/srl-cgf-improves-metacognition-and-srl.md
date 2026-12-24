@@ -65,6 +65,8 @@ ANCOVA of posttest SRL (Barnard et al. questionnaire, overall Cronbach's alpha 0
 Problems in the article itself, found on checking this page against it: Table 11 prints a correlation of 3.44, which is impossible (probably .344), and its SRL correlation with second website performance is .416 where the text says 0.45.
 
 ## Related Claims
+
+- [Self-regulated learning (SRL) interventions have medium-sized positive effects on both SRL activity and achievement in higher education](srl-interventions-improve-activity-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [University students in a class using self-regulated learning with chatbot-guided feedback reported higher learning motivation than a class using conventional self-regulated learning](srl-cgf-improves-learning-motivation.md) — related
 - [University students in a class using self-regulated learning with chatbot-guided feedback scored higher on multimedia knowledge than a class using conventional self-regulated learning](srl-cgf-improves-multimedia-knowledge-performance.md) — related
 - [Chatbot-guided feedback SRL improved university students' reflection more than conventional SRL](srl-cgf-improves-reflection.md) — related

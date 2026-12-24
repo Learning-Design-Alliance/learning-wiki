@@ -18,7 +18,7 @@ sources:
 # Community of Inquiry
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 22 claims (10 for, 11 mixed, 1 against) · 32 studies (8 associational, 7 causal, 4 quant-synthesis, 4 review, 4 qualitative, 3 design, 2 theoretical), `q1`–`q4` · 8 of 32 report an effect size · 16 claims rest on one study
+> **Evidence** · 28 claims (14 for, 13 mixed, 1 against) · 37 studies (10 causal, 8 associational, 5 quant-synthesis, 4 review, 4 qualitative, 4 design, 2 theoretical), `q1`–`q4` · 11 of 37 report an effect size · 22 claims rest on one study
 
 ## Conditional relationship
 
@@ -88,13 +88,19 @@ How far each may be carried: the survey claims are two programmes of graduate an
 ## The evidence by question
 
 - *In an online community of inquiry, which presences go with learners' regulation and learning?* [In one online case-based course social presence had the strongest association with metacognition and teaching presence no reliable one, but two other surveys found teaching presence related to regulation](../claims/social-presence-strongest-metacognition-association-cbi.md) [~M]
+- *Does an instructor who is present and responsive in an online course go with more learning and satisfaction?* [Teaching presence is moderately positively correlated with actual learning in online and blended courses (r = .353)](../claims/teaching-presence-moderate-correlation-actual-learning.md) [+M]
+- *Do online learners who feel more social presence report more satisfaction and learning, and do they actually learn more?* [Social presence correlates with satisfaction and perceived learning in online environments, but its relationship with learning performance is weaker and causally untested](../claims/social-presence-learning-correlates.md) [+M]
+- *Which of the three presences goes most closely with learning and engagement?* [Cognitive presence is strongly correlated with perceived learning (r = .663), significantly more so than social presence (r = .432) and teaching presence (r = .392)](../claims/cognitive-presence-strongest-perceived-learning.md) [+M]
+- *Can prompts, labels or feedback move online discussion past sharing ideas to building and resolving them?* [Online students taught discussion strategies and post labels wrote more Phase I and II posts than a non-randomised comparison section, with no significant difference in Phases III to V](../claims/intervention-raises-phases-i-ii-not-iii-v.md) [~W]
+- *Does live contact in an online course make learners feel more connected?* [Adding synchronous communication to asynchronous online courses is associated with greater social presence and, in some contexts, improved learning outcomes](../claims/synchronous-communication-social-presence-online.md) [+W]
+- *Does showing the instructor in a teaching video make learners feel more social presence?* [Instructor presence did not raise self-reported social presence or perceived learning, contrary to a recent meta-analytic finding](../claims/instructor-presence-no-social-presence-effect.md) [~M]
 
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-02: claims this page cited before the 2026-10-02 rewrite. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 Claims this page cited before it was rewritten as a conditional model. They are evidence about the relationship, but none has yet been re-read against the model above; each says how far its own sources have been checked.
 
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S] — not settled: the text available could not confirm the entries (abstract)
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M] — not settled: the text available could not confirm the entries (abstract)
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M] — not settled: the text available could not confirm the entries (abstract)
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M] — not settled: the text available could not confirm the entries (abstract)
 - [Students who report more teaching, social, and cognitive presence in blended learning also rate their own learning performance higher](../claims/three-presences-predict-performance-blended.md) [+W] — attached 2026-11-06 from Li Xingqiao; Ye Yinghua (2025), which proposed "In blended course design, instructors should foster online presence to raise positive-low arousal emotions and thereby improve learning performance".
 
@@ -152,7 +158,7 @@ Community of inquiry is the principle that meaningful learning in collaborative 
 
 ## Implications
 
-Community of inquiry is most useful when learning depends on sustained discourse rather than isolated content delivery. The principle holds that collaborative meaning-making becomes stronger when three conditions are present together: learners feel socially present enough to participate, the instructional design drives cognitively substantive inquiry, and teaching presence organizes and guides the process. Discussion is strongest when learners articulate and refine their own reasoning in public [Self-explanation improves conceptual understanding and problem-solving performance.](../claims/self-explanation-improves-conceptual-understanding.md) [+S], when facilitation responds to confusion and keeps inquiry moving productively [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M], and when the group monitors the quality and direction of its inquiry rather than drifting socially [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [~M]. If any one of the three is weak, the experience tends to degrade: discussion becomes socially pleasant but shallow, intellectually demanding but socially fragile, or well-intentioned but poorly guided.
+Community of inquiry is most useful when learning depends on sustained discourse rather than isolated content delivery. The principle holds that collaborative meaning-making becomes stronger when three conditions are present together: learners feel socially present enough to participate, the instructional design drives cognitively substantive inquiry, and teaching presence organizes and guides the process. Discussion is strongest when learners articulate and refine their own reasoning in public [Self-explanation improves conceptual understanding and problem-solving performance.](../claims/self-explanation-improves-conceptual-understanding.md) [+S], when facilitation responds to confusion and keeps inquiry moving productively [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M], and when the group monitors the quality and direction of its inquiry rather than drifting socially [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [~M]. If any one of the three is weak, the experience tends to degrade: discussion becomes socially pleasant but shallow, intellectually demanding but socially fragile, or well-intentioned but poorly guided.
 
 ### Context
 #### Requirements
@@ -186,7 +192,7 @@ Community of inquiry is most useful when learning depends on sustained discourse
 ### Claims
 
 - [Self-explanation improves conceptual understanding and problem-solving performance.](../claims/self-explanation-improves-conceptual-understanding.md) [+S] — discussion is stronger when learners articulate and refine their own reasoning
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M] — teaching presence matters because inquiry often needs responsive support and facilitation
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [~M] — teaching presence matters because inquiry often needs responsive support and facilitation
 - [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [~M] — communities are more effective when learners and groups monitor the quality and direction of their inquiry
 
 -->

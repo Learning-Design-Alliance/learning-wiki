@@ -485,7 +485,7 @@ What a learner does with frustration, anxiety and failure while the work is stil
 
 - *Do learners with higher anxiety about a subject or a test achieve less in it?* [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](../claims/math-anxiety-degrades-performance.md) [+M]
 - *Does the format and setting of an assessment change how anxious learners are about it?* [Students taking online and proctored online exams report higher test anxiety than students taking on-campus exams and non-proctored online exams](../claims/proctored-online-exams-increase-test-anxiety.md) [+M]
-- *Do school and youth mindfulness programmes improve students' regulation, wellbeing and academic outcomes?* [The evidence base for school mindfulness interventions is promising but too variable for definitive practice recommendations](../claims/mbi-evidence-base-variability-limitation.md) [~M]
+- *Do school and youth mindfulness programmes improve students' regulation, wellbeing and academic outcomes?* [School mindfulness programmes share common practices but vary a lot in how they are carried out, for example in length](../claims/mbi-evidence-base-variability-limitation.md) [~M]
 - *Do learners who regulate their emotions better show more motivation and stronger executive control?* [Emotion regulation is positively associated with academic motivation among university students](../claims/emotion-regulation-positively-associated-academic-motivation.md) [+M]
 
 ## Related Learner Variables

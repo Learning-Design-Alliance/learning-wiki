@@ -46,4 +46,4 @@ Theoretical synthesis attributed to the long trajectory of studies centered on t
 
 ## Related Claims
 - [Media comparison studies produce uninterpretable "no significant difference" findings.](media-comparison-studies-produce-uninterpretable-results.md) — related
-- [Experimental and statistical norms are practically useful only when determined for a group of the same general type with equal opportunity to acquire the measured characteristics](norms-valid-only-for-comparable-groups.md) — a broader claim this one bears on
+- [A 1910 paper argues, without data, that norms are useful only for groups of the same general type with equal opportunity to acquire what is measured](norms-valid-only-for-comparable-groups.md) — a broader claim this one bears on

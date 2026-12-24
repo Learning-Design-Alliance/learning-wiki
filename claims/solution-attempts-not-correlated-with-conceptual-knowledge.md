@@ -44,8 +44,9 @@ Within the PF condition (n = 55), correlations between solution attempt measures
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Diversity of student-generated representations and solution methods is significantly correlated with learning from PF](rsm-diversity-correlates-with-pf-learning.md) — the general claim this finding bears on, with the studies behind it
 - [PF students reported more awareness of knowledge gaps than example observers, but awareness of knowledge gaps did not correlate with conceptual knowledge acquisition](knowledge-gap-awareness-not-linked-to-learning.md) — related
 - [Prior knowledge moderated the VF-process advantage over PF: the benefit of observing the process grew with prior knowledge, while in the PF condition prior knowledge showed only a small, non-significant correlation with post-test performance](prior-knowledge-moderates-vf-process-vs-pf.md) — related
 - [Objective feedback is neither necessary nor sufficient for the group advantage; discussion is the critical factor](feedback-not-needed-for-group-advantage.md) — related
@@ -53,7 +54,7 @@ Within the PF condition (n = 55), correlations between solution attempt measures
 - [Solution quality correlates with conceptual knowledge and gap awareness only for individual problem solvers](pf-solution-quality-correlation-individual-only.md) — related
 - [Solution quality does not mediate the effect of collaboration on conceptual knowledge in PF](pf-solution-quality-no-mediation.md) — related
 - [Solution quantity does not mediate the effect of collaboration on conceptual knowledge in PF](pf-solution-quantity-no-mediation.md) — related
-- [Direct instruction's advantages do not persist over the longer term](direct-instruction-advantages-vanish-long-term.md) — related
+- [Direct instruction is neither necessary nor sufficient for lasting learning, and problem-based learning does better on long-term retention, in the studies one article reports](direct-instruction-advantages-vanish-long-term.md) — related
 - [Awareness of knowledge gaps and curiosity do not mediate the effect of collaboration on conceptual knowledge in PF](pf-knowledge-gaps-curiosity-no-mediation.md) — related
 - [Content analysis of Learning by Doing logs showed students applied 23 of 25 predetermined ML elements to their own skill acquisition, with few conceptual mistakes](students-applied-ml-elements-in-learning-by-doing.md) — related
 - [No significant differences in problem-solving solution quality across scaffolding conditions, with untested descriptive attempt-1 trends favoring Productive Failure and Success-driven over Failure-driven](no-significant-solution-quality-differences.md) — related

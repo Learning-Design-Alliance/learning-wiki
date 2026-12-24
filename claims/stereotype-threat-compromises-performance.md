@@ -44,8 +44,9 @@ The article reports, citing prior stereotype-threat research (Brock, 2020), that
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Stereotype threat does little to explain subgroup differences in selection contexts](stereotype-threat-not-supported-in-selection.md) — the general claim this finding bears on, with the studies behind it
 
 - [Chronic stereotype threat is negatively associated with mathematical achievement in secondary schoolgirls](chronic-stereotype-threat-lower-math-achievement.md) — a narrower finding that bears on this claim
 - [Disidentification relieves stereotype threat at the cost of loss of motivation and dissociation from school achievement](disidentification-costs-motivation.md)

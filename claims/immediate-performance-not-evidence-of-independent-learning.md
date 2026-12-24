@@ -45,7 +45,7 @@ The review's analysis of its Table 1 studies: several observe an immediate answe
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does an advantage measured at the end of instruction still hold on a delayed, unaided test?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **12 distinct studies** (10 causal, 2 review), `q1`–`q4`, 6 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does an advantage measured at the end of instruction still hold on a delayed, unaided test?* This table gathers the studies behind this claim and the 16 narrower claims that bear on it: **20 distinct studies** (17 causal, 2 review, 1 quant-synthesis), `q1`–`q4`, 9 of 20 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -61,6 +61,14 @@ The review's analysis of its Table 1 studies: several observe an immediate answe
 | [Benjamin Lira 2025](https://doi.org/10.48550/arxiv.2502.02880) | q4 · causal · r3 | i1; i2 | [Practicing cover letter writing with an AI tool improved unassisted writing skill more tha](ai-practice-improved-writing-skill-persisted-one-day.md) (qualifies) |
 | [Zingaretti et al. 2026](https://doi.org/10.22599/jesla.152) | q1 · causal · r1 | i? | [Gains from a one-week intensive second-language course held at a three-week follow-up with](l2-fluency-gains-persist-weeks-without-practice.md) (qualifies) |
 | [Cheng 2009](https://doi.org/10.64152/10125/66828) | q3 · causal · r2 | i? | [Vocabulary retention declines between immediate and first delayed recall, then rises sligh](vocabulary-forgetting-pattern-decline-then-rise.md) (qualifies) |
+| Adem Soruç 2017 | q3 · causal · r2 | i? | [PI+EI outperformed PBI+EI on the aural interpretation task at the immediate posttest, but ](pi-ei-beats-pbi-ei-interpretation-immediate-only.md) (supports) |
+| [Jiang and Xiao 2014](https://doi.org/10.5539/elt.v7n10p22) | q3 · causal · r2 | i? | [Direct correction with grammar explanation improved article accuracy in timed writing more](dmc-superior-doc-short-term-implicit-knowledge.md) (supports) |
+| [Floris M. van Blankenstein 2011](https://doi.org/10.1007/s11251-009-9124-7) | q3 · causal · r2 | i2; i1 | [Taking part in a relevant simulated group discussion raised immediate recall of a related ](relevant-discussion-immediate-recall-advantage-fades.md) (supports) |
+| [Li Xia 2026](https://doi.org/10.1155/jonm/4686851) | q3 · quant-synthesis · r3 | i? | [The knowledge benefit of IVR simulation was significant immediately after the intervention](ivr-knowledge-gains-attenuate-at-follow-up.md) (qualifies) |
+| [Magdalena Novak & Stephan Schwan 2021](https://doi.org/10.1007/s10648-020-09551-z) | q3 · causal · r? | i2 | [Visitors who could see exhibition objects scored higher on a knowledge test right after th](knowledge-showroom1-no-followup-effect.md) (qualifies) |
+| [Fatemeh Soltanpour 2018](https://doi.org/10.7575/aiac.alls.v.9n.1p.5) | q2 · causal · r? | i? | [The flipped classroom's advantage in argumentative essay quality was maintained over time ](flipped-advantage-maintained-delayed-posttest.md) (qualifies) |
+| [Tang 2026](https://doi.org/10.3389/fpsyg.2026.1944626) | q3 · causal · r2 | i1 | [The knowledge advantage of adaptive training persists at 6-week follow-up with no detectab](adaptive-training-knowledge-advantage-persists-six-weeks.md) (qualifies) |
+| [Jitendra 2015](https://doi.org/10.1037/edu0000039) | q4 · causal · r3 | i? | [SBI effects on proportional problem solving are maintained on a delayed posttest administe](sbi-retention-proportional-problem-solving-9-weeks.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

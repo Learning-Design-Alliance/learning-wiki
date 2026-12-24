@@ -43,8 +43,9 @@ A quantitative comparison of end-of-course questionnaire means between the 2021 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Hackathon participants reported increases in understanding, interest, skills, and confidence, and most expected to apply what they learned within the following year](hackathon-self-reported-gains-and-adoption.md) — the general claim this finding bears on, with the studies behind it
 - [Students rated the CTF exercise as helpful for learning team members' backgrounds and expertise and for effective role assignment](ctf-rated-helpful-expertise-recognition.md) — related
 - [Teams judged CTF-based initial role assignments accurate, with at most one role swap after discussion](teams-confirmed-ctf-role-assignment-accuracy.md) — related
 - [Interns who experienced real patient CPR had higher skill confidence and skill test scores than those who did not](real-cpr-experience-higher-confidence-skill.md) — related

@@ -39,7 +39,7 @@ The article's forward-looking recommendation is a research strategy: treat Cogni
 ## Claims
 
 - [Learning benefits of Cognitive Tutor interactivity are supported to varying extents by a growing body of experimental studies](../claims/cognitive-tutor-interactivity-benefits-varying-extents.md) [+W]
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+M]
 
 ## Related Strategies
 

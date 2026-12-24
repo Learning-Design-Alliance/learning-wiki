@@ -45,8 +45,9 @@ Comparison of the two discussion-section activity conditions in a large introduc
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](comparing-contrasting-cases-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [CC students' performance rose substantially from mid- to post-test, and the GR difference remained at post-test; the change was measured within the CC group](cc-improved-mid-to-posttest.md) — related
 - [GR students gave the common incorrect magnitude answer half as often as CC students; the authors propose CC students may have matched surface features of the positive-charge case](cc-surface-feature-incorrect-magnitude-responses.md) — possibly the same claim (merge candidate)
 - [The GR advantage persists at a reduced level after subsequent direct instruction, being neither nullified nor enhanced](gr-advantage-persists-after-direct-instruction.md) — related

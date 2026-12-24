@@ -50,5 +50,5 @@ Delivery data from the randomised manikin trial: mean duration 49.0 min (95% CI 
 - [Pit-crew training does not change device deployment pause durations or CPR quality metrics compared with standard training in simulated cardiac arrest](pit-crew-secondary-deployment-cpr-quality-null.md) — related
 - [Self-paced VPS repetition is modest in practice: learners complete about 2 attempts per scenario in roughly 45 minutes despite a 70-minute allowance](vps-modest-time-on-task-attempts.md) — related
 - [No evidence that 300 minutes of daily instruction can be delivered within a 330-minute school day; a 360-400 minute day is needed](300-minutes-requires-360-400-minute-day.md) — related
-- [Gains were achieved with a relatively small tutoring dose: about 27 sessions averaging 25–45 minutes, roughly 15–19 hours across one school year](tutoring-dose-27-sessions-15-19-hours.md) — related
+- [In one randomized trial of after-school literacy tutoring, students received about 27 sessions of 25 to 45 minutes on average, and those tutored both semesters received roughly 15 to 19 hours over the school year](tutoring-dose-27-sessions-15-19-hours.md) — related
 - [Pit-crew training does not improve team non-technical skills as measured by the TEAM tool compared with standard training](pit-crew-team-tool-nontechnical-null.md) — related

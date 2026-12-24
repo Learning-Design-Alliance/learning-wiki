@@ -86,6 +86,8 @@ This review covered 62 articles on pictures in test and problem-solving items, a
 Vessonen et al. (2026) and Schewior and Lindner (2024) draw on some of the same primary studies but differ in scope: mathematical word problems in grades 1 to 6 in the first, test items across subjects and ages in the second. In the first, the finding on low reading comprehension rests on one 1985 study. The second finds ability slightly more often not a moderator. Together they leave it open whether low performers are helped or hindered by pictures.
 
 ## Related Claims
+
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Affective variables and gender do not relate to picture effects on elementary schoolers' word problem-solving performance](affective-gender-no-moderation.md) — related
 - [Representational pictures relate to better word problem-solving performance only with relatively simple tasks, with the largest effects for first-position-of-the-unknown problems](representational-pictures-help-simple-word-problems.md) — related
 - [Representational pictures show consistently null effects for word problems with demanding characteristics such as rational numbers, probabilistic reasoning, or realistic considerations](representational-pictures-null-demanding-tasks.md) — related

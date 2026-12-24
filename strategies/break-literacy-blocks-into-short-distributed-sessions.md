@@ -40,7 +40,7 @@ The article recommends replacing a single concentrated daily literacy block with
 
 ## Claims
 
-- [Distributed presentation yields better recall than both clustered and massed presentation, while clustered is no better than massed, for children and adults alike](../claims/distributed-beats-clustered-and-massed.md) [+W]
+- [In one laboratory word-recall experiment, presenting words in a few long clusters gave no detectable advantage over massing them](../claims/distributed-beats-clustered-and-massed.md) [+W]
 - [Year 1 children taught phonics in three 2-minute daily sessions gained more over two weeks than children in another class taught in one 6-minute daily session](../claims/distributed-classroom-reading-lessons-improve-phonics.md) [+W]
 - [The lag effect is similar in magnitude across ages from 5-year-olds to adults, with recall increasing with lag between repetitions](../claims/lag-effect-similar-across-ages.md) [+W]
 

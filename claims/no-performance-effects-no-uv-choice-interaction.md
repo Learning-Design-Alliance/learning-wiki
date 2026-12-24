@@ -62,8 +62,9 @@ Meta-analyzed D-UV × Choice interaction coefficients from Studies 3 and 4 (comb
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Perceived control and choice benefit motivation and simple-fact learning, but most students do not manage their learning effectively when given choice](choice-benefits-motivation-but-learners-manage-poorly.md) — the general claim this finding bears on, with the studies behind it
 - [Effects on maintained situational interest and resource requests are mediated by perceived utility value (utility value manipulation) and perceived autonomy and triggered interest (choice manipulation)](mediation-utility-value-autonomy-pathways.md) — related
 - [Both choice and utility value manipulations increase maintained situational interest in regression by similar small amounts](both-manipulations-increase-maintained-situational-interest.md) — related
 - [Directly-communicated utility value increases beliefs about the usefulness of regression, unmoderated by baseline confidence or interest](utility-value-increases-usefulness-beliefs-unmoderated.md) — related

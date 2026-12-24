@@ -1,6 +1,6 @@
 ---
 type: claim
-title: Multimedia Principle Improves Learning
+title: "Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall"
 status: review
 generated:
   by: claude/unspecified
@@ -9,7 +9,6 @@ id: multimedia-principle-improves-learning
 aliases: [multimedia-learning-more-effective-with-words-and-pictures, multimedia-principle, multimedia-words-plus-images-beat-words-alone, words-and-pictures-better-than-words-alone]
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-24
 sources:
   - id: seufert-et-al-2025
     resource: "https://doi.org/10.3389/fpsyg.2025.1480935"
@@ -31,11 +30,11 @@ sources:
     rigour: 2
 ---
 
-# Multimedia Principle Improves Learning
+# Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i0`–`i2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 Presenting words and corresponding pictures together produces better learning than words alone, because learners can use both verbal and visual channels to build integrated mental representations.
 
@@ -66,15 +65,15 @@ Adults (Experiment 1, N=207) and youth (Experiment 2, N=193) were each randomly 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do words with a relevant picture beat words alone?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **26 distinct studies** (14 causal, 8 review, 2 theoretical, 2 quant-synthesis), `q1`–`q4`, 9 of 26 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do words with a relevant picture beat words alone?* This table gathers the studies behind this claim and the 29 narrower claims that bear on it: **46 distinct studies** (29 causal, 10 review, 5 quant-synthesis, 2 theoretical), `q1`–`q4`, 14 of 46 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Seufert et al. 2025](https://doi.org/10.3389/fpsyg.2025.1480935) | q3 · causal · r2 | i2 · medium-to-large effect, η²=.09–.14 | this claim |
 | [Lively et al. 2023](https://doi.org/10.1177/00938548221093283) | q3 · causal · r2 | i0 · negligible effect for animation on top of a text/audio channel; d=−0.07 [−0.62, 0.48] (caption alone vs. animation+caption) | this claim |
 | Ceballos & Nutta 2022 | q2 · review · r2 | i? | [A practice article reports that the studies it cites found better post-test outcomes from ](multimedia-principle-words-and-pictures-outcomes.md) (supports) |
-| [Hahn and Klein 2025](https://doi.org/10.3389/fpsyg.2025.1544764) | q2 · causal · r1 | i2 · d=0.40, which the authors call a small-sized effect | [Multiple representations improve learning](multiple-representations-improve-learning.md) (supports) |
-| [Rau 2017](https://doi.org/10.1007/s10648-016-9365-3) | q2 · review · r? | i? | [Multiple representations improve learning](multiple-representations-improve-learning.md) (supports) |
+| [Hahn and Klein 2025](https://doi.org/10.3389/fpsyg.2025.1544764) | q2 · causal · r1 | i2 · d=0.40, which the authors call a small-sized effect | [Adding a second kind of representation can improve learning, but the benefit depends on co](multiple-representations-improve-learning.md) (supports) |
+| [Rau 2017](https://doi.org/10.1007/s10648-016-9365-3) | q2 · review · r? | i? | [Adding a second kind of representation can improve learning, but the benefit depends on co](multiple-representations-improve-learning.md) (supports) |
 | [Richard E. Mayer 2008](https://doi.org/10.1037/0003-066x.63.8.760) | q3 · theoretical · r3 | i3 | [Generative processing principles: words with pictures and conversational-style words impro](generative-processing-principles-mayer-2008.md) (supports) |
 | [Pastore et al. 2019](https://doi.org/10.6025/jmpt/2019/10/2/49-59) | q3 · causal · r2 | i?; i3 · large effect across the six groups, eta squared = .18 for recall and .19 for transfer | [Generative processing principles: words with pictures and conversational-style words impro](generative-processing-principles-mayer-2008.md) (supports); [Learners score higher when words come with pictures than with words alone, as Dual Coding ](media-combinations-affect-recall-and-retention.md) (supports) |
 | [Kim & Lombardino 2019](https://doi.org/10.26803/ijlter.18.1.6) | q3 · causal · r2 | i? | [Generative processing principles: words with pictures and conversational-style words impro](generative-processing-principles-mayer-2008.md) (supports) |
@@ -96,6 +95,26 @@ Adults (Experiment 1, N=207) and youth (Experiment 2, N=193) were each randomly 
 | [Tetzlaff et al. 2025](https://doi.org/10.1016/j.learninstruc.2025.102142) | q4 · quant-synthesis · r3 | i3 · large interaction effect, d = 0.971 | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Bichler et al. 2022](https://doi.org/10.1007/s11251-022-09579-4) | q3 · causal · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
 | [Sweller 2010](https://doi.org/10.1007/s10648-010-9128-5) | q2 · review · r2 | i? | [Instructional guidance that helps novices can become redundant or counterproductive as exp](expertise-reversal-effect.md) (qualifies) |
+| Innwoo Park and Michael J. Hannafin 1993 | q2 · review · r2 | i? | [Congruent pictures paired with text facilitate reading comprehension better than text alon](congruent-pictures-with-text-facilitate-comprehension.md) (supports) |
+| [Butcher 2006](https://doi.org/10.1037/0022-0663.98.1.182) | q3 · causal · r2 | i2; i3 | [Adding diagrams to text improved students' mental models of the heart and circulatory syst](diagrams-with-text-improved-mental-models.md) (supports) |
+| [Vahideh Sadat Vahedi 2014](https://doi.org/10.18052/www.scipress.com/ilshs.13.10) | q3 · quant-synthesis · r3 | i? | [Multiple (text+visual) hypertext glosses have a large, positive effect on L2 vocabulary ac](multiple-glosses-large-positive-effect-l2-vocabulary.md) (supports) |
+| [Miriam Rivero-Contreras 2023](https://doi.org/10.1016/j.learninstruc.2022.101731) | q3 · causal · r2 | i2; i3 | [Accompanying sentences with an image improves comprehension accuracy, significantly so for](visual-support-improves-sentence-comprehension-accuracy.md) (qualifies) |
+| [Kale 1955](https://doi.org/10.1007/bf02718464) | q2 · causal · r? | i? | [Pictures of an object or act aid foreign vocabulary learning when the criterion is writing](pictures-aid-foreign-vocabulary-learning.md) (supports) |
+| Marashi and Maherinia 2011 | q3 · causal · r2 | i? | [Pre-intermediate EFL learners taught phrasal verbs with pictures used more of them in a sp](pictures-improve-active-phrasal-verb-use-speaking.md) (supports) |
+| Yun 2008 | q2 · quant-synthesis · r2 | i? | [In Yoshii's study, text + picture glosses beat text-only glosses only on a definition-supp](yoshii-text-picture-definition-supply-only.md) (qualifies) |
+| [Weil-Lotan D 2026](https://doi.org/10.1097/nne.0000000000002215) | q3 · causal · r2 | i3 | [Adding photographs to a medication dosage calculation exam raised both test scores and con](images-benefit-non-native-speakers-performance-eol.md) (qualifies) |
+| [Terhi Vessonen 2026](https://doi.org/10.1007/s10648-025-10112-5) | q2 · quant-synthesis · r2 | i? | [Representational pictures show consistently null effects for word problems with demanding ](representational-pictures-null-demanding-tasks.md) (qualifies); [Representational pictures relate to better word problem-solving performance only with rela](representational-pictures-help-simple-word-problems.md) (qualifies); [One review reports that low math performers did better without representational pictures a](cognitive-skills-moderate-picture-effects.md) (qualifies) |
+| [Jaeger 2024](https://doi.org/10.1007/s11409-023-09370-x) | q3 · causal · r2 | i? | [In Studies 1a and 2, instructional visuals produced no significant difference in test perf](instructional-visuals-no-effect-test-performance-or-test-explain-accuracy.md) (counts against) |
+| [Ashley Chen 2024](https://doi.org/10.1007/s10648-024-09917-7) | q2 · causal · r2 | i? | [Textual slides yield a small comprehension advantage over pictorial slides in narrated lec](textual-beats-pictorial-slides-speeded-lectures.md) (counts against) |
+| Yu et al. 2015 | q2 · causal · r2 | i? | [Visualizations on a flat classroom screen showed no significant advantage over no visualiz](classroom-visualization-no-advantage.md) (counts against) |
+| [Usta 2018](https://doi.org/10.13189/ujer.2018.061014) | q3 · causal · r2 | i? | [Visually-aided mathematics problems produced higher problem-solving success than the same ](visuals-aided-problems-improve-problem-solving-success.md) (supports) |
+| [Gök 2025](https://doi.org/10.1037/edu0000943) | q3 · causal · r2 | i2; i? | [Multimedia feedback produces higher posttest performance than text-only feedback on condit](multimedia-feedback-improves-posttest-conditional-probability.md) (supports); [Multimedia initial instruction shows no detectable benefit over text-only instruction on p](multimedia-instruction-no-posttest-benefit.md) (counts against) |
+| [Seyyed Mahdi Erfani 2012](https://doi.org/10.5539/elt.v5n8p164) | q2 · causal · r2 | i? | [Pictorial context improves ESP reading comprehension of Iranian university students majori](pictorial-context-improves-esp-reading-comprehension.md) (supports) |
+| Mayer 1989 | q3 · causal · r2 | i? | [Labeled illustrations improved problem-solving transfer but not verbatim recognition in Ex](labeled-illustrations-transfer-not-recognition-exp1.md) (qualifies) |
+| [Clinton 2016](https://doi.org/10.1080/00220973.2015.1048847) | q3 · causal · r2 | i? | [Diagrams improved posttest accuracy only in the read-twice condition, not in the questioni](diagrams-help-posttest-only-read-twice-condition.md) (qualifies) |
+| Clinton 2013 | q3 · causal · r2 | i3 | [Diagrams in a probability lesson raised posttest scores for undergraduates who had already](diagrams-help-pretest-correct-students-posterior-probability.md) (qualifies) |
+| [Schewior & Lindner 2024](https://doi.org/10.1007/s10648-024-09883-0) | q2 · review · r3 | i? | [One review reports that low math performers did better without representational pictures a](cognitive-skills-moderate-picture-effects.md) (qualifies) |
+| [Ögren 2017](https://doi.org/10.1007/s11251-016-9397-6) | q2 · causal · r2 | i? | [No overall multimedia effect on problem-solving performance in vector calculus: graphs did](no-overall-multimedia-effect-vector-calculus.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -162,7 +181,7 @@ Open questions include how the effect scales across media formats (static illust
 - [MLM-script presentations fall between the other two groups: above the Textbook group but below the MLM group, as multimedia learning theory predicts](mlm-script-intermediate-between-mlm-and-textbook.md) — a narrower finding that bears on this claim
 - [Cognitive Load Management](cognitive-load-management.md) — related
 - [Redundancy Effect Impairs Learning](redundancy-principle.md) — related
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — a narrower finding that bears on this claim
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — a narrower finding that bears on this claim
 - [Combining textual and pictorial glosses improves incidental vocabulary learning more than single-mode glosses](multimodal-glosses-improve-incidental-vocabulary-learning.md) — a narrower finding that bears on this claim
 - [Four of six activity groups are rated better in multimedia format, but quizzes and picture descriptions are rated equally across formats](activity-format-moderates-motivational-ratings.md) — related
 - [A practice article reports that the studies it cites found better post-test outcomes from words with relevant pictures than from words alone, especially with spoken words](multimedia-principle-words-and-pictures-outcomes.md) — related

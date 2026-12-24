@@ -14,7 +14,7 @@ grain_size: course
 # Integrated Spiral Curriculum
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (10 for, 12 mixed, 7 against) · 27 studies (8 causal, 7 design, 6 associational, 5 qualitative, 1 review), `q1`–`q3` · 3 of 27 report an effect size · 29 claims rest on one study
+> **Evidence** · 31 claims (11 for, 12 mixed, 8 against) · 29 studies (8 causal, 7 associational, 7 design, 5 qualitative, 2 review), `q1`–`q3` · 3 of 29 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -83,6 +83,16 @@ Ask for three facts when the brief omits them: **what the learners can already d
 | Stakes are high (licensing exam, accreditation) and the sponsor expects better confidence or retention | Do not promise gains in perceived confidence or retention, explain the rationale to learners and track a performance measure | [No class differences in confidence or retention](../claims/neutral-confidence-retention-no-class-differences.md) [-M]; [Receptivity fell after implementation](../claims/receptivity-neutral-after-spiral-implementation.md) [-M] |
 | The course is `online-self-paced` | Build theme units as modules that link back explicitly to earlier modules, with short retrieval items on earlier content | untested proposal |
 | The cohort is large and small-group cases are costly | Share case materials across sections and use facilitated small groups only for the cross-discipline cases | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do health students learn more from an integrated curriculum or module than from separate subject courses?* [Multidisciplinary integration of basic science courses improved pharmacology understanding, retention and performance](../claims/multidisciplinary-integration-pharmacology-understanding.md) [+M]
+- *Does teaching school subjects together raise achievement more than teaching them separately?* [An article on STEAM teaching cites, through another paper, a meta-analysis of 30 studies (Hartzler, 2000) as evidence that integrated instruction raises student achievement, and gives no effect size](../claims/hartzler-2000-meta-analysis-integrated-instruction-achievement.md) [+W]
+- *Do students remember more when a curriculum returns to topics in a spiral than when each topic is taught once in a block?* [First-year spiral-curriculum students, who had more hours of concussion teaching, identified long-term consequences of repetitive concussive injury (dementia, second impact syndrome, Parkinsonism, CTE) more often than block-curriculum students in years 2–4](../claims/spiral-curriculum-better-long-term-sequelae-knowledge.md) [+W]
+- *Does integrating basic science and clinical teaching across the years leave graduates better prepared for practice?* [The study could not demonstrate that vertically integrated curricula prepare graduates better for clinical practice](../claims/vi-readiness-advantage-not-demonstrated.md) [-W]
+- *Do students welcome integrated teaching when they experience it?* [Residents taught with integrated clinical pathways and cases rated the teaching higher for learning interest, disease comprehension and clinical reasoning, but not for research awareness or communication](../claims/integrated-teaching-approach-survey-mixed.md) [~M]
 
 ## Elements and limits
 

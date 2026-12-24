@@ -72,6 +72,5 @@ A person:school x rater x task G study using CAP data with 8 students sampled wi
 
 - [In a person x rater x task x occasion G study, the person x task x occasion interaction was the largest error source (59%) and one-task G coefficients were very low (.04)](occasion-study-pxto-interaction.md) — related
 - [Even within a single domain, the person x item interaction is the major error source, so parallel tasks still show substantial task-sampling variability](person-item-interaction-within-domain.md) — related
-- [Task-sampling variability is the major source of measurement error in performance assessments across subject matters and levels of analysis](task-sampling-major-source-of-error.md) — a broader claim this one bears on
+- [Task-sampling variability is the major source of measurement error in performance assessments across subject matters and levels of analysis](task-sampling-major-error-source.md) — a broader claim this one bears on
 - [Reaching .80 school-level generalizability requires large student-by-task samples (e.g., about 50 students on 15 tasks for absolute decisions)](school-dstudy-student-task-tradeoffs.md) — related
-- [Task-sampling variability is the major source of measurement error, requiring large numbers of tasks for generalizable scores](task-sampling-major-error-source.md) — a broader claim this one bears on

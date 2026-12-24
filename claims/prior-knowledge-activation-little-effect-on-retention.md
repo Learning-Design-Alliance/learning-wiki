@@ -91,6 +91,8 @@ A stronger form of activation gave a different result: in Schmidt and Patel (198
 
 ## Related Claims
 
+- [A review citing one study reports that open-ended mobilization lets students activate loosely connected concepts freely, while perspective taking activates one particular schema](knowledge-relevance-and-level-moderate-activation-effects.md) — the general claim this finding bears on, with the studies behind it
+
 - [Advance organizers produce a small average learning benefit, larger for high-ability than for low-ability learners](advance-organizers-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Students recognize more belief-consistent science facts than belief-inconsistent facts, an effect appearing on recognition but not recall tests](belief-consistent-facts-better-recognized.md) — related
 - [Advance organizers aided learning in a 1980 meta-analysis, but activating prior topic knowledge did not improve primary pupils' text comprehension in one experiment](activation-improves-learning.md) — related
@@ -99,7 +101,6 @@ A stronger form of activation gave a different result: in Schmidt and Patel (198
 - [Question prompts improve learning](question-prompts-improve-learning.md) — related
 - [The quality of elaborative-interrogation answers had little effect on retention; even failed or inadequate why-answers facilitated learning relative to reading](response-quality-little-effect-on-elaborative-interrogation-retention.md) — related
 - [Analyzing a problem before reading facilitates subsequent recall of a relevant text for both novices and experts](problem-analysis-facilitates-text-recall.md) — related
-- [Analyzing a problem before reading facilitates overall free recall of a relevant expository text](exp2-problem-analysis-total-recall-gain.md) — related
 - [Available prior knowledge affects learning only when it is activated before the task](activation-required-prior-knowledge-effects.md) — reports the opposite
 - [Learning facts about unfamiliar individuals without prior knowledge produced negative learning across rounds, while mediated learning improved (Experiment 2)](negative-learning-unfamiliar-facts-exp2.md) — related
 - [Fifth graders’ retention of facts stated in a text about light shows no significant difference by text type, topic interest or beliefs about knowledge](refutational-vs-traditional-text-factual-retention-null-light.md) — related

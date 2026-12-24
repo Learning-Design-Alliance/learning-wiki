@@ -45,4 +45,6 @@ Scheffe post hoc multiple comparison of post-test mean scores across the three t
 Problems in the article itself, found on checking this page against it: Table 4 has misprints: adjusted R squared (.812) exceeds R squared (.807), and the printed F values do not follow from the printed mean squares and 32 error df (treatment would be 4.93, not 4.775).
 
 ## Related Claims
+
+- [Learner-constructed graphic organizers are not shown to outperform provided ones: the one direct test, with college readers, favoured provided organizers on transfer](learner-constructed-graphic-organizers-outperform-provided.md) — the general claim this finding bears on, with the studies behind it
 - [Algebraic word problem scores differed between students taught with graphic organisers and conventionally, but only the group taught to design its own organisers scored above the control group](graphic-organiser-significant-main-effect-algebraic-word-problems.md) — related

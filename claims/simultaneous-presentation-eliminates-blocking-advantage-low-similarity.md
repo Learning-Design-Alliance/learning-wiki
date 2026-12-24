@@ -45,6 +45,8 @@ Experiment 2 with 118 undergraduates (23 excluded) used simultaneous display of 
 Problems in the article itself, found on checking this page against it: The article prints "d = 48" for t(68) = 2.02; it is a misprint for .48.
 
 ## Related Claims
+
+- [Interleaving effects are stronger when material is more similar between categories, less similar within categories, and more complex](similarity-and-complexity-moderate-interleaving.md) — the general claim this finding bears on, with the studies behind it
 - [Blocking yields better study-phase categorization performance than interleaving regardless of category structure](blocking-better-study-phase-performance.md) — related
 - [Interleaved study yields better generalization for high-similarity categories, whereas blocked study yields better generalization for low-similarity categories in successive presentation](category-structure-moderates-interleaving-benefit.md) — related
 - [Direct comparison shows blocked study beats interleaved study for low-similarity categories under both successive and simultaneous presentation](blocked-beats-interleaved-low-similarity-both-modes.md) — reports the opposite

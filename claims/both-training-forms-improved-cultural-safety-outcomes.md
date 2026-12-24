@@ -43,8 +43,9 @@ Within-group paired t-test comparisons across the trial's three timepoints (Tabl
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Hackathon participants reported increases in understanding, interest, skills, and confidence, and most expected to apply what they learned within the following year](hackathon-self-reported-gains-and-adoption.md) — the general claim this finding bears on, with the studies behind it
 - [Game jam participation was not superior to a lecture plus interactive workshop in changing medical students' intended culturally safe behaviour, the trial's primary outcome](game-jam-not-superior-cultural-safety-intentions.md) — related
 - [Game jam learning was associated with higher transcultural self-efficacy immediately after the intervention, but the between-group difference was not sustained six months later](game-jam-higher-transcultural-self-efficacy-immediately.md) — related
 - [Sensitivity analysis suggested, without statistical significance, a stronger game jam effect on transcultural self-efficacy among male students born and living in Bogota with no subsistence farmers in the family and higher socioeconomic level](game-jam-self-efficacy-subgroup-patterns-nonsignificant.md) — related

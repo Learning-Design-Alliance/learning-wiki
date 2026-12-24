@@ -65,6 +65,8 @@ Case analysis question means in the same post-intervention comparison: "13.14 ±
 Problems in the article itself, found on checking this page against it: The lecture group's three printed sub-scores add to 69.79, not the printed post-test mean of 67.07.
 
 ## Related Claims
+
+- [CBL improves medical students' case analysis ability more than LBL (pooled SMD 1.29, 3 RCTs)](cbl-improves-case-analysis-smd-1-29.md) — the general claim this finding bears on, with the studies behind it
 - [In a quasi-randomized study of 26 students, those taught pulmonary imaging with case-based flipped classes scored higher on the post-test than those taught by lecture, with no difference on the theoretical knowledge questions](cbl-fc-higher-post-test-scores-pulmonary-imaging.md) — related
 - [BOPPPS/FC-CBL group achieves significantly higher clinical case evaluation scores than LBL group](boppps-fc-cbl-higher-clinical-case-scores-than-lbl.md) — related
 - [Flipped classroom shows a significant pooled advantage over lecture-based learning in dental education (SMD = 0.50)](flipped-classroom-significant-vs-lbl-dental.md) — related

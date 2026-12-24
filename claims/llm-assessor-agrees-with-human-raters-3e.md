@@ -43,6 +43,23 @@ Leave-one-rater-out validation analysis comparing the selected LLM judge (GPT-5.
 
 > "Relative to the consensus of all human rating sources, the LLM achieved a Pearson correlation of 0.759, a Spearman correlation of 0.720, an MAE of 0.106, and an ICC(A,1) of 0.746 (95% CI, 0.640–0.830)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can an AI model score a learner's clinical conversation as a trained examiner would?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **8 distinct studies** (6 design, 1 associational, 1 review), `q2`–`q3`, 0 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Masum Hasan 2026](https://doi.org/10.48550/arxiv.2609.22517) | q2 · design · r2 | i? | this claim |
+| [Noof Abdullah Saad Shaif 2026](https://doi.org/10.2196/103891) | q3 · design · r2 | i? | [Automated AI scoring shows strong agreement with independent human grading across communic](ai-consultant-scoring-strong-human-agreement.md) (supports) |
+| [Gao Xiaoxing 2026](https://doi.org/10.2196/95578) | q3 · associational · r2 | i? | [LLM-generated total scores showed moderate agreement with faculty ratings of VSP history-t](llm-vsp-scoring-moderate-agreement-faculty.md) (qualifies); [AI-faculty agreement was stronger for information gathering than for communication skills](llm-agreement-stronger-information-gathering-than-communication.md) (qualifies) |
+| [Kamaleddin Mohammad Amin 2026](https://doi.org/10.2196/92964) | q2 · design · r2 | i? | [Evaluator-agent scores agreed closely with a 16-rater human consensus benchmark for both M](evaluator-agrees-with-human-rater-consensus.md) (supports) |
+| [Herschbach L 2026](https://doi.org/10.2196/100467) | q2 · design · r2 | i? | [AI-generated OPTION-12 ratings of shared decision-making in AI-simulated consultations agr](ai-human-option12-agreement-feasibility.md) (supports) |
+| [Dhillon IK 2026](https://doi.org/10.2196/83376) | q2 · design · r2 | i? | [ChatGPT LLM scores showed only moderate agreement with human transcript scores.](llm-moderate-agreement-human-scores.md) (qualifies) |
+| [Zhang Hui 2026](https://doi.org/10.2196/96819) | q2 · design · r2 | i? | [LLM-based rubric scores agreed with expert ratings at the total-score level and on cogniti](ai-expert-agreement-cognitive-versus-subjective-dimensions.md) (qualifies) |
+| [Zhang Wenjia (Stella) 2026](https://doi.org/10.2196/92826) | q2 · review · r3 | i? | [Agreement between AI-generated competency scores and human ratings was mixed across studie](ai-ssp-score-agreement-with-human-ratings-mixed.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

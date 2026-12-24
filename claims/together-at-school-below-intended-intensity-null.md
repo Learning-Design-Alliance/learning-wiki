@@ -43,8 +43,9 @@ Dosage-moderated multilevel models from the cluster RCT; 78% of intervention cla
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects](sel-effects-moderators-implementation-delivery.md) — the general claim this finding bears on, with the studies behind it
 - [Most Oakland secondary students receiving LLI fell short of the recommended minimum number of sessions](lli-students-fell-short-recommended-sessions.md) — related
 - [A standard Tier 2 multi-component reading intervention produced no statistically significant differences versus business-as-usual on any of seven reading outcomes for fourth graders at or below the 15th percentile in comprehension](standard-reading-intervention-no-significant-effect-lowest-comprehension.md) — related
 - [In classes where teachers delivered Together at School at the intended intensity, teacher-rated cooperation rose more than in control classes, significantly among girls but not boys](together-at-school-dosage-cooperation-girls.md) — reports the opposite

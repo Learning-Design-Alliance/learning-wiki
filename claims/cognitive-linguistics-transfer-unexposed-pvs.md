@@ -43,8 +43,9 @@ Independent-samples t test on unexposed phrasal verbs comparing control (mean 6.
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CL-based instruction with image schemas improves Vietnamese EFL learners' knowledge of ten English prepositions more than traditional instruction](cl-image-schemas-outperform-traditional-preposition-instruction.md) — the general claim this finding bears on, with the studies behind it
 - [Cognitive-linguistic approach fosters learner autonomy and motivation in phrasal-verb learning](cognitive-linguistics-fosters-autonomy-motivation.md) — related
 - [Intermediate Iranian EFL students taught phrasal verbs through cognitive-linguistic explanation scored higher on the taught verbs than a translation group](cognitive-linguistics-outperforms-translation-exposed-pvs.md) — related
 - [Selecting less-frequent versus most-productive particles made no meaningful difference to cognitive-linguistic treatment outcomes](particle-selection-no-meaningful-difference.md) — related

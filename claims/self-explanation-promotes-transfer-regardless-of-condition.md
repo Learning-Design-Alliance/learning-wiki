@@ -41,6 +41,27 @@ Repeated-measures ANCOVA on the six procedural transfer problems at immediate an
 
 > "there was only a main effect for self-explanation, F(1, 78) 5 6.20, p 5 .01, d 5 0.38. Children who were prompted to explain solved more transfer problems correctly than those who were not"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does prompting learners to self-explain help them solve new kinds of problems, and does that last?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **12 distinct studies** (8 causal, 2 theoretical, 2 review), `q2`–`q3`, 3 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Rittle-Johnson 2006 | q3 · causal · r2 | i1 | this claim |
+| [Koedinger 2012](https://doi.org/10.1111/j.1551-6709.2012.01245.x) | q2 · theoretical · r3 | i? | [Adding self-explanation prompts to tutored practice, without extra time, was reported to p](self-explanation-prompts-improve-transfer.md) (supports) |
+| [Dunlosky 2013](https://doi.org/10.1177/1529100612453266) | q2 · causal · r? | i? | [Self-explanation improves abstract transfer of logical rules relative to no self-explanati](self-explanation-improves-abstract-transfer.md) (supports); [Self-explanation effects hold on far-transfer but not near-transfer questions in a geometr](self-explanation-far-transfer-geometry-classroom.md) (qualifies) |
+| [Mayer 2014](https://doi.org/10.7551/mitpress/9427.001.0001) | q2 · causal · r? | i? | [Adding a self-explanation feature to a base game improved transfer performance](self-explanation-feature-improved-game-transfer.md) (supports) |
+| Kenneth R. Koedinger 2010 | q2 · theoretical · r3 | i? | [Prompting self-explanation in a physics electricity unit led to accelerated future learnin](self-explanation-accelerated-future-learning-physics.md) (supports) |
+| [Nückles 2020](https://doi.org/10.1007/s10648-020-09541-1) | q3 · review · r2 | i? | [Self-explaining a worked example of a learning journal entry enhances strategy use and tra](worked-example-self-explanation-journal-transfer.md) (supports) |
+| [Atkinson, Renkl & Merrill 2003](https://doi.org/10.1037/0022-0663.95.4.774) | q3 · causal · r? | i? | [In one study, backward fading and principle prompts each improved transfer in probability ](fading-and-principle-prompts-improve-probability-transfer.md) (qualifies) |
+| [Große 2015](https://doi.org/10.30935/scimath/9444) | q3 · causal · r2 | i2 · medium, partial eta squared .060 for the difference among the four conditions on translating situations into mathematics | [In one study, backward fading and principle prompts each improved transfer in probability ](fading-and-principle-prompts-improve-probability-transfer.md) (qualifies) |
+| [Miller-Cotto & Medrano 2026](https://doi.org/10.1111/bjep.12781) | q3 · causal · r2 | i? | [In one study, backward fading and principle prompts each improved transfer in probability ](fading-and-principle-prompts-improve-probability-transfer.md) (qualifies) |
+| [Bethany Rittle-Johnson & Abbey M. Loehr 2017](https://doi.org/10.3758/s13423-016-1079-5) | q2 · review · r2 | i? | [Self-explanation promotes transfer of general patterns but can reduce recall of details an](self-explanation-improves-transfer-reduces-detail-recall.md) (qualifies) |
+| [Eason Chen 2026](https://doi.org/10.1007/978-3-032-29763-1_42) | q3 · causal · r2 | i2 | [Open-ended self-explanation with LLM feedback produces significantly higher-quality explan](llm-open-ended-self-explanation-nei-transfer-explanation-quality.md) (qualifies) |
+| Mwangi 1998 | q2 · causal · r2 | i? | [Requiring self-explanations did not significantly improve problem-solving performance, and](self-explanation-no-effect-procedural-word-problems.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

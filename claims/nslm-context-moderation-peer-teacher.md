@@ -43,8 +43,9 @@ Moderation analyses within the NSLM randomized trial, with moderators specified 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In two studies, a wise intervention had its main effect only when the context was also changed to support the proffered perspective](context-change-complements-wise-interventions.md) — the general claim this finding bears on, with the studies behind it
 - [Growth-mindset intervention gains varied by school context, being greatest where peer norms favored seeking challenge and in lower-achieving schools](mindset-gains-vary-school-context.md) — related
 - [GPA treatment effects among lower-achieving students were larger in schools whose peer norms supported challenge-seeking](peer-norms-sustain-mindset-gpa-effects.md) — related
 - [Challenge-seeking significantly mediated the intervention's GPA impact among low-achieving students only in medium-achieving schools, not in low- or high-achieving schools](challenge-seeking-mediation-medium-achieving-schools.md) — related

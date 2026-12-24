@@ -9,6 +9,50 @@
         [
           "values-affirmation-long-term-benefits-black-students",
           "+"
+        ],
+        [
+          "values-affirmation-district-trial-modest-impacts",
+          "+"
+        ],
+        [
+          "self-affirmation-erased-hispanic-test-score-gap",
+          "~"
+        ],
+        [
+          "self-affirmation-no-black-white-gap-reduction",
+          "~"
+        ],
+        [
+          "affirmation-mixed-null-subgroup-effects",
+          "~"
+        ],
+        [
+          "affirmation-gpa-gains-gap-reductions",
+          "+"
+        ],
+        [
+          "values-affirmation-improves-fg-biology-grades",
+          "~"
+        ],
+        [
+          "va-intervention-no-effects-nonreplication",
+          "~"
+        ],
+        [
+          "values-affirmation-college-gaps",
+          "~"
+        ],
+        [
+          "reformed-pedagogy-gender-gap-reduction-mixed-replication",
+          "~"
+        ],
+        [
+          "self-affirmation-osce-both-groups-improved",
+          "~"
+        ],
+        [
+          "self-affirmation-written-interaction-reversed-direction",
+          "-"
         ]
       ]
     }

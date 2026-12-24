@@ -19,7 +19,7 @@ sources:
 # Free-Choice Learning Environment Design
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 19 claims (7 for, 11 mixed, 1 against) · 21 studies (6 causal, 5 review, 4 theoretical, 3 qualitative, 2 quant-synthesis, 1 design), `q1`–`q4` · 2 of 21 report an effect size · 17 claims rest on one study
+> **Evidence** · 21 claims (9 for, 11 mixed, 1 against) · 23 studies (7 causal, 6 review, 4 theoretical, 3 qualitative, 2 quant-synthesis, 1 design), `q1`–`q4` · 3 of 23 report an effect size · 19 claims rest on one study
 
 ## Conditional relationship
 
@@ -113,6 +113,9 @@ Each question below links a general claim that gathers the studies behind it int
 
 - *Do rewards and praise undermine voluntary engagement?* [Expected tangible rewards reduce later free-choice engagement with a rewarded task, while verbal praise does not](../claims/rewards-undermine-intrinsic-motivation.md) [~M]
 - *How much choice, for whom: what happens when self-direction is wide open?* [Not all students in connectivist courses could autonomously direct their own learning, and some felt disconnected and demotivated](../claims/connectivist-courses-student-agency-problems.md) [~W]
+- *Does taking a class to a museum, a real site or outdoors raise what students know or can do, compared with staying in the classroom?* [Exposure to field trips to informal science institutions produces small positive effects on middle school students' standardized science test scores](../claims/field-trips-small-positive-science-score-effects.md) [+M]
+- *Does putting a grade on learners' work lower their motivation, compared with comments alone or no grade?* [A review reports one experiment with 161 girls in grades 7 to 9 in which intrinsic motivation rose with comments only, and grades alone gave less favourable motivational outcomes than comments](../claims/grades-versus-comments-motivation.md) [+W]
+- *Does giving learners a choice raise their interest and motivation?* [Providing meaningful choice during a lesson increases perceived autonomy and triggered situational interest in undergraduates learning statistics](../claims/choice-increases-autonomy-triggered-situational-interest.md) [+W]
 
 ## Further evidence, not yet read against this model
 

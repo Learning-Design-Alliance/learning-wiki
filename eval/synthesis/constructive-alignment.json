@@ -35,6 +35,50 @@
           "~"
         ]
       ]
+    },
+    {
+      "hub": "exam-questions-concentrate-lower-bloom-levels",
+      "question": "At what cognitive level do end-point exam questions sit, and how do learners score across those levels?",
+      "members": [
+        [
+          "exam-questions-capped-at-apply-and-standardized-analysis",
+          "+"
+        ],
+        [
+          "locs-exam-questions-outperform-hocs",
+          "~"
+        ],
+        [
+          "intro-biology-assessments-93-percent-low-bloom",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "macro-testing-policy-misalignment-hinders-adoption",
+      "question": "When exams and stated aims differ, do teachers and students follow the exams?",
+      "members": [
+        [
+          "intent-versus-implementation-assessment-skew",
+          "+"
+        ],
+        [
+          "policy-reduced-time-social-studies-science",
+          "+"
+        ],
+        [
+          "naplan-curriculum-narrowing",
+          "+"
+        ],
+        [
+          "assessment-drives-learning-algorithmic-tests-undermine-deep-understanding",
+          "+"
+        ],
+        [
+          "assessment-system-determines-discussion-focus",
+          "~"
+        ]
+      ]
     }
   ]
 }

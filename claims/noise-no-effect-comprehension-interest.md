@@ -43,8 +43,9 @@ Behavioral analysis of comprehension accuracy and interest ratings across the th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Noise impairs children's performance in complex listening tasks beyond simple identification, with children affected more than adults](noise-impairs-children-listening-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Background construction noise elevates tonic skin conductance, with intermittent noise producing larger responses than continuous noise](noise-tonic-gsr-intermittent-highest.md) — related
 - [Noise condition modulates neural speech tracking, with better decoding of speech in continuous than quiet or intermittent noise](speech-tracking-modulated-by-noise-type.md) — related
 - [Low-interest segments show higher alpha and lower beta power, while noise has no effect on either band](low-interest-alpha-beta-signature.md) — related

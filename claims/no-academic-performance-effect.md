@@ -43,9 +43,14 @@ One-way ANOVA on weighted semester grades in the same RCT found no significant c
 
 ## Discussion
 
-
 ## Related Claims
-- [Monitoring support delivered via a scripted conversational agent significantly improves goal attainment compared with reflection-only and control conditions](monitoring-improves-goal-attainment.md) — related
+
+- [SRL scaffolds in computer-based learning environments produce a medium, significantly positive effect on academic performance (ES = 0.438)](srl-scaffolds-positive-effect-academic-performance.md) — the general claim this finding bears on, with the studies behind it
+
+- [Self-management interventions significantly and positively impact academic outcomes (achievement and work completion) in single-case design studies](sm-interventions-improve-academic-outcomes-scd.md) — the general claim this finding bears on, with the studies behind it
+
+- [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](reflective-practice-evidence-mixed-in-professional-education.md) — the general claim this finding bears on, with the studies behind it
+- [Monitoring support delivered via a scripted conversational agent significantly improves goal attainment compared with reflection-only and control conditions](scripted-agent-delivers-srl-support.md) — related
 - [A daily learning diary alone (Group D) did not produce statistically significant pre-post gains on any measured outcome in an online mathematics preparation course](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) — related
 - [Self-reported SRL questionnaire scores rose over a five-week goal-setting intervention in all conditions, with no differences between conditions](srl-skills-increase-all-conditions.md) — related
 - [Training in critical-reflective thinking produced no change on the Cognitive Reflection Test](no-crt-effect-of-training.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Medical students' non-technical skills in simulated crises rose after both peer-led and instructor-led debriefing, with no significant difference between them"
-description: "Medical students' non-technical skills in simulated crises rose after both peer-led and instructor-led debriefing, with no significant difference between them"
+title: "Medical students' performance in simulated crises does not differ significantly between peer-led and instructor-led debriefing"
+description: "Medical students' performance in simulated crises does not differ significantly between peer-led and instructor-led debriefing"
 id: peer-led-debriefing-as-effective-as-instructor-led
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Medical students' non-technical skills in simulated crises rose after both peer-led and instructor-led debriefing, with no significant difference between them
+# Medical students' performance in simulated crises does not differ significantly between peer-led and instructor-led debriefing
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -41,6 +41,19 @@ Prospective randomized controlled repeated-measures trial of 61 undergraduate me
 
 > "No significant differences in performance were found, after adjusting for the year of medical school training, among debriefing modalities (P = 0.147) or between the immediate post-test and retention test (P = 0.358)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can peers or the learners themselves run the debrief without losing learning, compared with an instructor?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **4 distinct studies** (4 causal), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Jaffrelot M 2024](https://doi.org/10.4097/kja.23317) | q3 · causal · r2 | i? | this claim |
+| [Isaranuwatchai W 2016](https://doi.org/10.3352/jeehp.2016.13.44) | q3 · causal · r2 | i? | [Both self-debriefing and instructor debriefing significantly improved CRM performance, wit](both-debriefing-types-effective-and-similar.md) (supports) |
+| [Sohlin Amalie Middelboe 2026](https://doi.org/10.1007/s00431-026-06898-3) | q3 · causal · r2 | i? | [Self-guided and facilitator-guided debriefing showed no significant difference in paediatr](no-performance-difference-between-debriefing-methods.md) (supports); [Participants perceived facilitator-guided debriefing as more effective than self-guided de](facilitator-debriefing-perceived-more-effective.md) (qualifies) |
+| [Xiaofeng He 2024](https://doi.org/10.1186/s12909-024-06262-9) | q2 · causal · r2 | i? | [Peer-led and instructor-led groups showed no significant differences in knowledge, debrief](no-group-differences-debriefing-outcomes.md) (supports); [One study reports better simulation performance among nursing students debriefed by peers ](peer-led-better-simulation-performance.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 
@@ -50,5 +63,5 @@ Prospective randomized controlled repeated-measures trial of 61 undergraduate me
 - [Debriefing is a critical component of learning in simulation-based education, consistent with prior randomized trials of observer versus active roles](debriefing-critical-component-simulation-learning.md) — a broader claim this one bears on
 - [Peer-assisted ECE produced higher post-test knowledge and OSPE scores than faculty-assisted ECE in one randomized trial](peer-assisted-ece-higher-post-test-ospe.md) — related
 - [Peer-led and instructor-led groups showed no significant differences in knowledge, debriefing experience, satisfaction, or self-confidence after simulation](no-group-differences-debriefing-outcomes.md) — related
-- [Nursing students in the peer-led debriefing group showed better simulation performance than those in the instructor-led group](peer-led-better-simulation-performance.md) — reports the opposite
+- [One study reports better simulation performance among nursing students debriefed by peers than by instructors, but its printed test statistic does not support the significance it claims](peer-led-better-simulation-performance.md) — reports the opposite
 - [Both peer-led and instructor-led debriefing groups made significant knowledge gains from pre-test to post-test](knowledge-gains-both-debriefing-groups.md) — related

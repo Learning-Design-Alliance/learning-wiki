@@ -43,8 +43,9 @@ Moderator analysis on 86 comparisons: the effect "is significantly greater when 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Pacing moderated the modality effect in one meta-analysis, large when the system set the pace and not significant when learners did, but a later learner-paced study still found better retention with narration](modality-effect-moderated-by-pacing.md) — the general claim this finding bears on, with the studies behind it
 - [Spoken Over Printed Text With Pictures Small Effect 86 Comparisons](spoken-over-printed-text-with-pictures-small-effect-86-comparisons.md)
 - [The advantage of spoken over printed text with pictures is larger for texts of 10 minutes or less than for longer texts](modality-effect-larger-short-texts-85-comparisons.md) — related
 - [Purely decorative pictures show no significant advantage for spoken over printed text](modality-effect-not-significant-decorative-pictures.md) — related

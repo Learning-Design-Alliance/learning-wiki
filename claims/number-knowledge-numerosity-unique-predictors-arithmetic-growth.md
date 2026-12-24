@@ -43,11 +43,12 @@ Longitudinal study of 569 children assessed at school entry and 12 months later;
 
 ## Discussion
 
-
 ## Learner Variables
 - [Number Sense](../learner-variables/number-sense.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Nearly half of US children who start kindergarten in the bottom fifth in reading or maths are still there in third grade, and more than half of those who start in the top fifth stay there](kindergarten-scores-predict-third-grade-trajectories.md) — the general claim this finding bears on, with the studies behind it
 - [ANS acuity correlates with later number sets fluency but does not emerge as a unique predictor once symbolic knowledge is controlled](ans-acuity-not-unique-predictor-of-number-sets.md) — related
 - [School-entry assessment of numerosity judgments and Arabic number knowledge may identify children at risk of arithmetic difficulties](school-entry-numerosity-number-knowledge-risk-screening.md) — possibly the same claim (merge candidate)
 - [Preschool counting skills and number knowledge directly predict formal arithmetic skills in primary school, together accounting for 40–46% of variance](counting-number-knowledge-predict-arithmetic.md) — related

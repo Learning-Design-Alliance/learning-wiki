@@ -43,8 +43,9 @@ Quasi-experimental nonequivalent pretest-posttest study of fifth graders in Band
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 - [In city-located primary schools, PBL yielded a significantly greater mathematical literacy increase than DI](pbl-beats-di-city-schools.md) — a narrower finding that bears on this claim
 - [In transition-area primary schools, PBL yielded a significantly greater mathematical literacy increase than DI](pbl-beats-di-transition-schools.md) — a narrower finding that bears on this claim
 - [In village-located primary schools, PBL yielded a significantly greater mathematical literacy increase than DI](pbl-beats-di-village-schools.md) — a narrower finding that bears on this claim

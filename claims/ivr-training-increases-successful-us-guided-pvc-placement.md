@@ -44,8 +44,9 @@ Randomized controlled pilot trial of 19 medical students randomized to IVR (n=10
 
 ## Discussion
 
-
 ## Related Claims
+
+- [VR-based training significantly improves procedural/technical performance compared with traditional teaching methods in health professions education (SMD = 0.90), with considerable heterogeneity](vr-procedural-outcomes-meta-analysis-smd-090.md) — the general claim this finding bears on, with the studies behind it
 - [Face-to-face teaching has previously outperformed e-learning and no education for US-guided PVC placement success rates, suggesting blended learning as preferred approach](face-to-face-outperforms-elearning-us-guided-pvc.md) — related
 - [IVR training significantly increases successful cannulation rates for the first and second PVC attempts but not for the third, more difficult PVC](ivr-benefit-first-second-pvc-not-third.md) — related
 - [IVR training significantly reduces the proportion of surface punctures relative to successful cannulations compared to e-learning alone](ivr-training-reduces-surface-punctures.md) — related

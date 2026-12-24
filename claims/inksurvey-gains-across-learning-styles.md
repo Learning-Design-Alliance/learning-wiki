@@ -50,4 +50,4 @@ FK and SK hypothesized the graphical nature of InkSurvey input might appeal to v
 ## Related Claims
 - [High school Algebra I students using InkSurvey with regular feedback gained more on standards-based assessments than non-exposed peers, with female students showing much greater gains](inksurvey-algebra-i-gains-females.md) — related
 - [Real-time formative assessment on simulations revealed a common misconception that students did not notice Kirchhoff's law holds at each instant of time](inksurvey-reveals-kirchhoff-misconception.md) — related
-- [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — related
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — related

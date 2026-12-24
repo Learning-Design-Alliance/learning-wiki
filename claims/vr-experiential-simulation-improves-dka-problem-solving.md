@@ -45,6 +45,8 @@ Single-blind RCT with 44 third- and fourth-year nursing students randomly assign
 Problems in the article itself, found on checking this page against it: Table statistics for two other outcomes do not follow from the printed means and SDs (n=22 per group): baseline performance confidence 3.55±0.42 vs 4.08±0.46 is printed as t=-1.012, p=.316 but gives t about -4.0; practice immersion 4.54±0.50 vs 4.33±0.35 is printed as t=3.612 but gives about 1.6.
 
 ## Related Claims
+
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [The Kolb-based VR program improves performance confidence more than e-book-based case simulation, with the control group's confidence declining](vr-experiential-simulation-improves-dka-performance-confidence.md) — related
 - [PBL teaching improves problem-solving, independent learning, teamwork, communication and clinical reasoning abilities more than traditional teaching in orthopaedics education](pbl-improves-process-abilities-orthopaedics.md) — related
 - [In a pragmatic RCT, VR communication simulation produced higher communication ability, confidence and satisfaction and lower clinical practice stress than video-based learning](vr-rct-chou-2024-communication-outcomes.md) — related

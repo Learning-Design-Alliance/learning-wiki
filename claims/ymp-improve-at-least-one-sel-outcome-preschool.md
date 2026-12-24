@@ -48,7 +48,7 @@ Systematic review of 16 trials (10 RCTs, 5 QEDs, 1 pre-post) in early childhood 
 - [Children with lower baseline social-emotional functioning showed the largest gains from YMP](ymp-lower-baseline-children-benefit-most.md) — related
 - [Mindfulness training improves EFs most in 7–9 year-olds with initially poorer EFs, and yoga improves EFs where physical training alone does not](mindfulness-yoga-ef-gains-poorest-gain-most.md) — related
 - [Mindfulness and yoga interventions improved self-regulation in 4 of 8 interventions (50%), mostly applied within the adolescent age group.](mindfulness-yoga-interventions-improved-sr-4-of-8.md) — related
-- [Mindfulness interventions show comparatively robust efficacy for preschool SR/EF, especially for outcomes requiring integrated mobilisation of EFs and SR](mindfulness-preschool-sr-ef-efficacy.md) — related
+- [Most studies of mindfulness activities with preschool children report some gain in self-regulation or executive function, though about a third of the outcomes tested show none](mindfulness-preschool-sr-ef-efficacy.md) — related
 - [Program duration moderated effectiveness: interventions lasting at least six weeks reported favorable results](ymp-duration-at-least-six-weeks-moderator.md) — related
 - [The CLASS–child outcomes evidence base comprises 35 studies (39 samples) of 15,167 preschool children, all conducted in the USA, mostly with at-risk children](class-evidence-base-35-studies-15167-children-usa.md) — related
 - [A third-grade class with short yoga sessions three times a week reports lower stress and negative emotions at post-test than a parallel class](classroom-yoga-class-lower-self-reported-stress-than-parallel-class.md) — related

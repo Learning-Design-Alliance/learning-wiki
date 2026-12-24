@@ -43,11 +43,12 @@ The study's overall conclusion, based on ANCOVA of achievement scores of 121 stu
 
 ## Discussion
 
-
 ## Learner Variables
 - [Gender](../learner-variables/gender.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
+
+- [Active learning narrows achievement gaps for disadvantaged and underrepresented students](active-learning-narrows-achievement-gaps.md) — the general claim this finding bears on, with the studies behind it
 - [Interactive engagement students achieved higher mean quantum physics scores than traditional-lecture students among senior secondary students](interactive-engagement-higher-quantum-achievement.md) — related
 - [Within the interactive engagement group, female students scored slightly higher than male students in quantum physics](interactive-engagement-females-slightly-higher.md) — related
 - [The authors argue blended learning could be used to close the gender gap in algebra achievement because male and female students achieved comparably under BL](bl-closes-gender-gap-algebra.md) — related

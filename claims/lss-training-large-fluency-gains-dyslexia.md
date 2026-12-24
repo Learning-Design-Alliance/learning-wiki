@@ -43,8 +43,9 @@ ANCOVA comparing the two dyslexic groups at post-test with pre-test as covariate
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Phonics instruction has a small but statistically confirmed effect for children with reading disabilities, while Orton-Gillingham structured-literacy programs show positive but non-significant effects](structured-literacy-interventions-help-struggling-readers.md) — the general claim this finding bears on, with the studies behind it
 - [Poorer baseline letter-speech sound mapping fluency predicts lower reading fluency gains in untrained dyslexics, but not in trained dyslexics](baseline-mapping-fluency-predicts-gains-untrained-only.md) — related
 - [Training improved spelling accuracy, spelling fluency and letter-speech sound identification fluency relative to waiting-list controls](lss-training-spelling-and-identification-fluency-gains.md) — related
 - [Trained dyslexic children improved in word reading at a faster rate than typical readers, while untrained dyslexics did not](trained-dyslexics-faster-rate-than-typical-readers.md) — related

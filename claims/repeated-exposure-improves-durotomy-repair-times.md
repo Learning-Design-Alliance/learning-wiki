@@ -60,6 +60,6 @@ Paired t tests compared first versus last attempt times within groups. "For firs
 - [Medical students' task completion times on all four trained laparoscopic tasks decreased significantly from pre-test to post-test after a hands-on laparoscopic training workshop, in one uncontrolled pre-post study](laparoscopic-workshop-reduced-task-completion-times.md) — related
 - [Junior residents who completed more at-home laparoscopic curriculum tasks performed assessment tasks in less time](more-at-home-laparoscopic-tasks-faster-assessment-performance.md) — related
 - [iVR training immediately preceded successful real-operative SCFE revision by a PGY-5 trainee, the first reported direct patient care after iVR](ivr-to-or-immediate-skill-transfer-case.md) — related
-- [All participants improve on a second attempt, with students showing greater improvement on the simplest task](labot-second-attempt-improvement-learning-curve.md) — related
+- [Repeating laparoscopic simulator tasks half an hour later cut time more for students than for residents, and cut errors reliably only for students](labot-second-attempt-improvement-learning-curve.md) — related
 - [Task time did not decrease after TaTME training, unlike in earlier conventional laparoscopic training studies](no-task-time-reduction-tatme-training.md) — reports the opposite
 - [First-time students took about 9 minutes to complete iCARE, and completion time dropped to 3–5 minutes with repeated weekly use](icare-completion-time-drops-with-reuse.md) — a narrower finding that bears on this claim

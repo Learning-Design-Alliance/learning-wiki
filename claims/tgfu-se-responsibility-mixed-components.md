@@ -79,6 +79,8 @@ Independent t-tests on progress scores for the two remaining responsibility comp
 Problems in the article itself, found on checking this page against it: The article contradicts itself on group sizes: the text gives 46 students in TGfU-SE and 44 in TGfU, Table 3 the reverse.
 
 ## Related Claims
+
+- [A Sport Education Model intervention improved social adjustment, prosocial behavior, and perceived social efficacy in adolescents more than traditional direct instruction, with low effect sizes](sem-improves-social-adjustment-prosocial-behavior-social-efficacy.md) — the general claim this finding bears on, with the studies behind it
 - [Junior high classes taught with hybrid TGfU-SE reported higher learning motivation after 10 weeks of physical education than classes taught with TGfU alone](tgfu-se-better-learning-motivation-tgfu.md) — related
 - [Junior high classes taught with TGfU-SE made better decisions in games than classes taught with TGfU alone, but did not differ significantly in skill execution or support](tgfu-se-game-performance-decision-making-only.md) — related
 - [Junior high classes taught with hybrid TGfU-SE reported higher sport enjoyment than classes taught with TGfU alone on all four enjoyment components](tgfu-se-better-sport-enjoyment-tgfu.md) — related

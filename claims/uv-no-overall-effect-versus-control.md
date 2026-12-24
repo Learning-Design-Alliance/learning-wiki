@@ -62,8 +62,9 @@ In the supplementary dummy-coded replication model comparing each UV condition i
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Utility-value interventions improve grades, with the largest gains for first-generation and underrepresented minority students, and can improve STEM persistence years later](utility-value-interventions-improve-grades-and-persistence.md) — the general claim this finding bears on, with the studies behind it
 - [Giving students a choice between self-focused and other-focused utility-value assignments produced higher course grades than fixing the assignment type](uv-choice-structure-higher-grades.md) — related
 - [In replication analyses, the variety conditions were particularly beneficial for students with low prior GPAs, while the same-type-only conditions had negligible effect sizes](uv-variety-benefits-low-prior-gpa.md) — related
 - [UV writing assignments showed more personal focus, more social and cognitive process content, and higher articulated utility value than control summary assignments](uv-writing-style-content-versus-control.md) — related

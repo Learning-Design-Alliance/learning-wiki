@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Direct instruction's advantages do not persist over the longer term"
-description: "Direct instruction's advantages do not persist over the longer term"
+title: "Direct instruction is neither necessary nor sufficient for lasting learning, and problem-based learning does better on long-term retention, in the studies one article reports"
+description: "Direct instruction is neither necessary nor sufficient for lasting learning, and problem-based learning does better on long-term retention, in the studies one article reports"
 id: direct-instruction-advantages-vanish-long-term
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 3
 ---
 
-# Direct instruction's advantages do not persist over the longer term
+# Direct instruction is neither necessary nor sufficient for lasting learning, and problem-based learning does better on long-term retention, in the studies one article reports
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r3` · `q3`
@@ -64,13 +64,20 @@ A synthesis of eight major meta-analyses of PBL since 1992, reported by the arti
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does the advantage of explicit instruction last beyond the end of instruction?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (1 theoretical, 1 associational, 1 review), `q2`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does the advantage of explicit instruction last beyond the end of instruction?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **10 distinct studies** (4 quant-synthesis, 2 review, 2 causal, 1 theoretical, 1 associational), `q1`–`q3`, 1 of 10 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Manu Kapur 2016](https://doi.org/10.1080/00461520.2016.1155457) | q2 / q3 · theoretical · r3 | i? | this claim; [Direct instruction may create a lock-in that constrains search for novel solutions](direct-instruction-lock-in-constrains-exploration.md) (qualifies) |
 | [Clark 2010](https://doi.org/10.48550/arxiv.1009.0260) | q2 · associational · r2 | i? | [Correct responses to Newton's Third Law questions rose while forces were taught, peaked at](instruction-positive-effect-peaks-then-diminishes.md) (supports) |
 | Raafat Gabriel 2009 | q2 · review · r2 | i? | [In three intact EFL classes, the class taught the copular be explicitly outperformed the i](explicit-teaching-effective-but-not-durable.md) (supports) |
+| [Aydinbek C 2022](https://doi.org/10.5897/err2022.4230) | q2 · review · r2 | i? | [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction](explicit-l2-grammar-instruction-superior-to-implicit.md) (counts against) |
+| [Norris & Ortega 2000](https://doi.org/10.1111/0023-8333.00136) | q3 · quant-synthesis · r2 | i? | [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction](explicit-l2-grammar-instruction-superior-to-implicit.md) (counts against) |
+| [Goo et al. 2015](https://doi.org/10.1075/sibil.48.18goo) | q3 · quant-synthesis · r? | i? | [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction](explicit-l2-grammar-instruction-superior-to-implicit.md) (counts against) |
+| [Spada & Tomita 2010](https://doi.org/10.1111/j.1467-9922.2010.00562.x) | q3 · quant-synthesis · r? | i? | [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction](explicit-l2-grammar-instruction-superior-to-implicit.md) (counts against) |
+| [Ansari 2016](https://doi.org/10.7575/aiac.alls.v.7n.1p.185) | q1 · causal · r1 | i? | [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction](explicit-l2-grammar-instruction-superior-to-implicit.md) (counts against) |
+| [Hebert 2016](https://doi.org/10.1037/edu0000082) | q3 · quant-synthesis · r3 | i2; i1 | [Effects of text structure instruction are maintained over time (g = 0.57 at delayed postte](tsi-maintenance-temporal-transfer.md) (counts against) |
+| [Adem Soruç 2017](https://doi.org/10.18806/tesl.v34i2.1266) | q3 · causal · r2 | i? | [Both structured input and structured output instruction produced durable gains in -ed know](structured-input-output-durable-gains.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

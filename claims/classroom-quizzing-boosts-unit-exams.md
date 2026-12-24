@@ -45,11 +45,12 @@ Field experiment by McDaniel et al. in a Web-based college course: across 3 week
 
 ## Discussion
 
-
 ## Learner Variables
 - [Arithmetic Fact Retrieval](../learner-variables/arithmetic-fact-retrieval.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Classroom testing (quizzing) significantly boosts student academic achievement to a medium extent (g = 0.499).](classroom-quizzing-medium-effect-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Short-answer quizzing produced significantly higher unit-exam performance than multiple-choice quizzing or focused reading, even though the summative tests were multiple-choice](short-answer-quizzing-beats-multiple-choice-in-course.md) — related
 - [Exam scores after five-question and ten-question quizzes did not differ significantly in one small college course](quiz-question-number-does-not-moderate-testing-effect.md) — related
 - [Evidence on whether initial short-answer questions produce more learning than initial multiple-choice questions is mixed, with recent studies finding little or no difference](short-answer-versus-multiple-choice-retrieval-practice-evidence-is-mixed.md) — related

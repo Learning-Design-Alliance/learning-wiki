@@ -45,4 +45,4 @@ The review reports the Baars et al. (2013) experiment on heredity problems compa
 
 
 ## Related Claims
-- [Example-first conditions outperformed problem-first conditions on an immediate circuit test](worked-example-problem-sequences.md) — related
+- [Example-first practice beat problem-first practice on an immediate test in one experiment, while another found no overall difference between the orders](worked-example-problem-sequences.md) — related

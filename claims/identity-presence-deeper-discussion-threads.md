@@ -44,7 +44,8 @@ The editorial reports, citing Ke, Chavez, Causarano and Causarano, a study of id
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Authors of one case study argue that online learning communities need to be designed for and scaffolded through teaching and assessment activities](online-communities-must-be-designed-and-scaffolded.md) — the general claim this finding bears on, with the studies behind it
 - [Students perceived online lab exercises as more effective when instructors were present online and used scaffolds and probes directing attention to key procedure aspects](online-labs-better-with-instructor-scaffolds.md) — related
 - [Danmaku learners greet and compliment the pre-recorded instructor without reply and seek co-learning presence, while no co-learning-presence posts appear on the discussion board](parasocial-greetings-and-co-learning-presence-in-danmaku.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: All participants improve on a second attempt, with students showing greater improvement on the simplest task
-description: All participants improve on a second attempt, with students showing greater improvement on the simplest task
+title: "Repeating laparoscopic simulator tasks half an hour later cut time more for students than for residents, and cut errors reliably only for students"
+description: "Repeating laparoscopic simulator tasks half an hour later cut time more for students than for residents, and cut errors reliably only for students"
 id: labot-second-attempt-improvement-learning-curve
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# All participants improve on a second attempt, with students showing greater improvement on the simplest task
+# Repeating laparoscopic simulator tasks half an hour later cut time more for students than for residents, and cut errors reliably only for students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -40,6 +40,21 @@ Soriero Domenico, Atzori Giulia, Barra Fabio, Pertile Davide, Massobrio Andrea, 
 Tasks were repeated half an hour after the first set, with differences analyzed using a paired t-test. The study reports the mean time reduction "for the S group (p < 0.001)" was greater than for the R group, and the error reduction was significant for students (p = 0.001) but not residents (p = 0.229), suggesting LABOT may be particularly useful in the initial phase of laparoscopic learning.
 
 > "The mean difference for time taken (±SD) between the first and the second attempt was −99.5 (±70.4) s for the S group (p < 0.001) and −31.3 (±43.1) s for the R group (p = 0.014). The mean differential number of errors was −5.7 (±5.1) for the S group (p = 0.001) and −0.5 (±1.6) for the R group (p = 0.229)."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners do better on a second go at the same practical task?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (2 design, 1 causal, 1 qualitative, 1 associational, 1 review), `q1`–`q2`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Soriero Domenico 2020](https://doi.org/10.3390/ijerph17010323) | q2 · design · r2 | i? | this claim |
+| [Oh Eun Jung 2020](https://doi.org/10.1371/journal.pone.0234567) | q1 · causal · r2 | i? | [Anesthesiology residents who repeated a simulation training set after one month started at](repeated-simulation-sets-accelerate-learning-curve.md) (supports) |
+| [Bukowiec Lainey G. 2026](https://doi.org/10.1097/sih.0000000000000889) | q2 · design · r2 | i? | [All training groups improved repair times with repeated exposure to the simulator](repeated-exposure-improves-durotomy-repair-times.md) (supports) |
+| [Sacks 2025](https://doi.org/10.1002/jclp.23786) | q1 · qualitative · r1 | i? | [Repeated, feedback-guided rehearsal of one validation response improved its clarity and fl](repeated-rehearsal-improves-validation-fluency.md) (supports) |
+| [Yu Ching-Hsiang 2025](https://doi.org/10.1186/s12909-025-07413-2) | q2 · associational · r1 | i? | [Second intubation attempts showed significantly reduced intubation time and perceived diff](repeated-attempts-reduce-time-and-difficulty.md) (qualifies) |
+| [Terry Julia 2025](https://doi.org/10.1007/s10459-025-10452-5) | q2 · review · r2 | i? | [In two small uncontrolled studies, learners repeated a deaf-patient simulation after feedb](second-go-feedback-iteration-simulation.md) (qualifies) |
+<!-- synthesis:end -->
 
 ## Discussion
 

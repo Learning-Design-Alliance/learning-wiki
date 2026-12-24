@@ -50,7 +50,7 @@ Analysis relating ACCESS for ELLs composite proficiency levels to screening benc
 
 ## Related Claims
 
-- [Students from low income, English learner, special education, and several racial/ethnic groups are more likely to be repeatedly identified as significantly below benchmark, with low income students 2.5 times as likely](massachusetts-k3-risk-inequities-student-groups.md) — the general claim this finding bears on, with the studies behind it
+- [In one statewide analysis, students from low-income backgrounds were 2.5 times as likely as others to be repeatedly flagged as at significant risk](massachusetts-k3-risk-inequities-student-groups.md) — the general claim this finding bears on, with the studies behind it
 - [ELs who did not reach proficiency by eighth grade showed continued growth but started first grade with much lower ACCESS scores, and rising grade-level thresholds meant they never met the proficiency cut](non-proficient-els-low-first-grade-access-growth.md) — related
 - [Low English proficiency screener scores in pre-k relate to lower academic performance but not to attendance](low-screener-scores-performance-not-attendance.md) — related
 - [Low income, English learner, special education, Black, and Hispanic students were more likely to be classified significantly below benchmark at each time period and more than once](student-group-risk-disparities.md) — related

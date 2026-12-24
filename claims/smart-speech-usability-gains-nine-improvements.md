@@ -44,8 +44,9 @@ Video-based paired comparison usability evaluation with 20 adult participants (1
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students rated a user-centred redesign prototype of a university information system about 6 points more usable than the current system, though still below the acceptable level](ucd-redesign-significant-sus-improvement-ais.md) — the general claim this finding bears on, with the studies behind it
 - [Speech therapists and parents watching videos rated a speech therapy program as easier to learn and clearer to see when it added situational help or required microphone setup, with visibility up 2.6 points for the required setup step](smart-speech-guidance-learnability-visibility-gains.md) — a narrower finding that bears on this claim
 - [Speech therapists and parents watching videos rated a gamified speech therapy program as more motivating with mission maps and praise stickers (+1.5 points) and with performance-based character praise and training records (+2.2 points)](smart-speech-motivation-improvements-gains.md) — a narrower finding that bears on this claim
 - [Expert review, interviews and benchmarking of a gamified speech therapy program found six kinds of UX problem: unclear usage guidance, weak personalised motivation, too few error-preventing constraints, missing affordance cues, an interface not adapted to children, and little feedback on correct use](smart-speech-six-ux-pain-point-groups.md) — related

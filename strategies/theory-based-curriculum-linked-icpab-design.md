@@ -42,7 +42,7 @@ The review recommends grounding classroom activity-break interventions in behavi
 
 - [Few IcPAB interventions are theory-based or include process evaluation and fidelity monitoring](../claims/icpab-few-theory-process-evaluation.md) [-W]
 - [In-classroom physical activity breaks significantly improve primary school children's foreign language learning](../claims/icpab-improve-foreign-language.md) [+W]
-- [In-classroom physical activity breaks significantly improve primary school children's spelling performance](../claims/icpab-improve-spelling.md) [+W]
+- [In a review that found one spelling study, with two intervention arms and 188 primary school children, in-classroom physical activity breaks improved spelling (SMD = 2.13, 95% CI 0.21 to 4.05)](../claims/icpab-improve-spelling.md) [+W]
 - [In-classroom physical activity breaks produce a large significant increase in primary school children's moderate-to-vigorous physical activity levels](../claims/icpab-increase-mvpa-primary-children.md) [+W]
 - [In-classroom physical activity breaks show no significant pooled gains in children's executive function or attention](../claims/icpab-no-effect-cognition.md) [~W]
 - [In-classroom physical activity breaks show no significant effect on primary school children's mathematics performance](../claims/icpab-no-effect-mathematics.md) [-W]

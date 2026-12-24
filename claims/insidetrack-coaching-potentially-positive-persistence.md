@@ -42,8 +42,9 @@ WWC calculations from the Bettinger & Baker (2014) RCT, seven effectively random
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Comprehensive, integrated advising interventions improve progression, academic achievement, and postsecondary degree attainment for postsecondary students](comprehensive-integrated-advising-improves-persistence-and-degree-attainment.md) — the general claim this finding bears on, with the studies behind it
 - [ASAP likely increases credit accumulation and persistence rates](asap-increases-credit-accumulation-persistence.md) — related
 - [InsideTrack© Coaching costs roughly $390–$500 per student per semester depending on program scale and intensity](insidetrack-coaching-cost-per-student-semester.md) — related
 - [InsideTrack© Coaching shows no discernible effects on college degree completion (attainment)](insidetrack-coaching-no-discernible-attainment-effect.md) — related

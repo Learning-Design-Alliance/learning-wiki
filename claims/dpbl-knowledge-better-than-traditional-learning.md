@@ -43,8 +43,9 @@ Random-effects meta-analysis of three RCTs (N=278) comparing DPBL with tradition
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 - [Fully distance-based DPBL moderately improves knowledge versus traditional PBL, while digitally presented problems show no difference](distance-based-dpbl-knowledge-subgroup.md) — related
 - [DPBL shows little or no difference from traditional PBL in postintervention knowledge outcomes](dpbl-knowledge-equivalent-traditional-pbl.md) — reports the opposite
 - [DPBL versus traditional learning shows a large knowledge improvement in the subgroup using digital presentation of problems](dpbl-problem-presentation-versus-lecture-large-gain.md) — a narrower finding that bears on this claim

@@ -43,8 +43,9 @@ Narrative synthesis by the authors of the limited studies they identified in whi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Distributed (spaced) practice retains surgical skills better than massed practice, though no optimal gap has been identified](distributed-practice-retains-surgical-skills-better-than-massed.md) — the general claim this finding bears on, with the studies behind it
 - [Spaced CPR training is associated with improved skill retention compared with single-session massed instruction](spaced-cpr-training-improves-retention.md) — reports the opposite
 - [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — related
 - [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — related

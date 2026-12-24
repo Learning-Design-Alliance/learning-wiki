@@ -47,8 +47,8 @@ The review reports, citing Dignath and Büttner (2008)'s meta-analysis of 35 stu
 ## Related Claims
 - [SRL interventions targeting mathematics performance showed the highest effect (d = 1.00) versus reading and writing (d = 0.44) in the meta-analysis the review reports](math-highest-srl-intervention-effect-d1-00.md) — related
 - [SRL interventions produce large average effects on academic and motivational outcomes, per meta-analytic syntheses](srl-interventions-large-average-effects.md) — a broader claim this one bears on
-- [Strategy Instruction Improves Academic Performance](strategy-instruction-improves-academic-performance.md) — related
-- [Metacognitive Strategies Improve Learning](metacognitive-strategies-improve-learning.md) — related
+- [Training school students in self-regulated learning has a medium average effect across performance, strategy use and motivation combined](strategy-instruction-improves-academic-performance.md) — related
+- [Training school students in self-regulated learning improves performance, strategy use and motivation taken together, while metacognitive processes correlate only weakly with achievement](metacognitive-strategies-improve-learning.md) — related
 - [Strategy Instruction Improves Learning](strategy-instruction-improves-learning.md) — related
 - [Self Regulated Learning Predicts Achievement](self-regulated-learning-predicts-achievement.md) — related
 - [SRL intervention effects are moderated by delivery agent, duration, domain, and student age, with inconsistent duration findings](srl-intervention-moderators-agent-domain-age.md) — a broader claim this one bears on

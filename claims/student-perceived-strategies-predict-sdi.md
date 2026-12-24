@@ -62,8 +62,9 @@ Multiple-mediator multilevel analysis (Krull & MacKinnon procedure, N = 787) tes
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Teacher-reported strategies show a different pattern: involvement positively predicts student self-determination via relatedness, autonomy support negatively predicts it, and structure does not predict it](teacher-reported-strategies-student-sdi.md) — related
 - [Teacher and student perceptions of strategy use converge only for involvement; teacher perceptions of student self-determination predict student-reported self-determination](teacher-student-perception-concordance.md) — related
 - [Students who perceive more choice, and more acceptance of their own frustration, from their teacher report higher intrinsic motivation, effort and persistence](autonomy-support-predicts-intrinsic-motivation-effort-persistence.md) — related

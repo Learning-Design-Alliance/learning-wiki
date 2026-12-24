@@ -64,6 +64,8 @@ Pairwise comparison at final assessment in the RCT: the experimental group "had 
 Problems in the article itself, found on checking this page against it: The printed Hedges' g = 1.05 for final putting performance does not fit the printed means and SDs (876.80 ± 126.84 vs 787.42 ± 122.72) or F(1, 37) = 4.935, which both give about 0.7; the HF partial η2 of 0.001 should be about 0.009 for F = 0.334.
 
 ## Related Claims
+
+- [Self-talk interventions improve performance on tasks, mostly in sport, by a medium amount on average](self-talk-improves-learning-and-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Both the control and self-talk groups putted better at final assessment than at baseline after two practice sessions, and the self-talk group's improvement was larger](practice-learning-effect-both-groups-golf.md) — related
 - [In an exploratory follow-up to a non-significant interaction (p = 0.061), RMSSD rose from set 2 to set 3 of the final putting assessment in the self-talk group but not in the control group](rmssd-increases-final-set-self-talk.md) — related
 - [The self-talk group showed RMSSD increases from baseline to final assessment while the control group did not, but the multivariate HRV effect was not significant, so evidence is mixed](self-talk-rmssd-increase-mixed-evidence.md) — related

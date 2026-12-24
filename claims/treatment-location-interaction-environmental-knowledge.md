@@ -62,7 +62,8 @@ Estimated marginal means (Table 5) show educational trips favoured urban pupils 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Undergraduates in service-learning courses had better learning outcomes than comparison students across 11 quasi-experimental studies (d = .332)](service-learning-positive-effect-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Primary pupils taught with educational trips scored higher on an environmental knowledge test than pupils taught with service learning, and both groups scored higher than pupils taught conventionally](educational-trips-most-effective-environmental-knowledge.md) — related
 - [School location (urban vs rural) shows no significant difference in post-test chemistry achievement](location-null-achievement-chemistry.md) — related

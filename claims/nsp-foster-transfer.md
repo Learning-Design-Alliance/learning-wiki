@@ -43,8 +43,9 @@ Quasi-experimental comparison measuring achievement on transfer tasks (PISA prof
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Introductory students can reproduce a just-studied solved isomorphic problem yet still fail to transfer that learning to a three-step isomorphic quiz problem](reproduction-does-not-imply-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [NSP effects on motivation and learning are robust, largely unaffected by gender, grades, prior motivation/knowledge, teacher and school type](nsp-effects-robust-across-pupil-characteristics.md) — related
 - [Newspaper story problems raise physics learning achievement substantially compared with conventional tasks, with the advantage growing at follow-up](nsp-raise-achievement-over-conventional-tasks.md) — related
 - [Pupils perceive newspaper story problems as authentic, avoiding merely external contexts](pupils-perceive-nsp-authentic.md) — related

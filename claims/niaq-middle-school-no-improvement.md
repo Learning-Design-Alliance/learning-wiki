@@ -44,7 +44,8 @@ Cross-sectional comparison of 535 year 8 (pre-test) and 387 year 10 (post-test) 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Astronomy misconceptions are numerous and persistent, yet student preconceptions can serve as resources for cognitive growth](astronomy-misconceptions-persistent-yet-productive.md) — the general claim this finding bears on, with the studies behind it
 - [Middle school students' astronomy ranking-task performance is significantly stratified by gender, with female students scoring 15–20% lower on average](niaq-gender-stratification-astronomy.md) — related
 - [Pre-course performance on question 5b statistically significantly predicts post-course success for pre-service teachers on the NIAQ and the Force Concept Inventory](niaq-question5b-predicts-success.md) — related

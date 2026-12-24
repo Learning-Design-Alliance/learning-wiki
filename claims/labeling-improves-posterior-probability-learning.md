@@ -43,8 +43,9 @@ Randomized 2 (color coding) × 2 (labeling) between-subjects ANCOVA of posttest 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Color coding does not improve learning about posterior probability from a simple table, and adds no benefit when combined with labeling](color-coding-no-learning-benefit-simple-table.md) — related
 - [In one experiment with a posterior probability lesson, repeating a diagram's frequency information in the text made no statistically significant difference to posttest accuracy or difficulty ratings](redundant-text-no-effect-posterior-probability-lesson.md) — related
 - [Eyetracking process measures do not predict posttest performance, so they do not explain the labeling benefit](process-measures-do-not-explain-labeling-benefit.md) — related

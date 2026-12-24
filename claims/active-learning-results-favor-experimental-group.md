@@ -46,7 +46,7 @@ Coding of basic article features for the 176 Freeman et al. (2014) articles foun
 
 
 ## Related Claims
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — related
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — related
 - [Students in traditional lecture STEM courses are 1.5 times more likely to fail than students in active-learning courses](lecturing-increases-stem-failure-rates.md) — related
 - [Preservice teachers who took the video lectures gained more knowledge on all three topics than a non-randomised control group that only took the tests](video-lecture-overall-effectiveness.md) — a narrower finding that bears on this claim
 - [In the 1957-58 national television-in-schools experiment, more control-versus-experimental comparisons favored television than favored control classes](tv-in-schools-comparisons-favor-television.md) — related

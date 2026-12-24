@@ -101,8 +101,9 @@ Chi-square test of one-year retention, counting students who had graduated as re
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CUREs develop students' critical thinking, experimental design, and quantitative analysis skills and provide a more inclusive research environment](cures-develop-skills-inclusive-environment.md) — the general claim this finding bears on, with the studies behind it
 - [External collaboration in CUREs did not improve scientific literacy skills (TOSLS) relative to single-institution CUREs or no-CURE courses](ec-cure-tosls-no-difference.md) — related
 - [During a flipped classroom semester, practical scientific literacy skills rose, with TOSLS scores rising 16.3% from semester start to end in a single-group pre-post study](flipped-classroom-tosls-gain-16-percent.md) — related
 - [Scientific literacy skills decline to baseline when reassessed 4 months after the flipped classroom semester](sl-skills-revert-baseline-4-months.md) — related

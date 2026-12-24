@@ -45,7 +45,7 @@ The article recommends action at programme, individual and organizational levels
 - [A didactic pedagogical approach to MECC TtT and MECC training limits accessibility, particularly for participants outside health care settings](../claims/didactic-pedagogy-limits-ttt-accessibility.md) [+W]
 - [High informational load of MECC training content, especially statistics and theory, overwhelms trainees and acts as a barrier to cascade](../claims/informational-load-mecc-content-barrier.md) [+W]
 - [Active involvement in tailoring MECC training content builds ownership that facilitates cascade responsibility, particularly for trainers whose delivery is not part of their role](../claims/ownership-tailoring-facilitates-cascade.md) [+W]
-- [Trainees feel more ready to cascade MECC training when delivery fulfils their role and goals they helped set, and many attendees are not prepared to become trainers](../claims/preparedness-role-goals-mecc-cascade.md) [+W]
+- [People trained to pass on MECC training feel readier to deliver it when it fits their role and strategic goals, and are less motivated by goals imposed on them](../claims/preparedness-role-goals-mecc-cascade.md) [+W]
 - [Quantity-based monitoring of TtT success (numbers trained and sessions delivered) can encourage undue focus on numbers rather than quality of cascaded MECC training](../claims/quantity-monitoring-overlooks-cascade-quality.md) [+W]
 - [Participants saw unique value in the TtT model for MECC: trainers who know the organizations and individuals they train were felt to deliver better-quality MECC training](../claims/ttt-local-knowledge-increases-training-quality.md) [+W]
 

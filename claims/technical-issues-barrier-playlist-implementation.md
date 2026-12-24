@@ -44,11 +44,12 @@ Observations and interviews at the two after-school sites that used the playlist
 
 ## Discussion
 
-
 ## Learner Variables
 - [Access](../learner-variables/access.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Hardware and software problems including small screens and system crashes hinder mLearning](hardware-software-problems-hinder-mlearning.md) — the general claim this finding bears on, with the studies behind it
 - [Teachers reported finding Hero Elementary playlist hands-on activities relatively easy to implement, with lesson planning and hands-on materials supplied and prepped.](hero-elementary-hands-on-activities-easy-implementation-prepped-materials.md) — related
 - [Teachers reported that students were highly engaged with Hero Elementary playlists in school and that engagement increased over the implementation period](hero-elementary-in-school-student-engagement-increased.md) — reports the opposite
 - [Large shares of students faced technology problems serious enough to impede course participation: 44 percent internet connectivity and 23 percent hardware/software issues](remote-covid-technology-access-problems-widespread.md) — related

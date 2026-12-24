@@ -45,4 +45,8 @@ One-way ANOVA of post-test MCUT scores in a non-equivalent pre-test/post-test qu
 Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: F(1,81) = 29.867 is given p = .002; Cohen d for gains (1.016, .408) does not follow from the printed mean differences and SDs (about 1.26 and 0.91); the text calls an SD of 7.12 a variance of 14.17. The between-class eta squared does follow from its table.
 
 ## Related Claims
+
+- [The learning stations technique has a large positive effect on academic achievement compared to traditional teaching](learning-stations-large-effect-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Online or blended learning beat face-to-face instruction on average for undergraduates and for graduate and professional learners, but no reliable difference was detected for K–12 students](learner-type-moderator-nonsignificant-k12-null.md) — the general claim this finding bears on, with the studies behind it
 - [Infusion learning strategy produces significantly higher mathematical argumentation post-test scores than conventional instruction among prospective mathematics teachers](infusion-strategy-improves-mathematical-argumentation.md) — related

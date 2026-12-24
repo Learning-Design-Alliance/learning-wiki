@@ -147,6 +147,58 @@
         [
           "ef-predicts-preschool-math-growth",
           "+"
+        ],
+        [
+          "srl-strategies-ce-learning-process-outcomes",
+          "+"
+        ],
+        [
+          "srl-pooled-effect-chinese-students",
+          "+"
+        ],
+        [
+          "metacognitive-self-regulation-grades-gpa-association",
+          "+"
+        ],
+        [
+          "protocol-type-moderates-metacognition-achievement-link",
+          "~"
+        ],
+        [
+          "metacognitive-strategies-predict-l1-l2-writing-performance",
+          "+"
+        ],
+        [
+          "mrim-predicts-l2-argumentative-writing-performance",
+          "+"
+        ],
+        [
+          "metacognition-predicts-elementary-literacy-math",
+          "~"
+        ],
+        [
+          "effective-regulators-higher-goals-metacognition-strategies-exam",
+          "+"
+        ],
+        [
+          "regulatory-activities-correspond-positively-learning-outcomes",
+          "+"
+        ],
+        [
+          "sr-level-by-family-level-anova-achievement",
+          "+"
+        ],
+        [
+          "srl-types-predict-achievement",
+          "+"
+        ],
+        [
+          "no-srl-difference-mystery-completion",
+          "-"
+        ],
+        [
+          "no-group-differences-other-metacognition",
+          "-"
         ]
       ]
     },
@@ -177,6 +229,50 @@
         [
           "proximal-goals-feedback-peer-models-build-learning-efficacy",
           "~"
+        ],
+        [
+          "learning-plans-effects-limited-goal-setting",
+          "~"
+        ],
+        [
+          "reflective-goal-setting-increases-course-credits",
+          "+"
+        ],
+        [
+          "goal-setting-increases-elementary-math-fact-fluency",
+          "+"
+        ],
+        [
+          "goal-specificity-difficulty-performance-d-0-4441",
+          "+"
+        ],
+        [
+          "goal-setting-moderate-effect-size",
+          "+"
+        ],
+        [
+          "goal-setting-intervention-boosts-ects-credits",
+          "+"
+        ],
+        [
+          "goal-setting-training-improves-english-performance-enugu",
+          "+"
+        ],
+        [
+          "word-targets-increase-treatment-reading-amount",
+          "+"
+        ],
+        [
+          "smart-goal-setting-groups-differ-from-control-retention-soccer-pass-novices",
+          "+"
+        ],
+        [
+          "smart-goal-setting-no-group-by-phase-effect-acquisition-soccer-pass-novices",
+          "-"
+        ],
+        [
+          "goal-condition-null-on-performance-and-other-outcomes",
+          "-"
         ]
       ]
     },
@@ -327,6 +423,10 @@
         [
           "helpcoach-no-self-regulation-gain",
           "~"
+        ],
+        [
+          "tuga-negative-direct-effect-sdl",
+          "+"
         ]
       ]
     }

@@ -44,8 +44,9 @@ Cross-sectional questionnaire study of 267 Japanese students in grades 4-9. The 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Intrinsic motivation shows a significant linear decrease from third through eighth grade when measured independently of extrinsic motivation](intrinsic-motivation-linear-decline-grades-3-8.md) — the general claim this finding bears on, with the studies behind it
 - [Low digit span forward test score is associated with decreased intrinsic academic motivation in junior high school students](low-digit-span-associated-junior-high-motivation-decline.md) — related
 - [Low kana pick-out story comprehension score is associated with decreased intrinsic academic motivation in junior high school students](low-kana-comprehension-associated-junior-high-motivation-decline.md) — related
 - [Prevalence of decreased intrinsic academic motivation is approximately twice as high in junior high as in elementary students](motivation-decline-prevalence-doubles-junior-high.md) — related

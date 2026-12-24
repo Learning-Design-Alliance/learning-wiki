@@ -43,8 +43,9 @@ Duval and Tweedie's trim-and-fill analysis within the same random-effects meta-a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Publication-bias adjustment via limit meta-analysis lowers the overall STEM benchmarks to 0.14, 0.32, and 0.59](stem-benchmarks-publication-bias-adjusted.md) — the general claim this finding bears on, with the studies behind it
 - [Evidence of small-study effects exists for cognition and motivation, but trim-and-fill adjustment leaves the moderate motivating effect essentially unchanged](publication-bias-small-study-effects-games-stem.md) — related
 - [The pooled benefit of case-based learning on psychology exam scores stayed significant in sensitivity analyses, but there were signs of slight publication bias](cbl-meta-analysis-stability-publication-bias.md) — related
 - [Findings favoring Montessori are robust despite some evidence of publication bias favoring Montessori in small studies](montessori-publication-bias-sensitivity-robust.md) — related

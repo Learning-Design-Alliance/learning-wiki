@@ -65,6 +65,8 @@ The same post-intervention comparison table reports NCA Knowledge at d = −0.02
 Problems in the article itself, found on checking this page against it: Table 4's between-group effect sizes do not fit its own mean differences: +0.10 with d = 0.45 and p = .034, +0.08 with d = 0.39, +0.04 with d = 0.42 (p < .001), where Table 3 implies SDs of roughly 0.7 to 1.0 and so d of about 0.05 to 0.1. The i codes resting on these d values (i2, i1, i2) are doubtful; the conclusion also says Ought-to Self fell, against its own p = 0.922.
 
 ## Related Claims
+
+- [Students taught with digital stories scored higher on achievement measures than students taught with other methods, by an average of 0.75 standard deviations across 45 studies](digital-story-high-positive-effect-academic-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Students taught with DSTNCA reported slightly more positive native-cultural attitude and awareness afterwards than conventionally taught classes](dstnca-nca-attitude-awareness-gains.md) — related
 - [Chinese English majors taught with DSTNCA digital storytelling reported higher Ideal L2 Self motivation afterwards than conventionally taught classes](dstnca-ideal-l2-self-motivation.md) — related
 - [Self-reported motivation and native cultural awareness rose over eight weeks in both the DSTNCA and the conventionally taught classes, with larger pre-post changes in the DSTNCA classes on most scales](dstnca-prepost-significant-gains.md) — related

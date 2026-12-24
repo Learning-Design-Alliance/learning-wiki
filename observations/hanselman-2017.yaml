@@ -1,0 +1,728 @@
+# Hanselman, Rozek, Grigg & Borman (2017): two randomized trials of self-affirmation
+# writing in the same 11 middle schools, one year apart. The new trial (cohort 2) found
+# no benefit; the earlier one (cohort 1), reanalysed here, had a small one in grade 8.
+#
+# Read from the ERIC copy (ED578033), the authors' accepted manuscript. Both cohorts
+# are in one record because the article's main question is why they differ. The arms'
+# sizes are all analysed students; the main results are on Black and Hispanic students,
+# whose numbers are in the arm descriptions. The study's size (780) is the N of the
+# article's pooled models. Estimates printed as d are model-based treatment effects in
+# standard deviation units, so they are recorded as standardized mean differences.
+
+schema_version: 2
+study:
+  key: hanselman-2017
+  citation: Hanselman, P., Rozek, C. S., Grigg, J., & Borman, G. D. (2017). New evidence on self-affirmation
+    effects and theorized sources of heterogeneity from large-scale replications. Journal of Educational
+    Psychology, 109(3), 405-424.
+  doi: 10.1037/edu0000141
+  design:
+    family: randomized-controlled-trial
+    design_detail: Two double-blind randomized trials of the same writing exercises in the same 11
+      middle schools, one year apart (cohort 1, 2011-2012; cohort 2, 2012-2013). Students were individually
+      randomly assigned within school. Cohort 2 is the new trial; cohort 1 was reported before and
+      is reanalysed here with grade 8 outcomes. Two control prompts were combined. The comparison
+      between cohorts is not randomized.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+appears_in:
+- claim: cohort-1-grade8-persistent-benefit
+  bearing: supports
+  anchor: hanselman-2017
+- claim: cohort-2-self-affirmation-null-replication
+  bearing: supports
+  anchor: hanselman-2017
+- claim: moderators-cannot-explain-difference
+  bearing: supports
+  anchor: hanselman-2017
+- claim: no-differential-benefit-threatened-or-prior-achievement
+  bearing: supports
+  anchor: hanselman-2017
+- claim: self-affirmation-improves-outcomes
+  bearing: supports
+  anchor: hanselman-et-al-2017
+evidence_base:
+  unit: participants
+  size:
+    value: 780
+    unit: participants
+  additional_sizes:
+  - value: 331
+    unit: participants
+    note: Black and Hispanic students analysed in cohort 1 (165 affirmation, 166 control)
+  - value: 449
+    unit: participants
+    note: Black and Hispanic students analysed in cohort 2 (236 affirmation, 213 control)
+  - value: 939
+    unit: participants
+    note: all students analysed in cohort 1, of 1048 who consented
+  - value: 1170
+    unit: participants
+    note: all students analysed in cohort 2, of 1269 who consented
+  - value: 11
+    unit: schools
+    note: all regular middle schools of the district, the same in both cohorts
+  population:
+    description: Seventh-grade students in one Midwestern school district. The main analyses are
+      of potentially threatened students (Black or Hispanic, including multiracial). District grade
+      7 enrolment was 45% White, 25% Black, 19% Hispanic and 10% Asian.
+    age_or_stage: Grade 7, followed into grade 8
+    age: unreported
+  context:
+    setting: Regular language arts classes at seven schools and homeroom at four; 45 teachers in
+      cohort 1, 44 in cohort 2, 33 in both. Exercises were timed before stressful tests.
+  arms:
+  - id: c1-affirmation
+    description: Cohort 1. Brief in-class writing, 15-20 minutes each, about personally important
+      values (such as friends, family, music or sports), three or four times in grade 7, given by
+      classroom teachers from a script as normal class work. The analyses of interest are on its
+      Black and Hispanic students (165).
+    size:
+      value: 474
+      unit: participants
+    elements:
+    - term: self-affirmation writing exercises
+      anchors:
+      - principles/self-affirmation
+    dose:
+      amount: 3-4
+      unit: exercises of 15-20 minutes
+      detail: Fall, November, winter (optional) and spring; four schools omitted the winter one
+    delivery:
+      grouping: individual
+      basis: inferred
+  - id: c1-control
+    description: 'Cohort 1. Writing on the same schedule: why a value unimportant to them may matter
+      to someone else, or procedural prompts such as how to open a locker. The analyses of interest
+      are on its Black and Hispanic students (166).'
+    size:
+      value: 465
+      unit: participants
+  - id: c2-affirmation
+    description: Cohort 2, a year later. Brief in-class writing, 15-20 minutes each, about personally
+      important values (such as friends, family, music or sports), three or four times in grade 7,
+      given by classroom teachers from a script as normal class work. The analyses of interest are
+      on its Black and Hispanic students (236).
+    size:
+      value: 590
+      unit: participants
+    elements:
+    - term: self-affirmation writing exercises
+      anchors:
+      - principles/self-affirmation
+    dose:
+      amount: 3-4
+      unit: exercises of 15-20 minutes
+      detail: Fall, November, winter (optional) and spring; two schools omitted the winter one
+    delivery:
+      grouping: individual
+      basis: inferred
+    implementation_notes:
+    - Researchers also gave a 15-20 minute survey in the first week of school, which cohort 1 did
+      not have.
+    - 98.0% of treatment students across the cohorts gave at least one self-affirming response.
+  - id: c2-control
+    description: Cohort 2. As in cohort 1, except that half of the control group wrote about their
+      summer in exercise 1. The analyses of interest are on its Black and Hispanic students (213).
+    size:
+      value: 580
+      unit: participants
+comparisons:
+- id: c2-black-hispanic
+  kind: between-groups
+  index_arm: c2-affirmation
+  reference_arm: c2-control
+  description: 'Cohort 2, Black and Hispanic students: affirmation against both control prompts combined.'
+- id: c1-black-hispanic
+  kind: between-groups
+  index_arm: c1-affirmation
+  reference_arm: c1-control
+  description: 'Cohort 1, Black and Hispanic students: affirmation against both control prompts combined.'
+- id: c2-by-threat-group
+  kind: other
+  index_arm: c2-affirmation
+  reference_arm: c2-control
+  description: 'Cohort 2, all students: whether the affirmation effect differs between Black and
+    Hispanic students and the others.'
+- id: cohort2-effect-vs-cohort1-effect
+  kind: other
+  index_arm:
+  - c2-affirmation
+  - c2-control
+  reference_arm:
+  - c1-affirmation
+  - c1-control
+  description: The affirmation effect in cohort 2 minus the effect in cohort 1, Black and Hispanic
+    students. Cohort was not randomly assigned.
+- id: writing-coding
+  kind: none
+  description: Agreement between the two coders of student writing; no contrast.
+observations:
+- id: cohort2-gpa-grade8
+  sample:
+    value: 449
+    unit: participants
+  comparison_ref: c2-black-hispanic
+  outcome:
+    construct: Overall academic performance (grade point average)
+    source_language: overall grade point average (GPA)
+    measure: Overall GPA in grade 8, from district transcripts
+    scale: 4-point scale; estimate in standard deviation units
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: grade 8, the school year after the intervention year
+  result:
+    measure_type: standardized_mean_difference
+    estimate: -0.072
+    standard_error: 0.058
+    ci_lower: -0.192
+    ci_upper: 0.047
+    interval_type: confidence
+    model: Multilevel model (students within schools), intention to treat, controlling for grade
+      6 outcome, gender, English proficiency, special education and free or reduced lunch
+    interpretation: Not statistically different from zero. The authors gave grade 8 GPA conceptual
+      priority. They put this design's power at 0.68 if the true effect were 0.15 and at 0.21 if
+      it were 0.07.
+    note: Interval from footnote 3, standard error from Table 2. The article writes the estimate
+      as d.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: The GPA effect in grade 7 was approximately zero (d=-0.002), while the effect in
+    grade 8 was nominally negative (d=-0.072).
+  source_location: Table 2; Results, Estimated Impacts, and Comparing Effects across Studies; footnote
+    3
+- id: cohort2-gpa-grade7
+  sample:
+    value: 449
+    unit: participants
+  comparison_ref: c2-black-hispanic
+  outcome:
+    construct: Overall academic performance (grade point average)
+    source_language: overall grade point average (GPA)
+    measure: Overall GPA in grade 7, from district transcripts
+    scale: 4-point scale; estimate in standard deviation units
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: grade 7, the year in which the exercises were given
+  result:
+    measure_type: standardized_mean_difference
+    estimate: -0.002
+    standard_error: 0.043
+    ci_lower: -0.088
+    ci_upper: 0.083
+    interval_type: confidence
+    model: Multilevel model (students within schools), intention to treat, controlling for grade
+      6 outcome, gender, English proficiency, special education and free or reduced lunch
+    interpretation: Not statistically different from zero.
+    note: Interval from footnote 3, standard error from Table 2. The article writes the estimate
+      as d.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: GPA, Grade 7 0.062 0.057 -0.002 0.043 0.363
+  source_location: Table 2; Results, Estimated Impacts, and Comparing Effects across Studies; footnote
+    3
+- id: cohort2-math-grade8
+  sample:
+    value: 449
+    unit: participants
+  comparison_ref: c2-black-hispanic
+  outcome:
+    construct: Mathematics achievement
+    source_language: Wisconsin Knowledge and Concepts Examination (WKCE) tests in mathematics
+    measure: State accountability test, WKCE Mathematics, November of grade 8
+    scale: Standardized estimate, standard deviation units
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: November of grade 8, the school year after the exercises
+  result:
+    measure_type: standardized_mean_difference
+    estimate: -0.08
+    standard_error: 0.044
+    model: Multilevel model (students within schools), intention to treat, controlling for grade
+      6 outcome, gender, English proficiency, special education and free or reduced lunch
+    interpretation: Not statistically different from zero.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: WKCE Mathematics, Grade 8 0.101 0.070 -0.080 0.044 0.023
+  source_location: Table 2; Results, Estimated Impacts, and Comparing Effects across Studies; footnote
+    3
+- id: cohort2-reading-grade8
+  sample:
+    value: 449
+    unit: participants
+  comparison_ref: c2-black-hispanic
+  outcome:
+    construct: Reading achievement
+    source_language: Wisconsin Knowledge and Concepts Examination (WKCE) tests in reading
+    measure: State accountability test, WKCE Reading, November of grade 8
+    scale: Standardized estimate, standard deviation units
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: November of grade 8, the school year after the exercises
+  result:
+    measure_type: standardized_mean_difference
+    estimate: -0.005
+    standard_error: 0.056
+    model: Multilevel model (students within schools), intention to treat, controlling for grade
+      6 outcome, gender, English proficiency, special education and free or reduced lunch
+    interpretation: Not statistically different from zero.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: WKCE Reading, Grade 8 -0.030 0.071 -0.005 0.056 0.781
+  source_location: Table 2; Results, Estimated Impacts, and Comparing Effects across Studies; footnote
+    3
+- id: cohort1-gpa-grade8
+  sample:
+    value: 331
+    unit: participants
+  comparison_ref: c1-black-hispanic
+  outcome:
+    construct: Overall academic performance (grade point average)
+    source_language: overall grade point average (GPA)
+    measure: Overall GPA in grade 8, from district transcripts
+    scale: 4-point scale; estimate in standard deviation units
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: grade 8, the school year after the intervention year
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.152
+    standard_error: 0.07
+    ci_lower: 0.015
+    ci_upper: 0.282
+    interval_type: confidence
+    model: Multilevel model (students within schools), intention to treat, controlling for grade
+      6 outcome, gender, English proficiency, special education and free or reduced lunch
+    interpretation: Statistically significant.
+    note: Interval from footnote 3, standard error from Table 2. The article writes the estimate
+      as d.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: We found that self-affirmation group students received significantly higher grades
+    in 8th grade (d=0.152)
+  source_location: Table 2; Results, Estimated Impacts, and Comparing Effects across Studies; footnote
+    3
+- id: cohort1-gpa-grade7
+  sample:
+    value: 331
+    unit: participants
+  comparison_ref: c1-black-hispanic
+  outcome:
+    construct: Overall academic performance (grade point average)
+    source_language: overall grade point average (GPA)
+    measure: Overall GPA in grade 7, from district transcripts
+    scale: 4-point scale; estimate in standard deviation units
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: grade 7, the year in which the exercises were given
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.062
+    standard_error: 0.057
+    ci_lower: -0.047
+    ci_upper: 0.165
+    interval_type: confidence
+    model: Multilevel model (students within schools), intention to treat, controlling for grade
+      6 outcome, gender, English proficiency, special education and free or reduced lunch
+    interpretation: Not statistically significant in this reanalysis, which keeps only students with
+      grade 8 data and is less precise than the earlier report of the same cohort.
+    note: Interval from footnote 3, standard error from Table 2. The article writes the estimate
+      as d.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: GPA, Grade 7 0.062 0.057 -0.002 0.043 0.363
+  source_location: Table 2; Results, Estimated Impacts, and Comparing Effects across Studies; footnote
+    3
+- id: cohort1-math-grade8
+  sample:
+    value: 331
+    unit: participants
+  comparison_ref: c1-black-hispanic
+  outcome:
+    construct: Mathematics achievement
+    source_language: Wisconsin Knowledge and Concepts Examination (WKCE) tests in mathematics
+    measure: State accountability test, WKCE Mathematics, November of grade 8
+    scale: Standardized estimate, standard deviation units
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: November of grade 8, the school year after the exercises
+  result:
+    measure_type: standardized_mean_difference
+    estimate: 0.101
+    standard_error: 0.07
+    model: Multilevel model (students within schools), intention to treat, controlling for grade
+      6 outcome, gender, English proficiency, special education and free or reduced lunch
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: WKCE Mathematics, Grade 8 0.101 0.070 -0.080 0.044 0.023
+  source_location: Table 2; Results, Estimated Impacts, and Comparing Effects across Studies; footnote
+    3
+- id: cohort1-reading-grade8
+  sample:
+    value: 331
+    unit: participants
+  comparison_ref: c1-black-hispanic
+  outcome:
+    construct: Reading achievement
+    source_language: Wisconsin Knowledge and Concepts Examination (WKCE) tests in reading
+    measure: State accountability test, WKCE Reading, November of grade 8
+    scale: Standardized estimate, standard deviation units
+    direction: higher-is-better
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: November of grade 8, the school year after the exercises
+  result:
+    measure_type: standardized_mean_difference
+    estimate: -0.03
+    standard_error: 0.071
+    model: Multilevel model (students within schools), intention to treat, controlling for grade
+      6 outcome, gender, English proficiency, special education and free or reduced lunch
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: WKCE Reading, Grade 8 -0.030 0.071 -0.005 0.056 0.781
+  source_location: Table 2; Results, Estimated Impacts, and Comparing Effects across Studies; footnote
+    3
+- id: cohort-difference-gpa-grade8
+  sample:
+    value: 780
+    unit: participants
+  comparison_ref: cohort2-effect-vs-cohort1-effect
+  outcome:
+    construct: Change in the self-affirmation effect between cohorts, grade 8 GPA
+    source_language: Treatment * Cohort
+    measure: Overall GPA in grade 8
+    scale: GPA points on a 4-point scale
+    direction: contextual
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: grade 8, the school year after the intervention year
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.18
+    standard_error: 0.071
+    unit: GPA points
+    p_value: '.013'
+    model: Pooled multilevel model of both cohorts with cohort interactions on every covariate
+    note: The coefficient and its standard error are from Table A3 (marked p < .05). The p-value
+      is the one Table 2 prints for the difference between the two standardized estimates.
+  moderators:
+    reported:
+    - variable: Control group activity (original against combined control)
+      relationship: Did not explain the difference between cohorts
+      source_quote: implying that the slight procedural change does not explain the drop-off in impact
+        in the second cohort.
+    - variable: Teachers who implemented in both cohorts against one only
+      relationship: No difference in the cohort interaction (p = 0.99)
+      source_quote: these interactions were statistically indistinguishable from one another (p =
+        0.99).
+    - variable: Subgroups thought most open to threat (non-multiracial Black or Hispanic students;
+        Black and Hispanic males)
+      relationship: The drop between cohorts was similar in both
+      source_quote: differential effects across cohorts were similar in both of these subpopulations
+    - variable: High-threat school context (few Black and Hispanic students, large prior gaps)
+      relationship: Benefits were no more consistent across cohorts in these schools
+      source_quote: self-affirmation benefits were no more consistent across cohorts in the population
+        of “High Threat” schools, suggesting that context moderation does not explain the overall
+        decline.
+    - variable: Individual schools
+      relationship: Omitting one school (11) reduced the interaction by 20-40%, but the difference
+        remained
+      source_quote: omitting this school reduced the interaction effect by 20-40%
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the standardized cohort 2 estimate was small and negative (d=-0.072), while the cohort
+    1 estimate was positive (d=0.152), and we could reject the null hypothesis that effects were
+    equal (p = 0.013)
+  source_location: Results, Comparing Effects across Studies; Tables 2 and A3
+- id: cohort-difference-math-grade8
+  sample:
+    value: 780
+    unit: participants
+  comparison_ref: cohort2-effect-vs-cohort1-effect
+  outcome:
+    construct: Change in the self-affirmation effect between cohorts, grade 8 mathematics
+    source_language: Treatment * Cohort
+    measure: WKCE Mathematics, grade 8
+    scale: WKCE scale score points
+    direction: contextual
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: November of grade 8, the school year after the exercises
+  result:
+    measure_type: regression_coefficient
+    estimate: -8.85
+    standard_error: 3.823
+    unit: WKCE scale score points
+    p_value: '.023'
+    model: Pooled multilevel model of both cohorts with cohort interactions on every covariate
+    note: Coefficient and standard error from Table A3; p-value from Table 2. The article says this
+      difference would survive a Bonferroni correction over the two mathematics tests and the grade
+      7 one (p = .037) would not.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: although only the grade 8 mathematics cohort effect difference would be statistically
+    significant if the Bonferroni correction for multiple comparisons was applied
+  source_location: Results, Comparing Effects across Studies; Tables 2 and A3
+- id: cohort2-threat-by-treatment
+  sample:
+    value: 1170
+    unit: participants
+  comparison_ref: c2-by-threat-group
+  outcome:
+    construct: Whether the effect differs between potentially threatened (Black and Hispanic) and
+      other students
+    source_language: greater benefits of the intervention for potentially threatened students
+    measure: Interaction of treatment with group membership
+    scale: Interaction test
+    direction: contextual
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: grade 7 and grade 8 GPA (the text does not say which outcome this test used)
+  result:
+    measure_type: other
+    p_value: '.15'
+    interpretation: Not significant, and in the opposite direction to the hypothesis.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: partial
+    effect_size: unreported
+  source_quote: the estimated interaction pointed in the opposite direction in our preferred specification
+    but was not significantly different from zero (p=0.15).
+  source_location: Results, Estimated Impacts
+- id: cohort2-prior-achievement-by-treatment
+  sample:
+    value: 449
+    unit: participants
+  comparison_ref: c2-black-hispanic
+  outcome:
+    construct: Whether the effect differs by prior achievement
+    source_language: differential effectiveness by prior academic performance
+    measure: Treatment effect across three groups by grade 6 GPA
+    scale: Interaction test
+    direction: contextual
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: grade 7 and grade 8 GPA (the text does not say which outcome this test used)
+  result:
+    measure_type: other
+    p_value: '.20'
+    interpretation: No evidence that the effect differed across the three prior achievement groups;
+      also none among White and Asian students (p=0.73).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: partial
+    effect_size: unreported
+  source_quote: We failed to reject the null hypothesis that treatment impacts were equivalent across
+    all three groups (p=0.20).
+  source_location: Results, Estimated Impacts
+- id: cohort2-term-by-treatment
+  sample:
+    value: 449
+    unit: participants
+  comparison_ref: c2-black-hispanic
+  outcome:
+    construct: Change in GPA across the four terms of grade 7
+    source_language: an improved trajectory of performance throughout the year
+    measure: Term GPA, four terms
+    scale: Interaction test
+    direction: contextual
+    role: distal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: across the four terms of grade 7
+  result:
+    measure_type: other
+    p_value: '.77'
+    interpretation: GPA declined by 0.05 points a term on average, with no difference between conditions.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: GPA declined by 0.05 GPA points per term on average among Black and Hispanic students,
+    but there was no difference by experimental condition (p=0.77).
+  source_location: Results, Estimated Impacts
+- id: cohort1-affirming-writing-exercise2
+  sample:
+    value: 780
+    unit: participants
+  comparison_ref: c1-black-hispanic
+  outcome:
+    construct: Self-affirming writing (manipulation check)
+    source_language: Self-affirmation Writing
+    measure: 'Coded responses to exercise 2: writes about self, names a listed value, says it is
+      important or that they are good at it'
+    scale: Probability of a self-affirming response
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: exercise 2, November of grade 7
+  result:
+    measure_type: regression_coefficient
+    estimate: 0.709
+    standard_error: 0.0423
+    unit: change in probability
+    model: Linear probability model with school indicators, both cohorts pooled (N = 780); the coefficient
+      is the treatment effect in cohort 1
+    note: 'The treatment by cohort 2 coefficient for the same exercise is 0.0796 (p < 0.1): the exercise
+      prompted at least as much affirming writing in the cohort with no benefit.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the coefficient of 0.709 (Table A5, Panel B, Column 4) implies that the chance of
+    affirmation writing was 71 percentage points higher in the treatment group in cohort 1 for exercise
+    2.
+  source_location: Results, Student Experiences; Table A5, Panel B
+- id: writing-coder-agreement
+  comparison_ref: writing-coding
+  outcome:
+    construct: Agreement between coders of the writing
+    source_language: Inter-rater agreement
+    measure: Two trained coders, blind to condition, coding every response independently
+    scale: Percent agreement
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: coding of the exercises, before discrepancies were resolved
+  result:
+    measure_type: reliability
+    bound:
+      operator: '>'
+      value: 80
+    reliability:
+      statistic: percent_agreement
+      over: raters
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Inter-rater agreement was above 80% in both cohorts
+  source_location: Method, Fidelity
+not_yet_extracted:
+- Grade 7 WKCE mathematics (cohort 1 0.072, SE 0.059; cohort 2 -0.085, SE 0.047; difference p = 0.037)
+  and reading (-0.034, SE 0.069; -0.005, SE 0.055; p = 0.737).
+- 'Both cohorts combined: no significant average effect on GPA (grade 7 p = 0.54, grade 8 p = 0.58).'
+- Teacher-type models (Table A4), writing measures for exercises 1, 3 and 4 (Table A5) and reweighted
+  estimates (Table A7).
+- 'Asian and White students: no effect, shown in Figure 2 without numbers.'
+- Subgroup and specification estimates shown only in Figure 3, and school estimates in Figure A4.

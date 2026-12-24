@@ -44,4 +44,6 @@ The article reports its prior LLM-based mentor study (cited as Authors, 2026) in
 
 ## Discussion
 ## Related Claims
+
+- [Problematizing scaffolds produced a medium significant positive effect on group performance compared to structuring scaffolds](problematizing-scaffolds-better-group-performance.md) — the general claim this finding bears on, with the studies behind it
 - [A KLI-informed hybrid LLM agent that adapts scaffolding to the practiced diagnostic strategy is hypothesized to enable better learning gains than globally applied scaffolding](kli-informed-hybrid-llm-agent-hypothesis.md) — related

@@ -51,7 +51,7 @@ Quasi-experimental pilot comparing 4 active-learning sections with 4 traditional
 - [Active learning's failure-rate reduction was concentrated in transitional-reasoning students, with null effects for concrete and formal reasoners](active-learning-benefits-transitional-reasoners-most.md) — related
 - [Active-learning techniques improve STEM student performance relative to traditional lecture, including reduced failure and withdrawal among underrepresented groups](active-learning-outperforms-lecture-stem.md) — a broader claim this one bears on
 - [Students in traditional lecture STEM courses are 1.5 times more likely to fail than students in active-learning courses](lecturing-increases-stem-failure-rates.md) — a broader claim this one bears on
-- [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — related
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](active-learning-improves-exam-performance.md) — related
 - [In Harvard's introductory physics course, average FCI posttest scores and normalized gain rose sharply in the year it switched from traditional lectures to Peer Instruction](fci-gain-increased-peer-instruction-harvard.md) — related
 - [Students in traditionally taught Omani physics sections were more than 3.5 times as likely to fail as students in active-learning sections](mena-active-learning-lowers-failure-odds.md) — related
 - [Treatment-section students were likely to increase almost a point in their physics grades relative to Traditional-section students under similar conditions](treatment-section-higher-physics-grades.md) — related

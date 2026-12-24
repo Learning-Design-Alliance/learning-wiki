@@ -63,8 +63,9 @@ The SREA reports, citing Anton et al., an endovascular surgery study in which "e
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Preoperative mental practice and mental imagery enhance MIS surgical performance](mental-practice-enhances-mis-performance.md) — the general claim this finding bears on, with the studies behind it
 
 - [Evidence for mental practice impacts in surgery does not exceed Kirkpatrick level 3, and no study reported system-level (level 4) change](mp-evidence-capped-kirkpatrick-level-3.md)
 - [Reviews report that mental practice effectiveness may depend on individual imagery strength, and that MP interventions vary widely in duration, delivery mode and setting](mp-imagery-strength-and-delivery-variation.md) — related

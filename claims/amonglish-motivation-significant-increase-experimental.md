@@ -43,8 +43,9 @@ Paired Samples tests on the motivational assessment test, adapted from the M.A.P
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a review's highest-rated studies, all seven that addressed it found that gamification improves intrinsic motivation](gamification-improves-intrinsic-motivation-review.md) — the general claim this finding bears on, with the studies behind it
 - [Gamified exergaming shows no intrinsic-motivation harm: intrinsic motivation and amotivation changed adversely only in the control group, and external regulation fell only in the experimental group](gamified-exergaming-motivation-sdt-outcomes.md) — related
 - [The gamified group's self-reported flow and Spanish grades rose significantly from pre to post, with small-to-medium effects, while the control group showed no significant changes](gamification-within-group-flow-gains-control-unchanged.md) — related
 - [Gamification increased external regulation in university PE students only in the gamified group, with no change in other regulations](gamification-increased-external-regulation-university-pe.md) — related

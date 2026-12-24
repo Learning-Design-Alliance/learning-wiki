@@ -43,8 +43,9 @@ Randomized controlled pilot trial: 2nd-year medical students randomized to video
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video-based teaching interventions significantly improved surgical knowledge or skills in 14 of 22 included studies](video-based-surgical-education-improves-skills-14-of-22.md) — the general claim this finding bears on, with the studies behind it
 - [Medical students randomized to access a diabetes history-taking video were more often rated globally competent than students without video access](dmh-video-access-improves-global-competence-osce.md) — related
 - [Video access improved performance on specific individual OSCE criteria for lower limb examination and diabetes history taking](video-access-improves-individual-osce-criteria.md) — related
 - [Final-year medical students given access to interactive OHNS e-learning resources scored significantly higher on overall OSCE examination scores than students studying as usual](e-learning-adjunct-higher-overall-osce-scores-ohns.md) — related

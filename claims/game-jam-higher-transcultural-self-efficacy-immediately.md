@@ -82,8 +82,9 @@ Simple t-test between-group comparisons of transcultural self-efficacy in the RC
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Hackathon participants reported increases in understanding, interest, skills, and confidence, and most expected to apply what they learned within the following year](hackathon-self-reported-gains-and-adoption.md) — the general claim this finding bears on, with the studies behind it
 - [Self-reported cultural safety intentions and transcultural self-efficacy rose similarly from pre-test to post-test within the game jam and lecture plus interactive workshop groups](both-training-forms-improved-cultural-safety-outcomes.md) — related
 - [Probabilistic transitive closure of the CASCADA results chain showed good progression to the final Discussion outcome with no blocks in both trial arms](cascada-chain-progression-no-blocks.md) — related
 - [The knowledge benefit of IVR simulation was significant immediately after the intervention but not at later follow-up, though the two did not differ significantly](ivr-knowledge-gains-attenuate-at-follow-up.md) — related

@@ -43,8 +43,9 @@ Analysis of comprehension difference scores (Streamlined minus Standard) in the 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Working memory capacity interacts with illustration type: seductive illustrations impair comprehension only for low-WMC readers](wmc-moderates-seductive-details-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Control experiment suggests streamlined-book effects are not solely due to enhanced text saliency, and replicates the negative gaze-comprehension association](control-experiment-rules-out-text-saliency.md) — related
 - [In the Standard condition, gaze shifts away from text and fixations to extraneous details are negatively associated with reading comprehension](extraneous-fixations-negatively-associated-comprehension.md) — related
 - [Fixations to extraneous details uniquely predict comprehension gains, controlling for reading proficiency and relevant-illustration fixations](extraneous-fixations-unique-predictor-comprehension-gains.md) — related

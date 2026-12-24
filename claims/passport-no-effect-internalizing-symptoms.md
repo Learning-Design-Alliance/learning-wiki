@@ -43,8 +43,9 @@ Intention-to-treat analysis of a two-arm parallel cluster RCT in 62 mainstream p
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SEL programs reduce conduct problems and emotional distress by small amounts](sel-programs-reduce-behavior-problems-distress.md) — the general claim this finding bears on, with the studies behind it
 - [Passport showed no statistically significant effect on emotion regulation, well-being, loneliness, bullying, or peer support in exploratory secondary analyses](passport-no-effect-secondary-outcomes.md) — related
 - [Usual school provision outperformed PATHS on the primary outcomes of teacher-rated peer problems and emotional symptoms](paths-primary-effects-favoring-usual-provision.md) — related
 - [PATHS reduced teacher-rated emotional symptoms among children classified as at-risk at baseline](paths-secondary-emotional-symptoms-reduction-at-risk.md) — related

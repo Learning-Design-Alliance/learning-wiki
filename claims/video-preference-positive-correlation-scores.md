@@ -49,5 +49,5 @@ Pearson correlation analysis matching survey preference rankings with course sco
 
 ## Related Claims
 - [Preferred learning modality shows no significant association with exam scores among medical students](preferred-modality-no-exam-score-association.md) — reports the opposite
-- [Human embodiment in video: perceived social presence benefits learning ratings, but instructor-face inclusion shows no significant learning-performance difference, and learners prefer human over robot presenters with mixed recall](human-embodiment-video-presence-effects.md) — related
+- [Showing the instructor in a video made no reliable difference to learning in most studies, though one small study with very short lectures found higher scores, and learners preferred human to robot presenters](human-embodiment-video-presence-effects.md) — related
 - [Belief in combining learning modalities shows a weak positive correlation with exam scores](multimodal-belief-weak-positive-exam-correlation.md) — related

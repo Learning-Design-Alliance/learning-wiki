@@ -43,8 +43,9 @@ Post-hoc comparisons on the court-based performance test showed better reproduct
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Video produces higher game performance than both static picture formats at both times of day](cl-video-superiority-game-performance-both-tod.md) — related
 - [Game performance after studying basketball game actions is higher in the morning than in the late afternoon for all three visualization formats](cl-morning-superiority-game-performance.md) — related
 - [The time-of-day × treatment interaction on game performance is non-significant, indicating the format and time-of-day effects operated independently](cl-tod-treatment-interaction-non-significant.md) — related

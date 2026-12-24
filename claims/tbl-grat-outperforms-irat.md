@@ -63,4 +63,4 @@ In Spencer (2022), "iRAT scores improving from 72% to 89% in group readiness ass
 - [Team readiness assurance test scores significantly exceed individual readiness assurance test scores within TBL sessions](trat-significantly-higher-than-irat.md) — a narrower finding that bears on this claim
 - [Individual Readiness Assurance Test and Application Exercise scores did not differ significantly between gamified and traditional GRAT formats in either physiology module](no-irat-ae-difference-grat-format.md) — related
 - [Votes given after team discussion were correct more often than individual answers given before it (about 91% vs 80%), in temporary as well as permanent teams](assembly-bonus-effect-unfamiliar-teams.md) — a narrower finding that bears on this claim
-- [Team composition shows no relevant effect on iRAT or tRAT correctness or on iRAT-to-tRAT gain](team-composition-no-effect-irat-trat-correctness.md) — a narrower finding that bears on this claim
+- [Team composition shows no relevant effect on iRAT or tRAT correctness or on iRAT-to-tRAT gain](assembly-bonus-effect-in-unfamiliar-teams.md) — a narrower finding that bears on this claim

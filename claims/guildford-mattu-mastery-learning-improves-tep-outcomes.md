@@ -44,8 +44,9 @@ Randomised controlled trial of 50 surgical residents comparing a simulation-base
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [A moulded rubber TEP box trainer programme produced higher composite operative scores (P = 0.01) and suggested transfer of skills to real operations](box-trainer-tep-transfer-operative-practice.md) — related
 - [Simulation-based training with the McGill Laparoscopic Inguinal Hernia Simulator improved operating-room GOALS-GH scores by a mean of 3.4 points in a randomised trial](mcgill-lihs-simulation-improves-goals-gh-scores.md) — related
 - [Spaced VR simulator training yields better performance and faster skill acquisition than massed training for surgical psychomotor skills](spaced-vr-training-superior-to-massed-surgical-psychomotor.md) — a broader claim this one bears on
@@ -53,9 +54,9 @@ Randomised controlled trial of 50 surgical residents comparing a simulation-base
 - [The SAW model shows construct validity and good correlation (0.87) between simulated and operating-room laparoscopic ventral/incisional hernia repair performance](saw-model-construct-validity-and-or-correlation.md) — related
 - [A review of simulation-based laparoscopic training argues it has the potential to increase patient safety, citing fewer operating-room errors by trained residents](simulation-training-contributes-to-patient-safety.md) — related
 - [Most studies in a review found that simulation-based training shortened laparoscopic performance time in the operating room or on a porcine model](simulation-training-improves-performance-time.md) — a broader claim this one bears on
-- [Simulation-based training translates laparoscopic surgical skills to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — a broader claim this one bears on
+- [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](simulation-training-translates-laparoscopic-skills-to-or.md) — a broader claim this one bears on
 - [Complication rates did not differ significantly between pre- and post-training periods](no-significant-complication-change-after-porcine-training.md) — related
 - [Augmented reality training improves surgical skill metrics, and 3D-printing models offer realistic, low-cost simulation, for resident training](ar-3d-printing-simulation-urology-resident-training.md) — a narrower finding that bears on this claim
 - [The apprenticeship model of endoscopy training carries patient-safety, efficiency, and feedback-consistency drawbacks](apprenticeship-model-drawbacks-endoscopy.md) — a narrower finding that bears on this claim
 - [Residents attributed their lack of laparoscopic skill mainly to lack of training outside the operating room](residents-attribute-skill-gap-to-lack-of-training-outside-or.md) — related
-- [Four of five studies testing transfer to real-patient procedures reported significant simulation-attributable gains, but transfer evidence is of very-low certainty](ir-simulation-clinical-transfer-limited.md) — a broader claim this one bears on
+- [In a review of image-guided procedure training, simulator or phantom practice carried over to procedures on real patients in the studies described, but most transfer studies were not randomised](ir-simulation-clinical-transfer-limited.md) — a broader claim this one bears on

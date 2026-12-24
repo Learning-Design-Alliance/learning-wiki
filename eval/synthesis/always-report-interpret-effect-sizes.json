@@ -21,6 +21,194 @@
         [
           "achievement-measure-moderator-lab-exclusion",
           "+"
+        ],
+        [
+          "genie2-previously-published-outcomes",
+          "+"
+        ],
+        [
+          "cognitive-tutor-algebra-standardized-test-advantage",
+          "+"
+        ],
+        [
+          "researcher-developer-measures-larger-effect-sizes-full-sample",
+          "+"
+        ],
+        [
+          "one-third-studies-null-on-independent-measures",
+          "+"
+        ],
+        [
+          "mastery-learning-improves-outcomes",
+          "+"
+        ],
+        [
+          "integrated-instruction-content-knowledge-g-089",
+          "+"
+        ],
+        [
+          "comprehension-strategy-large-effect-unreliable",
+          "+"
+        ],
+        [
+          "gbl-math-null-moderators-grade-instrument-length-country",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "stem-benchmarks-publication-bias-adjusted",
+      "question": "Does correcting for publication bias shrink the average effect a review reports?",
+      "members": [
+        [
+          "publication-bias-reduces-intercept-no-transfer-without-moderators",
+          "+"
+        ],
+        [
+          "publication-bias-turkish-flipped-learning-studies",
+          "+"
+        ],
+        [
+          "hew-second-order-fc-es-45",
+          "+"
+        ],
+        [
+          "publication-bias-trim-fill-adjustment",
+          "+"
+        ],
+        [
+          "publication-bias-in-sa-pa-meta-analysis",
+          "+"
+        ],
+        [
+          "publication-bias-in-simulation-games-research",
+          "+"
+        ],
+        [
+          "cognitive-training-far-transfer-null",
+          "+"
+        ],
+        [
+          "red-color-publication-bias-no-evidential-value",
+          "+"
+        ],
+        [
+          "tmr-publication-bias-adjusted-still-significant",
+          "+"
+        ],
+        [
+          "phonics-reading-effect-robust-to-publication-bias",
+          "~"
+        ],
+        [
+          "refutation-text-publication-bias-minimal",
+          "~"
+        ],
+        [
+          "enactment-publication-bias-corrected-estimates-remain",
+          "~"
+        ],
+        [
+          "pst-archery-publication-bias-trim-fill",
+          "~"
+        ],
+        [
+          "publication-bias-corrected-psi-effect-strong",
+          "-"
+        ],
+        [
+          "no-publication-bias-in-tutoring-meta-analysis",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "tutoring-effects-decline-with-program-scale",
+      "question": "Does tutoring keep its effect when it is run for thousands of learners?",
+      "members": [
+        [
+          "high-dosage-tutoring-accelerated-growth-at-risk",
+          "~"
+        ],
+        [
+          "booknook-small-positive-map-reading-growth",
+          "+"
+        ],
+        [
+          "air-tutors-full-sample-no-long-term-impact",
+          "+"
+        ],
+        [
+          "number-rockets-tema3-effect-034",
+          "-"
+        ],
+        [
+          "effectiveness-smaller-than-efficacy-fidelity",
+          "+"
+        ],
+        [
+          "effect-sizes-plateau-above-400-sample",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "cohen-benchmarks-misleading-education-effects",
+      "question": "Can one set of cut-offs, such as Cohen's small, medium and large, be used to judge an effect size in education?",
+      "members": [
+        [
+          "cohen-benchmarks-arbitrary",
+          "+"
+        ],
+        [
+          "bias-adjusted-moderator-benchmarks-stem",
+          "+"
+        ],
+        [
+          "stem-field-benchmark-heterogeneity",
+          "+"
+        ],
+        [
+          "stem-raw-overall-benchmark-quartiles",
+          "~"
+        ],
+        [
+          "growth-benchmarks-heterogeneous-across-domains-grades-school-types",
+          "+"
+        ],
+        [
+          "eef-trials-small-weighted-mean-effect-sizes",
+          "+"
+        ],
+        [
+          "math-test-effects-larger-than-reading",
+          "+"
+        ],
+        [
+          "grade-level-moderates-effect-size",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "wwc-corrections-eliminate-author-reported-significance",
+      "question": "Do significant results stay significant once clustering and multiple comparisons are corrected for?",
+      "members": [
+        [
+          "cwpt-ctbs-effect-significance-discrepancy",
+          "+"
+        ],
+        [
+          "wwc-recalculation-nullifies-reported-cdp-effects",
+          "~"
+        ],
+        [
+          "everyday-mathematics-taas-subtest-effects-nonsignificant",
+          "+"
+        ],
+        [
+          "spoc-blended-package-sensitivity-analyses-robust",
+          "-"
         ]
       ]
     }

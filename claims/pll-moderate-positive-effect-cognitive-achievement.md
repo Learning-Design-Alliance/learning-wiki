@@ -42,10 +42,28 @@ Random-effects multilevel meta-analysis of 28 studies comparing PLL versus non-P
 
 > "Results of the unconditional model showed that the average ES across studies was 0.36. In other words, the average cognitive achievement of PLL groups was 0.36 standard deviation units higher than that of non -PLL groups. According to Cohen (1977), this is a moderate effect."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do peer-led sessions added to a college course raise grades or exam scores?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **8 distinct studies** (5 causal, 2 associational, 1 quant-synthesis), `q2`–`q4`, 4 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Zha 2019 | q3 · quant-synthesis · r2 | i1; i? | this claim; [Peer-led learning in college courses showed larger achievement effects in studies where st](pbl-facilitation-moderates-pll-effect.md) (qualifies) |
+| [Dekker 2022](https://doi.org/10.31219/osf.io/nw8j9) | q4 · causal · r3 | i1 | [Offering Supplemental Instruction raises first-year students' course grades (d = 0.26) in ](si-offer-raises-grades-rct.md) (supports) |
+| Izaak Dekker 2022 | q4 · causal · r3 | i1 | [Offering Supplemental Instruction raises first-year students' course grades (d = 0.26) in ](si-offer-raises-grades-rct.md) (supports) |
+| [Beemer 2018](https://doi.org/10.1007/s40593-017-0148-x) | q2 · associational · r2 | i? | [Enrollment in the supplemental instruction section is associated with significantly positi](si-positive-average-ite-exam-grade.md) (supports) |
+| Pelaez 2019 | q2 · associational · r1 | i? | [Among introductory psychology students, those who chose to attend Supplemental Instruction](si-benefit-highest-risk-group.md) (qualifies) |
+| [Hoskins Tyler D. 2017](https://doi.org/10.1187/cbe.17-01-0004) | q2 · causal · r1 | i? | [Students who volunteered for a graduate student–led study-skills course gained on non-enro](supplemental-course-focal-students-improve-exam1-to-exam2.md) (qualifies) |
+| Blank Wolfgang A 2013 | q3 · causal · r2 | i? | [Adding a near-peer teaching course to the routine physical examination course significantl](near-peer-addition-improves-osce-total-score.md) (supports) |
+| [Lima Leonardo Mateus de 2026](https://doi.org/10.1371/journal.pone.0340407) | q3 · causal · r2 | i2 | [Summative OSCE scores were numerically higher in the peer-led mock OSCE group but did not ](mock-osce-osce-performance-non-significant-trend.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Peer-led learning in college courses showed larger achievement effects in studies where student leaders facilitated complete problem-based learning than in studies where they lectured or reviewed notes](pbl-facilitation-moderates-pll-effect.md) — a narrower finding that bears on this claim
 - [Across 28 studies of peer-led learning in college courses, no reliable relationship was detected between session length (50 to 180 minutes) and the effect on achievement](session-duration-nonsignificant-moderator.md) — related
 - [A student-led small-group discussion assessment sustained online participation and produced denser peer interaction than a standard teacher-led discussion board](student-led-discussion-task-sustains-online-participation.md) — related

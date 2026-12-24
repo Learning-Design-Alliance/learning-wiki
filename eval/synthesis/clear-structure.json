@@ -41,6 +41,14 @@
         [
           "chunking-reduces-working-memory-load",
           "+"
+        ],
+        [
+          "structural-signals-aid-problem-solving-not-recall",
+          "~"
+        ],
+        [
+          "adjunct-aids-limited-effects-interference",
+          "-"
         ]
       ]
     },
@@ -87,6 +95,10 @@
         [
           "strong-acquisition-tasks-improve-internalization",
           "~"
+        ],
+        [
+          "advance-organizers-retention-college-students",
+          "+"
         ]
       ]
     },
@@ -117,6 +129,110 @@
         [
           "student-engagement-authenticity-clear-sequence",
           "+"
+        ],
+        [
+          "instructional-clarity-main-effect-concept-achievement",
+          "+"
+        ],
+        [
+          "clarity-concept-structure-interaction",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "classroom-structure-intervention-average-effects",
+      "question": "Does a teacher who provides structure (clear expectations, guidance, feedback) raise achievement and engagement?",
+      "members": [
+        [
+          "classroom-structure-correlational-outcome-links",
+          "~"
+        ],
+        [
+          "structure-stronger-engagement-than-disengagement",
+          "+"
+        ],
+        [
+          "autonomy-structure-student-outcomes",
+          "+"
+        ],
+        [
+          "syllabus-clarity-negatively-related-achievement",
+          "-"
+        ],
+        [
+          "classroom-management-small-significant-effects-g022",
+          "+"
+        ],
+        [
+          "classroom-management-math-achievement-both-levels",
+          "+"
+        ],
+        [
+          "classroom-management-dimension-strongest-value-added-relationship",
+          "+"
+        ],
+        [
+          "classroom-process-quality-dimensions-predict-science-understanding",
+          "+"
+        ],
+        [
+          "instructional-quality-positive-achievement-everyday-classrooms",
+          "~"
+        ],
+        [
+          "cc-first-grade-intervention-higher-grade-12-achievement",
+          "~"
+        ],
+        [
+          "iy-tcm-no-academic-achievement-effect",
+          "-"
+        ],
+        [
+          "gbg-no-itt-effect-reading-attainment",
+          "-"
+        ],
+        [
+          "gbg-uncertain-math-effects",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "organized-text-high-structure-recall-advantage",
+      "question": "Is a well-organized, coherent text understood and remembered better than a poorly organized one?",
+      "members": [
+        [
+          "high-coherence-text-greater-multiple-choice-accuracy",
+          "+"
+        ],
+        [
+          "coherence-changes-improve-main-ideas",
+          "+"
+        ],
+        [
+          "story-grammar-structure-aids-narrative-memory",
+          "+"
+        ],
+        [
+          "reverse-cohesion-effect-background-knowledge",
+          "~"
+        ],
+        [
+          "cohesion-no-effect-delayed-recall",
+          "-"
+        ],
+        [
+          "higher-hierarchy-levels-recalled-better",
+          "~"
+        ],
+        [
+          "structural-signals-aid-problem-solving-not-recall",
+          "~"
+        ],
+        [
+          "prior-knowledge-coherence-interaction-keyword-sorting",
+          "~"
         ]
       ]
     }

@@ -106,18 +106,28 @@ A meta-analysis of 22 studies (17 universal, 5 targeted programs; 2011–2021) o
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do SEL programmes also improve conduct, distress and academic achievement, and by how much?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **8 distinct studies** (4 review, 3 quant-synthesis, 1 design), `q2`–`q4`, 4 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do SEL programmes also improve conduct, distress and academic achievement, and by how much?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **18 distinct studies** (8 causal, 6 review, 3 quant-synthesis, 1 design), `q2`–`q4`, 8 of 18 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Durlak et al. 2011](https://doi.org/10.1111/j.1467-8624.2010.01564.x) | q4 · quant-synthesis · r? | i1 · small effect, ES=0.27 academic performance, ES=0.22 conduct problems | this claim |
 | [Cipriano et al. 2023](https://doi.org/10.1111/cdev.13968) | q4 · quant-synthesis · r? | i0 · g=0.109 academic achievement, g=0.162 externalizing behaviours | this claim |
 | [Zhao and Sang 2025](https://doi.org/10.3390/bs15111527) | q3 · quant-synthesis · r? | i0 · negligible effect, g=0.08 | this claim |
-| [Greenberg 2023](https://doi.org/10.54300/928.269) | q3 · review · r2 | i1; i? | [SEL programs reduce disruptive behavior problems and emotional distress and foster prosoci](sel-programs-reduce-behavior-problems-distress.md) (supports); [SEL programs improve students' engagement and academic performance, with an 11-percentile-](sel-programs-improve-academic-performance.md) (supports) |
+| [Greenberg 2023](https://doi.org/10.54300/928.269) | q3 · review · r2 | i1; i? | [SEL programs reduce conduct problems and emotional distress by small amounts](sel-programs-reduce-behavior-problems-distress.md) (supports); [SEL programs improve students' engagement and academic performance, with an 11-percentile-](sel-programs-improve-academic-performance.md) (supports) |
 | Melnick 2017 | q3 · review · r2 | i? | [SEL programs improve students' engagement and academic performance, with an 11-percentile-](sel-programs-improve-academic-performance.md) (supports) |
 | National Charter School Resource Center 2022 | q2 · review · r1 | i? | [Schoolwide SEL programs are associated with long-term achievement gains, with multiple met](schoolwide-sel-meta-analytic-11-percentile-achievement-gain.md) (supports) |
 | Murray 2017 | q2 · review · r2 | i? | [A practice brief reviewing self-regulation interventions reports substantial benefits of m](mindfulness-programs-benefit-adolescent-regulation.md) (qualifies) |
 | Learning Policy Institute & Turnaround for Children 2021 | q2 · design · r1 | i? | [Cognitive, emotional, and social skills should be taught alongside content because learnin](integrated-skills-habits-mindsets-instruction.md) (supports) |
+| Alexandra Barlow 2015 | q3 · causal · r2 | i0 | [In a trial in 45 English primary schools, PATHS made no reliable difference to Year 5 math](paths-no-academic-attainment-impact-uk-rct.md) (supports) |
+| [Espelage 2016](https://doi.org/10.1177/0741932515627475) | q3 · causal · r2 | i0 | [A three-year social-emotional learning program showed no effect on standardized reading an](ssstp-no-test-score-effect.md) (supports) |
+| [Wenz-Gross M 2018](https://doi.org/10.3389/fpsyg.2018.01886) | q3 · causal · r2 | i? | [SSEL had no direct effects on pre-academic skills, on-task behavior, or kindergarten readi](ssel-no-direct-effects-readiness.md) (qualifies) |
+| Brian R. Flay 2014 | q3 · causal · r2 | i2; i1 | [Positive Action raised state reading and math test scores in Hawai'i schools; in Chicago o](positive-action-improves-academic-outcomes.md) (qualifies) |
+| [Snyder 2010](https://doi.org/10.1080/19345740903353436) | q3 · causal · r2 | i? | [Year-by-condition interactions in random-intercept growth models showed significantly grea](pa-growth-curve-achievement-interactions.md) (supports) |
+| Top 2016 | q2 · causal · r2 | i? | [Grade averages rose slightly faster over four semesters in Texas charter middle-grade scho](second-step-improves-gpa-growth.md) (supports) |
+| [Graziano 2016](https://doi.org/10.1016/j.jsp.2016.07.004) | q3 · causal · r? | i? | [Adding social–emotional and self-regulation training to an intensive summer readiness clas](stp-prek-enhanced-academic-growth.md) (qualifies) |
+| [Flook Lisa 2015](https://doi.org/10.1037/a0038256) | q3 · causal · r2 | i2 | [Kindness Curriculum children earned higher end-of-year grades in Approaches to Learning, H](kc-higher-grades-three-domains.md) (qualifies) |
+| [Lucciarini 2025](https://doi.org/10.1007/s10648-025-10033-3) | q2 · review · r2 | i? | [A review of meta-analyses links socio-emotional learning interventions with better attitud](sel-interventions-improve-school-outcomes.md) (supports) |
+| [Madeline B. Harms and Sherona D. Garrett-Ruffin 2023](https://doi.org/10.1038/s41539-023-00199-2) | q3 · review · r2 | i? | [SEL programs implemented well show positive impacts on targeted skills and academic outcom](sel-programs-academic-outcomes.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -167,7 +177,7 @@ Open questions include the durability of achievement effects after programs end,
 
 ## Related Claims
 
-- [Parent Implemented Intervention Improves Outcomes](parent-implemented-intervention-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](parent-implemented-intervention-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 
 - [Belonging interventions improve outcomes](belonging-interventions-improve-outcomes.md) — social connectedness is a key pathway through which SEL climate affects achievement
 - [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — formative feedback shares SEL's emphasis on self-regulation and metacognition
@@ -193,15 +203,15 @@ Open questions include the durability of achievement effects after programs end,
 - [Social and emotional competence can be enhanced through explicit instruction, teaching practices, and curriculum integration](sel-classroom-approaches-three-types.md) — related
 - [Schoolwide SEL programs are associated with long-term achievement gains, with multiple meta-analyses estimating an 11-percentile-point gain on average for participating students](schoolwide-sel-meta-analytic-11-percentile-achievement-gain.md) — related
 - [Cognitive, emotional, and social skills should be taught alongside content because learning is integrated in the brain](integrated-skills-habits-mindsets-instruction.md) — related
-- [Program and delivery characteristics moderate SEL effects: implementation quality, duration, skill practice, and delivery agent](sel-effects-moderators-implementation-delivery.md) — related
+- [In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects](sel-effects-moderators-implementation-delivery.md) — related
 - [A 2017 meta-analysis found SEL program participation associated with a 6% increase in high school and an 11% increase in college graduation rates](sel-meta-analysis-graduation-increases.md) — related
 - [SEL programs are associated with an 11 percentile-point improvement in academic performance](sel-programs-improve-academic-performance.md) — reports the opposite
 - [Social and emotional learning programs promote competencies, reduce behavior problems, and improve engagement and achievement, with sustained longer-term benefits](sel-programs-improve-behavior-engagement-achievement.md) — a broader claim this one bears on
-- [SEL programs reduce disruptive behavior problems and emotional distress and foster prosocial behavior](sel-programs-reduce-behavior-problems-distress.md) — a narrower finding that bears on this claim
+- [SEL programs reduce conduct problems and emotional distress by small amounts](sel-programs-reduce-behavior-problems-distress.md) — a narrower finding that bears on this claim
 - [Non-cognitive-behavioral counseling, social work, and other therapeutic interventions show consistently negative effects, whereas self-control or social competency promotion instruction using cognitive-behavioral and behavioral instructional methods shows consistently positive effects](cognitive-behavioral-prevention-positive-therapeutic-negative.md) — related
 - [A review of meta-analyses links socio-emotional learning interventions with better attitudes, behaviour and academic performance, with effects from near zero to large](sel-interventions-improve-school-outcomes.md) — related
 - [Interventions that change educator behaviour to match standard global definitions of quality have delivered negligible effects on children's developmental outcomes](educator-behaviour-interventions-negligible-child-outcomes.md) — related
-- [Teachers' universal classroom management practices significantly reduce problem classroom behavior (mean classroom ES = 0.80, ICC=.05)](universal-classroom-management-reduces-problem-behavior.md) — related
+- [Classroom management programmes reduce disruptive behaviour on average, but the size ranges from large in one review to small in randomised trials, and one large trial finds no reliable effect](universal-classroom-management-reduces-problem-behavior.md) — related
 - [School-based SEL programs promote the development of social and emotional competencies across grade levels](sel-programs-promote-social-emotional-competencies.md) — related
 - [Brief social-belonging interventions improve academic outcomes and well-being, especially for students facing identity threat, but risk being used to fix students rather than structures](social-belonging-intervention-improves-outcomes-but-misuse-risk.md) — a narrower finding that bears on this claim
 - [Programs focusing on students' social-emotional development contribute most to classroom management intervention effectiveness, especially on social-emotional outcomes](social-emotional-focus-largest-contribution.md) — related

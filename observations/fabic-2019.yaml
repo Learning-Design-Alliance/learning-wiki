@@ -1,0 +1,860 @@
+# Fabic, Mitrovic & Neshatian (2019): Parsons problems in a mobile Python tutor
+# with or without menu-based self-explanation prompts. One randomised experiment,
+# 63 students analysed at two universities, one session.
+#
+# The printed between-group d values are for normalized gains, not post-test
+# scores. For harder-to-guess questions the two disagree: the group with prompts
+# scored higher on the post-test (U = 319, p = .016), but its normalized gain was
+# lower (d = -0.263, not significant). Both are recorded as printed.
+#
+# The d values for each group's change from pre- to post-test are within-group
+# changes, not treatment effects. The prior knowledge subgroups have 7 to 9
+# students each. Table p-values printed as ".000" are kept that way.
+
+schema_version: 2
+
+study:
+  key: fabic-2019
+  citation: Fabic, G. V. F., Mitrovic, A., & Neshatian, K. (2019). Evaluation of Parsons Problems with
+    Menu-Based Self-Explanation Prompts in a Mobile Python Tutor. International Journal of Artificial
+    Intelligence in Education, 29, 507–535.
+  doi: 10.1007/s40593-019-00184-0
+  design:
+    family: randomized-controlled-trial
+    design_detail: Volunteers at two universities randomly assigned to one of two versions of a mobile
+      Python tutor that differed only in the self-explanation prompts; paper pre-test and post-test in
+      one session. Analysed with non-parametric tests (Wilcoxon signed ranks within groups, Mann-Whitney
+      U between groups). Prior knowledge subgroups are the lowest and highest quarter on the pre-test,
+      picked from all 63 and then split by condition.
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: hp-students-score-higher-se-prompts
+    bearing: supports
+    anchor: fabic-2019
+  - claim: se-prompts-harder-to-guess-questions
+    bearing: supports
+    anchor: fabic-2019
+  - claim: self-explanation-prompts-geometry-tutor-robust-learning
+    bearing: qualifies
+    anchor: fabic-et-al-2019
+
+evidence_base:
+  unit: participants
+  size:
+    value: 63
+    unit: participants
+  additional_sizes:
+    - value: 70
+      unit: participants
+      note: volunteers randomly assigned; seven dropped for incomplete logs caused by WiFi problems
+    - value: 42
+      unit: participants
+      note: analysed students from the University of Canterbury
+    - value: 21
+      unit: participants
+      note: analysed students from Ateneo de Manila University
+  population:
+    description: Volunteers from an introductory programming course at the University of Canterbury (New
+      Zealand) and an introductory computing course at Ateneo de Manila University (Philippines). Pre-test
+      scores of the two populations did not differ significantly (66.73% and 63.40%).
+    age_or_stage: University students in introductory courses
+    age: unreported
+  context:
+    setting: One group session of 1.5 to 2 hours with 1 to 13 participants; Android smartphones, the participants'
+      own or lent
+    subject: Python programming
+  arms:
+    - id: se-prompts
+      description: Fifteen Parsons problems in a fixed order of rising difficulty on a smartphone; missing
+        parts of some code lines completed from a menu, then lines dragged into order. A menu-based self-explanation
+        prompt followed every completed line; it could not be skipped, allowed one attempt and gave feedback
+        on wrong options.
+      size:
+        value: 29
+        unit: participants
+      elements:
+        - term: menu-based self-explanation prompts
+      dose:
+        amount: 22
+        unit: prompts (14 conceptual, 8 procedural)
+        detail: about an hour of practice; mean 48 minutes
+      delivery:
+        grouping: individual
+        basis: inferred
+    - id: no-se
+      description: Fifteen Parsons problems in a fixed order of rising difficulty on a smartphone; missing
+        parts of some code lines completed from a menu, then lines dragged into order. A correct line
+        was followed by the message 'Correct! Great job!' and no prompt.
+      size:
+        value: 34
+        unit: participants
+      dose:
+        amount: 15
+        unit: problems
+        detail: about an hour of practice; mean 42 minutes
+      delivery:
+        grouping: individual
+        basis: inferred
+    - id: se-prompts-lp
+      description: Students with prompts who were in the lowest quarter on the pre-test.
+      size:
+        value: 9
+        unit: participants
+    - id: se-prompts-hp
+      description: Students with prompts who were in the highest quarter on the pre-test.
+      size:
+        value: 9
+        unit: participants
+    - id: no-se-lp
+      description: Students without prompts who were in the lowest quarter on the pre-test.
+      size:
+        value: 7
+        unit: participants
+    - id: no-se-hp
+      description: Students without prompts who were in the highest quarter on the pre-test.
+      size:
+        value: 7
+        unit: participants
+
+comparisons:
+  - id: se-vs-no-se
+    kind: between-groups
+    index_arm: se-prompts
+    reference_arm: no-se
+    description: The same tutor and problems with and without menu-based self-explanation prompts; random
+      assignment.
+  - id: prepost-se-prompts
+    kind: within-subject-baseline
+    index_arm: se-prompts
+    description: Post-test against pre-test, group with prompts.
+  - id: prepost-no-se
+    kind: within-subject-baseline
+    index_arm: no-se
+    description: Post-test against pre-test, group without prompts.
+  - id: prepost-se-lp
+    kind: within-subject-baseline
+    index_arm: se-prompts-lp
+    description: Post-test against pre-test, low prior knowledge students with prompts.
+  - id: prepost-se-hp
+    kind: within-subject-baseline
+    index_arm: se-prompts-hp
+    description: Post-test against pre-test, high prior knowledge students with prompts.
+  - id: prepost-no-se-lp
+    kind: within-subject-baseline
+    index_arm: no-se-lp
+    description: Post-test against pre-test, low prior knowledge students without prompts.
+  - id: prepost-no-se-hp
+    kind: within-subject-baseline
+    index_arm: no-se-hp
+    description: Post-test against pre-test, high prior knowledge students without prompts.
+  - id: lp-vs-hp-se
+    kind: between-groups
+    index_arm: se-prompts-lp
+    reference_arm: se-prompts-hp
+    description: Low against high prior knowledge students, both with prompts; groups formed from pre-test
+      scores, not assigned.
+  - id: hp-vs-lp-se
+    kind: between-groups
+    index_arm: se-prompts-hp
+    reference_arm: se-prompts-lp
+    description: High against low prior knowledge students on their answers to the prompts; groups formed
+      from pre-test scores, not assigned.
+
+observations:
+
+  - id: ng-all-between
+    sample:
+      value: 63
+      unit: participants
+    comparison_ref: se-vs-no-se
+    outcome:
+      construct: Python programming knowledge, all questions
+      source_language: normalized gains for all questions
+      measure: Researcher-made paper test, eight questions (six conceptual, two procedural), 15 minutes;
+        forms of comparable complexity before and after
+      scale: normalized gain in percent (gain over the room left to improve; over the pre-test score where
+        the gain was negative)
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after about an hour with the tutor, same session
+    result:
+      measure_type: cohens_d
+      estimate: 0.493
+      p_value: '.046'
+      statistic: Mann-Whitney U = 348
+      descriptives: with prompts 34.73 (SD 32.34) vs without 20.42 (SD 25.28)
+      interpretation: Described by the authors as a moderate positive effect
+      note: The article does not say which SD forms the denominator of d. No interval is printed.
+    moderators:
+      reported:
+        - variable: Prior knowledge (lowest against highest quarter on the pre-test)
+          relationship: With prompts, low prior knowledge students gained more than high prior knowledge
+            students; the authors name a ceiling effect as a possible explanation
+          source_quote: LP students had a significantly higher normalized gain than HP students for all
+            questions, procedural, and easier-to-guess questions
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: The experimental group had significantly higher normalized gains for all questions (U
+      = 348, p = .046). ... The Cohen’s d effect size for the normalized gains between the groups is 0.493,
+      indicating a moderate positive effect.
+    source_location: Findings; Table 6
+
+  - id: ng-conceptual-between
+    sample:
+      value: 63
+      unit: participants
+    comparison_ref: se-vs-no-se
+    outcome:
+      construct: Conceptual Python knowledge
+      source_language: normalized gain for conceptual questions
+      measure: Researcher-made paper test, eight questions (six conceptual, two procedural), 15 minutes;
+        forms of comparable complexity before and after
+      scale: normalized gain in percent (gain over the room left to improve; over the pre-test score where
+        the gain was negative)
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after about an hour with the tutor, same session
+    result:
+      measure_type: cohens_d
+      estimate: 0.556
+      p_value: '.028'
+      statistic: Mann-Whitney U = 334
+      descriptives: with prompts 41.61 (SD 38.84) vs without 22.08 (SD 30.94)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: the normalized gain for conceptual questions of those who self-explained was also significantly
+      higher (U = 334, p = .028). ... effect size for the normalized gains on conceptual questions also
+      indicates a moderate positive effect (d = 0.556).
+    source_location: Findings; Table 6
+
+  - id: ng-procedural-between
+    sample:
+      value: 63
+      unit: participants
+    comparison_ref: se-vs-no-se
+    outcome:
+      construct: Procedural Python knowledge
+      source_language: normalized gains for procedural questions
+      measure: Researcher-made paper test, eight questions (six conceptual, two procedural), 15 minutes;
+        forms of comparable complexity before and after
+      scale: normalized gain in percent (gain over the room left to improve; over the pre-test score where
+        the gain was negative)
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after about an hour with the tutor, same session
+    result:
+      measure_type: cohens_d
+      estimate: -0.158
+      p_value: ns
+      descriptives: with prompts 21.99 (SD 47.34) vs without 29.54 (SD 48.15)
+      interpretation: Not significant; the authors found no evidence that self-explaining helps procedural
+        knowledge
+      note: Two procedural questions (2 marks).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: both groups had comparable normalized gains for procedural questions. ... for procedural
+      questions between groups the effect size is a weak negative effect (d = −0.158).
+    source_location: Findings; Table 6
+
+  - id: posttest-mean-se
+    sample:
+      value: 29
+      unit: participants
+    arm_ref: se-prompts
+    outcome:
+      construct: Python programming knowledge, all questions
+      source_language: post-test
+      measure: Researcher-made paper test, eight questions (six conceptual, two procedural), 15 minutes;
+        forms of comparable complexity before and after
+      scale: percent of marks
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after about an hour with the tutor, same session
+    result:
+      measure_type: mean
+      estimate: 77.91
+      sd: 13.26
+      unit: percent of marks
+      note: Pre-test 65.22 (15.31).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Post-test 77.91 (13.26) 72.60 (12.88) ns
+    source_location: Table 6
+
+  - id: posttest-mean-no-se
+    sample:
+      value: 34
+      unit: participants
+    arm_ref: no-se
+    outcome:
+      construct: Python programming knowledge, all questions
+      source_language: post-test
+      measure: Researcher-made paper test, eight questions (six conceptual, two procedural), 15 minutes;
+        forms of comparable complexity before and after
+      scale: percent of marks
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after about an hour with the tutor, same session
+    result:
+      measure_type: mean
+      estimate: 72.6
+      sd: 12.88
+      unit: percent of marks
+      note: Pre-test 65.96 (11.33). The post-test difference between the groups was not significant.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Although the experimental group achieved higher marks in the post-test, the difference
+      was not statistically significant. ... Post-test 77.91 (13.26) 72.60 (12.88) ns
+    source_location: Findings; Table 6
+
+  - id: posttest-harder-between
+    sample:
+      value: 63
+      unit: participants
+    comparison_ref: se-vs-no-se
+    outcome:
+      construct: Python questions that are hard to answer by guessing
+      source_language: harder-to-guess questions
+      measure: 'Post-test questions worth 5 marks: output prediction, three multiple-choice questions
+        with several correct options, and a Parsons problem'
+      scale: percent of marks
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after about an hour with the tutor, same session
+    result:
+      measure_type: other
+      statistic: Mann-Whitney U = 319
+      p_value: '.016'
+      descriptives: with prompts 71.03 (SD 14.95) vs without 63.37 (SD 12.58)
+      interpretation: Higher post-test scores with prompts; both groups improved from pre- to post-test
+        (W = 368, p = .001 with prompts; W = 472, p = .003 without)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: No effect size is printed for the post-test difference; the between-group d printed
+      for these questions is for normalized gains and has the opposite sign.
+    source_quote: both groups improved significantly on harder-to-guess questions from pre- to post-test.
+      The experimental group outperformed the control group on the harder-to-guess questions. ... Post-test
+      harder-to-guess 71.03 (14.95) 63.37 (12.58) U = 319, p =.016*
+    source_location: Findings; Table 7
+
+  - id: ng-harder-between
+    sample:
+      value: 63
+      unit: participants
+    comparison_ref: se-vs-no-se
+    outcome:
+      construct: Python questions that are hard to answer by guessing
+      source_language: normalized gains, harder-to-guess questions
+      measure: Researcher-made paper test, eight questions (six conceptual, two procedural), 15 minutes;
+        forms of comparable complexity before and after
+      scale: normalized gain in percent (gain over the room left to improve; over the pre-test score where
+        the gain was negative)
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after about an hour with the tutor, same session
+    result:
+      measure_type: cohens_d
+      estimate: -0.263
+      p_value: ns
+      descriptives: with prompts 12.02 (SD 46.96) vs without 22.69 (SD 33.08)
+      note: Opposite in sign to the post-test difference on the same questions; the article does not discuss
+        this.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: For harder-to-guess questions, the between groups Cohen’s d effect size is a weak negative
+      effect (d = −0.263). ... Normalized gain harder-to-guess 12.02 (46.96) 22.69 (33.08) ns
+    source_location: Findings; Table 7
+
+  - id: ng-easier-between
+    sample:
+      value: 63
+      unit: participants
+    comparison_ref: se-vs-no-se
+    outcome:
+      construct: Python questions that are easier to guess
+      source_language: normalized gains, easier-to-guess questions
+      measure: Researcher-made paper test, eight questions (six conceptual, two procedural), 15 minutes;
+        forms of comparable complexity before and after
+      scale: normalized gain in percent (gain over the room left to improve; over the pre-test score where
+        the gain was negative)
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after about an hour with the tutor, same session
+    result:
+      measure_type: cohens_d
+      estimate: 0.308
+      p_value: ns
+      descriptives: with prompts 42.53 (SD 64.29) vs without 24.02 (SD 55.69)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: effect size for the normalized gains on easier-to-guess questions between groups reveals
+      a weak positive effect (d = 0.308). ... Normalized gain easier-to-guess 42.53 (64.29) 24.02 (55.69)
+      ns
+    source_location: Findings; Table 7
+
+  - id: prepost-se
+    sample:
+      value: 29
+      unit: participants
+    comparison_ref: prepost-se-prompts
+    outcome:
+      construct: Python programming knowledge, all questions
+      source_language: post-test
+      measure: Researcher-made paper test, eight questions (six conceptual, two procedural), 15 minutes;
+        forms of comparable complexity before and after
+      scale: percent of marks
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after about an hour with the tutor, same session
+    result:
+      measure_type: cohens_d
+      estimate: 0.89
+      p_value: '.000'
+      statistic: Wilcoxon W = 379
+      descriptives: 65.22 (SD 15.31) to 77.91 (SD 13.26)
+      note: Change within one group from pre- to post-test, not a treatment effect.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Improvement on all questions W = 379, p = .000* W = 483, p =.002* Cohen’s d for all
+      questions d = .89 d = .55
+    source_location: Table 6
+
+  - id: prepost-no-se
+    sample:
+      value: 34
+      unit: participants
+    comparison_ref: prepost-no-se
+    outcome:
+      construct: Python programming knowledge, all questions
+      source_language: post-test
+      measure: Researcher-made paper test, eight questions (six conceptual, two procedural), 15 minutes;
+        forms of comparable complexity before and after
+      scale: percent of marks
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after about an hour with the tutor, same session
+    result:
+      measure_type: cohens_d
+      estimate: 0.55
+      p_value: '.002'
+      statistic: Wilcoxon W = 483
+      descriptives: 65.96 (SD 11.33) to 72.60 (SD 12.88)
+      note: Change within one group from pre- to post-test, not a treatment effect.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Improvement on all questions W = 379, p = .000* W = 483, p =.002* Cohen’s d for all
+      questions d = .89 d = .55
+    source_location: Table 6
+
+  - id: prepost-se-low-pk
+    sample:
+      value: 9
+      unit: participants
+    comparison_ref: prepost-se-lp
+    outcome:
+      construct: Python programming knowledge, all questions
+      source_language: post-test
+      measure: Researcher-made paper test, eight questions (six conceptual, two procedural), 15 minutes;
+        forms of comparable complexity before and after
+      scale: percent of marks
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after about an hour with the tutor, same session
+    result:
+      measure_type: cohens_d
+      estimate: 1.95
+      p_value: '.011'
+      statistic: Wilcoxon W = 44
+      descriptives: 48.09 (SD 7.16) to 73.40 (SD 16.90)
+      note: Change within one group from pre- to post-test, not a treatment effect. The group was chosen
+        for its extreme pre-test scores, and the authors note its small size.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Experimental LP (9) 48.09 (7.16) 73.40 (16.90) d = 1.95
+    source_location: Tables 8 and 9
+
+  - id: prepost-se-high-pk
+    sample:
+      value: 9
+      unit: participants
+    comparison_ref: prepost-se-hp
+    outcome:
+      construct: Python programming knowledge, all questions
+      source_language: post-test
+      measure: Researcher-made paper test, eight questions (six conceptual, two procedural), 15 minutes;
+        forms of comparable complexity before and after
+      scale: percent of marks
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after about an hour with the tutor, same session
+    result:
+      measure_type: cohens_d
+      estimate: -0.31
+      p_value: ns
+      descriptives: 83.22 (SD 5.26) to 79.71 (SD 15.01)
+      note: Change within one group from pre- to post-test, not a treatment effect. The group was chosen
+        for its extreme pre-test scores, and the authors note its small size.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: HP (9) 83.22 (5.26) 79.71 (15.01) d = −.31
+    source_location: Tables 8 and 9
+
+  - id: prepost-no-se-low-pk
+    sample:
+      value: 7
+      unit: participants
+    comparison_ref: prepost-no-se-lp
+    outcome:
+      construct: Python programming knowledge, all questions
+      source_language: post-test
+      measure: Researcher-made paper test, eight questions (six conceptual, two procedural), 15 minutes;
+        forms of comparable complexity before and after
+      scale: percent of marks
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after about an hour with the tutor, same session
+    result:
+      measure_type: cohens_d
+      estimate: 0.91
+      p_value: ns
+      descriptives: 50.01 (SD 6.74) to 61.64 (SD 16.81)
+      note: Change within one group from pre- to post-test, not a treatment effect. The group was chosen
+        for its extreme pre-test scores, and the authors note its small size.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Control LP (7) 50.01 (6.74) 61.64 (16.81) d = .91
+    source_location: Tables 8 and 11
+
+  - id: prepost-no-se-high-pk
+    sample:
+      value: 7
+      unit: participants
+    comparison_ref: prepost-no-se-hp
+    outcome:
+      construct: Python programming knowledge, all questions
+      source_language: post-test
+      measure: Researcher-made paper test, eight questions (six conceptual, two procedural), 15 minutes;
+        forms of comparable complexity before and after
+      scale: percent of marks
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after about an hour with the tutor, same session
+    result:
+      measure_type: cohens_d
+      estimate: 0.5
+      p_value: ns
+      descriptives: 79.79 (SD 4.88) to 82.77 (SD 6.85)
+      note: Change within one group from pre- to post-test, not a treatment effect. The group was chosen
+        for its extreme pre-test scores, and the authors note its small size.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: HP (7) 79.79 (4.88) 82.77 (6.85) d = .50
+    source_location: Tables 8 and 11
+
+  - id: ng-all-lp-vs-hp-se
+    sample:
+      value: 18
+      unit: participants
+    comparison_ref: lp-vs-hp-se
+    outcome:
+      construct: Python programming knowledge, all questions
+      source_language: normalized gain
+      measure: Researcher-made paper test, eight questions (six conceptual, two procedural), 15 minutes;
+        forms of comparable complexity before and after
+      scale: normalized gain in percent (gain over the room left to improve; over the pre-test score where
+        the gain was negative)
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: immediately after about an hour with the tutor, same session
+    result:
+      measure_type: other
+      statistic: Mann-Whitney U = 66
+      p_value: '.024'
+      descriptives: low prior knowledge 49.14 (SD 33.15) vs high 9.64 (SD 33.20)
+      interpretation: Low prior knowledge students gained more; without prompts the same comparison was
+        not significant (22.48 vs 19.58)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The authors name a ceiling effect for the high group as a possible explanation,
+      though they doubt it is the whole one.
+    source_quote: Normalized gain all questions 49.14 (33.15) 9.64 (33.20) U = 66, p =.024*
+    source_location: Table 9
+
+  - id: prompt-score-all-hp-vs-lp
+    sample:
+      value: 18
+      unit: participants
+    comparison_ref: hp-vs-lp-se
+    outcome:
+      construct: Correctness of answers to menu-based self-explanation prompts
+      source_language: SE all questions
+      measure: Answers to the menu-based prompts in the tutor (14 conceptual, 8 procedural; one attempt
+        each), marked like multiple-choice test questions
+      scale: percent of marks
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the hour of practice with the tutor
+    result:
+      measure_type: other
+      statistic: Mann-Whitney U = 11
+      p_value: '.008'
+      descriptives: high 73.83 (SD 10.05) vs low 56.68 (SD 14.36)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: SE all questions 56.68 (14.36) 73.83 (10.05) U = 11, p =.008*
+    source_location: Table 10
+
+  - id: prompt-score-conceptual-hp-vs-lp
+    sample:
+      value: 18
+      unit: participants
+    comparison_ref: hp-vs-lp-se
+    outcome:
+      construct: Correctness of answers to menu-based self-explanation prompts
+      source_language: SE conceptual questions
+      measure: Answers to the menu-based prompts in the tutor (14 conceptual, 8 procedural; one attempt
+        each), marked like multiple-choice test questions
+      scale: percent of marks
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the hour of practice with the tutor
+    result:
+      measure_type: other
+      statistic: Mann-Whitney U = 13
+      p_value: '.014'
+      descriptives: high 76.04 (SD 11.02) vs low 59.28 (SD 13.46)
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: SE conceptual questions 59.28 (13.46) 76.04 (11.02) U = 13, p =. 014*
+    source_location: Table 10
+
+  - id: prompt-score-procedural-hp-vs-lp
+    sample:
+      value: 18
+      unit: participants
+    comparison_ref: hp-vs-lp-se
+    outcome:
+      construct: Correctness of answers to menu-based self-explanation prompts
+      source_language: SE procedural questions
+      measure: Answers to the menu-based prompts in the tutor (14 conceptual, 8 procedural; one attempt
+        each), marked like multiple-choice test questions
+      scale: percent of marks
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the hour of practice with the tutor
+    result:
+      measure_type: other
+      statistic: Mann-Whitney U = 19
+      p_value: '.063'
+      descriptives: high 69.79 (SD 15.07) vs low 50.95 (SD 20.46)
+      interpretation: Not statistically significant
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: SE procedural questions 50.95 (20.46) 69.79 (15.07) U = 19, p =.063
+    source_location: Table 10
+
+  - id: problems-completed-between
+    sample:
+      value: 63
+      unit: participants
+    comparison_ref: se-vs-no-se
+    outcome:
+      construct: Practice problems completed
+      source_language: completed 13.2 problems
+      measure: Problems finished in the tutor, of 15
+      scale: number of problems
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: during the hour of practice with the tutor
+    result:
+      measure_type: other
+      statistic: Mann-Whitney U = 701.5
+      p_value: '.001'
+      descriptives: with prompts 13.2 (SD 1.9) vs without 14.4 (SD 1.5)
+      note: Total time with the tutor did not differ significantly (48 against 42 minutes).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: the experimental group participants completed 13.2 problems (sd = 1.9), which was significantly
+      less (U = 701.5, p = .001) than the control group (14.4 problems, sd = 1.5).
+    source_location: Findings
+
+not_yet_extracted:
+  - 'Tables 6, 7, 9 and 11: pre- and post-test scores by question type for each group and prior knowledge
+    subgroup'
+  - Mean time per problem by group (4 against 3.22 minutes, U = 340, p = .035)

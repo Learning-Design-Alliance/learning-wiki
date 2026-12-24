@@ -41,6 +41,22 @@ Randomised, observer-blinded non-inferiority trial: 30 novices randomised to dya
 
 > "Dyad training was found to be non‐inferior to single‐student training: transfer test OSAUS scores were significantly higher than the pre‐specified non‐inferiority margin (delta score 7.8%, 95% confidence interval −3.8–19.6%; p = 0.04)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Can learners practise a professional skill in pairs without performing worse on their own later?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **7 distinct studies** (6 causal, 1 review), `q3`–`q4`, 3 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Tolsgaard MG 2015](https://doi.org/10.1111/medu.12624) | q3 · causal · r2 | i? | this claim; [More dyad than single-practice trainees achieved OSAUS scores above the pass/fail standard](dyad-higher-transfer-pass-rate.md) (supports) |
+| [Tolsgaard MG 2013](https://doi.org/10.1007/s11606-013-2378-4) | q3 · causal · r2 | i2 | [Dyad practice yields higher patient-encounter performance test scores than single practice](dyad-training-higher-patient-encounter-performance.md) (supports) |
+| [Vieira Lais Meirelles Nicoliello 2022](https://doi.org/10.36416/1806-3756/e20210361) | q3 · review · r2 | i? | [Paired and individual bronchoscopy simulation training show no difference in effectiveness](dyad-versus-individual-simulation-training-null.md) (supports) |
+| [Abbott Eduardo F. 2021](https://doi.org/10.1186/s12909-021-02786-6) | q3 · causal · r2 | i? | [On day 4 individual reassessment, dyad-trained students perform similarly to individual-tr](day4-equivalent-performance-individual-tp-advantage.md) (qualifies) |
+| [Noerholk LM 2022](https://doi.org/10.1111/medu.14791) | q4 · causal · r2 | i2 | [Group size (one to four trainees) did not significantly affect transfer test performance o](group-size-no-effect-skills-transfer.md) (supports) |
+| [Cizmic Amila 2025](https://doi.org/10.1007/s00464-025-11701-9) | q3 · causal · r2 | i? | [Pair-trained students achieved higher BOSATS scores than solo-trained students after the s](pair-training-higher-bosats-scores.md) (supports) |
+| [Sailer 2022](https://doi.org/10.1016/j.learninstruc.2022.101620) | q3 · causal · r? | i2 | [Pre-service teachers who worked in dyads with static expert-solution feedback diagnosed le](individual-versus-dyad-simulation-collaboration.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -43,8 +43,9 @@ Comparison of intact recitation sections in one algebra-based course: 93 evening
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reflection interventions in higher education have a medium positive average effect on learning that varies with duration, peer interaction and the reflective activity used](reflective-practice-evidence-mixed-in-professional-education.md) — the general claim this finding bears on, with the studies behind it
 - [Course outcomes between the daytime and evening sections showed a significant midterm difference only in the peer-reflection year, with no significant final-exam difference in either year](pr-versus-traditional-section-exam-outcomes-mixed.md) — related
 - [Across both groups, students who drew more diagrams or did more scratch work performed better on the final exam and improved more from midterm to final](diagram-scratch-work-correlates-with-exam-performance.md) — related
 - [Replacing weekly recitation quizzes with peer reflection activities did not adversely affect the PR group's exam performance](peer-reflection-without-quizzes-not-harmful.md) — related

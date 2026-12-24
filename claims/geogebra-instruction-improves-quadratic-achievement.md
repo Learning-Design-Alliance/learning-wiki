@@ -82,8 +82,9 @@ Frequency distribution of post-test results for the two groups (Figure 5) showed
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students whose teachers were trained to teach geometry with dynamic geometry software scored higher on a geometry test than students of teachers given equal training without technology, with a larger effect in regular-level classes](dg-approach-raises-student-geometry-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Experimental-group students outperformed control-group students on all three quadratic-function conceptual outcomes of the post-test](geogebra-improves-quadratic-conceptual-outcomes.md) — related
 - [GeoGebra instruction with guided discovery worksheets produced significantly higher quadratic functions achievement than textbook-based instruction in a randomized pretest-posttest experiment](geogebra-guided-discovery-quadratic-achievement-gain.md) — related
 - [Students taught with GeoGebra-integrated instruction reported high motivation and positive perceptions toward learning quadratic functions](geogebra-instruction-raises-quadratic-motivation.md) — related

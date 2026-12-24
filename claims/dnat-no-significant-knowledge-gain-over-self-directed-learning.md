@@ -62,9 +62,10 @@ Intention-to-treat analysis including all 997 randomised doctors, with missing T
 
 ## Discussion
 
-
 ## Related Claims
-- [Computer-based EBM teaching produces knowledge gains equivalent to lecture-based teaching in postgraduate doctors](computer-based-ebm-teaching-equivalent-knowledge-gains.md) — related
+
+- [More interactive digital education interventions mostly show no advantage over less interactive forms, with attrition and low usage challenging low-interactivity interventions](interactivity-digital-education-guidelines-mixed.md) — the general claim this finding bears on, with the studies behind it
+- [A small trial found no significant difference in knowledge gains between computer-based and lecture-based teaching of evidence-based medicine for foundation year one doctors](computer-based-ebm-teaching-equivalent-knowledge-gains.md) — related
 - [The intervention group accessed fewer learning modules than the control group while achieving a similar level of knowledge improvement](dnat-fewer-modules-similar-knowledge-gain.md) — related
 - [Both groups were satisfied with the usability and usefulness of the learning materials, and 76.8% of the intervention group found combining DNAT recommendations with reading materials useful](dnat-acceptable-and-useful-to-learners.md) — related
 - [Language was the only significant covariate, with German participants scoring lower at baseline but improving by an equivalent amount during the study](language-significant-covariate-knowledge-scores.md) — related

@@ -43,8 +43,9 @@ Independent-samples t-test comparing post-test scores of the DA experimental gro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [G-DA instruction improved L2 writing performance: the experimental group outperformed the control group on the posttest](gda-outperformed-control-writing-posttest.md) — the general claim this finding bears on, with the studies behind it
 - [The dynamic assessment group showed a statistically significant pretest-to-posttest gain in reading comprehension with a large effect size](da-group-significant-pretest-posttest-gain-reading.md) — related
 - [Reciprocal teaching improves reading comprehension of intermediate Iranian EFL learners more than conventional reading instruction](rtp-improves-reading-comprehension-iranian-efl.md) — related
 - [Iranian undergraduate EFL students who performed sight translation exercises during reading instruction scored significantly differently on a TOLIMO reading posttest than control students, which the author interprets as the experimental group outperforming the control group](sight-translation-exercises-improve-reading-comprehension-iranian-efl.md) — related

@@ -43,7 +43,8 @@ Multivariable linear regression on final quiz scores among training participants
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Overall student engagement is positively correlated with academic achievement (r = .269)](overall-engagement-achievement-r269.md) — the general claim this finding bears on, with the studies behind it
 - [In a voluntary online auscultation course, answering more in-class prompts was associated with higher final quiz scores after adjustment](in-class-engagement-predicts-final-scores.md) — related
 - [Female gender, administrative position and lecture attendance independently predict adequate enteral nutrition knowledge](independent-factors-adequate-en-knowledge.md) — related

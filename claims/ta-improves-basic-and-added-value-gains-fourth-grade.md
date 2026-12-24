@@ -46,8 +46,9 @@ A 2-year quasi-experiment with seven fourth-grade classrooms (four Kit+TA classe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Kit+TA students spontaneously transferred the TA's hierarchical spatial organization to open-ended post-test answers, unlike Kit-Only students](ta-transfer-spatial-hierarchy-organization.md) — a narrower finding that bears on this claim
 - [The treatment-by-time interaction was significant, and results replicated across both yearly cohorts for both measures](ta-time-treatment-interaction-replicated.md) — a narrower finding that bears on this claim
 - [Before instruction, control students started significantly higher on basic-value measures, yet were overtaken after instruction](control-started-higher-basic-value.md) — a narrower finding that bears on this claim

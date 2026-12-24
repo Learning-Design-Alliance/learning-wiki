@@ -43,8 +43,9 @@ Post hoc comparison at retention: "no significant difference between the process
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Process goals lead to better skill acquisition for novices than outcome goals.](process-goals-outperform-outcome-goals-for-novices.md) — the general claim this finding bears on, with the studies behind it
 - [Smart Goal Setting Groups Differ From Control Retention Soccer Pass Novices](smart-goal-setting-groups-differ-from-control-retention-soccer-pass-novices.md)
 - [Combining process and outcome goals did not significantly outperform any single goal type when novices learned a soccer pass](multiple-goals-not-significantly-better-than-single-goal-types-soccer-pass-novices.md) — related
 - [SMART goal setting did not significantly change how much novices improved at a soccer pass during practice compared with practice without goals](smart-goal-setting-no-group-by-phase-effect-acquisition-soccer-pass-novices.md) — related

@@ -43,8 +43,9 @@ Two-treatment pretest-posttest study of 262 students, assigned by country and no
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Undergraduates taught the seasons with visualizations in a digital planetarium gained more on quizzes than those shown the same visualizations on a classroom screen, though they started from lower scores](planetarium-seasons-larger-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Neither treatment produces clear learning gains on questions about the observer's position on the spherical Earth](no-gain-observer-position-questions.md) — possibly the same claim (merge candidate)
 - [Students who added a planetarium visit gained most on the daily motion of stars, while students taught only at school gained on annual star trails](per-question-gain-differences-daily-vs-annual-star-motion.md) — related
 - [The direction of Sun-versus-star learning gains reverses between the school-only and school-plus-planetarium groups](reversed-sun-star-gain-pattern-between-groups.md) — related

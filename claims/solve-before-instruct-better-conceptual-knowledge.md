@@ -63,8 +63,9 @@ F(1, 152) = 3.97, p = .048, g2p = .03, respectively."
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PS-I effects vary by grade level: slightly negative for 2nd–5th graders (g = −0.09) and positive for older groups, though not rising steadily](psi-effect-increases-with-grade-level.md) — the general claim this finding bears on, with the studies behind it
 - [Exploration before instruction led children to gauge their competence more accurately, with ratings predicting retention only in the solve-instruct group](exploration-accurate-competence-gauging.md) — related
 - [Children who explored before instruction solved intervention problems less accurately and used poorer strategies than instructed-first children](exploration-lower-intervention-accuracy.md) — reports the opposite
 - [Exploration before instruction increased variety of incorrect strategies and improved encoding of problem structure at midtest](exploration-strategy-variability-encoding.md) — related

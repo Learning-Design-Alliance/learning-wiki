@@ -66,4 +66,4 @@ Post-hoc contrast on Experiment 1 inference ratings showed "no significant diffe
 ## Related Claims
 - [Both truth sandwich and bottom-loaded refutation corrections reduced belief in cancer misinformation relative to no correction](corrections-reduce-belief-in-cancer-misinformation.md) — related
 - [No belief difference between truth sandwich and bottom-loaded refutation immediately or after a two-week delay](no-format-difference-belief-after-delay.md) — related
-- [Truth sandwich and bottom-loaded refutation produced equivalent belief reduction immediately after correction](no-belief-difference-truth-sandwich-vs-refutation-immediate.md) — possibly the same claim (merge candidate)
+- [Belief immediately after correction did not differ between truth sandwiches and bottom-loaded refutations, with Bayesian evidence supporting no difference](no-belief-difference-truth-sandwich-vs-refutation-immediate.md) — possibly the same claim (merge candidate)

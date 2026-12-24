@@ -62,10 +62,11 @@ Follow-up correlation within the same MCA: the AE subscale was the highest-perfo
 
 ## Discussion
 
-
 ## Learner Variables
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — predictor: learners reporting different styles differed here; not a test of matching instruction to style
 
 ## Related Claims
+
+- [In one study reported by a review, personality scores of students with different Kolb styles contradicted what the theory predicts](kolb-inventory-limited-validity-career-and-personality.md) — the general claim this finding bears on, with the studies behind it
 - [Experiential learning and direct instruction produce no statistically significant difference in secondary agriculture students' ARCS motivation](experiential-vs-direct-instruction-no-motivation-difference.md) — related
 - [Successful-intelligence performance measures, as a system, are not related to student motivation](performance-measures-not-related-to-motivation.md) — related

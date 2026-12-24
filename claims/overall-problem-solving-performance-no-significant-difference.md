@@ -43,11 +43,12 @@ T-test on total problem-solving performance (maximum 31 credits) in the 40-min p
 
 ## Discussion
 
-
 ## Learner Variables
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — the general claim this finding bears on, with the studies behind it
 - [DI-PS significantly outperformed PS-DI on the two supplier-reasoning problem-solving criteria (d = .60 and d = .64)](di-ps-outperforms-ps-di-supplier-reasoning-criteria.md) — related
 - [Log-based behaviours predicted problem-solving performance in the DI-PS group but hardly explained knowledge acquisition in either group](log-behaviours-predict-performance-not-knowledge.md) — related
 - [PS-DI learners reported higher intrinsic in-scenario cognitive load during problem solving (d = .53)](ps-di-higher-intrinsic-in-scenario-cognitive-load.md) — related

@@ -44,8 +44,9 @@ Repeated-measures model over T2 and T3 in the field experiment showed the follow
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Immediate task success does not establish learning that persists without AI support](immediate-performance-not-evidence-of-independent-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Knowledge-graph-driven adaptive training improves training self-efficacy, knowledge, and transfer intention relative to uniform training in a workplace field experiment](adaptive-training-improves-workplace-outcomes.md) — related
 - [Most individual ABCDE skills are maintained at follow-up, while seven skills decline significantly from post-course but stay above pre-course levels](most-abcde-skills-maintained-seven-decline.md) — related
 - [Learning advantages of AI-assisted peer teaching persist at 3-month follow-up](ai-assisted-peer-teaching-retention-3-month.md) — related

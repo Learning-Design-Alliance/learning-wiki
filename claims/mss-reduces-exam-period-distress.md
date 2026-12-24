@@ -41,6 +41,18 @@ Primary intention-to-treat outcome of a pragmatic randomised controlled trial at
 
 > "In standardised terms, this difference is an average of 0·44 SDs (95% CI 0·60–0·29; p<0·0001)—a moderate effect size (appendix p 14)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a mindfulness course lower university students' stress?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 quant-synthesis), `q3`–`q4`, 3 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Galante Julieta 2018](<https://doi.org/10.1016/s2468-2667(17)30231-1>) | q4 · causal · r3 | i2; i? | this claim; [MSS participants were a third less likely to be in the clinical range of distress during t](mss-reduces-clinical-range-distress-nnt-six.md) (supports) |
+| Modrego-Alarcón 2019 | q3 · causal · r2 | i2 | [A 6-week mindfulness-based programme reduces perceived stress in university students more ](mbp-reduces-stress-university-students-posttreatment.md) (supports) |
+| [Madigan 2024](https://doi.org/10.1007/s10212-023-00731-3) | q3 · quant-synthesis · r3 | i1 | [Mindfulness-based stress reduction interventions reduce at least one burnout symptom in ha](mindfulness-mbsr-reduces-student-burnout-symptoms.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: The abstract prints the exam-period adjusted mean difference as -0.14 (p=0.001); Table 3 and the Results give -0.25 for that outcome and -0.14 for post-intervention. The wiki claims use neither figure.
 

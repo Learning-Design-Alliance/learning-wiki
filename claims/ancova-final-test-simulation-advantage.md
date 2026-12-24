@@ -43,8 +43,9 @@ ANCOVA on final test scores of 55 prospective teachers with pre-test as covariat
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Eighth graders taught conductivity and electrolysis with simulations and physical models scored higher than traditionally taught classes (d = 0.45)](simulations-boost-achievement-conductivity-electrolysis.md) — the general claim this finding bears on, with the studies behind it
 - [Simulation-based probability teaching significantly improved experimental-group prospective teachers' test scores from pre-test to final test](simulation-group-prepost-gain.md) — related
 - [Playing a web-based simulation game produces significantly higher deep-learning strategy use than no-game conventional teaching, controlling for pre-game strategy use](simulation-game-increases-deep-learning-strategy.md) — related
 - [Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness](context-based-ecosystem-design-higher-achievement.md) — related

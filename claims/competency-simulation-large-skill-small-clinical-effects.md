@@ -44,8 +44,9 @@ Pooled analysis by Kirkpatrick outcome level across the 12 competency-versus-non
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A meta-analysis of 12 medical simulation studies found proficiency-based progression training reduces procedural errors by 60%, procedure time by 15%, and increases correctly executed steps by 47% versus conventional simulation](pbp-meta-analysis-errors-time-steps.md) — the general claim this finding bears on, with the studies behind it
 - [Competency-based simulation training outperforms noncompetency-based simulation for procedural skill outcomes in health professionals (moderate pooled effect)](competency-simulation-beats-noncompetency-procedural-skills.md) — a broader claim this one bears on
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — related
 - [Training-time ratio moderates the competency-based simulation advantage: large effects when competency training takes less time, non-significant when it takes more](time-ratio-moderates-competency-simulation-effect.md) — related

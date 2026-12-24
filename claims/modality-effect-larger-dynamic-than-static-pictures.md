@@ -62,8 +62,9 @@ The between-levels test in the same meta-analysis: "the modality effect is signi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — the general claim this finding bears on, with the studies behind it
 - [Spoken Over Printed Text With Pictures Small Effect 86 Comparisons](spoken-over-printed-text-with-pictures-small-effect-86-comparisons.md)
 - [Animation outperforms static pictures for learning about a biological process with spoken narration](animation-outperforms-static-pictures-photosynthesis.md) — related
 - [Animation produces a small overall learning advantage over static graphics in multimedia instruction](animation-small-overall-advantage-over-static-graphics.md) — a broader claim this one bears on

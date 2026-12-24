@@ -84,7 +84,7 @@ Lectures can efficiently build foundational knowledge when content is well-organ
 - [Students most frequently reported attending lectures for examination preparation and easier understanding, whereas staff emphasized structured presentation and classroom discussions](../claims/students-attend-lectures-exam-preparation-staff-structured-presentation.md) [~W]
 
 ## The evidence by question
-- *Does replacing part of lecture with active learning raise exam scores and pass rates?* [Active Learning Improves Exam Performance](../claims/active-learning-improves-exam-performance.md) [+S]
+- *Does replacing part of lecture with active learning raise exam scores and pass rates?* [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](../claims/active-learning-improves-exam-performance.md) [+S]
 - *Does class time spent with learners talking, explaining and discussing, rather than listening, change what they think about and understand, and does more talk alone do it?* [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](../claims/discussion-promotes-more-active-thought-than-lecture.md) [~M]
 - *Does breaking a continuous presentation into segments improve learning over presenting it whole?* [Segmenting Improves Multimedia Learning](../claims/segmenting-improves-multimedia-learning.md) [+M]
 

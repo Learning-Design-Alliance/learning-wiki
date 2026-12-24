@@ -43,8 +43,9 @@ A 2 (Test Moment) x 2 (Context) x 2 (Training) mixed ANOVA on proportion correct
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Direct CT instruction combined with modeling, coaching, and discussion yields more consistent CT improvement than implicit teaching strategies](direct-ct-instruction-outperforms-implicit-strategies.md) — the general claim this finding bears on, with the studies behind it
 - [Fundamental-attribution-error training effects did not transfer to independent out-context posttests](fae-training-no-transfer.md) — related
 - [Critical-reflective thinking training reduces the tendency to commit the fundamental attribution error on in-context measurements during murder case two](training-reduces-fae-in-context.md) — related
 - [Contrasting examples, correct examples, erroneous examples, and practice problems produced no differences in learning gains or transfer of unbiased-reasoning skills](no-condition-differences-ct-practice-formats.md) — related

@@ -43,8 +43,9 @@ End-of-course 10-item self-designed five-point Likert satisfaction questionnaire
 
 ## Discussion
 
-
 ## Related Claims
-- [TBL is associated with higher satisfaction, positive attitudes and motivation versus lecture, but preferences are mixed](tbl-feeling-of-learning-satisfaction-mixed.md) — a broader claim this one bears on
+
+- [Flipped-classroom students reported more burden and pressure and spent more preparation time than lecture-based students](flipped-classroom-burden-pressure-preparation-time.md) — the general claim this finding bears on, with the studies behind it
+- [Reviews mostly report positive attitudes to team-based learning compared with lectures, but preferences are mixed and some students object to the workload](tbl-feeling-of-learning-satisfaction-mixed.md) — a broader claim this one bears on
 - [Student satisfaction was significantly lower in the flipped classroom group than in the lecture group on course content, learning, prepared content, and total satisfaction](flipped-classroom-lower-satisfaction-than-lecture.md) — related
 - [Teachers reported a higher class-preparation workload under TBL but a more active classroom atmosphere and positive attitudes toward TBL](tbl-teacher-workload-and-attitudes.md) — related

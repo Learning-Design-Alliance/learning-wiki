@@ -60,6 +60,19 @@ Hierarchical regression entering standardized test scores in step one and off-ta
 
 > "off-task activity accounted for an additional 4.8% of the variance in exam score, p = 0.02"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners who use a device for other things during class learn less?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **4 distinct studies** (4 associational), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Day Alison J. 2021](https://doi.org/10.1371/journal.pone.0251792) | q2 / q3 · associational · r2 | i? | this claim; [Off-task laptop time and slide-viewing time are related to exam scores to a similarly smal](laptop-cost-benefit-ratio-depends-on-student.md) (qualifies) |
+| [Wammes J.D. 2019](https://doi.org/10.1016/j.compedu.2018.12.007) | q2 / q3 · associational · r1 | i?; i2; i0 | [Media multitasking during probed slides predicts lower quiz accuracy in multilevel analysi](slide-based-multitasking-lower-accuracy.md) (supports); [Media multitasking, but not mind wandering, is negatively associated with quiz performance](media-multitasking-negative-quiz-performance.md) (supports) |
+| [Ochs 2024](https://doi.org/10.1038/s41598-023-50962-z) | q2 · associational · r2 | i? | [Digital off-task activities mediate the negative association between joining a hybrid clas](digital-offtask-mediation-online-learning.md) (supports) |
+| [W.A. van der Schuur 2020](https://doi.org/10.1177/1461444819861956) | q3 · associational · r2 | i? | [Academic-media multitasking shows no direct long-term relationship with subsequent academi](no-long-term-direct-effect-media-multitasking-achievement.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Short-term studies report sit-to-stand desks reduce sitting time without harming academic performance, with mixed evidence on engagement and attention
-description: Short-term studies report sit-to-stand desks reduce sitting time without harming academic performance, with mixed evidence on engagement and attention
+title: "Short-term studies of standing desks report mixed effects on pupils' engagement and attention"
+description: "Short-term studies of standing desks report mixed effects on pupils' engagement and attention"
 id: short-term-standing-desk-benefits-mixed-engagement-evidence
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Short-term studies report sit-to-stand desks reduce sitting time without harming academic performance, with mixed evidence on engagement and attention
+# Short-term studies of standing desks report mixed effects on pupils' engagement and attention
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q2`
@@ -40,6 +40,19 @@ van Delden A. (Lex) E. Q., Band Guido P. H., Slaets Joris P. J. (2020). A good b
 The protocol's background and discussion narrate prior short-term studies: Dornhecker et al. observed greater academic engagement among students with stand-promoting desks, Blake et al. reported positive teacher-rated attention effects in grade one, while Koepp et al. "did not find a significant difference in teacher reported concentration" between desk types in sixth graders.
 
 > "However, Koepp et al. did not find a significant difference in teacher reported concentration between sixth graders that used desks that promote standing and those that used regular desks [31]."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do standing desks help or harm pupils' attention and schoolwork?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (2 causal, 1 design, 1 review), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [van Delden A. (Lex) E. Q. 2020](https://doi.org/10.1186/s12889-019-8135-9) | q2 · design · r1 | i? | this claim |
+| [Silva Danilo R. 2022](https://doi.org/10.1038/s41598-022-18248-y) | q3 · causal · r1 | i? | [A 16-week classroom standing desk intervention did not improve cognitive performance or ac](standing-desk-16wk-no-cognitive-academic-advantage.md) (supports); [Non-verbal fluid intelligence (Raven matrices) declined in the standing desk intervention ](raven-matrices-declined-intervention-group.md) (counts against) |
+| [Wick Katharina 2018](https://doi.org/10.3390/ijerph15020356) | q2 · causal · r1 | i? | [Standing desk use shows no meaningful group or group × time effects on inhibitory control ](standing-desks-no-flanker-effect.md) (supports) |
+| [Guirado Terry 2021](https://doi.org/10.3390/ijerph18062828) | q2 · review · r3 | i? | [Standing desks are associated with higher academic engagement in primary-school classrooms](standing-desks-higher-academic-engagement.md) (supports) |
+<!-- synthesis:end -->
 
 ## Discussion
 

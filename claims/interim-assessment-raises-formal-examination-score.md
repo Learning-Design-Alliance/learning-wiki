@@ -43,8 +43,9 @@ Randomized controlled trial with 404 second-year students analyzed, randomized a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom testing (quizzing) significantly boosts student academic achievement to a medium extent (g = 0.499).](classroom-quizzing-medium-effect-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [The interim assessment benefit did not differ by gender or study discipline, though females and medical students scored higher overall](interim-assessment-effect-uniform-across-subgroups.md) — related
 - [The interim assessment benefit was largest on formal examination questions related to the assessed topic (0.47 points on tumour pathology)](interim-assessment-topic-specific-subscore-gain.md) — related
 - [A second interim assessment taken within the same session adds no measurable benefit over a single interim assessment](second-interim-assessment-no-added-value.md) — related

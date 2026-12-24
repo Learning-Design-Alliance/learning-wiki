@@ -41,6 +41,18 @@ Study 1 correlational analysis of 255 grade 7 students who completed a computer 
 
 > "The correlation coefficient between overlaps and score on Qin was r = 0.25, p <.001, between scores on Qin and Unit 3 was r = 0.58, p <.001, and most interestingly, correlation coefficient between overlaps and score on Unit 3 was r = 0.37, p <.001."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners whose knowledge is organised more like an expert's score higher on tests?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 associational), `q2`, 2 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Chen 2025](https://doi.org/10.1007/s11423-025-10536-4) | q2 · associational · r1 | i2 | this claim |
+| [Radu Emanuil Petruse 2026](https://doi.org/10.3390/su182412535) | q2 · causal · r2 | i1 | [Multiple-choice scores were only weakly to moderately correlated with students' structural](mc-scores-weakly-correlate-structural-knowledge.md) (qualifies) |
+| [Hoskins Tyler D. 2017](https://doi.org/10.1187/cbe.17-01-0004) | q2 · causal · r1 | i? | [Changes in study habits and outline/concept map quality were only weakly and inconsistentl](weak-inconsistent-predictors-of-exam-gains.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

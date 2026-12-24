@@ -81,8 +81,9 @@ The review's countermeasures, citing Barry et al. (2000), recommend that "partne
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL implementation challenges include increased workload, larger-than-recommended group sizes, and need for specialized training (review-reported)](pbl-implementation-challenges-workload-group-size.md) — the general claim this finding bears on, with the studies behind it
 - [Pbl Cultivates Legal Practice Competencies](pbl-cultivates-legal-practice-competencies.md)
 - [Perceived barriers to change shift over time: lack of resources dominates at 4 months but at 12–18 months resistance from peers and lack of senior support dominate](safe-ob-barriers-catalysts-shift-over-time.md) — related
 - [Institutional barriers — inadequate training in innovative pedagogies, high course loads, resistance to change, and lacking resources — impede pedagogical modeling in Ghanaian teacher education](institutional-barriers-pedagogical-modeling-ghana.md) — related

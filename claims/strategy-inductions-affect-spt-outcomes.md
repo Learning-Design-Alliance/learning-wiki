@@ -48,7 +48,7 @@ The review reports Galinsky and Moskowitz's (2000) experiment assigning particip
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Building Empathy Improves Intergroup Attitudes](building-empathy-improves-intergroup-attitudes.md) — related
+- [Inducing empathy or teaching perspective-taking improves self-reported attitudes toward outgroups in several experiments, though publication bias and mostly light-touch tests leave the usual size of the effect uncertain](building-empathy-improves-intergroup-attitudes.md) — related
 - [Longer exposure to an SPT target showed a non-significant trend toward greater accuracy](target-exposure-duration-accuracy-trend.md) — related
 - [Motivation generally increases SPT accuracy, but some goals can motivate inaccuracy](motivation-affects-spt-accuracy-with-exceptions.md) — related
 - [Cognitive style shows a weak, measure-dependent relationship with SPT accuracy](cognitive-style-weak-spt-accuracy-relation.md) — related

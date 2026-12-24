@@ -103,6 +103,22 @@ Randomised crossover with 162 second-year medical students at one US school, in 
 
 > "For the hypertension case, the average proportion of correct questions for the SIM intervention was 83% compared to 70% for the PBL intervention (OR = 3.1, 95% CI [1.3, 7.2], p=0.009)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a simulation teach more than discussing the same cases or problems?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **7 distinct studies** (7 causal), `q2`–`q3`, 3 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Newell 2008 | q3 · causal · r2 | i? | this claim; [The participatory simulation group showed significantly larger overall (combined knowledge](simulation-larger-overall-il-gains.md) (supports); [Seventh and eighth graders taught by problem-based learning gained more content knowledge ](problem-based-larger-knowledge-gains.md) (counts against) |
+| [Ma et al. 2024](https://doi.org/10.2147/jmdh.s440333) | q3 · causal · r2 | i3 · large effect on specific clinical performance, d = 0.84767 | this claim |
+| [Moliterno et al. 2024](https://doi.org/10.1016/j.jped.2024.03.007) | q2 · causal · r1 | i3 · large effects on the performance checklist, Hedges g 1.15 to 2.20; i3 | this claim; [High-fidelity simulation outperformed case-based discussion on simulation checklist perfor](hfs-beats-cbd-simulation-checklist-large-effects.md) (supports) |
+| [Larsen et al. 2020](https://doi.org/10.15694/mep.2020.000172.1) | q3 · causal · r2 | i2 · medium effect, odds ratios 3.1 and 2.6 (about d = 0.62 and 0.53, calculated from the odds ratios; the article prints no d) | this claim |
+| [Couto Thomaz Bittencourt I 2015](<https://doi.org/10.6061/clinics/2015(06)02>) | q3 · causal · r1 | i? | [As a single intervention, high-fidelity simulation is not significantly different from cas](simulation-vs-case-discussion-no-knowledge-difference.md) (counts against) |
+| [Coolen et al. 2012](https://doi.org/10.1155/2012/709569) | q3 · causal · r2 | i? | [Seventh and eighth graders taught by problem-based learning gained more content knowledge ](problem-based-larger-knowledge-gains.md) (counts against) |
+| [Kerr Brendan 2013](https://doi.org/10.3402/meo.v18i0.21312) | q2 · causal · r1 | i? | [Post-workshop knowledge scores did not differ significantly between simulation-based and t](simulation-vs-traditional-cme-no-knowledge-difference.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 The original study is with grade 7 and 8 students learning to solve information problems; the independent studies are with nursing and medical students. Two of them also found simulation ahead on performance (Ma et al. 2024; Moliterno et al. 2024), but both tested students on simulated patients, which favours those who trained that way. On knowledge the picture differs: the problem-based group gained more in the original study, neither group did in Moliterno et al. 2024, and simulation came out ahead in Larsen et al. 2020. A small randomised trial that found no significant advantage for simulation over problem-based discussion (Wenk et al. 2008) could not be read in full and is not counted here.
@@ -114,7 +130,7 @@ The original study is with grade 7 and 8 students learning to solve information 
 - [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — the general claim this finding bears on, with the studies behind it
 
 - [Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies](pbl-null-basic-knowledge-positive-transfer.md) — the general claim this finding bears on, with the studies behind it
-- [In one study of seventh and eighth graders, a problem-based group gained significantly more content knowledge than a simulation group, which made no knowledge gains](problem-based-larger-knowledge-gains.md) — related
+- [Seventh and eighth graders taught by problem-based learning gained more content knowledge than a simulation group in one study, while a trial with medical students found no significant difference](problem-based-larger-knowledge-gains.md) — related
 - [The participatory simulation group showed significantly larger overall (combined knowledge and application) gains than the problem-based group after four weeks](simulation-larger-overall-il-gains.md) — related
 - [High-fidelity simulation outperformed case-based discussion on simulation checklist performance in clinical reasoning, communication, attitude, and leadership, with large effect sizes](hfs-beats-cbd-simulation-checklist-large-effects.md) — the checklist result of Moliterno et al. 2024
 - [Both high-fidelity simulation and case-based discussion increased theoretical knowledge scores, with no significant difference between groups](hfs-cbd-equal-knowledge-gains.md) — the knowledge result of Moliterno et al. 2024

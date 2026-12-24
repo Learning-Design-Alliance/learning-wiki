@@ -42,6 +42,20 @@ Systematic review following PRISMA of 14 studies (13 articles) selected from 285
 
 > "The review shows that in 12 out of the 14 studies, across educational levels, cognitive benefits emerge in terms of directed attention restoration from mental fatigue due to contact with nature."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do green views or time in natural surroundings help learners concentrate?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 review, 1 causal), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Lucia Mason 2022](https://doi.org/10.1007/s10648-021-09631-8) | q3 · review · r3 | i?; i2 | this claim; [In secondary school students, breaks with green views or walks in larger green spaces impr](green-exposure-secondary-school-attention.md) (supports) |
+| [Kuo M 2019](https://doi.org/10.3389/fpsyg.2019.00305) | q2 · review · r2 | i? | [In secondary school students, breaks with green views or walks in larger green spaces impr](green-exposure-secondary-school-attention.md) (supports) |
+| Perez 2024 | q2 · review · r1 | i? | [Research reviewed in a WestEd brief links natural light to better mood, concentration and ](daylight-green-views-benefit-students.md) (supports) |
+| Digital Promise and the Institute for Applied Neuroscience 2019 | q2 · review · r2 | i? | [Physical environment elements — sunlight, nature views, temperature, and lighting — affect](physical-environment-affects-learning.md) (supports) |
+| [Mygind Lærke 2018](https://doi.org/10.3390/ijerph15061098) | q2 · causal · r1 | i? | [Cognitive performance on the d2 test does not differ between natural and classroom environ](no-cognitive-performance-difference-natural-classroom-d2.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -47,4 +47,4 @@ The authors' concluding interpretation of the pre-test results across the six co
 ## Related Claims
 - [Repeating a mechanics course does not change students' most frequent Newtonian-mechanics misconceptions: first-attempt and third-or-more-attempt students show similar dominant incorrect answers](course-repetition-no-change-fci-misconceptions.md) — related
 - [Naive science ideas are extremely persistent and probably never disappear even after extensive training such as a Ph.D. in physics, so conceptual change as replacement may never truly be achieved](naive-ideas-persist-phd-conceptual-change-replacement-questioned.md) — a broader claim this one bears on
-- [Alternative conceptions persist alongside scientific conceptions and resist change even after instruction](alternative-conceptions-persist-coexist.md) — a broader claim this one bears on
+- [A theoretical review of earlier behavioural and brain-imaging work argues that learning science suppresses earlier intuitions rather than replacing them](alternative-conceptions-persist-coexist.md) — a broader claim this one bears on

@@ -83,6 +83,34 @@
         [
           "moderators-congruency-elaborated-retrieval-initial-test-performance",
           "~"
+        ],
+        [
+          "testing-effect-transfer-final-test-experiment-1",
+          "+"
+        ],
+        [
+          "testing-effect-transfer-final-test-experiment-2",
+          "+"
+        ],
+        [
+          "testing-promotes-transfer-across-domains",
+          "+"
+        ],
+        [
+          "practice-tests-probably-more-effective-than-restudying",
+          "+"
+        ],
+        [
+          "transfer-across-term-definition-formats-mixed",
+          "~"
+        ],
+        [
+          "retrieval-practice-premise-recall-not-inference-transfer",
+          "-"
+        ],
+        [
+          "math-practice-no-effect-domain-general-problem-solving",
+          "-"
         ]
       ]
     }

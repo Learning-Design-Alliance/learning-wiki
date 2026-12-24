@@ -64,7 +64,8 @@ The factorial repeated-measures ANOVA 2 × 2 (time × treatment) in the same stu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Gamification positively and significantly affects students' perceptions of autonomy](gamification-enhances-perceived-autonomy.md) — the general claim this finding bears on, with the studies behind it
 - [Students in a gamified ORDER (drawing-based) anatomy program reported higher competence satisfaction than students at another university taught conventionally](gamified-order-raises-competence-satisfaction.md) — related
 - [First-year sport sciences students in a gamified ORDER (drawing-based) anatomy program reported higher basic psychological needs satisfaction than students at another university taught conventionally](gamified-order-raises-bpns-sport-sciences.md) — a broader claim this one bears on

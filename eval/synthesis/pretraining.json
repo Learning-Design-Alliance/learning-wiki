@@ -25,6 +25,58 @@
         [
           "skill-develops-through-engagement-not-drill",
           "-"
+        ],
+        [
+          "pretraining-transfer-benefit-brakes-experiments-1-2",
+          "+"
+        ],
+        [
+          "pretraining-order-effect-pump-transfer",
+          "+"
+        ],
+        [
+          "exp1-part-whole-transfer-advantage",
+          "+"
+        ],
+        [
+          "pretraining-retention-benefit-mixed-across-experiments",
+          "~"
+        ],
+        [
+          "exp1-high-element-interactivity-superiority",
+          "+"
+        ],
+        [
+          "exp3-conceptual-material-phase2-superiority",
+          "~"
+        ],
+        [
+          "exp2-no-performance-benefit-experienced-learners",
+          "~"
+        ],
+        [
+          "exp4-no-benefit-expert-learners",
+          "~"
+        ],
+        [
+          "educational-video-raises-robotic-simulation-overall-score",
+          "+"
+        ],
+        [
+          "web-course-improves-theoretical-knowledge",
+          "+"
+        ],
+        [
+          "web-course-before-cpr-no-skill-gain",
+          "-"
+        ],
+        [
+          "game-preparation-advantage-disappears-after-training",
+          "~"
+        ],
+        [
+          "zone0-iv-cpr-competence-retention-6-months",
+          "~"
         ]
       ]
     },
@@ -179,6 +231,34 @@
         [
           "audience-prior-knowledge-determines-information-density",
           "+"
+        ],
+        [
+          "high-prior-knowledge-learners-benefit-from-low-assistance",
+          "+"
+        ],
+        [
+          "expertise-reversal-redundancy-retention",
+          "+"
+        ],
+        [
+          "year6-auditory-only-transfer-advantage-magnetism",
+          "+"
+        ],
+        [
+          "no-expertise-reversal-context",
+          "-"
+        ],
+        [
+          "ivr-signaling-prior-knowledge-cognitive-load-interaction",
+          "+"
+        ],
+        [
+          "full-width-spaces-stronger-facilitation-low-proficiency-readers",
+          "~"
+        ],
+        [
+          "ivr-signaling-interaction-null-motivation-performance",
+          "-"
         ]
       ]
     },
@@ -251,6 +331,10 @@
         [
           "strong-acquisition-tasks-improve-internalization",
           "~"
+        ],
+        [
+          "advance-organizers-retention-college-students",
+          "+"
         ]
       ]
     }

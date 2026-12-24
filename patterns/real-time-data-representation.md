@@ -14,7 +14,7 @@ grain_size: lesson
 # Real-Time Data Representation
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (15 for, 10 mixed, 3 against) · 25 studies (15 design, 3 causal, 3 qualitative, 2 review, 2 associational), `q1`–`q2` · 0 of 25 report an effect size · 28 claims rest on one study
+> **Evidence** · 30 claims (16 for, 11 mixed, 3 against) · 26 studies (15 design, 3 causal, 3 qualitative, 2 review, 2 associational, 1 quant-synthesis), `q1`–`q4` · 1 of 26 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -90,6 +90,13 @@ Ask for three facts when the brief omits them: **what representation learners mu
 | Several representations (graph, model, equation) shown at once | Ask each learner to link at least two named representations to the event; do not assume all are consulted | [Individual differences in multiple-representation use](../claims/verbal-protocol-representation-reference-frequencies.md) [~M] |
 | An AR learning environment is proposed for secondary school learners in a `classroom` | Keep usability and learning as separate questions: the usability rating was reported for one AR environment with 188 high school students and no learning outcome measures, so add an individual outcome task answered without the display | [Usability rating for one AR environment, without learning outcomes](../claims/ar-lorentz-force-sus-80-excellent-usability.md) [~W] |
 | High stakes: the display will appear in a graded assessment | Keep the live display for learning and grade an individual task answered without it | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does seeing a motion or measurement graphed live help students understand it better than graphing it later or doing an ordinary lab?* [Embodied learning environments using students' own motion immediately linked to its graphical representation are most effective in terms of learning outcomes for graphing motion](../claims/immediate-own-motion-most-effective-graphing-motion.md) [+W]
+- *Do learners need help connecting several representations before the extra ones pay off?* [Learning with more than two representations raised performance over two representations when instructional support was given, but not without it](../claims/mer-benefits-depend-on-instructional-support.md) [~M]
 
 ## Elements and limits
 

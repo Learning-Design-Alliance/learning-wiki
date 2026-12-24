@@ -17,7 +17,7 @@ sources:
 # Coordinated activity system model linking physics content, teaching and learning theory, and community fieldwork
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 design), `q1` · 0 of 2 report an effect size · 1 claim rests on one study
 
 ## Description
 The article proposes a course model whose three components — physics content study, readings on teaching and learning physics, and practical fieldwork teaching — form "the three interacting components of the course as the vertices of a triangle," each co-constructing the others. Components are temporally aligned (the same week students study a concept, read about difficulties with it, and teach it), and the structure is deliberately flexible so activities adapt to local context. The model is offered as transferable to other science domains by substituting content.

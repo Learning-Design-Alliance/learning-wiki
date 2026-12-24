@@ -43,8 +43,9 @@ Within-student experiment with two wording levels: "29 and 24% of the students s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Linguistic simplification of math word problems can improve performance, particularly among English language learners and students from low-socioeconomic backgrounds](linguistic-simplification-improves-math-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Mathematics Teachers Expect Far Larger Effect Of Complex Wording Than Students Show](mathematics-teachers-expect-far-larger-effect-of-complex-wording-than-students-show.md)
 - [Complex Task Wording Costs Low Language Proficiency Students More In Real Life Mathematics](complex-task-wording-costs-low-language-proficiency-students-more-in-real-life-mathematics.md)
 - [Minor rewording of structurally identical change problems raises children's success from 36% to 55%](rewording-raises-change-problem-success.md) — related

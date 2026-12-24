@@ -63,8 +63,9 @@ The authors' discussion of the two learning trajectories observed in the classro
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [The proportional frequency of individual argumentative utterances during group work predicted delayed content knowledge scores, even when controlling for pre-test scores and total time devoted to group work](argumentation-frequency-predicts-delayed-dck.md) — related
 - [Pre- to post-test gains in individual argumentation skills did not predict delayed content knowledge gains once initial content knowledge, proportional argumentation and group-work time were controlled](argumentation-skill-gains-no-delayed-effect.md) — related
 - [Students in the argumentation intervention produced a significantly higher proportion of argumentative utterances per minute of group work and devoted significantly more time to group work than control students](intervention-more-argumentative-utterances.md) — related

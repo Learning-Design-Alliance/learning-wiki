@@ -41,6 +41,20 @@ Fixed-effects meta-analysis of 11 studies (cumulative N = 2129) comparing servic
 
 > "All 11 studies reported learning outcomes, and the sample size-weighted mean effect size was d = .332 (95% CI = .246, .419; Z = 7.562; p = .000; N= 2129)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students in service-learning courses learn the course content better than students taught without it?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **5 distinct studies** (3 causal, 1 quant-synthesis, 1 review), `q2`–`q3`, 2 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Jami L. Warren 2012 | q3 · quant-synthesis · r2 | i1 | this claim |
+| [Méndez Reyes J 2026](https://doi.org/10.3389/feduc.2026.1911517) | q2 · review · r3 | i? | [Service-learning meta-analysis of 62 studies finds significant gains in civic engagement, ](service-learning-civic-gains-celio.md) (supports) |
+| [Leung 2012](https://doi.org/10.1007/s10459-011-9329-9) | q3 · causal · r2 | i? | [A 10-week service learning project with older adult mentors increases medical and nursing ](service-learning-increases-knowledge-of-aging.md) (supports); [The service learning intervention shows no significant between-group effects on elderly pe](service-learning-null-effects-subscale.md) (counts against) |
+| [Assylzhan Yessimbekova 2025](https://doi.org/10.3389/feduc.2025.1620642) | q3 · causal · r2 | i3; i1 | [Student-teachers who add a school-based service-learning project to their programme score ](project-service-learning-general-pedagogical-knowledge-student-teachers.md) (supports); [A school-based service-learning project makes no significant difference to student-teacher](project-service-learning-no-difference-classroom-management-knowledge.md) (counts against) |
+| Ajitoni 2015 | q3 · causal · r2 | i? | [Educational trips went with the highest environmental knowledge scores among urban primary](treatment-location-interaction-environmental-knowledge.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

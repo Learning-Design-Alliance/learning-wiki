@@ -44,8 +44,9 @@ Subgroup meta-analysis by teaching method for self-directed learning (Table 5). 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A scoping review reports that PBL and active learning support self-directed learning while lectures and tests do not, though evidence is inconsistent](pbl-promotes-sdl-lectures-deter.md) — the general claim this finding bears on, with the studies behind it
 - [Modern teaching methods significantly improve nursing students' self-directed learning (SMD = 0.57)](modern-methods-improve-nursing-self-directed-learning-meta.md) — related
 - [CBL, PBL, and TBL each significantly improve nursing students' problem-solving abilities](cbl-pbl-tbl-problem-solving-subgroups.md) — related
 - [TBL significantly improves communication skills while PBL does not](tbl-significant-pbl-not-communication.md) — related

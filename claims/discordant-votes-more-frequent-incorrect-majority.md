@@ -45,9 +45,9 @@ The mixed-model analysis of 2280 tRAT decisions, of which 268 (11.8%) were disco
 
 
 ## Related Claims
-- [In online TBL, temporary teams submit discordant tRAT votes more frequently than permanent teams](temporary-teams-more-discordant-trat-votes.md) — related
+- [In online TBL, temporary teams submit discordant tRAT votes more frequently than permanent teams](discordant-trat-more-frequent-temporary-teams.md) — related
 - [A lower self-rated learning climate is associated with a higher probability of voting against the team majority](lower-learning-climate-higher-probability-discordant-vote.md) — related
 - [Votes given after team discussion were correct more often than individual answers given before it (about 91% vs 80%), in temporary as well as permanent teams](assembly-bonus-effect-unfamiliar-teams.md) — related
-- [Team composition shows no relevant effect on iRAT or tRAT correctness or on iRAT-to-tRAT gain](team-composition-no-effect-irat-trat-correctness.md) — related
+- [Team composition shows no relevant effect on iRAT or tRAT correctness or on iRAT-to-tRAT gain](assembly-bonus-effect-in-unfamiliar-teams.md) — related
 - [In both TBL formats, tRAT and iSAT scores significantly improve over preceding iRAT scores](tbl-trat-isat-improve-over-irat.md) — related
 - [Temporary teams report a poorer learning climate than permanent teams, with intrinsic motivation similar between team types](temporary-teams-poorer-learning-climate-similar-motivation.md) — related

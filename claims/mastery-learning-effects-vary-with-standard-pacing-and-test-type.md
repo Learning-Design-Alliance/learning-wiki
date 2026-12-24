@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group"
-description: "In a multiple regression over 103 studies, larger effects went with group-based rather than self-paced programs, higher unit mastery standards, locally developed rather than standardized criterion tests, and comparison groups that received less quiz feedback; social-science courses showed larger effects than mathematics and natural science."
+title: "Across studies, larger mastery learning effects go with group pacing, higher standards and locally made tests, but one trial found no effect of the standard"
+description: "Across studies, larger mastery learning effects go with group pacing, higher standards and locally made tests, but one trial found no effect of the standard"
 id: mastery-learning-effects-vary-with-standard-pacing-and-test-type
 status: review
 generated:
@@ -48,11 +48,11 @@ sources:
     rigour: 2
 ---
 
-# Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group
+# Across studies, larger mastery learning effects go with group pacing, higher standards and locally made tests, but one trial found no effect of the standard
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 causal `r2`, 2 quant-synthesis `r2` · `q3`–`q4`
-> **Currency** · newest study 1990 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 1990 · not yet checked against its sources · not reviewed by a person
 
 Which features of a mastery learning program, and of the evaluation, go with larger achievement effects.
 
@@ -108,7 +108,7 @@ In a 15-unit mastery course in child development, 148 undergraduates were random
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Self-paced or group-paced progression through small units, at what criterion, measured how?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **12 distinct studies** (6 quant-synthesis, 6 causal), `q2`–`q4`, 4 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Self-paced or group-paced progression through small units, at what criterion, measured how?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **14 distinct studies** (7 causal, 6 quant-synthesis, 1 review), `q1`–`q4`, 5 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -124,6 +124,8 @@ In a 15-unit mastery course in child development, 148 undergraduates were random
 | Guskey 1985 | q2 / q3 · quant-synthesis · r2 | i2; i3 · average effect size −.85 (lower attrition) | [In one synthesis of group-based mastery learning, five observational studies found more ti](mastery-improves-engagement-attrition.md) (supports) |
 | [Ma et al. 2014](https://doi.org/10.1037/a0037123) | q4 · quant-synthesis · r2 | i2 · medium effect, g=0.42 vs teacher-led large-group instruction | [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) (qualifies) |
 | [Kulik & Fletcher 2016](https://doi.org/10.3102/0034654315581420) | q4 · quant-synthesis · r? | i2 · medium effect, median 0.66 SD | [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) (qualifies) |
+| [Pelánek and & Řihák 2017](https://doi.org/10.1145/3079628.3079667) | q1 / q2 · causal · r1 | i? | [Higher mastery thresholds improve post-mastery score at the cost of higher effort, and a r](effort-score-threshold-tradeoff.md) (supports); [For difficult knowledge components in real grammar-practice data, the effort-score analysi](threshold-0-95-reasonable-compromise.md) (qualifies) |
+| [Jørgensen Rasmus 2021](https://doi.org/10.1186/s13049-021-00897-z) | q2 · review · r3 | i?; i0 | [Mastery learning is feasible for USG-PVC training without extra time, and overtraining bey](mastery-learning-feasible-usg-pvc-no-extra-time.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

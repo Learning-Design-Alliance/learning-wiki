@@ -279,7 +279,7 @@ actions:
         in:
         - principle
         - concept
-    - claim: fading-condition-outperformed-generic-and-concrete
+    - claim: concreteness-fading-best-transfer-undergraduates
       marker: +M
       anchor: Fitting the design to a situation
       contrast: descriptive

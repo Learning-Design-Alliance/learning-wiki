@@ -43,10 +43,11 @@ Mixed-model 2 (class type) × 3 (exam) ANCOVA over five cohorts totaling 464 stu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped classroom has a moderately positive effect on college students' academic performance (SMD = 0.66)](flipped-classroom-moderate-positive-effect-college.md) — the general claim this finding bears on, with the studies behind it
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](flipped-classroom-higher-grades-than-traditional.md) — related
 - [The flipped format alleviates the gender disparity in exam scores: female students underperform males in the standard class but do not differ significantly on two of three exams in the flipped class](flipped-format-alleviates-gender-disparity-exam-scores.md) — related
 - [Flipped-format students answer online homework more accurately, and this accuracy partially mediates the relationship between class type and exam scores](homework-accuracy-partially-mediates-flipped-exam-gain.md) — related
-- [Lower-GPA students show greater improvement than higher-GPA students in the flipped format on homework attempts, accuracy, and exam scores](lower-gpa-students-gain-more-in-flipped-format.md) — related
+- [In one course, flipped teaching raised homework attempts and accuracy before exams more for lower-GPA than for higher-GPA students](lower-gpa-students-gain-more-in-flipped-format.md) — related
 - [In the flipped course, video-lecture access correlates positively with exam scores and with GPA, and higher-GPA students spread viewing more evenly across weeks](video-access-correlates-with-exam-scores-and-gpa.md) — related

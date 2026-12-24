@@ -14,7 +14,7 @@ grain_size: course
 # Train-the-Trainer Cascade
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (12 for, 7 mixed, 6 against) · 17 studies (6 qualitative, 5 design, 4 causal, 1 review, 1 theoretical), `q1`–`q3` · 0 of 17 report an effect size · 25 claims rest on one study
+> **Evidence** · 27 claims (13 for, 8 mixed, 6 against) · 19 studies (6 qualitative, 5 design, 4 causal, 2 review, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 0 of 19 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -87,6 +87,15 @@ Ask for three facts when the brief omits them: **what kind of goal this is** (`c
 | `advanced` trainers with facilitation experience and little time | A short trainer workshop may build confidence; still observe delivery before the next tier | [Confidence gains after facilitator training](../claims/train-the-trainer-confidence-gains-rmt.md) [+M] |
 | High-stakes outcome such as patient mortality | Do not promise the outcome; observe delivery and the outcome at the end-learner level and report both | [No change in combined mortality](../claims/mono-professional-obstetric-simulation-no-combined-mortality-change.md) [-M] |
 | Many sites in a `classroom` or `online-instructor-led` roll-out, with uneven uptake expected | Plan for sites that do not start, track reach by site and follow up non-starters early | [Two of 17 homes trained no one](../claims/ttt-trained-114-learners-56-percent-of-target.md) [~M] |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *After a train-the-trainer workshop, how many of those trained go on to train or lead others?* [After train-the-trainer workshops, 44% of attendees reported scheduled or actual implementation of research mentor training at their institutions (58% responding)](../claims/rmt-implementation-forty-four-percent.md) [~M]
+- *Do new trainers pass the training on more when their role, their time and their organisation support it?* [People trained to pass on MECC training feel readier to deliver it when it fits their role and strategic goals, and are less motivated by goals imposed on them](../claims/preparedness-role-goals-mecc-cascade.md) [~M]
+- *Do people taught by trained peers learn as much as people taught by experts?* [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, with exceptions for full-time faculty and expert teaching of bladder catheterization](../claims/peer-and-non-physician-instructors-equally-effective.md) [+M]
+- *Does short training for emergencies at birth, often passed on by newly trained trainers, cut deaths, and do its skills last without refreshers?* [Helping Babies Breathe simulation training was associated with reduced neonatal mortality in LMIC facilities, but skill decay was found 4–6 months after training](../claims/hbb-simulation-reduced-mortality-skill-decay.md) [~W]
 
 ## Elements and limits
 

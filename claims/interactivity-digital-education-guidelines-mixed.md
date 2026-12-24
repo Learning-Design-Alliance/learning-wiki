@@ -61,6 +61,21 @@ The review's discussion reports that studies of websites and online modules had 
 
 > "Conversely, more interactive interventions reported lower attrition rates and higher participants' engagement [39, 44]."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does making a digital lesson more interactive raise what learners learn from it?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (3 quant-synthesis, 2 causal, 1 review), `q2`–`q3`, 2 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Tudor Car Lorainne 2019](https://doi.org/10.1186/s12916-019-1370-1) | q3 · quant-synthesis · r3 | i? | this claim |
+| [Kyaw et al. 2019](https://doi.org/10.2196/12967) | q2 · quant-synthesis · r3 | i0 | [More interactive and less interactive forms of digital education showed similar effectiven](more-vs-less-interactive-de-skills-null-smd-012.md) (supports) |
+| [Kononowicz A A 2019](https://doi.org/10.2196/14676) | q3 · quant-synthesis · r3 | i? | [In the few trials comparing them, virtual patients showed no significant knowledge differe](vp-vs-other-digital-no-difference.md) (supports) |
+| [Schroter S 2011](https://doi.org/10.1186/1472-6920-11-35) | q3 · causal · r2 | i? | [An interactive online needs assessment tool (DNAT) plus learning modules did not produce s](dnat-no-significant-knowledge-gain-over-self-directed-learning.md) (supports) |
+| [Ying Xu 2023](https://doi.org/10.35542/osf.io/5kypd) | q3 · causal · r2 | i1 | [Children who watched AI-powered interactive videos with contingent feedback scored 0.32 st](ai-interactive-video-science-learning-gain.md) (counts against) |
+| [Brame Cynthia J 2016](https://doi.org/10.1187/cbe.16-03-0125) | q2 · review · r2 | i? | [In studies one essay cites, students given guiding questions while watching a video scored](guiding-questions-and-video-control-improve-learning.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -41,6 +41,22 @@ Random-effects meta-analysis of 28 effect sizes from 21 chronic PA intervention 
 
 > "Overall, compared to all comparison groups, PA interventions with children and adolescents had a medium effect on measures of cognitive function (overall pooled ES=0.46; 95% CI: 0.28, 0.64), which was significantly different from zero (p<.001)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does regular physical activity improve children's attention, working memory and other thinking skills?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **7 distinct studies** (5 quant-synthesis, 1 review, 1 causal), `q2`–`q3`, 3 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Vazou Spyridoula 2019](https://doi.org/10.1080/1612197x.2016.1223423) | q3 · quant-synthesis · r2 | i2 | this claim |
+| [Liu S 2020](https://doi.org/10.3389/fpsyg.2020.554915) | q3 · quant-synthesis · r3 | i2; i1 | [Chronic exercise significantly improves working memory, inhibitory control, and cognitive ](chronic-exercise-improves-executive-function-children.md) (supports) |
+| [Vasilopoulos 2023](https://doi.org/10.1007/s10648-023-09760-2) | q3 · quant-synthesis · r3 | i1; i0 | [Executive functions in childhood benefit from moderate-to-vigorous intensity and aerobic p](mvpa-aerobic-pa-benefits-executive-functions.md) (qualifies); [Physical activity interventions in childhood show no overall benefit for executive functio](pa-interventions-no-overall-benefit-ef-achievement.md) (counts against) |
+| [Tomporowski et al. 2008](https://doi.org/10.1007/s10648-007-9057-0) | q2 · review · r2 | i? | [Vigorous aerobic exercise interventions report cognitive gains while moderate school PE pr](vigorous-aerobic-dose-yields-cognitive-gains.md) (qualifies) |
+| [Watson Amanda 2017](https://doi.org/10.1186/s12966-017-0569-9) | q3 · quant-synthesis · r2 | i? | [Classroom-based physical activity showed no statistically significant pooled effect on cog](classroom-physical-activity-no-effect-cognitive-function.md) (qualifies) |
+| [Peiris D. L. I. H. K. 2022](https://doi.org/10.3390/ijerph19159479) | q3 · quant-synthesis · r2 | i? | [In-classroom physical activity breaks show no significant pooled gains in children's execu](icpab-no-effect-cognition.md) (counts against) |
+| [van den Berg V 2019](https://doi.org/10.3389/fpsyg.2019.00174) | q3 · causal · r2 | i? | [A 9-week daily 10-min classroom exercise break program did not improve 9–12-year-old child](daily-10-min-exercise-breaks-no-cognitive-improvement.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -44,10 +44,11 @@ Between-group independent-samples t-tests on the Sport Motivation Scale in the q
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A review finds motivation and autonomy higher in Sport Education seasons than in traditional teaching, while discipline variables show no difference or fall after the season](se-higher-motivation-autonomy-no-discipline-differences.md) — the general claim this finding bears on, with the studies behind it
 - [No significant between-group difference in amotivation after the Sport Education Model intervention](sem-amotivation-no-between-group-difference.md) — related
-- [Sport Education produced significant pre-to-post motivation gains for Kuwaiti secondary students in interest-enjoyment, perceived competence and effort/importance, and a significant pressure/tension change that the authors read as decreased tension although the reported scores rose, while the traditional class did not improve and declined significantly in effort/importance and pressure/tension](se-motivation-gains-kuwaiti-students.md) — related
+- [Kuwaiti sixth graders in a Sport Education class gained in interest-enjoyment, perceived competence and effort from before to after, while the traditional class did not improve; their pressure/tension scores rose, which the authors read as decreased tension](se-motivation-gains-kuwaiti-students.md) — related
 - [The sports education model raises students' interest/enjoyment in physical education lessons more than the direct teaching model](sem-raises-interest-enjoyment-over-direct-teaching.md) — related
 - [The sports education model raises students' perceived competence in physical education more than the direct teaching model](sem-raises-perceived-competence-over-direct-teaching.md) — related
 - [Sixth graders taught with the sports education model rated value/benefit and effort/importance higher than seventh graders taught with the direct teaching model](sem-raises-value-benefit-and-effort-importance.md) — related

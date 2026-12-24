@@ -63,7 +63,8 @@ Synthesis of Ramirez et al. (2016) and Silva and Kucer (2016), echoing Cummins's
 
 ## Discussion
 
-
 ## Related Claims
+
+- [L1 serves academic functions such as explaining target-language aspects, facilitating comprehension, and scaffolding](l1-academic-functions-facilitate-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [A learner's first language predicts L2 phoneme perception more strongly than their proficiency level does.](l1-predicts-l2-phoneme-perception-more-than-proficiency.md) — related
 - [Reviews and clinical guidance recommend supporting a bilingual student's heritage language alongside English; no study cited here tests whether doing so aids English acquisition](heritage-language-preservation-supports-english-acquisition.md) — related

@@ -1,0 +1,859 @@
+# Kienzler, Voss & Wittwer (2023): 181 student teachers learned operant conditioning by comparing
+# classroom cases. A 2 x 2 randomised experiment: principles before or after the comparison, and
+# key features for the comparison given or not.
+#
+# Main effects are recorded with two arms on each side. The article calls the study an experiment
+# with random assignment; `randomized-controlled-trial` is the store's label for that, and there is no
+# group without case comparison. The analysed n is not printed (error df 169, 181 randomised).
+# The partial eta squared of 0.61 printed for germane load does not fit its F value (0.23 is printed
+# for a larger F with the same df); it is recorded as printed and flagged in the result's note.
+
+schema_version: 2
+study:
+  key: kienzler-2023
+  citation: 'Kienzler, J., Voss, T., & Wittwer, J. (2023). Student teachers’ conceptual knowledge of operant
+    conditioning: How can case comparison support knowledge acquisition? Instructional Science, 51, 639–659.'
+  doi: 10.1007/s11251-023-09627-7
+  design:
+    family: randomized-controlled-trial
+    design_detail: 'Experiment with a 2 x 2 between-participants factorial design: timing of input (principles
+      before or after case comparison) by provision of key features (provided or not). Participants were
+      randomly assigned to the four conditions. No condition went without case comparison.'
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+- claim: input-before-raises-germane-lowers-extraneous-load
+  bearing: supports
+  anchor: julia-kienzler-2023
+- claim: input-timing-no-effect-knowledge-case-comparison
+  bearing: supports
+  anchor: julia-kienzler-2023
+- claim: key-features-improve-explanation-in-case-comparison
+  bearing: supports
+  anchor: julia-kienzler-2023
+- claim: key-features-reduce-learning-time
+  bearing: supports
+  anchor: julia-kienzler-2023
+evidence_base:
+  unit: participants
+  size:
+    value: 181
+    unit: participants
+  population:
+    description: Student teachers at a German university who volunteered; 59% female; most at the beginning
+      of a bachelor’s program in teacher education (semester of studies M = 2.49, SD = 3.74).
+    age_or_stage: University students, mostly early bachelor’s
+    age:
+      unit: years
+      mean: 21.15
+      sd: 3.73
+  context:
+    setting: 'One session of approximately 40 minutes: pretest and beliefs, learning phase with a text
+      and comparative cases on classroom management, load questionnaire, posttest and beliefs.'
+  arms:
+  - id: before-kf
+    description: 'Principles of operant conditioning presented before the case comparison; key features
+      provided: specific prompts asking whether the teachers apply reinforcement or punishment and provide
+      pleasant or unpleasant consequences.'
+    size:
+      value: 47
+      unit: participants
+    elements:
+    - term: case comparison
+      anchors:
+      - elements/comparing-cases
+      - strategies/comparing-contrasting-cases
+    dose:
+      amount: 4
+      unit: pairs of comparative cases
+      detail: Eight written classroom cases in four pairs plus a 462-word text on the principles; the
+        whole experiment lasted approximately 40 minutes
+  - id: before-nokf
+    description: 'Principles of operant conditioning presented before the case comparison; key features
+      not provided: only a general prompt asking what similarities and differences the learner can find
+      between the two examples.'
+    size:
+      value: 48
+      unit: participants
+    elements:
+    - term: case comparison
+      anchors:
+      - elements/comparing-cases
+      - strategies/comparing-contrasting-cases
+    dose:
+      amount: 4
+      unit: pairs of comparative cases
+      detail: Eight written classroom cases in four pairs plus a 462-word text on the principles; the
+        whole experiment lasted approximately 40 minutes
+  - id: after-kf
+    description: 'Principles of operant conditioning presented after the case comparison; key features
+      provided: specific prompts asking whether the teachers apply reinforcement or punishment and provide
+      pleasant or unpleasant consequences.'
+    size:
+      value: 41
+      unit: participants
+    elements:
+    - term: case comparison
+      anchors:
+      - elements/comparing-cases
+      - strategies/comparing-contrasting-cases
+    dose:
+      amount: 4
+      unit: pairs of comparative cases
+      detail: Eight written classroom cases in four pairs plus a 462-word text on the principles; the
+        whole experiment lasted approximately 40 minutes
+  - id: after-nokf
+    description: 'Principles of operant conditioning presented after the case comparison; key features
+      not provided: only a general prompt asking what similarities and differences the learner can find
+      between the two examples.'
+    size:
+      value: 45
+      unit: participants
+    elements:
+    - term: case comparison
+      anchors:
+      - elements/comparing-cases
+      - strategies/comparing-contrasting-cases
+    dose:
+      amount: 4
+      unit: pairs of comparative cases
+      detail: Eight written classroom cases in four pairs plus a 462-word text on the principles; the
+        whole experiment lasted approximately 40 minutes
+comparisons:
+- id: key-features-main
+  kind: between-groups
+  index_arm:
+  - before-kf
+  - after-kf
+  reference_arm:
+  - before-nokf
+  - after-nokf
+  description: Main effect of providing key features, over both input timings.
+- id: timing-main
+  kind: between-groups
+  index_arm:
+  - before-kf
+  - before-nokf
+  reference_arm:
+  - after-kf
+  - after-nokf
+  description: 'Main effect of timing: principles before against after case comparison, over both prompt
+    types.'
+- id: timing-by-key-features
+  kind: between-groups
+  index_arm:
+  - before-kf
+  - after-kf
+  reference_arm:
+  - before-nokf
+  - after-nokf
+  description: 'Interaction: whether the effect of key features differs with the timing of input.'
+- id: before-kf-vs-least-guided
+  kind: between-groups
+  index_arm: before-kf
+  reference_arm: after-nokf
+  description: 'Dummy contrast D3 in the mediation analysis: the most guided condition against the least
+    guided, the reference category.'
+- id: after-kf-vs-least-guided
+  kind: between-groups
+  index_arm: after-kf
+  reference_arm: after-nokf
+  description: 'Dummy contrast D1 in the mediation analysis: key features alone against the least guided
+    condition.'
+- id: before-after-learning
+  kind: within-subject-baseline
+  index_arm:
+  - before-kf
+  - after-kf
+  - before-nokf
+  - after-nokf
+  description: All participants after the learning phase against themselves before it; no group without
+    case comparison.
+- id: none-assoc
+  kind: none
+  description: Correlation across all participants; no contrast.
+observations:
+- id: knowledge-key-features
+  sample:
+    value: 181
+    unit: participants
+  comparison_ref: key-features-main
+  outcome:
+    construct: Conceptual knowledge of operant conditioning
+    source_language: conceptual knowledge
+    measure: 'Three posttests together: definition (max 12), classification (max 8), explanation (max
+      4)'
+    scale: multivariate
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest, directly after the learning phase
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.1
+    statistic: F(3, 169) = 6.533
+    p_value: <.001
+    model: 2 x 2 MANCOVA controlling prior knowledge, gender and semester of studies
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The analysed n is not printed; the sample given is the number randomised. Error
+    degrees of freedom (169) imply a few cases were missing.
+  source_quote: We found a large and significant main effect of provision of key features, F(3, 169) =
+    6.533, p < .001, ηp 2 = 0.10
+  source_location: Results, Hypothesis 1
+- id: explanation-key-features
+  sample:
+    value: 181
+    unit: participants
+  comparison_ref: key-features-main
+  outcome:
+    construct: Explaining classroom behaviour with operant conditioning principles
+    source_language: the highest level of conceptual understanding, that is, explanation
+    measure: Explaining an authentic videotaped classroom situation by applying the principles
+    scale: 0-4 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest, directly after the learning phase
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.1
+    statistic: F(3, 169) = 18.45
+    p_value: <.001
+    model: Univariate test following the 2 x 2 MANCOVA (covariates prior knowledge, gender, semester)
+    descriptives: M (SD) with key features 1.87 (0.61) input before, 1.80 (0.46) input after; without
+      1.42 (0.74) before, 1.38 (0.72) after
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The analysed n is not printed; the sample given is the number randomised. Error
+    degrees of freedom (169) imply a few cases were missing.
+  source_quote: explanation, F(3, 169) = 18.45, p < .001, ηp 2 = 0.10
+  source_location: Results, Hypothesis 1
+- id: lower-levels-key-features
+  sample:
+    value: 181
+    unit: participants
+  comparison_ref: key-features-main
+  outcome:
+    construct: Defining and classifying operant conditioning principles
+    source_language: the lower levels of conceptual understanding
+    measure: Definition test (max 12) and classification of eight examples (max 8)
+    scale: points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest, directly after the learning phase
+  result:
+    measure_type: other
+    statistic: F(3, 169) < 1.44
+    model: Univariate test following the 2 x 2 MANCOVA (covariates prior knowledge, gender, semester)
+    interpretation: Not significant for definition or classification. The authors say these tests were
+      relatively easy for some participants, which could have limited variance.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The analysed n is not printed; the sample given is the number randomised. Error
+    degrees of freedom (169) imply a few cases were missing.
+  source_quote: but not for the lower levels of conceptual understanding, F(3, 169) < 1.44.
+  source_location: Results, Hypothesis 1
+- id: knowledge-input-timing
+  sample:
+    value: 181
+    unit: participants
+  comparison_ref: timing-main
+  outcome:
+    construct: Conceptual knowledge of operant conditioning
+    source_language: conceptual knowledge
+    measure: 'Three posttests together: definition (max 12), classification (max 8), explanation (max
+      4)'
+    scale: multivariate
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest, directly after the learning phase
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.003
+    statistic: F(3, 169) = 0.19
+    p_value: '.904'
+    model: 2 x 2 MANCOVA controlling prior knowledge, gender and semester of studies
+    interpretation: Not significant; equivalence was not tested
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The analysed n is not printed; the sample given is the number randomised. Error
+    degrees of freedom (169) imply a few cases were missing.
+  source_quote: no significant effect of timing of input, F(3, 169) = 0.19, p = .904, ηp 2 = 0.003
+  source_location: Results, Hypothesis 1
+- id: knowledge-interaction
+  sample:
+    value: 181
+    unit: participants
+  comparison_ref: timing-by-key-features
+  outcome:
+    construct: Conceptual knowledge of operant conditioning
+    source_language: conceptual knowledge
+    measure: 'Three posttests together: definition (max 12), classification (max 8), explanation (max
+      4)'
+    scale: multivariate
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest, directly after the learning phase
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.01
+    statistic: F(3, 169) = 0.32
+    p_value: '.810'
+    model: 2 x 2 MANCOVA controlling prior knowledge, gender and semester of studies
+    interpretation: Not significant
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The analysed n is not printed; the sample given is the number randomised. Error
+    degrees of freedom (169) imply a few cases were missing.
+  source_quote: no significant interaction effect, F(3, 169) = 0.32, p = .810, ηp 2 = 0.01
+  source_location: Results, Hypothesis 1
+- id: explanation-mean-before-kf
+  sample:
+    value: 47
+    unit: participants
+  arm_ref: before-kf
+  outcome:
+    construct: Explaining classroom behaviour with operant conditioning principles
+    source_language: the highest level of conceptual understanding, that is, explanation
+    measure: Explaining an authentic videotaped classroom situation by applying the principles
+    scale: 0-4 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest, directly after the learning phase
+  result:
+    measure_type: mean
+    estimate: 1.87
+    sd: 0.61
+    unit: points of 4
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Explanation 1.87 0.61 1.42 0.74 1.80 0.46 1.38 0.72
+  source_location: Table 2
+- id: explanation-mean-before-nokf
+  sample:
+    value: 48
+    unit: participants
+  arm_ref: before-nokf
+  outcome:
+    construct: Explaining classroom behaviour with operant conditioning principles
+    source_language: the highest level of conceptual understanding, that is, explanation
+    measure: Explaining an authentic videotaped classroom situation by applying the principles
+    scale: 0-4 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest, directly after the learning phase
+  result:
+    measure_type: mean
+    estimate: 1.42
+    sd: 0.74
+    unit: points of 4
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Explanation 1.87 0.61 1.42 0.74 1.80 0.46 1.38 0.72
+  source_location: Table 2
+- id: explanation-mean-after-kf
+  sample:
+    value: 41
+    unit: participants
+  arm_ref: after-kf
+  outcome:
+    construct: Explaining classroom behaviour with operant conditioning principles
+    source_language: the highest level of conceptual understanding, that is, explanation
+    measure: Explaining an authentic videotaped classroom situation by applying the principles
+    scale: 0-4 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest, directly after the learning phase
+  result:
+    measure_type: mean
+    estimate: 1.8
+    sd: 0.46
+    unit: points of 4
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Explanation 1.87 0.61 1.42 0.74 1.80 0.46 1.38 0.72
+  source_location: Table 2
+- id: explanation-mean-after-nokf
+  sample:
+    value: 45
+    unit: participants
+  arm_ref: after-nokf
+  outcome:
+    construct: Explaining classroom behaviour with operant conditioning principles
+    source_language: the highest level of conceptual understanding, that is, explanation
+    measure: Explaining an authentic videotaped classroom situation by applying the principles
+    scale: 0-4 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest, directly after the learning phase
+  result:
+    measure_type: mean
+    estimate: 1.38
+    sd: 0.72
+    unit: points of 4
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Explanation 1.87 0.61 1.42 0.74 1.80 0.46 1.38 0.72
+  source_location: Table 2
+- id: load-input-timing
+  sample:
+    value: 181
+    unit: participants
+  comparison_ref: timing-main
+  outcome:
+    construct: Self-rated cognitive load
+    source_language: cognitive load
+    measure: 'Questionnaire of eight items adapted from Leppink et al. (2013): extraneous and germane
+      load'
+    scale: multivariate; 1-6 ratings
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: directly after the case comparison
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.26
+    statistic: F(2, 169) = 29.60
+    p_value: <.001
+    model: 2 x 2 MANCOVA controlling prior knowledge, gender and semester of studies, with extraneous
+      and germane load as dependent variables
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The analysed n is not printed; the sample given is the number randomised. Error
+    degrees of freedom (169) imply a few cases were missing.
+  source_quote: We found a large and significant main effect of timing of input, F(2, 169) = 29.60, p
+    < .001, ηp 2 = 0.26
+  source_location: Results, Hypothesis 2
+- id: extraneous-load-input-timing
+  sample:
+    value: 181
+    unit: participants
+  comparison_ref: timing-main
+  outcome:
+    construct: Self-rated extraneous load
+    source_language: extraneous load
+    measure: Four items adapted from Leppink et al. (2013), Cronbach’s alpha 0.72
+    scale: 1-6
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: directly after the case comparison
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.23
+    statistic: F(2, 169) = 49.29
+    p_value: <.001
+    model: Univariate test following the 2 x 2 MANCOVA (covariates prior knowledge, gender, semester)
+    descriptives: M (SD) input before 2.09 (0.74) with and 2.33 (0.93) without key features; input after
+      3.20 (1.07) and 3.10 (0.85)
+    interpretation: Lower extraneous load when principles came before the case comparison
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The analysed n is not printed; the sample given is the number randomised. Error
+    degrees of freedom (169) imply a few cases were missing.
+  source_quote: extraneous load, F(2, 169) = 49.29, p < .001, ηp 2 = 0.23
+  source_location: Results, Hypothesis 2
+- id: germane-load-input-timing
+  sample:
+    value: 181
+    unit: participants
+  comparison_ref: timing-main
+  outcome:
+    construct: Self-rated germane load
+    source_language: germane load
+    measure: Four items adapted from Leppink et al. (2013), Cronbach’s alpha 0.72
+    scale: 1-6
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: directly after the case comparison
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.61
+    statistic: F(2, 169) = 32.73
+    p_value: <.001
+    model: Univariate test following the 2 x 2 MANCOVA (covariates prior knowledge, gender, semester)
+    descriptives: M (SD) input before 4.82 (0.89) with and 4.82 (0.86) without key features; input after
+      3.99 (0.82) and 4.09 (1.05)
+    interpretation: Higher germane load when principles came before the case comparison
+    note: 'The printed 0.61 is out of line with its own F value: extraneous load has a larger F on the
+      same degrees of freedom and a printed 0.23. Probably a misprint; do not use the size without checking.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The analysed n is not printed; the sample given is the number randomised. Error
+    degrees of freedom (169) imply a few cases were missing.
+  source_quote: germane load, F(2, 169) = 32.73, p < .001, ηp 2 = 0.61.
+  source_location: Results, Hypothesis 2
+- id: load-key-features
+  sample:
+    value: 181
+    unit: participants
+  comparison_ref: key-features-main
+  outcome:
+    construct: Self-rated cognitive load
+    source_language: cognitive load
+    measure: 'Questionnaire of eight items adapted from Leppink et al. (2013): extraneous and germane
+      load'
+    scale: multivariate; 1-6 ratings
+    direction: contextual
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: directly after the case comparison
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.002
+    statistic: F(2, 169) = 0.18
+    p_value: '.834'
+    model: 2 x 2 MANCOVA controlling prior knowledge, gender and semester of studies, with extraneous
+      and germane load as dependent variables
+    interpretation: Not significant
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The analysed n is not printed; the sample given is the number randomised. Error
+    degrees of freedom (169) imply a few cases were missing.
+  source_quote: no significant effect of provision of key features, F(2, 169) = 0.18, p = .834, ηp 2 =
+    0.002
+  source_location: Results, Hypothesis 2
+- id: learning-time-key-features
+  sample:
+    value: 181
+    unit: participants
+  comparison_ref: key-features-main
+  outcome:
+    construct: Learning time
+    source_language: learning time
+    measure: Start and finish times of the learning phase noted by participants
+    scale: minutes
+    direction: lower-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: the learning phase
+  result:
+    measure_type: eta_squared
+    estimate: 0.3
+    statistic: F(3, 161) = 23.10
+    p_value: <.001
+    descriptives: M = 12.16 min with key features vs M = 16.88 min without
+    note: The article does not name the model for this test, and gives no SD for the two pooled means.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The analysed n is not printed; the sample given is the number randomised. Learning
+    time was self-noted.
+  source_quote: features needed less time (M = 12.16 min) than the two groups without provided key features
+    (M = 16.88 min), F(3, 161) = 23.10, p < .001, η2 = 0.30.
+  source_location: Results, first paragraph
+- id: mediation-germane-load
+  sample:
+    value: 181
+    unit: participants
+  comparison_ref: before-kf-vs-least-guided
+  outcome:
+    construct: Conceptual knowledge, through cognitive load
+    source_language: deeper understanding
+    measure: Multi-categorical mediation (PROCESS, 5000 bootstrap samples)
+    scale: indirect effect
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest, directly after the learning phase
+  result:
+    measure_type: other
+    estimate: 0.151
+    ci_lower: 0.044
+    ci_upper: 0.281
+    interval_type: confidence
+    model: Indirect effect a3b via germane load, bootstrap percentile interval; reference category input
+      after, key features not provided
+    note: The input-before group without key features showed the same indirect effect, a2b = 0.1512, 95%
+      CI [0.046, 0.281]. The text does not say which knowledge score was the outcome.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Load was measured, not manipulated. The analysed n is not printed.
+  source_quote: a3b = 0.151, 95% CI [0.044, 0.281]
+  source_location: Results, Hypothesis 3
+- id: mediation-extraneous-load
+  sample:
+    value: 181
+    unit: participants
+  comparison_ref: before-kf-vs-least-guided
+  outcome:
+    construct: Conceptual knowledge, through cognitive load
+    source_language: deeper understanding
+    measure: Multi-categorical mediation (PROCESS, 5000 bootstrap samples)
+    scale: indirect effect
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest, directly after the learning phase
+  result:
+    measure_type: other
+    estimate: 0.125
+    ci_lower: 0.027
+    ci_upper: 0.244
+    interval_type: confidence
+    model: Indirect effect a3b via extraneous load, bootstrap percentile interval; reference category
+      input after, key features not provided
+    note: 'The input-before group without key features: a2b = 0.095, 95% CI [0.019, 0.192]. The text does
+      not say which knowledge score was the outcome.'
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Load was measured, not manipulated. The analysed n is not printed.
+  source_quote: a3b = 0.125, 95% CI [0.027, 0.244]
+  source_location: Results, Hypothesis 3
+- id: mediation-key-features-only-germane
+  sample:
+    value: 181
+    unit: participants
+  comparison_ref: after-kf-vs-least-guided
+  outcome:
+    construct: Conceptual knowledge, through cognitive load
+    source_language: deeper understanding
+    measure: Multi-categorical mediation (PROCESS, 5000 bootstrap samples)
+    scale: indirect effect
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest, directly after the learning phase
+  result:
+    measure_type: other
+    estimate: -0.027
+    ci_lower: -0.115
+    ci_upper: 0.058
+    interval_type: confidence
+    model: Indirect effect a1b via germane load, bootstrap percentile interval; reference category input
+      after, key features not provided
+    interpretation: Not significant; via extraneous load a1b = -0.011, 95% CI [-0.075, 0.044], also not
+      significant
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The analysed n is not printed.
+  source_quote: significant indirect effect a1b = − 0.027, 95% CI [− 0.115, 0.058]
+  source_location: Results, Hypothesis 3
+- id: beliefs-pre-post
+  sample:
+    value: 181
+    unit: participants
+  comparison_ref: before-after-learning
+  outcome:
+    construct: Beliefs about operant conditioning
+    source_language: beliefs about operant conditioning
+    measure: Nine agreement items, Cronbach’s alpha 0.73 before and 0.75 after
+    scale: 1-6
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: before and after the learning phase, same session
+  result:
+    measure_type: eta_squared
+    estimate: 0.38
+    statistic: F(1, 169) = 105.16
+    p_value: <.001
+    model: Repeated-measurement ANOVA, measurement point within subject, experimental condition between;
+      controlled for prior knowledge, gender and semester
+    interpretation: More positive after learning in every condition; the interaction with condition was
+      not significant, F(1, 169) = 1.29, p = .28, eta squared 0.02. The authors say that without a control
+      group the change cannot be attributed to case comparison.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The analysed n is not printed; the sample given is the number randomised. Error
+    degrees of freedom (169) imply a few cases were missing.
+  source_quote: significant main effect of measurement point, F(1, 169) = 105.16, p < .001, η2 = 0.38
+  source_location: Results, Hypothesis 4
+- id: explanation-belief-change-correlation
+  sample:
+    value: 181
+    unit: participants
+  comparison_ref: none-assoc
+  outcome:
+    construct: Beliefs about operant conditioning
+    source_language: beliefs about operant conditioning
+    measure: Nine agreement items, Cronbach’s alpha 0.73 before and 0.75 after
+    scale: 1-6
+    direction: higher-is-better
+    role: other
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest score against change in beliefs from before to after learning
+  result:
+    measure_type: correlation
+    estimate: 0.19
+    statistic: r (173) = 0.19
+    p_value: <.01
+    note: Classification r(173) = 0.15, p = .02; definition r(173) = 0.14, p = .07 (not significant).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: The analysed n is not printed; the sample given is the number randomised.
+  source_quote: explanation score (r (173) = 0.19, p < .01)
+  source_location: Results, Hypothesis 4
+not_yet_extracted:
+- Table 2 cell means for definition, classification, prior knowledge, beliefs, learning time and load
+  by condition (the load means are in descriptives here).
+- Table 3 intercorrelations; its columns are misaligned in the extracted text.
+- 'Interaction of the two factors on cognitive load: F(2, 169) = 0.76, p = .471, partial eta squared 0.009.'
+- 'Reliabilities: pretest ICC = 0.89; definition ICC > 0.89 and explanation ICC > 0.81 on 50% of answers;
+  belief alphas 0.73 and 0.75.'

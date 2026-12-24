@@ -18,7 +18,7 @@ sources:
 # Self-Directed Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 59 claims (19 for, 37 mixed, 3 against) · 72 studies (20 causal, 19 review, 11 quant-synthesis, 9 theoretical, 8 associational, 4 qualitative, 1 design), `q1`–`q4` · 12 of 72 report an effect size · 47 claims rest on one study
+> **Evidence** · 64 claims (19 for, 42 mixed, 3 against) · 78 studies (21 review, 20 causal, 15 quant-synthesis, 9 theoretical, 8 associational, 4 qualitative, 1 design), `q1`–`q4` · 15 of 78 report an effect size · 51 claims rest on one study
 
 ## Conditional relationship
 
@@ -111,7 +111,14 @@ Learners, tasks, settings and outcomes differ across these claims (school studen
 
 ## The evidence by question
 
-- *When learners choose their own study strategies, do they choose the ones that work?* [Learners underuse effective learning strategies such as spacing and retrieval practice](../claims/learners-underuse-effective-learning-strategies.md) [~M]. Partly: in three student surveys self-testing was among the most reported strategies and about half or more in two of them reported spacing, but rereading and cramming were common too, and all three rest on self-report. Its table gathers the studies behind it and the narrower claims on misjudging strategies and on teaching retrieval practice.
+- *When learners choose their own study strategies, do they choose the ones that work?* [Most surveyed undergraduates say they test themselves, but many also reread and cram, about half do not space their study, and few quiz themselves in order to learn](../claims/learners-underuse-effective-learning-strategies.md) [~M]. Partly: in three student surveys self-testing was among the most reported strategies and about half or more in two of them reported spacing, but rereading and cramming were common too, and all three rest on self-report. Its table gathers the studies behind it and the narrower claims on misjudging strategies and on teaching retrieval practice.
+- *Do students who learn material on their own score as well on tests as students who are taught it in lectures?* [In a meta-analysis of 14 studies, medical students taught with self-directed learning had slightly higher mean exam scores than those taught didactically, with results varying widely between studies](../claims/sdl-outperforms-tdl-exam-scores-medical-education.md) [+W]
+- *In practical skills training, do learners who direct their own practice or feedback do as well as those led by an instructor?* [Self-regulated versus instructor-guided feedback in competency-based simulation shows a negligible, non-significant pooled difference](../claims/self-regulated-vs-instructor-feedback-negligible.md) [~W]
+- *Does PBL make students better at directing their own learning than lectures do?* [A scoping review reports that PBL and active learning support self-directed learning while lectures and tests do not, though evidence is inconsistent](../claims/pbl-promotes-sdl-lectures-deter.md) [~W]
+- *Do students in a flipped class become better at directing their own learning?* [Flipped classroom teaching raises nursing students' self-rated self-directed learning compared with traditional teaching](../claims/fc-improves-self-directed-learning.md) [~W]
+- *How much choice, for whom: what happens when self-direction is wide open?* [Not all students in connectivist courses could autonomously direct their own learning, and some felt disconnected and demotivated](../claims/connectivist-courses-student-agency-problems.md) [~W]
+- *What happens to regulation when learners have a generative AI assistant, and what counteracts offloading?* [Evidence suggests over-reliance on generative AI may negatively affect students' self-regulated learning behaviors, potentially harming retention and transfer to novel contexts](../claims/genai-overreliance-harms-self-regulated-learning.md) [~W]
+- *Do specific goals and if-then plans improve performance, and which goals suit novices?* [Goal setting improves performance](../claims/goal-setting-improves-performance.md) [~M]
 
 ## Further evidence, not yet read against this model
 

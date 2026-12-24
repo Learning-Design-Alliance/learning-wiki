@@ -62,8 +62,9 @@ An exploratory split of the same posttest into familiar and novel items showed t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Multimedia feedback yields higher overall accuracy during practice with feedback, but without iterative improvement over scenarios](multimedia-feedback-higher-practice-accuracy.md) — related
 - [Spontaneous drawings at posttest mediate the effect of multimedia instruction on posttest performance, but not the effect of multimedia feedback](spontaneous-drawings-mediate-instruction-effect.md) — related
 - [Multimedia initial instruction lowers students' perceived difficulty of problems across instruction, practice, and posttest phases](multimedia-instruction-lowers-perceived-difficulty.md) — related

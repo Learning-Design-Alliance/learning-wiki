@@ -44,8 +44,9 @@ Rubric-based evaluation of exam responses in the first year of the course, with 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interdisciplinary humanities units improve students' interdisciplinary competences](interdisciplinary-humanities-units-improve-interdisciplinary-competences.md) — the general claim this finding bears on, with the studies behind it
 - [Given appropriate supports, a substantial portion of the class reconciled the differing disciplinary perspectives on ATP bond energy, even if they might not have done so spontaneously](reconciliation-with-appropriate-supports-capstone.md) — a broader claim this one bears on
 - [Students in the thread produce interdisciplinary reconciliation of ATP hydrolysis energy, leveraging physics concepts to explain a biochemical scenario.](atp-essay-interdisciplinary-reconciliation-outcomes.md) — related
 - [An interviewed student held the pictures that bond breaking in ATP releases energy and that bond forming releases energy simultaneously, and had not fully reconciled them](wylie-holds-conflicting-bond-energy-pictures-simultaneously.md) — related

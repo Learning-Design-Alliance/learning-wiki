@@ -43,7 +43,7 @@ The article cites the authors' own previous study (Kamioka, 2016) on the influen
 
 
 ## Related Claims
-- [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — related
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — related
 - [Voice-based multimedia settings (animation+voice and picture+voice) beat picture+text in one small experiment, but in later studies voice with pictures helped only on some measures or paces, or showed no reliable advantage](voice-media-outperform-picture-text-overall.md) — related
 - [Needs analysis showed first-semester EFL students preferred familiar local topics, pictured texts, and 400-to-600-word passages](efl-needs-analysis-local-pictured-text-preferences.md) — related
 - [Students overwhelmingly preferred video materials over text materials for learning technical ESP content](student-preference-video-over-text-esp.md) — related

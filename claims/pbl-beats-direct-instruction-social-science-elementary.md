@@ -43,8 +43,9 @@ Quasi-experiment with pre-test/post-test control group design; 50 experimental (
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 - [Learning interest significantly influences social science learning outcomes of elementary students](learning-interest-influences-social-science-outcomes.md) — related
 - [No significant interaction between learning model and learning interest: the PBL group's mean was higher than the Direct Instruction group's at every interest level](no-interaction-model-interest-pbl-higher-all-levels.md) — related
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related

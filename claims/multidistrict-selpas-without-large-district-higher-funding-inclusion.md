@@ -84,8 +84,9 @@ general education setting 53 (42–68) 57 (42–78) 0.56*"
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Classroom placement was highly stable across K–3, with no children moving between autism-labeled and inclusive settings, and initial placement was driven by district policy rather than child characteristics](placement-stability-district-policy-driven.md) — the general claim this finding bears on, with the studies behind it
 - [Among small districts in multidistrict SELPAs, membership in a SELPA without a large district was associated with higher preK inclusion but lower K–12 inclusion](small-districts-mixed-inclusion-by-selpa-composition.md) — related
 - [In California, single-district special education planning areas (SELPAs) placed more students with disabilities in general education for under 40 percent of the day than multidistrict areas did (25 versus 18 percent)](single-district-selpas-lower-inclusion-restrictive-settings.md) — related
 - [A state funding report's research review, citing earlier studies, states that inclusive preschool special education benefits students with and without disabilities and that effective early education reduces later special education identification](inclusive-preschool-benefits-reduced-identification.md) — related

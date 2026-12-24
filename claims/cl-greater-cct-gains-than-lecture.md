@@ -64,8 +64,11 @@ Tukey post hoc comparisons on the same quasi-experimental data showed the lectur
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment](tps-roundtable-cooperative-learning-critical-thinking-gains.md) — the general claim this finding bears on, with the studies behind it
+
+- [Collaborative problem-solving significantly improves students' critical thinking overall (ES = 0.82)](collaborative-problem-solving-improves-critical-thinking-overall.md) — the general claim this finding bears on, with the studies behind it
 - [Adding concept mapping to cooperative learning yielded no statistically significant difference in total CCT score compared with cooperative learning alone](no-total-cct-difference-cl-vs-cl-cm.md) — related
 - [Dimension-level change diverged by condition: both cooperative learning classes improved significantly in analysis, synthesis and creativity dimensions, while the lecture class improved only in analysis-a and declined significantly in creativity dimensions](dimension-level-cct-change-patterns.md) — related
 - [Gain comparisons showed the CL+CM class gained more in explanation than the CL-only class, and both cooperative learning classes gained more in creativity dimensions than the lecture class](kruskal-wallis-dimension-gain-differences.md) — related

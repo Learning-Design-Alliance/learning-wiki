@@ -41,6 +41,21 @@ Two small quasi-experiments with four intact Grade 6 classes in Cyprus (77 pupil
 
 > "The CLIL experimental group exhibited a significant increase in content knowledge (p= .000) with a mean difference of 36.95."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners taught a subject through a second language learn the subject as well as learners taught in their first language?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (3 causal, 1 quant-synthesis, 1 theoretical, 1 review), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Xanthou 2011 | q2 · causal · r1 | i? | this claim |
+| [Ouazizi 2016](https://doi.org/10.5294/laclil.2016.9.1.5) | q2 · causal · r1 | i? | [CLIL students scored higher than non-CLIL students on a mathematics test of quadratic equa](clil-students-score-higher-math-test.md) (supports) |
+| [Jian Long 2026](https://doi.org/10.1186/s12909-026-08820-9) | q2 · causal · r1 | i? | [Students in the bilingual Chinese-English endocrinology course scored higher on theoretica](bilingual-endocrinology-higher-theoretical-scores.md) (supports) |
+| [Ji Pengyu 2026](https://doi.org/10.1186/s12909-026-08725-7) | q2 · quant-synthesis · r1 | i? | [Bilingual immunology teaching significantly increases the percentage of Chinese undergradu](bilingual-immunology-teaching-improves-course-performance.md) (supports) |
+| [Avijit Roy 2026](https://doi.org/10.48550/arxiv.2608.12278) | q2 / q3 · theoretical · r2 | i? | [Content taught only in a foreign language produced lower learning outcomes than native-lan](double-burden-language-of-ai-instruction.md) (counts against) |
+| Murphy 2020 | q2 · review · r3 | i? | [Evidence on teaching school subjects through a non-native language is mixed for both langu](moi-effectiveness-mixed-interacts-with-proficiency.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -43,8 +43,9 @@ Authors' summary of the stepwise regression of Day 3 performance on GOAL, MATH, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AHS is frequently positively associated with academic performance among preservice teachers, but one study found a negative association explained by help-abuse](ahs-academic-performance-mixed-pst.md) — the general claim this finding bears on, with the studies behind it
 - [Process-related questioning predicts better problem-solving performance only for students given learning goals](process-questions-performance-moderated-by-goal.md) — possibly the same claim (merge candidate)
 - [Sixth graders request more process-related hints and fewer answers or vague expressions of non-understanding than third graders during tutored problem solving](grade-differences-adaptive-help-seeking.md) — related
 - [Performance goals increase maladaptive, noninquisitive help seeking among sixth graders but not third graders](performance-goals-maladaptive-help-seeking-sixth-graders.md) — related

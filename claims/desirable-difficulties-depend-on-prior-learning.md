@@ -62,8 +62,9 @@ Theoretical statement with an example about generation versus presentation. The 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Retrieval practice and spaced retrieval improve achievement and retention by medium amounts, while interleaving helps category learning only for some materials and blocking beats it for words](desirable-difficulties-enhance-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Struggling to encode, retrieve, and reorganize information produces deeper comprehension and retention, and AI-supplied ready-made solutions short-circuit these processes](ai-removing-struggle-short-circuits-desirable-difficulties.md) — related
 - [The desirable-difficulties versus cognitive-load opposition in instructional recommendations may be resolved by differences in kinds of knowledge, learning events, and assessments](desirable-difficulties-cognitive-load-opposition.md) — related
 - [Desirable difficulty: harder-to-learn conditions yield enhanced long-term retention](desirable-difficulty-enhances-long-term-retention.md) — related

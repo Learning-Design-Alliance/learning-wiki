@@ -44,11 +44,12 @@ Review article. It summarises an experiment by Van Loon et al. (2014), not run b
 
 ## Discussion
 
-
 ## Learner Variables
 - [Metacognition](../learner-variables/metacognition.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Diagramming scaffold improves relative metacomprehension accuracy for causal relations in expository texts](diagramming-improves-relative-metacomprehension-accuracy.md) — the general claim this finding bears on, with the studies behind it
 - [Little or no relation between absolute and relative accuracy in metacomprehension research](little-relation-absolute-relative-accuracy.md) — related
 - [Diagramming scaffold also improves absolute metacomprehension accuracy for causal relations, extending the effect beyond relative accuracy](diagramming-improves-absolute-metacomprehension-accuracy.md) — related
 - [Pre-structured diagrams improved metacomprehension accuracy while self-assessment cues showed no differences](diagramming-metacomprehension-accuracy-cues-null.md) — related

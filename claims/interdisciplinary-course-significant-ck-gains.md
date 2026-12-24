@@ -41,6 +41,19 @@ Quasi-experimental pre-post-follow-up study with an experimental group attending
 
 > "Whilst no significant changes in knowledge were revealed for the baseline group not participating in the course, significant short-term and long-term cognitive gains were found for the experimental group."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do future teachers gain subject knowledge from a course that joins the subject with how to teach it?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **4 distinct studies** (2 causal, 2 design), `q1`–`q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Melanie Marita Beudels 2021](https://doi.org/10.3390/educsci11110744) | q2 · causal · r? | i? | this claim |
+| [Noah D. Finkelstein 2005](https://doi.org/10.48550/arxiv.physics/0505091) | q1 · design · r2 | i? | [All 13 students who completed a ten-week Teaching and Learning Physics course scored highe](tlp-course-conceptual-gains-em.md) (supports) |
+| [N. Finkelstein 2005](https://doi.org/10.1080/09500690500069491) | q1 · design · r2 | i? | [All 13 students who completed a ten-week Teaching and Learning Physics course scored highe](tlp-course-conceptual-gains-em.md) (supports) |
+| [Putra ZH 2025](https://doi.org/10.3389/feduc.2025.1568366) | q2 · causal · r1 | i? | [Pre-service elementary teachers scored higher on mathematical knowledge after a project-ba](pbedm-significant-effect-mathematical-knowledge.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

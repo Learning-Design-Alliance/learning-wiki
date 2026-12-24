@@ -43,8 +43,9 @@ Main effect of UV condition on final biology grade in the four-semester randomiz
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Utility-value interventions improve grades, with the largest gains for first-generation and underrepresented minority students, and can improve STEM persistence years later](utility-value-interventions-improve-grades-and-persistence.md) — the general claim this finding bears on, with the studies behind it
 - [The utility-value intervention reduced the racial achievement gap in biology course grades by 40% for URM students (treatment effect d = 0.23)](uv-intervention-reduces-urm-racial-gap-40-percent.md) — related
 - [A utility-value writing intervention increases course grades in introductory biology relative to a summarizing control](uv-intervention-increases-biology-grades.md) — possibly the same claim (merge candidate)
 - [The overall intervention contrast comparing all UV conditions to control was not significant, and no individual UV condition significantly outperformed control in the dummy-coded model](uv-no-overall-effect-versus-control.md) — reports the opposite

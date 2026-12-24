@@ -43,8 +43,9 @@ Numerical D-study projection based on the G-study variance components, not a new
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Performance assessments need a relatively large number of tasks to meet traditional generalizability standards](many-tasks-needed-performance-assessment-generalizability.md) — the general claim this finding bears on, with the studies behind it
 - [An 18-station summative end-of-career OSCE achieves a generalizability coefficient of 0.93 and a dependability coefficient of 0.83](osce-g-coefficient-0-93-summative.md) — related
 - [In the G-study, residual error (51%), stations (11.4%), and their interactions dominate OSCE variance, while sites and test versions contribute almost none](osce-variance-components-residual-stations.md) — related
 - [This is the first published Latin American G-theory OSCE reliability study, and its G coefficient of 0.93 exceeds the 0.51–0.78 range of prior summative OSCE reports](first-latin-american-g-theory-osce-replication.md) — related

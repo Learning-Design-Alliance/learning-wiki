@@ -25,7 +25,7 @@ WISE is a web-based science-inquiry authoring and learning platform developed by
 - **WISE Hydrogen Fuel Cell Car unit with teacher grading and flag tools**: The Web-based Inquiry Science Environment (WISE) is "an open-source on-line learning environment that includes multiple standards-aligned science inquiry curriculum units". In this study students completed the one-week Hydrogen Fuel Cell Car unit, which includes a dynamic visualization of hydrogen combustion and an embedded assessment asking students to draw four frames of the reaction. WISE grading tools let teachers view embedded assessment data by step, and the flag tool lets teachers select key student work examples for display, with all revisions logged. (Zertuche et al. (2012))
 
 ### Claims
-- [A Web-based collaborative inquiry project produces significant overall learning gains in science knowledge in secondary classrooms](../claims/web-based-collaborative-inquiry-significant-knowledge-gains.md) [+M]
+- [Secondary students' science knowledge scores rise from before to after a web-based collaborative inquiry project](../claims/web-based-collaborative-inquiry-significant-knowledge-gains.md) [+M]
 
 ## Related Products and Programmes
 

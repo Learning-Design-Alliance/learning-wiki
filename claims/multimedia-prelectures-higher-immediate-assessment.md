@@ -41,6 +41,20 @@ OLS regression (Model 1, n = 82) on the immediate post-assessment of 48 multiple
 
 > "Holding all other variables constant, students in the study (video) group on average scored almost 6 points higher on the assessment quiz than students in the control (textbook) group. These results are statistically significant at the 0.05 level."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students learn more when they prepare for class with videos or multimedia instead of a textbook?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (5 causal), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Jose J. Vazquez & Eric P. Chiang 2016](https://doi.org/10.19030/tlc.v13i2.9631) | q3 · causal · r2 | i? | this claim |
+| [Stelzer 2008](https://doi.org/10.48550/arxiv.0806.0405) | q3 · causal · r2 | i2 | [The multimedia learning module advantage over the textbook persists on a retention test ad](mlm-retention-advantage-two-weeks.md) (supports) |
+| [Schmitz Sophia M. 2021](https://doi.org/10.1186/s12893-021-01203-5) | q3 · causal · r2 | i? | [Undergraduate students preparing with an interactive surgical video platform scored signif](video-platform-preparation-higher-exam-scores-than-textbooks.md) (supports) |
+| [Hao Wang 2024](https://doi.org/10.1186/s12909-024-06579-5) | q2 · causal · r2 | i? | [Video lecture-based pre-class preview was more effective than textbook-based preview for r](video-preview-outperformed-textbook-preclass-scores.md) (supports) |
+| [Moore 2018](https://doi.org/10.3390/educsci8010023) | q2 · causal · r1 | i? | [Students completing multimedia learning modules score between 8 and 9% higher on mid-term ](mlm-preparation-higher-exam-scores.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

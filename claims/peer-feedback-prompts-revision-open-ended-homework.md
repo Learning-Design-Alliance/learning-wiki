@@ -62,7 +62,8 @@ Case illustration from the same course: Bobbie's initial UA-problem velocity and
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — the general claim this finding bears on, with the studies behind it
 - [An open-ended homework prompt elicited a breadth of distinct student solutions, providing material for productive peer discussion](open-ended-prompts-elicit-diverse-solutions.md) — related
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related

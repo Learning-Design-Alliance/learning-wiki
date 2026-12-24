@@ -17,7 +17,7 @@ sources:
 # Build LMIC web-based simulation capacity through global collaboration, train-the-trainer programs, and sustainable funding
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 2 mixed) · 3 studies (2 quant-synthesis, 1 review), `q2`–`q3` · 0 of 3 report an effect size · 6 claims rest on one study
+> **Evidence** · 6 claims (4 for, 2 mixed) · 3 studies (2 quant-synthesis, 1 review), `q2` · 0 of 3 report an effect size · 6 claims rest on one study
 
 ## Description
 The review recommends linking distant medical educators from first-world countries with healthcare professionals in LMICs as a first step toward an educational pipeline for a web-based simulation network, with "a gradual deployment of qualified simulation educators along with a subsequent online 'train the trainer' program" to establish a feasible and cost-effective program. It identifies four significant factors: learner requirements, educator vision, global collaboration, and sustainable funding. Healthcare institutions are urged to formally include simulation in their budgets and collaborate with regional centers.
@@ -43,7 +43,7 @@ The review recommends linking distant medical educators from first-world countri
 - [Telesimulation achieves enhanced self-reported knowledge and confidence in line with in-person simulation](../claims/telesimulation-knowledge-confidence-in-line-with-in-person.md) [+W]
 - [Web-SPs and telesimulation face constraints in technological accessibility, internet stability, user confidence, and digital literacy](../claims/web-sp-technical-and-literacy-constraints.md) [~W]
 - [LMIC SBE most commonly uses low-technology modalities, chiefly mannequins, scenario-based simulation, and synthetic part-task trainers](../claims/lmic-sbe-low-technology-modalities-prevalent.md) [~W]
-- [Virtual patient effectiveness was demonstrated in both high-income and low- and middle-income countries, supporting global applicability](../claims/vp-global-applicability-hic-lmic.md) [+W]
+- [Virtual patient effectiveness was demonstrated in both high-income and low- and middle-income countries, supporting global applicability](../claims/vp-effectiveness-global-applicability.md) [+W]
 - [Standardized SBE programs were more likely to improve outcomes than independent programs in LMICs (78% vs. 71%)](../claims/standardized-programs-more-likely-improvement-than-independent.md) [+W]
 
 ## Related Strategies

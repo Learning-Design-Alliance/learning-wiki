@@ -43,7 +43,8 @@ The article's abstract reports the cohort comparison: the 2025 Jigsaw-taught des
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The jigsaw classroom overall leads to positive effects, but findings vary depending on the academic subjects and psychosocial variables measured](jigsaw-overall-positive-effects-vary-by-subject-and-variable.md) — the general claim this finding bears on, with the studies behind it
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](flipped-classroom-higher-grades-than-traditional.md) — related
 - [Networks students taught the OSI model with the Jigsaw method showed more varied outcomes than design patterns students](jigsaw-osi-networks-varied-outcomes.md) — related

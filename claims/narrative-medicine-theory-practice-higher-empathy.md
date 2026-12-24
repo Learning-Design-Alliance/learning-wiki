@@ -43,8 +43,9 @@ Cluster randomised controlled trial of 180 nursing students in six class cluster
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Narrative medicine education improves residents' empathy ability compared with lecture-based learning, though with publication bias detected](narrative-medicine-improves-empathy.md) — the general claim this finding bears on, with the studies behind it
 - [Nursing students given narrative medicine theory plus practice had higher graduation thesis scores than controls in a pairwise test, but the overall difference among the three groups was not significant](thesis-gain-only-with-practice-component.md) — related
 - [Group 3 students’ empathic ability increased significantly after the two-term intervention and remained higher than their pre-intervention baseline at every subsequent time point](group3-empathy-increase-after-two-term-intervention.md) — related
 - [The three intervention groups differed significantly in internship scores but not in graduation thesis achievement or empathic ability on omnibus ANOVA](omnibus-anova-internship-significant-thesis-not.md) — reports the opposite

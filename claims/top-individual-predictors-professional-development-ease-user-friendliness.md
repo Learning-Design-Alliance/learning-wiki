@@ -47,4 +47,4 @@ Stepwise regression analysis of the 59-trainer survey data. The article reports 
 ## Related Claims
 - [The 15-criterion didactic model predicts 71% of the variance in trainer motivation](didactic-model-predicts-71-percent-motivation-variance.md) — a broader claim this one bears on
 - [Trainer motivation correlates with the usability, usefulness and acceptability dimensions and with the number of introductory PFA-O sessions conducted per year](motivation-correlates-dimensions-and-sessions-conducted.md) — a broader claim this one bears on
-- [Teachers' technology acceptance follows the TAM: perceived usefulness, perceived ease of use, and attitude toward technology predict technology integration, moderated by organizational, technological, and individual factors](tam-predicts-teacher-technology-integration.md) — a broader claim this one bears on
+- [Reviews of teachers' technology acceptance name attitude towards technology most often, and perceived usefulness and ease of use less often](tam-predicts-teacher-technology-integration.md) — a broader claim this one bears on

@@ -43,8 +43,9 @@ The article's introductory statement of the problem, based on the author's surve
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Fifth-grade history textbook excerpts largely fail to answer the frame slot questions, presenting detailed action but missing main ideas](history-textbooks-lack-explanatory-structure.md) — the general claim this finding bears on, with the studies behind it
 - [The one-postulate derivation yields Lorentz transformations without the distracting sense of paradox of conventional presentations](one-postulate-derivation-avoids-paradox.md) — a narrower finding that bears on this claim
 - [Most textbooks do not justify the linearity of the Lorentz transformation, and many present invariance of transverse coordinates as obvious](textbooks-linearity-transverse-unjustified.md) — related
 - [None of the reviewed textbooks use the geometric approach, and nearly all order the derivation relativity-principle-first](textbooks-order-relativity-first-no-geometry.md) — related

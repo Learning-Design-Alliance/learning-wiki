@@ -62,8 +62,9 @@ Bonferroni post hoc row (Table 3) comparing the two student populations within t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Process writing instruction gives a modest average gain in school students' writing quality, but results vary and one stricter review found no significant effect](process-writing-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
 - [Bonferroni post hoc comparisons showed BW outperformed PW for both special education/at-risk students (t = 7.79) and general education students (t = 4.36)](bw-beats-pw-both-subgroups-post-hoc.md) — related
 - [The blueprint writing (BW) intervention produced significantly greater growth in expressive writing than the standard process writing (PW) intervention for combined student subgroups](bw-outperforms-pw-expressive-writing-growth.md) — related
 - [The interaction between intervention type and student type was significant for expressive writing growth, while the main effect of student type was not](bw-pw-by-student-type-interaction-significant.md) — related

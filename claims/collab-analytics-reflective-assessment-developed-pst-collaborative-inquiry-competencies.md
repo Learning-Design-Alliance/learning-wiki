@@ -45,11 +45,12 @@ An 18-week quasi-experimental study comparing a class of 40 PSTs using a "knowle
 
 ## Discussion
 
-
 ## Learner Variables
 - [Collaboration](../learner-variables/collaboration.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [In one study of four classes, the class using portfolios guided by knowledge-building principles scored higher on a 300-word essay than the other three](portfolio-principles-higher-conceptual-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [Collaborative analytics-supported reflective assessment helped pre-service teachers develop collaborative inquiry competencies](collaborative-analytics-reflective-assessment-pst-competencies.md) — possibly the same claim (merge candidate)
 - [KBDeX visualization and knowledge building rubrics engaged PSTs in continuous monitoring, analysis, negotiation, synthesis, and identification of promising inquiry routes](kbdex-rubric-reflection-enabled-continuous-monitoring-synthesis-inquiry.md) — a narrower finding that bears on this claim
 - [Ninth graders using Knowledge Forum with portfolios and knowledge-building principles showed higher database inquiry participation than the Knowledge Forum-only class](kf-portfolio-principles-higher-atk-inquiry.md) — related

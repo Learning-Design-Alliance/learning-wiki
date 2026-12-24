@@ -81,8 +81,11 @@ Assignment-level analytics for Extra Credit 4 show declining participation: "par
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Only a minority of adult learners voluntarily adopt optional tutors, with 14.81% using them at least once](low-voluntary-tutor-adult-adoption-rate.md) — the general claim this finding bears on, with the studies behind it
+
+- [In one simulated design task, scheduled design phases prompted more iteration than later e-mails and chat sessions](scheduled-cycles-and-peer-review-evoked-iteration-most.md) — the general claim this finding bears on, with the studies behind it
 - [K-12 learners preferred incremental hints and multiple attempts over immediately revealed solutions](learners-prefer-incremental-hints-over-solutions.md) — a broader claim this one bears on
 - [LLM question types differed by condition: EDBook prompted more applying and analyzing questions, while webpage-plus-ChatGPT prompted more evaluating and solution-requesting questions](edbook-question-type-differences.md) — related
 - [Student chatbot queries were overwhelmingly task-oriented initial inquiries, dominated by definition requests and pasted assignment questions rather than iterative critique](initial-inquiry-dominates-chatbot-question-types.md) — related

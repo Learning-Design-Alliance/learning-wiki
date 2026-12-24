@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "AutoTutor's learning gains are virtually equivalent to those of 1-to-1 human tutoring in direct comparisons"
-description: "AutoTutor's learning gains are virtually equivalent to those of 1-to-1 human tutoring in direct comparisons"
+title: "In one direct comparison on Newtonian physics, AutoTutor's learning gains were virtually equivalent to those of one-to-one computer-mediated tutoring by experienced human tutors"
+description: "In one direct comparison on Newtonian physics, AutoTutor's learning gains were virtually equivalent to those of one-to-one computer-mediated tutoring by experienced human tutors"
 id: autotutor-gains-equivalent-to-human-tutoring
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# AutoTutor's learning gains are virtually equivalent to those of 1-to-1 human tutoring in direct comparisons
+# In one direct comparison on Newtonian physics, AutoTutor's learning gains were virtually equivalent to those of one-to-one computer-mediated tutoring by experienced human tutors
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`

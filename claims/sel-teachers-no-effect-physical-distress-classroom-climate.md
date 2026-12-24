@@ -41,8 +41,9 @@ Pooled random-effects analysis at time 2 across the teacher-targeted interventio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Only three reviewed SEL studies measured classroom-level outcomes, and effects on CLASS-measured classroom environments ranged from moderate to large](sel-classroom-level-class-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Combined teacher-and-student SEL interventions show non-significant pooled effects on teacher outcomes](combined-sel-interventions-non-significant-teacher-outcomes.md) — related
 - [SEL interventions for teachers show a statistically significant pooled reduction in teachers' psychological distress (g = −0.34)](sel-teachers-psychological-distress-g034.md) — related
 - [CARE for Teachers improved the emotional support domain of observed classroom interaction quality (CLASS)](care-teachers-improves-classroom-emotional-support.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)
-description: Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)
+title: "Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference"
+description: "Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference"
 id: vp-traditional-skills-advantage
 aliases: [vp-vs-traditional-skills-favored, vp-vs-traditional-skills-smd-090]
 status: review
@@ -10,7 +10,6 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-24
 sources:
   - id: kononowicz-aa-2019
     resource: "https://doi.org/10.2196/14676"
@@ -40,11 +39,11 @@ sources:
     rigour: 2
 ---
 
-# Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)
+# Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r3` · `q2`–`q3` · `i3` large
-> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
@@ -111,6 +110,45 @@ At four French nursing schools, 146 second-year students were randomised to a tw
 
 > "Immediately after the session, the mean SCT scores were 58.9 ± 9.1 in the SG group and 57.8 ± 8 in the TT group with no significant difference (p = 0.43)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does practising on virtual patients build clinical skills and reasoning better than traditional teaching?* This table gathers the studies behind this claim and the 22 narrower claims that bear on it: **30 distinct studies** (21 causal, 7 review, 2 quant-synthesis), `q2`–`q3`, 9 of 30 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Kononowicz AA 2019](https://doi.org/10.2196/14676) | q2 / q3 · quant-synthesis · r3 | i3; i? | this claim; [Virtual patients blended with traditional education show moderate positive skills effects,](vp-blended-skills-mixed.md) (qualifies); [Virtual patients show larger advantages over passive traditional learning (lectures, readi](vp-passive-versus-active-comparison.md) (qualifies) |
+| [Yang et al. 2023](https://doi.org/10.2196/43763) | q2 · causal · r2 | i? | this claim |
+| [Blanié et al. 2020](https://doi.org/10.1186/s12909-020-1939-6) | q3 · causal · r2 | i? | this claim; [Virtual patients show larger advantages over passive traditional learning (lectures, readi](vp-passive-versus-active-comparison.md) (qualifies) |
+| [Sim Jia Jia Marcia 2022](https://doi.org/10.1016/j.ecns.2022.05.006) | q3 · quant-synthesis · r1 | i3 | [Virtual simulation improves skills demonstration (clinical performance show-how) compared ](virtual-simulation-improves-skills-demonstration.md) (supports) |
+| [Xu Liyuan 2025](https://doi.org/10.2196/73196) | q3 · causal · r2 | i3 | [VSP training produced significantly greater improvement in total virtual clinical reasonin](cl-vsp-greater-vsp-system-total-score-gains.md) (supports) |
+| [Li Yue 2026](https://doi.org/10.1186/s12888-026-07896-3) | q3 · causal · r1 | i3; i? | [VSP-based training produced significantly higher post-intervention clinical interview scor](vsp-training-improves-interview-skills-rct.md) (supports) |
+| [Plackett R 2020](https://doi.org/10.1186/s12909-020-02168-4) | q3 · causal · r2 | i? | [eCREST improved final-year medical students' ability to gather essential information from ](ecrest-improved-essential-information-gathering.md) (supports); [Virtual patients blended with traditional education show moderate positive skills effects,](vp-blended-skills-mixed.md) (qualifies) |
+| [He et al. 2026](https://doi.org/10.2196/92486) | q3 · causal · r2 | i2 · medium effect, d = 0.52 | [Virtual patients blended with traditional education show moderate positive skills effects,](vp-blended-skills-mixed.md) (qualifies) |
+| [Plackett R 2022](https://doi.org/10.1186/s12909-022-03410-x) | q3 · review · r3 | i? | [Just over half of experimental evaluations report that virtual patient tools significantly](vp-tools-positive-effect-reasoning-majority.md) (qualifies); [Virtual patient tools show stronger evidence of effectiveness against teaching as usual th](vp-effectiveness-vs-teaching-as-usual-vs-tutorials.md) (qualifies) |
+| [Zhao J 2026](https://doi.org/10.3389/feduc.2026.1907589) | q2 · review · r3 | i? | [Controlled GenAI virtual-patient and communication studies reported short-term skill gains](genai-virtual-patient-short-term-gains-mixed.md) (qualifies) |
+| [Haut et al. 2026](https://doi.org/10.2196/93034) | q3 · causal · r2 | i? | [Controlled GenAI virtual-patient and communication studies reported short-term skill gains](genai-virtual-patient-short-term-gains-mixed.md) (qualifies) |
+| [Dang et al. 2026](https://doi.org/10.1186/s12909-026-09305-5) | q3 · causal · r2 | i? | [Controlled GenAI virtual-patient and communication studies reported short-term skill gains](genai-virtual-patient-short-term-gains-mixed.md) (qualifies) |
+| [Wu et al. 2026](https://doi.org/10.1038/s41746-026-03372-0) | q3 · causal · r2 | i1 · small and not significant, d = 0.38 for AI against human patients | [Controlled GenAI virtual-patient and communication studies reported short-term skill gains](genai-virtual-patient-short-term-gains-mixed.md) (qualifies) |
+| [Mokhtari Saba 2026](https://doi.org/10.1186/s12909-026-09573-1) | q2 / q3 · review · r3 | i?; i0 | [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial,](virtual-patients-mixed-psychiatry.md) (qualifies) |
+| [Liaw SY 2014](https://doi.org/10.2196/jmir.3322) | q3 · causal · r2 | i? | [Clinical performance gains after virtual patient simulation decayed significantly at 2.5 m](virtual-simulation-gain-decay-2-5-months.md) (qualifies) |
+| [Malik Tayyaba Gul 2024](https://doi.org/10.1186/s12909-024-05241-4) | q3 · causal · r2 | i? | [Ophthalmology residents randomised to virtual or standardized patients made similar pretes](vp-sp-equally-effective-clinical-reasoning-ophthalmology.md) (qualifies) |
+| [Gilbert Valentin 2026](https://doi.org/10.1186/s12909-026-08804-9) | q2 · causal · r1 | i? | [Evidence of transfer from AI-VP training to real clinical practice is scarce, and one coho](ai-vp-transfer-to-practice-scarce.md) (counts against) |
+| [Kron Frederick W. MD 2017](https://doi.org/10.1016/j.pec.2016.10.024) | q3 · causal · r2 | i1 | [MPathic-VR-trained students achieve significantly higher composite scores than computer-ba](mpathic-vr-osce-composite-transfer.md) (supports) |
+| [Timothy C Guetterman 2019](https://doi.org/10.2196/15459) | q3 · causal · r2 | i? | [MPathic-VR-trained students achieve significantly higher composite scores than computer-ba](mpathic-vr-osce-composite-transfer.md) (supports) |
+| [Deng Jing 2025](https://doi.org/10.1186/s12909-025-08450-7) | q2 / q3 · review · r2 | i? | [Virtual patient-based learning produces greater learning performance, self-efficacy and co](vp-social-learning-quasi-experiment-communication.md) (supports); [In a pragmatic RCT, VR communication simulation produced higher communication ability, con](vr-rct-chou-2024-communication-outcomes.md) (supports) |
+| [Hobenu Kafui A. 2025](https://doi.org/10.1371/journal.pone.0305789) | q2 · review · r2 | i? | [Virtual patient-based learning produces greater learning performance, self-efficacy and co](vp-social-learning-quasi-experiment-communication.md) (supports) |
+| [Sten CW 2024](https://doi.org/10.1186/s12909-024-05423-0) | q3 · review · r3 | i? | [Virtual standardized patient training improved alcohol screening and brief intervention sk](vsp-training-skills-rct-mixed-results.md) (qualifies) |
+| [Seifert et al. 2019](https://doi.org/10.1186/s12909-019-1887-1) | q3 · causal · r2 | i3 · large effect straight after teaching, d = 2.41; d = 0.1 at six weeks | [Virtual patients show larger advantages over passive traditional learning (lectures, readi](vp-passive-versus-active-comparison.md) (qualifies) |
+| [Middeke et al. 2018](https://doi.org/10.1371/journal.pone.0203851) | q2 · causal · r1 | i? | [Virtual patients show larger advantages over passive traditional learning (lectures, readi](vp-passive-versus-active-comparison.md) (qualifies) |
+| [Courteille et al. 2018](https://doi.org/10.5116/ijme.5aa3.ccf2) | q3 · causal · r2 | i? | [Virtual patients show larger advantages over passive traditional learning (lectures, readi](vp-passive-versus-active-comparison.md) (qualifies) |
+| [Liaw SY 2015](https://doi.org/10.2196/jmir.3853) | q3 · causal · r2 | i? | [Nurses randomised to a web-based simulation scored higher than a control group on clinical](web-simulation-outperforms-control-ancova.md) (supports) |
+| [Karakuş Akan 2014](https://doi.org/10.1186/1472-6920-14-155) | q2 · causal · r1 | i? | [Final-year medical students given computer-based simulation on top of traditional teaching](cb-simulation-more-correct-approaches-emergency-cases.md) (supports) |
+| [Jiang Juming 2026](https://doi.org/10.2196/82756) | q2 · review · r3 | i? | [In an RCT reviewed by this study, an LLM-based digital patient improved ophthalmology medi](llm-digital-patient-improves-history-taking-rct.md) (supports) |
+| [Wang Qianyun 2025](https://doi.org/10.1186/s12909-025-07225-4) | q3 · causal · r2 | i? | [VR-group students scored significantly higher than control students on physical examinatio](vr-group-higher-physical-exam-ultrasound-diagnosis-scores.md) (supports) |
+| [Dankbaar 2016](https://doi.org/10.1007/s10459-015-9641-x) | q3 · causal · r2 | i? | [Adding open patient cases, whether low-fidelity text-based or high-fidelity game-based, di](open-cases-no-skill-gain-novices-emergency-care.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 Later trials agree with the pooled result only in part. A 12-week course with virtual patients gave slightly higher scores on several clinical skills, by one to three points in 100. A two-hour session with virtual cases in a serious game did no better than paper cases and a lecture on a reasoning test, straight away or a month later. The trials differ in dose, learners and outcome, so they do not show which of these explains the difference.
@@ -131,7 +169,6 @@ Later trials agree with the pooled result only in part. A 12-week course with vi
 - [Virtual simulations and mannequins or real persons show no significant difference in fostering clinical reasoning, but the evidence is inconclusive](vs-mannequin-rp-no-difference-clinical-reasoning.md) — related
 - [Virtual simulations and mannequins or real persons show no significant difference in improving knowledge in medical and nursing education](vs-mannequin-rp-no-difference-knowledge.md) — related
 - [Virtual simulations and real persons show no significant difference in enhancing communication skills](vs-rp-no-difference-communication-skills.md) — reports the opposite
-- [Virtual patient simulations are at least as effective as traditional education for knowledge outcomes (pooled SMD=0.11)](vp-vs-traditional-knowledge-smd-011.md) — related
 - [Most trainees never performed several procedures: 90% skipped intraosseous access, 88.5% skipped paracentesis](most-trainees-skip-rare-procedures.md) — related
 - [Patient-in-classroom teaching was rated higher in overall teaching quality than traditional lectures, with a large effect size](patient-in-classroom-higher-teaching-quality.md) — related
 - [VR simulation training produces higher DOPS procedural skill scores than real-patient or mannequin training for ECG lead placement](vr-training-higher-dops-ecg-lead-placement.md) — related

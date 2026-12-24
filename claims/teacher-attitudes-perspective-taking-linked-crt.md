@@ -41,6 +41,19 @@ Cross-sectional online survey of 143 Dutch primary school teachers; multivariate
 
 > "Teachers' more positive Multicultural Attitudes and higher Perspective Taking Abilities were significantly associated with engaging more in both the Culturally and Socially Sensitive aspects of Culturally Responsive Teaching."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do teachers' beliefs about culture and equity show in how they teach and in what they notice about students?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **4 distinct studies** (2 associational, 2 causal), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Abacioglu 2020](https://doi.org/10.1111/bjep.12328) | q2 · associational · r2 | i? | this claim |
+| [Brady Laura M. 2024](https://doi.org/10.1073/pnas.2322872121) | q2 · causal · r2 | i? | [Teachers' endorsement of multiculturalism predicted more frequent use of interdependent te](multiculturalism-beliefs-predict-interdependent-practices.md) (supports) |
+| [Civitillo 2025](https://doi.org/10.1002/jcop.70056) | q3 · causal · r2 | i2; i? | [Higher self-reported critical reflection predicts higher perceived microaggression in clas](critical-reflection-predicts-microaggression-noticing.md) (supports); [Empathy is not related to preservice teachers' noticing of ethnic microaggressions](empathy-not-related-to-microaggression-noticing.md) (counts against) |
+| [Littenberg-Tobias 2021](https://doi.org/10.1177/23328584211045685) | q2 · associational · r2 | i? | [In Roster Justice, Avoidant-mindset participants described roster disparities in racially ](roster-justice-topics-track-avoidant-aware-mindsets.md) (supports); [In Layers, Context-Centered-mindset participants drew on students' communities and home li](layers-topics-track-context-centered-mindsets.md) (supports); [In the Jeremy's Journal simulation, Equality-mindset participants more often cited school ](jeremy-journal-topics-track-equality-equity-mindsets.md) (supports); [In Coach Wright, Asset-mindset participants noticed Jeremy's positive behaviors while Defi](coach-wright-topics-track-asset-deficit-mindsets.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

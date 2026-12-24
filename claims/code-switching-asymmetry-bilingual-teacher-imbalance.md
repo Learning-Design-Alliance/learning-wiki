@@ -43,6 +43,7 @@ Case study of a Spanish-English program in its second year at one Phoenix elemen
 
 ## Discussion
 
-
 ## Related Claims
+
+- [L1 serves academic functions such as explaining target-language aspects, facilitating comprehension, and scaffolding](l1-academic-functions-facilitate-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Contrary to program guidelines, English acquisition was given priority over Spanish acquisition in practice](english-priority-over-spanish-in-practice.md) — related

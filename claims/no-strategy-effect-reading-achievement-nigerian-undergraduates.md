@@ -40,8 +40,13 @@ ANCOVA on pre-post data from a randomised block experiment with 285 first-year u
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prior studies report positive relationships between genre awareness or genre-based instruction and reading comprehension](prior-gbi-reading-studies-positive-findings.md) — the general claim this finding bears on, with the studies behind it
+
+- [Primary pupils taught reading comprehension with prior knowledge questions scored higher on a comprehension post-test than pupils at another school given their usual lessons](prior-knowledge-questions-improve-reading-comprehension.md) — the general claim this finding bears on, with the studies behind it
+
+- [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Instructional strategy has a significant main effect on undergraduates' attitude to reading](strategy-instruction-significant-attitude-effect.md) — related
 - [Seventh-grade Thai students taught with applied instruction through the genre-based approach achieved significantly higher English reading comprehension post-test scores than students taught with the teacher's manual](genre-based-approach-reading-comprehension-thai-grade7.md) — reports the opposite
 - [EFL preparatory students explicitly taught four reading comprehension strategies with short stories scored higher on a reading comprehension post-test than a non-randomised group following the regular syllabus, in a study with no pre-test](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — reports the opposite
@@ -51,7 +56,7 @@ ANCOVA on pre-post data from a randomised block experiment with 285 first-year u
 - [Scheffe post-hoc comparisons ranked concept mapping highest, followed by cooperative learning, then conventional teaching, with all pairwise differences significant](scheffe-posthoc-concept-mapping-highest-trigonometry.md) — related
 - [Seventh-grade Thai students taught with the genre-based approach reported significantly higher motivation to read English than students taught with the teacher's manual](genre-based-approach-reading-motivation-thai-grade7.md) — related
 - [Ethiopian EFL university students taught reading strategies gained significantly from pre-test to post-test but did not significantly outscore a class taught conventionally](strategy-instruction-significant-prepost-gain-efl.md) — related
-- [Question-generation strategy produces significantly better overall reading comprehension performance than conventional instruction](question-generation-significant-overall-effect-reading-comprehension.md) — reports the opposite
+- [One study of 120 Iranian EFL learners reports a significant reading-comprehension difference between question-generation and conventional groups, but the group means it prints barely differ](question-generation-significant-overall-effect-reading-comprehension.md) — reports the opposite
 - [DR-TA through tales of virtue produced significantly higher English reading comprehension than a traditional approach in Thai seventh-grade students](dr-ta-higher-english-reading-comprehension-than-traditional.md) — related
 - [All three experimental approaches were equally effective for spelling achievement and significantly better than conventional instruction](three-approaches-equal-spelling-achievement.md) — reports the opposite
 - [L1E undergraduates read faster and score higher on time-restricted reading comprehension than EAL and EFL peers, with no group difference in time-unrestricted comprehension](l1e-reading-speed-advantage-time-restricted-comprehension.md) — related

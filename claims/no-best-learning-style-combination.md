@@ -49,6 +49,6 @@ Theoretical argument, not a tested result: the article asserts that each learnin
 
 ## Related Claims
 - [Learning style/teaching style congruency is related to academic performance and to student evaluations of the course and instructor, and S–N preference discrepancy appears to contribute to student dissatisfaction](mbti-congruency-performance-evaluations.md) — related
-- [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — related
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — related
 - [Strong unmet learning-style preferences produce stronger negative effects on performance than moderate or weak unmet preferences](strong-preferences-stronger-mismatch-effects.md) — related
 - [Learning style (auditory, read, kinesthetic) has a statistically significant effect on elementary students' emotional intelligence](learning-style-significant-effect-emotional-intelligence.md) — related

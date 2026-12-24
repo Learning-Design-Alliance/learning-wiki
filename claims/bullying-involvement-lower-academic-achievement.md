@@ -80,6 +80,18 @@ Random-effects meta-analysis of k = 14 studies of bullying involvement and acade
 
 > "The combined pooled effect size showed that children who are involved in bullying behaviour were significantly more likely to have low academic achievement (k = 14) (OR = 0.61, 95% CI (0.47, 0.79), p = 0.000)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do pupils caught up in bullying do worse at school?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 quant-synthesis, 1 review), `q2`–`q3`, 2 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Muthanna 2021](https://doi.org/10.3390/ijerph18052209) | q3 · quant-synthesis · r2 | i1 | this claim |
+| [Moore SE 2017](https://doi.org/10.5498/wjp.v7.i1.60) | q3 · quant-synthesis · r3 | i1 | [Bullying victimization is associated with poor academic achievement and loneliness, but no](bullying-victimization-academic-social-functioning.md) (supports) |
+| [Juvonen 2019](https://doi.org/10.1080/00461520.2019.1655645) | q2 · review · r2 | i? | [Peer victimization is associated with more school absences and lower grades and achievemen](peer-victimization-academic-costs.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

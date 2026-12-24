@@ -14,7 +14,7 @@ grain_size: unit
 # Learner-Question-Driven Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 21 claims (10 for, 10 mixed, 1 against) · 25 studies (7 causal, 6 review, 4 qualitative, 3 design, 2 quant-synthesis, 2 associational, 1 theoretical), `q1`–`q4` · 4 of 25 report an effect size · 18 claims rest on one study
+> **Evidence** · 25 claims (13 for, 11 mixed, 1 against) · 29 studies (7 causal, 7 review, 4 quant-synthesis, 4 qualitative, 3 associational, 3 design, 1 theoretical), `q1`–`q4` · 6 of 29 report an effect size · 20 claims rest on one study
 
 ## Description and scope
 
@@ -84,6 +84,16 @@ Ask for three facts when the brief omits them: **the list of required outcomes t
 | `online-self-paced`, no live teacher to curate | Collect questions in a forum, have a person curate on a set schedule, and give each learner the selected set; without a curator, treat it as a different design | untested proposal |
 | A large class | Have small groups merge and submit their top two or three questions before curation | untested proposal |
 | Only a few lessons are available | Elicit and curate in one session, select two or three questions, and cut cycles to one consolidation | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does having learners write their own questions about what they study improve understanding?* [Self-questioning improves comprehension](../claims/self-questioning-improves-comprehension.md) [+M]
+- *What gets learners to ask more or better questions: training, prompts, or a changed activity?* [Explicit training in constraint-seeking questions showed only moderate, non-generalizing benefits, whereas prompting explanation supports better question asking](../claims/question-asking-interventions-mixed-success.md) [~W]
+- *Do learners who write or ask more questions do better in the course exam?* [Question writing frequency correlates most strongly with summative examination performance among PeerWise activities](../claims/question-writing-frequency-correlates-summative-performance.md) [+W]
+- *When learners investigate their own questions, does teacher guidance beat leaving the inquiry to them?* [Teacher Guided Inquiry Outperforms Student Led](../claims/teacher-guided-inquiry-outperforms-student-led.md) [+M]
+- *Does inquiry-based teaching raise science achievement over the usual instruction?* [Inquiry Based Teaching Improves Science Achievement](../claims/inquiry-based-teaching-improves-science-achievement.md) [+S]
 
 ## Elements and limits
 

@@ -62,7 +62,8 @@ Qualitative analysis of a freeform post-event response asking students to explai
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Hackathon participants reported increases in understanding, interest, skills, and confidence, and most expected to apply what they learned within the following year](hackathon-self-reported-gains-and-adoption.md) — the general claim this finding bears on, with the studies behind it
 - [The hackathon shifted several students away from neutral on interest in working with quantum computers and STEM fields, though not all shifts were positive](quantum-hackathon-opinion-shifts.md) — related
 - [Participants reported being generally more versed in linear algebra and Python whilst being new to quantum computing](participants-more-versed-python-linear-algebra-than-quantum.md) — related

@@ -62,8 +62,9 @@ Pseudo-R² calculation comparing the school-level variance in GPA growth between
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Teacher-recorded problem behavior fell faster over four semesters in Texas charter schools that used the Second Step social-emotional curriculum than in schools of the same system that did not, though it had started higher](second-step-reduces-problem-behaviors-longitudinal.md) — related
 - [No reliable difference in the growth of teacher-recorded prosocial behavior was detected between Texas charter schools that used the Second Step curriculum and schools of the same system that did not](second-step-no-effect-prosocial-behavior-growth.md) — related
 - [Children enrolled for two years in centers whose leaders and teachers received job-embedded professional development grew faster in teacher-rated social-emotional development than comparison children, with no reliable difference in language, cognitive, literacy or mathematics growth](ece-pdi-two-year-sel-growth-effect.md) — related

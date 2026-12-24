@@ -27,7 +27,7 @@ sources:
 # Guide change efforts with systemic understanding, focusing interventions on one framework component at a time as needed
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (21 for, 7 mixed) · 26 studies (7 theoretical, 5 review, 4 causal, 4 associational, 4 qualitative, 2 design), `q1`–`q3` · 3 of 26 report an effect size · 27 claims rest on one study
+> **Evidence** · 30 claims (23 for, 7 mixed) · 28 studies (7 theoretical, 6 review, 5 causal, 4 associational, 4 qualitative, 2 design), `q1`–`q3` · 3 of 28 report an effect size · 29 claims rest on one study
 
 ## Conditional relationship
 
@@ -137,6 +137,8 @@ Settings, innovations and outcomes differ across these claims: dissemination of 
 
 - *Does an innovation's adoption and effect depend on the rest of the system it enters, beyond the innovation itself?* [An innovation foreign to the rest of its system may be rejected; lasting change needs a coordinated bundle of innovations.](../claims/isolated-innovations-are-rejected-by-the-system-they-enter.md) [+M]
 - *Does choosing an innovation with good average evidence secure results locally, or do implementation and support decide them?* [Overfocusing on intervention selection alone risks a 'magic bullet' view because average positive outcomes do not guarantee local success](../claims/magic-bullet-risk-selection-without-needs-assessment.md) [+W]
+- *Does training or supporting staff change practice and results when the organisation around them stays the same?* [In a review of therapist training studies, training that addressed only the therapist improved rated skill in some studies but left trainees below proficiency](../claims/behavior-change-requires-all-sc-levels-active-learning.md) [+W]
+- *Does reforming the whole school at once raise achievement over similar schools?* [Reformed elementary schools made significant test-score improvements versus matched comparison schools, with gains growing gradually over four years](../claims/chicago-turnaround-elementary-test-score-gains-gradual.md) [+M]
 
 ## Further evidence, not yet read against this model
 

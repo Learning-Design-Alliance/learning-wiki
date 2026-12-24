@@ -41,6 +41,20 @@ Random-effects meta-analysis of 16 studies (Ntotal = 4660) assessing lesson-time
 
 > "The meta-analysis showed a significant, large, positive effect of physically active lessons on lesson-time physical activity compared to control lessons (SMD = 2.33, 95%CI [1.42, 3.25], p < .0001; Figure 4)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do pupils move more during an active lesson than during an ordinary one?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 quant-synthesis), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Norris E 2019 | q3 · quant-synthesis · r? | i3 | this claim |
+| [Donnelly Joseph E. EDD 2017](https://doi.org/10.1016/j.ypmed.2017.02.006) | q2 · causal · r2 | i? | [Student and teacher physical activity levels during lessons were higher in A+PAAC schools,](apaac-sofit-and-intensity-higher-intervention.md) (supports) |
+| [Bacon Paul 2021](https://doi.org/10.1093/her/cyab020) | q2 · causal · r1 | i? | [PAL lessons elicit moderate-to-vigorous heart-rate responses (73% HRmax) versus very light](pal-moderate-vigorous-heart-rate.md) (supports) |
+| [Mullender-Wijnsma et al. 2015](https://doi.org/10.1186/s12889-015-1745-y) | q2 · causal · r2 | i? | [F&V lessons generated MVPA during on average 60% of lesson time, with high intensity exerc](fv-lessons-60-percent-mvpa.md) (supports) |
+| [Have Mona 2018](https://doi.org/10.1371/journal.pone.0208787) | q3 · causal · r2 | i? | [Objective accelerometer assessment showed only a non-significant tendency toward higher ph](pa-during-math-lessons-nonsignificant-increase.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

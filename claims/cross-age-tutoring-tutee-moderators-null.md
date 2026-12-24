@@ -61,8 +61,9 @@ Subject-area moderator for tutees was non-significant (b = −0.19, SE = 0.16, p
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Tier 2 dosage and scheduling findings are mixed: more frequent kindergarten sessions helped, but first-grade studies found no outcome differences across 16-hour and 32-hour schedules](tier2-dosage-scheduling-mixed-findings.md) — the general claim this finding bears on, with the studies behind it
 - [Cross-age tutoring produces a small-to-moderate positive effect on academic outcomes for both tutors and tutees](cross-age-tutoring-positive-academic-effects-both-roles.md) — related
 - [Removing outliers does not meaningfully change cross-age tutoring meta-analysis results](cross-age-tutoring-sensitivity-outliers-null.md) — related
 - [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — a broader claim this one bears on

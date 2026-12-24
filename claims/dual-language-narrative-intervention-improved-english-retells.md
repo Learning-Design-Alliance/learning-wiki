@@ -43,12 +43,13 @@ Single-case multiple-baseline design across three Head Start groups of eight pre
 
 ## Discussion
 
-
 ## Learner Variables
 - [Oral Language](../learner-variables/oral-language.md) — outcome: instruction changes it
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [In two small studies, third- and fourth-graders answered comprehension questions or identified story elements more accurately after story-map instruction](story-mapping-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Response to intervention varied individually and could not be predicted from children's Spanish language skills on the CELF-P-2](response-variability-not-predicted-by-spanish-scores.md) — related
 - [Children maintained already high Spanish retelling skills during intervention, with no change in Spanish retells](spanish-retells-maintained-no-change.md) — related
 - [Dual language narrative intervention produced a large English vocabulary gain (d = .98) but only a small Spanish vocabulary gain (d = .34)](english-vocabulary-large-effect-spanish-small.md) — related

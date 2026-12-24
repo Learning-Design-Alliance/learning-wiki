@@ -44,8 +44,9 @@ Prospective monocentric study in which 112 fifth-year medical students self-sele
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The advantage of simulation games shrinks or reverses when the comparison group learns via active instructional methods](active-comparison-instruction-reverses-simulation-game-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [EMERGE exposed students to eight times more clinical cases than PBL in identical learning time without hampering measured learning outcome](emerge-eightfold-case-exposure-same-time.md) — related
 - [In a final session with four unknown cases, the EMERGE group achieved significantly higher aggregate scores than the PBL group in all four cases](emerge-group-better-unknown-cases-final-session.md) — related
 - [EMERGE-group students outperformed PBL-group students in four of seven performance categories in the final session, including correct diagnosis in three of four cases](emerge-better-diagnosis-and-therapy-subscores.md) — related

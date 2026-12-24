@@ -62,8 +62,9 @@ Null finding from the same regression analysis: percent of high-level questions 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Question writing frequency correlates most strongly with summative examination performance among PeerWise activities](question-writing-frequency-correlates-summative-performance.md) — the general claim this finding bears on, with the studies behind it
 - [The exam benefit of the TQ assignment was significant only for low-transition reasoners, with no significant interaction between reasoning ability and treatment](tq-benefit-low-transition-reasoners.md) — related
 - [Higher question-asking originality and complexity were negatively correlated with closed-ended multiple-choice exam performance](question-originality-complexity-negative-exam.md) — related
 - [Students' participation in preparatory exercises positively predicted their final exam grade in every intervention year (β = 0.16–0.31; R² = 0.03–0.16)](participation-preparatory-exercises-predicts-exam-grade.md) — related

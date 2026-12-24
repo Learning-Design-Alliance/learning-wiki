@@ -43,8 +43,9 @@ An exploratory log-data analysis of practice transactions showed that when unit 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Perceived control and choice benefit motivation and simple-fact learning, but most students do not manage their learning effectively when given choice](choice-benefits-motivation-but-learners-manage-poorly.md) — the general claim this finding bears on, with the studies behind it
 - [Highly scaffolded tutoring with an unfamiliar strategy yields larger conceptual learning gains than lowly scaffolded tutoring with strategy freedom](high-scaffolding-unfamiliar-strategy-conceptual-gains.md) — related
 - [Procedural learning gains do not significantly differ between the highly and lowly scaffolded tutoring systems](procedural-gains-no-difference-between-scaffolding-levels.md) — related
 - [Students prefer the lowly scaffolded, strategy-free tutoring system for usability and enjoyment](students-prefer-low-scaffolded-strategy-free-tutor.md) — related

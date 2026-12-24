@@ -62,8 +62,9 @@ Study 7's Bayesian model found a visualization × text-type interaction (Generic
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Realism effects on learning depend on knowledge type: advantages for surface learning, disadvantages for abstract content](knowledge-type-moderates-realism-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Elementary school children generalize most broadly when the text is generic and the visualization is rich](children-generic-rich-visualization-interaction.md) — related
 - [In Studies 2-6, the perceptual richness of visualizations had no effect on undergraduates' generalization](no-visualization-effect-studies-2-6.md) — related
 - [Dual-mode (auditory plus visual) presentation of worked examples enhances subsequent problem-solving efficiency, except under high visual-search conditions without attention cues](dual-mode-worked-example-presentation.md) — related

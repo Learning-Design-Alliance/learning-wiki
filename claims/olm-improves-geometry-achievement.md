@@ -63,8 +63,9 @@ Mann-Whitney test on pre-test scores of both 27-student groups gave U = 360.000,
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Exposure to field trips to informal science institutions produces small positive effects on middle school students' standardized science test scores](field-trips-small-positive-science-score-effects.md) — the general claim this finding bears on, with the studies behind it
 - [After OLM lessons, students’ motivation correlates highly and significantly positively with their geometry achievement (ρ = 0.764)](motivation-achievement-correlation-after-olm.md) — related
 - [Geometry achievement and retention showed no significant gender differences in either the GSP or the traditional teaching group](no-gender-difference-geometry-achievement-retention.md) — related
 - [The OLM method significantly increases elementary students’ observed motivation to learn mathematics in geometry](olm-increases-student-motivation.md) — related

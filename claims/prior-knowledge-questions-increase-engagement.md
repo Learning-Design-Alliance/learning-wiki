@@ -46,7 +46,7 @@ Authors' observational account from lessons conducted during the eight-week trea
 
 ## Related Claims
 - [Primary pupils taught reading comprehension with prior knowledge questions scored higher on a comprehension post-test than pupils at another school given their usual lessons](prior-knowledge-questions-improve-reading-comprehension.md) — related
-- [Positioning students as sources increases productive participation in science discourse](positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) — a broader claim this one bears on
+- [In one lower-secondary genetics class, most of the everyday resources that students brought into talk came up in exchanges among several participants](positioning-students-as-sources-increases-productive-participation-in-science-discourse.md) — a broader claim this one bears on
 - [In one chemistry class, students who were active in an experiment still did worse on the volume-and-rate item after the lesson (48% to 42% correct)](active-engagement-insufficient-cycle1-volume-item.md) — related
 - [JPA lessons showed increased learner involvement and participation compared with passive traditional lessons](jpa-increases-learner-involvement-participation.md) — related
 - [During classroom observation, think-talk-write students appeared more enthusiastic and confident in mathematics than expository-taught students](ttw-classroom-observation-enthusiasm-confidence.md) — related

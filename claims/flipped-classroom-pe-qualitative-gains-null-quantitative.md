@@ -43,8 +43,9 @@ The review reports Frew's (2023) intervention implementing "a hybrid methodology
 
 ## Discussion
 
-
 ## Related Claims
+
+- [TBL students show significantly higher classroom engagement than LBL students](tbl-higher-engagement-than-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [A six-week MOOC-based flipped learning course produced no significant change in students' self-efficacy or self-regulated learning](mbfl-no-change-se-srl.md) — related
 - [Flipped learning significantly improves motivation and autonomy in physical education in both educational stages, with a medium-low association](flipped-pe-motivation-autonomy-significant.md) — related
 - [The flipped classroom model has been proposed to support high-level cognitive skills, critical thinking, motivation, and interactions in nursing education](flipped-classroom-high-level-cognitive-skills-nursing.md) — related

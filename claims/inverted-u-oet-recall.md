@@ -43,8 +43,9 @@ Likelihood ratio test on Experiment 2 data comparing linear versus quadratic fit
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Retrieval Failure Reduces Benefit](retrieval-failure-reduces-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Experimentally, adaptive scheduling at OET 0.86 and 0.94 produced significantly higher final-test recall than OET 0.40, OET 0.98, and a conventional S15 schedule](experiment-oet-86-94-significantly-higher-recall.md) — related
 - [Effortful regulation is maximized at moderate levels of emotional and physiological reactivity and declines at very low or very high levels](inverted-u-arousal-executive-function.md) — a broader claim this one bears on
 - [Curiosity and confidence show an inverted U-shaped relationship, peaking at an intermediate confidence level](inverted-u-curiosity-confidence-relationship.md) — related

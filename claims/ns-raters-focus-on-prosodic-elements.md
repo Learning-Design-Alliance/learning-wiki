@@ -45,6 +45,8 @@ Pilot phase of the same small study: native-speaker colleagues rated recorded re
 Problems in the article itself, found on checking this page against it: The article prints statistics that cannot be right: average totals of five ratings on a 1-5 scale are given as 4.1, 4.3 and 4.0, below the minimum possible total of 5, and a rise from 4.3 to 9.6 is called 132.26% (it is 123%).
 
 ## Related Claims
+
+- [Word stress errors discriminate between L2 learners of all comprehensibility levels](word-stress-errors-discriminate-all-comprehensibility-levels.md) — the general claim this finding bears on, with the studies behind it
 - [The learner's first language influences target-language pronunciation and is a significant factor in foreign accents, causing errors in aspiration, intonation, and rhythm](native-language-interference-shapes-pronunciation-errors.md) — related
 - [Gains were largest in stress and pronunciation, smallest in speech-sound articulation, and about 10% of experimental students showed no progress](component-level-prosodic-gain-pattern.md) — related
 - [Connected speech is a natural feature of native-speaker English that contributes to speech naturalness and intelligibility](connected-speech-naturalness-importance.md) — related

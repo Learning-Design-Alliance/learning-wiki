@@ -43,8 +43,9 @@ Prospective randomized controlled trial at WUST: 48 fifth-semester students rand
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across trials of community nurse training, hybrid programmes show a larger effect on nurses' skills than onsite programmes, each compared with its own control group](hybrid-training-larger-skill-effects-than-onsite.md) — the general claim this finding bears on, with the studies behind it
 - [Blended teaching outperformed traditional offline teaching on every individual OSCE station, with the largest gaps in physical examination and disinfection & draping](blended-teaching-osce-item-differences.md) — a narrower finding that bears on this claim
 - [Blended-teaching students reported positive perceptions, with a majority preferring it to traditional offline teaching and willing to adopt it in other courses](blended-teaching-positive-student-perceptions.md) — related
 - [VSO blended teaching significantly improves comprehensive practical performance in a clinical microbiology laboratory course compared with traditional video-based teaching](vso-improves-comprehensive-practical-performance.md) — related

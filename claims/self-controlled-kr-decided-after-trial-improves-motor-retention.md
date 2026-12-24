@@ -143,17 +143,19 @@ Twenty-eight adults practised golf putting without seeing where the ball stopped
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Who should decide when feedback arrives, and does the setting (in front of peers, mid-performance) matter?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **7 distinct studies** (4 causal, 2 qualitative, 1 design), `q1`–`q3`, 1 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Who should decide when feedback arrives, and does the setting (in front of peers, mid-performance) matter?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **9 distinct studies** (6 causal, 2 qualitative, 1 design), `q1`–`q3`, 2 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Carter 2014](https://doi.org/10.3389/fpsyg.2014.01325) | q3 · causal · r1 | i? | this claim |
+| [Carter 2014](https://doi.org/10.3389/fpsyg.2014.01325) | q3 · causal · r1 | i? | this claim; [Learners who could decide after a trial whether to receive knowledge of results (Self-Afte](self-controlled-kr-decided-after-trial-improves-motor-transfer.md) (supports); [In one slider-positioning experiment, deciding only before each trial whether to receive k](self-controlled-kr-decided-before-trial-shows-no-benefit-over-yoked.md) (qualifies) |
 | [von Lindern & Fairbrother 2022](https://doi.org/10.3389/fspor.2022.816571) | q3 · causal · r2 | i? | this claim |
 | [Woodard & Fairbrother 2020](https://doi.org/10.3389/fpsyg.2020.01046) | q3 · causal · r2 | i? | this claim |
 | [Yamaguchi et al. 2026](https://doi.org/10.3390/bs16040517) | q3 · causal · r1 | i2 · medium effect on the retention test, r = 0.44 | this claim |
 | [Gómez Argüelles 2019](https://doi.org/10.15446/profile.v21n1.69508) | q1 · qualitative · r3 | i? | [In a case study of six university EFL teachers, five said they delay oral corrective feedb](teachers-favor-delayed-ocf-over-immediate.md) (qualifies) |
 | [Zhiqi Gao 2026](https://doi.org/10.48550/arxiv.2606.17512) | q2 · qualitative · r3 | i? | [Several medical students preferred a debrief after an AI patient consultation over in-sess](feedback-timing-post-session-debrief-preference.md) (qualifies) |
 | [Rienties 2026](https://doi.org/10.1016/j.caeai.2026.100607) | q2 · design · r3 | i? | [Distance students prefer an institution-embedded assistant offering 24/7 immediate, contex](aida-preferred-24-7-context-specific-feedback.md) (qualifies) |
+| [Akizuki et al. 2025](https://doi.org/10.3389/fpsyg.2025.1638827) | q3 · causal · r2 | i? | [In one slider-positioning experiment, deciding only before each trial whether to receive k](self-controlled-kr-decided-before-trial-shows-no-benefit-over-yoked.md) (qualifies) |
+| [Shahbaz 2024](https://doi.org/10.1038/s41598-024-63387-z) | q3 · causal · r2 | i3 | [In children at risk for DCD, big visual illusion plus self-controlled practice yielded low](big-illusion-self-controlled-retention-advantage-dcd.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

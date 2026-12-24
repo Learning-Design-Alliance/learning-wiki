@@ -43,7 +43,8 @@ End-of-course Likert questionnaire in the same randomized trial; items B (study 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Flipped-classroom students reported more burden and pressure and spent more preparation time than lecture-based students](flipped-classroom-burden-pressure-preparation-time.md) — the general claim this finding bears on, with the studies behind it
 - [Trainee nurses taught ECG arrhythmia interpretation with the CRISP method in a flipped classroom scored significantly higher one week after training than nurses taught by lecture-based learning](crisp-flipped-ecg-scores-higher-one-week.md) — related
 - [Trainee nurses in the CRISP flipped-classroom group reported significantly higher self-learning enthusiasm, understanding of teaching content, satisfaction with teaching mode and effectiveness, and interest in learning ECG than the LBL group](crisp-flipped-attitudes-higher.md) — related

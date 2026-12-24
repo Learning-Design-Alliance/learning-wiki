@@ -45,8 +45,9 @@ Two-arm parallel-group clinical trial, not randomised, of 184 ten-year-old child
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Experiential learning is reported to increase engagement, practical skills and ethical reasoning in human services education](experiential-learning-engagement-skills-ethical-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Both experiential learning and traditional lecturing programs significantly improved children's oral health knowledge at 6 and 18 months](both-el-and-tl-improved-knowledge.md) — related
 - [Gingival health and caries did not differ between the EL and TL groups; caries increased significantly in both groups at 18 months](gingivitis-caries-no-group-differences.md) — related
 - [Oral health behavior and attitude rose from baseline to 6 months and fell by 18 months in both groups; within-group changes were not statistically significant](behavior-attitude-gains-not-sustained.md) — related

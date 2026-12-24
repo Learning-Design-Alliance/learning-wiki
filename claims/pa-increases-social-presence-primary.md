@@ -43,8 +43,9 @@ Randomized between-subjects experiment with 132 Dutch primary school pupils (M a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Instructor presence did not raise self-reported social presence or perceived learning, contrary to a recent meta-analytic finding](instructor-presence-no-social-presence-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Embedding a parsimonious non-interactive animated pedagogical agent in an instructional video does not significantly improve primary school pupils' retention or transfer performance](pa-no-learning-effect-primary.md) — related
 - [Minimal human-like cues suffice to trigger automatic social reactions to embodied agents, though the role of visual social cues remains contested](minimal-social-cues-trigger-automatic-social-reactions.md) — a broader claim this one bears on
 - [Agent appearance (iconic vs realistic) shows no significant difference in retention, transfer, or interest](apa-appearance-null-effect.md) — related

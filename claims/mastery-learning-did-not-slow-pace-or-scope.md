@@ -104,11 +104,11 @@ Two trials randomly assigned English schools to Mathematics Mastery, a programme
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*What does it cost in time and coverage, and what happens when learners do not reach the criterion?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **8 distinct studies** (5 causal, 1 quant-synthesis, 1 qualitative, 1 design), `q1`–`q3`, 2 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*What does it cost in time and coverage, and what happens when learners do not reach the criterion?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **9 distinct studies** (6 causal, 1 quant-synthesis, 1 qualitative, 1 design), `q1`–`q3`, 2 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| Fitzpatrick 1985 | q2 · causal · r2 | i? | this claim; [Trained teachers allocated about 20 percent of class time to the feedback-corrective/enric](training-increases-feedback-corrective-loop-time.md) (qualifies) |
+| Fitzpatrick 1985 | q2 · causal · r2 | i? | this claim; [Trained teachers allocated about 20 percent of class time to the feedback-corrective/enric](training-increases-feedback-corrective-loop-time.md) (qualifies); [After training in mastery learning, high school mathematics teachers made room for feedbac](time-reallocated-across-instructional-functions.md) (supports) |
 | [Slavin & Karweit 1982](https://doi.org/10.1037/e454282004-001) | q2 · causal · r1 | i? | this claim |
 | [Slavin 1987](https://doi.org/10.3102/00346543057002175) | q3 · quant-synthesis · r2 | i? | this claim |
 | [Jerrim & Vignoles 2016](https://doi.org/10.1016/j.econedurev.2015.11.003) | q3 · causal · r2 | i0 · negligible effects, -0.003 SD on uncovered topics and 0.100 SD on covered ones | this claim |
@@ -116,6 +116,7 @@ Two trials randomly assigned English schools to Mathematics Mastery, a programme
 | Gadgil 2016 | q1 · design · r2 | i? | [In eSpark quests requiring three post-quiz attempts, students reached the 80 percent maste](espark-post-quiz-mastery-failure-rate.md) (qualifies) |
 | [Alexandre Clin Deffarges 2026](https://doi.org/10.48550/arxiv.2609.00584) | q2 · causal · r2 | i3 | [Socratic participants required nearly twice as many attempts to reach the 80% mastery thre](socratic-more-attempts-many-never-reach-mastery.md) (qualifies) |
 | [Nicole Shechtman 2019](https://doi.org/10.1177/2332858419850482) | q1 · causal · r2 | i? | [The authors interpret the null result as partly reflecting a tension between adaptive mast](adaptive-mastery-versus-coverage-tension-null-result.md) (counts against) |
+| [Arlin 1983](https://doi.org/10.1037//0022-0663.75.2.187) | q3 · causal · r2 | i? | [Group-paced mastery learning takes almost twice as much learning time as nonmastery learni](mastery-learning-almost-doubles-learning-time-four-chapters.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

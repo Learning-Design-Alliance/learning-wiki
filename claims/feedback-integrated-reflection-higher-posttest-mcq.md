@@ -46,6 +46,8 @@ Between-group post-test comparison on day 7 in a randomized controlled trial of 
 Problems in the article itself, found on checking this page against it: The printed normalized learning gains (69.07% and 29.18%) cannot be right for the printed means on a 30-item test: (20.88-11.68)/(30-11.68) = 50% and (15.29-11.29)/(30-11.29) = 21%. The printed figures fit a maximum of about 25.
 
 ## Related Claims
+
+- [In a meta-analysis (descriptively) and two small randomised studies of journals, feedback on learners' self-monitoring entries went with higher outcomes than monitoring without feedback](teacher-feedback-and-revision-descriptive-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Structured reflective sessions significantly improve theoretical knowledge (MCQ) scores of operating room technology students compared with controls](reflective-sessions-improve-mcq-knowledge-or-students.md) — related
 - [Structured reflective sessions significantly improve procedural skills (DOPS) of operating room technology students](reflective-sessions-improve-dops-skills.md) — related
 - [Feedback-integrated reflection yielded a larger percentage learning gain than reflection alone in final-year medical students (78.77% vs 35.43%)](learning-gains-nlg-feedback-integrated-reflection.md) — related

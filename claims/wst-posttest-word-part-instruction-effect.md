@@ -64,11 +64,12 @@ Independent-samples t-test comparing the two intact classes on the Word Segmenta
 
 ## Discussion
 
-
 ## Learner Variables
 - [Morphological Awareness](../learner-variables/morphological-awareness.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — the general claim this finding bears on, with the studies behind it
 - [In a quasi-experiment with one class per condition, Thai sixth graders given word part strategy instruction scored higher on the L1 Translation Test posttest than a class at another school that was not](l1tt-posttest-word-part-instruction-effect.md) — related
 - [In a quasi-experiment with one class per condition, Thai sixth graders given word part strategy instruction scored higher on the Test of Word Part use posttest than a class at another school that was not](twp-posttest-word-part-instruction-effect.md) — related
 - [Thai primary school students scored highest on the word segmentation test, followed by the L1 translation test and the test of word part use](vocabulary-aspect-ordering-wst-l1tt-twp.md) — related

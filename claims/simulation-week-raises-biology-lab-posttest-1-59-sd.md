@@ -43,8 +43,9 @@ Controlled experiment with random assignment of 23 laboratory sections to treatm
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Placing the simulation week after the physical experiment week (E-to-S) shows a slightly larger posttest effect (d = 1.46) than simulation first (S-to-E, d = 1.11), a small 0.35 difference of uncertain meaning](simulation-order-e-to-s-slightly-larger-effect.md) — related
 - [Science process skills scores fell from pretest to posttest within the control group under traditional laboratory instruction, without a significant change](traditional-lab-instruction-no-sps-improvement.md) — related
 - [Procedural accuracy was comparable between VR and physical lab conditions](vr-comparable-procedural-accuracy-composite-lab.md) — related

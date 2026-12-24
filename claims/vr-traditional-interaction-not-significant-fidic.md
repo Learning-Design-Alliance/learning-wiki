@@ -49,4 +49,4 @@ Primary 2×3 mixed-design ANOVA (instructional mode between-subjects, assessment
 - [After adjusting for pre-test performance, students in VR-based sections scored higher on an immediate FIDIC contract administration test than students in non-randomized traditional sections](vr-immediate-posttest-advantage-fidic.md) — related
 - [Self-reported safe medication practice changed over time but the time-by-group interaction was not significant](vr-safe-practice-selfreport-inconclusive.md) — related
 - [The time × mode interaction did not significantly improve model fit for confidence or knowledge, indicating parallel trajectories across delivery modes](time-mode-interaction-null-supervision-training.md) — related
-- [Content knowledge increased significantly across the semester in both classroom types, with the Traditional section showing greater gains](content-knowledge-gains-both-sections.md) — related
+- [Content knowledge rose significantly across the semester in both a traditional and a SCALE-UP active-learning classroom, with no significant difference in gains between them](content-knowledge-gains-both-sections.md) — related

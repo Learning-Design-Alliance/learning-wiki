@@ -43,11 +43,12 @@ Backward-entry logistic regression for the Direct Solution strategy; the printed
 
 ## Discussion
 
-
 ## Learner Variables
 - [Achievement Goal Orientation](../learner-variables/achievement-goal-orientation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Children under salient task goals requested help for more unsolved puzzles than children under salient ego goals](task-goal-prompts-more-help-requests-than-ego-goal.md) — the general claim this finding bears on, with the studies behind it
 - [Use of the Click Through Help strategy was positively predicted by mastery avoidance goals.](click-through-help-predicted-by-mastery-avoidance.md) — related
 - [Approach goals (mastery or performance) correlate positively and avoidance goals (performance or mastery) correlate negatively with nonself-report performance](approach-goals-positive-avoidance-negative-performance.md) — related
 - [Achievement goal scores did not predict use of the Little Help or Step By Step strategies.](achievement-goals-not-predict-little-help-or-step-by-step.md) — related

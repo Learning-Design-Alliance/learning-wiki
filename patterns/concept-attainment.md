@@ -15,7 +15,7 @@ grain_size: lesson, unit
 # Concept Attainment
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 12 claims (8 for, 4 mixed) · 26 studies (15 causal, 8 quant-synthesis, 2 review, 1 theoretical), `q1`–`q4` · 13 of 26 report an effect size · 5 claims rest on one study
+> **Evidence** · 14 claims (10 for, 4 mixed) · 28 studies (17 causal, 8 quant-synthesis, 2 review, 1 theoretical), `q1`–`q4` · 13 of 28 report an effect size · 7 claims rest on one study
 
 ## Description and scope
 
@@ -94,6 +94,8 @@ Do not rank concept attainment against definition-first teaching from these clai
 - *Does comparing analogous cases improve transfer more than studying cases one at a time?* [Analogical Reasoning Improves Transfer](../claims/comparing-contrasting-cases-improves-learning.md) [+M]
 - *Should labelled examples of confusable categories be mixed or presented one category at a time, and for which material?* [Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories](../claims/interleaving-improves-inductive-learning.md) [+M]
 - *Should novices be left to discover the target content without support?* [Unassisted discovery produces less learning than explicit instruction, while discovery enhanced with guidance outperforms other instruction](../claims/minimal-guidance-less-effective-for-novices.md) [~S]
+- *Does teaching with the concept attainment model raise learning over the usual teaching?* [Grade-10 mathematics learning outcomes are higher under the concept attainment model than under direct instruction](../claims/concept-attainment-higher-math-outcomes-than-direct.md) [+W]
+- *Do learners learn a rule better by working it out from examples than by being told it first?* [IEGI students significantly outperformed DEGI students in oral production of English tenses one week after treatment](../claims/iegi-outperforms-degi-oral-production.md) [+W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->

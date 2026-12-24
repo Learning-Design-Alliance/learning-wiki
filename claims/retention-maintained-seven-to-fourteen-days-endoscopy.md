@@ -50,7 +50,7 @@ Retention analysis of the simulation study: three additional unrefreshed attempt
 - [Bronchoscopy manipulation skills may decay over time, necessitating periodic practice to maintain proficiency](bronchoscopy-skill-decay-periodic-practice.md) — related
 - [VSP training effects on MI fidelity are maintained at 3-month follow-up without human instruction](vsp-skill-maintenance-three-months.md) — related
 - [Cognitive training gains are maintained or further enhanced at two-month follow-up](act-cognitive-gains-sustained-follow-up.md) — related
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md) — related
 - [Gains from a one-week intensive second-language course held at a three-week follow-up with no structured practice afterwards, in a single-group pilot.](l2-fluency-gains-persist-weeks-without-practice.md) — related
 - [Addition fluency gains from strategy training are maintained at 5-month follow-up but children do not continue to develop after the intensive training ends](fluency-gains-maintained-not-extended-follow-up.md) — related
 - [PICU staff's minimum competency scores fell at 3-month and 12-month follow-up assessments compared with post-baseline scores after high flow training, in one single-group pre-post study](highflow-retention-loss-3-12-months.md) — related

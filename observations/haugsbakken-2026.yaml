@@ -1,0 +1,493 @@
+# Haugsbakken (2026): six video design principles drawn from making one FutureLearn MOOC,
+# and completion data for its 27 self-produced videos over two runs.
+#
+# The unit counted is the VIDEO, recorded as `items`, not the learner. Learner numbers per
+# run are approximate in the source and are in additional_sizes. Drop-off is the
+# complement of the printed completion rate and is itself printed.
+#
+# Only the talking-head against interview difference was tested. The length comparison and
+# the run comparison are descriptive, so they are recorded as means with no contrast result.
+# No video was longer than six minutes. Video-level data are in supplementary tables that
+# were not in the text read.
+
+schema_version: 2
+
+study:
+  key: haugsbakken-2026
+  citation: Haugsbakken, H. (2026). Video design principles for video-making and learner engagement with
+    videos in a MOOC. Frontiers in Education, 11, 1895636.
+  doi: 10.3389/feduc.2026.1895636
+  design:
+    family: mixed-methods
+    design_detail: Practice-based interpretive design study of one MOOC. A hermeneutic analysis of the
+      production work yields design principles; separately, aggregated completion data for the course's
+      own videos are described, with one Welch t-test between two video genres. The video is the unit
+      of analysis; nothing was assigned.
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+  - claim: guo-video-style-engagement-findings
+    bearing: qualifies
+    anchor: haugsbakken-2026
+  - claim: mooc-engagement-declines-with-video-length
+    bearing: qualifies
+    anchor: haugsbakken-2026
+
+evidence_base:
+  unit: items
+  size:
+    value: 27
+    unit: items
+  additional_sizes:
+    - value: 28
+      unit: items
+      note: self-produced videos in the course; one trailer was excluded
+    - value: 500
+      unit: participants
+      note: approximate learners in run 1 (overall course completion about 15%)
+    - value: 2150
+      unit: participants
+      note: approximate learners in run 2 (overall course completion about 21%)
+  population:
+    description: 27 videos made by the course team, all under six minutes, in one FutureLearn course for
+      teachers. The viewers are not described beyond their approximate number.
+    age: unreported
+  context:
+    setting: Digital Transformation in the Classroom, a three-week FutureLearn MOOC on how teachers can
+      integrate digital technologies, made in Norway between 2017 and 2019.
+  arms:
+    - id: talking-head
+      description: Videos in which the course leader reads a script to the camera, with images, slides
+        or illustrations overlaid.
+      size:
+        value: 16
+        unit: items
+      elements:
+        - term: talking-head video
+    - id: interview
+      description: Short videos cut from an interview with a teacher, each built as a three-point narrative.
+      size:
+        value: 11
+        unit: items
+      elements:
+        - term: video interview
+    - id: videos-1-3-min
+      description: Videos lasting from one to less than three minutes.
+      size:
+        value: 11
+        unit: items
+    - id: videos-3-6-min
+      description: Videos lasting from three to six minutes.
+      size:
+        value: 16
+        unit: items
+    - id: run-1
+      description: First course run, October to November 2019; the same 27 videos.
+      size:
+        value: 27
+        unit: items
+    - id: run-2
+      description: Second course run, April to May 2020; the same 27 videos.
+      size:
+        value: 27
+        unit: items
+
+comparisons:
+  - id: talking-head-vs-interview
+    kind: between-groups
+    index_arm: talking-head
+    reference_arm: interview
+    description: Drop-off of talking-head videos against interview videos, runs merged; groups of videos,
+      not of learners.
+  - id: short-vs-longer
+    kind: between-groups
+    index_arm: videos-1-3-min
+    reference_arm: videos-3-6-min
+    description: Videos of 1-3 minutes against 3-6 minutes, runs merged; the article gives descriptive
+      figures only and no test.
+  - id: run-1-vs-run-2
+    kind: other
+    index_arm: run-2
+    reference_arm: run-1
+    description: The same videos in two course runs; descriptive only.
+  - id: all-videos
+    kind: none
+    description: All 27 videos, or the design work as a whole; no contrast.
+
+observations:
+  - id: genre-dropoff-difference-null
+    sample:
+      value: 27
+      unit: items
+    comparison_ref: talking-head-vs-interview
+    outcome:
+      construct: Viewers who did not finish a video
+      source_language: drop-off rate
+      measure: 100% minus the estimated percentage of viewers reaching the end of the video, averaged
+        over videos
+      scale: percent of viewers
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Over the two course runs (October-November 2019 and April-May 2020)
+    result:
+      measure_type: other
+      statistic: t(24.01) = −0.70
+      p_value: '.490'
+      model: Two-tailed Welch independent-samples t-test on the merged video dataset
+      descriptives: talking-head 41.20% (SD 9.66, n = 16); interview 43.60% (SD 8.01, n = 11)
+      interpretation: No support for a difference in average drop-off between the two genres.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: this difference was not statistically significant, t(24.01) = −0.70, p = .490.
+    source_location: Section 4.4, p. 11
+  - id: dropoff-talking-head
+    sample:
+      value: 16
+      unit: items
+    arm_ref: talking-head
+    outcome:
+      construct: Viewers who did not finish a video
+      source_language: drop-off rate
+      measure: 100% minus the estimated percentage of viewers reaching the end of the video, averaged
+        over videos
+      scale: percent of viewers
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Over the two course runs (October-November 2019 and April-May 2020)
+    result:
+      measure_type: mean
+      estimate: 41.2
+      sd: 9.66
+      unit: percent of viewers not reaching the end
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Talking-head videos saw an average viewership drop of 41.20% (SD = 9.66, n = 16)
+    source_location: Section 4.4, p. 11
+  - id: dropoff-interview
+    sample:
+      value: 11
+      unit: items
+    arm_ref: interview
+    outcome:
+      construct: Viewers who did not finish a video
+      source_language: drop-off rate
+      measure: 100% minus the estimated percentage of viewers reaching the end of the video, averaged
+        over videos
+      scale: percent of viewers
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Over the two course runs (October-November 2019 and April-May 2020)
+    result:
+      measure_type: mean
+      estimate: 43.6
+      sd: 8.01
+      unit: percent of viewers not reaching the end
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: interview videos experienced a 43.60% drop (SD = 8.01, n = 11)
+    source_location: Section 4.4, p. 11
+  - id: dropoff-1-3-min
+    sample:
+      value: 11
+      unit: items
+    arm_ref: videos-1-3-min
+    outcome:
+      construct: Viewers who did not finish a video
+      source_language: drop-off rate
+      measure: 100% minus the estimated percentage of viewers reaching the end of the video, averaged
+        over videos
+      scale: percent of viewers
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Over the two course runs (October-November 2019 and April-May 2020)
+    result:
+      measure_type: mean
+      estimate: 36.54
+      unit: percent of viewers not reaching the end
+      note: No SD is printed and the difference between the length groups was not tested. The author writes
+        that further descriptive results did not indicate a clear advantage for the shorter category.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Videos 1–3 min 11 63.46% 36.54%
+    source_location: Table 3, p. 11
+  - id: dropoff-3-6-min
+    sample:
+      value: 16
+      unit: items
+    arm_ref: videos-3-6-min
+    outcome:
+      construct: Viewers who did not finish a video
+      source_language: drop-off rate
+      measure: 100% minus the estimated percentage of viewers reaching the end of the video, averaged
+        over videos
+      scale: percent of viewers
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Over the two course runs (October-November 2019 and April-May 2020)
+    result:
+      measure_type: mean
+      estimate: 46.06
+      unit: percent of viewers not reaching the end
+      note: No SD is printed and the difference between the length groups was not tested. No video lasted
+        longer than six minutes.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Videos 3–6 min 16 53.94% 46.06%
+    source_location: Table 3, p. 11
+  - id: dropoff-all-videos
+    sample:
+      value: 27
+      unit: items
+    arm_ref:
+      - talking-head
+      - interview
+    outcome:
+      construct: Viewers who did not finish a video
+      source_language: drop-off rate
+      measure: 100% minus the estimated percentage of viewers reaching the end of the video, averaged
+        over videos
+      scale: percent of viewers
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Over the two course runs (October-November 2019 and April-May 2020)
+    result:
+      measure_type: mean
+      estimate: 42.18
+      unit: percent of viewers not reaching the end
+      note: Completion percentages were merged as the unweighted mean of the two runs.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: the average drop-off rate for all videos is approximately 42.18%
+    source_location: Section 4.4, p. 11
+  - id: dropoff-run-1
+    sample:
+      value: 27
+      unit: items
+    arm_ref: run-1
+    outcome:
+      construct: Viewers who did not finish a video
+      source_language: drop-off rate
+      measure: 100% minus the estimated percentage of viewers reaching the end of the video, averaged
+        over videos
+      scale: percent of viewers
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: First course run, October to November 2019
+    result:
+      measure_type: mean
+      estimate: 45.49
+      unit: percent of viewers not reaching the end
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Run 1 27 54.51% 45.49%
+    source_location: Table 3, p. 11
+  - id: dropoff-run-2
+    sample:
+      value: 27
+      unit: items
+    arm_ref: run-2
+    outcome:
+      construct: Viewers who did not finish a video
+      source_language: drop-off rate
+      measure: 100% minus the estimated percentage of viewers reaching the end of the video, averaged
+        over videos
+      scale: percent of viewers
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Second course run, April to May 2020
+    result:
+      measure_type: mean
+      estimate: 38.87
+      unit: percent of viewers not reaching the end
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Run 2 27 61.13% 38.87%
+    source_location: Table 3, p. 11
+  - id: dropoff-range-over-videos
+    sample:
+      value: 27
+      unit: items
+    comparison_ref: all-videos
+    outcome:
+      construct: Viewers who did not finish a video
+      source_language: drop-off rate
+      measure: 100% minus the estimated percentage of viewers reaching the end of the video, averaged
+        over videos
+      scale: percent of viewers
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Over the two course runs (October-November 2019 and April-May 2020)
+    result:
+      measure_type: other
+      estimate_range:
+        lower: 19.82
+        upper: 56.9
+        over:
+          value: 27
+          unit: items
+      interpretation: Lowest for a Week 1 talking-head video introducing the week's learning goals, highest
+        for a four-minute talking-head video (Video 23).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: had the highest completion rate, with a relatively low drop-off rate of 19.82%. In contrast,
+      Video 23, another talking-head video but lasting only four minutes, had the highest drop-off rate
+      at 56.90%.
+    source_location: Section 4.4, p. 11
+  - id: viewing-pattern-within-week
+    sample:
+      value: 27
+      unit: items
+    comparison_ref: all-videos
+    outcome:
+      construct: Viewers who did not finish a video
+      source_language: drop-off rate
+      measure: 100% minus the estimated percentage of viewers reaching the end of the video, averaged
+        over videos
+      scale: percent of viewers
+      direction: lower-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Over the two course runs (October-November 2019 and April-May 2020)
+    result:
+      measure_type: qualitative
+      finding: Viewing engagement was highest at the beginning of each week and declined later, and there
+        was a noticeable decline in viewers between the 10% and 25% points of the videos.
+      collection_method: Author's reading of the aggregated completion tables; no test
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: Viewing engagement is highest at the beginning of each week, with lower drop-off rates,
+      while it declines later.
+    source_location: Section 4.4, p. 11
+  - id: six-video-design-principles
+    comparison_ref: all-videos
+    outcome:
+      construct: Principles for designing videos within a MOOC
+      source_language: video design principles
+      measure: Hermeneutic interpretation of course templates, production notes, storyboards and video
+        treatments
+      scale: six named principles
+      direction: contextual
+      role: other
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: Production period, August 2017 to May 2019
+    result:
+      measure_type: qualitative
+      finding: 'Six principles: adapt video to the overall MOOC pedagogy; weigh the need for creating
+        and reusing videos; a treatment approach; a learner engagement structure; pedagogical video styles;
+        and inserting videos as part of a coherent course.'
+      perspective: researcher
+      collection_method: Retrospective interpretation of design artifacts
+      note: The author was also the course developer. The article says the principles have not been validated
+        by other pedagogical experts.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The quantitative data describe viewing of the finished videos; they do not test
+      the principles.
+    source_quote: The study proposes six video design principles for practitioners to use in the video-making
+      process in MOOCs
+    source_location: Abstract; Sections 4.3 and 6

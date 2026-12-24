@@ -43,8 +43,9 @@ Gamma correlations between confidence and accuracy computed before and after dis
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Group settings and guidelines each promoted calibration accuracy and achievement in a high school biology factorial experiment](group-settings-and-guidelines-promote-calibration.md) — the general claim this finding bears on, with the studies behind it
 - [Strategy training improved confidence-judgment accuracy across all age groups](strategy-training-cj-accuracy-all-ages.md) — related
 - [Strategy training improved JOL accuracy (gamma correlations) significantly only in children, with a marginal tendency in older adults](strategy-training-jol-accuracy-children.md) — related
 - [JOL resolution (relative accuracy) did not differ between younger and older adults](jol-resolution-no-age-difference.md) — related

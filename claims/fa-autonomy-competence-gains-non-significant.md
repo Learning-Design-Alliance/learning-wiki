@@ -43,8 +43,11 @@ Summary of the quasi-experimental ANCOVA results: FA produced "a robust positive
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Sixth graders given formative self- or peer-assessment reported better self-regulation at posttest, and the gains persisted after the transition to secondary education](formative-assessment-self-regulation-gains-persist-transition.md) — the general claim this finding bears on, with the studies behind it
+
+- [A review chapter reports, citing a few studies, that formative assessment can raise students' self-efficacy and motivation](formative-assessment-self-efficacy-low-achievers.md) — the general claim this finding bears on, with the studies behind it
 - [Fa Relatedness Only Significant Motivation Gain](fa-relatedness-only-significant-motivation-gain.md)
 - [Under formative assessment, autonomy was the strongest motivational predictor of EFL achievement (β = 0.19)](autonomy-strongest-achievement-predictor-under-fa.md) — related
 - [EFL students' self-reported motivation differed significantly between formative-assessment and conventional classes at Time 3 but not at Time 2](fa-motivation-multivariate-effect-time3-not-time2.md) — related

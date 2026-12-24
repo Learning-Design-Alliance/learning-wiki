@@ -44,8 +44,9 @@ Results of the virtual-reality simulator test comparing 15 novices with 10 exper
 
 ## Discussion
 
-
 ## Related Claims
+
+- [HFPS assessment scores showed moderate-to-strong concurrent criteria validity distinguishing early trainees from faculty, but predictive validity was low and discrimination between training levels was inconsistent](hfps-concurrent-validity-predictive-low.md) — the general claim this finding bears on, with the studies behind it
 - [A phantom-model test significantly discriminates between novice and experienced colonoscopists, with completion rates varying by case difficulty](phantom-colonoscopy-test-discriminates-experience-groups.md) — related
 - [Simulator metrics differ in discriminatory ability: four virtual-reality metrics and all five phantom-tool metrics separated the experience groups](simulator-metrics-discriminatory-ability-colonoscopy.md) — related
 - [Experienced endoscopists complete virtual simulator modules faster than novices, supporting construct validity](endonix-construct-validity-experienced-faster.md) — related

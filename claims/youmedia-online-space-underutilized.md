@@ -45,7 +45,7 @@ Informal observation of the site plus interviews with 20 teens and 15 staff memb
 
 
 ## Related Claims
-- [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — related
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — related
 - [Instruction about collaboration rules alone has limited utility; explicit scaffolding via joint reflection tools during collaboration adds unique value](instruction-alone-limited-joint-reflection-tool-values.md) — related
 - [In a drop-in digital media center for teens at a Chicago library, most teens at any given time were socializing or gaming, and staff reported that many of them also joined workshops or made digital media](youmedia-hanging-out-dominant-with-geeking-out-subgroup.md) — related
 - [YOUmedia staff struggled at times to balance teen choice of activities with structured learning activities](youmedia-staff-tension-choice-versus-structured-learning.md) — related

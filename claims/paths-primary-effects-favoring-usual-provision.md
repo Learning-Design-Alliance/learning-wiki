@@ -62,8 +62,9 @@ The same ITT models of teacher-rated SDQ outcomes in the cluster RCT showed the 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SEL programs reduce conduct problems and emotional distress by small amounts](sel-programs-reduce-behavior-problems-distress.md) — the general claim this finding bears on, with the studies behind it
 - [Paths Secondary Effects Favoring Usual Provision At Risk](paths-secondary-effects-favoring-usual-provision-at-risk.md)
 - [PATHS produced a primary effect increasing teacher-rated change in children's social–emotional competence (d = 0.47)](paths-primary-effect-teacher-rated-secchi.md) — related
 - [PATHS reduced teacher-rated emotional symptoms among children classified as at-risk at baseline](paths-secondary-emotional-symptoms-reduction-at-risk.md) — related

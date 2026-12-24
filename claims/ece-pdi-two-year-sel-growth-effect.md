@@ -62,8 +62,9 @@ The same growth models with 54 or 55 children in participating centers and 295 t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher coaching raises student achievement on standardized tests by a pooled 0.18 SD across 31 causal studies](coaching-pooled-achievement-effect-0-18-sd.md) — the general claim this finding bears on, with the studies behind it
 - [Job-embedded professional development for early education leaders and teachers produced no reliable difference in children's teacher-rated learning and development after one or two years](ece-pdi-gold-prepost-null.md) — related
 - [Job-embedded professional development for early education leaders and teachers produced no reliable difference in observed preschool classroom quality in a comparison of very few centers](ece-pdi-class-impacts-non-significant.md) — related
 - [ParentCorps professional development improved parents' ratings of inclusive leadership and trust in leaders in early education centers (Study 2); its gain in communication and trust in teachers did not hold in a sensitivity analysis](parentcorps-pd-centers-family-engagement-impact.md) — related

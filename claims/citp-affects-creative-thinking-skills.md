@@ -49,6 +49,8 @@ Problems in the article itself, found on checking this page against it: Every AN
 - [Creativity](../learner-variables/creativity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [A 50-minute metacognitive strategy lesson raised secondary students' fluency, flexibility and originality of ideas more than a regular brainstorm lesson in both cohorts](strategy-instruction-improves-divergent-thinking.md) — the general claim this finding bears on, with the studies behind it
 - [Class X students taught Ecosystem material with the CITP learning model had higher adjusted cognitive learning scores than conventionally taught students, though the article's own tests conflict on significance](citp-affects-cognitive-learning-results.md) — related
 - [Learning model and academic ability each significantly affect creative thinking, but their interaction does not](sscs-ms-ancova-main-effects-no-interaction.md) — related
 - [Class X students taught Ecosystem material with the CITP learning model had higher adjusted critical thinking scores than conventionally taught students, though the article's own tests conflict on significance](citp-affects-critical-thinking-skills.md) — related

@@ -39,6 +39,19 @@ Moderator analysis across embodied levels (high, middle, low) in the random-effe
 
 > "the moderate effect of high embodiment [g = 0.647, 95%CI (0.360, 0.934), p < 0.001] was greater than the small effect of low embodiment [g = 0.219, 95%CI (0.071, 0.367), p < 0.01]"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does more bodily involvement bring more learning?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 quant-synthesis, 1 review, 1 causal), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Liu Z 2025](https://doi.org/10.3389/fpsyg.2025.1658797) | q3 · quant-synthesis · r3 | i1 | this claim |
+| [Xiaoxuan Li · Julia Chatain · Fan Wang · Manu Kapur 2026](https://doi.org/10.1007/s10648-026-10194-9) | q3 · quant-synthesis · r3 | i? | [Amount of sensorimotor engagement, target language, proficiency, and type of embodied inte](non-significant-moderators-embodied-vocabulary.md) (counts against) |
+| [Skulmowski 2018](https://doi.org/10.1186/s41235-018-0092-9) | q2 · review · r2 | i? | [Higher bodily engagement does not in all cases lead to better learning outcomes than lower](high-bodily-engagement-not-always-better-learning.md) (qualifies) |
+| [Johnson-Glenberg MC 2023](https://doi.org/10.3389/frvir.2023.1047833) | q3 · causal · r? | i? | [In a randomised study of 136 undergraduates, a mixed-reality haptic burette condition and ](mr-haptics-no-general-chemistry-advantage.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

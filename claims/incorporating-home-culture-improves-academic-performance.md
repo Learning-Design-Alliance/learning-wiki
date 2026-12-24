@@ -47,7 +47,7 @@ The paper's conclusion asserts, citing Delpit and Cazden & Mehan, that "incorpor
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does connecting problems and instruction to learners' own lives raise achievement compared with the same content without that connection?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **7 distinct studies** (4 causal, 1 qualitative, 1 review, 1 theoretical), `q1`–`q3`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does connecting problems and instruction to learners' own lives raise achievement compared with the same content without that connection?* This table gathers the studies behind this claim and the 16 narrower claims that bear on it: **19 distinct studies** (14 causal, 2 qualitative, 2 review, 1 theoretical), `q1`–`q3`, 1 of 19 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -58,6 +58,18 @@ The paper's conclusion asserts, citing Delpit and Cazden & Mehan, that "incorpor
 | Lopez 1990 | q3 · causal · r2 | i? | [In one randomised experiment in an algebra tutoring program, personalizing problems to stu](personalization-improves-hard-kc-accuracy-algebra-its.md) (supports) |
 | [Bates & Wiest 2004](https://doi.org/10.63301/tme.v14i2.1876) | q3 · causal · r2 | i? | [In one randomised experiment in an algebra tutoring program, personalizing problems to stu](personalization-improves-hard-kc-accuracy-algebra-its.md) (supports) |
 | [Murphy 2026](https://doi.org/10.51388/20.500.12265/306) | q2 · causal · r2 | i? | [Localizing word-problem character names improved MATHia performance only for specific subg](localized-names-personalization-subgroup-performance.md) (qualifies) |
+| [B.J. Obomanu 2012](https://doi.org/10.5430/wje.v2n1p131) | q2 · causal · r? | i? | [Junior secondary students taught science with examples and analogies from home scored high](home-related-science-activities-improve-basic-science-performance.md) (supports) |
+| [Nja CO 2022](https://doi.org/10.3389/feduc.2022.896833) | q2 · causal · r2 | i? | [SS2 chemistry students taught distillation with cultural resources scored higher on chemis](cultural-resources-improve-chemistry-achievement.md) (supports) |
+| [Suardana 2018](https://doi.org/10.12973/iji.2018.11227a) | q2 · causal · r1 | i? | [Eleventh-grade chemistry students taught with a local culture-based 7E learning cycle mode](culture-based-7e-higher-critical-thinking-overall.md) (supports) |
+| [Simon Ntumi 2026](https://doi.org/10.1038/s41598-026-35864-0) | q3 · causal · r2 | i3 | [Culturally familiar mathematics word problems produce significantly higher problem-solving](culturally-familiar-word-problems-higher-math-performance.md) (supports) |
+| [Hattan 2025](https://doi.org/10.3390/educsci15101401) | q2 · causal · r2 | i? | [Being taught a locally grounded social studies–literacy unit predicted higher recognition ](contextually-relevant-social-studies-literacy-unit-predicts-vocabulary-recognition-first-grade.md) (supports) |
+| [Sujiono 2023](https://doi.org/10.29333/iji.2023.16220a) | q3 · causal · r1 | i? | [Buddhist college students taught with a multicultural, contextual textbook scored higher o](anova-significant-difference-multicultural-textbook-scientific-writing.md) (supports) |
+| [Sumardi L 2026](https://doi.org/10.3389/feduc.2025.1720212) | q3 · causal · r2 | i? | [Students taught with culturally integrated TEE-model materials and students taught with co](tee-materials-simultaneous-manova-effect.md) (supports) |
+| [Liliarti 2018](https://doi.org/10.12973/iji.2018.1138a) | q2 · causal · r1 | i? | [Students using an Android physics app with local cultural content gained more in diagramma](android-local-culture-media-improves-representation-competence.md) (qualifies) |
+| [Uge 2019](https://doi.org/10.29333/iji.2019.12323a) | q2 · causal · r1 | i? | [Experimental classes taught with local-wisdom-based social studies materials scored higher](local-wisdom-materials-higher-knowledge-ttest.md) (supports) |
+| [Laufs A-K 2026](https://doi.org/10.3389/fpsyg.2026.1671810) | q2 · causal · r2 | i? | [Medium-level context personalization supports learning better than superficial or coarse-g](medium-level-personalization-superficial-null.md) (qualifies) |
+| Duchesneau 2020 | q2 · qualitative · r2 | i? | [A pilot ethnic studies program in San Francisco high schools led to gains in attendance, g](ethnic-studies-pilot-gains-attendance-grades.md) (supports) |
+| [Emily K. Miller 2025](https://doi.org/10.3390/educsci15030266) | q2 · review · r3 | i? | [The review reports that culturally relevant approaches, including the ESCOLAR online curri](culturally-relevant-approaches-science-gains-escolar.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

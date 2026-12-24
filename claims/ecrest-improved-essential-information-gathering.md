@@ -43,8 +43,9 @@ Logistic regression analysis of the observed clinical reasoning measure in the f
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Both PA and medical students improve diagnostic accuracy during eCREST cases, with PAs starting higher and medical students improving more steeply](both-groups-improve-diagnostic-accuracy-ecrest.md) — related
 - [PA and medical students ask similar proportions of essential questions and select similar essential physical exams and bedside tests in eCREST cases](pa-medical-students-similar-data-gathering-ecrest.md) — related
 - [PA and medical students show similar flexibility in thinking about diagnoses when using eCREST](pa-medical-students-similar-diagnostic-flexibility-ecrest.md) — related

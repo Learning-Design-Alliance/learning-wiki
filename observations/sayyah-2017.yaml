@@ -1,0 +1,777 @@
+# Sayyah, Shirbandi, Saki-Malehi & Rahim (2017): a meta-analysis of problem-based learning against
+# lectures in Iranian undergraduate medical, nursing and dental courses.
+#
+# The article gives two counts of included studies: 21 in the abstract, Table 1 and Table 2, and 23 in
+# the Results text. 21 is recorded, because the table lists them and the subgroups sum to it.
+# The wiki names the first author "Sayyah Mehdi" in places; Sayyah is the family name.
+# Table 2 is quoted row by row; its columns are number of studies, estimate (95% CI), I2, Q, P.
+# No test of any difference between subgroups is reported.
+
+schema_version: 2
+study:
+  key: sayyah-2017
+  citation: 'Sayyah, M., Shirbandi, K., Saki-Malehi, A., & Rahim, F. (2017). Use of a problem-based learning
+    teaching model for undergraduate medical and nursing education: a systematic review and meta-analysis.
+    Advances in Medical Education and Practice, 8, 691-700.'
+  doi: 10.2147/AMEP.S143694
+  design:
+    family: meta-analysis
+    design_detail: Systematic review and meta-analysis of Iranian controlled studies, randomized or not,
+      comparing problem-based learning, alone or combined with lectures, with lecture-based learning.
+      Table 1 labels most included studies quasi-experimental; others are interventional, cross-sectional
+      or descriptive-analytic, and eight are marked as without random allocation.
+    preregistration:
+      status: unreported
+  synthesis:
+    model: Random-effects model where I2 > 50% or P < 0.10, otherwise fixed-effects; RevMan 5.2 and Stata
+      10.0
+    heterogeneity_statistic: I2 and chi-square test
+    heterogeneity_thresholds: I2 > 50% or P < 0.10 taken as significant heterogeneity
+    quality_tool: Modified Jadad scale, eight items (mean 4.3, SD 1.25)
+    search:
+      databases:
+        - PubMed
+        - Scopus
+        - Embase
+        - Magiran
+        - IranMedex
+        - IranDoc
+        - Scientific Information Database (SID)
+      date_range: 1980 to 2016, no language limits
+      records_screened: 1057
+      records_included: 21
+    inclusion:
+      - PBL as a teaching method alone or in combination with lecture-based learning, in Iranian medical
+        students
+      - Randomized or non-randomized controlled trials
+    exclusion:
+      - Studies that did not cite the examination data about courses of interest
+      - Republished studies
+    data_handling:
+      - Two reviewers screened independently; inconsistencies resolved with a third
+      - Sensitivity analysis by sequential omission of individual studies
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+  - claim: pbl-alone-more-favorable-than-mixed-model
+    bearing: supports
+    anchor: sayyah-mehdi-2017
+  - claim: pbl-null-basic-knowledge-positive-transfer
+    bearing: qualifies
+    anchor: sayyah-et-al-2017
+  - claim: pbl-outperforms-lbl-iranian-undergraduate-smd-080
+    bearing: supports
+    anchor: sayyah-mehdi-2017
+evidence_base:
+  unit: studies
+  size:
+    value: 21
+    unit: studies
+  additional_sizes:
+    - value: 23
+      unit: studies
+      note: the count given in the Results text, which also says 23 studies were rated for quality; the
+        abstract and Table 1 have 21
+  population:
+    description: Undergraduate students of nursing, medicine, dentistry, midwifery, pharmacy and occupational
+      health in Iranian medical universities.
+    age_or_stage: Undergraduates, freshman to senior year
+    age: unreported
+  context:
+    setting: Introductory undergraduate medical courses in Iran; 19 of the studies concern theory courses
+      and two laboratory courses (Table 2)
+  variation:
+    - dimension: Discipline (Table 2, studies)
+      distribution: Nursing 10, medicine 5, dentistry 4, other 2
+    - dimension: Grade (Table 2, studies)
+      distribution: Freshman 5, sophomore 5, junior 3, senior 2, other 6
+  arms:
+    - id: pbl-alone
+      description: 'Problem-based learning alone: small groups form hypotheses about a case, work outside
+        scheduled hours towards the learning objectives, then try to solve the problem.'
+      size:
+        value: 17
+        unit: studies
+      elements:
+        - term: problem-based learning
+    - id: pbl-plus-lecture
+      description: Problem-based learning combined with lecture-based learning.
+      size:
+        value: 4
+        unit: studies
+      elements:
+        - term: PBL plus LBL
+    - id: lecture
+      description: Lecture-based learning, the conventional method.
+comparisons:
+  - id: pbl-any-vs-lecture
+    kind: between-groups
+    index_arm:
+      - pbl-alone
+      - pbl-plus-lecture
+    reference_arm: lecture
+    description: Problem-based learning, alone or mixed with lectures, against lectures; random allocation
+      in some included studies only.
+  - id: pbl-alone-vs-lecture
+    kind: between-groups
+    index_arm: pbl-alone
+    reference_arm: lecture
+    description: Problem-based learning alone against lectures.
+  - id: pbl-mixed-vs-lecture
+    kind: between-groups
+    index_arm: pbl-plus-lecture
+    reference_arm: lecture
+    description: Problem-based learning plus lectures against lectures.
+observations:
+  - id: overall-examination-scores
+    sample:
+      value: 21
+      unit: studies
+    comparison_ref: pbl-any-vs-lecture
+    outcome:
+      construct: Academic achievement in health-professions courses
+      source_language: examination scores
+      measure: Course examination scores as reported by each included study
+      scale: standardized mean difference, PBL minus lecture
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the course or unit, as measured in the primary studies
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.8
+      ci_lower: 0.52
+      ci_upper: 1.08
+      interval_type: confidence
+      p_value: <0.000 (as printed)
+      k:
+        value: 21
+        unit: studies
+      heterogeneity:
+        statistic: I2
+        value: 81
+        unit: '%'
+        interpretation: P<0.001, described as high heterogeneity
+      model: Random-effects model
+      publication_bias:
+        method: Funnel plot
+        finding: The funnel plot "for the 17 studies" was symmetrical, indicating no significant publication
+          bias; Egger figures are printed only per subgroup, in Table 2
+    moderators:
+      reported:
+        - variable: PBL alone or mixed with lectures
+          relationship: Larger pooled estimate for PBL alone (0.87) than for PBL plus lectures (0.57);
+            the intervals overlap and no test of the difference is reported
+          source_quote: Subgroup analysis revealed that using PBL alone is more favorable compared to
+            using a mixed model with other learning methods such as LBL (Figure S1).
+        - variable: Discipline
+          relationship: Largest in the "other" health courses; no test of the difference is reported
+          source_quote: The result showed that PBL is a more appropriate method in another discipline
+            and an acceptable method in medicine compared to nursing and dentistry (Figure S2).
+        - variable: Grade (year of study)
+          relationship: Authors single out sophomores; Table 2 gives "other" the same point estimate (1.01);
+            no test of the difference is reported
+          source_quote: Based on our result, implementation of PBL in sophomore students exhibited a better
+            performance (Figure S3).
+        - variable: Theory or laboratory course
+          relationship: Larger estimate for laboratory courses, resting on two studies; no test of the
+            difference is reported
+          source_quote: subgroup analysis in study subjects (i.e., theory and laboratory) exhibited that
+            PBL is a more proper method in laboratory subjects (Figure S4).
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    observability_notes: The text says both 21 and 23 studies were included; Table 1 lists 21 and the
+      subgroup counts sum to 21 within each grouping. Outcomes are course examinations of differing content;
+      recall is not separated from application.
+    source_quote: Considering the pooled effect size data, there was a significant difference in the scores
+      (SMD=0.80, 95% CI [0.52, 1.08], P<0.000) in favor of PBL, compared with the lecture-based method
+      (Figure 4).
+    source_location: Results; k from the abstract and Table 1
+  - id: sensitivity-one-study-omitted
+    sample:
+      value: 21
+      unit: studies
+    comparison_ref: pbl-any-vs-lecture
+    outcome:
+      construct: Academic achievement in health-professions courses
+      source_language: examination scores
+      measure: Course examination scores as reported by each included study
+      scale: standardized mean difference, PBL minus lecture
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the course or unit, as measured in the primary studies
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.72
+      ci_lower: 0.46
+      ci_upper: 0.97
+      interval_type: confidence
+      p_value: <0.000 (as printed)
+      interpretation: The result did not change in direction after one study with inadequate randomisation
+        was left out
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: unreported
+    observability_notes: The number of studies left in this analysis is not printed; the sample is the
+      21 of the full analysis, from which one was removed.
+    source_quote: After excluding a single,17 with inadequate generation of a randomized sequence, the
+      effects observed in the primary analysis did not change considering that the pooled effect size
+      favored the PBL group (SMD=0.72, 95% CI [0.46, 0.97], P<0.000).
+    source_location: Results, sensitivity analysis
+  - id: pbl-alone-vs-lecture
+    sample:
+      value: 17
+      unit: studies
+    comparison_ref: pbl-alone-vs-lecture
+    outcome:
+      construct: Academic achievement in health-professions courses
+      source_language: examination scores
+      measure: Course examination scores as reported by each included study
+      scale: standardized mean difference, PBL minus lecture
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the course or unit, as measured in the primary studies
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.87
+      ci_lower: 0.65
+      ci_upper: 1.08
+      interval_type: confidence
+      k:
+        value: 17
+        unit: studies
+      heterogeneity:
+        statistic: I2
+        value: 59
+        unit: '%'
+        interpretation: Q = 38.98, P = 0.001
+      descriptives: Column headed "Summary estimates of mean difference (95% CI)"; the Methods give standardized
+        mean differences
+      interpretation: 'Subgroup: PBL alone.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: PBL vs LBL 17 0.87 (0.65, 1.08) 59 38.98 0.001
+    source_location: Table 2
+  - id: pbl-plus-lecture-vs-lecture
+    sample:
+      value: 4
+      unit: studies
+    comparison_ref: pbl-mixed-vs-lecture
+    outcome:
+      construct: Academic achievement in health-professions courses
+      source_language: examination scores
+      measure: Course examination scores as reported by each included study
+      scale: standardized mean difference, PBL minus lecture
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the course or unit, as measured in the primary studies
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.57
+      ci_lower: 0.07
+      ci_upper: 1.07
+      interval_type: confidence
+      k:
+        value: 4
+        unit: studies
+      heterogeneity:
+        statistic: I2
+        value: 83
+        unit: '%'
+        interpretation: Q = 18.01, P = 0.0004
+      descriptives: Column headed "Summary estimates of mean difference (95% CI)"; the Methods give standardized
+        mean differences
+      interpretation: 'Subgroup: PBL mixed with lectures.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: PBL+LBL vs LBL 4 0.57 (0.07, 1.07) 83 18.01 0.0004
+    source_location: Table 2
+  - id: discipline-nursing
+    sample:
+      value: 10
+      unit: studies
+    comparison_ref: pbl-any-vs-lecture
+    outcome:
+      construct: Academic achievement in health-professions courses
+      source_language: examination scores
+      measure: Course examination scores as reported by each included study
+      scale: standardized mean difference, PBL minus lecture
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the course or unit, as measured in the primary studies
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.9
+      ci_lower: 0.56
+      ci_upper: 1.24
+      interval_type: confidence
+      k:
+        value: 10
+        unit: studies
+      heterogeneity:
+        statistic: I2
+        value: 67
+        unit: '%'
+        interpretation: Q = 26.96, P = 0.001
+      descriptives: Column headed "Summary estimates of mean difference (95% CI)"; the Methods give standardized
+        mean differences
+      interpretation: 'Subgroup: nursing students.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Nursing student 10 0.90 (0. 56, 1.24) 67 26.96 0.001
+    source_location: Table 2
+  - id: discipline-medicine
+    sample:
+      value: 5
+      unit: studies
+    comparison_ref: pbl-any-vs-lecture
+    outcome:
+      construct: Academic achievement in health-professions courses
+      source_language: examination scores
+      measure: Course examination scores as reported by each included study
+      scale: standardized mean difference, PBL minus lecture
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the course or unit, as measured in the primary studies
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.64
+      ci_lower: 0.16
+      ci_upper: 1.13
+      interval_type: confidence
+      k:
+        value: 5
+        unit: studies
+      heterogeneity:
+        statistic: I2
+        value: 84
+        unit: '%'
+        interpretation: Q = 24.65, P = <0.0001
+      descriptives: Column headed "Summary estimates of mean difference (95% CI)"; the Methods give standardized
+        mean differences
+      interpretation: 'Subgroup: medical students.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Medical student 5 0.64 (0.16, 1.13) 84 24.65 <0.0001
+    source_location: Table 2
+  - id: discipline-dentistry
+    sample:
+      value: 4
+      unit: studies
+    comparison_ref: pbl-any-vs-lecture
+    outcome:
+      construct: Academic achievement in health-professions courses
+      source_language: examination scores
+      measure: Course examination scores as reported by each included study
+      scale: standardized mean difference, PBL minus lecture
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the course or unit, as measured in the primary studies
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.66
+      ci_lower: 0.25
+      ci_upper: 1.08
+      interval_type: confidence
+      k:
+        value: 4
+        unit: studies
+      heterogeneity:
+        statistic: I2
+        value: 10
+        unit: '%'
+        interpretation: Q = 3.34, P = 0.34
+      descriptives: Column headed "Summary estimates of mean difference (95% CI)"; the Methods give standardized
+        mean differences
+      interpretation: 'Subgroup: dentistry students.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Dentistry student 4 0.66 (0.25, 1.08) 10 3.34 0.34
+    source_location: Table 2
+  - id: discipline-other
+    sample:
+      value: 2
+      unit: studies
+    comparison_ref: pbl-any-vs-lecture
+    outcome:
+      construct: Academic achievement in health-professions courses
+      source_language: examination scores
+      measure: Course examination scores as reported by each included study
+      scale: standardized mean difference, PBL minus lecture
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the course or unit, as measured in the primary studies
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 1.2
+      ci_lower: 0.52
+      ci_upper: 1.88
+      interval_type: confidence
+      k:
+        value: 2
+        unit: studies
+      heterogeneity:
+        statistic: I2
+        value: 71
+        unit: '%'
+        interpretation: Q = 3.42, P = 0.06
+      descriptives: Column headed "Summary estimates of mean difference (95% CI)"; the Methods give standardized
+        mean differences
+      interpretation: 'Subgroup: other health courses, such as occupational health.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Other 2 1.20 (0.52, 1.88) 71 3.42 0.06
+    source_location: Table 2
+  - id: grade-freshman
+    sample:
+      value: 5
+      unit: studies
+    comparison_ref: pbl-any-vs-lecture
+    outcome:
+      construct: Academic achievement in health-professions courses
+      source_language: examination scores
+      measure: Course examination scores as reported by each included study
+      scale: standardized mean difference, PBL minus lecture
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the course or unit, as measured in the primary studies
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.53
+      ci_lower: 0.22
+      ci_upper: 0.85
+      interval_type: confidence
+      k:
+        value: 5
+        unit: studies
+      heterogeneity:
+        statistic: I2
+        value: 64
+        unit: '%'
+        interpretation: Q = 11.2, P = 0.02
+      descriptives: Column headed "Summary estimates of mean difference (95% CI)"; the Methods give standardized
+        mean differences
+      interpretation: 'Subgroup: freshmen.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Freshman 5 0.53 (0.22, 0.85) 64 11.20 0.02
+    source_location: Table 2
+  - id: grade-sophomore
+    sample:
+      value: 5
+      unit: studies
+    comparison_ref: pbl-any-vs-lecture
+    outcome:
+      construct: Academic achievement in health-professions courses
+      source_language: examination scores
+      measure: Course examination scores as reported by each included study
+      scale: standardized mean difference, PBL minus lecture
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the course or unit, as measured in the primary studies
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 1.01
+      ci_lower: 0.65
+      ci_upper: 1.38
+      interval_type: confidence
+      k:
+        value: 5
+        unit: studies
+      heterogeneity:
+        statistic: I2
+        value: 33
+        unit: '%'
+        interpretation: Q = 5.99, P = 0.20
+      descriptives: Column headed "Summary estimates of mean difference (95% CI)"; the Methods give standardized
+        mean differences
+      interpretation: 'Subgroup: sophomores.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Sophomore 5 1.01 (0.65, 1.38) 33 5.99 0.20
+    source_location: Table 2
+  - id: grade-junior
+    sample:
+      value: 3
+      unit: studies
+    comparison_ref: pbl-any-vs-lecture
+    outcome:
+      construct: Academic achievement in health-professions courses
+      source_language: examination scores
+      measure: Course examination scores as reported by each included study
+      scale: standardized mean difference, PBL minus lecture
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the course or unit, as measured in the primary studies
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.59
+      ci_lower: -0.18
+      ci_upper: 1.36
+      interval_type: confidence
+      k:
+        value: 3
+        unit: studies
+      heterogeneity:
+        statistic: I2
+        value: 79
+        unit: '%'
+        interpretation: Q = 9.64, P = 0.008
+      descriptives: Column headed "Summary estimates of mean difference (95% CI)"; the Methods give standardized
+        mean differences
+      interpretation: 'Subgroup: juniors. The interval includes zero.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Junior 3 0.59 (-0.18, 1.36) 79 9.64 0.008
+    source_location: Table 2
+  - id: grade-senior
+    sample:
+      value: 2
+      unit: studies
+    comparison_ref: pbl-any-vs-lecture
+    outcome:
+      construct: Academic achievement in health-professions courses
+      source_language: examination scores
+      measure: Course examination scores as reported by each included study
+      scale: standardized mean difference, PBL minus lecture
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the course or unit, as measured in the primary studies
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.85
+      ci_lower: 0.53
+      ci_upper: 1.17
+      interval_type: confidence
+      k:
+        value: 2
+        unit: studies
+      heterogeneity:
+        statistic: I2
+        value: 0
+        unit: '%'
+        interpretation: Q = 0.0, P = 0.95
+      descriptives: Column headed "Summary estimates of mean difference (95% CI)"; the Methods give standardized
+        mean differences
+      interpretation: 'Subgroup: seniors.'
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Senior 2 0.85 (0.53, 1.17) 0 0.00 0.95
+    source_location: Table 2
+  - id: course-theory
+    sample:
+      value: 19
+      unit: studies
+    comparison_ref: pbl-any-vs-lecture
+    outcome:
+      construct: Academic achievement in health-professions courses
+      source_language: examination scores
+      measure: Course examination scores as reported by each included study
+      scale: standardized mean difference, PBL minus lecture
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the course or unit, as measured in the primary studies
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 0.77
+      ci_lower: 0.55
+      ci_upper: 1.0
+      interval_type: confidence
+      k:
+        value: 19
+        unit: studies
+      heterogeneity:
+        statistic: I2
+        value: 72
+        unit: '%'
+        interpretation: Q = 26.23, P = <0.0001
+      descriptives: Column headed "Summary estimates of mean difference (95% CI)"; the Methods give standardized
+        mean differences
+      interpretation: 'Subgroup: theory courses.'
+      note: The heterogeneity figures of this row repeat the Q and P printed for the "Other" grade row;
+        recorded as printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Theory 19 0.77 (0.55, 1.0) 72 26.23 <0.0001
+    source_location: Table 2
+  - id: course-laboratory
+    sample:
+      value: 2
+      unit: studies
+    comparison_ref: pbl-any-vs-lecture
+    outcome:
+      construct: Academic achievement in health-professions courses
+      source_language: examination scores
+      measure: Course examination scores as reported by each included study
+      scale: standardized mean difference, PBL minus lecture
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: after the course or unit, as measured in the primary studies
+    result:
+      measure_type: standardized_mean_difference
+      estimate: 1.18
+      ci_lower: 0.75
+      ci_upper: 1.61
+      interval_type: confidence
+      k:
+        value: 2
+        unit: studies
+      heterogeneity:
+        statistic: I2
+        value: 71
+        unit: '%'
+        interpretation: Q = 0.73, P = 0.39
+      descriptives: Column headed "Summary estimates of mean difference (95% CI)"; the Methods give standardized
+        mean differences
+      interpretation: 'Subgroup: laboratory courses (newborn care; hematology and oncology nursing care).'
+      note: The row prints I2 = 71% beside Q = 0.73 (P = 0.39) for two studies, which do not fit together;
+        both are recorded as printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: partial
+      outcome_timing: unreported
+      effect_size: observed
+      pooled_k: observed
+    source_quote: Laboratory 2 1.18 (0.75, 1.61) 71 0.73 0.39
+    source_location: Table 2
+not_yet_extracted:
+  - 'Grade "Other", 6 studies: 1.01 (0.52, 1.50), I2 = 81%.'
+  - Per-study means and SDs of both arms (Table 1).
+  - 'Egger''s test columns of Table 2: the printed t and P values do not read as an Egger test (for example
+    t = 0.22, P < 0.00001), so they are not recorded.'

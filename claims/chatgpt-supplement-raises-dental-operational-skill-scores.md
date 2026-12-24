@@ -43,8 +43,9 @@ Randomized controlled trial of 187 dental undergraduates randomly assigned by se
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across 133 studies, mostly in higher education and with ChatGPT, learners who use a language model score higher on knowledge and skill outcomes than those who do not (g = 0.75), with widely varying results](qualification-moderators-role-duration.md) — the general claim this finding bears on, with the studies behind it
 - [Dental students with low spatial ability scored higher on an operational test with ChatGPT added to videos, while those with high spatial ability showed no significant difference; the two effects were not compared directly](chatgpt-benefits-low-spatial-ability-learners-most.md) — related
 - [ChatGPT-assisted and video-only groups show no significant difference in theoretical knowledge test scores before operational learning](no-group-difference-theoretical-knowledge-pretest.md) — related
 - [Immersive VR training yields higher overall OSATS scores than textbook-and-video training in thyroidectomy steps, driven by knowledge of instruments and flow of operation](ivr-training-higher-osats-thyroidectomy.md) — related

@@ -43,11 +43,12 @@ Experiment 2 measured inhibitory control (Number Stroop), set shifting (Plus-Min
 
 ## Discussion
 
-
 ## Learner Variables
 - [Reading and Language](../learner-variables/reading-and-language.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [Studies comparing bilingual and monolingual people mostly report associations rather than effects of bilingualism, and any benefit of learning a foreign language at school for other subjects is only tentative](bilingual-cognitive-advantage-mixed-evidence.md) — the general claim this finding bears on, with the studies behind it
 - [The bilingual advantage on hard Symbol Math items replicated in Experiment 2 with executive control and SES measures](bilingual-advantage-hard-symbol-math-exp2.md) — related
 - [Bilingual 8-year-olds show smaller inhibitory-control costs than monolinguals on the faces task](bilingual-children-inhibitory-control-advantage-faces-task.md) — reports the opposite
 - [Bilingual and monolingual 8-year-olds do not differ in response suppression costs](no-bilingual-advantage-response-suppression-children.md) — related

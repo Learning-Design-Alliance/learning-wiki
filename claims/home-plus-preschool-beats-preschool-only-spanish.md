@@ -44,11 +44,12 @@ Gain-score comparison within the treatment group of Study 1 between 6 children i
 
 ## Discussion
 
-
 ## Learner Variables
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Caregiver-directed shared book-reading interventions have a small positive effect on child receptive language (d=0.26)](book-sharing-receptive-language-small-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Spanish-speaking preschoolers in classrooms using interactive read-alouds and vocabulary games gained more Spanish expressive vocabulary than children in comparison classrooms, with no reliable difference in English](link-prepost-vocabulary-gains-spanish-english.md) — related
 - [Four Spanish-speaking preschoolers named more pictures in Spanish after their mothers were coached in interactive reading and vocabulary games at home, and the rise held after coaching ended](link-home-single-case-tau-u.md) — related
 - [Dual language narrative intervention produced a large English vocabulary gain (d = .98) but only a small Spanish vocabulary gain (d = .34)](english-vocabulary-large-effect-spanish-small.md) — related

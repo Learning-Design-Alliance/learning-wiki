@@ -105,6 +105,23 @@ Undergraduates were randomly assigned to an online self-paced course with a mast
 
 > "Student withdrawals did not differ across instructional condition, χ2 = 2.216, p = .53: U-Pace withdrawals = 3.46%, 8/231 students; concept mastery withdrawals = 4.98%, 11/221 students; amplified assistance withdrawals = 2.56%, 6/234 students; face-to-face withdrawals = 4.82%, 11/228 students."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do more students drop out or fail to finish when they must reach mastery before moving on?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **8 distinct studies** (4 causal, 2 quant-synthesis, 2 associational), `q2`–`q4`, 1 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i? | this claim |
+| Schaumburg 1973 | q2 · causal · r1 | i? | this claim |
+| Abadir et al. 1993 | q2 · causal · r1 | i? | this claim |
+| [Fleming et al. 2018](https://doi.org/10.24059/olj.v22i3.1317) | q4 · causal · r3 | i? | this claim |
+| Person 2016 | q2 · causal · r1 | i? | [Gatekeeper course completion rates were slightly lower for CBE participants than for compa](cbe-gatekeeper-completion-lower-than-comparison.md) (supports) |
+| Ann Person 2016 | q2 · associational · r? | i? | [Gatekeeper course completion rates were slightly lower for CBE participants than for compa](cbe-gatekeeper-completion-lower-than-comparison.md) (supports) |
+| Guskey 1985 | q2 / q3 · quant-synthesis · r2 | i2; i3 · average effect size −.85 (lower attrition) | [In one synthesis of group-based mastery learning, five observational studies found more ti](mastery-improves-engagement-attrition.md) (qualifies) |
+| Bonczar 1983 | q2 · associational · r1 | i? | [At one of the City Colleges of Chicago, mastery learning sections had higher earned credit](mastery-learning-higher-earned-credit-rates.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 The cost belongs to self-pacing, not to mastery gating as such: group-based mastery evaluations report lower attrition ([In one synthesis of group-based mastery learning, … lower attrition](mastery-improves-engagement-attrition.md)). A self-paced or adaptive course built on mastery gating should plan for procrastination and non-completion, with deadlines or pacing support.
@@ -115,7 +132,7 @@ Two later or separate college comparisons point the same way as Kulik et al. (19
 
 - [Letting learners pace instruction helped on complex material in one experiment, while learner control in general showed almost no effect across 18 studies](learner-paced-beats-system-paced-complex-material.md) — the general claim this finding bears on, with the studies behind it
 
-- [Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group](mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) — the general claim this finding bears on, with the studies behind it
+- [Across studies, larger mastery learning effects go with group pacing, higher standards and locally made tests, but one trial found no effect of the standard](mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) — the general claim this finding bears on, with the studies behind it
 
 - [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — the same synthesis, overall effect
 - [In one synthesis of group-based mastery learning, five observational studies found more time-on-task in mastery classes and one community-college evaluation found lower attrition in seven of eight disciplines](mastery-improves-engagement-attrition.md) — reports the opposite

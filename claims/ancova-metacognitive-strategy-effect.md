@@ -47,5 +47,5 @@ One-way ANCOVA on the experimental group's pre- and post-test scores, controllin
 ## Related Claims
 - [ANCOVA controlling for pre-test scores confirmed that metacognitive strategy with books of literary quality improved reading comprehension relative to the control group](ancova-metacognitive-strategy-reading-comprehension-effect.md) — possibly the same claim (merge candidate)
 - [Fifth-grade students using metacognitive strategy with books of literary quality scored significantly higher in post-test reading comprehension than a control group reading the 100 Basic Works conventionally](metacognitive-strategy-literary-books-posttest-reading-comprehension.md) — possibly the same claim (merge candidate)
-- [Peer instruction students scored higher than lecture students on post-test comprehension after adjusting for pre-test scores](ancova-group-effect-peer-instruction-posttest.md) — related
+- [Peer instruction students scored higher than lecture students on post-test comprehension after adjusting for pre-test scores](peer-instruction-higher-posttest-conceptual-comprehension.md) — related
 - [The teaching quality advantage remained significant after covariate adjustment, intention-to-treat, and mixed-effects sensitivity analyses](patient-in-classroom-sensitivity-analyses.md) — related

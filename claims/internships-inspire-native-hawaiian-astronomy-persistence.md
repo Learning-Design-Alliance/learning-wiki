@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Summer research internships and mentoring experiences inspired Native Hawaiian students to persist toward PhDs in astronomy
-description: Summer research internships and mentoring experiences inspired Native Hawaiian students to persist toward PhDs in astronomy
+title: "In a first-person account, a Native Hawaiian author says a summer research internship inspired pursuing a PhD in astronomy"
+description: "In a first-person account, a Native Hawaiian author says a summer research internship inspired pursuing a PhD in astronomy"
 id: internships-inspire-native-hawaiian-astronomy-persistence
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Summer research internships and mentoring experiences inspired Native Hawaiian students to persist toward PhDs in astronomy
+# In a first-person account, a Native Hawaiian author says a summer research internship inspired pursuing a PhD in astronomy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r1` · `q1`

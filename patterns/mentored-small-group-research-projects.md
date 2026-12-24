@@ -14,7 +14,7 @@ grain_size: course
 # Mentored Small-Group Research Projects
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (16 for, 13 mixed) · 27 studies (10 design, 6 qualitative, 5 causal, 4 associational, 1 quant-synthesis, 1 review), `q1`–`q3` · 2 of 27 report an effect size · 28 claims rest on one study
+> **Evidence** · 32 claims (19 for, 13 mixed) · 29 studies (10 design, 6 qualitative, 5 causal, 4 associational, 3 review, 1 quant-synthesis), `q1`–`q3` · 2 of 29 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -87,6 +87,14 @@ Ask for three facts when the brief omits them: **what learners can already do on
 | The mentors are school teachers rather than researchers | Plan outside research mentoring or university resources for them, and do not assume the teachers alone can supply it | [In one schools programme, teachers alone would likely not have been able to support the projects](../claims/prise-teacher-support-and-external-mentoring.md) [~M] |
 | Mentors are undergraduates or near-peers being developed | State mentor outcomes as a separate aim and measure them separately | [Mentors' self-rated research gains](../claims/psc-mentor-research-self-efficacy-increase.md) [+W] |
 | The course is high-stakes graded | Grade each learner on individual explanation as well as the group report | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do research projects and other long science programmes raise young people's interest in studying or working in science?* [Deeper engagement programmes over months to years measurably impact young people's STEM aspirations and related outcomes](../claims/deeper-programmes-measurable-aspiration-impacts.md) [+W]
+- *Do mentors themselves gain from mentoring?* [Nearly all surveyed teacher-residency mentors (94%) reported that mentoring residents made them more effective teachers](../claims/mentoring-residents-improves-mentor-practice.md) [+W]
+- *Do peer-led sessions added to a college course raise grades or exam scores?* [Face-to-face peer-led learning is associated with higher achievement in college courses than comparison conditions without it, with an average effect of g = 0.36 across 28 studies](../claims/pll-moderate-positive-effect-cognitive-achievement.md) [+M]
 
 ## Elements and limits
 

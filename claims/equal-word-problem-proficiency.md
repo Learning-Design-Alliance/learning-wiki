@@ -62,8 +62,11 @@ Experiment 2 ANCOVA on word-problem posttest performance with the achievement co
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PS-I shows no pooled benefit for procedural knowledge (g = −0.03, nonsignificant)](psi-procedural-knowledge-null-pooled-effect.md) — the general claim this finding bears on, with the studies behind it
+
+- [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — the general claim this finding bears on, with the studies behind it
 - [The advantage of inventing over telling first does not depend on prior achievement; low-achieving students benefit as much as high-achieving students](icc-benefits-low-and-high-achievers.md) — related
 - [Invention activities produce better conceptual attempts on the standardization problem than tell-and-practice, while tell-and-practice produces better performance on the variability problem](invention-vs-tell-and-practice-learning-performance.md) — related
 - [Inventing with contrasting cases before being told produces more spontaneous transfer to semantically unrelated ratio phenomena than being told first](icc-greater-ratio-transfer.md) — related

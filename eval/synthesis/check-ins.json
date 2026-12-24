@@ -105,6 +105,18 @@
         [
           "exp2-signed-metacognitive-bias-not-replicated",
           "~"
+        ],
+        [
+          "overconfidence-evaluating-self-generated-examples",
+          "+"
+        ],
+        [
+          "poor-correlation-self-perceived-objective-ebm-searching",
+          "+"
+        ],
+        [
+          "students-rate-empathy-higher-than-sps",
+          "~"
         ]
       ]
     },
@@ -219,6 +231,192 @@
         [
           "chatgpt-hint-error-rate-self-consistency",
           "~"
+        ],
+        [
+          "contingency-by-working-time-interaction-achievement",
+          "~"
+        ],
+        [
+          "knowledge-assignment-null-contingency-effects",
+          "-"
+        ],
+        [
+          "adaptive-icap-scaffolding-improves-posttest-logic-tutor",
+          "+"
+        ],
+        [
+          "dynamic-scaffolding-stronger-writing-effects",
+          "+"
+        ],
+        [
+          "adaptive-vs-nonadaptive-scaffolding-no-differences-gbl",
+          "-"
+        ],
+        [
+          "system-control-not-superior-transfer",
+          "-"
+        ],
+        [
+          "contingent-instruction-no-outcome-advantage-replication",
+          "-"
+        ],
+        [
+          "tutor-accuracy-no-posttest-association",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "self-assessment-accuracy-correlations-vary-context",
+      "question": "When learners say how confident or competent they are, does that match how they do on a test or observed task?",
+      "members": [
+        [
+          "osce-correlates-self-reported-competence",
+          "+"
+        ],
+        [
+          "self-evaluation-correlates-with-post-test",
+          "+"
+        ],
+        [
+          "confidence-correlates-ioc-quiz-performance",
+          "+"
+        ],
+        [
+          "mih-knowledge-correlates-diagnostic-treatment-confidence",
+          "+"
+        ],
+        [
+          "self-assessment-overestimation-osce-r-026",
+          "~"
+        ],
+        [
+          "weak-osce-correlations-self-and-educator-ratings",
+          "~"
+        ],
+        [
+          "self-rated-competence-osce-correlation-stronger-after-exam",
+          "~"
+        ],
+        [
+          "weak-knowledge-confidence-correlation-sepsis",
+          "~"
+        ],
+        [
+          "confidence-competence-gap-sepsis-recognition",
+          "~"
+        ],
+        [
+          "us-pivc-confidence-not-correlated-with-competency",
+          "-"
+        ],
+        [
+          "no-correlation-self-efficacy-handover-performance",
+          "-"
+        ],
+        [
+          "confidence-exam-correlation-non-significant",
+          "-"
+        ],
+        [
+          "self-assessed-confidence-weakly-correlates-osce-performance",
+          "~"
+        ],
+        [
+          "self-assessment-not-reliable-measure-of-knowledge",
+          "-"
+        ],
+        [
+          "no-correlation-confidence-ecg-exam-score",
+          "-"
+        ],
+        [
+          "self-assessment-knowledge-no-correlation",
+          "-"
+        ],
+        [
+          "negative-knowledge-confidence-correlation-veneers",
+          "-"
+        ],
+        [
+          "poor-correlation-self-perceived-objective-ebm-appraising",
+          "-"
+        ],
+        [
+          "pbl-confidence-preparedness",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "jol-reactivity-requires-judgment-free-control-condition",
+      "question": "Does asking learners to rate their learning or confidence while they study change what they learn?",
+      "members": [
+        [
+          "jols-improve-cued-recall-related-pairs",
+          "+"
+        ],
+        [
+          "jol-jof-reactivity-word-pairs-cued-recall",
+          "+"
+        ],
+        [
+          "jol-increased-relatedness-effect-experimenter-paced",
+          "+"
+        ],
+        [
+          "jol-negative-reactivity-overall",
+          "+"
+        ],
+        [
+          "confidence-ratings-impair-rule-learning",
+          "+"
+        ],
+        [
+          "jol-reactivity-age-interaction",
+          "~"
+        ],
+        [
+          "cr-mean-accuracy-moderated-by-prospective-confidence",
+          "~"
+        ],
+        [
+          "test-type-moderates-jol-reactivity",
+          "~"
+        ],
+        [
+          "no-confidence-rating-effect-training-or-unambiguous-items",
+          "~"
+        ],
+        [
+          "jols-no-effect-free-recall",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "self-monitoring-improves-on-task-behavior",
+      "question": "Does having learners record their own on-task behaviour at set intervals improve that behaviour, and for whom?",
+      "members": [
+        [
+          "self-monitoring-strong-effects-asd-tau-u-083",
+          "+"
+        ],
+        [
+          "prompted-self-monitoring-most-frequent-configuration",
+          "~"
+        ],
+        [
+          "sm-interventions-improve-classroom-behaviors-scd-meta",
+          "+"
+        ],
+        [
+          "self-management-strong-mean-effects-with-heterogeneity",
+          "~"
+        ],
+        [
+          "qualitative-views-self-monitoring-strategies",
+          "-"
         ]
       ]
     }

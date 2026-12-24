@@ -43,8 +43,9 @@ Pearson's correlation between the validated knowledge questionnaire and the expl
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student self-assessments correlate moderately with expert ratings, with correlations varying widely across educational contexts](self-assessment-accuracy-correlations-vary-context.md) — the general claim this finding bears on, with the studies behind it
 - [Oncology nurses in a Northern Italian tertiary hospital show moderate nutritional knowledge, with a mean score of 20.0 ± 1.9 out of 30 on a validated questionnaire where lower scores indicate better knowledge](oncology-nurses-moderate-nutrition-knowledge.md) — related
 - [Sepsis knowledge correlates only weakly with self-rated confidence (r = .213)](weak-knowledge-confidence-correlation-sepsis.md) — related
 - [Teachers' self-reported AI literacy correlates only weakly with their objectively measured performance (r = 0.07–0.24)](weak-sr-ob-correlation-ai-literacy.md) — a broader claim this one bears on

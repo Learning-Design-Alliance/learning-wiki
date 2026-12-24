@@ -49,4 +49,4 @@ Narrative review synthesis. The authors propose that situational interest follow
 - [Affective experience during situated collaborative problem solving is organized around a stable epistemic core linking curiosity, optimism, and confusion with short-range persistence](stable-epistemic-core-curiosity-optimism-confusion-cps.md) — related
 - [Backward curiosity may be an optimal starting point for promoting student learning](backward-curiosity-promotes-learning.md) — related
 - [Situational interest is related to information processing and affective engagement](situational-interest-information-processing-affective-engagement.md) — related
-- [Complex problems promote learning and repeatedly trigger situational interest, unlike intriguing problems whose interest declines once solved](complex-problems-repeatedly-trigger-situational-interest.md) — related
+- [Complex problems promote learning more than well-structured ones, and in one 15-lesson climate unit rising complexity repeatedly triggered situational interest](complex-problems-repeatedly-trigger-situational-interest.md) — related

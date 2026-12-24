@@ -21,6 +21,46 @@
         [
           "effective-classroom-management-engages-students-over-90-percent-of-time",
           "+"
+        ],
+        [
+          "clear-behavior-expectations-strong-evidence-14-studies",
+          "+"
+        ],
+        [
+          "off-task-behavior-declines-after-training",
+          "+"
+        ],
+        [
+          "cw-fit-increases-on-task-behavior-wills-2018",
+          "+"
+        ],
+        [
+          "cw-fit-reduces-disruptive-behaviors-wills-2016",
+          "+"
+        ],
+        [
+          "coaching-improves-observed-student-behavior",
+          "+"
+        ],
+        [
+          "i-control-reduces-behavior-problems-high-baseline-risk",
+          "~"
+        ],
+        [
+          "distributional-reanalysis-at-risk-decrease",
+          "~"
+        ],
+        [
+          "iy-tcm-no-effect-disruptive-concentration",
+          "-"
+        ],
+        [
+          "cw-fit-positive-effects-student-behavior",
+          "+"
+        ],
+        [
+          "positive-greetings-at-the-door-improve-engagement",
+          "+"
         ]
       ]
     },
@@ -39,6 +79,84 @@
         [
           "daylight-green-views-benefit-students",
           "+"
+        ],
+        [
+          "orderly-classroom-environments-support-learning",
+          "+"
+        ],
+        [
+          "decorated-classroom-consumes-wm-lowers-scores",
+          "+"
+        ],
+        [
+          "scale-up-classroom-no-performance-advantage",
+          "-"
+        ],
+        [
+          "class-size-layout-not-related-to-gains",
+          "-"
+        ],
+        [
+          "enclosed-classroom-faster-reading-fluency-development",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "short-term-standing-desk-benefits-mixed-engagement-evidence",
+      "question": "Do standing desks help or harm pupils' attention and schoolwork?",
+      "members": [
+        [
+          "standing-desk-16wk-no-cognitive-academic-advantage",
+          "+"
+        ],
+        [
+          "standing-desks-no-flanker-effect",
+          "+"
+        ],
+        [
+          "standing-desks-higher-academic-engagement",
+          "+"
+        ],
+        [
+          "raven-matrices-declined-intervention-group",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "flexible-seating-half-still-didactic",
+      "question": "Does giving teachers a room with movable seating change how they teach?",
+      "members": [
+        [
+          "fixed-seat-classrooms-more-lecture",
+          "+"
+        ],
+        [
+          "learning-space-redesign-alone-insufficient",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "pacing-calendars-standardized-assessments-impediments",
+      "question": "Do fixed pacing schedules push teachers to rush past what learners have not yet mastered?",
+      "members": [
+        [
+          "students-report-routines-help-and-rushed-pacing-hurts",
+          "+"
+        ],
+        [
+          "pacing-guides-force-teacher-centered-lessons",
+          "+"
+        ],
+        [
+          "erwc-implementation-hindering-factors-qualitative",
+          "+"
+        ],
+        [
+          "time-mechanism-pacing-coverage-routines",
+          "~"
         ]
       ]
     }

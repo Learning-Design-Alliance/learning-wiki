@@ -46,7 +46,7 @@ Correlational result from the math curricula study listed among practices consis
 
 ## Related Claims
 
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [In 2nd grade, but not 1st, asking the class if it agrees with a student's answer and students helping one another were associated with higher math achievement](class-agreement-and-peer-help-higher-achievement.md) — related
 - [Manipulatives Improve Math Learning](manipulatives-improve-math-learning.md) — related
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related

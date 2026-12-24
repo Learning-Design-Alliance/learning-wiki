@@ -43,11 +43,14 @@ Randomized controlled trial of 97 toddlers (45 intervention, 52 control) with la
 
 ## Discussion
 
-
 ## Learner Variables
 - [Oral Language](../learner-variables/oral-language.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Caregiver-directed shared book-reading interventions have a small positive effect on child receptive language (d=0.26)](book-sharing-receptive-language-small-effect.md) — the general claim this finding bears on, with the studies behind it
+
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](parent-implemented-intervention-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [The caregiver-implemented intervention produced no improvement in broad-based expressive language (adjusted mean difference 0.37, P = .88)](caregiver-emt-no-broad-expressive-language-effect.md) — related
 - [The intervention improved receptive vocabulary (PPVT-4 adjusted mean difference 5.3, effect size 0.35)](caregiver-emt-improves-receptive-vocabulary-ppvt.md) — related
 - [Intervention toddlers were less likely to meet the criterion for language delay after intervention (51% vs 71%; χ² = 3.8, P = .05)](caregiver-emt-reduces-language-delay-criterion.md) — related

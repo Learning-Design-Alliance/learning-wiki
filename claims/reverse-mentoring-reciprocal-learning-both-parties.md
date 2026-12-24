@@ -43,11 +43,12 @@ Thematic synthesis across all four included studies, spanning undergraduate medi
 
 ## Discussion
 
-
 ## Learner Variables
 - [Identity](../learner-variables/identity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Nearly all surveyed teacher-residency mentors (94%) reported that mentoring residents made them more effective teachers](mentoring-residents-improves-mentor-practice.md) — the general claim this finding bears on, with the studies behind it
 - [Across included studies, reverse mentoring disrupted conventional educational hierarchies by positioning junior individuals as knowledge holders and senior participants as learners](reverse-mentoring-disrupts-hierarchies.md) — related
 - [In an NHS feasibility study, junior doctors' confidence in mentoring and providing feedback to consultants rose from pre-test to post-test, and mentor–mentee relationships did not deteriorate](reverse-mentoring-nhs-junior-doctor-confidence.md) — related
 - [Participants described developing a clinical teacher identity, growing confidence, and taking on new educational roles after the program.](pedagogical-internship-track-clinical-teacher-identity.md) — related

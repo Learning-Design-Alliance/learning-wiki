@@ -62,6 +62,20 @@ Descriptive analysis of the same five groups' scored plans across all rounds: de
 
 > "However, both the original and the revised manuscripts received no excellent grades."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners' designs get better when they go round the design cycle again?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 design), `q1`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Ren 2025](https://doi.org/10.5539/hes.v15n2p37) | q2 · causal · r1 | i? | this claim |
+| [Pratim Sengupta 2014](https://doi.org/10.48550/arxiv.1402.7252) | q1 · design · r2 | i? | [After user testing, most elementary students' drawing-machine designs let users draw sever](claim-user-testing-generative-communicative-designs.md) (supports) |
+| [Esra Bozkurt Altan 2018](https://doi.org/10.13189/ujer.2018.061224) | q1 · causal · r1 | i? | [In the Nature and Sea case, identifying the problem improved across DBL activities: criter](dbl-case-criteria-constraints-development.md) (supports) |
+| [Dai 2027](https://doi.org/10.29333/iji.2027.20116a) | q2 · causal · r2 | i3 | [Within the AIFF group, iteration frequency was positively correlated with design quality g](iteration-frequency-correlates-design-quality-gain.md) (supports) |
+| [Kim 2020](https://doi.org/10.1111/bjet.13026) | q3 · causal · r2 | i? | [Learners' design quality did not significantly change from the first to the second activit](no-iteration-improvement-design-grades.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: Table 3 cannot be right: the post-test comparison is printed as T = 38.732 with p = 0.018, the control pre-test SD (3.8090) repeats its mean, and the pre-test p (-0.099) repeats the t value. No claim here rests on that table.
 

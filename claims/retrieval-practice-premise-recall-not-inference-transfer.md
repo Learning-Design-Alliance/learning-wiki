@@ -43,11 +43,12 @@ The review narrates Tran et al.'s experiments in which students studied premise 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Inferencing](../learner-variables/inferencing.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Retrieval Practice Improves Transfer](retrieval-practice-improves-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Retrieval practice enhances performance on final inference and transfer questions relative to restudying, although a single-word fill-in-the-blank task did not](retrieval-practice-improves-final-inference-and-transfer-questions.md) — reports the opposite
 - [Whether prompting students to construct explanations during retrieval adds benefit beyond initial free recall is mixed across studies](adding-explanation-prompts-to-free-recall-retrieval-has-mixed-effects.md) — related
 - [In Experiment 2, retrieval practice nearly doubled performance on a route-based transfer final test (47% vs. 25%)](testing-effect-transfer-final-test-experiment-2.md) — related

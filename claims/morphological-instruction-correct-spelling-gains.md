@@ -43,11 +43,12 @@ Second multilevel model of the sentence-combining posttest requiring correct spe
 
 ## Discussion
 
-
 ## Learner Variables
 - [Morphological Awareness](../learner-variables/morphological-awareness.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — the general claim this finding bears on, with the studies behind it
 - [Morphological instruction increased 5th graders' generation of morphologically complex words in a sentence-combining task with misspellings allowed](morphological-instruction-sentence-combining-gains.md) — related
 - [Intervention effects on sentence combining were larger for lower-performing students, though the interaction was not significant when correct spelling was required](morphological-instruction-lower-performers-larger-gains.md) — related
 - [Intervention students used more correctly spelled forms of instructed words in extended writing, with no significant condition effect on measures of general vocabulary or writing fluency](morphological-instruction-extended-writing-transfer-limited.md) — related

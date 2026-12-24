@@ -47,6 +47,8 @@ In the same RCT, the L2-stage port implantation catheterization success rate was
 Problems in the article itself, found on checking this page against it: Several chi-square values do not follow from the printed counts: 49/50 vs 43/50 gives about 4.9 (P = .027), not 6.742 (P = .009); 47/50 vs 41/50 gives about 3.4 (P = .065), not 4.769 (P = .029).
 
 ## Related Claims
+
+- [A meta-analysis of 12 medical simulation studies found proficiency-based progression training reduces procedural errors by 60%, procedure time by 15%, and increases correctly executed steps by 47% versus conventional simulation](pbp-meta-analysis-errors-time-steps.md) — the general claim this finding bears on, with the studies behind it
 - [Stepwise CBME training significantly improves ultrasound-guided biopsy pathological concordance rate compared to conventional training](stepwise-cbme-improves-biopsy-concordance.md) — related
 - [Stepwise CBME training was associated with significantly shortened learning curves compared to conventional training](stepwise-cbme-shortened-learning-curves.md) — related
 - [Stepwise CBME training improves multiple secondary outcome measures across all three training stages](stepwise-cbme-improves-secondary-outcomes.md) — related

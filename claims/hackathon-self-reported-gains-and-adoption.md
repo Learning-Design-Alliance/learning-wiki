@@ -99,6 +99,21 @@ The authors' assertion, supported by cited literature, that "the open-ended prob
 
 > "The open-ended problem-centered nature of hackathons fosters critical thinking, teamwork and communication, with discussion-based learning happening within and between teams"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do participants gain skills and confidence from a hackathon or game jam?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **6 distinct studies** (3 design, 2 causal, 1 qualitative), `q1`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Megan T. Valentine and Rae M. Robertson-Anderson 2025](https://doi.org/10.48550/arxiv.2505.01365) | q1 · design · r3 | i? | this claim |
+| [Abasi-amefon O. Affia 2022](https://doi.org/10.1145/3510456.3514151) | q2 · design · r2 | i? | [In an online cybersecurity course, students attribute learning benefits, teamwork support,](hackathon-interventions-perceived-learning-teamwork.md) (supports) |
+| [Fahimeh Bayeh 2026](https://doi.org/10.48550/arxiv.2604.24995) | q2 · design · r2 | i? | [After the hackathon, students became more familiar with the quantum computing topics cover](quantum-hackathon-familiarity-gain.md) (qualifies); [The hackathon shifted several students away from neutral on interest in working with quant](quantum-hackathon-opinion-shifts.md) (qualifies) |
+| [Contreras-Espinosa 2022](https://doi.org/10.3390/su14042246) | q2 · qualitative · r2 | i? | [Adolescents in three game jams reported stronger critical thinking, creativity, communicat](game-jams-develop-4c-skills.md) (supports) |
+| [Juan Pimentel 2021](https://doi.org/10.1186/s12909-021-02545-7) | q3 · causal · r2 | i1; i? | [Game jam learning was associated with higher transcultural self-efficacy immediately after](game-jam-higher-transcultural-self-efficacy-immediately.md) (qualifies); [Self-reported cultural safety intentions and transcultural self-efficacy rose similarly fr](both-training-forms-improved-cultural-safety-outcomes.md) (qualifies); [Game jam participation was not superior to a lecture plus interactive workshop in changing](game-jam-not-superior-cultural-safety-intentions.md) (qualifies) |
+| [Sang-Yoon Chang 2022](https://doi.org/10.48550/arxiv.2206.08971) | q2 · causal · r1 | i? | [Students who experienced the CTF exercise rated team-process learning, confidence, team-ef](ctf-exercise-higher-team-collaboration-ratings.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

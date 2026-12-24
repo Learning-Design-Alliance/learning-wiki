@@ -44,6 +44,23 @@ Zhang, Y., Guo, X., Pi, Z., & Yang, J. (2021). Learning by drawing in STEM: A me
 
 A meta-analysis of STEM-learning studies published 2005–2020 (35 articles, 160 effects, 3,635 participants) compared drawing to two kinds of alternatives: not drawing at all, and other active study strategies. Drawing outperformed not-drawing (g = 0.362) and outperformed other strategies such as imaging, explaining, and re-watching (g = 0.400); adding scaffolds did not significantly improve outcomes further but did save learning time (g = 1.693 for time saved). The benefit was larger for middle/high-school students than for primary-age students, and online drawing benefited more from instructor-provided scaffolds than paper-based drawing did.
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do learners understand a text better when they draw what it describes?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **8 distinct studies** (5 review, 2 causal, 1 quant-synthesis), `q2`–`q3`, 4 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Zhang et al. 2021](https://doi.org/10.1109/eitt53287.2021.00025) | q3 · quant-synthesis · r? | i1 · small effect vs. not drawing, g=0.362 | this claim |
+| [Dechamps 2025](https://doi.org/10.1007/s10648-025-10026-2) | q2 · review · r3 | i? | [Drawing to learn shows positive effects on learning performance compared with non-generati](drawing-beats-text-focused-strategies.md) (supports) |
+| [Fiorella 2023](https://doi.org/10.1007/s10648-023-09769-7) | q2 · review · r3 | i? | [Visualizing support—provided diagrams or learner-generated drawings—facilitates higher-qua](visualizing-support-facilitates-explaining.md) (qualifies) |
+| [Wiley 2019](https://doi.org/10.1002/acp.3495) | q3 · causal · r2 | i3 | [Sketching and viewing animations produced the best understanding of a geoscience text, whi](sketching-animation-best-understanding-photograph-worst.md) (supports) |
+| [Steffen P. Schmidgall 2020](https://doi.org/10.1007/s11251-020-09513-6) | q3 · causal · r2 | i2 | [Unsupported drawing and drawing with local support outperformed reading only on a transfer](drawing-outperforms-control-transfer.md) (qualifies); [Drawing provided no benefit for lower-order recognition knowledge, and the local support c](drawing-no-recognition-benefit-local-worse.md) (counts against) |
+| [Alexander Skulmowski 2024](https://doi.org/10.1007/s10648-024-09869-y) | q2 · review · r2 | i? | [Learning by drawing outperforms text-based strategies but is often less effective than stu](drawing-beats-text-loses-to-premade-visuals.md) (qualifies) |
+| [Van Meter 2005](https://doi.org/10.1007/s10648-005-8136-3) | q2 · review · r2 | i? | [Empirical evidence on learner-generated drawing is inconsistent, and the review organizes ](inconsistent-drawing-evidence-organized-by-hypotheses.md) (qualifies) |
+| [Garvin Brod 2021](https://doi.org/10.1007/s10648-020-09571-9) | q2 / q3 · review · r2 | i2; i? | [Generating drawings is effective for university students but largely ineffective for eleme](drawing-ineffective-elementary.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 **Mechanism.** Drawing is typically explained as a generative learning strategy: constructing a pictorial representation forces learners to select key ideas, organize them into a coherent structure, and integrate verbal and pictorial representations — consistent with [Dual Coding Theory](../theories/dual-coding-theory.md) and generative activities frameworks. Drawing also imposes [cognitive load](../theories/cognitive-load-theory.md), so its benefit depends on the drawing not overwhelming working memory — the same trade-off that governs [chunking](../claims/chunking-reduces-working-memory-load.md) and other load-management strategies.

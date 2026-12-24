@@ -41,6 +41,19 @@ Univariate logistic regression on students in a Fall 2014 mechanics Modeling Ins
 
 > "As shown in Table I, we found statistically signiﬁcant positivecorrelationswithadegree, indegreeandcloseness for persistence in physics."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Are students with more ties to classmates more likely to continue in the subject?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (3 associational, 1 design), `q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Justyna P. Zwolak and Eric Brewe 2015](https://doi.org/10.1119/perc.2015.pr.094) | q2 · associational · r2 | i? | this claim |
+| [Hatcher 2025](https://doi.org/10.1103/hsyk-72jh) | q2 · design · r2 | i? | [Students more central in meaningful-interaction networks were more likely to continue in p](centrality-predicts-physics-persistence-zwolak-2017.md) (supports) |
+| [Justyna P. Zwolak 2018](https://doi.org/10.1103/physrevphyseducres.14.010131) | q2 · associational · r2 | i? | [For students with intermediate final grades, out-of-class network centrality—not grade or ](out-of-class-network-predicts-persistence-intermediate-grades.md) (qualifies) |
+| [Zwolak 2016](https://doi.org/10.1103/physrevphyseducres.13.010113) | q2 · associational · r2 | i? | [Betweenness centrality shows no statistically significant association with persistence in ](betweenness-null-persistence.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

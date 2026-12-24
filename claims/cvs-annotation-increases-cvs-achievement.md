@@ -43,8 +43,9 @@ Secondary-outcome analysis of the randomized controlled study comparing CVS achi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback based on intraoperative surgical performance improves surgical performance across live and simulated procedures](intraoperative-feedback-improves-surgical-performance.md) — the general claim this finding bears on, with the studies behind it
 - [AI-based assessment systems show strong internal performance and early real-time deployment for critical view of safety detection, but lack external validation and clinical impact evidence](ai-lc-assessment-strong-internal-weak-external.md) — related
 - [Structured feedback with video debriefing and CVS annotation yields higher global and task-specific OSATS and GOALS scores in ex-vivo laparoscopic cholecystectomy training](structured-feedback-video-debriefing-higher-osats-goals.md) — related
 - [Most feedback-group trainees subjectively report that Go/No-Go zone and CVS annotation plus structured feedback improved their technical skills, operative performance, and confidence](trainees-perceive-annotation-feedback-helpful.md) — related

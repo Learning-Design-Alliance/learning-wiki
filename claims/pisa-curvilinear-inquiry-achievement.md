@@ -86,6 +86,8 @@ This study analysed PISA 2015 data from Australia, Canada, Ireland, New Zealand,
 Oliver et al. (2019), working with PISA 2015 data from six English-speaking countries, found a negative relation for the inquiry index as a whole and a curved pattern only for some activities. The shape of the relation therefore differs by country and by activity. Student reports of how often something happens say nothing about how well it was done, and none of these analyses can show that inquiry caused the difference in scores.
 
 ## Related Claims
+
+- [Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups](student-centred-methods-outperform-teacher-centred.md) — the general claim this finding bears on, with the studies behind it
 - [Guided inquiry was positively associated with science achievement in all 16 PISA 2015 regions where it was applied](guided-inquiry-positive-all-regions.md) — related
 - [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — related
 - [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — related

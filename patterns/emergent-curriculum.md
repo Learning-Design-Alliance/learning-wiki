@@ -14,7 +14,7 @@ grain_size: lesson
 # Emergent Curriculum
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 14 claims (10 for, 4 mixed) · 19 studies (5 review, 5 qualitative, 4 causal, 3 quant-synthesis, 2 theoretical), `q1`–`q4` · 3 of 19 report an effect size · 10 claims rest on one study
+> **Evidence** · 15 claims (11 for, 4 mixed) · 20 studies (5 review, 5 qualitative, 4 causal, 3 quant-synthesis, 3 theoretical), `q1`–`q4` · 3 of 20 report an effect size · 11 claims rest on one study
 
 ## Description and scope
 
@@ -119,6 +119,7 @@ Do not rank emergent curriculum against a planned curriculum from these claims: 
 
 - *Does seeing a task as interesting, important or useful raise the effort learners invest in it?* [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals](../claims/task-value-increases-motivation-and-engagement.md) [+M]
 - *Should novices be left to discover the target content without support?* [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [~S]
+- *Does setting problems in contexts drawn from learners' interests raise engagement and performance?* [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](../claims/personalized-problem-contexts-boost-engagement-grades-4-8.md) [+W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->

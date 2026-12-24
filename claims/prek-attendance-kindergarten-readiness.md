@@ -44,14 +44,16 @@ The summary reports, citing the Phillips et al. (2017) consensus statement on pr
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does more time in preschool instruction (attending pre-K, attending more days) raise readiness at kindergarten entry, and does the difference last?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (2 associational, 1 review, 1 qualitative), `q2`–`q3`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does more time in preschool instruction (attending pre-K, attending more days) raise readiness at kindergarten entry, and does the difference last?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **6 distinct studies** (4 associational, 1 review, 1 qualitative), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | High-Quality Early Child Education is Associated With 2023 | q2 · review · r? | i? | this claim |
-| Wechsler 2016 | q2 · qualitative · r2 | i? | [A 2016 report on state preschool systems cites earlier research finding substantial print-](wv-prek-print-awareness-gains.md) (supports) |
+| Wechsler 2016 | q2 · qualitative · r2 | i? | [A 2016 report on state preschool systems cites earlier research finding substantial print-](wv-prek-print-awareness-gains.md) (supports); [Michigan's GSRP participants showed better kindergarten readiness, fewer grade repetitions](gsrp-longitudinal-evaluation-positive-outcomes.md) (supports) |
 | Ehrlich 2014 | q2 / q3 · associational · r2 | i? | [Four-year-olds who miss more preschool score lower on kindergarten readiness measures of m](preschool-absence-lower-kindergarten-readiness-scores.md) (supports); [Good preschool attendance is more strongly related to math and letter recognition scores f](attendance-benefits-strongest-low-incoming-skills.md) (supports) |
 | [Erik Ruzek 2020](https://doi.org/10.1037/dev0001115) | q2 · associational · r? | i? | [Pre-K attenders' advantage over non-attenders at the start of kindergarten shrank by a lit](pre-k-benefits-diminish-by-half-during-kindergarten.md) (qualifies) |
+| [Ansari 2018](https://doi.org/10.1037/edu0000255) | q2 · associational · r3 | i? | [Preschool attendees outperform informal-care peers on academic achievement from kindergart](preschool-academic-benefits-persist-through-adolescence.md) (supports) |
+| [Amadon 2022](https://doi.org/10.1111/cdev.13752) | q2 · associational · r2 | i? | [Pre-K effects on standardized test scores faded to null by the end of high school while ab](tulsa-prek-test-score-fadeout-attendance-durability.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

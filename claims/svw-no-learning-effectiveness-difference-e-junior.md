@@ -44,8 +44,9 @@ Controlled comparison reported in the study abstract: a class in a serious virtu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Simulation games are effective as a supplement to other instruction but not as standalone instruction, where comparison groups learned slightly more (a difference not statistically significant)](simulation-games-as-supplement-not-standalone.md) — the general claim this finding bears on, with the studies behind it
 - [Students in the serious virtual world group reported enjoying the class more, being more engaged, and having greater intentions to participate than students in the traditional group](svw-higher-enjoyment-engagement-intention-e-junior.md) — related
 - [In an authentic vocational classroom setting, a lesson orchestrated around an iVR serious game produced significantly stronger factual knowledge gains than a student video design control group](ivr-authentic-classroom-factual-knowledge-gains.md) — reports the opposite
 - [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — reports the opposite

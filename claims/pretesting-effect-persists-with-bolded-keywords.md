@@ -49,5 +49,5 @@ Experiment 3: 64 undergraduates read the passage with one keyword bolded per tes
 - [The pretesting effect persists after a one-week delay between study and final test](pretesting-effect-persists-one-week-delay.md) — related
 - [The pretesting effect persists when attention to key content is equated by italicizing tested sentences in both conditions](pretesting-effect-persists-with-italicized-attention-control.md) — related
 - [Pretesting before study enhances posttest recall of tested content compared to extended study time, even when pretest answers are unsuccessful](pretesting-enhances-retention-over-extended-study.md) — a broader claim this one bears on
-- [Pretesting enhances learning](pretesting-enhances-learning.md) — a broader claim this one bears on
+- [Attempting questions before studying a text or facts improves later memory of the questioned material, even when the first answers are wrong](pretesting-enhances-learning.md) — a broader claim this one bears on
 - [Pretesting does not impair retention of untested items, though effects on untested items vary across experiments](pretesting-no-cost-to-untested-items.md) — related

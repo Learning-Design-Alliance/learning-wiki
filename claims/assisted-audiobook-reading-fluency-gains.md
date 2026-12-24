@@ -43,11 +43,12 @@ One of two studies in the review examining fluency interventions other than RR. 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: measured as an outcome of the instruction studied
 - [Reading Fluency](../learner-variables/reading-fluency.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Interventions that include listening passage previewing are followed by improved fluency in secondary struggling readers (grades 6-12)](fluency-outcomes-improved-listening-passage-previewing.md) — the general claim this finding bears on, with the studies behind it
 - [Listening-while-reading interventions showed mixed effects on oral reading fluency, and neither study measured comprehension](listening-while-reading-mixed-orf-effects.md) — related
 - [Fluency interventions show mixed results, with adult-paired reading conditions yielding moderate to large effects and peer-paired conditions very low effects](fluency-interventions-mixed-results-adult-pairing.md) — related

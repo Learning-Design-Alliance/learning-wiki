@@ -38,7 +38,7 @@ Based on the finding that some students value live in-person lectures, the autho
 
 ## Claims
 
-- [Blended Learning Improves Outcomes](../claims/blended-learning-improves-outcomes.md) [+M]
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](../claims/blended-learning-improves-outcomes.md) [+M]
 - [Students in a blended/hybrid flipped calculus course with a flipped-classroom orientation module performed better and had more favourable perceptions than in the traditional lecture format](../claims/spencer-2022-hybrid-fc-improved-performance.md) [+W]
 
 ## Related Strategies

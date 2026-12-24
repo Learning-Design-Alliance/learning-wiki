@@ -81,7 +81,10 @@ Xinming Zhu and Herbert A. Simon. (1987). Learning Mathematics From Examples and
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Studying worked examples is more effective and more efficient than problem solving for novice learners (the worked example effect)](worked-example-effect-novices-review.md) — the general claim this finding bears on, with the studies behind it
+
+- [Algebra assignments pairing worked examples with practice problems showed no reliable overall gain over problem-only assignments, with a non-significant trend toward better procedural scores in high-minority classrooms](example-based-assignments-high-minority-classrooms-procedural-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Skills learned from examples and problems were retained well over one year, with some advantage for the experimental groups](one-year-retention-example-learned-factoring-geometry.md) — related
 - [Homework drill on exponents set in science contexts raised middle and high school students' computation scores more than the same drill without a context](scp-higher-computational-fluency-gains-than-traditional-drill.md) — related

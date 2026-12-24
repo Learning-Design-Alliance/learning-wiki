@@ -43,8 +43,9 @@ Linear mixed-effect models on comprehension of four texts read by 157 third grad
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reading comprehension is significantly better on paper than on digital devices in between-participants comparisons (Hedges' g = -0.21)](paper-advantage-between-participants-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 - [Main use of computers (leisure vs. homework) did not significantly moderate the medium or genre effects in third graders](computer-use-no-moderation-third-graders.md) — related
 - [Reading comprehension is slightly worse on handheld devices than in print in between-participants studies (g = -.113)](handheld-print-gap-between-participants-meta-analysis.md) — related
 - [Reading medium and text genre do not interact significantly in third graders' comprehension](no-medium-genre-interaction-third-graders.md) — related

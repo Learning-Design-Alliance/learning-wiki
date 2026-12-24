@@ -49,5 +49,5 @@ The review reports, citing Didehbani et al. [32], a VR social cognition training
 
 ## Related Claims
 - [An 8-week intensive motor skill intervention produces significantly greater locomotor skill gains than no intervention in young children with ASD](motor-intervention-improves-locomotor-asd-preschoolers.md) — related
-- [Parent Implemented Intervention Improves Outcomes](parent-implemented-intervention-improves-outcomes.md) — related
+- [Parent-delivered interventions improve outcomes for children with autism spectrum disorder, by small amounts in the early years and more in group studies at school age](parent-implemented-intervention-improves-outcomes.md) — related
 - [Speed-of-processing training transfers to health and functional outcomes including reduced crash risk, improved driving, faster daily-task completion, slower health-related quality-of-life decline, and reduced depression risk](training-transfers-to-health-functioning.md) — related

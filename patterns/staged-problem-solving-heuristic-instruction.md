@@ -14,7 +14,7 @@ grain_size: lesson
 # Staged Problem-Solving Heuristic Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (15 for, 13 mixed, 3 against) · 29 studies (21 causal, 3 review, 2 design, 2 theoretical, 1 qualitative), `q1`–`q3` · 5 of 29 report an effect size · 30 claims rest on one study
+> **Evidence** · 33 claims (15 for, 14 mixed, 4 against) · 33 studies (22 causal, 4 review, 3 theoretical, 2 design, 1 quant-synthesis, 1 qualitative), `q1`–`q4` · 8 of 33 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -84,6 +84,14 @@ Ask for three facts when the brief omits them: **how non-routine the problems re
 | Time is short: one lesson | Model one problem and have learners write a plan and a one-line check, with printed stage prompts, then record what they wrote | untested proposal |
 | `online-self-paced` | Embed a worked video of the modeling, require a typed restatement and plan before showing the next step, and use automated checks of the look-back note | untested proposal |
 | Learners find the look-back heavy, or the course is introductory | Keep the check to one concrete test and one note; avoid long reflective artefacts such as strategy maps | [Strategy maps](../claims/strategy-maps-unsuccessful-intro-physics.md) [-W] |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does teaching students explicit problem-solving steps or strategies make them better at solving problems than ordinary teaching?* [Teaching problem-solving strategies shows positive effects, with larger ranges for reflection on problem solving than for multiple-strategy instruction](../claims/problem-solving-strategies-positive-effects.md) [+M]
+- *Do general problem-solving steps work as well as methods tied to the type of problem or the subject?* [Schema-based instruction beats general-strategy instruction on third graders' word problems in one randomised trial and does not differ from it in another](../claims/schema-based-instruction-outperforms-general-strategy.md) [-W]
+- *Should learners attempt a problem before the idea is taught, and what must the teaching afterwards do?* [Productive Failure Improves Conceptual Learning](../claims/productive-failure-improves-conceptual-learning.md) [~S]
 
 ## Elements and limits
 

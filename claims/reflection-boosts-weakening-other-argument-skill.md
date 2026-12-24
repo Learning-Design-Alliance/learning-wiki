@@ -71,7 +71,7 @@ Problems in the article itself, found on checking this page against it: The prin
 - [Meta-level (meta-strategic and epistemic) talk in the two conditions followed a comparable pattern until reflective activities were introduced, after which the patterns differed](meta-level-talk-diverges-after-reflection-introduced.md) — related
 - [Microgenetic analysis showed the reflection condition diverged from the control condition in Weakening-Other usage only after reflective activities were introduced](microgenetic-divergence-weakening-other-after-reflection.md) — related
 - [A class that added reflective activities to dialogic argumentation showed greater content-knowledge gains on the intervention topic than a class that only practised argumentation](reflection-boosts-topic-knowledge-gains.md) — related
-- [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — related
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — related
 - [Students became better able to develop arguments even prior to interacting with LLMs, per the authors' interpretation of initial-draft gains](argument-gains-without-llm-support.md) — related
 - [Reviewed studies link open inquiry in science with more positive environmental values and with growing expressions of competence and autonomy](open-inquiry-science-literacy-skills.md) — related
 - [Dialogic argumentation practice shifts counterargument quality toward the more accomplished Counter-C (counter-critique) strategy within and across domains](counter-critique-strategy-increases-with-practice.md) — related

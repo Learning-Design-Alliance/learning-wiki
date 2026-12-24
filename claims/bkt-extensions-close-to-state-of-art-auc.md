@@ -44,8 +44,9 @@ Six BKT versions were compared on eight existing datasets (182 to 22,589 student
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Which knowledge-tracing model predicts learner performance best depends on the data, with logistic regression leading on smaller datasets and very long learner histories and deep knowledge tracing on large or sequential ones](knowledge-tracing-model-choice-depends-on-dataset.md) — the general claim this finding bears on, with the studies behind it
 - [A transformer that generates Bayesian Knowledge Tracing parameters predicted students' answers about as well as deep knowledge-tracing models and better than standard BKT on four tutoring datasets](bktransformer-rivals-deep-kt-auc.md) — related
 - [Bayesian knowledge tracing predicted students' post-test scores more accurately than a deep learning model (LSTM) in two tutoring systems](bkt-best-post-test-prediction-intervention-tutors.md) — related
 - [In one small equation-solving dataset, a knowledge-tracing model that worked out the skills from problem text predicted answers as well as one using expert-assigned skills](skill-discovery-matches-expert-skills-fewer-kcs.md) — a narrower finding that bears on this claim

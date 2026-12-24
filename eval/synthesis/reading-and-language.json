@@ -55,6 +55,30 @@
         [
           "structured-literacy-interventions-help-struggling-readers",
           "~"
+        ],
+        [
+          "systematic-phonics-benefits-spelling-and-reading",
+          "+"
+        ],
+        [
+          "explicit-systematic-phonics-improves-decoding",
+          "+"
+        ],
+        [
+          "explicit-plus-implicit-gpc-learning",
+          "+"
+        ],
+        [
+          "torgerson-rct-meta-analysis-weak-evidence-phonics",
+          "~"
+        ],
+        [
+          "little-no-evidence-systematic-phonics-effective",
+          "-"
+        ],
+        [
+          "england-mandated-phonics-no-standardized-outcome-gains",
+          "-"
         ]
       ]
     },
@@ -129,6 +153,38 @@
         [
           "task-essentialness-goal-directed-vocabulary-retention",
           "~"
+        ],
+        [
+          "recurrence-frequency-aids-vocabulary-learning",
+          "+"
+        ],
+        [
+          "five-encounters-threshold-collocation-form",
+          "+"
+        ],
+        [
+          "exposure-frequency-strongest-predictor-vocabulary-learning",
+          "+"
+        ],
+        [
+          "eight-encounters-form-meaning-recognition-exceed-recall",
+          "~"
+        ],
+        [
+          "per-exposure-gains-decrease",
+          "~"
+        ],
+        [
+          "no-linear-trend-two-versus-eight-exposures",
+          "~"
+        ],
+        [
+          "diverse-contexts-speed-word-identification",
+          "+"
+        ],
+        [
+          "svas-spaced-listening-outperforms-comparison-end-of-experiment",
+          "+"
         ]
       ]
     },
@@ -191,6 +247,22 @@
         [
           "bcirc-potentially-positive-reading-achievement",
           "+"
+        ],
+        [
+          "double-burden-language-of-ai-instruction",
+          "+"
+        ],
+        [
+          "haitian-creole-instruction-french-gains",
+          "~"
+        ],
+        [
+          "mother-tongue-better-start-better-performance",
+          "+"
+        ],
+        [
+          "dual-language-programs-uncertain-math-effects",
+          "~"
         ]
       ]
     }

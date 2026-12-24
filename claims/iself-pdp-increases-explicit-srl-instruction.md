@@ -41,6 +41,18 @@ Post-test comparison in the quasi-experimental pre-test-post-test study of 30 pr
 
 > "However, explicit instruction of SRL strategies is significantly higher in the experimental group on the post-test compared to the control group showing that teachers do benefit from learning about explicit SRL instruction."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does training teachers lead them to teach learning strategies more explicitly?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (3 causal), `q3`, 2 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Patrick Sins 2024](https://doi.org/10.1007/s11409-023-09368-5) | q3 · causal · r1 | i3 | this claim |
+| [Droop 2016](https://doi.org/10.1080/19345747.2015.1065528) | q3 · causal · r2 | i? | [Classroom observations confirmed that SRI teachers modeled and evaluated strategies more f](sri-implementation-observations-modeling-evaluation.md) (supports) |
+| [Orna Heaysman 2026](https://doi.org/10.1007/s11251-026-09787-2) | q3 · causal · r2 | i2 | [Teachers in SRL-AIDE training gained more in how explicitly they taught metacognitive stra](three-way-interaction-explicitness-not-duration.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

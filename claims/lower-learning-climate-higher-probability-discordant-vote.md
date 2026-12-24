@@ -62,7 +62,5 @@ Generalized linear mixed model (binomial, logit link) with student, question, an
 ## Related Claims
 
 - [Discordant tRAT votes are more frequent for incorrect than for correct majority decisions](discordant-votes-more-frequent-incorrect-majority.md) — related
-- [In online TBL, temporary teams submit discordant tRAT votes more frequently than permanent teams](temporary-teams-more-discordant-trat-votes.md) — related
+- [In online TBL, temporary teams submit discordant tRAT votes more frequently than permanent teams](discordant-trat-more-frequent-temporary-teams.md) — related
 - [Temporary teams report a poorer learning climate than permanent teams, with intrinsic motivation similar between team types](temporary-teams-poorer-learning-climate-similar-motivation.md) — related
-- [Discordant tRAT votes are submitted more frequently in temporary than in permanent TBL teams, for both correct and incorrect majority decisions](discordant-trat-more-frequent-temporary-teams.md) — related
-- [Learning climate is rated lower in temporary than in permanent TBL teams, while intrinsic motivation and iRAT/tRAT correctness are similar](temporary-teams-poorer-climate-similar-motivation.md) — related

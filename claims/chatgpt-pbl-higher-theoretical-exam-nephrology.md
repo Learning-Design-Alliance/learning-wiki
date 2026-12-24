@@ -45,6 +45,8 @@ Comparison of 54 residents training in a nephrology department, assigned by odd 
 Problems in the article itself, found on checking this page against it: The article describes odd/even allocation of 54 numbered residents as simple randomisation, which would give 27 and 27, but reports groups of 28 and 26.
 
 ## Related Claims
+
+- [AI-powered PBL/CBL outperforms traditional lectures for knowledge acquisition, but shows no significant advantage over AI-free PBL/CBL](ai-pbl-cbl-knowledge-subgroups.md) — the general claim this finding bears on, with the studies behind it
 - [ChatGPT-guided PBL residents scored significantly higher on the clinical practice assessment than traditionally taught residents](chatgpt-pbl-higher-clinical-practice-score.md) — related
 - [Integrated clinical pathway and case-based teaching yields higher post-training theoretical examination scores than traditional teaching in endocrinology residency](clinical-pathway-cbt-higher-theoretical-scores.md) — related
 - [Integrated online-PBL-CBL teaching yields higher total theoretical examination scores than traditional lecture-based teaching in breast surgery education](online-pbl-cbl-higher-theoretical-exam-scores-breast-surgery.md) — related
@@ -58,6 +60,6 @@ Problems in the article itself, found on checking this page against it: The arti
 - [Urology interns taught with ChatGPT-assisted PBL scored significantly higher on the post-course theoretical exam than interns taught with traditional teaching](pbl-chatgpt-higher-post-course-theory-exam-than-traditional.md) — related
 - [Fourth-year medical students taught with combined CBL and clinical pathway scored significantly higher on post-internship theoretical and skill tests than students taught traditionally](cbl-clinical-pathway-higher-postinternship-scores-gynecology.md) — related
 - [Nephrology residency trainees taught with O2O/PBL scored higher on theoretical knowledge examinations than trainees taught with lecture-based teaching](o2o-pbl-higher-theory-scores-nephrology-residency.md) — related
-- [Differentiated instruction in a 16-week calculus program produced significantly higher final-exam scores than traditional teaching for Taiwanese college freshmen](differentiated-instruction-improves-calculus-achievement-college.md) — related
+- [Taiwanese college freshmen given 16 weeks of differentiated calculus instruction scored higher on the final exam than traditionally taught freshmen, but they had also scored much higher on the pre-test (51.70 against 31.03)](differentiated-instruction-improves-calculus-achievement-college.md) — related
 - [Biotechnology PBL groups earned higher total marks in mathematical functions than a traditionally taught group (p < 0.001), but 4 of the 10 marks came from a project for them and from a test for the control group](pbl-biotech-math-higher-scores.md) — related
 - [HPTM residents scored higher on theoretical knowledge than traditionally trained residents in the 3-month rotation](hptm-higher-theoretical-knowledge-scores.md) — related

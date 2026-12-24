@@ -40,8 +40,8 @@ The authors recommend that "active learning processes should be preferred more f
 
 ## Claims
 
-- [Jigsaw Technique education did not produce significantly higher diabetic foot risk-assessment knowledge than traditional teaching on a CORE examination](../claims/jigsaw-no-knowledge-gain-core.md) [~W]
-- [Jigsaw Technique education produced significantly higher post-intervention general self-efficacy scores than traditional teaching among first-year nursing students](../claims/jigsaw-raises-nursing-student-self-efficacy.md) [+W]
+- [Jigsaw Technique education did not produce significantly higher diabetic foot risk-assessment knowledge than traditional teaching on a CORE examination](../claims/jigsaw-core-knowledge-null.md) [~W]
+- [Jigsaw Technique education produced significantly higher post-intervention general self-efficacy scores than traditional teaching among first-year nursing students](../claims/jigsaw-higher-sse-self-efficacy.md) [+W]
 - [One review of eleven studies, as cited in a nursing-education trial, reported that Jigsaw learning improved achievement, communication, motivation, self-confidence and clinical skills](../claims/review-reports-jigsaw-broad-outcome-gains.md) [+M]
 - [Students in both the flipped classroom and jigsaw groups reported high satisfaction and preferred these active methods over lecture-based teaching](../claims/high-satisfaction-fc-and-jigsaw.md) [+M]
 

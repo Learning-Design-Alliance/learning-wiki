@@ -63,7 +63,8 @@ The review's conclusion across delayed-approach (e.g., Van Loon et al., 2014) an
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interventions to improve monitoring accuracy in problem-solving tasks have a small positive overall effect (g = 0.25)](monitoring-accuracy-interventions-small-positive-effect-problem-solving.md) — the general claim this finding bears on, with the studies behind it
 - [Concept mapping during reading, without access to the map during judgment, improves students' relative monitoring accuracy](concept-mapping-without-access-improves-monitoring-accuracy.md) — related
 - [Instructing students to draw relations between text ideas (organizational drawing) improves relative monitoring accuracy more than representational drawing](organizational-drawing-instruction-improves-monitoring-accuracy.md) — related

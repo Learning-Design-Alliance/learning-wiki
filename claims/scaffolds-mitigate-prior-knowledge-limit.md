@@ -64,11 +64,12 @@ Latent transition analysis of the 70 control-condition students: students in the
 
 ## Discussion
 
-
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Scaffolding effectiveness depends on knowledge base: high-guidance scaffolding suits less advanced learners, high-self-regulation scaffolding suits advanced learners](scaffolding-guidance-self-regulation-moderated-by-knowledge-base.md) — the general claim this finding bears on, with the studies behind it
 - [The general additive model estimated a main effect of intervention condition on posttest reasoning from irrelevant events](scaffolds-improve-irrelevant-evidence-reasoning-third-graders.md) — related
 - [Teacher-judged logical reasoning combined with prior knowledge to predict third-graders' learning from irrelevant evidence only in classes taught without the extra scaffolds, not in scaffolded classes](scaffolds-diminish-logical-reasoning-disadvantage.md) — related
 - [Inhibition ability predicted third-graders' posttest reasoning from irrelevant events in classes given extra scaffolds, but not in classes without them](scaffolds-enable-inhibition-contribution.md) — related

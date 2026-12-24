@@ -47,4 +47,4 @@ Survey or interview-based finding reported by the authors: "Edraak learners valu
 ## Related Claims
 - [Regional provider Edraak attracts younger learners, more females, and learners with lower education levels than global MOOC providers](edraak-attracts-younger-more-female-lower-education-learners.md) — related
 - [New technologies and tools are emerging that cater to a broader range of genres, pedagogical settings, and approaches as technology-enhanced learning becomes more ubiquitous](strobl-2019-emerging-broader-tools.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on

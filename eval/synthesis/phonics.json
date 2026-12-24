@@ -25,6 +25,30 @@
         [
           "structured-literacy-interventions-help-struggling-readers",
           "~"
+        ],
+        [
+          "systematic-phonics-benefits-spelling-and-reading",
+          "+"
+        ],
+        [
+          "explicit-systematic-phonics-improves-decoding",
+          "+"
+        ],
+        [
+          "explicit-plus-implicit-gpc-learning",
+          "+"
+        ],
+        [
+          "torgerson-rct-meta-analysis-weak-evidence-phonics",
+          "~"
+        ],
+        [
+          "little-no-evidence-systematic-phonics-effective",
+          "-"
+        ],
+        [
+          "england-mandated-phonics-no-standardized-outcome-gains",
+          "-"
         ]
       ]
     },
@@ -46,6 +70,242 @@
         ],
         [
           "phoneme-awareness-stronger-predictor-than-rhyme",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "structured-literacy-interventions-help-struggling-readers",
+      "question": "Does phonics teaching help children and teenagers who are already behind in reading?",
+      "members": [
+        [
+          "phonics-instruction-only-confirmed-reading-treatment",
+          "+"
+        ],
+        [
+          "phonics-reading-effect-robust-to-publication-bias",
+          "+"
+        ],
+        [
+          "phonics-only-reliable-rct-effect-poor-readers",
+          "+"
+        ],
+        [
+          "phonics-training-large-valid-effects-poor-readers",
+          "+"
+        ],
+        [
+          "large-reading-gains-both-phonic-interventions-cluster-rct",
+          "+"
+        ],
+        [
+          "lss-training-large-fluency-gains-dyslexia",
+          "+"
+        ],
+        [
+          "dyslexia-phonological-deficit-phonic-intervention",
+          "+"
+        ],
+        [
+          "phonics-large-effect-decoding-intellectual-disability",
+          "+"
+        ],
+        [
+          "fresh-start-22-week-effect-024",
+          "~"
+        ],
+        [
+          "butterfly-phonics-reading-comprehension-effect-0-43",
+          "~"
+        ],
+        [
+          "galuschka-phonics-effect-size-similar-to-alternatives",
+          "~"
+        ],
+        [
+          "butterfly-phonics-secondary-outcomes-non-significant",
+          "-"
+        ],
+        [
+          "nrp-no-evidence-struggling-readers-above-grade-1",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "suggate-phonics-long-term-effects-short-lived",
+      "question": "Do the gains from phonics teaching last a year or more?",
+      "members": [
+        [
+          "phonemic-awareness-beats-phonics-at-followup",
+          "+"
+        ],
+        [
+          "one-to-one-phonics-word-reading-advantage-fades-after-one-year-swedish",
+          "+"
+        ],
+        [
+          "one-to-one-phonics-speeded-word-reading-advantage-lasts-one-year",
+          "-"
+        ],
+        [
+          "reading-intervention-effects-decline-posttest-to-followup",
+          "~"
+        ],
+        [
+          "four-reading-interventions-improved-third-grade-reading-one-year-later",
+          "-"
+        ],
+        [
+          "large-reading-gains-both-phonic-interventions-cluster-rct",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "phonics-instruction-significant-spelling-effect",
+      "question": "Does phonics teaching improve spelling as well as reading?",
+      "members": [
+        [
+          "systematic-phonics-benefits-spelling-and-reading",
+          "+"
+        ],
+        [
+          "see-word-reading-rct-literacy-gains",
+          "+"
+        ],
+        [
+          "phonics-more-efficient-than-exam-practice-control",
+          "+"
+        ],
+        [
+          "units-of-sound-no-significant-spelling-effect",
+          "-"
+        ]
+      ]
+    },
+    {
+      "hub": "morphological-instruction-improves-literacy",
+      "question": "Does teaching word parts improve reading and spelling, and does it reach reading comprehension?",
+      "members": [
+        [
+          "morphology-instruction-improves-spelling-posttest",
+          "+"
+        ],
+        [
+          "morphology-instruction-improves-reading-posttest",
+          "+"
+        ],
+        [
+          "morphology-instruction-no-reading-comprehension-effect",
+          "+"
+        ],
+        [
+          "morphological-instruction-correct-spelling-gains",
+          "+"
+        ],
+        [
+          "no-significant-reading-comprehension-gains",
+          "+"
+        ],
+        [
+          "alias-greater-response-for-low-initial-vocabulary",
+          "~"
+        ],
+        [
+          "emi-raises-efl-reading-comprehension",
+          "-"
+        ],
+        [
+          "preschool-morpheme-training-grade6-reading-comprehension",
+          "-"
+        ],
+        [
+          "emi-raises-efl-morphological-awareness",
+          "+"
+        ],
+        [
+          "wst-posttest-word-part-instruction-effect",
+          "+"
+        ],
+        [
+          "l1tt-posttest-word-part-instruction-effect",
+          "+"
+        ],
+        [
+          "alias-academic-vocabulary-improves-morphological-awareness",
+          "+"
+        ],
+        [
+          "large-treatment-effect-root-recognition-grade-6",
+          "+"
+        ],
+        [
+          "morphological-instruction-gains-across-three-languages",
+          "+"
+        ],
+        [
+          "rct-morphological-programs-improve-affix-knowledge-equally",
+          "~"
+        ],
+        [
+          "literacy-morphemes-no-literacy-impact",
+          "~"
+        ],
+        [
+          "morphology-transfer-untrained-words-spelling-not-reading",
+          "~"
+        ],
+        [
+          "morphology-followup-retention-limited-evidence",
+          "~"
+        ],
+        [
+          "morphological-instruction-extended-writing-transfer-limited",
+          "~"
+        ]
+      ]
+    },
+    {
+      "hub": "nonword-reading-moderate-effects-efl",
+      "question": "Does teaching English letter-sound patterns help people learning English as a new language to read words?",
+      "members": [
+        [
+          "phonics-intervention-groups-outgain-control-grade1-esl",
+          "~"
+        ],
+        [
+          "see-word-reading-rct-literacy-gains",
+          "+"
+        ],
+        [
+          "english-word-reading-training-accuracy-moroccan-university-efl",
+          "+"
+        ],
+        [
+          "multisensory-phonics-reading-accuracy-subskills-gains",
+          "+"
+        ]
+      ]
+    },
+    {
+      "hub": "k-3-code-focused-interventions-moderate-effects",
+      "question": "Does extra small-group teaching of letters and sounds help young children who are at risk?",
+      "members": [
+        [
+          "bsla-tier2-additional-benefit",
+          "+"
+        ],
+        [
+          "study2-intensified-tier2-significant-impacts",
+          "~"
+        ],
+        [
+          "study1-code-tier2-marginal-only",
+          "-"
+        ],
+        [
+          "large-reading-gains-both-phonic-interventions-cluster-rct",
           "+"
         ]
       ]

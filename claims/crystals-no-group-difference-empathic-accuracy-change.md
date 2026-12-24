@@ -44,11 +44,12 @@ Two-sample t-test of post-minus-pre empathic accuracy change scores in a randomi
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Behavioural empathy interventions for physicians and medical students improve empathy skills with a moderate pooled effect (d = 0.50)](empathy-interventions-physicians-moderate-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Crystals gameplay increased DMPFC–posterior cingulate resting-state connectivity relative to Bastion, specific to the empathic accuracy-related network](crystals-dmpfc-pcc-connectivity-increase.md) — related
 - [Improvements in empathic accuracy after Crystals gameplay were associated with strengthened amygdala–MPFC resting-state connectivity relative to Bastion](ea-gains-amygdala-mpfc-connectivity.md) — related
 - [Adolescents who engaged more with Crystals' empathy training mechanics showed greater increases in empathic accuracy-related RTPJ activation, controlling for total playtime](game-engagement-rtpj-activation-increase.md) — related

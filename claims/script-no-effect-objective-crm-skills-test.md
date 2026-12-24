@@ -43,8 +43,9 @@ Objective measure: learners analysed a brief expert-designed posttest video case
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CSCL scripts have a small significant positive effect on domain learning compared to unstructured collaborative learning](cscl-scripts-small-positive-domain-learning-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Control learners perceive higher CRM skill improvement than scripted learners, suggesting the script counteracts a fluency-based illusion of competency](script-adjusts-illusion-of-competency.md) — related
 - [A collaboration script increases references to CRM heuristics in collaborative elaboration during simulation-based training](collaboration-script-increases-collaborative-crm-content.md) — related
 - [A collaboration script during observational phases of simulation-based training increases medical students' individual elaboration of CRM heuristics](collaboration-script-increases-individual-crm-elaboration.md) — related

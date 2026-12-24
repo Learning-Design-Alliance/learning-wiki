@@ -44,5 +44,9 @@ Quasi-experimental pretest–posttest non-equivalent control group study of 120 
 Problems in the article itself, found on checking this page against it: The ANCOVA statistics contradict each other: Table 6 gives group F = 278.511 (partial η² .704) and pretest F = 47.634 (.289), but Table 7 gives group t = −6.902 (t² = 47.6) and pretest t = 16.689 (t² = 278.5). The adjusted difference of 8.90 (SE 1.29) fits the t values, so the two rows of Table 6 look swapped and the group effect is probably partial η² of about .29, not .704. The test is also described as 10 items scored 0-10, yet percentages such as 39, 44, 88 and 96 are reported.
 
 ## Related Claims
+
+- [Stratified teaching has a moderate positive effect on Chinese middle and high school students' academic performance (SMD = 0.53)](stratified-teaching-positive-moderate-effect-chinese-secondary.md) — the general claim this finding bears on, with the studies behind it
+
+- [Teacher PD on differentiated instruction produced a small significant positive effect on mathematics achievement growth in Year 1 (β = 0.15, p = .007)](pd-differentiation-year1-positive-growth-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Senior high school students taught algebraic word problems with the Fishbone Diagram Strategy achieved significantly higher adjusted post-test scores than students taught conventionally](fishbone-strategy-higher-algebra-word-problem-achievement.md) — related
 - [The scaffolding-based differentiated instruction group improved fourteen points on the MAT (61 to 75) while the lecture group improved five points (60 to 65)](sbdi-algebra-descriptive-gains.md) — related

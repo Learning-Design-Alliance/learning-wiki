@@ -45,6 +45,8 @@ Anonymous end-of-year Qualtrics survey with a trichotomous scale (good, satisfac
 Problems in the article itself, found on checking this page against it: The printed "mean ± SD" grades (59.38 ± 1.62 and 51.70 ± 1.45) cannot be standard deviations: the quartiles (48.75 to 70 and 40 to 60) imply about 15 points, so these are standard errors.
 
 ## Related Claims
+
+- [Undergraduate health professional students report more positive satisfaction with flipped class learning than with traditional class learning (SMD = 0.48), at low certainty](flipped-classroom-student-satisfaction-positive.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped classroom students achieved significantly higher mean pharmacology exam grades than traditional classroom students](fc-higher-mean-exam-grade-dental-pharmacology.md) — related
 - [Flipped classrooms are associated with higher learner satisfaction in medical education (pooled SMD = 0.69), with residents showing larger improvement than undergraduates (SMD 1.69 vs 0.37)](flipped-classroom-learner-satisfaction-residents.md) — reports the opposite
 - [Flipped classroom instruction is associated with higher student satisfaction than traditional instruction in medical education (SMD 0.82), but a trim-and-fill adjustment for publication bias reduces it to SMD 0.07](flipped-classroom-higher-student-satisfaction-medical-education.md) — reports the opposite

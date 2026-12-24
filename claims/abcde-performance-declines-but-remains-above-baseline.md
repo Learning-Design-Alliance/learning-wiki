@@ -45,8 +45,9 @@ Wilcoxon signed-rank comparison of total primary assessment scores of the same 3
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](substantial-skill-loss-with-nonuse.md) — the general claim this finding bears on, with the studies behind it
 - [Most individual ABCDE skills are maintained at follow-up, while seven skills decline significantly from post-course but stay above pre-course levels](most-abcde-skills-maintained-seven-decline.md) — a narrower finding that bears on this claim
 - [Knowledge gains from the CMV eLearning course decline by three months but remain significantly above pre-course levels](cmv-elearning-knowledge-retained-three-months.md) — related
 - [In one single-group pre-post study, physicians' total primary assessment performance was significantly better immediately after the course and at 3–4 months follow-up than before the course](simulation-course-improves-abcde-primary-assessment.md) — a broader claim this one bears on

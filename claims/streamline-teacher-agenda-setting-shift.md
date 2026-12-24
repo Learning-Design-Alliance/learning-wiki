@@ -64,6 +64,20 @@ Analysis of group meeting videos, with agenda-item introduction coded for teache
 
 > "As shown in Figure 4(a), researchers provided all of the meeting agenda items during the early time period."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*As a partnership goes on, do teachers and other partners take over leadership from the researchers?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **5 distinct studies** (4 qualitative, 1 design), `q1`–`q2`, 0 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Ben Van Dusen and Valerie Otero 2012](https://doi.org/10.48550/arxiv.1209.1369) | q2 · qualitative · r2 | i? | this claim |
+| [Mike Ross 2014](https://doi.org/10.48550/arxiv.1408.2502) | q2 · qualitative · r2 | i? | this claim |
+| [Kaśka Porayska-Pomsta 2016](https://doi.org/10.1007/s40593-016-0101-4) | q1 · design · r1 | i? | [Across TARDIS's three project stages, practitioners' roles progressed from willing informa](tardis-practitioner-role-progression.md) (supports) |
+| [Talafian 2026](https://doi.org/10.48550/arxiv.2607.08924) | q1 · qualitative · r2 | i? | [In a five-year case study, one physics teacher's participation in a community of practice ](cop-participation-peripheral-to-central-shift.md) (qualifies) |
+| [Latia P. White 2026](https://doi.org/10.51388/20.500.12265/315) | q2 · qualitative · r2 | i? | [Deeper co-leadership emerges when staff support lets partners progressively take on respon](calibrated-support-co-leadership.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

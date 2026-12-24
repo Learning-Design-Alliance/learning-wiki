@@ -45,8 +45,11 @@ A quasi-experimental study of 64 fourth-year nursing students at two Southeast N
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a few questionnaire studies, students in problem-based learning rate their attitude, problem solving and self-directed learning higher than lecture students; the difference in collaborative skill is uncertain](pbl-attitude-skills-outcomes-china.md) — the general claim this finding bears on, with the studies behind it
+
+- [Flipped classroom teaching raises nursing students' self-rated self-directed learning compared with traditional teaching](fc-improves-self-directed-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Prior to the intervention, nursing undergraduates possessed fairly high overall self-directed learning readiness, with self-management the lowest-rated subscale in the FCM group](pretest-sdlr-fairly-high-self-management-low.md) — related
 - [Subscale SDLR differences between FCM and CTM groups were not statistically significant, with self-control the one subscale where the CTM group was at best](fcm-subscale-differences-nonsignificant-self-control.md) — related
 - [At post-test, the FCM group rated high on desire for learning and overall SDLR, while the CTM group remained fairly high](posttest-fcm-desire-learning-high.md) — related

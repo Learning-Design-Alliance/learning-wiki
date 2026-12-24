@@ -43,8 +43,9 @@ Randomized educational trial (permuted block randomization, CONSORT) with 120 me
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — the general claim this finding bears on, with the studies behind it
 - [A blended flipped classroom produced statistically significantly higher post-test scores than traditional teaching in one included histology study (p < 0.0001)](blended-flipped-classroom-higher-posttest-scores.md) — possibly the same claim (merge candidate)
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](flipped-classroom-higher-grades-than-traditional.md) — related
 - [Integrated online-PBL-CBL teaching yields higher total theoretical examination scores than traditional lecture-based teaching in breast surgery education](online-pbl-cbl-higher-theoretical-exam-scores-breast-surgery.md) — related
@@ -68,7 +69,7 @@ Randomized educational trial (permuted block randomization, CONSORT) with 120 me
 - [Engineering physics students encouraged to use ChatGPT throughout the semester earned lower grades than the control cohort across all grading periods, with a statistically significant difference in final-grade means](chatgpt-cohort-lower-physics2-grades.md) — related
 - [In a graduate public health course, course point totals were higher in a blended semester than in the earlier traditional semester (d = 0.57)](blended-learning-raises-course-point-total-d-0-57.md) — related
 - [Exam performance was higher in a blended semester than in the earlier traditional semester (partial η2 = 0.14), on the first two unit exams but not the third](blended-semester-higher-exam-performance.md) — related
-- [Differentiated instruction in a 16-week calculus program produced significantly higher final-exam scores than traditional teaching for Taiwanese college freshmen](differentiated-instruction-improves-calculus-achievement-college.md) — related
+- [Taiwanese college freshmen given 16 weeks of differentiated calculus instruction scored higher on the final exam than traditionally taught freshmen, but they had also scored much higher on the pre-test (51.70 against 31.03)](differentiated-instruction-improves-calculus-achievement-college.md) — related
 - [Flipped classroom students scored significantly higher on hepatology exam items (d = 0.3) with no difference on non-hepatology items](flipped-classroom-higher-hepatology-exam-scores.md) — related
 - [Flipped classroom produced higher ECG interpretation test scores than lecture-based learning in junior medical undergraduates](flipped-ecg-interpretation-scores-higher.md) — a narrower finding that bears on this claim
 - [In a non-randomised comparison of two undergraduate inorganic chemistry classes, the MOOC-based flipped class scored significantly higher on the post-test than the traditional class](mbfl-higher-posttest-than-traditional-classroom.md) — related

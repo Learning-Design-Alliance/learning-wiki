@@ -46,4 +46,8 @@ Experimental field study with 70 educational science students randomly assigned 
 Problems in the article itself, found on checking this page against it: The printed partial eta squared values cannot be right: .89 for F(2,67) = 4.06 (about .11 by calculation) and .78 for F(2,67) = 9.02 (about .21). The contrast d values agree with the table of means. The near-transfer maximum is given as 14 points in the text and 12 in Table 2.
 
 ## Related Claims
+
+- [Worked examples show positive average effects on learning, but findings about their effects on transfer are mixed and depend on specific instructional practices](worked-example-transfer-effects-inconclusive.md) — the general claim this finding bears on, with the studies behind it
+
+- [In one short circuits task, novices learn more from examples alone or examples before problems than from problems alone or problems before examples](worked-examples-with-practice-improve-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Order of worked examples and problem solving had no significant effect on application and transfer scores in experimental design or graphing](we-ps-sequence-no-effect-inquiry-competencies.md) — related

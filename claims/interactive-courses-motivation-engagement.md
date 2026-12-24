@@ -45,7 +45,7 @@ The review asserts, citing Hackman & Oldham, that "learners have a higher level 
 
 
 ## Related Claims
-- [Student engagement in online courses is associated with satisfaction, motivation, reduced isolation, and improved performance](engagement-benefits-satisfaction-motivation-isolation-performance.md) — a broader claim this one bears on
+- [An article on engagement strategies asserts, without giving data for it, that student engagement in online courses raises satisfaction, motivation and performance and reduces isolation](engagement-benefits-satisfaction-motivation-isolation-performance.md) — a broader claim this one bears on
 - [Students in courses with guided note-taking and other active learning activities reported less difficulty with motivation and engagement after the shift online](guided-note-taking-supported-remote-engagement.md) — a narrower finding that bears on this claim
 - [More social interaction in online classes may not always be better: the authors of a survey study caution that quality matters and that some students may find interactive courses burdensome](social-interaction-limits-not-panacea.md) — reports the opposite
 - [Integration of flexibility in courses is reported to have positive outcomes in engagement, motivation, and performance](flexibility-positive-engagement-motivation-outcomes.md) — related

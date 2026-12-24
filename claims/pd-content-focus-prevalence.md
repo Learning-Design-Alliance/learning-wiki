@@ -44,8 +44,9 @@ Coding result from the report's review of 35 methodologically rigorous studies, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Professional development focused on teachers' content knowledge, pedagogical content knowledge, or how students learn is associated with larger student outcomes](pd-focus-content-knowledge-how-students-learn-larger-effects.md) — the general claim this finding bears on, with the studies behind it
 - [Active learning was incorporated in 34 of 35 reviewed effective PD studies](pd-active-learning-prevalence.md) — related
 - [Collaboration appeared in 32 of 35 reviewed studies, and collaborative PD models showed student achievement gains](pd-collaboration-prevalence-and-gains.md) — related
 - [Micro-credentials incorporate prominent features of effective professional development: they are content-focused, job-embedded, and incorporate active learning](micro-credentials-features-of-effective-professional-development.md) — related

@@ -44,11 +44,12 @@ Quasi-experimental comparison of two intact SHS 2 classes: experimental GeoGebra
 
 ## Discussion
 
-
 ## Learner Variables
 - [Geometric Reasoning](../learner-variables/geometric-reasoning.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Students whose teachers were trained to teach geometry with dynamic geometry software scored higher on a geometry test than students of teachers given equal training without technology, with a larger effect in regular-level classes](dg-approach-raises-student-geometry-achievement.md) — the general claim this finding bears on, with the studies behind it
 - Cl 002
 - [Among senior high school students taught with GeoGebra®, circle theorem scores rose significantly from pre-test to post-test, a within-group change in a two-class study](geogebra-experimental-group-significant-sign-test-improvement.md) — related
 - [Students perceived GeoGebra®-based dynamic visualization as enhancing conceptual understanding, reasoning, problem-solving and engagement in circle theorems](students-perceive-geogebra-enhances-circle-theorem-understanding-engagement.md) — related

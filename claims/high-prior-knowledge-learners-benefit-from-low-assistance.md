@@ -43,8 +43,9 @@ Same meta-analytic dataset (60 studies, 5924 participants); the pooled standardi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Students with lower GPA benefited from blended learning on final scores, while high-GPA students did not differ by format](gpa-moderates-blended-learning-benefit.md) — related
 - [GenAI effects on externally assessed learning are highly heterogeneous and conditional on prior knowledge, scaffolding, verification, and task design, with pooled effects unstable under publication-bias correction](genai-learning-effects-heterogeneous-conditional.md) — related
 - [Achievement level significantly moderated outcomes under IWB instruction, with high achievers outperforming medium and low achievers](iwb-achievement-level-moderation.md) — related

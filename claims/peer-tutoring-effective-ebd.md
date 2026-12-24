@@ -44,6 +44,7 @@ This review of twelve systematic reviews and meta-analyses reports one of them, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Reviews of mostly single-case studies found that direct instruction and peer tutoring improve reading for students with emotional and behavioral disorders](reading-interventions-direct-instruction-peer-tutoring-ebd.md) — a narrower finding that bears on this claim

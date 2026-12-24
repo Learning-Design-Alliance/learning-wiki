@@ -43,7 +43,8 @@ Subgroup analysis across seven disciplines (science and technology, physics, gen
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The learning stations technique has a large positive effect on academic achievement compared to traditional teaching](learning-stations-large-effect-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [The effect of learning stations differs significantly by education level, largest at primary level](learning-stations-effect-education-level-moderator.md) — related
 - [Effect of learning stations does not differ significantly by application duration](learning-stations-duration-null-moderator.md) — related

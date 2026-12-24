@@ -49,6 +49,6 @@ Within-subject experiment (N = 60) in which participants re-judged statements af
 - [Perceived partner competence does not predict how often learners change the direction of their assumptions](perceived-competence-no-impact-on-adjustment.md) — related
 - [Partner confidence does not significantly affect whether learners change their assumption in the face of disagreement](partner-confidence-no-effect-on-change.md) — related
 - [The more confident a learning partner's answers, the more competent the partner is perceived](partner-confidence-raises-perceived-competence.md) — related
-- [Learners with lower own confidence are more inclined to change their assumption in the face of disagreement](low-own-confidence-drives-assumption-change.md) — related
+- [When others disagreed, learners were more likely to change the answers they were less confident in](low-own-confidence-drives-assumption-change.md) — related
 - [Learning partners converge strongly in their use of knowledge resources during collaboration](strong-convergence-resource-use-during-collaboration.md) — related
 - [After learners adjust their confidence, the degree of socio-cognitive conflict is equivalent to zero as a predictor of information requests](conflict-regulation-dwindles-after-adjustment.md) — related

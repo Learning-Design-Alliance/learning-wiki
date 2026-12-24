@@ -44,8 +44,9 @@ Within-study comparison at three time points across six targeted concepts in two
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](guidance-improves-inquiry-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Coupling interactive simulations with real-time open-format formative assessment produced statistically significant learning gains across all five simulations in an engineering physics course](coupled-model-significant-learning-gains.md) — related
 - [Real-time formative assessment of problem-solving via InkSurvey showed steady improvement over the semester in an upper-level engineering physics course](inksurvey-problem-solving-improvement.md) — related
 - [Real-time formative assessment on simulations revealed a common misconception that students did not notice Kirchhoff's law holds at each instant of time](inksurvey-reveals-kirchhoff-misconception.md) — related

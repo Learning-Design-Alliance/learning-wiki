@@ -61,7 +61,7 @@ Debriefing is where much of the learning from experience is actually consolidate
 - [Simulation-based education with deliberate practice improves clinical outcomes](../claims/simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) [+M]
 - [Simulation-based education improves outcomes](../claims/simulation-based-education-improves-outcomes.md) [~M]
 - [Reflective practice improves outcomes when structured](../claims/reflective-practice-improves-outcomes-when-structured.md) [+S]
-- [Metacognitive prompts improve learning](../claims/metacognitive-prompts-improve-learning.md) [+S]
+- [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](../claims/metacognitive-prompts-improve-learning.md) [+S]
 - [Feedback most effective at task and process levels](../claims/feedback-most-effective-at-task-and-process-levels.md) [+S]
 - [Feedback improves learning](../claims/feedback-improves-learning.md) [+S]
 - [A 1970 teacher self-analysis programme argues, without data, that knowledge gained by self-analysis is more likely to produce constructive change in teaching than insights given by an observer](../claims/self-analysis-knowledge-drives-teacher-change.md) [+W]
@@ -96,7 +96,7 @@ Debriefing is where much of the learning from experience is actually consolidate
 
 ### How structured should the debrief questions be?
 - **Default:** use specific, task-targeted prompts rather than "think about what happened"; metacognitive-reflection prompts were the strongest moderator across 48 writing-to-learn studies (b = 0.48), and specific prompts beat generic ones with the amount of reflection held constant (208 engineering students) — [Reflective practice improves outcomes when structured](../claims/reflective-practice-improves-outcomes-when-structured.md) [+S]
-- **Default:** prompts to plan, monitor and evaluate improved learning outcomes (g = 0.40), more so when paired with feedback, task-specific and adaptive to the learner — [Metacognitive prompts improve learning](../claims/metacognitive-prompts-improve-learning.md) [+S]
+- **Default:** prompts to plan, monitor and evaluate improved learning outcomes (g = 0.40), more so when paired with feedback, task-specific and adaptive to the learner — [In computer-based and online learning, metacognitive prompts raise self-regulated learning activity and learning outcomes moderately on average, with results varying between studies](../claims/metacognitive-prompts-improve-learning.md) [+S]
 - **Tested with:** school writing-to-learn studies, a first-year engineering course, computer-based learning environments; none is a post-simulation debrief.
 - **Not settled:** which phased model (reaction → analysis → synthesis, What? So what? Now what?, after-action review) works best; no wiki claim compares them, so the Design Implications line above that phased models outperform unstructured talk rests on no recorded study.
 

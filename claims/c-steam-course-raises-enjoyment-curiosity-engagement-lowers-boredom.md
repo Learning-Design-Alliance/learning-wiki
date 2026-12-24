@@ -63,8 +63,11 @@ Independent-samples t-tests on posttest scores (N = 479, no attrition) showed "a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Student-centered, problem-driven learning has a small, positive, heterogeneous effect on students' motivation compared to teacher-centered instruction (d = 0.498)](problem-driven-learning-small-positive-effect-motivation.md) — the general claim this finding bears on, with the studies behind it
+
+- [Complex problems promote learning more than well-structured ones, and in one 15-lesson climate unit rising complexity repeatedly triggered situational interest](complex-problems-repeatedly-trigger-situational-interest.md) — the general claim this finding bears on, with the studies behind it
 - [Within-group change over 16 weeks diverges by condition: the C-STEAM group gains on emotions and engagement while the control group declines](c-steam-within-group-gains-control-declines.md) — related
 - [Achievement emotions mediate the association between C-STEAM instruction and learning engagement, with the intervention showing no significant direct effect on engagement](emotions-mediate-c-steam-effect-on-engagement.md) — related
 - [During the course, curiosity, enjoyment, confusion and anxiety decreased over time, boredom increased, and surprise and frustration remained stationary.](time-trends-epistemic-emotions-decline-course.md) — reports the opposite

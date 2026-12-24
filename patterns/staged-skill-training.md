@@ -14,7 +14,7 @@ grain_size: unit
 # Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 38 claims (24 for, 14 mixed) · 22 studies (15 causal, 3 review, 3 design, 1 associational), `q1`–`q3` · 7 of 22 report an effect size · 38 claims rest on one study
+> **Evidence** · 45 claims (31 for, 14 mixed) · 29 studies (15 causal, 8 review, 3 design, 2 quant-synthesis, 1 associational), `q1`–`q4` · 8 of 29 report an effect size · 45 claims rest on one study
 
 ## Description and scope
 
@@ -83,6 +83,19 @@ Ask for three facts when the brief omits them: **what the skill is and how compl
 | The skill is rare and may go months without use | Build Maintain into the design from the start, with unassisted checklist refreshers and extra practice on the items that slipped. | [Skill decline in nearly all students](../claims/skill-decline-nearly-all-students.md) [~M]; [practice-based training held at 4–8 weeks](../claims/practice-based-vad-training-superior-retention.md) [+M] |
 | Only one session is possible (a one-day course) | Compress Learn into pre-work and keep demonstration, scored practice and a Prove check; schedule the Do and Maintain steps with the workplace instead of dropping them. | untested proposal |
 | Large cohort, few assessors | Rotate small groups through stations with a checklist and peer or coach scoring; reserve assessor-scored Prove for the high-stakes items. | untested proposal |
+
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Does a stepwise demonstration (four-step teaching) beat "see one, do one" or standard teaching of a procedure, straight after training and later?* [Peyton’s 4-step teaching approach produces small-to-moderately better procedural skill performance than standard teaching at post-acquisition testing](../claims/peyton-four-step-post-acquisition-skill-acquisition.md) [+M]
+- *Does supervised hands-on practice, added to a presentation, e-learning or video, leave better skill, and does the gain last?* [Maternity staff whose hands-on vacuum-delivery practice was instructed one-to-one kept their skills 4-8 weeks later, while those who practised on their own after the same presentation deteriorated significantly](../claims/practice-based-vad-training-superior-retention.md) [+M]
+- *Does watching a video of the procedure before practising or performing it improve the performance?* [A brief video just before splinting beats textbook reading in one study, while results of just-in-time training for infant intubation and lumbar puncture conflict](../claims/jitt-videos-faster-learning-procedural-skills.md) [+W]
+- *Does rehearsing a procedure in the mind improve how it is performed?* [Preoperative mental practice and mental imagery enhance MIS surgical performance](../claims/mental-practice-enhances-mis-performance.md) [+W]
+- *Do refresher sessions or regular practice after training keep a skill from fading?* [Frequent clinical practice, refresher sessions and structured longitudinal training are associated with better ultrasound skill retention](../claims/reinforcement-associated-with-retention.md) [+W]
+- *Does training to a fixed standard before moving on beat ordinary training of the same skill, in the lab and with patients?* [A meta-analysis of 12 medical simulation studies found proficiency-based progression training reduces procedural errors by 60%, procedure time by 15%, and increases correctly executed steps by 47% versus conventional simulation](../claims/pbp-meta-analysis-errors-time-steps.md) [+M]
+- *Do skills learned in a simulation fade in the months after training if they are not practised?* [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](../claims/skill-decay-6-months-after-simulation.md) [+M]
+- *Does skill practised on a simulator carry over to procedures on real patients?* [A review of randomised trials finds that some specific laparoscopic skills learned in simulation may carry over to the operating room](../claims/simulation-training-translates-laparoscopic-skills-to-or.md) [+M]
 
 ## Elements and limits
 

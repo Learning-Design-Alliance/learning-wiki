@@ -13,7 +13,7 @@ generated:
 # Learning Disabilities and Developmental Differences
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 239 claims (161 show a difference, 45 mixed, 33 no difference) · 137 studies (63 associational, 38 causal, 15 review, 11 quant-synthesis, 5 theoretical, 4 design, 1 qualitative), `q1`–`q4` · 32 of 137 report an effect size · 236 claims rest on one study
+> **Evidence** · 238 claims (160 show a difference, 45 mixed, 33 no difference) · 137 studies (63 associational, 38 causal, 15 review, 11 quant-synthesis, 5 theoretical, 4 design, 1 qualitative), `q1`–`q4` · 32 of 137 report an effect size · 235 claims rest on one study
 
 ## Description
 Identified differences in how a learner learns: specific learning disabilities such as dyslexia and dyscalculia, autism, intellectual disability, and the special educational needs (an IEP in the United States, an EHC plan in England) that formally record them. In the research it appears as a population a design targets, as a moderator (an approach that works differently for these learners), and as a predictor of outcomes. It is distinct from [access](access.md), which is about perceiving and operating the material (sensory and motor impairments, devices); a learner can need both. Attention-related differences such as ADHD sit on [attention](attention.md).
@@ -178,7 +178,6 @@ Identified differences in how a learner learns: specific learning disabilities s
 - [The intervention does not produce significant immediate or follow-up gains on generalized social communication or standardized language measures](../claims/no-significant-gains-nls-pls.md) [-M] — instruction changes it
 - [The joint attention advantage of the intervention group does not maintain at 4-month follow-up](../claims/joint-attention-effect-not-maintained-follow-up.md) [~M] — instruction changes it
 - [Estimated intent-to-treat effects of Head Start for children with special needs are sensitive to how the subgroup is defined, with consistently larger cognitive effects under the IEP definition](../claims/hs-itt-effects-sensitive-subgroup-definition.md) [~M] — an instructional effect differs with it
-- [Among CARS-matched pairs, autism symptom scores 4 years post favored the included member of each pair (d = .68), and prosocial skills favored included children (d = .48)](../claims/inclusive-placement-autism-symptoms-prosocial.md) [+M] — instruction changes it
 - [Students with special needs and lower-performing students showed the largest gains in writing fluency after the improv sequence](../claims/improv-gains-special-needs-students.md) [+M] — an instructional effect differs with it
 - [Dyslexia and educational attainment show a negative genetic correlation with strong genetic overlap](../claims/dyslexia-ea-negative-genetic-correlation.md) [+W] — learners who differ on it differ in outcomes
 - [Dyslexia diagnosis partially mediates the effect of dyslexia polygenic scores on school performance](../claims/dyslexia-diagnosis-partial-mediation.md) [~W] — learners who differ on it differ in outcomes

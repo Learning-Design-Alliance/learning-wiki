@@ -102,13 +102,36 @@ Rondon, S., Sassi, F. C., & Furquim de Andrade, C. R. (2013). Computer game-base
 
 > "However, there were no significant differences between the groups related to the learning methods (p = .176), neither in terms of the mean scores obtained in the knowledge questionnaire, nor when considering the three points of assessment (p = .699)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does what learners gain in a game carry over to different tasks and last beyond the session?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **14 distinct studies** (9 causal, 2 review, 2 quant-synthesis, 1 design), `q1`–`q3`, 4 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Kelly McNeil 2026](https://doi.org/10.51388/20.500.12265/284) | q2 · review · r2 | i? | this claim |
+| [Riopel et al. 2019](https://doi.org/10.1080/03057267.2019.1722420) | q3 · quant-synthesis · r2 | i1 · small effect on delayed tests, d = 0.31 | this claim |
+| [van der Linden et al. 2024](https://doi.org/10.1111/jcal.12966) | q1 · causal · r1 | i2 · medium gap between question types, d = .523 | this claim |
+| [Rondon et al. 2013](https://doi.org/10.1186/1472-6920-13-30) | q3 · causal · r2 | i? | this claim |
+| [Kurt Squire 2023](https://doi.org/10.1145/3594534) | q2 · review · r3 | i? | [Tetris cognitive gains mostly appear on tests resembling the game itself, with training st](tetris-gains-test-resemblance-only.md) (supports) |
+| [Vradelis L. 2026](https://doi.org/10.1007/s00464-025-12511-9) | q3 · causal · r2 | i? | [Serious game training improved basic laparoscopic skills but showed limited transfer to co](serious-game-limited-transfer-complex-tasks.md) (supports) |
+| [Dillon 2017](https://doi.org/10.1126/science.aal4724) | q3 · causal · r? | i? | [Math game training confers no advantage in subsequent learning of the language and concept](math-games-no-formal-math-advantage.md) (supports) |
+| [Mehrdad M 2025](https://doi.org/10.1371/journal.pone.0334545) | q2 · causal · r2 | i1 | [Game-based learning improved observed patient safety performance at two weeks (p = 0.04) b](gbl-performance-short-term-only.md) (supports) |
+| [Bora 2025](https://doi.org/10.1007/s11145-024-10551-6) | q3 · causal · r2 | i? | [Adding GraphoLearn-Rime to classroom phonics instruction produced no significant additiona](grapholearn-no-transfer-oral-paper-measures.md) (qualifies) |
+| [A. Pradheepa 2025](https://doi.org/10.29140/ajal.v8n1.2073) | q2 · quant-synthesis · r2 | i? | [Digital game-based learning supports long-term retention of second-language vocabulary](dgbl-long-term-vocabulary-retention.md) (counts against) |
+| [Khalid Aboalshamat 2020](https://doi.org/10.1186/s12889-020-08806-2) | q3 · causal · r2 | i? | [A board-game gamification intervention produced significantly greater one-month AMR knowle](board-game-better-amr-retention-than-lecture.md) (counts against) |
+| [Boonroungrut Chinun 2025](https://doi.org/10.3390/educsci15040457) | q3 · causal · r2 | i3 | [Psychology students taught infant development with weekly board games score higher on a kn](board-games-vs-lecture-infant-development-knowledge-psychology-students.md) (counts against) |
+| [Anne van der Linden 2023](https://doi.org/10.48550/arxiv.2307.01714) | q1 · design · r2 | i? | [After a lesson built around the game Newton's Race, students' scores on transfer questions](embedded-game-lesson-transfer-matches-game-related-performance.md) (counts against) |
+| [Pareto 2014](https://doi.org/10.1007/s40593-014-0018-8) | q3 · causal · r2 | i? | [Teachable agents in educational games can help achieve deeper levels of learning that tran](teachable-agents-deeper-learning-transfer.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 Long-term retention and far transfer should be kept apart. Riopel et al. (2019) find a small advantage for games on delayed tests of the same knowledge, though from few studies, and a very small trial with a six-month test found none. For transfer, van der Linden et al. (2024) saw weaker results on questions set outside the game, without a comparison group. None of the three studies is limited to simulation games, and none compares near and far transfer against other teaching.
 
 ## Related Claims
 
-- [Learning techniques have much smaller effects on deep learning and far transfer than on surface learning and near transfer](learning-techniques-smaller-effects-on-deep-learning-and-far-transfer.md) — the general claim this finding bears on, with the studies behind it
+- [Learning techniques have smaller average effects on deep than on surface outcomes, and somewhat smaller effects on far than on near transfer](learning-techniques-smaller-effects-on-deep-learning-and-far-transfer.md) — the general claim this finding bears on, with the studies behind it
 
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — related

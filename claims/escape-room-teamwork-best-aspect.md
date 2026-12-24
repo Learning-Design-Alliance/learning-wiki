@@ -62,8 +62,11 @@ Thematic analysis of the improvement question in the same 45-response dataset; c
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Some medical students experienced the digital escape rooms as overwhelming, with cognitive overload and a few quitting within 20–25 minutes](escape-rooms-overwhelming-cognitive-overload.md) — the general claim this finding bears on, with the studies behind it
+
+- [Nursing students who played the escape room rated their cooperative learning higher than lecture-taught classes on every dimension except group processing, with small-to-medium effects](escape-room-cooperative-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Mixed interprofessional group training promoted mutual respect, understanding of roles, and appreciation of teamwork among ED participants](interprofessional-mixed-groups-mutual-respect-consent-training.md) — related
 - [Pilot students requested clearer instructions, more accessible hints, and more mystery in escape room design](escape-room-improvement-suggestions.md) — related
 - [Gamification improves engagement and learning in diabetes education, with strongest results in board and escape games and smaller gains for digital games](gamification-board-escape-games-strongest.md) — a broader claim this one bears on

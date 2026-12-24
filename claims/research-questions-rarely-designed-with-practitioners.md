@@ -43,7 +43,7 @@ Theoretical argument in the report's abstract and introduction, citing the Natio
 
 
 ## Related Claims
-- [Classroom teachers rarely consult research when making decisions about their classroom practices, citing time constraints, the vastness of research, paywalls, and perceived distance from practice](teachers-rarely-consult-research-decision-making.md) — related
+- [Members of one advisory board said that research seldom reaches teachers and can make them nervous](teachers-rarely-consult-research-decision-making.md) — related
 - [Lack of standardised AI reporting undermines reproducibility, peer review, meta-analysis, and impact](unstandardised-ai-reporting-harms-reproducibility-and-review.md) — related
 - [Reflections from research-practice partnerships credit relational trust and rapid-response adaptation with sustaining them through acute disruption](rpp-adaptive-practices-sustain-partnerships-during-disruption.md) — related
 - [Much student-consultation activity embeds unwitting manipulation of students rather than genuine voice](student-consultation-embeds-unwitting-manipulation.md) — related

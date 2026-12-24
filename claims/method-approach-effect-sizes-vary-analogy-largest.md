@@ -46,6 +46,8 @@ Narrative summary of Table 2 effect sizes for individual method and approach stu
 
 ## Related Claims
 
+- [Detailed analogies produce significantly higher post-test success in learning computer hardware than traditional instruction](detailed-analogies-improve-computer-hardware-learning.md) — the general claim this finding bears on, with the studies behind it
+
 - [Analogical Reasoning Improves Transfer](comparing-contrasting-cases-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Creativity-based learning applications show a large, positive pooled effect on students' academic achievement (ES = 0.850)](cbl-large-positive-effect-academic-achievement.md) — related
 - [A meta-analysis of three differentiated-instruction studies reports a pooled effect of 0.729 on academic achievement whose 95% confidence interval (−3.66 to 5.12) spans zero](di-medium-positive-effect-academic-achievement.md) — related

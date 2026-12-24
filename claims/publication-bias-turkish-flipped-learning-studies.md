@@ -62,9 +62,9 @@ Classic fail-safe N analysis (Table 6) with Z-score 17.886 and alpha 0.05. The a
 
 ## Discussion
 
-
 ## Related Claims
-- [The flipped learning model has a medium positive effect on students' academic achievement in Turkish experimental studies (Hedges' g = 0.713 after publication-bias correction)](flipped-learning-medium-effect-turkey-meta-analysis.md) — related
+
+- [Publication-bias adjustment via limit meta-analysis lowers the overall STEM benchmarks to 0.14, 0.32, and 0.59](stem-benchmarks-publication-bias-adjusted.md) — the general claim this finding bears on, with the studies behind it
+- [The flipped learning model has a medium positive effect on students' academic achievement in Turkish experimental studies (Hedges' g = 0.713 after publication-bias correction)](flipped-learning-publication-bias-turkey.md) — related
 - [Smaller, underpowered studies report larger flipped classroom effect sizes, indicating small-study and publication bias](small-study-bias-inflates-flipped-classroom-effects.md) — related
 - [Publication bias inflates flipped classroom effect estimates for knowledge outcomes but not for baseline knowledge.](flipped-classroom-publication-bias-knowledge-outcomes.md) — related
-- [Across 25 controlled studies in Turkey, students in flipped classes outscored comparison students on achievement, and correcting for publication bias cut the pooled effect from g = 1.07 to 0.71](flipped-learning-publication-bias-turkey.md) — possibly the same claim (merge candidate)

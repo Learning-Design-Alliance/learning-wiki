@@ -43,11 +43,12 @@ Random-effects meta-analysis pooling 13 experimental or quasi-experimental studi
 
 ## Discussion
 
-
 ## Learner Variables
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Behavioural empathy interventions for physicians and medical students improve empathy skills with a moderate pooled effect (d = 0.50)](empathy-interventions-physicians-moderate-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Effect sizes across empathy training studies are highly heterogeneous (I2 = 76.9%)](empathy-training-effect-heterogeneity-high.md) — related
 - [Individual training methods (role play, feedback, lecture, and others) did not significantly moderate empathy training effect sizes](empathy-training-methods-no-moderation.md) — a narrower finding that bears on this claim
 - [Excluding two outlier studies lowers the pooled empathy training effect to g = 0.51](empathy-training-overall-effect-without-outliers.md) — a narrower finding that bears on this claim

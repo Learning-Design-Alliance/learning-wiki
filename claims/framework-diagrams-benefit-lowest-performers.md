@@ -43,8 +43,11 @@ Planned comparison within the same randomized classroom study, restricted to stu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Concept mapping shows a large effect for low-achieving students (g = 2.019) and moderate effect for high-achieving students (g = 0.610), not significantly different](concept-maps-large-effect-low-achieving-students.md) — the general claim this finding bears on, with the studies behind it
+
+- [In one physics course, giving students a diagram makes no reliable difference on a late quiz problem or on midterm and final exam scores](providing-diagrams-never-beneficial.md) — the general claim this finding bears on, with the studies behind it
 - [Framework-designed molecular diagrams showed only a non-significant trend toward higher overall open-ended transfer performance in college chemistry](diagram-framework-overall-transfer-trend-not-significant.md) — related
 - [Textbook-style molecular-level diagrams failed to enhance equilibrium learning beyond text-only instruction](textbook-molecular-diagrams-failed-to-enhance-equilibrium-learning.md) — related
 - [Self-explanations were negatively correlated with transfer when learning with molecular-level diagrams](diagram-condition-self-explanations-negatively-correlated-with-transfer.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple
-description: Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple
+title: "One presentation asserts, without data, that collaborative situations often fail to be productive"
+description: "One presentation asserts, without data, that collaborative situations often fail to be productive"
 id: collaborative-situations-often-fail-productive
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple
+# One presentation asserts, without data, that collaborative situations often fail to be productive
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
@@ -45,7 +45,7 @@ The presentation's grand-challenge slide states that "collaborative situations o
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*What makes joint work fail: the task, group size and composition, or how members take part?* This table gathers the studies behind this claim and the 19 narrower claims that bear on it: **19 distinct studies** (6 review, 4 associational, 2 theoretical, 2 design, 2 causal, 2 quant-synthesis, 1 qualitative), `q1`–`q3`, 0 of 19 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*What makes joint work fail: the task, group size and composition, or how members take part?* This table gathers the studies behind this claim and the 22 narrower claims that bear on it: **22 distinct studies** (6 review, 5 associational, 3 design, 2 theoretical, 2 causal, 2 qualitative, 2 quant-synthesis), `q1`–`q3`, 0 of 22 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -62,12 +62,15 @@ The presentation's grand-challenge slide states that "collaborative situations o
 | [Cynthia Zastudil 2026](https://doi.org/10.1145/3803400.3809386) | q2 · associational · r1 | i? | [Neurodivergent students prefer teams of 3–5 students while neurotypical students most pref](nd-prefer-teams-of-3-to-5-nt-prefer-pairs.md) (qualifies) |
 | [Pierroux et al. 2022](https://doi.org/10.1080/10508406.2022.2025813) | q2 · qualitative · r2 | i? | [Well-defined tasks and accessible materials support shared creative influence in group wor](well-defined-tasks-and-accessible-materials-support-shared-creative-influence.md) (qualifies) |
 | [Means 2020](https://doi.org/10.51388/20.500.12265/102) | q2 · associational · r2 | i? | [After STEM courses moved online in spring 2020, undergraduates most often rated collaborat](collaboration-interest-belonging-worse-online.md) (supports) |
-| Harvey 2022 | q2 · review · r2 | i? | [Productive collaboration norms in mathematics PLC fall into three categories, with trust n](plc-norms-three-categories-trust-prerequisite.md) (qualifies) |
+| Harvey 2022 | q2 · review · r2 | i? | [A review of teacher collaboration finds that productive norms take time to develop and tha](plc-norms-three-categories-trust-prerequisite.md) (qualifies) |
 | [Zhanxin Hao 2026](https://doi.org/10.48550/arxiv.2603.21288) | q2 · associational · r1 | i? | [The Delegated Reasoning group significantly outperformed the Concerted Interpretation grou](dr-outperforms-ci-task-performance.md) (qualifies) |
 | [Allison Mool · Jacob Schmid · Thomas Johnston · Kodi J. Smith McCoy · Zachary Patterson · Hannah Feldt · William Thomas · Emma Fenner · Kevin Lu · Raya Gandhi · Adam Western · Brendan Seabold · Daniel Vollmer · Roshan Nallaveettil · Anthony Fanelli · Logan Schmillen · Shelley Tischkau · Anna T. Cianciolo · Pinckney Benedict · Richard Selinfreund 2026](https://doi.org/10.1007/s10758-025-09929-4) | q2 · causal · r1 | i? | [GenAI students collaboratively phrased and troubleshooted questions, with collaborative pr](genai-collaborative-troubleshooting-varied-by-group.md) (qualifies) |
 | [seed-1](https://doi.org/10.51388/20.500.12265/251) | q2 · review · r1 | i? | [Seeding student groups with alternative ideas improves learning more than randomly assigni](seeding-groups-alternative-ideas-improves-learning.md) (qualifies) |
-| [Cohen et al. 1982](https://doi.org/10.3102/00028312019002237) | q3 · quant-synthesis · r? | i? | [Structured Peer Tutoring Outperforms Unstructured](structured-peer-tutoring-outperforms-unstructured.md) (qualifies) |
-| [Ginsburg-Block et al. 2006](https://doi.org/10.1037/0022-0663.98.4.732) | q3 · quant-synthesis · r? | i? | [Structured Peer Tutoring Outperforms Unstructured](structured-peer-tutoring-outperforms-unstructured.md) (qualifies) |
+| [Cohen et al. 1982](https://doi.org/10.3102/00028312019002237) | q3 · quant-synthesis · r? | i? | [School tutoring programmes that are more structured tend to show larger achievement effect](structured-peer-tutoring-outperforms-unstructured.md) (qualifies) |
+| [Ginsburg-Block et al. 2006](https://doi.org/10.1037/0022-0663.98.4.732) | q3 · quant-synthesis · r? | i? | [School tutoring programmes that are more structured tend to show larger achievement effect](structured-peer-tutoring-outperforms-unstructured.md) (qualifies) |
+| Akpinar 2014 | q1 · qualitative · r1 | i? | [When students shared a computer in pairs, one partner sometimes dominated or the first ide](dyadic-domination-unequal-engagement.md) (supports) |
+| [Eddy SL 2015](https://doi.org/10.1187/cbe.15-05-0108) | q2 · associational · r2 | i? | [Few students report groupmates limiting their participation, and lower biology competency,](low-exclusion-reports-competency-predicts.md) (qualifies) |
+| [Hoskinson Anne-Marie 2010](https://doi.org/10.1187/cbe.10-03-0041) | q1 · design · r3 | i? | [Group sizes of five or six led to domination or freeloading, while groups of three or four](group-size-three-or-four-avoid-freeloading.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

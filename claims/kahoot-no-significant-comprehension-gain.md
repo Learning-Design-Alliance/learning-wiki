@@ -44,4 +44,6 @@ Quasi-experimental within-group analysis of the experimental Kahoot group (n = 3
 Problems in the article itself, found on checking this page against it: Printed tests do not follow from the printed data. Worksheet gain 1.82 (SD 3.12, n = 22) gives t of about 2.74, p of about 0.01, not t = 1.93, p = 0.082; and t(21) = 1.93 gives p of about 0.07. The Kahoot group is n = 32 in the results and n = 30 in the methods.
 
 ## Related Claims
+
+- [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Neither Kahoot nor worksheets demonstrated superiority for short-term reading comprehension; the worksheet group's higher numerical gain was not statistically significant](kahoot-vs-worksheet-no-superiority.md) — related

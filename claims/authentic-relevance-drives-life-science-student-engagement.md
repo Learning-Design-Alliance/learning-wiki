@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Life science students accept and engage enthusiastically with physics and mathematical modeling when applications are perceived as biologically authentic, and resist when they perceive them as irrelevant to biology.
-description: Life science students accept and engage enthusiastically with physics and mathematical modeling when applications are perceived as biologically authentic, and resist when they perceive them as irrelevant to biology.
+title: "Interviewed biology students at one university welcomed physics and mathematics applications when they saw them as relevant to biology, and some resisted when they did not"
+description: "Interviewed biology students at one university welcomed physics and mathematics applications when they saw them as relevant to biology, and some resisted when they did not"
 id: authentic-relevance-drives-life-science-student-engagement
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2014
-source_checked: 2026-12-05
 sources:
   - id: e-f-redish-2014
     resource: "https://doi.org/10.1119/1.4870386"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Life science students accept and engage enthusiastically with physics and mathematical modeling when applications are perceived as biologically authentic, and resist when they perceive them as irrelevant to biology.
+# Interviewed biology students at one university welcomed physics and mathematics applications when they saw them as relevant to biology, and some resisted when they did not
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students' acceptance of mathematical modeling in biology depends on their perception of authentic relevance to biology, in interviews prior to and during NEXUS/Physics. [→ E. F. Redish 2014](#e-f-redish-2014)
@@ -41,6 +40,24 @@ E. F. Redish, C. Bauer, K. L. Carleton, T. J. Cooke, M. Cooper, C. H. Crouch, B.
 Interview-based study by the UMD BERG and PERG of students in biology and physics classes, including a case (Ashlyn) who resisted the diffusion scaling argument but responded enthusiastically to a model-horse scaling example once its relevance was clear. "very accepting, and indeed enthusiastic" occurred only when applications were perceived as relevant to biology.
 
 > "students were very accepting, and indeed enthusiastic, about physical and mathematical modeling when they perceived that applications had authentic relevance to the biology they were learning, but were dismissive and resistant when they perceived them as having little or no implications for biology."
+
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do examples from the life sciences make physics and mathematics feel relevant to biology students?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **9 distinct studies** (5 qualitative, 3 design, 1 review), `q1`–`q2`, 0 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [E. F. Redish 2014](https://doi.org/10.1119/1.4870386) | q1 / q2 · design · r2 | i? | this claim; [In a case study of one biology major, physics tasks that drew on her biology knowledge wer](leveraging-biology-identity-engages-physics.md) (supports) |
+| [O'Shea 2013](https://doi.org/10.48550/arxiv.1305.1398) | q1 · design · r2 | i? | [After a physics course built around life science examples, 9 of 15 interviewed students co](life-science-examples-increase-interest-and-relevance.md) (qualifies) |
+| [S. G. J. Mochrie 2015](https://doi.org/10.1119/1.4947003) | q2 · design · r2 | i? | [Nearly 70% of PHYS 170 students report increased belief in the relevance of physics to bio](phys170-increased-relevance-belief.md) (supports) |
+| [Vashti Sawtelle & Chandra Turpen 2014](https://doi.org/10.48550/arxiv.1409.5471) | q2 · qualitative · r3 | i? | [In a case study of one biology major, physics tasks that drew on her biology knowledge wer](leveraging-biology-identity-engages-physics.md) (supports) |
+| [Abhilash Nair and Vashti Sawtelle 2019](https://doi.org/10.1103/physrevphyseducres.15.020121) | q1 · qualitative · r? | i? | [A microbiology major taking physiology alongside physics described the overlap between the](mesosystem-cross-course-connections-amplify-relevance-maria.md) (supports) |
+| [Ian Descamps 2020](https://doi.org/10.48550/arxiv.2005.05360) | q2 · qualitative · r3 | i? | [One physics professor reported that students saw through inauthentic biology content in a ](inauthentic-interdisciplinary-content-undermines-credibility.md) (supports) |
+| [Jessica Watkins 2011](https://doi.org/10.48550/arxiv.1109.4983) | q1 / q2 · qualitative · r? | i? | [One student reported that biologically authentic instruction changed how she saw physics a](student-epistemology-shifts-interdisciplinary-biology.md) (qualifies) |
+| [Chatzikyriakidou 2025](https://doi.org/10.48550/arxiv.2511.15575) | q2 · review · r2 | i? | [In the studied organismal biology course, active-engagement pedagogy but not lecture impro](mbex-active-engagement-gains-relevance-decline.md) (qualifies) |
+| [Hall 2011](https://doi.org/10.48550/arxiv.1105.6349) | q2 · qualitative · r2 | i? | [Students in a reformed biology course report that math and physics are not necessary for u](biology-students-math-physics-unnecessary-expectation.md) (qualifies) |
+<!-- synthesis:end -->
 
 ## Discussion
 

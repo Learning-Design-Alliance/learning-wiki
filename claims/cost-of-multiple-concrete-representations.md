@@ -43,11 +43,14 @@ The general discussion synthesises the three experiments: multiple concrete repr
 
 ## Discussion
 
-
 ## Learner Variables
 - [Number Sense](../learner-variables/number-sense.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Manipulatives Improve Math Learning](manipulatives-improve-math-learning.md) — the general claim this finding bears on, with the studies behind it
+
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 - [The abstract advantage stems from the use of multiple representations rather than concreteness itself: single concrete and abstract conditions did not differ, and both outperformed multiple concrete representations](multiple-representations-cost-not-concreteness.md) — possibly the same claim (merge candidate)
 - [In Experiment 1, abstract representations produced better symbol learning than multiple concrete representations, but only for children who completed the concrete condition first](exp1-abstract-advantage-order-interaction.md) — related
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — a broader claim this one bears on

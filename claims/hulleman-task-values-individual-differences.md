@@ -50,7 +50,7 @@ The review reports Hulleman et al.'s (2008) examination of antecedents and conse
 - [Motivation](../learner-variables/motivation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Utility-value interventions enhance perceived utility value, engagement, performance, and persistence in introductory college science courses](uvi-improve-engagement-performance-persistence.md) — related
 - [Students' expectancies for success are the strongest direct predictor of subsequent math performance, while the importance attached to math is the strongest direct predictor of intentions to continue taking math](expectancies-predict-performance-values-predict-intentions.md) — related
 - [Perceived difficulty and task interest in Task 1 indirectly inform expectancy beliefs for Task 2](difficulty-interest-cues-subsequent-expectancy.md) — related

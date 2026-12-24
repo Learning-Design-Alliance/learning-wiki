@@ -1,0 +1,731 @@
+# Premo, Cavagnetto & Davis (2018): question sets done with a modified jigsaw (structured
+# interdependence) or any way students chose, in one introductory biology laboratory course.
+#
+# The article gives two section counts: 21 laboratory sections were divided into 10 comparison
+# and 11 intervention, and one intervention section had no usable observations, leaving 10 and 10
+# (the abstract's count). It does not say how sections were divided, so no random assignment is
+# recorded. The quiz analysis printed no coefficient; it is recorded as a null without a number.
+# The CCOP was completed during phase 1, before the interdependent phase, by design.
+# R2 values are recorded as `other` with the unit R2, as printed; nothing is converted.
+# Table rows are quoted with their cells separated by spaces.
+
+schema_version: 2
+study:
+  key: premo-2018
+  citation: 'Premo, J., Cavagnetto, A., & Davis, W. B. (2018). Promoting Collaborative Classrooms:
+    The Impacts of Interdependent Cooperative Learning on Undergraduate Interactions and Achievement.
+    CBE—Life Sciences Education, 17(2), ar32.'
+  doi: 10.1187/cbe.17-08-0176
+  design:
+    family: quasi-experimental
+    design_detail: Controlled comparison of laboratory sections in one course and semester. Before
+      the intervention the sections were divided into a comparison pool and an intervention pool,
+      run in simultaneous time blocks; the method of division is not stated. Quiz scores analysed
+      with a multilevel model, other outcomes with t tests and regression.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+  - claim: interdependence-type-no-achievement-effect-asynchronous
+    bearing: supports
+    anchor: premo-et-al-2018
+  - claim: interdependence-type-shifts-interaction-nature
+    bearing: qualifies
+    anchor: premo-et-al-2018
+  - claim: interdependent-cooperative-learning-no-quiz-gain
+    bearing: supports
+    anchor: premo-joshua-2018
+evidence_base:
+  unit: participants
+  size:
+    value: 483
+    unit: participants
+  allocation:
+    value: 21
+    unit: classes
+  additional_sizes:
+    - value: 435
+      unit: participants
+      note: students with quiz scores in the achievement analysis
+    - value: 20
+      unit: classes
+      note: classrooms analysed on the classroom observation protocol, 10 per condition
+    - value: 72
+      unit: participants
+      note: students video recorded and coded, 36 per condition from one section each
+  population:
+    description: Undergraduates in an introductory biology course for science majors at a large research-intensive
+      university; 40% freshmen, 33% sophomores, 18% juniors, 7% seniors; 66% female; 66% Caucasian,
+      13% Asian/Pacific Islander, 10% Latino/a, 4% African American; 90% preferring a science-related
+      career.
+    age_or_stage: undergraduate, mostly first and second year
+    age: unreported
+  context:
+    setting: Laboratory sections of 24 students in a course-based undergraduate research experience
+      (SEA-PHAGES), Washington State University; nine weekly question sets of 15 to 35 minutes from
+      week 5 of the semester
+  arms:
+    - id: cooperative-learning
+      description: 'Question sets done as a modified jigsaw: groups of four answer one question (phase
+        1), regroup so each member holds a different question and complete the whole set (phase 2),
+        then share answers with the class.'
+      size:
+        value: 251
+        unit: participants
+      elements:
+        - term: modified jigsaw technique
+          anchors:
+            - elements/jigsaw
+        - term: positive interdependence
+          anchors:
+            - elements/positive-interdependence
+      dose:
+        amount: 9
+        unit: question sets
+        detail: 15 to 35 minutes each, plus a 10 to 20 minute whole-class discussion
+      delivery:
+        grouping: small-group
+        role: core-curriculum
+        basis: inferred
+    - id: unstructured-comparison
+      description: The same question sets, completed individually by any means the student chose;
+        working with others was neither forbidden nor encouraged.
+      size:
+        value: 232
+        unit: participants
+      dose:
+        amount: 9
+        unit: question sets
+        detail: 15 to 35 minutes each; no whole-class discussion phase
+    - id: coop-phase-1
+      description: 'Phase 1 within the cooperative-learning sections: ordinary group work on a single
+        question.'
+    - id: coop-phase-2
+      description: 'Phase 2 within the cooperative-learning sections: regrouped students who each
+        hold knowledge the others need.'
+comparisons:
+  - id: coop-vs-comparison
+    kind: between-groups
+    index_arm: cooperative-learning
+    reference_arm: unstructured-comparison
+    description: Structured interdependence against unstructured completion of the same question sets.
+  - id: phase2-vs-phase1
+    kind: other
+    index_arm: coop-phase-2
+    reference_arm: coop-phase-1
+    description: The interdependent phase against the ordinary group-work phase, among the 36 recorded
+      cooperative-learning students; analysed with unpaired t tests.
+observations:
+  - id: quiz-scores-condition
+    sample:
+      value: 435
+      unit: participants
+    comparison_ref: coop-vs-comparison
+    outcome:
+      construct: Knowledge of the laboratory content
+      source_language: weekly quizzes
+      measure: Mean of five of six weekly quizzes on SEA-PHAGES content, graded 0 to 2 by TAs; two
+        graders' scores excluded
+      scale: quiz score
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: five weekly quizzes across the 9-week intervention
+    result:
+      measure_type: other
+      model: Multilevel model with classroom as random effect; TA, course percentage grade and science
+        interest entered before condition
+      interpretation: Condition did not predict significant variance in quiz scores. No coefficient,
+        interval or p value is printed in the article (it refers to Supplemental Table 6).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The authors put power of the multilevel model at about 0.65, assuming a medium
+      effect. 18.3% of quiz variance was between classrooms; TA identity accounted for 49% of that
+      and student academic ability for 38% more.
+    source_quote: With these controls in place, condition did not predict significant variance in
+      quiz scores.
+    source_location: Results, Question 1.1
+  - id: prosocial-behavior-d
+    sample:
+      value: 20
+      unit: classes
+    comparison_ref: coop-vs-comparison
+    outcome:
+      construct: Prosocial behavior of a lab section
+      source_language: prosocial behavior
+      measure: CCOP completed weekly by graduate and undergraduate teaching assistants for their lab
+        section; prosocial behavior subscale
+      scale: CCOP subscale mean
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+      anchors:
+        - elements/positive-interdependence
+    time:
+      label: over the weekly observations of the intervention
+    result:
+      measure_type: cohens_d
+      estimate: 0.48
+      p_value: <0.05
+      statistic: t = 4.522, df = 358
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The t tests carry df = 358, so weekly observations are the unit analysed
+      and their nesting in 20 classrooms is not modelled.
+    source_quote: prosocial behavior (mcomparison = 3.53, SE = 0.054, minter= 3.86, SE = 0.047, t
+      = 4.522, df = 358, p < 0.05, d = 0.48)
+    source_location: Results, Question 2.2
+  - id: discussion-practices-d
+    sample:
+      value: 20
+      unit: classes
+    comparison_ref: coop-vs-comparison
+    outcome:
+      construct: Quality of small-group discussion in a lab section
+      source_language: discussion practices
+      measure: CCOP completed weekly by graduate and undergraduate teaching assistants for their lab
+        section; discussion practices subscale
+      scale: CCOP subscale mean
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: over the weekly observations of the intervention
+    result:
+      measure_type: cohens_d
+      estimate: 0.56
+      p_value: <0.05
+      statistic: t = 5.296, df = 358
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The t tests carry df = 358, so weekly observations are the unit analysed
+      and their nesting in 20 classrooms is not modelled.
+    source_quote: discussion practices (mcomparison = 3.07, SE = 0.054, minter = 3.48, SE = 0.056,
+      t = 5.296, df = 358, p < 0.05, d = 0.56)
+    source_location: Results, Question 2.2
+  - id: mean-prosocial-cooperative
+    sample:
+      value: 10
+      unit: classes
+    arm_ref: cooperative-learning
+    outcome:
+      construct: Prosocial behavior of a lab section
+      source_language: prosocial behavior
+      measure: CCOP completed weekly by graduate and undergraduate teaching assistants for their lab
+        section; prosocial behavior subscale
+      scale: CCOP subscale mean
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+      anchors:
+        - elements/positive-interdependence
+    time:
+      label: mean over the weekly observations of the intervention
+    result:
+      measure_type: mean
+      estimate: 3.86
+      standard_error: 0.047
+      unit: CCOP subscale points
+      note: Printed with its standard error; no SD is printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: prosocial behavior (mcomparison = 3.53, SE = 0.054, minter= 3.86, SE = 0.047, t
+      = 4.522, df = 358, p < 0.05, d = 0.48)
+    source_location: Results, Question 2.2
+  - id: mean-prosocial-comparison
+    sample:
+      value: 10
+      unit: classes
+    arm_ref: unstructured-comparison
+    outcome:
+      construct: Prosocial behavior of a lab section
+      source_language: prosocial behavior
+      measure: CCOP completed weekly by graduate and undergraduate teaching assistants for their lab
+        section; prosocial behavior subscale
+      scale: CCOP subscale mean
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+      anchors:
+        - elements/positive-interdependence
+    time:
+      label: mean over the weekly observations of the intervention
+    result:
+      measure_type: mean
+      estimate: 3.53
+      standard_error: 0.054
+      unit: CCOP subscale points
+      note: Printed with its standard error; no SD is printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: prosocial behavior (mcomparison = 3.53, SE = 0.054, minter= 3.86, SE = 0.047, t
+      = 4.522, df = 358, p < 0.05, d = 0.48)
+    source_location: Results, Question 2.2
+  - id: mean-discussion-cooperative
+    sample:
+      value: 10
+      unit: classes
+    arm_ref: cooperative-learning
+    outcome:
+      construct: Quality of small-group discussion in a lab section
+      source_language: discussion practices
+      measure: CCOP completed weekly by graduate and undergraduate teaching assistants for their lab
+        section; discussion practices subscale
+      scale: CCOP subscale mean
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: mean over the weekly observations of the intervention
+    result:
+      measure_type: mean
+      estimate: 3.48
+      standard_error: 0.056
+      unit: CCOP subscale points
+      note: Printed with its standard error; no SD is printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: discussion practices (mcomparison = 3.07, SE = 0.054, minter = 3.48, SE = 0.056,
+      t = 5.296, df = 358, p < 0.05, d = 0.56)
+    source_location: Results, Question 2.2
+  - id: mean-discussion-comparison
+    sample:
+      value: 10
+      unit: classes
+    arm_ref: unstructured-comparison
+    outcome:
+      construct: Quality of small-group discussion in a lab section
+      source_language: discussion practices
+      measure: CCOP completed weekly by graduate and undergraduate teaching assistants for their lab
+        section; discussion practices subscale
+      scale: CCOP subscale mean
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: mean over the weekly observations of the intervention
+    result:
+      measure_type: mean
+      estimate: 3.07
+      standard_error: 0.054
+      unit: CCOP subscale points
+      note: Printed with its standard error; no SD is printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: discussion practices (mcomparison = 3.07, SE = 0.054, minter = 3.48, SE = 0.056,
+      t = 5.296, df = 358, p < 0.05, d = 0.56)
+    source_location: Results, Question 2.2
+  - id: prosocial-growth-cooperative
+    sample:
+      value: 10
+      unit: classes
+    arm_ref: cooperative-learning
+    outcome:
+      construct: Prosocial behavior of a lab section
+      source_language: prosocial behavior
+      measure: CCOP completed weekly by graduate and undergraduate teaching assistants for their lab
+        section; prosocial behavior subscale
+      scale: CCOP subscale mean
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+      anchors:
+        - elements/positive-interdependence
+    time:
+      label: change across the weeks of the intervention
+    result:
+      measure_type: other
+      estimate: 0.05
+      unit: R2
+      statistic: F(1, N = 179) = 10.3
+      p_value: <0.05
+      note: Time effect in the intervention condition. In the comparison condition F(1, N = 179) =
+        0.30, p = 0.59, R2 < 0.001.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Prosocial behavior also had a minor, but significant interaction with time in the
+      intervention condition (F(1, N = 179) = 10.3, p < 0.05, R2 = 0.05) but not in the comparison
+      condition (F(1, N = 179) = 0.30, p = 0.59, R2 < 0.001
+    source_location: Results, Question 2.2
+  - id: student-dispositions-condition
+    sample:
+      value: 483
+      unit: participants
+    comparison_ref: coop-vs-comparison
+    outcome:
+      construct: Perceived classroom social environment and willingness to cooperate
+      source_language: student dispositions toward collaboration or perceptions of the classroom
+      measure: Cooperative Classroom Environment Measure (CCEM), self-report, six subscales
+      scale: subscale mean
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: final week of class, controlling for the pretest
+    result:
+      measure_type: other
+      p_value: '>0.20'
+      model: Regression of each posttest subscale on its pretest, then condition
+      interpretation: No significant effect of condition on any CCEM subscale.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: condition did not significantly predict variance in student dispositions or perception
+      of their classroom environment for any of the CCEM subscales (p > 0.20
+    source_location: Results, Question 2.1
+  - id: time-discussing-content
+    sample:
+      value: 72
+      unit: participants
+    comparison_ref: coop-vs-comparison
+    outcome:
+      construct: Time spent discussing science content with the group
+      source_language: time to discussing the answers and underlying concepts of the question sets
+        with their laboratory groups
+      measure: Behavioral engagement in groups (BEG) coding of video, every visible student every
+        10 seconds
+      scale: percent of time (question-set work)
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: weeks 1, 4 and 8, pooled
+    result:
+      measure_type: other
+      estimate: 0.24
+      unit: R2
+      p_value: <0.0001
+      note: Higher in the cooperative-learning section. Unpaired t test, Bonferroni alpha 0.006.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: Video came from one section per condition (12 students at each of three time
+      points in each), so condition and section cannot be separated.
+    source_quote: students in the intervention condition dedicated proportionally more time to discussing
+      the answers and underlying concepts of the question sets with their laboratory groups (p < 0.0001,
+      R2 = 0.24)
+    source_location: Results, Question 2.3
+  - id: time-supporting-peers
+    sample:
+      value: 72
+      unit: participants
+    comparison_ref: coop-vs-comparison
+    outcome:
+      construct: Time spent being socially supportive of peers
+      source_language: being socially supportive of their peers
+      measure: Behavioral engagement in groups (BEG) coding of video, every visible student every
+        10 seconds
+      scale: percent of time (question-set work)
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: weeks 1, 4 and 8, pooled
+    result:
+      measure_type: other
+      estimate: 0.14
+      unit: R2
+      p_value: <0.001
+      note: Higher in the cooperative-learning section.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: and being socially supportive of their peers (p < 0.001, R2 = 0.14) than did students
+      in the comparison condition
+    source_location: Results, Question 2.3
+  - id: engaged-phase2-vs-phase1
+    sample:
+      value: 36
+      unit: participants
+    comparison_ref: phase2-vs-phase1
+    outcome:
+      construct: Time engaged with group work
+      source_language: time engaged with their group work overall
+      measure: Behavioral engagement in groups (BEG) coding of video, every visible student every
+        10 seconds
+      scale: percent of time (question-set work)
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: weeks 1, 4 and 8, pooled
+    result:
+      measure_type: other
+      estimate: 0.38
+      unit: R2
+      p_value: <0.01
+      note: Higher in phase 2, the interdependent phase. The text prints alpha = 0.007 for the seven
+        comparisons.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: intervention students in phase 2 displayed significantly more time engaged with
+      their group work overall (p < 0.01, R2 = 0.38) than in phase 1
+    source_location: Results, Question 2.4
+  - id: late-prosocial-regression
+    sample:
+      value: 20
+      unit: classes
+    comparison_ref: coop-vs-comparison
+    outcome:
+      construct: Prosocial behavior of a lab section
+      source_language: prosocial behavior
+      measure: CCOP completed weekly by graduate and undergraduate teaching assistants for their lab
+        section; prosocial behavior subscale
+      scale: CCOP subscale mean
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+      anchors:
+        - elements/positive-interdependence
+    time:
+      label: late intervention, weeks 7 to 9
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.16
+      standard_error: 0.05
+      unit: CCOP subscale points
+      p_value: <0.01
+      descriptives: standardised beta 0.28, R2 0.08
+      model: Backward stepwise regression selected by AIC; total adjusted R2 = 0.49
+    moderators:
+      reported:
+        - variable: Change in perceived reciprocity x change in relative investment in cooperation
+          relationship: The interaction predicted late prosocial behavior more than any other single
+            factor; it is a predictor in the same model, not a moderator of the condition effect.
+          source_quote: the reciprocity/investment interaction accounted for a greater proportion
+            of variance (p < 0.01, R2 = 0.17) than any other single predictive factor
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Intervention** 0.16 (0.05) 0.28 0.08
+    source_location: Table 5
+  - id: late-discussion-regression
+    sample:
+      value: 20
+      unit: classes
+    comparison_ref: coop-vs-comparison
+    outcome:
+      construct: Quality of small-group discussion in a lab section
+      source_language: discussion practices
+      measure: CCOP completed weekly by graduate and undergraduate teaching assistants for their lab
+        section; discussion practices subscale
+      scale: CCOP subscale mean
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: late intervention, weeks 7 to 9
+    result:
+      measure_type: regression_coefficient
+      estimate: 0.17
+      standard_error: 0.06
+      unit: CCOP subscale points
+      p_value: <0.01
+      descriptives: standardised beta 0.28, R2 0.09
+      model: Backward stepwise regression selected by AIC; total adjusted R2 = 0.37
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    source_quote: Intervention** 0.17 (0.06) 0.28 0.09
+    source_location: Table 6
+  - id: low-experience-quiz-comparison
+    arm_ref: unstructured-comparison
+    outcome:
+      construct: Relationship of classroom composition to quiz performance
+      source_language: percentage of students with low science experience (two or fewer completed
+        courses) and average quiz score
+      measure: Correlation of the classroom percentage with average quiz score
+      scale: Pearson r as printed
+      direction: contextual
+      role: learner-characteristic
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: semester
+    result:
+      measure_type: correlation
+      estimate: -0.34
+      p_value: <0.05
+      descriptives: R2 = 0.11
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not state the unit or n of this correlation (it is described
+      over percentages of students in classrooms).
+    source_quote: There was no significant relationship between science experience (number of completed
+      courses) and quiz achievement for cooperative-learning students, but a significant negative
+      relationship between the percentage of students with low science experience (two or fewer completed
+      courses) and average quiz score (r = −0.34, p < 0.05, R2 = 0.11) in comparison classrooms.
+    source_location: Results, Question 1.2
+  - id: career-interest-quiz-comparison
+    arm_ref: unstructured-comparison
+    outcome:
+      construct: Relationship of classroom composition to quiz performance
+      source_language: percentage of science career-oriented students and average quiz score
+      measure: Correlation of the classroom percentage with average quiz score
+      scale: Pearson r as printed
+      direction: contextual
+      role: learner-characteristic
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: semester
+    result:
+      measure_type: correlation
+      estimate: 0.4
+      p_value: <0.05
+      descriptives: R2 = 0.15
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not state the unit or n of this correlation (it is described
+      over percentages of students in classrooms).
+    source_quote: it accounted for more variance within comparison condition classrooms (r = 0.40,
+      p < 0.05, R2 = 0.15)
+    source_location: Results, Question 1.2
+  - id: career-interest-quiz-cooperative
+    arm_ref: cooperative-learning
+    outcome:
+      construct: Relationship of classroom composition to quiz performance
+      source_language: percentage of science career-oriented students and average quiz score
+      measure: Correlation of the classroom percentage with average quiz score
+      scale: Pearson r as printed
+      direction: contextual
+      role: learner-characteristic
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: semester
+    result:
+      measure_type: correlation
+      estimate: 0.18
+      p_value: <0.05
+      descriptives: R2 = 0.03
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: The article does not state the unit or n of this correlation (it is described
+      over percentages of students in classrooms).
+    source_quote: than intervention classrooms (r = 0.18, p < 0.05, R2 = 0.03)
+    source_location: Results, Question 1.2
+not_yet_extracted:
+  - First-week CCOP scores did not differ between conditions (prosocial p = 0.95; discussion p = 0.46).
+  - 'Percentage of students with six or more science courses and quiz score, comparison classrooms:
+    r = 0.32.'
+  - 'Time not working with the table group: phase 1 R2 = 0.24, phase 2 R2 = 0.25, more in the comparison
+    section.'
+  - Other BEG codes, marginal after Bonferroni correction (passive listening, recording ideas).
+  - Other predictors in Tables 5 and 6; scale reliabilities (CCOP alpha 0.70 and 0.74; CCEM 0.70 to
+    0.87) and coder agreement (kappa 0.84 and 0.85).

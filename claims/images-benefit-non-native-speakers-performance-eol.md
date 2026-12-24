@@ -43,8 +43,9 @@ Weil-Lotan D, Solnica A, Benbenishty J, Ilsar T. (2026). Does the Addition of Im
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding an illustration to a short text improves university students' learning in two small experiments, while adding animation to captions does not improve recall](multimedia-principle-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Relevant exam images significantly increase perceived ease of learning (EOL) judgments among nursing students](medication-images-increase-eol-judgments.md) — related
 - [Images in the exam did not significantly improve calibration accuracy between EOL judgments and actual performance](images-no-significant-calibration-improvement.md) — related
 - [Native language speakers outperform non-native speakers on medication dosage calculation exams](native-speakers-outperform-non-native-on-dosage-exams.md) — related

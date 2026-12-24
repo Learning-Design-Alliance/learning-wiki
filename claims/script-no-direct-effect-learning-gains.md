@@ -66,6 +66,8 @@ Problems in the article itself, found on checking this page against it: abstract
 
 ## Related Claims
 
+- [CSCL scripts have a small significant positive effect on domain learning compared to unstructured collaborative learning](cscl-scripts-small-positive-domain-learning-effect.md) — the general claim this finding bears on, with the studies behind it
+
 - [In the main study, BRD articles were longer, but DDR articles had a lower relative error rate, and article length correlated positively with errors](brd-longer-articles-more-errors.md)
 - [In the main study, NCC, metacognitive strategies, and intrinsic motivation moderated contribution frequency but showed no significant conditional effects on learning gains](moderators-contribution-frequency-not-learning.md) — related
 - [In the main study, wiki contribution frequency indirectly mediated the effect of script on post-test learning, while the direct script effect was not significant](contribution-frequency-mediates-script-learning.md) — related

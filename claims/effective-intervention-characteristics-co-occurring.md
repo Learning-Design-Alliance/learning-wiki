@@ -43,7 +43,8 @@ Qualitative synthesis of intervention characteristics across 15 intervention con
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Meta-analytic evidence attributes a substantively important positive effect of explicit instruction on mathematics achievement for students with math disabilities](explicit-instruction-positive-effect-math-disabilities.md) — the general claim this finding bears on, with the studies behind it
 - [Mathematics interventions produce a positive overall mean effect on mathematical outcomes for students with co-occurring mathematics and reading difficulties compared to business-as-usual control](math-interventions-positive-effect-co-occurring-md-rd.md) — a broader claim this one bears on
 - [Prior meta-analyses found word-problem interventions less effective for students with co-occurring difficulties than for students with mathematics difficulties only](prior-reviews-co-occurring-less-responsive.md) — related

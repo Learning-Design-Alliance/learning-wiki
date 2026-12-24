@@ -62,8 +62,9 @@ Subgroup comparison within the same evaluation of the STARS program: URM and fem
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students and teachers report that PRiSE research projects developed student skills, most often teamwork, research, data analysis, programming and presentation](prise-student-skills-development.md) — the general claim this finding bears on, with the studies behind it
 - [IRES research-abroad experiences produce increased knowledge, statistically significant gains in international-collaboration skills and confidence, and increased desire to work with scientists from other countries](ires-research-abroad-gains.md) — related
 - [Student researchers in ARiC projects produced recognised scientific discoveries, including 25 pulsars, hundreds of asteroids and a Trans-Neptunian object](aric-student-scientific-discoveries.md) — related
 - [The Pulsar Search Collaboratory shows positive effects on middle and high-school students' science identity, self-efficacy, and STEM intentions relative to a control group](psc-student-identity-self-efficacy-gains.md) — related

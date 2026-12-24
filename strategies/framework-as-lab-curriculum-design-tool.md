@@ -46,7 +46,7 @@ The framework can repurpose standard equipment to design activities emphasizing 
 ## Claims
 
 - [An explicit emphasis on modeling gives labs a natural way to integrate systematic-error analysis through model assumptions, idealizations, and refinement](../claims/modeling-integrates-systematic-error-analysis.md) [+W]
-- [Troubleshooting in the lab can become rapid model-based reasoning cycles of qualitative prediction and test](../claims/model-based-troubleshooting-episodes.md) [+W]
+- [In think-aloud interviews, some physics students' troubleshooting in the lab took the form of rapid cycles of qualitative prediction and measurement](../claims/model-based-troubleshooting-episodes.md) [+W]
 - [Students in an upper-division physics lab engage in meaningful modeling of measurement tools, not just knob-turning](../claims/students-meaningfully-model-measurement-tools.md) [+W]
 - [Students often bypass articulating assumptions when a ready-made mathematical model is available](../claims/assumptions-bypassed-with-ready-mathematical-model.md) [~W]
 - [Insufficient prior conceptual understanding (solid angle and steradians) blocked accurate model construction in the LED lab](../claims/insufficient-conceptual-knowledge-blocks-model-construction.md) [~W]

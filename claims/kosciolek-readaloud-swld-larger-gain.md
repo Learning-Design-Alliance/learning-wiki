@@ -62,8 +62,9 @@ In the same study, students without disabilities scored 744.6 under standard con
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Text-to-speech and read-aloud tools have a significant positive average effect on reading comprehension for students with reading disabilities (d̄ = .35)](tts-read-aloud-positive-average-effect-reading-disabilities.md) — the general claim this finding bears on, with the studies behind it
 - [Large-scale admissions-test studies found extended-time score gains for students with disabilities several times larger than gains for students without disabilities retesting under standard conditions](admissions-test-extended-time-gains-swd.md) — related
 - [Extended time fairly consistently improved performance of students with disabilities more than students without disabilities, though some quasi-experimental studies found no significant improvement for either group](extended-time-differential-benefit-swd.md) — related
 - [Read-aloud accommodation shows mixed support for the interaction hypothesis: some experiments found larger significant gains for students with disabilities while others found both groups gained with no significant interaction](oral-accommodation-mixed-interaction-support.md) — related

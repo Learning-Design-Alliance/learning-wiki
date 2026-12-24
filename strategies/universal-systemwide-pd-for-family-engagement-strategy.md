@@ -17,7 +17,7 @@ sources:
 # Deliver universal, relationship-centered professional development to all pre-K educators in a program as a scalable strategy for strengthening family engagement
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size
+> **Evidence** · 2 claims (2 for) · 3 studies (3 causal), `q3` · 2 of 3 report an effect size
 
 ## Description
 The article recommends professional development delivered universally to all pre-K teachers and leaders within schools and centers, so that changes are experienced by families program-wide rather than classroom-by-classroom. Citing Greenberg and Abenavoli, the authors note universal interventions can improve "population-level" outcomes "by changing the norms, skills, and attitudes of the entire population". The discussion positions PD as "a scalable strategy to help educators build trusting relationships with families and inclusive environments, with potential for systems change".

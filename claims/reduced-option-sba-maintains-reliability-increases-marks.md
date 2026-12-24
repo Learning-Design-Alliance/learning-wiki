@@ -45,8 +45,9 @@ Simulation study using ITEMAN frequency data to eliminate least functional distr
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Concurrent validity, reliability, and item discrimination do not differ significantly across three-, four-, and five-option MCQ tests](mcq-option-number-no-validity-reliability-difference.md) — the general claim this finding bears on, with the studies behind it
 - [Ability group differences in mean total score remain statistically significant regardless of SBA option number](ability-group-differences-persist-reduced-option-sba.md) — related
 - [Mean item discrimination changes negligibly when reducing SBA options from five to three](item-discrimination-negligible-change-reduced-options-sba.md) — related
 - [Students hold mixed views towards reducing SBA options from five to four or three](mixed-student-views-reduced-option-sba.md) — related

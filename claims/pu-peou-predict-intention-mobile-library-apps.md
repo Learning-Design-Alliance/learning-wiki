@@ -44,8 +44,9 @@ SEM path analysis of survey data from 340 MLA users reports that "PEOU had an ef
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reviews of teachers' technology acceptance name attitude towards technology most often, and perceived usefulness and ease of use less often](tam-predicts-teacher-technology-integration.md) — the general claim this finding bears on, with the studies behind it
 - [The extended TAM model explains 42.3% of the variance in intention to use mobile library applications](extended-tam-explains-42-percent-variance-mla-intention.md) — related
 - [Habit has a positive significant effect on perceived usefulness and perceived ease of use of mobile library applications](habit-positive-effect-pu-peou-mla.md) — related
 - [System quality has a positive significant effect on perceived usefulness and perceived ease of use of mobile library applications](system-quality-positive-effect-pu-peou-mla.md) — related

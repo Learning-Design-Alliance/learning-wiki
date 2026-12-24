@@ -46,7 +46,7 @@ The fetched sources do not agree on what "experience" should count. Usage-based 
 - [Learners’ proficiency correlates with constructional sorting and translation performance, countering a purely age-based explanation](../claims/proficiency-correlates-with-sorting-and-translation.md) [+M]
 - [The transitive construction is acquired earliest while the resultative construction poses difficulty even for advanced learners](../claims/transitive-earliest-resultative-hardest.md) [+M]
 - [Translation accuracy rises with proficiency but varies substantially across individual constructions](../claims/translation-accuracy-varies-by-construction.md) [+M]
-- [Vocabulary Knowledge Grows Incrementally With Repeated Encounters In Varied Contexts](../claims/vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts.md) [+M]
+- [Learners pick up a small share of unknown words from reading, and words met more often tend to be learned more often](../claims/vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts.md) [+M]
 - [Words higher in contextual diversity and semantic richness are processed more accurately and efficiently in lexical tasks](../claims/cd-semantic-richness-improves-lexical-processing.md) [~M]
 - [Advanced L2 learners taught the core senses of to, for and at with diagrams show pre- to post-test gains in understanding when to use them, in one study reported second-hand](../claims/cl-core-sense-preposition-instruction-improves-use.md) [~W]
 - [Constructions typically emerge developmentally from formula, through low-scope pattern, to construction](../claims/emergence-route-formula-low-scope-pattern-construction.md) [+W]
@@ -56,7 +56,7 @@ The fetched sources do not agree on what "experience" should count. Usage-based 
 
 ## The evidence by question
 
-- *How much do repeated encounters add, and do words met in input last without review?* [Vocabulary Knowledge Grows Incrementally With Repeated Encounters In Varied Contexts](../claims/vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts.md) [+S]
+- *How much do repeated encounters add, and do words met in input last without review?* [Learners pick up a small share of unknown words from reading, and words met more often tend to be learned more often](../claims/vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts.md) [+S]
 - *Does meeting a word in more varied contexts, rather than only more often, make it better known?* [Words higher in contextual diversity and semantic richness are processed more accurately and efficiently in lexical tasks](../claims/cd-semantic-richness-improves-lexical-processing.md) [~M]
 - *Do learners move from item-based, verb-bound patterns to abstract constructions as their language experience grows?* [Korean EFL learners sort sentences increasingly by construction rather than by verb as grade level increases](../claims/construction-based-sorting-increases-with-grade-level.md) [+M]
 - *Is exposure to meaningful input enough for learners to acquire L2 grammar, or do some forms need explicit instruction and practice?* [Comprehensible input alone is insufficient for acquisition of high levels of grammatical proficiency](../claims/comprehensible-input-insufficient-grammar-acquisition.md) [~M]

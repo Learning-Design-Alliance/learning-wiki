@@ -62,8 +62,9 @@ The article's review of the Pascarella (2002) within-class crossover and the Bon
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students whose clicker questions were graded for right/wrong answers did better on those questions than students graded for participation, but no better on written exams](right-wrong-grading-clicker-questions-no-exam-carryover.md) — the general claim this finding bears on, with the studies behind it
 - [Doing homework in Andes raised physics exam performance by approximately one standard deviation over pencil-and-paper homework in a US Naval Academy field evaluation](andes-homework-support-increases-learning.md) — related
 - [Andes produces learning gains by making graded homework feasible and by encouraging semantically well-formed problem solving with step-based feedback](andes-learning-gains-mechanisms.md) — related
 - [Smartphone-based experimental exercises and paper–pencil tests do not significantly differ in their influence on students' curiosity and motivation to study physics](smartphone-exercises-motivation-null.md) — related

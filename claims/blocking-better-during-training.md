@@ -43,8 +43,9 @@ During-treatment accuracy analysis of the same 115-participant randomized experi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interleaved practice produced lower practice-phase performance than blocked practice, replicating prior findings](interleaved-practice-lower-practice-performance.md) — the general claim this finding bears on, with the studies behind it
 - [In an experimenter-controlled task, interleaved practice yields better classification performance than blocked practice (d = 1.05)](experimenter-controlled-interleaving-beats-blocked.md) — reports the opposite
 - [Interleaved practice improves transfer to fraction division, an advantage the authors attribute to interference in the blocked addition-to-multiplication condition](interleaving-transfer-fraction-division.md) — reports the opposite
 - [Interleaved fraction addition and multiplication practice produces better learning than conventional blocked addition-to-multiplication practice](interleaving-fraction-operations-beats-blocked-order.md) — reports the opposite

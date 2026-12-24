@@ -64,5 +64,5 @@ The review attributes to Smith et al. (ref 23) a finding of no difference in lec
 
 
 ## Related Claims
-- [Near-peer-led and instructor-led documentation workshops produced equivalent H&P and OSCE HPI scores](near-peer-vs-instructor-workshop-equivalent-outcomes.md) — related
+- [In one randomised trial reported in a review, students in documentation workshops led by residents and by faculty did not differ in written H&P or OSCE HPI scores](near-peer-vs-instructor-workshop-equivalent-outcomes.md) — related
 - [Learners typically prefer shorter lecture formats, but one study found no significant difference in knowledge acquisition and retention between 20-minute and 50-minute lectures](shorter-lectures-preferred-no-knowledge-difference.md) — related

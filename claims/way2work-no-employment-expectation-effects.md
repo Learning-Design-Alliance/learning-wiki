@@ -44,8 +44,9 @@ RCT analysis of employment and expectation outcomes at the 24-month follow-up, b
 
 ## Discussion
 
-
 ## Related Claims
+
+- [An adult-education market report asserts, quoting earlier research it does not detail, that adult training yields better results the more closely it relates to a real job or occupation](employer-relevant-training-improves-adult-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Way2Work Maryland did not affect postsecondary education and training outcomes, but more treatment group members completed high school within two years of enrollment](way2work-high-school-completion-gain-no-postsecondary-effect.md) — related
 - [Despite apparent strong implementation, Way2Work Maryland did not generate its intended effects; the report lists five possible reasons](way2work-implementation-good-effects-absent.md) — a broader claim this one bears on
 - [Way2Work Maryland increased vocational rehabilitation agency engagement, with almost all treatment group members using agency-provided work-based learning experiences](way2work-increased-vr-agency-engagement.md) — related

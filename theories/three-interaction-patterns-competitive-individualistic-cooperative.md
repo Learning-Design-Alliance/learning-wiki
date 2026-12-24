@@ -41,7 +41,7 @@ The digest presents, attributing the taxonomy to David and Roger Johnson, three 
 
 - [Cooperative Learning Higher Achievement Than Competitive Individualistic](../claims/cooperative-learning-higher-achievement-than-competitive-individualistic.md) [+M]
 - [Cooperative Learning Improves Achievement](../claims/cooperative-learning-improves-achievement.md) [+S]
-- [Collaborative Learning Improves Outcomes](../claims/collaborative-learning-improves-outcomes.md) [+M]
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](../claims/collaborative-learning-improves-outcomes.md) [+M]
 
 ## Related Theories
 

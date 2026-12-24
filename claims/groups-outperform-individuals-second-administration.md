@@ -47,4 +47,4 @@ On the second administration, "The second-administration performance of the grou
 ## Related Claims
 - [Individuals who had been in groups performed better on the third administration than individuals who had not, indicating positive group-to-individual transfer](group-to-individual-transfer-third-administration.md) — related
 - [Effective small-group work in physics produces co-construction of knowledge: students can figure out answers together that they would not figure out alone](peer-co-construction-of-knowledge-physics.md) — a broader claim this one bears on
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related

@@ -51,5 +51,5 @@ Cluster randomized controlled trial in 39 rural, high-poverty Missouri schools, 
 - [eMINTS shows no discernible effects on general literacy achievement](emints-no-discernible-literacy-effects.md) — related
 - [I CAN Learn® has no discernible effects on the mathematics test scores of eighth-grade students in primary mathematics courses](ican-learn-no-discernible-effects-eighth-grade-math.md) — related
 - [ASSISTments use in seventh grade produces a statistically significant long-term math achievement effect of 0.10 SD one year after implementation ends](assistments-long-term-eog-effect-0-10.md) — related
-- [Distributing hardware without capable software produced no measurable effect on mathematics or language scores in a large randomized evaluation, as the article reports citing Cristia et al.](olpc-randomized-hardware-null-no-score-effect.md) — reports the opposite
+- [In a large randomised evaluation in Peru, giving pupils many more laptops has no measurable effect on mathematics or language scores](olpc-randomized-hardware-null-no-score-effect.md) — reports the opposite
 - [PLC at Work has a statistically significant positive effect on state-administered ACT Aspire math achievement scores (effect size = +0.08) after less than two years of implementation](plc-at-work-significant-math-effect.md) — related

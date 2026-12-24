@@ -44,7 +44,8 @@ The review reports this finding, citing Rau et al. (2013), in its conclusion sec
 
 ## Discussion
 
-
 ## Related Claims
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
+
+- [Learning with more than two representations raised performance over two representations when instructional support was given, but not without it](mer-benefits-depend-on-instructional-support.md) — the general claim this finding bears on, with the studies behind it
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — related
 - [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](comparing-contrasting-cases-improves-learning.md) — related

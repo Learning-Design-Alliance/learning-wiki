@@ -41,6 +41,18 @@ Randomised trial with schools as the unit. 63 schools in deprived areas of Engla
 
 > "The small positive effect sizes detected – 0.04 and 0.02 in Maths and English respectively – are not statistically significant from zero. There is also no evidence of a statistically significant effect on GCSE Science."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does paying or rewarding pupils for effort or results raise their test scores?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 review), `q2`–`q3`, 1 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Sibieta et al. 2014 | q3 · causal · r2 | i0 | this claim; [No reliable difference in GCSE Maths, English or Science was detected when schools rewarde](event-incentives-small-nonsignificant-maths-effect.md) (supports); [Event incentives for effort were followed by slightly higher GCSE Maths scores among Year ](event-incentives-low-prior-attainment-maths-gain.md) (qualifies) |
+| [Roland G. Fryer 2010](https://doi.org/10.3386/w15898) | q3 · causal · r2 | i? | [Paying students for performance on standardized tests or for course grades does not increa](output-incentives-no-achievement-gains.md) (supports); [Paying ninth graders for course grades increases GPA but not achievement test scores in Ch](grade-incentives-raise-gpa-not-test-scores.md) (supports); [Paying middle-school students for attendance, behavior, uniforms, and homework yields marg](dc-input-incentives-marginal-reading-gains.md) (qualifies); [Paying second-grade students to read books increases reading comprehension by roughly 0.18](dallas-reading-incentive-comprehension-gains.md) (qualifies); [Financial incentives for reading books produce negative achievement effects for Spanish-sp](dallas-spanish-speakers-negative-effects.md) (qualifies) |
+| [Alexander Koch 2015](https://doi.org/10.1016/j.jebo.2014.09.005) | q2 · review · r2 | i? | [Extrinsic incentives have mixed results on effort and achievement, working better when imm](extrinsic-incentives-mixed-results-effort-achievement.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

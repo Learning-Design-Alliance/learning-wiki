@@ -62,8 +62,9 @@ Item response model of the student data: "interaction effect (β = 0.263, p < 0.
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Linguistic simplification of math word problems can improve performance, particularly among English language learners and students from low-socioeconomic backgrounds](linguistic-simplification-improves-math-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Complex Wording Slightly Lowers Success On Real Life Linear Function Tasks](complex-wording-slightly-lowers-success-on-real-life-linear-function-tasks.md)
 - [Mathematics teachers expect complex wording to lower success on real-life tasks far more than it does](mathematics-teachers-expect-far-larger-effect-of-complex-wording-than-students-show.md) — related
 - [Mathematics teachers expect complex wording to raise mathematical as well as language difficulty, although the mathematics is unchanged](mathematics-teachers-expect-complex-wording-to-add-mathematical-difficulty-too.md) — related

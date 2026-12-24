@@ -45,6 +45,8 @@ A quasi-experimental study with three groups of 20 female intermediate EFL learn
 Problems in the article itself, found on checking this page against it: The ANOVAs are printed with F(2, 87) although N is 60, and the standard deviations of the post-test differ between Table 1 and Table 6; group means are consistent throughout.
 
 ## Related Claims
+
+- [Explicit pronunciation instruction improves controlled production of targeted sounds and prosody, with smaller and less certain gains in spontaneous speech](explicit-communicative-pronunciation-instruction-works.md) — the general claim this finding bears on, with the studies behind it
 - [Both explicit and implicit instruction improved consonant cluster pronunciation relative to a no-instruction control group](both-instruction-types-beat-control-consonant-clusters.md) — related
 - [Consonant clusters were not acquired without instruction, possibly because they are not salient in English phonology](consonant-clusters-not-acquired-without-instruction.md) — related
 - [Post-test ANOVA showed a significant difference among the three instruction groups after ten sessions](anova-posttest-significant-group-differences.md) — related

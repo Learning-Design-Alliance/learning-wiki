@@ -43,6 +43,7 @@ Comparison of 77 teacher candidates in four sections of a clinical seminar at on
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In a rural randomized trial, TAPP strengthens both teacher-reported and parent-reported family-school relationships](tapp-strengthens-parent-teacher-relationships.md) — the general claim this finding bears on, with the studies behind it
 - [Explicit direction to interview parents and share data was needed because implicit direction to consider parental needs did not establish substantive parent interaction](explicit-family-direction-needed.md) — related

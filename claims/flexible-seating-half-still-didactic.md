@@ -41,6 +41,18 @@ Chi-square analysis of instructional style by classroom physical layout (N = 113
 
 > "Classrooms with flexible seating were more likely to be classified in the student-centered instructional style, χ2 (2, N = 1137) = 55.9, p < 0.001, V = 0.22. Interestingly, about half of the classes with flexible seating and about half of the small and medium courses were classified as didactic style of instruction."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does giving teachers a room with movable seating change how they teach?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 associational, 1 causal), `q2`–`q3`, 3 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Stains M. 2018](https://doi.org/10.1126/science.aap8892) | q3 · associational · r1 | i2 | this claim |
+| [Apkarian 2021](https://doi.org/10.1371/journal.pone.0247544) | q2 · associational · r2 | i2 | [Instructors in traditional fixed-seat classrooms report more lecture than those in classro](fixed-seat-classrooms-more-lecture.md) (supports) |
+| [Imms and Byers 2016](https://doi.org/10.1007/s10984-016-9210-0) | q2 · causal · r? | i2 · medium-to-very-large positive effects for two classes, small negative effects for a third (d range -0.46 to +1.98) | [In one Australian secondary school, two of three mathematics classes taught in redesigned ](learning-space-redesign-alone-insufficient.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

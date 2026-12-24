@@ -44,6 +44,7 @@ A small think-aloud study with six students investigated the cognitive processes
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning with more than two representations raised performance over two representations when instructional support was given, but not without it](mer-benefits-depend-on-instructional-support.md) — the general claim this finding bears on, with the studies behind it
 -

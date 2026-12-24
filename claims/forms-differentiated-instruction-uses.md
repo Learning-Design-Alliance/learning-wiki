@@ -64,7 +64,7 @@ Interview evidence from one U.S. high-school teacher who duplicates a Forms asse
 
 
 ## Related Claims
-- [Effective implementation of formative assessment is hindered by its complexity, summative-assessment pressure, and teachers' negative early experiences](formative-assessment-implementation-barriers.md) — a broader claim this one bears on
+- [Formative assessment is demanding to carry out, and adjusting later teaching from its information is very difficult, one article on secondary mathematics reports](formative-assessment-implementation-barriers.md) — a broader claim this one bears on
 - [Teachers used Forms for professional purposes: parent communication, professional learning, efficiency, and administrative tasks](forms-professional-uses-four-categories.md) — related
 - [Teachers use Microsoft Forms for real-time formative assessment to make in-the-moment instructional adjustments](forms-realtime-formative-assessment-uses.md) — a broader claim this one bears on
 - [Educators running a virtual science programme adapted its activities to their students' capacities, which the authors suggest gave students greater access to the content](educator-adaptations-greater-access-virtual-content.md) — related

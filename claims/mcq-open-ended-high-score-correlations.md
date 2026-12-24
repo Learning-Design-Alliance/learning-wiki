@@ -41,6 +41,21 @@ The review reports Rodriguez's meta-analysis of correlation studies between form
 
 > "in a meta-analysis, Rodriguez found a correlation across 21 studies of 0.92 for stem-equivalent items and 0.85 across 35 studies for non-stem-equivalent items. The scores may not always be identical, but they are highly correlated"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do multiple-choice questions rank learners the same way as open-ended questions on the same material?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (2 review, 2 causal, 1 quant-synthesis, 1 associational), `q2`, 3 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Hift Richard J 2014](https://doi.org/10.1186/s12909-014-0249-2) | q2 · review · r2 | i3 | this claim |
+| [Rodriguez 2003](https://doi.org/10.1111/j.1745-3984.2003.tb01102.x) | q2 · quant-synthesis · r2 | i? | [Factor analytic studies find a separate CR factor strongly correlated with the MC factor (](factor-analytic-separate-cr-factor-correlated-086.md) (supports) |
+| [Aaron D. Slepkov and Ralph C. Shiell 2014](https://doi.org/10.1103/physrevstper.10.020120) | q2 · causal · r2 | i? | [Integrated testlet and constructed-response scores correlate more closely with each other ](it-cr-measure-same-construct.md) (supports) |
+| [Shih-Yin Lin and Chandralekha Singh 2016](https://doi.org/10.48550/arxiv.1603.07910) | q2 · causal · r1 | i3 | [Weighted simulated multiple-choice scores correlate more highly with rubric-graded free-re](weighted-mc-correlation-higher-than-dichotomous.md) (qualifies) |
+| [Ployhart 2008](https://doi.org/10.1111/j.1744-6570.2008.00109.x) | q2 · review · r2 | i2 | [Constructed response formats sharply reduce White–Black subgroup differences on cognitive ](constructed-response-reduces-white-black-differences.md) (qualifies) |
+| [Abid H. Mujtaba 2016](https://doi.org/10.48550/arxiv.1611.06583) | q2 · associational · r1 | i? | [Binary and computational questions on resistor networks were nearly uncorrelated, suggesti](binary-computational-uncorrelated-constructs.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

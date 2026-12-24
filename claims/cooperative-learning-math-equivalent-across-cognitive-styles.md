@@ -43,11 +43,12 @@ In the math ANCOVA (Table 1), the COGNITIVE STYLE factor was non-significant (F=
 
 ## Discussion
 
-
 ## Learner Variables
 - [Learning-Style Preferences](../learner-variables/learning-style-preferences.md) — moderator: an effect differed by reported style in this study; matching to style is not supported overall
 
 ## Related Claims
+
+- [No interaction between learning strategy (PBL vs Direct Instruction) and cognitive style on problem-solving ability](no-interaction-learning-strategy-cognitive-style-problem-solving.md) — the general claim this finding bears on, with the studies behind it
 - [In language, a significant methodology-by-cognitive-style interaction emerged, apparently favoring field independent students](language-posttest-style-interaction-favors-field-independent.md) — related
 - [The cooperative learning program showed no significant effect on language achievement in fourth-grade students](cooperative-learning-no-language-effect.md) — related
 - [Fourth graders in a cooperative learning class scored higher in mathematics than those in a traditionally taught class](cooperative-learning-improves-math-achievement-fourth-grade.md) — related

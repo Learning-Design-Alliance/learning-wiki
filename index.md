@@ -6,6 +6,8 @@ okf_version: "0.2"
 
 A persistent, LLM-maintained knowledge base for learning design. Read [CLAUDE.md](CLAUDE.md) for the schema, page templates, and agent operating instructions.
 
+**New here?** [Common questions](https://wiki.learningdesignalliance.org/questions/) answers what teachers, trainers and parents ask most, in plain words, with the research behind each answer. [Where studies disagree](disagreements.md) lists the questions research has not settled.
+
 ## Read this first
 
 - **Models wrote this wiki, and no person has yet checked any page.** Every page's *Page metadata* panel shows its trust tier; today all of them read *unverified*. Treat a page as a well-sourced lead, and check the cited study before relying on a detail.
@@ -52,7 +54,7 @@ Explanatory frameworks that ground principles and claims.
 ### [Learner Variables](learner-variables/index.md) (75)
 Canonical learner characteristics claims report findings about — one page per variable, so the same concept does not fragment across differently-worded tags.
 
-### [Claims](claims/index.md) (107065)
+### [Claims](claims/index.md) (106969)
 Empirical claims with evidence ratings, sources, and competing views.
 
 ---

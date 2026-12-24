@@ -44,11 +44,12 @@ The review reports a study it attributes to Yang and Xin (2022), using a COMPS e
 
 ## Discussion
 
-
 ## Learner Variables
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Problem posing interventions show a large positive effect on problem-solving skill outcomes (mean Hedges' g = 0.83)](problem-posing-positive-effect-skill-based.md) — the general claim this finding bears on, with the studies behind it
 - [Comps Meets Evidence Based Practice Criteria Single Case](comps-meets-evidence-based-practice-criteria-single-case.md)
 - [Nonlinear word problems with more than one operation posed extreme difficulty for at-risk students, even within PP instruction](nonlinear-pps-extreme-difficulty.md) — related
 - [Problem-solving ability differs among students taught with online problem posing, problem posing, and conventional learning](anova-difference-three-problem-posing-conditions.md) — related

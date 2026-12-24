@@ -43,8 +43,9 @@ In a between-subjects experiment with 80 adults, the ANOVA on confirmation-bias 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief lessons on cognitive biases and ways to counter them are reported to reduce bias for at least two to three months](brief-bias-education-reduces-bias-for-months-review.md) — the general claim this finding bears on, with the studies behind it
 - [Critical-reflective thinking training reduces the tendency to commit the fundamental attribution error on in-context measurements during murder case two](training-reduces-fae-in-context.md) — related
 - [Fundamental-attribution-error training effects did not transfer to independent out-context posttests](fae-training-no-transfer.md) — related
 - [An interactive game training context showed no significant immersion or bias-mitigation advantage over a text script with the same content](game-context-no-advantage-over-text.md) — related

@@ -1,0 +1,893 @@
+# Ratcliffe (2026): the CRAAP Test checklist against a networked framework (Source + Beyond the
+# Source), each taught in one 110-minute library session to first-term nursing students.
+#
+# Twelve lab sections; half got each method. How sections were assigned is not stated, and the
+# article does not name its design; recorded as quasi-experimental, a comparison of existing
+# sections. There is no untrained group, so change over time is not a test of either method
+# against no instruction. Only group percentages and p values are printed: no SDs, no t, no
+# effect sizes.
+# The PDF text layer garbles symbols: "=" reads as "5" ("p 5 .16" is p = .16), "<" as ","
+# ("p , .001" is p < .001) and "+" as "1" ("Source 1 Beyond the Source"). Quotes keep them.
+
+schema_version: 2
+study:
+  key: ratcliffe-2026
+  citation: 'Ratcliffe, C. (2026). Teaching source evaluation to undergraduate nursing students: Comparing
+    the CRAAP Test and the Source + Beyond the Source framework. College & Research Libraries, 87(5),
+    555–580.'
+  doi: 10.5860/crl.87.5.555
+  design:
+    family: quasi-experimental
+    design_detail: Two teaching methods compared across 12 lab sections of one course, with one pre-test
+      and two post-tests; the author taught every section. Half the sections received each method;
+      the assignment procedure is not stated. t tests between groups at each test and within groups
+      over time; inductive coding of written reasons.
+    preregistration:
+      status: unreported
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+appears_in:
+  - claim: checklist-evaluation-ineffective-online
+    bearing: supports
+    anchor: ratcliffe-2026
+evidence_base:
+  unit: participants
+  size:
+    value: 115
+    unit: participants
+  allocation:
+    value: 12
+    unit: classes
+  additional_sizes:
+    - value: 144
+      unit: participants
+      note: students enrolled in the course (96 in Fall 2023, 48 in Winter 2024)
+    - value: 101
+      unit: participants
+      note: opted in at post-test 1
+    - value: 89
+      unit: participants
+      note: opted in at post-test 2
+    - value: 16
+      unit: items
+      note: 'sources rated: three in the pre-test, seven in post-test 1, six in post-test 2'
+  population:
+    description: First-term Bachelor of Science in Nursing students in a mandatory course, 2023-24
+    age_or_stage: first-year undergraduate
+    age: unreported
+  context:
+    setting: Librarian-taught lab session (week 6) in a course with 12 sections of about 12 students;
+      second post-test at the start of the week-10 lab, reported as five weeks later
+  arms:
+    - id: craap-test
+      description: Brief lecture on the CRAAP Test checklist (currency, relevance, authority, accuracy,
+        purpose), small-group analysis of the three pre-test sources with a handout, whole-class discussion.
+      size:
+        value: 52
+        unit: participants
+      elements:
+        - term: CRAAP Test
+          anchors:
+            - strategies/craap-test
+      dose:
+        amount: 1
+        unit: session
+        detail: 110 minutes, including the pre-test and first post-test
+      delivery:
+        grouping: mixed
+        role: core-curriculum
+        basis: inferred
+    - id: source-beyond-source
+      description: 'The same session with the Source + Beyond the Source framework: questions about
+        the source itself, then questions that send the student to other sources and to how the information
+        was made and shared.'
+      size:
+        value: 63
+        unit: participants
+      elements:
+        - term: networked source evaluation framework incorporating lateral reading
+      dose:
+        amount: 1
+        unit: session
+        detail: 110 minutes, including the pre-test and first post-test
+      delivery:
+        grouping: mixed
+        role: core-curriculum
+        basis: inferred
+comparisons:
+  - id: craap-vs-s1bts
+    kind: between-groups
+    index_arm: craap-test
+    reference_arm: source-beyond-source
+    description: Checklist against networked framework, same session format and teacher.
+  - id: craap-change
+    kind: within-subject-baseline
+    index_arm: craap-test
+    description: CRAAP group against its own pre-test; the students answering differ between tests.
+  - id: s1bts-change
+    kind: within-subject-baseline
+    index_arm: source-beyond-source
+    description: Source + Beyond the Source group against its own pre-test; the students answering
+      differ between tests.
+observations:
+  - id: accuracy-craap-pre
+    sample:
+      value: 52
+      unit: participants
+    arm_ref: craap-test
+    outcome:
+      construct: Accuracy of judging the reliability of online health sources
+      source_language: mean scores
+      measure: Rating of live sources as not reliable, somewhat reliable or very reliable; correct
+        = misinformation sites rated not reliable, consumer-health sites and articles rated very reliable
+      scale: average percent of correct responses across the sources in the test
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+      anchors:
+        - strategies/craap-test
+    time:
+      label: pre-test, before instruction
+      offset:
+        value: 0
+        unit: weeks
+        from: library session
+    result:
+      measure_type: mean
+      estimate: 41
+      unit: percent correct
+      note: No SD, SE or interval is printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: For the CRAAP Test group, mean scores improved from 41% in the pre-test to 52% in
+      post-test 1 and 59% in post-test 2.
+    source_location: Results, Quantitative Scores
+  - id: accuracy-craap-p1
+    sample:
+      value: 47
+      unit: participants
+    arm_ref: craap-test
+    outcome:
+      construct: Accuracy of judging the reliability of online health sources
+      source_language: mean scores
+      measure: Rating of live sources as not reliable, somewhat reliable or very reliable; correct
+        = misinformation sites rated not reliable, consumer-health sites and articles rated very reliable
+      scale: average percent of correct responses across the sources in the test
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+      anchors:
+        - strategies/craap-test
+    time:
+      label: post-test 1, end of the same 110-minute session
+      offset:
+        value: 0
+        unit: weeks
+        from: library session
+    result:
+      measure_type: mean
+      estimate: 52
+      unit: percent correct
+      note: No SD, SE or interval is printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: For the CRAAP Test group, mean scores improved from 41% in the pre-test to 52% in
+      post-test 1 and 59% in post-test 2.
+    source_location: Results, Quantitative Scores
+  - id: accuracy-craap-p2
+    sample:
+      value: 40
+      unit: participants
+    arm_ref: craap-test
+    outcome:
+      construct: Accuracy of judging the reliability of online health sources
+      source_language: mean scores
+      measure: Rating of live sources as not reliable, somewhat reliable or very reliable; correct
+        = misinformation sites rated not reliable, consumer-health sites and articles rated very reliable
+      scale: average percent of correct responses across the sources in the test
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+      anchors:
+        - strategies/craap-test
+    time:
+      label: post-test 2, five weeks later
+      offset:
+        value: 5
+        unit: weeks
+        from: library session
+    result:
+      measure_type: mean
+      estimate: 59
+      unit: percent correct
+      note: No SD, SE or interval is printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: For the CRAAP Test group, mean scores improved from 41% in the pre-test to 52% in
+      post-test 1 and 59% in post-test 2.
+    source_location: Results, Quantitative Scores
+  - id: accuracy-s1bts-pre
+    sample:
+      value: 63
+      unit: participants
+    arm_ref: source-beyond-source
+    outcome:
+      construct: Accuracy of judging the reliability of online health sources
+      source_language: mean scores
+      measure: Rating of live sources as not reliable, somewhat reliable or very reliable; correct
+        = misinformation sites rated not reliable, consumer-health sites and articles rated very reliable
+      scale: average percent of correct responses across the sources in the test
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+      anchors:
+        - strategies/craap-test
+    time:
+      label: pre-test, before instruction
+      offset:
+        value: 0
+        unit: weeks
+        from: library session
+    result:
+      measure_type: mean
+      estimate: 48
+      unit: percent correct
+      note: No SD, SE or interval is printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: mean scores improved from 48% in the pre-test to 49% in post-test 1 and 58% in post-test
+      2.
+    source_location: Results, Quantitative Scores
+  - id: accuracy-s1bts-p1
+    sample:
+      value: 54
+      unit: participants
+    arm_ref: source-beyond-source
+    outcome:
+      construct: Accuracy of judging the reliability of online health sources
+      source_language: mean scores
+      measure: Rating of live sources as not reliable, somewhat reliable or very reliable; correct
+        = misinformation sites rated not reliable, consumer-health sites and articles rated very reliable
+      scale: average percent of correct responses across the sources in the test
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+      anchors:
+        - strategies/craap-test
+    time:
+      label: post-test 1, end of the same 110-minute session
+      offset:
+        value: 0
+        unit: weeks
+        from: library session
+    result:
+      measure_type: mean
+      estimate: 49
+      unit: percent correct
+      note: No SD, SE or interval is printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: mean scores improved from 48% in the pre-test to 49% in post-test 1 and 58% in post-test
+      2.
+    source_location: Results, Quantitative Scores
+  - id: accuracy-s1bts-p2
+    sample:
+      value: 49
+      unit: participants
+    arm_ref: source-beyond-source
+    outcome:
+      construct: Accuracy of judging the reliability of online health sources
+      source_language: mean scores
+      measure: Rating of live sources as not reliable, somewhat reliable or very reliable; correct
+        = misinformation sites rated not reliable, consumer-health sites and articles rated very reliable
+      scale: average percent of correct responses across the sources in the test
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+      anchors:
+        - strategies/craap-test
+    time:
+      label: post-test 2, five weeks later
+      offset:
+        value: 5
+        unit: weeks
+        from: library session
+    result:
+      measure_type: mean
+      estimate: 58
+      unit: percent correct
+      note: No SD, SE or interval is printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: mean scores improved from 48% in the pre-test to 49% in post-test 1 and 58% in post-test
+      2.
+    source_location: Results, Quantitative Scores
+  - id: accuracy-between-groups-pre
+    sample:
+      value: 115
+      unit: participants
+    comparison_ref: craap-vs-s1bts
+    outcome:
+      construct: Accuracy of judging the reliability of online health sources
+      source_language: mean scores
+      measure: Rating of live sources as not reliable, somewhat reliable or very reliable; correct
+        = misinformation sites rated not reliable, consumer-health sites and articles rated very reliable
+      scale: average percent of correct responses across the sources in the test
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+      anchors:
+        - strategies/craap-test
+    time:
+      label: pre-test, before instruction
+      offset:
+        value: 0
+        unit: weeks
+        from: library session
+    result:
+      measure_type: other
+      p_value: '.16'
+      model: t test on average percent of correct responses
+      interpretation: No significant difference between the groups; no t, df or effect size is printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: Students are analysed as independent although the method was assigned by
+      lab section.
+    source_quote: the difference between the groups is not statistically significant in the pre-test
+      (p 5 .16), post-test 1 (p 5 .49), or post-test 2 (p 5 .77).
+    source_location: Results, Quantitative Scores
+  - id: accuracy-between-groups-p1
+    sample:
+      value: 101
+      unit: participants
+    comparison_ref: craap-vs-s1bts
+    outcome:
+      construct: Accuracy of judging the reliability of online health sources
+      source_language: mean scores
+      measure: Rating of live sources as not reliable, somewhat reliable or very reliable; correct
+        = misinformation sites rated not reliable, consumer-health sites and articles rated very reliable
+      scale: average percent of correct responses across the sources in the test
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+      anchors:
+        - strategies/craap-test
+    time:
+      label: post-test 1, end of the same 110-minute session
+      offset:
+        value: 0
+        unit: weeks
+        from: library session
+    result:
+      measure_type: other
+      p_value: '.49'
+      model: t test on average percent of correct responses
+      interpretation: No significant difference between the groups; no t, df or effect size is printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: Students are analysed as independent although the method was assigned by
+      lab section.
+    source_quote: the difference between the groups is not statistically significant in the pre-test
+      (p 5 .16), post-test 1 (p 5 .49), or post-test 2 (p 5 .77).
+    source_location: Results, Quantitative Scores
+  - id: accuracy-between-groups-p2
+    sample:
+      value: 89
+      unit: participants
+    comparison_ref: craap-vs-s1bts
+    outcome:
+      construct: Accuracy of judging the reliability of online health sources
+      source_language: mean scores
+      measure: Rating of live sources as not reliable, somewhat reliable or very reliable; correct
+        = misinformation sites rated not reliable, consumer-health sites and articles rated very reliable
+      scale: average percent of correct responses across the sources in the test
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+      anchors:
+        - strategies/craap-test
+    time:
+      label: post-test 2, five weeks later
+      offset:
+        value: 5
+        unit: weeks
+        from: library session
+    result:
+      measure_type: other
+      p_value: '.77'
+      model: t test on average percent of correct responses
+      interpretation: No significant difference between the groups; no t, df or effect size is printed.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: Students are analysed as independent although the method was assigned by
+      lab section.
+    source_quote: the difference between the groups is not statistically significant in the pre-test
+      (p 5 .16), post-test 1 (p 5 .49), or post-test 2 (p 5 .77).
+    source_location: Results, Quantitative Scores
+  - id: craap-pre-to-post1
+    comparison_ref: craap-change
+    outcome:
+      construct: Accuracy of judging the reliability of online health sources
+      source_language: mean scores
+      measure: Rating of live sources as not reliable, somewhat reliable or very reliable; correct
+        = misinformation sites rated not reliable, consumer-health sites and articles rated very reliable
+      scale: average percent of correct responses across the sources in the test
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+      anchors:
+        - strategies/craap-test
+    time:
+      label: post-test 1, end of the same 110-minute session, against the pre-test
+      offset:
+        value: 0
+        unit: weeks
+        from: library session
+    result:
+      measure_type: other
+      p_value: '.04'
+      model: t test on average percent of correct responses
+      interpretation: Significant improvement right after the session.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: Tests used different sources (three, seven and six), which the author says
+      limits the pre-test to post-test comparison. Whether the t tests were paired is not stated.
+    source_quote: the difference between the pre-test and post-test 1 is statistically significant
+      (p 5 .04)
+    source_location: Results, Quantitative Scores
+  - id: craap-pre-to-post2
+    comparison_ref: craap-change
+    outcome:
+      construct: Accuracy of judging the reliability of online health sources
+      source_language: mean scores
+      measure: Rating of live sources as not reliable, somewhat reliable or very reliable; correct
+        = misinformation sites rated not reliable, consumer-health sites and articles rated very reliable
+      scale: average percent of correct responses across the sources in the test
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+      anchors:
+        - strategies/craap-test
+    time:
+      label: post-test 2, five weeks later, against the pre-test
+      offset:
+        value: 5
+        unit: weeks
+        from: library session
+    result:
+      measure_type: other
+      p_value: <.001
+      model: t test on average percent of correct responses
+      interpretation: Significant improvement at five weeks.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: Tests used different sources (three, seven and six), which the author says
+      limits the pre-test to post-test comparison. Whether the t tests were paired is not stated.
+    source_quote: The difference between the pre-test and post-test 2 is statistically significant
+      (p , .001), demonstrating that the participants improved following instruction.
+    source_location: Results, Quantitative Scores
+  - id: s1bts-pre-to-post1
+    comparison_ref: s1bts-change
+    outcome:
+      construct: Accuracy of judging the reliability of online health sources
+      source_language: mean scores
+      measure: Rating of live sources as not reliable, somewhat reliable or very reliable; correct
+        = misinformation sites rated not reliable, consumer-health sites and articles rated very reliable
+      scale: average percent of correct responses across the sources in the test
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+      anchors:
+        - strategies/craap-test
+    time:
+      label: post-test 1, end of the same 110-minute session, against the pre-test
+      offset:
+        value: 0
+        unit: weeks
+        from: library session
+    result:
+      measure_type: other
+      p_value: '.79'
+      model: t test on average percent of correct responses
+      interpretation: No significant improvement right after the session.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: Tests used different sources (three, seven and six), which the author says
+      limits the pre-test to post-test comparison. Whether the t tests were paired is not stated.
+    source_quote: the difference between the pre-test and post-test 1 is not significant (p 5 .79)
+    source_location: Results, Quantitative Scores
+  - id: s1bts-pre-to-post2
+    comparison_ref: s1bts-change
+    outcome:
+      construct: Accuracy of judging the reliability of online health sources
+      source_language: mean scores
+      measure: Rating of live sources as not reliable, somewhat reliable or very reliable; correct
+        = misinformation sites rated not reliable, consumer-health sites and articles rated very reliable
+      scale: average percent of correct responses across the sources in the test
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+      anchors:
+        - strategies/craap-test
+    time:
+      label: post-test 2, five weeks later, against the pre-test
+      offset:
+        value: 5
+        unit: weeks
+        from: library session
+    result:
+      measure_type: other
+      p_value: '.01'
+      model: t test on average percent of correct responses
+      interpretation: Significant improvement at five weeks.
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: Tests used different sources (three, seven and six), which the author says
+      limits the pre-test to post-test comparison. Whether the t tests were paired is not stated.
+    source_quote: is statistically significant (p 5 .01), indicating these participants also improved
+      following training.
+    source_location: Results, Quantitative Scores
+  - id: uncertainty-between-groups-p2
+    sample:
+      value: 89
+      unit: participants
+    comparison_ref: craap-vs-s1bts
+    outcome:
+      construct: Uncertainty in judging sources
+      source_language: uncertain responses
+      measure: Percent of responses rated somewhat reliable, not sure, or left unranked
+      scale: average percent of uncertain responses across the sources in the test
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-test 2, five weeks later
+      offset:
+        value: 5
+        unit: weeks
+        from: library session
+    result:
+      measure_type: other
+      p_value: '.40'
+      model: t test
+      descriptives: CRAAP 31%, Source + Beyond the Source 28% uncertain responses at post-test 2
+      interpretation: No significant difference at any test (pre-test .16, post-test 1 .87).
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    source_quote: There is no significant difference in the number of uncertain responses between
+      the groups in the pre-test (p 5 .16), post-test 1 (p 5 .87), or post-test 2 (p 5 .40)
+    source_location: Results, Quantitative Scores
+  - id: currency-use-pre
+    arm_ref:
+      - craap-test
+      - source-beyond-source
+    outcome:
+      construct: Use of currency as a reason for judging a source
+      source_language: Currency
+      measure: Open-ended reasons for ratings, coded inductively by the author; count of uses divided
+        by the number of sources in the test
+      scale: uses per source (not divided by number of participants)
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: pre-test
+    result:
+      measure_type: other
+      estimate: 2.67
+      unit: uses per source
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: A frequency over all participants' comments; group sizes differ and no test
+      is reported. Table 4 pools the two post-tests.
+    source_quote: 'Currency: Source is reliable/not reliable because it is current/not current. 2.67
+      8.46 5.92'
+    source_location: Table 4
+  - id: currency-use-post-craap
+    arm_ref: craap-test
+    outcome:
+      construct: Use of currency as a reason for judging a source
+      source_language: Currency
+      measure: Open-ended reasons for ratings, coded inductively by the author; count of uses divided
+        by the number of sources in the test
+      scale: uses per source (not divided by number of participants)
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-tests 1 and 2, pooled
+    result:
+      measure_type: other
+      estimate: 8.46
+      unit: uses per source
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: A frequency over all participants' comments; group sizes differ and no test
+      is reported. Table 4 pools the two post-tests.
+    source_quote: 'Currency: Source is reliable/not reliable because it is current/not current. 2.67
+      8.46 5.92'
+    source_location: Table 4
+  - id: currency-use-post-s1bts
+    arm_ref: source-beyond-source
+    outcome:
+      construct: Use of currency as a reason for judging a source
+      source_language: Currency
+      measure: Open-ended reasons for ratings, coded inductively by the author; count of uses divided
+        by the number of sources in the test
+      scale: uses per source (not divided by number of participants)
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-tests 1 and 2, pooled
+    result:
+      measure_type: other
+      estimate: 5.92
+      unit: uses per source
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: A frequency over all participants' comments; group sizes differ and no test
+      is reported. Table 4 pools the two post-tests.
+    source_quote: 'Currency: Source is reliable/not reliable because it is current/not current. 2.67
+      8.46 5.92'
+    source_location: Table 4
+  - id: design-use-pre
+    arm_ref:
+      - craap-test
+      - source-beyond-source
+    outcome:
+      construct: Use of web design as a reason for judging a source
+      source_language: Design
+      measure: Open-ended reasons for ratings, coded inductively by the author; count of uses divided
+        by the number of sources in the test
+      scale: uses per source (not divided by number of participants)
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: pre-test
+    result:
+      measure_type: other
+      estimate: 12.33
+      unit: uses per source
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: A frequency over all participants' comments; group sizes differ and no test
+      is reported. Table 4 pools the two post-tests.
+    source_quote: because of the high-quality web design (including multimedia elements)/poor-quality
+      web design. 12.33 0.92 1.08
+    source_location: Table 4
+  - id: design-use-post-craap
+    arm_ref: craap-test
+    outcome:
+      construct: Use of web design as a reason for judging a source
+      source_language: Design
+      measure: Open-ended reasons for ratings, coded inductively by the author; count of uses divided
+        by the number of sources in the test
+      scale: uses per source (not divided by number of participants)
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-tests 1 and 2, pooled
+    result:
+      measure_type: other
+      estimate: 0.92
+      unit: uses per source
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: A frequency over all participants' comments; group sizes differ and no test
+      is reported. Table 4 pools the two post-tests.
+    source_quote: because of the high-quality web design (including multimedia elements)/poor-quality
+      web design. 12.33 0.92 1.08
+    source_location: Table 4
+  - id: design-use-post-s1bts
+    arm_ref: source-beyond-source
+    outcome:
+      construct: Use of web design as a reason for judging a source
+      source_language: Design
+      measure: Open-ended reasons for ratings, coded inductively by the author; count of uses divided
+        by the number of sources in the test
+      scale: uses per source (not divided by number of participants)
+      direction: contextual
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-tests 1 and 2, pooled
+    result:
+      measure_type: other
+      estimate: 1.08
+      unit: uses per source
+    moderators:
+      reported: []
+      candidate: []
+    observability:
+      population_detail: partial
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: observed
+    observability_notes: A frequency over all participants' comments; group sizes differ and no test
+      is reported. Table 4 pools the two post-tests.
+    source_quote: because of the high-quality web design (including multimedia elements)/poor-quality
+      web design. 12.33 0.92 1.08
+    source_location: Table 4
+  - id: lateral-reading-reported-s1bts
+    arm_ref: source-beyond-source
+    outcome:
+      construct: Reported use of lateral reading
+      source_language: lateral reading strategies
+      measure: Open-ended reasons for ratings, coded inductively by the author
+      scale: presence in comments
+      direction: higher-is-better
+      role: proximal-outcome
+      role_basis: inferred
+      valued_by: []
+    time:
+      label: post-tests 1 and 2, pooled
+    result:
+      measure_type: qualitative
+      finding: No participant taught the Source + Beyond the Source framework described a lateral
+        reading strategy in the post-tests, although the training stressed it.
+      collection_method: optional written reasons in the online tests
+      perspective: participant
+    moderators:
+      reported: []
+      candidate:
+        - The author suggests participants were unwilling to spend the time lateral reading takes,
+          or needed more practice than one session allowed.
+    observability:
+      population_detail: observed
+      implementation_detail: observed
+      outcome_timing: observed
+      effect_size: unreported
+    observability_notes: The text also says one CRAAP-group participant described looking up other
+      information, while Table 4 prints 0 for lateral reading in both post-test columns.
+    source_quote: no participants who received the Source 1 Beyond the Source training described the
+      use of lateral reading strategies in the post-tests
+    source_location: Discussion, Findings
+not_yet_extracted:
+  - 'Post-test 1 to post-test 2 changes in accuracy: CRAAP p = .11, Source + Beyond the Source p =
+    .006.'
+  - Uncertain responses by group and test (CRAAP 40%, 44%, 31%; Source + Beyond the Source 33%, 43%,
+    28%) and their within-group p values (Table 3).
+  - 'Only 8% of participants identified pre-test Source #1 as misinformation; accuracy on misinformation
+    sources by test is only in Figure 4.'
+  - The other twelve strategies in Table 4.

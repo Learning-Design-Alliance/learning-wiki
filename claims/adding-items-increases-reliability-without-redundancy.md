@@ -49,7 +49,7 @@ Theoretical argument from the alpha formula: since error variance depends on the
 - [When test items are parallel, Cronbach's alpha equals the reliability of the scale score, so it should be interpreted as a reliability coefficient](alpha-is-reliability-coefficient-knowledge-tests.md) — related
 - [A high Cronbach's alpha across items measuring distinct knowledge aspects indicates the test is not working as intended](high-alpha-indicates-domain-knowledge-test-failure.md) — related
 - [Alpha of knowledge tests is substantially related to the number of items in the test](knowledge-test-alpha-test-length.md) — a narrower finding that bears on this claim
-- [Cronbach's alpha does not generally indicate the reliability of knowledge tests because knowledge is a heterogeneous construct](alpha-not-reliability-knowledge-tests.md) — related
+- [A commentary argues that a low Cronbach's alpha on a test of heterogeneous knowledge need not mean high measurement error](alpha-not-reliability-knowledge-tests.md) — related
 - [Number-right scoring yields substantially lower progress test reliability than formula scoring](nr-scoring-lower-reliability-than-fs-progress-tests.md) — related
 - [Effective test length can be derived analytically from a score's mean, variance, and reliability coefficient, and it increases with the possible score range](effective-length-estimated-from-reliability.md) — related
 - [Alpha is affected by test length, so a high alpha does not always mean high internal consistency](alpha-affected-by-test-length.md) — related

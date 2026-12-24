@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learners underuse effective learning strategies such as spacing and retrieval practice
-description: Learners underuse effective learning strategies such as spacing and retrieval practice
+title: "Most surveyed undergraduates say they test themselves, but many also reread and cram, about half do not space their study, and few quiz themselves in order to learn"
+description: "Most surveyed undergraduates say they test themselves, but many also reread and cram, about half do not space their study, and few quiz themselves in order to learn"
 id: learners-underuse-effective-learning-strategies
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-12-24
 recheck_by: 2029
 sources:
   - id: carpenter-2022
@@ -49,11 +48,11 @@ sources:
     rigour: 1
 ---
 
-# Learners underuse effective learning strategies such as spacing and retrieval practice
+# Most surveyed undergraduates say they test themselves, but many also reread and cram, about half do not space their study, and few quiz themselves in order to learn
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 associational `r1`, 1 review `r2` · `q1`–`q2` · `i3` large
-> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person · recheck by 2029: baselines and conditions change
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2029: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Effective learning strategies identified by research on the psychology of learning are underused by learners. [→ Carpenter 2022](#carpenter-2022)
@@ -106,7 +105,7 @@ Students at a small US college rated how often they used ten strategies from 1 (
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Will learners choose to test themselves on their own, and can they be taught to?* This table gathers the studies behind this claim and the 12 narrower claims that bear on it: **14 distinct studies** (5 review, 4 associational, 4 causal, 1 theoretical), `q1`–`q3`, 2 of 14 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Will learners choose to test themselves on their own, and can they be taught to?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **18 distinct studies** (7 causal, 6 review, 4 associational, 1 theoretical), `q1`–`q3`, 3 of 18 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -124,6 +123,10 @@ Students at a small US college rated how often they used ten strategies from 1 (
 | [Dunlosky Et Al 2013](https://doi.org/10.1177/1529100612453266) | q3 · review · r3 | i? | [Rereading Is A Low Utility Study Strategy](rereading-is-a-low-utility-study-strategy.md) (supports) |
 | [Callender Mcdaniel 2009](https://doi.org/10.1016/j.cedpsych.2008.07.001) | q3 · causal · r? | i? | [Rereading Is A Low Utility Study Strategy](rereading-is-a-low-utility-study-strategy.md) (supports) |
 | [David Carless & David Boud 2018](https://doi.org/10.1080/02602938.2018.1463354) | q2 · review · r2 | i? | [Students report awareness of feedback-acting strategies but experience difficulty carrying](students-aware-of-strategies-but-fail-to-act.md) (qualifies) |
+| Kornell 2007 | q2 · review · r2 | i? | [Most undergraduates improvise their study methods, schedule study by urgency rather than p](undergraduate-study-habits-survey.md) (supports) |
+| [Luotong Hui 2021](https://doi.org/10.1007/s10648-021-09604-x) | q3 · causal · r2 | i1; i2 | [On day 15 only students whose individual feedback showed a retrieval practice benefit stil](individual-feedback-superior-to-general-instruction-long-term.md) (qualifies) |
+| [Anique B. H. de Bruin 2023](https://doi.org/10.1007/s10648-023-09766-w) | q2 · causal · r? | i? | [On day 15 only students whose individual feedback showed a retrieval practice benefit stil](individual-feedback-superior-to-general-instruction-long-term.md) (qualifies) |
+| [Lisi Wang 2023](https://doi.org/10.1037/edu0000813) | q3 · causal · r3 | i? | [The overcoming-barriers intervention increases intention to use general retrieval practice](intervention-increases-intent-not-reported-use.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

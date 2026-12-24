@@ -43,8 +43,9 @@ Quasi-experimental pre-test, post-test study with 46 volunteers (23 control, 23 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Properly designed studies give no adequate evidence that matching instruction to learning styles improves learning](learning-styles-matching-does-not-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Undergraduates taught with tablets and mobile access to course materials scored higher on a course achievement test than those taught by lectures with computer access to the materials](mobile-learning-improves-achievement-quasi-experiment.md) — related
 - [The system correctly diagnosed 50% of verbal learners and 75% of active learners, which the authors call promising compared to prior studies](verbal-active-learner-diagnosis-rates.md)

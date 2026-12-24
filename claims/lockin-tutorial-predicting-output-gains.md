@@ -43,8 +43,9 @@ Pretest and posttest of 21 physics graduate students who all used the tutorial, 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no comparison group for these gains)](electrostatics-tutorials-pre-post-gains.md) — the general claim this finding bears on, with the studies behind it
 - [After the tutorial, average score on the Case 1 question rose from 37.5% on the pretest to 91.7% on the posttest](lia-tutorial-case1-prepost-score-gain.md) — related
 - [After the tutorial, average score on the two-frequency Case 2 question rose from 0.0% on the pretest to 75.0% on the posttest](lia-tutorial-case2-prepost-score-gain.md) — related
 - [A research-based lock-in amplifier tutorial improved physics graduate students' performance from pretest to posttest across all cases discussed](lockin-tutorial-improves-prepost-scores-all-cases.md) — a broader claim this one bears on

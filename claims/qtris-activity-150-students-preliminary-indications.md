@@ -43,8 +43,9 @@ About 150 students aged 16-18 attended a seminar of about 60 minutes on the prin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [All scaffolding conditions show significant pre-to-post learning gains in quantum technology concepts in the serious game Qookies](qookies-significant-learning-gains-all-groups.md) — the general claim this finding bears on, with the studies behind it
 - [QTris game mechanics put key quantum concepts in clear light: probabilistic measurement, deterministic unitary transformation, and incompatibility](qtris-mechanics-convey-key-quantum-concepts.md) — related
 - [Written evaluations after the demonstration at two Chilean public high schools showed students had a basic understanding of several quantum-related concepts developed in the activity](written-evaluations-basic-quantum-concept-understanding.md) — possibly the same claim (merge candidate)
 - [The demonstration positively impacted students' interest in physics and promoted appreciation of quantum mechanics' role in modern industry, per written evaluations](demo-boosts-interest-physics-quantum-industry-appreciation.md) — related

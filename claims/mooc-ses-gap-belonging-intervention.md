@@ -60,12 +60,28 @@ The chapter reports, citing Kizilcec et al. (2017), an intervention study in whi
 
 > "Kizilcec et al. (2017) showed that simple social belonging and value-affirmation interventions could increase the persistence and completion rate of MOOCs for students from less developed countries, potentially eliminating the gap in MOOC completion between students in less versus more developed countries."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do free open courses reach people with less access to education, or mostly those who already have it?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (2 associational, 1 theoretical, 1 design, 1 review, 1 causal), `q1`–`q2`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Kenneth Holstein and Shayan Doroudi 2021](https://doi.org/10.48550/arxiv.2104.12920) | q2 · theoretical · r3 | i? | this claim |
+| [John M. Aiken 2013](https://doi.org/10.1119/perc.2013.pr.001) | q1 · associational · r2 | i? | [The openness of a free MOOC does not guarantee equitable access: YWYL enrollment skewed to](mooc-openness-does-not-guarantee-equitable-access.md) (supports) |
+| [Werner Krauth 2014](https://doi.org/10.1109/mcse.2015.30) | q1 · design · r2 | i? | [Final-survey respondents were highly educated: 40% held a master's degree and 30% a doctor](mooc-survey-demographics-highly-educated.md) (supports) |
+| [Ruipérez-Valiente 2020](https://doi.org/10.1016/j.compedu.2019.103776) | q2 · associational · r? | i? | [Regional provider Edraak attracts younger learners, more females, and learners with lower ](edraak-attracts-younger-more-female-lower-education-learners.md) (qualifies) |
+| [Yerunkar R 2026](https://doi.org/10.3389/feduc.2026.1768781) | q2 · review · r2 | i? | [MOOCs suffer notoriously low completion rates, while regional MOOC providers attract more ](mooc-low-completion-regional-providers-diversity.md) (qualifies) |
+| [Eccleston 2019](https://doi.org/10.1038/s41539-019-0042-4) | q2 · causal · r1 | i? | [The UDMOOC reaches a learner demographic unlike typical MOOC cohorts, with a 42% completio](udmooc-reaches-underserved-demographics-42-percent-completion.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Open-ended planning prompts at the start of a MOOC increase course completion by 29%](planning-prompts-increase-mooc-completion.md) — the general claim this finding bears on, with the studies behind it
 - [A brief values-affirmation writing exercise raised African American seventh-graders' grades in two small field experiments, but a large replication in another district found no effect, one year after the same team had found a small benefit there](self-affirmation-improves-outcomes.md) — related
-- [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — a broader claim this one bears on
+- [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](belonging-interventions-improve-outcomes.md) — a broader claim this one bears on
 - [The openness of a free MOOC does not guarantee equitable access: YWYL enrollment skewed toward developed countries because unrestricted high-speed internet is a necessity](mooc-openness-does-not-guarantee-equitable-access.md) — related
 - [Difficulty accessing technology and internet connection issues are barriers to completing MOOCs, especially in developing countries](mooc-technology-access-barrier.md) — related
 - [Brief social-belonging interventions improve academic outcomes and well-being, especially for students facing identity threat, but risk being used to fix students rather than structures](social-belonging-intervention-improves-outcomes-but-misuse-risk.md) — a broader claim this one bears on

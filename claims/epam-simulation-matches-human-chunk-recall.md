@@ -91,5 +91,5 @@ Comparison of chess-relation statistics for the simulation's within-chunk and be
 - [Expert performance rests on a large base of domain-specific patterns accessed by recognition, not on general reasoning alone](expertise-depends-on-domain-specific-pattern-base.md) — a broader claim this one bears on
 - [Experts' superior memory for domain materials disappears when the materials are randomly rearranged](expert-memory-advantage-disappears-random-arrangement.md) — a broader claim this one bears on
 - [Recall after a five-second view of game positions varies with playing strength from master to novice](chess-recall-varies-with-playing-strength.md) — related
-- [Chess masters show a small recall advantage over novices even for random positions when studies are pooled](chess-random-positions-masters-slight-advantage.md) — related
+- [A computer model of chess memory (CHREST) showed a small but robust increase in recall of random chess positions as its chunks grew in number and size](chess-random-positions-masters-slight-advantage.md) — related
 - [MOSAIC's chunk-combination error patterns conform to those of young children acquiring syntax](mosaic-syntactic-error-patterns-conform.md) — related

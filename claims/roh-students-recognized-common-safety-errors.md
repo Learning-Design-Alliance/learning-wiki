@@ -43,7 +43,8 @@ Pilot project report of a room of horror simulation with N=42 first-semester nur
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prior physical Room of Error evaluations found participants detected fewer than half of embedded hazards, with interprofessional group interaction enhancing error detection](physical-roe-hazard-detection-under-half.md) — the general claim this finding bears on, with the studies behind it
 - [Missing isolation precautions for a documented influenza infection were overlooked by nearly all groups in the room of horror exercise](roh-isolation-precautions-overlooked.md) — related
 - [Students highlighted raised risk awareness and professional relevance as the main positive outcomes of the room of horror](roh-raised-risk-awareness-highlighted.md) — related

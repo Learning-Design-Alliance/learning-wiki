@@ -43,8 +43,9 @@ Quasi-experimental pretest-posttest study with 44 fifth-grade students in Istanb
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mathematics video games yield a small, marginally significant achievement advantage over traditional classroom instruction in PreK-12](gbl-math-small-positive-overall-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Both computer game practice and classical homework practice produce statistically significant pretest-to-posttest achievement gains in basic mathematics skills](both-practice-methods-significant-pre-post-gains.md) — related
 - [ASSISTments use in grade 7 math homework produces a statistically significant long-term positive effect on grade 8 state test scores one year after the intervention ends](assistments-long-term-math-impact-grade-8.md) — related
 - [Third graders who played mathematical board games at school for two months did better on additive-change (transformation) problems than a comparison group](board-games-improve-additive-change-problem-solving.md) — related

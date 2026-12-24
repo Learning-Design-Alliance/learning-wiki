@@ -43,8 +43,9 @@ True experimental pre-test post-test control group study with 31 experimental an
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students in intact classes taught with GeoGebra-supported instruction scored higher in geometry achievement than conventionally taught classes, with a small difference](geogebra-instruction-higher-geometry-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Geogebra-assisted instruction improves overall post-test scores on applications of derivative](geogebra-improves-overall-scores-applications-derivative.md) — related
 - [Geogebra-assisted instruction shows no significant effect on procedural knowledge of applications of derivative](geogebra-no-effect-procedural-knowledge.md) — related
 - [GeoGebra instruction with guided discovery worksheets produced significantly higher quadratic functions achievement than textbook-based instruction in a randomized pretest-posttest experiment](geogebra-guided-discovery-quadratic-achievement-gain.md) — related

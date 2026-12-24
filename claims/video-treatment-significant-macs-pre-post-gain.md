@@ -64,8 +64,11 @@ Paired t-tests on RC MACS pre- and post-scores for each group. "the VNT group ac
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Video replacing static media (e.g., text) benefits learning more than video replacing a teacher](video-vs-static-media-stronger-than-vs-teacher.md) — the general claim this finding bears on, with the studies behind it
+
+- [Replacing existing teaching with video produces small improvements in student learning in higher education (g = 0.28)](video-replacement-small-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Students in a class given video with narration and on-screen text scored higher on immediate macrostructure comprehension than classes given text alone or narrated text](video-narration-text-improves-immediate-macs-comprehension.md) — related
 - [Presentation condition does not differentially affect microstructure comprehension over five weeks, though VNT and NT groups improved while the text-only group did not](mics-pre-post-no-group-differential-effect.md) — related
 - [In all ten multimedia conditions, post-test electricity scores were higher than pre-test scores (d = .34 to .86); no untaught comparison group was included](all-treatments-produced-significant-gains.md) — related

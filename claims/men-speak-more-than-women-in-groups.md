@@ -63,6 +63,7 @@ The review reports, citing Herring's analysis of online linguistics discussions,
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Deliberation produces a substantial gender gap in voice and authority](deliberation-substantial-gender-gap-voice-authority.md) — the general claim this finding bears on, with the studies behind it
 - [Cisgender men speak more during small-group or whole-class discussions, reinforcing perceptions of greater competence in STEM.](men-speak-more-discussions-competence-perceptions.md) — a broader claim this one bears on

@@ -47,7 +47,7 @@ Correlation analysis comparing BKT parameters fit to simulated Random-condition 
 
 ## Related Claims
 - [BKT is the most efficient knowledge tracing approach overall in simulated online mastery learning, though DKT is more efficient for AS and M problems](bkt-most-efficient-online-mastery-learning.md) — related
-- [Running simulated students through a fraction tutor exposed an error in a Bayesian Knowledge Tracing implementation and showed that mastery rules differed widely in how much practice they assigned](simulated-students-evaluate-online-knowledge-tracing.md) — related
+- [With simulated learners in a fraction tutor, Bayesian Knowledge Tracing assigns the fewest problems but sometimes stops too early, while three correct in a row assigns somewhat more than needed](simulated-students-evaluate-online-knowledge-tracing.md) — related
 - [Low-scoring Milwaukee schools given the Target Teach curriculum-alignment program rose in poverty-adjusted ratings by .11 a year, or about .08 after allowing for regression to the mean](selection-bias-simulation-inflates-target-teach-gain.md) — related
 - [In a preliminary 2×3 controlled lesson study across five backbone LLMs, structured student agents produce more differentiated mastery and misconception traces than a baseline simulator](structured-student-agents-differentiated-mastery-traces.md) — related
 - [Simulating higher-cognitive-ability students is easier: simulation quality correlates positively with student cognitive score](simulation-quality-correlates-with-cognitive-ability.md) — related

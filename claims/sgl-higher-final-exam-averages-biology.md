@@ -44,8 +44,11 @@ Quasi-experimental comparison of final exam grades across five course terms (Ind
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Grade distributions shifted upward with SGL: Initial SGL students outperformed Individualistic students and Refined SGL students outperformed both other groups](sgl-exam-distribution-shift-upward.md) — possibly the same claim (merge candidate)
 - [Small-group learning raised the 10th percentile of final exam grades, with the largest gains among the least prepared students](sgl-raised-tenth-percentile-exam-grades.md) — related
 - [In paired individual-then-group quizzes, group quiz grades exceeded the individual grades of term high achievers, and matched the daily top performer's grades](group-quiz-grades-exceed-high-achievers.md) — related

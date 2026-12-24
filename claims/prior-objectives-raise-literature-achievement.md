@@ -43,8 +43,9 @@ Quasi-experimental pretest-posttest non-equivalent control group study of 120 SS
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SS2 students taught set theory with prior presentation of behavioural objectives scored significantly higher on the Mathematics Academic Performance Test than control students taught without them](behavioural-objectives-prior-presentation-improve-mathematics-performance.md) — the general claim this finding bears on, with the studies behind it
 - [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
 - [Secondary students taught proportion and rates of work with stated behavioural objectives, with peer instruction, or with both scored higher than conventionally taught students, and no reliable difference was detected between the two single methods](bob-pict-similar-achievement.md) — related
 - [Nigerian secondary students taught with GenAI-chatbot-supported differentiated instruction scored higher on an adjusted English post-test than students given conventional differentiated instruction, in a quasi-experiment](genai-chatbot-support-raises-english-achievement.md) — related

@@ -141,6 +141,10 @@
         [
           "agent-enacted-conflict-shifts-design-thinking",
           "-"
+        ],
+        [
+          "diy-digital-learning-hits-wall",
+          "+"
         ]
       ]
     },
@@ -159,6 +163,18 @@
         [
           "direct-instruction-lock-in-constrains-exploration",
           "~"
+        ],
+        [
+          "explicit-l2-grammar-instruction-superior-to-implicit",
+          "-"
+        ],
+        [
+          "tsi-maintenance-temporal-transfer",
+          "-"
+        ],
+        [
+          "structured-input-output-durable-gains",
+          "-"
         ]
       ]
     },
@@ -176,6 +192,22 @@
         ],
         [
           "itip-lacks-empirical-evidence-achievement",
+          "~"
+        ],
+        [
+          "kinder-meta-analysis-direct-instruction-special-needs",
+          "+"
+        ],
+        [
+          "di-music-literacy-significant-improvement-year7",
+          "~"
+        ],
+        [
+          "flexible-and-scripted-first-grade-interventions-both-effective",
+          "~"
+        ],
+        [
+          "fidelity-quality-null-associations-gains",
           "~"
         ]
       ]

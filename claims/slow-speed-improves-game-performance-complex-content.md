@@ -46,6 +46,8 @@ Game performance test on a basketball half-court immediately after learning, in 
 Problems in the article itself, found on checking this page against it: The ANOVA degrees of freedom (1,19 and 2,38) fit a repeated-measures design, not the between-subjects design with 120 students that the methods describe, and a "non-significant" effect of complexity is printed with p < 0.01. The pairwise d values do agree with the means and SDs in Table 1.
 
 ## Related Claims
+
+- [Comprehension of audio-only podcast-style clips is not significantly impaired at playback speeds up to 2.5x, though performance numerically declines with speed](audio-only-comprehension-preserved-up-to-2-5x.md) — the general claim this finding bears on, with the studies behind it
 - [Slow video presentation speed reduces self-rated mental effort for medium and high complexity basketball tactical content, with no significant difference for low complexity content](slow-speed-reduces-mental-effort-medium-high-complexity.md) — related
 - [Slow video presentation speed produces more efficient learning (game performance per unit mental effort) for medium and high complexity content, with no difference for low complexity content](slow-speed-learning-efficiency-complexity-interaction.md) — related
 - [The speed × content complexity interaction is significant for all three outcome measures (mental effort, game performance, learning efficiency)](speed-complexity-interaction-omnibus.md) — related

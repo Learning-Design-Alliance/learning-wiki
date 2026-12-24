@@ -41,6 +41,20 @@ Randomized controlled pilot study of 100 pediatric interns at an academic teachi
 
 > "the situational simulation with CBL group resulted in a significant improvement in clinical performance scores: hands-on CPR (79.56 ± 6.04 vs. 94.20 ± 4.17) and bag-valve-mask ventilation (81.14 ± 6.33 vs. 93.47 ± 3.57) (P < 0.05)"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does combining cases with simulated practice build clinical skill better than conventional teaching?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Zhang Li-dan 2026](https://doi.org/10.1186/s12909-026-09050-9) | q3 · causal · r2 | i? | this claim |
+| [Liao Xiaoyu 2026](https://doi.org/10.1002/nop2.71008) | q2 · causal · r1 | i3 | [Nursing interns receiving CBL combined with scenario simulation had higher post-internship](cbl-ss-higher-clinical-skills-nursing-interns.md) (supports) |
+| [Rao Lijia 2026](https://doi.org/10.1186/s12909-026-08937-x) | q3 · causal · r1 | i? | [A hybrid CBL-SST-simulator model produces significantly higher doctor-patient communicatio](hybrid-cbl-sst-higher-segue-communication-than-lbl.md) (supports) |
+| [Baxmann Martin 2024](https://doi.org/10.1186/s12909-024-06425-8) | q2 · review · r3 | i? | [Scenario simulation combined with case teaching improved doctor-patient communication skil](scenario-simulation-improves-doctor-patient-communication.md) (supports) |
+| [Yang et al. 2018](https://doi.org/10.5430/ijhe.v7n1p10) | q2 · causal · r1 | i? | [Integrated simulation-and-clinical-practice teaching produced no statistically significant](integrated-simulation-clinical-practice-no-score-difference.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

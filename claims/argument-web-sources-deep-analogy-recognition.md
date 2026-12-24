@@ -46,11 +46,9 @@ Planned comparison on the Poll Tax scenario in Experiment 1: "the students who w
 
 ## Related Claims
 - [Argument writing tasks produce better understanding of multi-source web text than narrative or essay writing on transformed sentences, inference verification, and critical analogy measures](argument-writing-better-understanding-than-narrative-essay.md) — a broader claim this one bears on
-- [Argument writing tasks produce better understanding of electronic text than narrative or essay writing](argument-writing-task-better-understanding-electronic-text.md) — a broader claim this one bears on
 - [Students tend to focus on a problem's surface structure, blocking transfer of a known solution to a new scenario](surface-structure-blocks-analogical-transfer.md) — a broader claim this one bears on
 - [Writing from multiple web sources produced more transformed and causal essays than writing from a textbook chapter (Experiment 1)](multiple-web-sources-transformed-causal-essays.md) — related
-- [Argument-condition readers show a second phase of selective re-reading of inference-relevant sentences](argument-second-phase-selective-rereading.md) — related
+- [Argument-condition readers show a second phase of selective re-reading of inference-relevant sentences](eyetracking-argument-selective-rereading.md) — related
 - [The argument-writing advantage persisted when the single source text was itself an argument (Experiment 2)](argument-advantage-single-argument-source.md) — related
 - [Argument instruction improved inference verification performance, especially when students read from web sources (Experiment 1)](argument-web-sources-inference-verification.md) — related
 - [Argument writing produced more transformed and more causal essays than narrative or summary writing (Experiment 1)](argument-writing-transformed-causal-essays.md) — related
-- [Eyetracking pilot: argument-condition readers showed a second reading phase and spent more total time on inference-relevant sentences](eyetracking-argument-selective-rereading.md) — related

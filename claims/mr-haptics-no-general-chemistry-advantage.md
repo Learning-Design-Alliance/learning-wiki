@@ -1,7 +1,7 @@
 ---
 type: claim
-title: High-embodied haptic and keyboard conditions showed equivalent posttest general chemistry knowledge in an RCT
-description: High-embodied haptic and keyboard conditions showed equivalent posttest general chemistry knowledge in an RCT
+title: "In a randomised study of 136 undergraduates, a mixed-reality haptic burette condition and a keyboard condition did not differ significantly in posttest general chemistry knowledge"
+description: "In a randomised study of 136 undergraduates, a mixed-reality haptic burette condition and a keyboard condition did not differ significantly in posttest general chemistry knowledge"
 id: mr-haptics-no-general-chemistry-advantage
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: "?"
 ---
 
-# High-embodied haptic and keyboard conditions showed equivalent posttest general chemistry knowledge in an RCT
+# In a randomised study of 136 undergraduates, a mixed-reality haptic burette condition and a keyboard condition did not differ significantly in posttest general chemistry knowledge
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
@@ -41,8 +41,9 @@ Multiple linear regression in the RCT (136 undergraduates randomly assigned to k
 
 ## Discussion
 
-
 ## Related Claims
+
+- [High-level embodied learning has a greater effect than low-level embodied learning](embodied-learning-level-moderator.md) — the general claim this finding bears on, with the studies behind it
 - [Science identity and efficacy interacted with condition: haptic-group participants with higher identity/efficacy retained more chemistry knowledge](ati-science-identity-efficacy-haptic.md) — related
 - [Both conditions significantly preferred the 3D-printed haptic burette interface over the keyboard](device-preference-3d-printed-burette.md) — related
 - [Verbal idea-unit recall did not differ between the haptic and keyboard conditions](idea-units-no-condition-difference.md) — related

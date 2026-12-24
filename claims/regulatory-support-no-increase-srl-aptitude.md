@@ -46,6 +46,12 @@ SRL aptitude was measured with a Portuguese MSLQ translation (Cronbach alpha 0.8
 Problems in the article itself, found on checking this page against it: Described as a randomised controlled trial of students, but the method says each whole course was one condition; the sample is given as 71 while Table 3's group sizes sum to 72.
 
 ## Related Claims
+
+- [Extended SRL training programs enhance university students' academic performance, self-reported SRL strategies, and motivation (overall g = .38)](srl-training-university-students-overall-g38.md) — the general claim this finding bears on, with the studies behind it
+
+- [Self-regulated learning (SRL) interventions have medium-sized positive effects on both SRL activity and achievement in higher education](srl-interventions-improve-activity-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — the general claim this finding bears on, with the studies behind it
 - [Programming students who receive computational regulatory scaffolding achieve higher course grades than students who receive no regulatory support](regulatory-scaffolding-higher-programming-course-grades.md) — related
 - [Personalized SRL email interventions produced higher self-reported self-regulation after a MOOC than control, while the general intervention did not](personalized-srl-interventions-raised-srl-scores-mooc.md) — reports the opposite
 - [A daily learning diary alone (Group D) did not produce statistically significant pre-post gains on any measured outcome in an online mathematics preparation course](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) — related

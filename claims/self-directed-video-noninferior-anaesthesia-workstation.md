@@ -62,8 +62,11 @@ Noninferiority test of the primary outcome in the randomised trial: the success-
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-regulated versus instructor-guided feedback in competency-based simulation shows a negligible, non-significant pooled difference](self-regulated-vs-instructor-feedback-negligible.md) — the general claim this finding bears on, with the studies behind it
+
+- [Meta-analysis of seven dental-education trials finds psychomotor skills scores significantly improved following video demonstrations compared to live demonstrations (Cohen's d = 0.68), with high heterogeneity driven by one study](video-demonstration-psychomotor-skills-dental-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 - [Participants in the instructor-led group asked far more post-training questions than participants in the self-directed group](post-training-questions-instructor-led-higher.md) — related
 - [Video-supported self-directed learning was feasible across professions, education levels, and experience levels in anaesthesia](self-directed-video-feasible-interprofessional.md) — related
 - [Majorities in both arms preferred traditional teacher-led workshops over the self-directed video format, with the instructor-led arm preferring it more](learners-prefer-traditional-instructor-led-workshop.md) — related

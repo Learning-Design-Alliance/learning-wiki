@@ -43,8 +43,11 @@ Observational analysis of TA grades for first and second video submissions, give
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students' argumentative essay quality improves substantially from initial to revised drafts regardless of feedback source](essay-quality-improves-from-initial-to-revised.md) — the general claim this finding bears on, with the studies behind it
+
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — the general claim this finding bears on, with the studies behind it
 - [Peer reviewers gave inflated grades when they recognized the grade as final, which the authors take as a sign that peer assessment needs training and a clear rubric](peer-grade-inflation-final-assessment-video-project.md) — related
 - [After expert regrading, the quality of student work rapidly improved after the first project and continued improving through the last class project](rapid-improvement-after-first-project.md) — a broader claim this one bears on
 - [In a case analysis, probing instructor feedback with required revise-and-resubmit moved one teacher candidate toward citing student evidence, though his progress was not linear and another candidate improved on some criteria but not others](probing-feedback-revise-resubmit-evidence.md) — a broader claim this one bears on

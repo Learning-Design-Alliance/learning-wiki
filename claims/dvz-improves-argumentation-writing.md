@@ -68,5 +68,7 @@ Problems in the article itself, found on checking this page against it: The ques
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — the general claim this finding bears on, with the studies behind it
 - [Students' perceptions of debating via Zoom did not differ significantly by specialization or grade](dvz-attitudes-null-moderators.md) — related
 - [After debating via Zoom, secondary students outscored non-randomised comparison classes on every tested critical thinking dimension](dvz-improves-critical-thinking-post-test.md) — related

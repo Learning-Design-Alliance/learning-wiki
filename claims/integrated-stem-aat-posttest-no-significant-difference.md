@@ -45,6 +45,12 @@ Quasi-experimental pre-test–post-test control-group study of 44 6th graders (2
 Problems in the article itself, found on checking this page against it: Table 9 cannot be right: t = 4.095 with 21 df is printed as p = 0.124 (it is below .001), and its delayed-test means (10.25, 12.86) differ from Table 8 (9.50, 11.86).
 
 ## Related Claims
+
+- [An article on STEAM teaching cites, through another paper, a meta-analysis of 30 studies (Hartzler, 2000) as evidence that integrated instruction raises student achievement, and gives no effect size](hartzler-2000-meta-analysis-integrated-instruction-achievement.md) — the general claim this finding bears on, with the studies behind it
+
+- [Teaching with STEM practices raised academic achievement compared with traditional teaching in a meta-analysis (mean effect 0.44), with results varying widely between studies](stem-practices-moderate-academic-achievement-effect.md) — the general claim this finding bears on, with the studies behind it
+
+- [Integrated instruction significantly improves content knowledge of taught science and social studies material (g = 0.89), but not on standardized knowledge measures](integrated-instruction-content-knowledge-g-089.md) — the general claim this finding bears on, with the studies behind it
 - [Integrated STEM education and constructivist teaching did not differ significantly on one-year academic achievement permanence, with higher means in the STEM group](integrated-stem-aat-permanence-no-significant-difference.md) — related
 - [Technology-supported teaching of global-education attainments produced higher post-test academic achievement than teacher-centered direct instruction in 6th-grade social studies](technology-supported-global-education-higher-posttest-achievement.md) — related
 - [A combination of learning approaches can significantly improve students' STEM learning and performance](combination-approach-improves-stem-learning.md) — related

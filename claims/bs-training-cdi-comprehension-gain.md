@@ -43,8 +43,9 @@ Randomized controlled trial in Khayelitsha; 91 dyads randomized (49 intervention
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Caregiver-directed shared book-reading interventions have a small positive effect on child receptive language (d=0.26)](book-sharing-receptive-language-small-effect.md) — the general claim this finding bears on, with the studies behind it
 - [After dialogic book-sharing training, carers reported significantly greater gains in their infants' expressive vocabulary (words understood and vocalized) than carers given no intervention](bs-training-cdi-expressive-gain.md) — related
 - [Dialogic book-sharing training improved child language, with receptive gains at post-test and expressive gains persisting at 6-month follow-up](bebs-child-language-gains.md) — related
 - [On a direct child comprehension measure, the training benefit was not quite significant by ANCOVA but a gain-score comparison showed a significant medium-sized benefit](bs-training-direct-comprehension-mixed.md) — related

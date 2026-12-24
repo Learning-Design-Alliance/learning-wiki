@@ -65,9 +65,9 @@ Randomized control trial with 496 consented Cohort 1 students (245 MCLP, 251 con
 
 ## Discussion
 
-
-
 ## Related Claims
+
+- [Randomized trials of tutoring programs yield a pooled effect of 0.42 SD on student achievement across the full meta-analytic sample](tutoring-pooled-effect-042sd-full-sample.md) — the general claim this finding bears on, with the studies behind it
 
 - [Assigning elementary schools to Open Court Reading (Imagine It!) made no reliable difference to reading scores compared with schools' usual reading curricula in either year of a 49-school randomised trial](ocr-scale-up-no-significant-overall-reading-impact.md) — related
 - [Two years of the SPARK tutoring and family engagement program made no reliable difference to K-2 students' school attendance in a randomised trial in six Milwaukee schools](spark-no-attendance-impact.md) — related

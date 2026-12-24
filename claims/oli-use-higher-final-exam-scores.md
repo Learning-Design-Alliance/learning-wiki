@@ -48,5 +48,5 @@ Quasi-experimental comparison of final-exam scores between self-selected MOOC-on
 - [OLI has mixed effects on academic achievement among postsecondary students](oli-mixed-effects-academic-achievement.md) — related
 - [KSX participants score higher on the MOOC final exam (M = 25.33 vs 24.26), an effect persisting after matching](ksx-participation-higher-exam-grades.md) — related
 - [Students who engaged with RiPPLE scored significantly higher on the midterm exam than non-users, with a medium effect size after propensity score matching](ripple-midterm-learning-gains-psm.md) — related
-- [KSX participation is associated with substantially higher MOOC completion rates (64.9% vs 6.4%), persisting after propensity score matching](ksx-participation-higher-mooc-completion.md) — related
+- [In one management MOOC, students who chose to join the KSX completed far more often than others (64.9% against 6.4%), a gap that may reflect who joined](ksx-participation-higher-mooc-completion.md) — related
 - [Engagement remained a significant predictor of final exam scores after adjusting for prior performance, with an adjusted difference corresponding to Cohen's d of approximately 0.81](ancova-engagement-final-exam-adjusted.md) — related

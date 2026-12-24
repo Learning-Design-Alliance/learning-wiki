@@ -65,6 +65,8 @@ Second-hand citation reported in the introduction of Kang and Yu's own quasi-exp
 Problems in the article itself, found on checking this page against it: Performance skill and team communication items are described as scored 0 to 2, but the printed second-simulation means are 2.59 and 2.71, above that maximum; the scale or the means are misreported.
 
 ## Related Claims
+
+- [RCDP trainees report higher satisfaction with debriefing and reflection, driving a higher overall SSE score, while confidence in independent operation does not differ](rcdp-higher-debriefing-reflection-satisfaction.md) — the general claim this finding bears on, with the studies behind it
 - [Nursing students given RCDP ACLS simulation with standardized prebriefing and video-based formative feedback reported larger ACLS self-efficacy gains than a non-randomised group given traditional simulation](rcdp-acls-simulation-greater-self-efficacy-gains.md) — related
 - [Most SOM-PBL students report high satisfaction, but about one-third report the method imposed additional cognitive load](som-pbl-satisfaction-and-cognitive-load.md) — related
 - [Metacognitive regulation of learning imposes additional cognitive load (metacognitive load) on top of the load of actual learning](metacognitive-load-additional-load.md) — related

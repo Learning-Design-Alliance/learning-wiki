@@ -43,8 +43,9 @@ Meta-analysis of k = 84 effect sizes from 20 studies (N = 2,828 learners) using 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback on student writing produces moderate gains in writing development compared with control groups, though not among L1-English writers](feedback-results-in-writing-development-gains.md) — the general claim this finding bears on, with the studies behind it
 - [AWE shows moderate positive effects on overall writing performance, with effect sizes ranging from g = 0.39 to g = 0.67 across meta-analyses](awe-moderate-positive-effects-writing-performance.md) — possibly the same claim (merge candidate)
 - [AWE feedback has limited depth and questionable accuracy for evaluating complex writing aspects](awe-limited-feedback-depth-accuracy-complex-writing.md) — related
 - [A review of 50 studies reports that AWE tools can improve the organization and overall quality of writing and encourage self-directed learning](awe-enhance-organization-quality-self-directed-learning.md) — related

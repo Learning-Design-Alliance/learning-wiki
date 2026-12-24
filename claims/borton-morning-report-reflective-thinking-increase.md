@@ -46,6 +46,8 @@ Repeated-measures ANOVA across four assessments in the overall cohort of 72 trai
 Problems in the article itself, found on checking this page against it: Table 2's totals do not equal the sums of their subscales (reflective thinking at T4 34.25 against a sum of 32.29; PSI at T4 67.27 against 63.63), and the text says habitual action changed least although its printed effect (0.289) is second largest and understanding's (0.166) is smallest.
 
 ## Related Claims
+
+- [In one nursing education study, students' written reflections gained depth over time as they came to merge observation with evaluation](reflection-deepens-over-time-schmidt-brown.md) — the general claim this finding bears on, with the studies behind it
 - [Self-rated Problem-Solving Inventory scores decreased significantly across four assessment points after integrating Borton's reflective model into routine morning reports, in one single-group pre-post study](borton-morning-report-psi-decrease.md) — related
 - [Outcomes were stable across baseline, observation and conventional morning report phases, with significant changes appearing only after the reflection-based phase](temporal-pattern-change-only-after-reflection-phase.md) — related
 - [Self-reported reflective thinking changed in all four Kember domains in one group with no comparison group: Understanding, Reflection and Critical Reflection rose, and Habitual Action fell](domain-specific-reflective-thinking-changes.md) — a narrower finding that bears on this claim

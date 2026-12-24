@@ -40,7 +40,7 @@ The review recommends that improving PA outcomes in ALCs "may require the implem
 
 - [Effects of ALCs on physical activity are mixed, with some studies showing lower PA in ALCs than traditional classrooms](../claims/alc-mixed-physical-activity.md) [~W]
 - [Active Learning Classrooms predominantly reduce sitting time and increase standing time in children and adolescents](../claims/alc-reduce-sitting-increase-standing.md) [+W]
-- [Learning Space Redesign Alone Insufficient](../claims/learning-space-redesign-alone-insufficient.md) [+W]
+- [In one Australian secondary school, two of three mathematics classes taught in redesigned rooms outperformed matched classes and the third did not, a difference the authors link to how far teachers changed their teaching](../claims/learning-space-redesign-alone-insufficient.md) [+W]
 - [Teachers in ALCs use more student-centred and collaborative pedagogies than in traditional classrooms](../claims/alc-student-centred-pedagogy.md) [+W]
 - [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](../claims/classroom-physical-activity-improves-attention.md) [+M]
 

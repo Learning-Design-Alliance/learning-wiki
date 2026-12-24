@@ -86,6 +86,13 @@ Ask for three facts when the brief omits them: **what the event is for** (skill 
 | The goal is evidence of `skill` gain for assessment | Add an individual task after the event; do not rely on self-report or the demo | [Self-reported gains](../claims/hackathon-self-reported-gains-and-adoption.md) [+W]; [Skill gains hard to verify](../claims/game-jams-develop-4c-skills.md) [+M] |
 | Many teams, so report-outs would run long | Use short parallel demos, posters or recorded demos, with peer review by rubric | untested proposal |
 
+## The evidence by question
+
+Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
+
+- *Do people come away from a hackathon, game jam or similar short team event with more knowledge, skill or confidence?* [Hackathon participants reported increases in understanding, interest, skills, and confidence, and most expected to apply what they learned within the following year](../claims/hackathon-self-reported-gains-and-adoption.md) [+W]
+- *Do teams in short, intensive projects run into difficulties that hamper their work together?* [Teams in one two-day hackathon faced cognitive, motivational, emotional, behavioral and external challenges that hampered teamwork](../claims/hackathon-teamwork-challenges-sixteen-general-seven-types.md) [-W]
+
 ## Elements and limits
 
 [Problem Scenario](../elements/problem-scenario.md), [Guided Practice](../elements/guided-practice.md), [Peer Collaboration](../elements/peer-collaboration.md), [Performance-Based Assessment](../elements/performance-based-assessment.md), [Peer Review](../elements/peer-review.md), [Debrief](../elements/debrief.md), [Collaborative Problem-Solving](../elements/collaborative-problem-solving.md) and [Team-Based Inquiry](../elements/team-based-inquiry.md). Principles the pattern draws on: [Skills Sprint](../principles/skills-sprint.md), [Debriefing](../principles/debriefing.md), [Cooperative Learning](../principles/cooperative-learning.md) and [Collaborative Learning](../principles/collaborative-learning.md).

@@ -60,6 +60,19 @@ Meta-analytic moderator analysis of treatment duration; the review reports benef
 
 > "Testing benefits systematically increase from single class treatment ( g = 0.385), treatment lasting less than a semester ( g = 0.521), treatment lasting a whole semester ( g = 0.547), to that lasting longer than a semester ( g = 0.624)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do questions answered before class raise later scores?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 quant-synthesis, 1 causal, 1 associational), `q2`–`q4`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Yang 2020](https://doi.org/10.1037/bul0000309) | q4 · quant-synthesis · r? | i0; i1 | this claim |
+| [Pape-Lindstrom 2018](https://doi.org/10.1187/cbe.17-08-0160) | q2 · causal · r2 | i? | [Students in terms with online, open-book preclass reading quizzes earned 4.9% more exam po](reading-quizzes-raise-community-college-exam-scores.md) (supports) |
+| [Torstein Låg 2019](https://doi.org/10.1177/2332858419870489) | q3 · quant-synthesis · r3 | i? | [Testing student preparation is associated with slightly higher learning gains in flipped c](test-of-preparation-moderates-flipped-learning.md) (supports) |
+| [Woodbury J 2024](https://doi.org/10.1187/cbe.24-02-0090) | q2 · associational · r2 | i? | [In a team-based biochemistry course, average iRAT score, used as a proxy for preclass prep](irat-preparation-predicts-exam-performance.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 ## Related Claims

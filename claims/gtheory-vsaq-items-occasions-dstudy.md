@@ -44,8 +44,9 @@ Generalizability theory decision study of the P×I×O design from the two ten-it
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Alpha of knowledge tests is substantially related to the number of items in the test](knowledge-test-alpha-test-length.md) — the general claim this finding bears on, with the studies behind it
 - [In the generalizability study, students (16.47%) and residual error (55.38%) dominate score variance, with items at 9.98% and occasions at 2.10%](gtheory-variance-components-pio-vsaq.md) — related
 - [Student self-marking of ISF-VSAQ answers shows excellent inter-rater reliability with teacher ratings (rs = 0.87–0.98 per item; overall r = 0.97)](isf-vsaq-self-marking-teacher-reliability.md) — related
 - [Over 80% of students agreed ISF-VSAQs improve knowledge review, problem analysis, feedback quality, and electronic usability; perception questionnaire reliability was α = 0.90](isf-vsaq-positive-student-perceptions.md) — related

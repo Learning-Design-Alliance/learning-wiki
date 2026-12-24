@@ -113,6 +113,26 @@
         [
           "retrieval-practice-effects-more-robust-when-initial-retrieval-success-exceeds-75-percent",
           "~"
+        ],
+        [
+          "testing-with-feedback-enhances-recall-over-restudy",
+          "+"
+        ],
+        [
+          "no-testing-advantage-24h-all-trials",
+          "-"
+        ],
+        [
+          "post-testing-effect-dna-course-latimier",
+          "+"
+        ],
+        [
+          "restudy-beat-retrieval-with-memory-ratings-spaced-practice",
+          "-"
+        ],
+        [
+          "recall-no-superiority-vocabulary-learning-thorndike",
+          "~"
         ]
       ]
     },
@@ -155,6 +175,82 @@
         [
           "format-consistency-moderates-classroom-testing-effect",
           "~"
+        ],
+        [
+          "low-stakes-quizzes-associated-with-class-performance",
+          "+"
+        ],
+        [
+          "classroom-quizzing-boosts-unit-exams",
+          "+"
+        ],
+        [
+          "testing-benefits-extend-to-classroom",
+          "+"
+        ],
+        [
+          "testing-effect-endodontics-final-exam",
+          "+"
+        ],
+        [
+          "repeated-testing-improves-re-c-achievement-blended",
+          "+"
+        ],
+        [
+          "repeated-review-raises-exam-scores-letter-grade",
+          "+"
+        ],
+        [
+          "quizzes-associated-with-increased-odds-of-passing",
+          "+"
+        ],
+        [
+          "daily-assessments-improved-final-exam-topics",
+          "~"
+        ],
+        [
+          "interim-assessment-raises-formal-examination-score",
+          "+"
+        ],
+        [
+          "responders-higher-raw-summative-scores",
+          "+"
+        ],
+        [
+          "quiz-completion-count-not-associated-outcomes",
+          "-"
+        ],
+        [
+          "retrieval-practice-review-50-classroom-experiments",
+          "+"
+        ],
+        [
+          "quizzes-improve-exam-performance-behavior-analytic-replication",
+          "+"
+        ],
+        [
+          "kahoot-testing-effect-higher-exam-scores",
+          "+"
+        ],
+        [
+          "testing-effect-persists-without-immediate-feedback",
+          "+"
+        ],
+        [
+          "practice-test-frequency-predicts-exam-performance",
+          "+"
+        ],
+        [
+          "measured-self-testing-predicts-course-score",
+          "+"
+        ],
+        [
+          "tel-mcq-no-effect-basic-science-neuroanesthesia",
+          "-"
+        ],
+        [
+          "arps-no-significant-itt-late-effect-mooc",
+          "-"
         ]
       ]
     },
@@ -217,6 +313,42 @@
         [
           "mc-testing-effect-and-net-harm-boundary",
           "+"
+        ],
+        [
+          "feedback-reduces-lure-production",
+          "+"
+        ],
+        [
+          "corrective-feedback-beats-second-guess-children-errors",
+          "+"
+        ],
+        [
+          "feedback-retrieval-outperforms-restudy-and-nrp",
+          "+"
+        ],
+        [
+          "quiz-feedback-improved-exam-item-performance",
+          "+"
+        ],
+        [
+          "exp1-feedback-removal-lowers-congruent-recognition",
+          "~"
+        ],
+        [
+          "feedback-benefits-sa-tests-not-mc-tests",
+          "~"
+        ],
+        [
+          "skipping-feedback-fixed-time-improves-recall",
+          "~"
+        ],
+        [
+          "feedback-no-added-benefit-mc-advantage-persists",
+          "-"
+        ],
+        [
+          "lecture-testing-effect-30-day-retention",
+          "-"
         ]
       ]
     },
@@ -266,6 +398,34 @@
         ],
         [
           "feedback-determines-whether-short-answer-retrieval-outperforms-multiple-choice",
+          "~"
+        ],
+        [
+          "no-format-effect-experiments-1-2",
+          "+"
+        ],
+        [
+          "no-practice-format-effect-on-retention-vsaq-mcq",
+          "+"
+        ],
+        [
+          "vsaq-practice-effects-mixed-inconclusive",
+          "+"
+        ],
+        [
+          "no-posttest-differences-between-practice-conditions",
+          "+"
+        ],
+        [
+          "short-answer-quizzing-beats-multiple-choice-in-course",
+          "~"
+        ],
+        [
+          "exp1-mc-test-beats-sa-test-without-feedback",
+          "~"
+        ],
+        [
+          "exp2-feedback-sa-test-best-final-retention",
           "~"
         ]
       ]

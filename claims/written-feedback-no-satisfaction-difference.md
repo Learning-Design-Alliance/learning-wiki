@@ -43,8 +43,9 @@ Primary-outcome analysis of the randomised trial comparing intervention and cont
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback based on intraoperative surgical performance improves surgical performance across live and simulated procedures](intraoperative-feedback-improves-surgical-performance.md) — the general claim this finding bears on, with the studies behind it
 - [A semester of multisource feedback improved patient-rated compliance intent in medical students](msf-improves-compliance-intent-medical-students.md) — related
 - [A semester of multisource feedback in simulated student-led consultations improved patient-rated rapport in medical students](msf-improves-patient-rated-rapport-medical-students.md) — related
 - [Additional written patient-satisfaction feedback with guided self-reflection improved tutor-rated patient-centeredness compared with multisource feedback alone](written-patient-feedback-improves-patient-centeredness.md) — related

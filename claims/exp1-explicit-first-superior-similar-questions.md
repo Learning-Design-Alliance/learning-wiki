@@ -43,8 +43,9 @@ Randomised controlled experiment with 64 Year 5 students randomly assigned to le
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PS-I effects vary by grade level: slightly negative for 2nd–5th graders (g = −0.09) and positive for older groups, though not rising steadily](psi-effect-increases-with-grade-level.md) — the general claim this finding bears on, with the studies behind it
 - [Experiment 2: with element interactivity increased, explicit instruction first was superior on both similar and transfer questions](exp2-explicit-first-superior-similar-and-transfer.md) — related
 - [Experiment 1: no significant difference between sequences on transfer post-test questions](exp1-no-difference-transfer-questions.md) — related
 - [Receiving instruction before problem solving improves procedural fluency more than problem solving before instruction when both phases are otherwise identical](instruction-first-better-procedural-fluency.md) — related

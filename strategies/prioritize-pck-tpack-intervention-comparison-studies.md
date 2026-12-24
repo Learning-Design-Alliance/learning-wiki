@@ -38,7 +38,7 @@ Based on its mapping, the review recommends that future studies investigate PCK 
 
 ## Claims
 
-- [Integrating pedagogical/psychological knowledge with PCK in instruction showed positive effects on teacher training outcomes](../claims/integrated-ppk-pck-instruction-positive-effects.md) [+W]
+- [A review reports one experiment with 60 mathematics students in which teaching pedagogical and psychological knowledge together with pedagogical content knowledge led to wider use of the former than teaching them separately](../claims/integrated-ppk-pck-instruction-positive-effects.md) [+W]
 - [Secondary mathematics teachers with thorough mathematics training outperformed teachers from other schools in both PCK and CK](../claims/math-trained-teachers-outperformed-in-pck-and-ck.md) [+W]
 - [Student teachers showed weak mathematics PCK at entry but substantial development across all MPCK areas after a pedagogy course](../claims/pedagogy-course-improved-mpck-student-teachers.md) [+W]
 - [Grade-one teachers' knowledge of students' problem-solving correlated meaningfully with student performance](../claims/teacher-pck-correlated-with-student-performance-arithmetic.md) [+W]

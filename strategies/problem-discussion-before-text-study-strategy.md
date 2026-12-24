@@ -17,7 +17,7 @@ sources:
 # Discuss a relevant problem in a small group before individual study of the related text
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (5 for, 2 against) · 2 studies (2 causal), `q3` · 0 of 2 report an effect size · 7 claims rest on one study
+> **Evidence** · 6 claims (4 for, 2 against) · 2 studies (2 causal), `q3` · 0 of 2 report an effect size · 6 claims rest on one study
 
 ## Description
 Before students study an expository text, have small tutorial groups briefly define a relevant problem and brainstorm possible explanations for about 30 minutes, with a chairperson summarizing ideas and noting statements on a flip-chart or blackboard, while giving no clues about correctness. The article's trial showed this procedure produced significantly better free recall of the subsequent text than discussing an unrelated problem, consistent with elaboration-based integration of new information into existing knowledge.
@@ -44,8 +44,7 @@ Before students study an expository text, have small tutorial groups briefly def
 ## Claims
 
 - [Problem-based discussion of a relevant problem prior to studying a text increases accurate free recall of that text among first-year medical students](../claims/pbl-discussion-prior-to-text-increases-free-recall.md) [+W]
-- [Analyzing a problem before reading facilitates overall free recall of a relevant expository text](../claims/exp2-problem-analysis-total-recall-gain.md) [+W]
-- [Analyzing a problem before reading facilitates subsequent recall of a relevant text for both novices and experts](../claims/problem-analysis-facilitates-text-recall.md) [+W]
+- [Analyzing a problem before reading facilitates overall free recall of a relevant expository text](../claims/problem-analysis-facilitates-text-recall.md) [+W]
 - [Small-group discussion of a problem activates relevant prior knowledge, more than doubling free recall of propositions about the underlying process](../claims/problem-analysis-activates-prior-knowledge.md) [+W]
 - [Problem analysis through small-group discussion particularly stimulates the production of explanatory propositions, via a significant treatment-by-proposition-type interaction](../claims/problem-analysis-favors-explanatory-propositions.md) [+W]
 - [Problem-based discussion prior to immediate text study does not increase the number of inferences produced in free recall](../claims/pbl-discussion-no-increase-in-immediate-inferences.md) [-W]

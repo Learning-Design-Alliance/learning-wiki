@@ -43,8 +43,9 @@ Hierarchical regression in the randomized field experiment (N = 212): the intera
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-talk interventions improve performance on tasks, mostly in sport, by a medium amount on average](self-talk-improves-learning-and-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Effort self-talk, compared to ability self-talk, benefited the mathematics performance of children with negative competence beliefs](effort-over-ability-self-talk-negative-beliefs.md) — related
 - [Effort self-talk, compared to no self-talk, benefited the mathematics performance of children with negative competence beliefs](effort-self-talk-benefits-negative-competence-beliefs-math.md) — related
 - [The effort versus no self-talk contrast improved mathematics performance overall, via within-person improvement in the effort condition only](effort-self-talk-main-effect-math-performance.md) — related

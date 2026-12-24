@@ -43,8 +43,9 @@ Qualitative thematic analysis of reflective narratives from participants in the 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students reported difficulties with time management, material access, and indecision over subject and material selection during SGLM](sglm-difficulties-time-material-indecision.md) — the general claim this finding bears on, with the studies behind it
 - [Peer leaders attribute critical thinking change to interacting with others, utilizing different approaches to learning, and problem solving](peer-leaders-attributed-ct-factors-three-themes.md) — related
 - [Fourteen shared competency themes emerge from analysis of formal and informal learning goals](fourteen-learning-goal-themes-astro.md) — related
 - [Utility-value reflection prompts elicited themes spanning utility, intrinsic, and attainment value](uvr-prompts-elicited-multiple-task-value-components.md) — related

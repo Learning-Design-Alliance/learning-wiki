@@ -41,6 +41,26 @@ Random-effects pairwise meta-analysis of 109 independent samples from 111 includ
 
 > "This analysis revealed an overall moderate effect size of d = 0.50 (95% CI = 0.40, 0.60) [46], where higher scores denoted higher empathy levels."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does training designed to build empathy raise empathy scores compared with no such training?* This table gathers the studies behind this claim and the 10 narrower claims that bear on it: **11 distinct studies** (5 review, 4 causal, 2 quant-synthesis), `q2`–`q3`, 2 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Ngo Hazel 2025](https://doi.org/10.1186/s12909-025-07917-x) | q3 · quant-synthesis · r3 | i2 | this claim |
+| [Paulus 2022](https://doi.org/10.5116/ijme.61d4.4216) | q3 · quant-synthesis · r1 | i2 | [Empathy training produces a moderate overall improvement in empathy among health care prof](empathy-training-moderate-overall-effect.md) (supports) |
+| [Bas-Sarmiento 2020](https://doi.org/10.1016/j.nepr.2020.102739) | q2 · review · r2 | i? | [About two-thirds of empathy training studies demonstrate statistically significant empathy](two-thirds-empathy-interventions-significant-improvement.md) (supports) |
+| [Patel S 2019](https://doi.org/10.1371/journal.pone.0221412) | q3 · review · r3 | i? | [Empathy and compassion training curricula for physicians and physicians-in-training improv](empathy-compassion-training-curricula-effective-75-percent.md) (supports) |
+| [Larti N 2018](https://doi.org/10.3352/jeehp.2018.15.29) | q3 · causal · r2 | i? | [A 12-hour empathy training program with role-playing raises the self-reported empathy of o](role-playing-empathy-training-raises-or-nursing-student-empathy.md) (supports) |
+| [Pilnick Alison 2018](https://doi.org/10.1186/s12909-018-1381-1) | q2 · review · r3 | i? | [Role play in CST is reported to increase empathy and provide safe practice, but students n](role-play-benefits-and-artificiality-cst.md) (qualifies) |
+| [Howick et al. 2023](https://doi.org/10.1186/s12909-023-04165-9) | q2 · review · r3 | i? | [Medical students report that formal empathy teaching, role models and encouragement can ea](bidirectional-empathy-influences.md) (qualifies) |
+| [Zagalo Daniela Mariana 2026](https://doi.org/10.1186/s12909-026-09059-0) | q2 · review · r2 | i? | [Empathy and communication interventions show short-term gains but evidence on persistence ](soft-skills-intervention-gains-not-sustained.md) (qualifies) |
+| [Kim 2020](https://doi.org/10.1080/10872981.2020.1742965) | q2 · causal · r1 | i? | [Overall empathy scores of pre-clinical medical students did not change significantly after](pbl-empathy-course-no-overall-change.md) (counts against) |
+| [Kral 2018](https://doi.org/10.1038/s41539-018-0029-6) | q3 · causal · r2 | i? | [Playing the empathy training game Crystals of Kaydor produced no greater improvement in ad](crystals-no-group-difference-empathic-accuracy-change.md) (counts against) |
+| [Tay GWN 2025](https://doi.org/10.1080/10872981.2025.2542809) | q2 · causal · r1 | i? | [Empathy scores on the Jefferson Scale for Empathy did not significantly change from pre-te](magic-no-empathy-change-jse.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

@@ -42,6 +42,19 @@ Pooled short-term findings from six randomized trials, one at each of six US com
 
 > "On average, these programs produced no impact on persistence, a half-credit impact on credits earned in the targeted subject (English or mathematics), no impact on credits outside that subject, and a half-credit effect on total credits earned."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students who take linked courses as a group earn more credits, stay enrolled and get better grades than students who take the courses separately?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **4 distinct studies** (2 quant-synthesis, 2 causal), `q2`–`q3`, 1 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Mayer 2013 | q3 · quant-synthesis · r1 | i? | this claim; [Six years after a one-semester learning community at one community college, 35.9% of stude](kingsborough-learning-communities-six-year-degree-impact.md) (qualifies) |
+| What Works Clearinghouse 2014 | q3 · quant-synthesis · r2 | i?; i0 | [Linked learning communities show no discernible effects on any of five outcome domains for](linked-learning-communities-no-discernible-effects-five-domains.md) (qualifies); [Linked learning communities produced no statistically significant or substantively importa](linked-learning-communities-academic-achievement-no-effect.md) (supports) |
+| Tampke 2013 | q2 · causal · r1 | i? | [No reliable difference in retention was detected between undecided students who took a fir](no-significant-retention-difference-interventions.md) (supports); [Undecided first-year students who took a first-year seminar, alone or with cohort-enrolled](fys-and-fys-lc-higher-good-standing-fall-to-spring.md) (qualifies); [The GPA and good-standing advantages of undecided students who took a one-semester first-y](significant-gains-vanish-fall-to-fall.md) (qualifies) |
+| [Shaffer 2015](https://doi.org/10.46504/10201507sh) | q2 · causal · r1 | i? | [Paired-course students achieved an 84% success rate in environmental science and an 84% fa](paired-course-success-and-retention-rates.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

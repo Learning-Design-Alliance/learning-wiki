@@ -63,10 +63,11 @@ Univariate ANOVAs on pre-test scores and ANCOVAs on post-test scores with pre-te
 
 ## Discussion
 
-
 ## Learner Variables
 - [Creativity](../learner-variables/creativity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [Mediated seriation teaching within computerized dynamic assessment improves seriation performance more than unmediated practice in kindergarten and Grade 1 children](mediation-cda-improves-seriation-kindergarten-grade1.md) — the general claim this finding bears on, with the studies behind it
 - [The control group showed only small significant gains in abstract and convergent thinking and non-significant changes in total EPoC and divergent thinking](control-group-small-or-null-time-effects.md) — related
 - [Dynamic assessment of creative potential could help reveal the creative potential of disadvantaged young students](da-reveals-cp-of-disadvantaged-students.md) — related

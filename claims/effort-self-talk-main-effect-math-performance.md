@@ -80,8 +80,9 @@ Same within-condition analysis in the no self-talk control condition (N = 70): p
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-talk interventions improve performance on tasks, mostly in sport, by a medium amount on average](self-talk-improves-learning-and-performance.md) — the general claim this finding bears on, with the studies behind it
 - [The ability versus no self-talk contrast showed no benefit for mathematics performance at any level of competence beliefs](ability-self-talk-no-math-benefit.md) — related
 - [Effort self-talk, compared to no self-talk, benefited the mathematics performance of children with negative competence beliefs](effort-self-talk-benefits-negative-competence-beliefs-math.md) — related
 - [Effort self-talk, compared to ability self-talk, benefited the mathematics performance of children with negative competence beliefs](effort-over-ability-self-talk-negative-beliefs.md) — related

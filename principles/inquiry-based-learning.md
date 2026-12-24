@@ -51,7 +51,7 @@ sources:
 # Inquiry-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 119 claims (69 for, 40 mixed, 10 against) · 135 studies (66 causal, 24 quant-synthesis, 13 review, 13 theoretical, 7 qualitative, 7 design, 5 associational), `q1`–`q4` · 39 of 135 report an effect size · 95 claims rest on one study
+> **Evidence** · 120 claims (70 for, 40 mixed, 10 against) · 137 studies (66 causal, 25 quant-synthesis, 14 review, 13 theoretical, 7 qualitative, 7 design, 5 associational), `q1`–`q4` · 40 of 137 report an effect size · 96 claims rest on one study
 
 ## Conditional relationship
 
@@ -141,6 +141,9 @@ Each question below links a general claim that gathers the studies behind it int
 - Should support be contingent on the learner's last response rather than fixed? [Contingent scaffolding improves learning more than fixed or absent support](../claims/contingent-scaffolding-improves-learning.md) [+M]: 31 distinct studies, mostly tutoring and feedback, few inside inquiry.
 - When should guidance be reduced as learners gain knowledge? [Worked-example guidance becomes less effective as learner expertise increases](../claims/worked-examples-less-effective-with-expertise.md) [~M]: 7 distinct studies, none an inquiry study.
 - Does arguing from evidence improve reasoning and content learning? [Argumentation improves reasoning](../claims/argumentation-improves-reasoning.md) [+M]: 7 distinct studies.
+- *Does inquiry teaching improve learners' interest, motivation and attitudes towards science?* [IBSE has a demonstrably positive impact on the affective dimensions of learning (systematic review of studies published 2015–2025)](../claims/review-ibse-positive-impact-affective-dimensions.md) [+W]
+- *Does inquiry teaching, including the 5E sequence, raise science process and thinking skills over the usual teaching?* [In a meta-analysis of six Turkish studies, students taught with the 5E learning model scored much higher on science process skills than students taught traditionally](../claims/5e-model-large-effect-science-process-skills.md) [+W]
+- *Do inquiry labs improve learning and views of experimenting over step-by-step traditional labs?* [Inquiry-based biology laboratory courses produce significantly higher learning gains than non-inquiry laboratory courses, with a mean effect size of 0.73 in controlled studies](../claims/inquiry-labs-significantly-higher-learning-gains.md) [+M]
 
 ## Further evidence, not yet read against this model
 <!-- Restored 2026-10-02 (maintainer's decision): claims this page cited before the 2026-10-02 rewrite which are not used as core evidence above. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
@@ -165,7 +168,7 @@ The heading is kept because tools look for it; new links land here unread. Re-re
 - [A class taught geometry with structured inquiry scored significantly higher on a concept test than a conventionally taught class](../claims/structured-inquiry-higher-geometry-concept-understanding.md) [+W] — attached 2026-11-01 from Salim et al. (2015), which proposed "Shift geometry teaching from teacher-centred transmission to guided student-centred reinvention of concepts"; tests this page's relationship.
 - [Physics students taught with the Inquiry Training model based on JITT show higher problem-solving ability than students taught with cooperative learning in General Physics II](../claims/it-jitt-higher-problem-solving-than-cooperative.md) [+W] — attached 2026-11-02 from Betty Turnip et al. (2016), which proposed "Design physics lectures around problem solving and investigation using an inquiry approach".
 - [Metacognition gains after inquiry learning differed across three classes: knowledge gains differed among all three, while awareness gains differed only between Group A and Groups B and C, not between B and C](../claims/inquiry-impact-inconsistent-across-groups.md) [~W] — attached 2026-11-02 from Asy’ari et al. (2019), which proposed "Emphasize declarative knowledge within inquiry learning steps to support construction of comprehensive metacognition awareness".
-- [Preschoolers in classrooms given inquiry-based science activities made more informative explorations than children in comparison classrooms](../claims/inquiry-preschool-science-informative-explorations.md) [+W] — attached 2026-11-02 from Dejonckheere et al. (2016), which proposed "Inquiry-based preschool science with probe questions and structured phases supports scientific reasoning development"; tests this page's relationship.
+- [Preschoolers in classrooms given inquiry-based science activities made more informative explorations than children in comparison classrooms](../claims/inquiry-programme-increases-informative-explorations-cvs.md) [+W] — attached 2026-11-02 from Dejonckheere et al. (2016), which proposed "Inquiry-based preschool science with probe questions and structured phases supports scientific reasoning development"; tests this page's relationship.
 - [Secondary students' self-reported interest in school science held steady in classes with inquiry-based units while it fell in their teachers' other classes, a medium-sized difference](../claims/inquiry-interventions-increase-school-science-interest.md) [+W] — attached 2026-11-03 from Patrice Potvin et al. (2017), which proposed "Embed minimal guidance within inquiry-based interventions rather than leaving students unguided".
 - [Children in two classrooms given an inquiry-based science programme made more informative explorations of specific variables after it, while those of children in two control classrooms declined](../claims/inquiry-programme-increases-informative-explorations-cvs.md) [+W] — attached 2026-11-03 from Dejonckheere et al. (2016), which proposed "Three-phase structure for inquiry-based preschool science activities".
 - [In one uncontrolled pre-post study, participant use of misconceptions associated with the magnetic pole fell from pre-test to post-test, and concepts used were oriented towards the basic concepts of magnetism after sequential inquiry-based science activities with challenging questions](../claims/sequential-inquiry-reduces-magnetic-pole-misconceptions.md) [+W] — attached 2026-11-03 from Okulu et al. (2018), which proposed "Support inquiry with dialogues and discussions among students during the activity, since an activity is just a tool that serves for the inquiries and experiences of the students."; tests this page's relationship.
@@ -331,7 +334,7 @@ An engaging investigation, an immediate conceptual gain, near transfer, far tran
 Inquiry-based learning organizes learning around questions, investigation, evidence, and explanation rather than around direct transmission alone. Learners are asked to pose or pursue questions, gather and interpret information, test ideas, and communicate what they have found. The core promise of inquiry is that learners become more active sense-makers, but strong inquiry design is not the same as leaving learners alone. It usually depends on well-scaffolded tasks, structured prompts, and explicit support for evidence use and explanation.
 
 ## Implications
-Inquiry-based learning is powerful when learners investigate genuine questions and build explanations from evidence rather than only consume finished answers. That can strengthen reasoning, ownership, and transfer [Whole-task performance improves transfer of complex skills to real-world settings.](../claims/whole-task-performance-improves-transfer.md) [+M], but only when inquiry is scaffolded enough that learners know how to search, compare, interpret, and synthesize [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M]. The central design tradeoff is openness: too little structure turns inquiry into unguided search [Worked examples reduce unnecessary search for novices.](../claims/worked-examples-reduce-novice-search.md) [~M], while too much structure collapses it back into compliance. Strong inquiry keeps the question authentic while making the investigative moves teachable.
+Inquiry-based learning is powerful when learners investigate genuine questions and build explanations from evidence rather than only consume finished answers. That can strengthen reasoning, ownership, and transfer [Whole-task performance improves transfer of complex skills to real-world settings.](../claims/whole-task-performance-improves-transfer.md) [+M], but only when inquiry is scaffolded enough that learners know how to search, compare, interpret, and synthesize [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+M]. The central design tradeoff is openness: too little structure turns inquiry into unguided search [Worked examples reduce unnecessary search for novices.](../claims/worked-examples-reduce-novice-search.md) [~M], while too much structure collapses it back into compliance. Strong inquiry keeps the question authentic while making the investigative moves teachable.
 
 ### Context
 #### Requirements
@@ -368,7 +371,7 @@ Inquiry-based learning is powerful when learners investigate genuine questions a
 
 ### Claims
 
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M] — inquiry improves when support helps learners make better investigative moves without taking over the question
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+M] — inquiry improves when support helps learners make better investigative moves without taking over the question
 - [Whole-task performance improves transfer of complex skills to real-world settings.](../claims/whole-task-performance-improves-transfer.md) [+M] — inquiry can improve transfer because learners are practicing integrated question-driven reasoning rather than isolated recall
 - [Worked examples reduce unnecessary search for novices.](../claims/worked-examples-reduce-novice-search.md) [~M] — novices often need more structure than open inquiry advocates sometimes assume because unguided search can waste effort
 -->
@@ -495,11 +498,11 @@ The pattern is most useful when the instructional goal is not just finding infor
 
 ### Claims
 #### Supporting
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+M]
 - [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~M]
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M]
 #### Contradicting
-- [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [~M]
+- [Learners new to a complex task tend to rate its load or complexity lower when they study its parts before the whole, with mixed results on tests](../claims/part-task-practice-reduces-load-for-novices.md) [~M]
 
 ## Design
 
@@ -896,12 +899,12 @@ The pattern is useful when the goal is to build conceptual understanding through
 
 ### Claims
 #### Supporting
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+M]
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S]
 - [Courses built around whole tasks with the 4C/ID model went with higher performance on average in one meta-analysis of mostly quasi-experiments, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~M]
 #### Contradicting
 
-- [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [~M]
+- [Learners new to a complex task tend to rate its load or complexity lower when they study its parts before the whole, with mixed results on tests](../claims/part-task-practice-reduces-load-for-novices.md) [~M]
 - [Enhanced discovery learning produces greater learning than other forms of instruction](../claims/enhanced-discovery-beats-other-instruction.md) [~W]
 - [Age moderates discovery-learning effects: adolescents suffer most from unassisted discovery, adults benefit most from enhanced discovery](../claims/age-moderates-discovery-effects.md) [~W]
 
@@ -1170,11 +1173,11 @@ The pattern is useful when instructors want inquiry without abandoning structure
 
 ### Claims
 #### Supporting
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+M]
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S]
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M]
 #### Contradicting
-- [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [~M]
+- [Learners new to a complex task tend to rate its load or complexity lower when they study its parts before the whole, with mixed results on tests](../claims/part-task-practice-reduces-load-for-novices.md) [~M]
 
 ## Design
 

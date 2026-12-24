@@ -44,8 +44,11 @@ A comparison of average percent correct on each section of the final exam betwee
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one classroom comparison, classes with an exam every day got better grades and lost fewer students than classes with only a few exams](frequent-exams-better-outcomes-leeming.md) — the general claim this finding bears on, with the studies behind it
+
+- [Classroom testing (quizzing) significantly boosts student academic achievement to a medium extent (g = 0.499).](classroom-quizzing-medium-effect-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [Classroom quizzing delivered by clickers, computer software, or paper improves student performance on classroom exams in middle school and college courses](classroom-quizzing-improves-exam-performance-across-grades-and-content.md) — a broader claim this one bears on
 - [Counting questions students procrastinate, practicing little until late in the semester, while counting days spreads practice across the term](counting-questions-procrastination-pattern.md) — related
 - [On the final exam, high performers had more dominant strategy–time-management links than low performers, who showed dominant catching-up, ahead-with-errors, and video-revision links](final-exam-subtracted-network-group-differences.md) — related

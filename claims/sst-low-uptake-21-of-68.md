@@ -43,8 +43,9 @@ Participation count reported in the Analysis section and Table 1 for the 2017-18
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Only a minority of adult learners voluntarily adopt optional tutors, with 14.81% using them at least once](low-voluntary-tutor-adult-adoption-rate.md) — the general claim this finding bears on, with the studies behind it
 - [Students who returned the optional multiple-choice homework gained 0.13 points between level test and final grade, while non-participants lost 0.02](sst-homework-participants-gain-013-nonparticipants-002.md) — related
 - [Homework participants scored sensibly higher on the initial level test (0.39 vs 0.31), suggesting self-selection into the scheme](sst-level-test-self-selection-039-vs-031.md) — related
 - [Class averages fluctuated little across the four cohorts 2014-15 to 2017-18, arguing against cohort or test-difficulty bias](sst-cohort-averages-stable-across-years.md) — related

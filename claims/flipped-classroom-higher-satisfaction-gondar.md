@@ -43,8 +43,9 @@ Independent t-test on a validated 5-point Likert satisfaction questionnaire in t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Undergraduate health professional students report more positive satisfaction with flipped class learning than with traditional class learning (SMD = 0.48), at low certainty](flipped-classroom-student-satisfaction-positive.md) — the general claim this finding bears on, with the studies behind it
 - [Flipped classroom students reported significantly higher engagement than traditional lecture students](flipped-classroom-higher-engagement-gondar.md) — related
 - [Dental students in a flipped classroom report significantly higher satisfaction with training than students in a face-to-face classroom](flipped-classroom-higher-satisfaction-wirebending.md) — related
 - [Students in the P-I-T-D-S flipped classroom reported significantly higher satisfaction than traditional-lecture students across nearly all questionnaire items](pitds-flipped-higher-satisfaction.md) — related

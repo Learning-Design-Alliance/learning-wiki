@@ -43,8 +43,9 @@ Blinded chief physicians rated trainees performing endoscopy on standardized pat
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Dry lab training is associated with higher post-test technical performance than virtual reality robotic training in the pooled meta-analysis](dl-higher-posttest-technical-performance-pooled.md) — the general claim this finding bears on, with the studies behind it
 - [VR advantages in skills scores concentrate in manipulation smoothness, operational proficiency, and visual field stability](vr-skills-advantage-specific-dimensions.md) — a narrower finding that bears on this claim
 - [VR-based training yields higher overall training satisfaction than model simulation](vr-training-higher-satisfaction.md) — related
 - [VR-based training yields higher standardized knowledge examination scores than model simulation for otorhinolaryngology residents](vr-training-higher-knowledge-examination-scores-ent-residents.md) — related

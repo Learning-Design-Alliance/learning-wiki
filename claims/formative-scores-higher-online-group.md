@@ -43,7 +43,8 @@ Independent Samples t-test reported in Results (Figure 1): group E formative mea
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students perform equally well on computer-based and paper-based multiple-choice exams in a high-stakes higher-education field experiment](no-performance-difference-cbe-pbe-high-stakes.md) — the general claim this finding bears on, with the studies behind it
 - [Repeated online formative testing with automated feedback produced no significant difference in summative MCQ scores compared with single paper-based formative testing with face-to-face feedback](online-formative-no-summative-difference.md) — related
 - [Band 1 students with higher entry qualification in the online formative test group showed higher mean summative scores than similar-band students in the paper-based group](band1-online-group-higher-summative.md) — related

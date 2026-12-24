@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Procedural video and live demonstration produce equivalent blind-assessed Adam's Clasp fabrication scores in fourth-year dental students"
-description: "Procedural video and live demonstration produce equivalent blind-assessed Adam's Clasp fabrication scores in fourth-year dental students"
+title: "Fourth-year dental students taught by procedural video or live demonstration did not differ significantly in blind-assessed Adam's clasp fabrication scores"
+description: "Fourth-year dental students taught by procedural video or live demonstration did not differ significantly in blind-assessed Adam's clasp fabrication scores"
 id: procedural-video-equivalent-live-demonstration-adams-clasp
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Procedural video and live demonstration produce equivalent blind-assessed Adam's Clasp fabrication scores in fourth-year dental students
+# Fourth-year dental students taught by procedural video or live demonstration did not differ significantly in blind-assessed Adam's clasp fabrication scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Fourth-year dental students randomly assigned to watch a procedural video scored similarly on blind-assessed Adam's Clasp fabrication to students attending a live demonstration (means 6.69 vs 6.78; P = 0.864). [→ Alqahtani ND 2015](#alqahtani-nd-2015)
+`q3 i?` Fourth-year dental students randomly assigned to watch a procedural video scored similarly on blind-assessed Adam's Clasp fabrication to students attending a live demonstration (means 6.78 vs 6.69; P = 0.864). [→ Alqahtani ND 2015](#alqahtani-nd-2015)
 
 ## Evidence
 
@@ -43,8 +43,9 @@ Randomized experiment with 49 fourth-year male dental students assigned to live 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Meta-analysis of seven dental-education trials finds psychomotor skills scores significantly improved following video demonstrations compared to live demonstrations (Cohen's d = 0.68), with high heterogeneity driven by one study](video-demonstration-psychomotor-skills-dental-meta-analysis.md) — the general claim this finding bears on, with the studies behind it
 - [Procedural grading scores favor live demonstration over video demonstration, but the difference is not statistically significant](ld-grading-nonsignificant-advantage-dental.md) — related
 - [Live demonstrations yield higher postdemonstration knowledge than prerecorded video demonstrations in first-year dental students learning a class II amalgam restoration](live-demo-beats-video-demo-postknowledge-dental.md) — related
 - [Student perceptions of the two demonstration methods do not differ significantly, though the video group tended to prefer its assigned method](no-perception-differences-ld-vd-survey.md) — related

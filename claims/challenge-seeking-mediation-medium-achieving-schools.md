@@ -81,8 +81,9 @@ Same moderation analysis, standardized magnitude of the medium-achieving schools
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In two studies, a wise intervention had its main effect only when the context was also changed to support the proffered perspective](context-change-complements-wise-interventions.md) — the general claim this finding bears on, with the studies behind it
 - [Challenge Seeking Indirect Effect Insignificant Heterogeneous](challenge-seeking-indirect-effect-insignificant-heterogeneous.md)
 - [Nslm Gpa Gain Low Achievers 0 213](nslm-gpa-gain-low-achievers-0-213.md)
 - [GPA treatment effects among lower-achieving students were smaller in higher-achieving schools (moderation by school achievement level)](mindset-gpa-effects-smaller-high-achieving-schools.md) — related

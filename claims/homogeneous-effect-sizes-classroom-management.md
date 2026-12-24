@@ -46,4 +46,4 @@ Problems in the article itself, found on checking this page against it: The conc
 
 ## Related Claims
 - [Manualized COMP programs and other classroom management approaches do not differ significantly in effectiveness](comp-no-different-from-other-classroom-management.md) — related
-- [Teachers' universal classroom management practices significantly reduce problem classroom behavior (mean classroom ES = 0.80, ICC=.05)](universal-classroom-management-reduces-problem-behavior.md) — related
+- [Classroom management programmes reduce disruptive behaviour on average, but the size ranges from large in one review to small in randomised trials, and one large trial finds no reliable effect](universal-classroom-management-reduces-problem-behavior.md) — related

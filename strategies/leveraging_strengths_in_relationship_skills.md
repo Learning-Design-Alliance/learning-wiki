@@ -88,7 +88,7 @@ Two evidential caveats matter. Social-emotional learning as a whole is well supp
 - Transfer of an existing social competence into contexts where the learner does not currently deploy it
 - Self-concept as someone socially capable, which is the precondition for attempting difficult interactions
 - Group effectiveness in collaborative academic work [Cooperative Learning Improves Achievement](../claims/cooperative-learning-improves-achievement.md) [+S]
-- Belonging, and through it engagement [Belonging Interventions Improve Outcomes](../claims/belonging-interventions-improve-outcomes.md) [+M]
+- Belonging, and through it engagement [Brief belonging interventions raise grades or first-year completion among college students from groups that have historically progressed at lower rates, where the college gives them opportunities to belong](../claims/belonging-interventions-improve-outcomes.md) [+M]
 - Forming and maintaining healthy relationships through communication and cooperation
 - Conflict management and negotiation
 - Empathy and perspective-taking ([Building Empathy](../principles/building-empathy.md))

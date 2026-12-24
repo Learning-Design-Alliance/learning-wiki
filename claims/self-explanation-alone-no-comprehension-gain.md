@@ -43,8 +43,9 @@ Study 1 ANCOVA results (N=119, three conditions, covariate-adjusted). The pairwi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [In Study 1, self-explanation with personalized GenAI feedback produced significantly higher critical reading comprehension than self-explanation alone and reading-only control](genai-feedback-self-explanation-critical-reading-advantage.md) — related
 - [In Study 2, scaffolded prompts before error-based self-explanation improved explanation quality over standard and no prompts, and monitoring accuracy over no prompts only, with no comprehension differences](scaffolded-prompts-error-based-self-explanation-study2.md) — related
 - [Neither rereading nor self-explanation changed comprehension test performance itself; effects were specific to monitoring accuracy](monitoring-effects-without-test-performance-gains.md) — related

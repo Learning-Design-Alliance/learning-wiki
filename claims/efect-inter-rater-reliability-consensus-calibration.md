@@ -44,8 +44,9 @@ Reliability analysis in the Methods: three evaluators independently scored an in
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Brief frame-of-reference rater training made raters grade more stringently, closer to observers' overall level, but did not improve rating accuracy](rater-training-increases-stringency-toward-observers.md) — the general claim this finding bears on, with the studies behind it
 - [Faculty calibration with instructional rubrics yields high inter-rater reliability, rising after repeated calibration](faculty-calibration-icc-rises-with-repeated-calibration.md) — a broader claim this one bears on
 - [Expert human raters established an inter-rater reliability benchmark above ICC 0.89 on all four IELTS dimensions for the essay corpus](human-inter-rater-benchmark-icc-above-089-essays.md) — related
 - [Narrative feedback in undergraduate EPA observations at one Canadian institution was moderate to high quality, with a mean EFeCT score of 4.3 and 59% of observations meeting all criteria](epa-narrative-feedback-moderate-to-high-quality-efect.md) — related

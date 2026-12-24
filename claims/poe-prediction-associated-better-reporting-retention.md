@@ -43,7 +43,8 @@ Miller et al. studied predict-observe-explain across 22 mechanics and electricit
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Generating predictions is effective from lower elementary grades onward, with children benefiting more from predicting than from generating examples](predicting-effective-young-children.md) — the general claim this finding bears on, with the studies behind it
 - [Demonstration-based CPR training tended to produce more accurate performance than lecture-based approaches](demonstration-beats-lecture-cpr-training.md) — related
 - [Students who passively observe a demonstration learn no more than students who have not seen it, so demonstrations need to engage students actively, for instance by having them predict the outcome](passive-observation-demonstrations-no-learning-gain.md) — related

@@ -66,5 +66,5 @@ Same randomized experiment, planned contrast between the two integration conditi
 ## Related Claims
 - [Efficiency of learning depends on knowledge type: integrated conditions are less efficient for PCK application, but as efficient as separated for PPK and combined application](integration-efficiency-varies-by-knowledge-type.md) — related
 - [Integrated conditions produce greater simultaneous application of PPK and PCK to teaching problems than separated presentation](integrated-presentation-increases-simultaneous-application.md) — related
-- [Integrating pedagogical/psychological knowledge with PCK in instruction showed positive effects on teacher training outcomes](integrated-ppk-pck-instruction-positive-effects.md) — related
+- [A review reports one experiment with 60 mathematics students in which teaching pedagogical and psychological knowledge together with pedagogical content knowledge led to wider use of the former than teaching them separately](integrated-ppk-pck-instruction-positive-effects.md) — related
 - [Integration conditions do not significantly change application of PCK itself](integration-no-effect-pck-application.md) — related

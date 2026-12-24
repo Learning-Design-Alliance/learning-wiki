@@ -82,7 +82,8 @@ Post-test pairwise comparison from Results §3.3.3 of the mixed MANOVA: multicom
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Korean elementary students' perceptions, attitudes and behavior toward people with disabilities improved after disability simulation programs, with a pooled d of .80 drawn mostly from pre-post comparisons without a control group](disability-simulation-elementary-korea-overall-effect-d-080.md) — the general claim this finding bears on, with the studies behind it
 - [No significant differences were observed between the direct contact and multicomponent intervention groups at post-test](no-difference-direct-vs-multicomponent.md) — related
 - [Self-reported attitudes towards inclusion in PE rose from before to after a school Sports Day, across the intervention and control groups combined](sports-day-improved-inclusive-attitudes-pre-post.md) — related

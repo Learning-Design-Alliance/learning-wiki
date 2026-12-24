@@ -62,8 +62,11 @@ Table 3 lists graphic organizers (G) with SMD 0.83 (95% CI 0.25, 1.43) and SUCRA
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Text structure instruction improves students' expository reading comprehension on proximal measures (average weighted g = 0.57)](tsi-improves-proximal-expository-comprehension.md) — the general claim this finding bears on, with the studies behind it
+
+- [Graphic organizers such as concept maps improve comprehension and retention with a medium average effect; that novices benefit more rests on a few small subgroups](graphic-organizers-support-novice-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Instruction of more strategies did not necessarily produce stronger reading comprehension effects in struggling readers](more-strategies-not-stronger-effects.md) — related
 - [In a network meta-analysis, teaching main idea, text structure and retell together ranked highest of 35 strategy interventions for struggling readers, on the evidence of one 36-student comparison](mtr-combination-highest-ranked-strategy-combination.md) — related
 - [About 17 hours of small-group text discussion improved struggling middle-school readers' main-idea statements (g = .45) and taught vocabulary (g = .39), with no reliable difference detected on standardized comprehension tests](study2-proximal-gains-no-standardized-transfer.md) — related

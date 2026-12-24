@@ -68,6 +68,5 @@ Experiment 2 sentence verification task: "There were no significant differences 
 - [Argument instruction improved inference verification performance, especially when students read from web sources (Experiment 1)](argument-web-sources-inference-verification.md) — related
 - [Argument writing tasks produce better understanding of multi-source web text than narrative or essay writing on transformed sentences, inference verification, and critical analogy measures](argument-writing-better-understanding-than-narrative-essay.md) — related
 - [Argument writing produced more transformed and more causal essays than narrative or summary writing (Experiment 1)](argument-writing-transformed-causal-essays.md) — related
-- [Argument writing tasks produce better understanding of electronic text than narrative or essay writing](argument-writing-task-better-understanding-electronic-text.md) — related
 - [Writing from multiple web sources produced more transformed and causal essays than writing from a textbook chapter (Experiment 1)](multiple-web-sources-transformed-causal-essays.md) — related
 - [Studying a summary yields better factual accuracy than studying the full textbook text](summary-study-beats-full-text-fact-questions.md) — related

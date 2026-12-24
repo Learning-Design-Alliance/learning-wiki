@@ -41,7 +41,7 @@ The article states that the observed decline in knowledge and skills at 3 months
 
 - [Knowledge and skills decline significantly at 3 months after both training modalities](../claims/knowledge-and-skills-decline-significantly-at-3-months.md) [+W]
 - [CPR knowledge and technical skills remained at a sufficient level at 6-month and 1-year follow-ups, with refresher courses recommended](../claims/cpr-knowledge-skills-retention-follow-up.md) [+M]
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](../claims/cpr-skills-decay-3-6-months.md) [+M]
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](../claims/cpr-skills-decay-3-6-months.md) [+M]
 - [Baseline-only training was insufficient for sustained measurement accuracy; healthcare workers recommended refresher training](../claims/refresher-training-needed-for-muac-accuracy.md) [+M]
 
 ## Related Patterns

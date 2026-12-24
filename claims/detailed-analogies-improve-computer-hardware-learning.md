@@ -42,6 +42,22 @@ One Factor ANCOVA on pre-/post-test scores of 86 volunteers split into control (
 
 > "Moreover, there was a significant difference between the elaborate analogy used for computer hardware learning and the posttest, F(1-83) = 34.14 (sig. = 0.00), p < 0.05, as shown in Table 4. It was 61.97 % for the control group and 84.18 % for the experimental group."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do students taught with analogies learn more than students taught in the usual way?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **7 distinct studies** (5 causal, 1 quant-synthesis, 1 design), `q1`–`q3`, 0 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Dincer 2011 | q3 · causal · r2 | i? | this claim |
+| Ugur et al. 2012 | q2 · causal · r1 | i? | [An 11th-grade physics class taught with analogies scored higher on an electric concept tes](analogical-instruction-higher-electric-concept-achievement.md) (supports) |
+| Nawaf Ahmad Hasan Samara 2016 | q2 · causal · r2 | i? | [Undergraduate students taught organic chemistry with an analogy instructional strategy ach](analogy-strategy-improves-organic-chemistry-achievement.md) (supports) |
+| [Şenel Elaldı 2016](https://doi.org/10.11114/jets.v4i1.1097) | q2 · quant-synthesis · r2 | i? | [Individually analyzed method and approach studies show widely varying effects, with analog](method-approach-effect-sizes-vary-analogy-largest.md) (qualifies) |
+| Corona and Vindel 2012 | q2 · causal · r1 | i? | [Analogies taught in small groups did not produce a statistically significant difference in](analogies-small-groups-no-significant-difference-surgery.md) (counts against) |
+| [James Day and Simone Williamson 2026](https://doi.org/10.48550/arxiv.2605.08361) | q1 · design · r1 | i? | [Classical analogies are reported to hinder learning of quantum topics such as wave–particl](classical-analogies-hinder-quantum-topics.md) (counts against) |
+| [B.J. Obomanu 2012](https://doi.org/10.5430/wje.v2n1p131) | q2 · causal · r? | i? | [Junior secondary students taught science with examples and analogies from home scored high](home-related-science-activities-improve-basic-science-performance.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: Table 2 is inconsistent: the female and male post-test means (57.18 and 55.92; 73.12 and 82.22) cannot average to the printed totals of 61.97 and 84.18; they give about 56.4 and 78.8, which also fit the ANCOVA sums of squares. The direction and size of the difference hold.
 

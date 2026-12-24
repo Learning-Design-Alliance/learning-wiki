@@ -43,9 +43,12 @@ Quasi-experimental pre-test/post-test two-group study of 60 grade-8 students in 
 
 ## Discussion
 
-
 ## Related Claims
-- [Differentiated instruction had a very large effect size (Cohen's d = 2.5132) on the experimental group's achievement while one-size-fits-all had a negligible effect (d = 0.009295)](di-large-effect-size-2-51-vs-0-009.md) — possibly the same claim (merge candidate)
+
+- [Stratified teaching has a moderate positive effect on Chinese middle and high school students' academic performance (SMD = 0.53)](stratified-teaching-positive-moderate-effect-chinese-secondary.md) — the general claim this finding bears on, with the studies behind it
+
+- [Teacher PD on differentiated instruction produced a small significant positive effect on mathematics achievement growth in Year 1 (β = 0.15, p = .007)](pd-differentiation-year1-positive-growth-effect.md) — the general claim this finding bears on, with the studies behind it
+- [In a Jordanian study, grade 8 students' English achievement rose greatly from pre-test to post-test under differentiated instruction (within-group d = 2.5132) and hardly at all under one-size-fits-all teaching (d = 0.009295)](di-large-effect-size-2-51-vs-0-009.md) — possibly the same claim (merge candidate)
 - [Sixth-grade students taught English grammar with the brainstorming method achieved significantly higher post-test scores than students taught with traditional methods](brainstorming-improves-english-grammar-achievement-sixth-grade.md) — related
 - [Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness](context-based-ecosystem-design-higher-achievement.md) — related
 - [Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way](emindmap-improves-reading-comprehension-jordan-grade9.md) — related

@@ -43,8 +43,11 @@ Post-ANOVA Bonferroni analysis of fill-in-the-blank scores at posttest 1 and 2 s
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](peer-assessment-benefits-assessor.md) — the general claim this finding bears on, with the studies behind it
+
+- [Earlier meta-analyses, as reported second-hand, find that glosses improve L2 vocabulary learning and that text-and-picture glosses outperform single-mode glosses](glossing-medium-large-effects-l2-vocabulary.md) — the general claim this finding bears on, with the studies behind it
 - [Both giving and receiving marginal L1 glosses improve L2 vocabulary learning on a fill-in-the-blank test relative to no glosses](marginal-l1-glosses-improve-fill-in-blank-vocabulary.md) — related
 - [On the translation test, the giver group outperformed both other groups and the receiver group outperformed the control group at the posttests](translation-test-giver-receiver-control-ordering.md) — related
 - [Overall post-hoc analyses found no significant difference between giver and receiver groups on either test](no-significant-giver-receiver-difference-overall.md) — reports the opposite

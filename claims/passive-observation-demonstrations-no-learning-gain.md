@@ -42,6 +42,19 @@ The article reports this second-hand, citing Crouch, Fagen, Callan and Mazur on 
 
 > "Yet, recent findings suggest that students passively observing a demonstration learn no more than those who have not seen the demonstration"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does watching a demonstration teach much unless learners predict, discuss or explain it?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (2 theoretical, 1 causal, 1 review), `q1`–`q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Nathaniel Lasry and Pierre-Osias Christin 2006](https://doi.org/10.48550/arxiv.physics/0606151) | q1 · theoretical · r2 | i? | this claim |
+| [S. Küchemann 2020](https://doi.org/10.1103/physrevphyseducres.16.010112) | q2 · causal · r1 | i? | [Physics students' ability to report the trajectory of a sphere in stationary and rotating ](demonstration-observation-no-score-effect-rotating-frames.md) (supports) |
+| [Emily M. Smith and N.G. Holmes 2017](https://doi.org/10.48550/arxiv.1712.03174) | q2 · theoretical · r3 | i? | [Enhanced lecture demonstrations have been shown to improve student learning of physics con](enhanced-lecture-demonstrations-improve-learning.md) (supports); [Measured learning differences between enhanced and Interactive lecture demonstrations are ](enhanced-vs-interactive-demonstrations-small-difference.md) (qualifies) |
+| [Shayan Majidy 2024](https://doi.org/10.48550/arxiv.2405.20923) | q2 · review · r2 | i? | [Making predictions in predict-observe-explain demonstrations is associated with more accur](poe-prediction-associated-better-reporting-retention.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

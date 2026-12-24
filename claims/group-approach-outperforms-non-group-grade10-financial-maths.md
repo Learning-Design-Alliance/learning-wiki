@@ -46,7 +46,6 @@ Quasi-experimental classroom study with a non-equivalent control group: 413 lear
 
 ## Related Claims
 - [Cooperative learning students significantly outperformed conventional-approach students in financial accounting achievement after a four-week treatment](cooperative-learning-improves-financial-accounting-achievement.md) — related
-- [Descriptive post-test means showed cooperative learning students scoring substantially higher than control students](posttest-descriptive-means-cooperative-vs-control.md) — related
 - [All three experimental approaches were equally effective for spelling achievement and significantly better than conventional instruction](three-approaches-equal-spelling-achievement.md) — related
 - [A cooperative/cooperative-learning-and-projects intervention significantly improves primary students' overall academic performance in language and mathematics in vulnerable-context schools](cooperative-learning-intervention-improves-academic-performance.md) — related
 - [A nine-month MEP intervention produced significantly higher mathematics post-test scores in Jamaican grade one students after adjusting for pre-test scores, with a large effect (η² = 0.215)](mep-higher-post-test-scores-jamaican-grade-one.md) — related

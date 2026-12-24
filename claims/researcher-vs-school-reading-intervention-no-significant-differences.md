@@ -43,8 +43,9 @@ ANCOVA of the randomized trial (484 students randomized 2:1; researcher treatmen
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Tier 2 type reading interventions in grades K-3 show a moderate positive effect on standardized measures of foundational reading skills (mean ES = 0.49)](tier2-standardized-foundational-skills-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Neither implementation fidelity nor amount of researcher-provided intervention time predicted differential reading outcomes in the treatment group](fidelity-and-intervention-time-not-related-to-outcomes.md) — related
 - [A standard Tier 2 multi-component reading intervention produced no statistically significant differences versus business-as-usual on any of seven reading outcomes for fourth graders at or below the 15th percentile in comprehension](standard-reading-intervention-no-significant-effect-lowest-comprehension.md) — related
 - [The intervention produced no statistically significant effects on standardized measures of reading comprehension](no-transfer-to-standardized-reading-comprehension.md) — related

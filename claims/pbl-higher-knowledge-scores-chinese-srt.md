@@ -43,8 +43,9 @@ Meta-analysis of 40 publications involving 2190 residents (intervention 1111, LB
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Four meta-analyses, all carried out in China, found PBL more effective than lecture-based learning for knowledge and other skills](chinese-meta-analyses-favor-pbl.md) — the general claim this finding bears on, with the studies behind it
 - [PBL-based teaching yields higher total scores than LBL in Chinese standardized residency training](pbl-higher-total-scores-chinese-srt.md) — related
 - [PBL-based teaching yields higher skill scores than LBL in Chinese standardized residency training](pbl-higher-practical-skills-chinese-srt.md) — related
 - [PBL significantly improves clinical skill scores compared with lecture-based learning in medical education](pbl-improves-clinical-skill-scores-versus-lbl.md) — related

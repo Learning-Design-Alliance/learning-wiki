@@ -64,7 +64,7 @@ Comments from teaching team staff in the descriptive interview synthesis, report
 
 
 ## Related Claims
-- [AI-powered predictive analytics improves academic performance by enabling early identification of at-risk students and timely intervention](ai-predictive-analytics-improves-academic-performance.md) — a broader claim this one bears on
+- [AI models can flag at-risk students early, according to a narrative review that does not show whether acting on the flags improves performance](ai-predictive-analytics-improves-academic-performance.md) — a broader claim this one bears on
 - [Predictive learning analytics can generate early warnings of dropout risk and trigger targeted interventions in adult education](predictive-analytics-early-warning-dropout-adults.md) — a broader claim this one bears on
 - [Medical leads valued the ePortfolio as a way to systematically record and track students' progress and identify students needing remediation](eportfolio-tracked-student-progress-remediation.md) — related
 - [Guiding dashboard support enabled teachers to perform more orchestration actions, more targeted interactions, and more class announcements than mirroring support](guiding-support-more-orchestration-actions-than-mirroring.md) — related

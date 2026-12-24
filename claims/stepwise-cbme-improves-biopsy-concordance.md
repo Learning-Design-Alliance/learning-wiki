@@ -47,6 +47,8 @@ Randomized controlled trial comparing 10 residents receiving stepwise CBME train
 Problems in the article itself, found on checking this page against it: Several chi-square values do not follow from the printed counts: 49/50 vs 43/50 gives about 4.9 (P = .027), not 6.742 (P = .009); 47/50 vs 41/50 gives about 3.4 (P = .065), not 4.769 (P = .029).
 
 ## Related Claims
+
+- [A meta-analysis of 12 medical simulation studies found proficiency-based progression training reduces procedural errors by 60%, procedure time by 15%, and increases correctly executed steps by 47% versus conventional simulation](pbp-meta-analysis-errors-time-steps.md) — the general claim this finding bears on, with the studies behind it
 - [Stepwise CBME training significantly improves catheterization success rate for venous access port implantation compared to conventional training](stepwise-cbme-improves-port-catheterization-success.md) — related
 - [Stepwise CBME training significantly shortens operative time for supervised breast-conserving surgery compared to conventional training](stepwise-cbme-shortens-bcs-operative-time.md) — related
 - [Stepwise CBME training was associated with significantly shortened learning curves compared to conventional training](stepwise-cbme-shortened-learning-curves.md) — related

@@ -61,17 +61,33 @@ The review attributes to Arlington et al. the finding of skill decay 4–6 month
 
 > "However, Arlington et al. demonstrated skill decay 4–6 months after HBB training."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does short training for emergencies at birth, often passed on by newly trained trainers, cut deaths, and do its skills last without refreshers?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (2 causal, 1 review, 1 design, 1 associational, 1 qualitative), `q2`–`q3`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Robinson SJA 2024](https://doi.org/10.9745/ghsp-d-24-00187) | q2 · review · r3 | i? | this claim |
+| [van Tetering AAC 2025](https://doi.org/10.2196/54911) | q3 · causal · r2 | i? | [A train-the-trainer, mono-professional simulation-based obstetric training program did not](mono-professional-obstetric-simulation-no-combined-mortality-change.md) (counts against) |
+| [Kamath-Rayne BD 2018](https://doi.org/10.9745/ghsp-d-18-00147) | q2 · design · r2 | i? | [Resuscitation skills deteriorate after one-day HBB workshops, and ongoing low-dose high-fr](skills-decay-after-workshop-low-dose-high-frequency-practice.md) (supports) |
+| [Sintayehu Y 2020](https://doi.org/10.1371/journal.pone.0236194) | q3 · associational · r2 | i? | [Only 11.2% of midwives and nurses in Eastern Ethiopia public health facilities demonstrate](low-nr-skill-retention-eastern-ethiopia.md) (supports) |
+| [Myrnerts Höök Susanna 2025](https://doi.org/10.1136/bmjopen-2024-094012) | q2 · qualitative · r3 | i? | [Knowledge gaps in perinatal care persist despite HBB training, and midwives report a need ](knowledge-gaps-persist-despite-hbb-training.md) (supports) |
+| [KC Ashish 2017](https://doi.org/10.1186/s12887-017-0853-5) | q2 · causal · r1 | i? | [Bag-and-mask, pre-birth preparation, and OSCE skill scores rose from baseline to immediate](hbb-qic-skill-scores-retained-6-months.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
-
 ## Related Claims
+
+- [Procedural skill performance declines significantly from immediately after simulation to 6 months after training](skill-decay-6-months-after-simulation.md) — the general claim this finding bears on, with the studies behind it
 - [Frequent brief on-site Helping Babies Breathe simulation training was associated with a significant decrease in 24-hour neonatal mortality in a Tanzanian before–after study](hbb-simulation-training-reduced-24h-neonatal-mortality.md) — related
 - [The review suggests current observational evidence may overestimate simulation's impact, since more rigorous cluster-RCTs showed only time-limited mortality reductions or nonsignificant results](observational-evidence-may-overestimate-simulation-impact.md) — a broader claim this one bears on
 - [A cluster-randomized PRONTO-based quality improvement package in Kenya and Uganda reduced neonatal mortality and stillbirth among intervention facilities](pronto-cluster-randomized-reduced-neonatal-mortality.md) — related
 - [Standardized SBE programs were more likely to improve outcomes than independent programs in LMICs (78% vs. 71%)](standardized-programs-more-likely-improvement-than-independent.md) — a broader claim this one bears on
 - [Most LMIC simulation-based education studies testing significance demonstrate at least partial improvement in patient-level (Kirkpatrick Level 4) outcomes](sbe-lmic-most-studies-partial-improvement-level4.md) — a broader claim this one bears on
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
-- [CPR skills deteriorate within three to six months without frequent practice or retraining](cpr-skills-decay-3-6-months.md) — related
+- [A review of basic life support training states, citing earlier studies, that CPR skills deteriorate within three to six months if not frequently performed](cpr-skills-decay-3-6-months.md) — related
 - [Simulation-based CRM training may translate to improved patient outcomes, including decreased mortality, based on a small number of studies](simulation-crm-training-patient-outcomes.md) — related
 - [Prior studies cited by the article report more successful shoulder dystocia deliveries and fewer brachial plexus injuries after simulation training than before it](prior-evidence-simulation-improves-outcomes.md) — related
 - [Bronchoscopy manipulation skills may decay over time, necessitating periodic practice to maintain proficiency](bronchoscopy-skill-decay-periodic-practice.md) — a broader claim this one bears on

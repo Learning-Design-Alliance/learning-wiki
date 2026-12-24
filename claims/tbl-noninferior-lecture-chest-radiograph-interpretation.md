@@ -44,12 +44,15 @@ Quasi-experimental cohort comparison with two consecutive PA student cohorts (87
 
 ## Discussion
 
-
 ## Related Claims
+
+- [TBL outperforms lecture-based learning on short-term cognitive outcomes such as theoretical exam performance](tbl-superior-lecture-short-term-cognitive.md) — the general claim this finding bears on, with the studies behind it
+
+- [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [TBL and lecture cohorts show no baseline differences in admissions data](tbl-lecture-cohorts-baseline-comparable.md) — related
 - [TBL students report higher self-efficacy on selected confidence-related items compared to lecture students](tbl-higher-self-efficacy-selected-items.md) — related
 - [A TBL cohort rated engagement and peer/instructor interaction significantly higher than an earlier lecture-based cohort](tbl-higher-engagement-peer-interaction-than-lecture.md) — related
 - [TBL students attribute self-efficacy to peer discussion while lecture students attribute it to practice cases and systematic approach](tbl-peer-discussion-vs-lecture-practice-cases-self-efficacy.md) — related
-- [PBL methods produce significantly better knowledge scores than traditional teaching among dental students (pooled MD 4.15)](pbl-improves-knowledge-scores.md) — related
+- [Across four studies of dental students, knowledge scores averaged higher with PBL than with traditional teaching (pooled mean difference 4.15), but the printed range of -0.35 to 8.65 includes zero](pbl-improves-knowledge-scores.md) — related
 - [A brief resident-led checklist-guided session significantly improved chest radiograph interpretation scores over lecture-only instruction](checklist-session-improves-cxr-interpretation.md) — related
 - [Peer-led simulation-based learning produces knowledge-test gains equivalent to peer-led lectures in PGY-I residents](peer-led-simulation-knowledge-gains-equivalent-to-lecture.md) — related

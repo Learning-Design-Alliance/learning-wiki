@@ -43,7 +43,10 @@ Quasi-experimental in situ comparison of one classroom section (n = 35) and two 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Online training and taught lectures showed no significant difference in knowledge or practical skills among licensed health professionals, on very low quality evidence](online-vs-lecture-no-difference-hcp.md) — the general claim this finding bears on, with the studies behind it
+
+- [For college students who can choose between online and in-person sections, taking a course online lowers grades both in that course and in future courses](online-course-lower-grades-current-and-future.md) — the general claim this finding bears on, with the studies behind it
 - [A course section using 3G mobile devices averaged higher total course scores (84 against 78) than a parallel section without them](mobile-3g-use-higher-achievement-scores.md) — related
 - [In the online sections, exam scores correlated moderately with both online discussion participation points (r = 0.36) and other learning activities (r = 0.37)](exam-correlations-discussion-and-other-activities.md) — related

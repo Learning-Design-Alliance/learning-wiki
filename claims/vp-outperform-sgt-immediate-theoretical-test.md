@@ -43,8 +43,9 @@ Randomized controlled trial of 57 dental students (VP = 32, SGT = 25) in a curri
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual patients and traditional education show no significant difference in knowledge outcomes (pooled SMD=0.11, 95% CI −0.17 to 0.39)](vp-traditional-knowledge-no-difference.md) — the general claim this finding bears on, with the studies behind it
 - [Virtual patient and small-group teaching groups show no significant difference in theoretical test performance six weeks after the intervention](vp-sgt-no-difference-six-week-retention.md) — related
 - [Fourth-year dental undergraduates taught with the REPs-VS platform scored significantly higher on the post-intervention theory examination than peers taught traditionally, from a comparable baseline](reps-vs-higher-theory-exam-scores.md) — related
 - [VP and SGT groups show no significant baseline difference in theoretical knowledge before the intervention](vp-sgt-equivalent-baseline-theoretical-knowledge.md) — related

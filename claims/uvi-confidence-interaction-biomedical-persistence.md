@@ -81,8 +81,9 @@ A second path model added enrollment in the second course as a predictor of biom
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Utility-value interventions improve grades, with the largest gains for first-generation and underrepresented minority students, and can improve STEM persistence years later](utility-value-interventions-improve-grades-and-persistence.md) — the general claim this finding bears on, with the studies behind it
 - [Personal focus in students' essays partially mediated the UVI x confidence effect on persistence, whereas engagement did not mediate direct persistence effects](personal-focus-mediation-persistence.md) — related
 - [The UVI showed no significant main effect on two-year persistence and did not differentially increase persistence for FG or URM students](uvi-no-main-effect-two-year-persistence.md) — related
 - [Utility-value interventions enhance perceived utility value, engagement, performance, and persistence in introductory college science courses](uvi-improve-engagement-performance-persistence.md) — a broader claim this one bears on

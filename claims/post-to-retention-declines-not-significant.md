@@ -43,8 +43,9 @@ McNemar tests comparing post-test and retention-test benchmark attainment in the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](substantial-skill-loss-with-nonuse.md) — the general claim this finding bears on, with the studies behind it
 - [Standardized patient simulation and role-play show no statistically significant difference in nursing students' acquisition of patient-centered communication competence in older people care](no-difference-standardized-patient-simulation-role-play-pcc.md) — related
 - [Gains in patient-centered communication competence are retained at 6-week follow-up regardless of teaching method](pcc-gains-retained-six-week-follow-up.md) — a broader claim this one bears on
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — reports the opposite

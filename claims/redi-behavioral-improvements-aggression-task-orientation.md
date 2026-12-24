@@ -44,8 +44,9 @@ HLM analyses of teacher, observer, and parent behavioral ratings in the randomiz
 
 ## Discussion
 
-
 ## Related Claims
+
+- [SEL programs reduce conduct problems and emotional distress by small amounts](sel-programs-reduce-behavior-problems-distress.md) — the general claim this finding bears on, with the studies behind it
 - [The REDI intervention improves positive emotional climate in Head Start classrooms.](redi-improves-positive-emotional-climate.md) — related
 - [The REDI preschool SEL enrichment reduced high school behavior problems (d = 0.27) and emotional symptoms (d = 0.41) 14 years later in an RCT of Head Start classrooms.](redi-preschool-sel-reduced-high-school-symptoms.md) — related
 - [The REDI intervention improves two EF measures: DCCS (marginal, effect size .20) and task orientation (significant, effect size .28)](redi-improves-dccs-task-orientation.md) — possibly the same claim (merge candidate)

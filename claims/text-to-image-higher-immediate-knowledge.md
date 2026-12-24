@@ -47,4 +47,4 @@ The primary H4 ANCOVA in the randomized experiment (N = 120), with Form A pre-te
 - [Factorial interactions between divergent-phase and convergent-phase AI configurations are nonsignificant for creative performance and knowledge](nonsignificant-cross-phase-interactions.md) — related
 - [The hypothesized Text-to-Image sequence does not significantly outperform alternative AI sequences in Overall Creative Performance](text-to-image-sequence-not-superior-overall-creative-performance.md) — related
 - [Combining instructional video and self-study immediately before testing yields equally high scores regardless of sequence](immediate-video-self-study-combination-sequence-null.md) — related
-- [Example-first conditions outperformed problem-first conditions on an immediate circuit test](worked-example-problem-sequences.md) — related
+- [Example-first practice beat problem-first practice on an immediate test in one experiment, while another found no overall difference between the orders](worked-example-problem-sequences.md) — related

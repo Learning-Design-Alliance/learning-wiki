@@ -20,7 +20,7 @@ sources:
 # PAIR-C Framework (Pattern, Agents, Interactions, Relations, Causality)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 12 claims (5 for, 7 mixed) · 28 studies (14 causal, 7 quant-synthesis, 3 review, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 11 of 28 report an effect size · 5 claims rest on one study
+> **Evidence** · 13 claims (7 for, 6 mixed) · 29 studies (14 causal, 7 quant-synthesis, 4 review, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 11 of 29 report an effect size · 6 claims rest on one study
 
 ## Description and scope
 
@@ -129,6 +129,8 @@ Do not report PAIR-C as significantly improving deep understanding or reducing m
 
 - *Does adding guidance to inquiry and simulation work improve what learners learn?* [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](../claims/guidance-improves-inquiry-learning-outcomes.md) [+M]
 - *Does instruction that names and confronts a science misconception change learners' conceptions more than standard exposition?* [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](../claims/misconceptions-interfere-with-new-learning.md) [+S]
+- *Do agent-based simulations help learners explain phenomena that emerge from many small interactions?* [Agent-based computing enables learners to build multi-level explanations of complex phenomena by connecting agent-level intuitions to emergent aggregate behaviors](../claims/agent-based-computing-connects-agent-intuitions-to-emergent-phenomena.md) [+W]
+- *Do science misconceptions survive ordinary teaching?* [A theoretical review of earlier behavioural and brain-imaging work argues that learning science suppresses earlier intuitions rather than replacing them](../claims/alternative-conceptions-persist-coexist.md) [+W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -144,7 +146,6 @@ Do not report PAIR-C as significantly improving deep understanding or reducing m
 
 Every claim the earlier page cited is used in the model above: [the PAIR-C study](../claims/pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) [~M] (the earlier page marked it [~W]) and [contingent scaffolding](../claims/contingent-scaffolding-improves-learning.md) [+M]. Claims found in the search and read, but not used as core evidence:
 
-- [Newell's complex systems theory of interdisciplinarity fails to explain integration](../claims/newell-complex-systems-theory-integration-gap.md) [~W]: a theoretical claim about interdisciplinary studies that shares the words "complex systems"; it does not bear on teaching emergent phenomena.
 - [After a demonstration and guided-inquiry worksheet most students predicted increasing gravitational-wave frequency but only about half predicted increasing amplitude, a misconception the authors report a computational model and class discussion then addressed](../claims/guided-inquiry-computational-model-overcomes-amplitude-misconception.md) [~W]: one classroom design report in high-school physics with no comparison; a reminder that a guided model sequence can leave one misconception in place while fixing another, not evidence for PAIR-C.
 
 ## Illustrative design instance and observation record
@@ -214,7 +215,7 @@ PAIR-C is a scaffolding framework for teaching emergent phenomena — systems wh
 6. When learners state a misconception (e.g., "the moths chose to change color"), correct it by pointing to the relevant PAIR-C feature it violates (e.g., "no controlling agent," "random variation").
 
 ### Affordances
-- [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M]
+- [In one small tutoring study contingent support taught long division better than other support, but other evidence on scaffolding that responds to the learner is mixed](../claims/contingent-scaffolding-improves-learning.md) [+M]
 
 ## Related Patterns
 - (none yet linked)

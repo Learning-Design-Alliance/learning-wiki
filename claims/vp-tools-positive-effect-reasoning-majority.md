@@ -43,8 +43,9 @@ Systematic review narrative synthesis of 19 experimental articles testing virtua
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Virtual patient tools improve case-specific clinical reasoning domains (data gathering, ideas about diagnoses, patient management) more consistently than general reasoning domains](vp-case-specific-domains-improve-more-consistently.md) — related
 - [Preclinical medical students' history taking and clinical reasoning skills rose significantly from pre-test to post-test across all five assessed descriptors after a constructivist VP-based course, in one single-group pre-post study](vp-course-improves-history-taking-clinical-reasoning.md) — related
 - [VR-trained students outperformed control students in all three assessed competency modules in both assessment modes](vr-cataract-three-module-subscore-advantage.md) — related

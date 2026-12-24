@@ -62,8 +62,9 @@ Same ANCOVA, by condition: the early-help effect was "more marked in the task-fo
 
 ## Discussion
 
-
 ## Related Claims
+
+- [AHS is frequently positively associated with academic performance among preservice teachers, but one study found a negative association explained by help-abuse](ahs-academic-performance-mixed-pst.md) — the general claim this finding bears on, with the studies behind it
 - [Children under salient task goals requested help for more unsolved puzzles than children under salient ego goals](task-goal-prompts-more-help-requests-than-ego-goal.md) — related
 - [Initial skill moderated help seeking only under ego goals, with intermediate-skill children requesting more help than high- or low-skill children](ego-goal-curvilinear-skill-effect-help-seeking.md) — related
 - [Task goals increased requests for instrumental hints but did not affect requests for executive solutions](task-goal-increases-hint-requests-not-solutions.md) — related

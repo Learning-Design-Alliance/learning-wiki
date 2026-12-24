@@ -45,8 +45,9 @@ Between-subjects experiment comparing the serious mini-game platform with an inf
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Game-based learning in primary and early secondary STEM education shows moderate positive effects on cognition, motivation, and behaviour compared to traditional classrooms](games-stem-moderate-positive-effects-cognition-motivation-behaviour.md) — the general claim this finding bears on, with the studies behind it
 - [An advertising literacy intervention increases adolescents' perceived dispositional advertising literacy and, through it, their motivation to critically reflect on advertising compared to no intervention](ad-literacy-intervention-raises-dispositional-literacy-and-critical-reflection.md) — related
 - [Adolescents who felt they had learned more from an advertising literacy intervention reported more motivation to critically reflect on advertising and to interact with the learning materials](perceived-learning-raises-motivations.md) — related
 - [Intervention-group participants rated the game positively on experience and usability (SUS total 71.5, SD=5.92; high positive affect, flow and immersion; PAESIS α=0.74)](reverie-user-experience-sus-geq-paesis.md) — related

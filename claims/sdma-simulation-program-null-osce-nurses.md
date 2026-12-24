@@ -47,6 +47,8 @@ Quasi-experimental study of 100 nurses at a Taiwanese medical center, assigned 1
 Problems in the article itself, found on checking this page against it: The abstract concludes the simulations 'would be effective' although no between-group difference was significant; the control nurses were older and more senior (p = .016, p = .020).
 
 ## Related Claims
+
+- [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — the general claim this finding bears on, with the studies behind it
 - [The examiner-rated SDMA scale scores are significantly and positively correlated with SDMA global, SPS, and SPS global scores](sdma-sps-scales-positive-correlations.md) — related
 - [Standardized-patient-rated communication attitudes (SPS) did not differ significantly between the intervention and control groups after the EOL simulation program](sps-score-null-between-groups.md) — related
 - [PFA training does not significantly change community nurses' attitudes toward PFA at either post-test or 2-month follow-up](pfa-training-attitudes-unchanged.md) — related

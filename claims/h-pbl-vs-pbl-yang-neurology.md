@@ -43,8 +43,9 @@ Method-comparison study by Yang et al. at Sun Yat-Sen Memorial Hospital: 127 fiv
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Combining PBL with lectures has not been shown to work better than PBL alone for medical and nursing students](pbl-lbl-combination-not-superior-to-exclusive-pbl.md) — the general claim this finding bears on, with the studies behind it
 - [Students in hybrid-PBL obtain better theoretical knowledge results than students in traditional teaching in higher biomedical education, though not in all studies](h-pbl-beats-tt-theoretical-knowledge.md) — a broader claim this one bears on
 - [Students report higher satisfaction and more positive perception of hybrid-PBL than of TT or pure PBL across all studies that measured perception](h-pbl-higher-student-satisfaction.md) — related
 - [In Chinese neurology training, CBL, PBL, TBL, FCM and EBM each significantly improve theoretical exam scores compared with lecture-based learning](nma-modern-methods-beat-lbl-theoretical-neurology.md) — related

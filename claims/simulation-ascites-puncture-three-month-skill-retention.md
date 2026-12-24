@@ -44,8 +44,9 @@ Wilcoxon comparison of ten-step checklist scores for the same learners at the in
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](substantial-skill-loss-with-nonuse.md) — the general claim this finding bears on, with the studies behind it
 - [At 3 months, mastery of only preparing equipment and wearing sterile gloves was statistically significantly higher than at the initial assessment among the ten checklist steps, in one single-group pre-post study](ascites-checklist-two-items-significant-at-three-months.md) — related
 - [Third-year medical students' theoretical knowledge scores rose from pre-test to post-test after procedural simulation training of ascites puncture, in one uncontrolled pre-test/post-test study](simulation-ascites-puncture-improves-theoretical-knowledge.md) — related
 - [Knowledge and skills decline significantly at 3 months after both training modalities](knowledge-and-skills-decline-significantly-at-3-months.md) — related

@@ -44,8 +44,9 @@ Post-intervention between-group comparison on the dialogue skills assessment sca
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that role-playing exercises significantly enhanced students' 21st-century skills including communication, collaboration, and critical thinking](role-play-enhances-21st-century-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Advanced learners of Arabic as a second language scored higher on a dialogue skills scale after ten weeks of role-play instruction than before it](role-play-improved-dialogue-skills-prepost.md) — related
 - [The control group's mean dialogue skills score rose only slightly, from 6.04 to 9.09, with no statistically significant pre–post difference](control-group-no-significant-dialogue-gain.md) — related
 - [Low achievers taught through activity based learning significantly outscored low achievers taught traditionally on the speaking post-test](abl-low-achievers-speaking-posttest.md) — related

@@ -43,8 +43,11 @@ ANCOVA on posttest TOSLS scores controlling for pretest with 1115 students compl
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CUREs develop students' critical thinking, experimental design, and quantitative analysis skills and provide a more inclusive research environment](cures-develop-skills-inclusive-environment.md) — the general claim this finding bears on, with the studies behind it
+
+- [Students and teachers report that PRiSE research projects developed student skills, most often teamwork, research, data analysis, programming and presentation](prise-student-skills-development.md) — the general claim this finding bears on, with the studies behind it
 - [Students in ec-CUREs rate course benefits higher than students in CUREs or no-CURE courses, especially in communication and independent-scientist skills](ec-cure-course-benefits-higher.md) — related
 - [Students in externally collaborative CUREs (ec-CUREs) show greater gains in experimental design ability than students in single-institution CUREs or no-CURE courses](ec-cure-edat-experimental-design-gains.md) — related
 - [Effects on science attitudes were mixed: ec-CURE and no-CURE students unexpectedly reported more positive attitudes toward science than CURE students](ec-cure-attitudes-mixed.md) — related

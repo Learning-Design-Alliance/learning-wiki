@@ -44,8 +44,9 @@ Qualitative analysis across the three events; Table 3 lists challenges by determ
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teams in one two-day hackathon faced cognitive, motivational, emotional, behavioral and external challenges that hampered teamwork](hackathon-teamwork-challenges-sixteen-general-seven-types.md) — the general claim this finding bears on, with the studies behind it
 
 - [Competition was a constant source of enjoyment for math circle participants, with evaluation focused on the task rather than the individual](competition-enjoyment-task-focused-evaluation.md) — related
 - [Awareness visualizations of shared task perception improved reported strategy success and equalized expected effectiveness of planning and teamwork strategies](awareness-visualization-shared-task-perception.md) — related

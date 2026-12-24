@@ -44,5 +44,6 @@ Pretest-posttest control-experimental group experiment with 32 female Dhofar Uni
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — the general claim this finding bears on, with the studies behind it

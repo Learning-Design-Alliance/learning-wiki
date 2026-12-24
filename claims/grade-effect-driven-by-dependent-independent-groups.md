@@ -44,8 +44,9 @@ Multilevel regression Model 3 distinguishing three treatment subgroups within th
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teacher PD on differentiated instruction produced a small significant positive effect on mathematics achievement growth in Year 1 (β = 0.15, p = .007)](pd-differentiation-year1-positive-growth-effect.md) — the general claim this finding bears on, with the studies behind it
 
 - [Learning strategy outcome effects are driven by different differentiation groups than the performance effect](mslq-outcomes-different-group-drivers.md)
 - [Group differentiation by students' learning strategies raises secondary school student performance by a small but significant margin](differentiation-learning-strategies-raises-performance.md) — related

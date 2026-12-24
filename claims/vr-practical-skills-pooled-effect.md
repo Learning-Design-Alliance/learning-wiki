@@ -45,6 +45,8 @@ Fixed-effects meta-analysis of four randomized controlled trials assessing VR fo
 Problems in the article itself, found on checking this page against it: Practical-skills result cannot be right as printed: SMD 0.15, 95% CI [-0.21, 0.51] with P < 0.001 in the results; the abstract gives SMD 0.52, CI [0.33, 1.46], not centred on the estimate. Critical-thinking CI also differs (upper limit 1.64 in the abstract, 0.46 in the results).
 
 ## Related Claims
+
+- [VR-based training significantly improves procedural/technical performance compared with traditional teaching methods in health professions education (SMD = 0.90), with considerable heterogeneity](vr-procedural-outcomes-meta-analysis-smd-090.md) — the general claim this finding bears on, with the studies behind it
 - [VR instruction improves nursing students' theoretical knowledge more than traditional teaching methods (SMD = 0.97)](vr-improves-nursing-theoretical-knowledge.md) — related
 - [VR instruction shows no statistically significant advantage for nursing students' critical thinking (SMD = 0.79, p = 0.07)](vr-no-significant-critical-thinking-gain.md) — related
 - [VR teaching yields significantly higher clinical operation scores than traditional teaching in orthopedic education](vr-higher-clinical-operation-scores.md) — related

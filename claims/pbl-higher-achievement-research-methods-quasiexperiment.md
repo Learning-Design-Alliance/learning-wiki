@@ -47,6 +47,8 @@ Quasi-experimental comparison of two intact postgraduate research methods classe
 Problems in the article itself, found on checking this page against it: The article's own ANCOVA figures disagree: the text prints F(1,37)=10.853, p=.002, η²=.227 and Table 3 prints F=21.385 for the group effect (the table is the one consistent with the group means and SDs; it implies η² of about .37). Also, the article's front matter gives its DOI as 10.53761/1.20.5.06, while the claims cite 10.53761/1.20.5.07; not edited, needs a check.
 
 ## Related Claims
+
+- [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — the general claim this finding bears on, with the studies behind it
 - [Both PBL-CBL and traditional teaching groups improve theoretical and skills scores after the course](both-groups-improve-scores-after-course.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
 - [Undergraduate medical laboratory students taught with the BOPPPS-PBL model achieved significantly higher summative assessment scores than students taught with traditional methods](boppps-pbl-higher-summative-scores-hematology.md) — related

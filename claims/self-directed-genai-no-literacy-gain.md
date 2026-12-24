@@ -42,8 +42,9 @@ Post hoc pairwise comparison from the same ANCOVA on 102 pre-service teachers: t
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Self-directed and instruction-based learning showed no significant difference in knowledge or performance at the end of year two in physical therapy education](sdl-ibl-equal-study-outcomes-pt.md) — the general claim this finding bears on, with the studies behind it
 - [Self-directed GenAI use does not significantly differ from traditional instruction on posttest Teaching Self-efficacy](self-directed-genai-no-efficacy-gain.md) — related
 - [Pre-service teachers in a class given teacher-guided GenAI use had higher adjusted GenAI literacy test scores than classes with self-directed GenAI use or traditional instruction](teacher-guided-genai-higher-literacy.md) — related
 - [Pre-service teachers in a class given teacher-guided GenAI use reported higher adjusted posttest Teaching Self-efficacy than both comparison classes, a modest difference](teacher-guided-genai-higher-self-efficacy.md) — related

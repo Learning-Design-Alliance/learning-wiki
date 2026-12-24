@@ -46,13 +46,15 @@ Subgroup analysis of the skill meta-analysis by comparator type (Supplement 4). 
 Problems in the article itself, found on checking this page against it: Printed results conflict: skill SMD = 0.63 (I2 = 92%) lies outside both its comparator subgroups (0.36 and -0.08, each I2 = 0%); the text calls it non-significant with P = 0.003; and knowledge versus traditional training is 0.71 in the results but 0.51 in the abstract.
 
 ## Related Claims
+
+- [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [HF simulation improves ALS knowledge at course conclusion more than LF simulation or traditional training (pooled SMD = 0.38)](hf-simulation-improves-als-knowledge-course-conclusion.md) — related
 - [HF simulation improves ALS skill performance at course conclusion versus LF simulation and traditional training (pooled SMD = 0.63) with high heterogeneity](hf-simulation-improves-als-skill-course-conclusion.md) — related
 - [HF simulation shows no significant benefit for satisfaction, confidence, or teamwork behaviors, and no long-term knowledge retention benefit](hf-simulation-null-secondary-outcomes.md) — related
 - [High-fidelity simulation training improves professional skills among practising registered nurses (moderate pooled effect)](hfs-professional-skills-practising-nurses.md) — related
 - [HF simulation is associated with moderate benefit for retaining ALS skills at three months, based on two RCTs](hf-skill-retention-three-months.md) — related
 - [Knowledge benefit of HF simulation is greater against traditional training (SMD = 0.71 in the results, 0.51 in the abstract) than against LF simulation (SMD = 0.22)](hf-vs-traditional-knowledge-subgroup.md) — related
-- [High-fidelity simulation shows only small-to-moderate benefits over low-fidelity simulation in skill performance (SMD 0.64) and knowledge (SMD 0.39)](hf-vs-lf-small-moderate-benefit.md) — related
+- [In neonatal resuscitation training, high-fidelity simulation gives moderately better skill and slightly better knowledge than low-fidelity simulation, with three trials behind each result](hf-vs-lf-small-moderate-benefit.md) — related
 - [High-fidelity simulation outperforms traditional training in skill performance (SMD 1.63) and knowledge (SMD 0.69) immediately after training](hf-vs-traditional-skill-knowledge-benefit.md) — reports the opposite
 - [Simulation training (high or low fidelity) improved performance compared to no training or didactic training alone](simulation-beats-no-training-or-didactic-only.md) — reports the opposite
 - [Belief that HF simulation is the superior learning method persists in the HF group but drops sharply in the LF group after training](hf-superiority-belief-persists-in-hf-group.md) — related

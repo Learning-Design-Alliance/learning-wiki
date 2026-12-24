@@ -41,8 +41,11 @@ Repeated-measures ANCOVA on the procedural knowledge assessment in the same rand
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Alternative-strategy practices are most effective for improving procedural flexibility, with weaker evidence for conceptual and procedural knowledge](alternative-strategies-most-effective-for-procedural-flexibility.md) — the general claim this finding bears on, with the studies behind it
+
+- [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](comparing-contrasting-cases-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Comparing alternative solution strategies yields greater procedural flexibility than sequential study of the same strategies for fifth- and sixth-graders learning computational estimation](comparison-greater-flexibility-estimation.md) — related
 - [Comparison improved retention of conceptual knowledge only for students who began with at least modest procedural knowledge of estimation](comparison-conceptual-retention-prior-knowledge-moderator.md) — related
 - [The comparison manipulation changed intervention activity: compare students' explanations referenced multiple strategies and made more explicit comparisons, and comparison frequency predicted flexibility gains](comparison-manipulation-check-explanations.md) — related

@@ -41,6 +41,20 @@ Review synthesis of seven studies: six reported significant positive-emotion imp
 
 > "seven studies explored positive emotions, with six reporting significant improvements [14, 22, 24–26, 36] and one showing no effect [38], resulting in relatively strong evidence strength (85.7%)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do movement breaks and active lessons make learners enjoy class more or feel better?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 review), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Deng Qianting; Wu Chongyun; Yang Luodan 2026](https://doi.org/10.1186/s12966-026-01936-7) | q2 · review · r3 | i? | this claim |
+| [van den Berg V. 2019](https://doi.org/10.3390/ijerph16142452) | q3 · causal · r2 | i? | [The juggling-math program significantly increased children's enjoyment of math lessons com](juggling-math-increased-enjoyment.md) (supports) |
+| [Urbano-Mairena J 2025](https://doi.org/10.3389/fpsyg.2025.1535729) | q2 · causal · r2 | i? | [The active breaks program significantly improved the motivation and confidence domain with](active-breaks-improve-motivation-confidence.md) (qualifies) |
+| [Latino Francesca 2023](https://doi.org/10.3390/nu15092061) | q3 · causal · r2 | i3; i? | [Adolescents randomly assigned to 12 weeks of classroom physical activity breaks rated thei](active-breaks-improve-study-approach-qas.md) (supports) |
+| [Wang D 2023](https://doi.org/10.1001/jamapediatrics.2023.3615) | q3 · causal · r3 | i? | [Children's psychological well-being (WHO-5 index) was similar between the physical activit](well-being-similar-physical-activity-trial.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

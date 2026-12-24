@@ -43,8 +43,9 @@ A 2 (treatment) x 2 (question type) ANCOVA controlling for pretest comprehension
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Reading Strategy Instruction Improves Comprehension](reading-strategy-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [iSTART training enhanced deep comprehension on a transfer task, shown by higher bridging inference scores](istart-transfer-bridging-inference-gains.md) — related
 - [iSTART training improved the quality of high school students' prompted self-explanations at posttest compared with no training](istart-improved-self-explanation-quality.md) — related
 - [Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here](generative-processing-improves-learning.md) — a broader claim this one bears on

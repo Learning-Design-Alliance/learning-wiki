@@ -43,8 +43,9 @@ Learning-curve analysis of 23 novices practising in a second round with one minu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Proficiency-based training, including mastery learning, is effective for achieving competence in neuraxial access](proficiency-based-training-effective-neuraxial-competence.md) — the general claim this finding bears on, with the studies behind it
 - [The modified LISA-AT score discriminates between novices and experts performing LISA in simulation, with novices scoring significantly lower (median 29 vs 39 of 40)](lisa-at-discriminates-novices-experts.md) — related
 - [After reaching the minimum passing score, novices' laryngoscopy skill and laryngoscopy time remain significantly different from experts (36 s vs 20 s, p < 0.001)](lisa-at-laryngoscopy-gap-persists.md) — related
 - [Simulation-based LISA training to the minimum passing score costs a median of USD 68 per novice using trained investigators as onsite raters](lisa-simulation-training-cost.md) — related

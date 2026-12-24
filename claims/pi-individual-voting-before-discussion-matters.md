@@ -64,7 +64,7 @@ Mixed-method study in introductory physics for engineers (four sections; n = 279
 
 
 ## Related Claims
-- [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
+- [After discussing a clicker question with peers, undergraduates in genetics courses answer a new matched question better on their own](peer-discussion-improves-conceptual-understanding.md) — related
 - [Clicker vote patterns show no significant effect on homework explanation quality, though correct-correct students tended to explain best](clicker-vote-patterns-null-on-homework-explanations.md) — related
 - [Students answering both clicker votes correctly score significantly higher on isomorphic exam questions than all other vote patterns](correct-correct-clicker-pattern-higher-exam-performance.md) — related
 - [A webinar format combining clinical cases, individual questioning with hidden answers, and immediate feedback enabled residents to participate actively, reflect, correct conceptual errors, and exercise critical thinking](webinar-case-question-feedback-active-participation.md) — related

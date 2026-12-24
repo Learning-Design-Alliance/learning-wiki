@@ -43,8 +43,9 @@ Exploratory inverse-variance random-effects meta-analysis of 7 studies (248 inte
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across 133 studies, mostly in higher education and with ChatGPT, learners who use a language model score higher on knowledge and skill outcomes than those who do not (g = 0.75), with widely varying results](qualification-moderators-role-duration.md) — the general claim this finding bears on, with the studies behind it
 - [Delayed retention shows no clear difference between LLM-based and traditional teaching (SMD 0.15)](llm-teaching-delayed-retention-no-clear-difference.md) — related
 - [Exploratory subgroup analysis suggests larger effects in practice courses than theory courses, driven by only 2 practice-oriented studies](llm-teaching-practice-course-subgroup-signal.md) — a narrower finding that bears on this claim
 - [Strict knowledge acquisition shows a smaller positive pooled signal for LLM-based teaching (SMD 0.80)](llm-teaching-strict-knowledge-acquisition-signal.md) — related

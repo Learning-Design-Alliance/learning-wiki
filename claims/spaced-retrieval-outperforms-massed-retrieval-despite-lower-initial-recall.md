@@ -129,6 +129,8 @@ Lyle et al. (2022) found the full pattern in a calculus course: lower scores on 
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Spaced study of word pairs gives about the same immediate performance as massed study but better recall a week later](spacing-effect-learning-performance-dissociation.md) — the general claim this finding bears on, with the studies behind it
 - [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md)
 - [Distributed Practice Improves Retention](spaced-practice-improves-retention.md) — related
 - [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) — related

@@ -66,4 +66,4 @@ Comparison of always-consistent percentages across Tables III and V shows SL2 pe
 ## Related Claims
 - [The qualitative-prediction-and-consistency-check scaffold worked as intended for some students but not all](prediction-consistency-check-partial-success.md) — related
 - [Scaffolding level provides no consistent additional predictive information about subsequent exam performance beyond prior achievement and observed dialogue behavior](scaffolding-little-incremental-exam-prediction.md) — related
-- [Scaffolding improves learning](scaffolding-improves-learning.md) — a broader claim this one bears on
+- [Computer-based scaffolding during STEM problem solving improves cognitive outcomes by a medium amount, and a few mostly small studies of teacher scaffolding mostly agree](scaffolding-improves-learning.md) — a broader claim this one bears on

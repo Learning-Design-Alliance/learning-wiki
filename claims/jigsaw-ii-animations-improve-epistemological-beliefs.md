@@ -43,11 +43,12 @@ ANCOVA on post-EBQ scores covarying pre-EBQ showed a significant group effect [F
 
 ## Discussion
 
-
 ## Learner Variables
 - [Epistemic Beliefs](../learner-variables/epistemic-beliefs.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Quasi-experimental and experimental interventions can positively change epistemic cognition, but the theory-of-change remains unidentified](interventions-change-epistemic-cognition.md) — the general claim this finding bears on, with the studies behind it
 - [Computer animations produced more positive attitude gains toward science than Jigsaw II and reading-writing-presentation](animations-most-positive-attitude-gains.md) — related
 - [Jigsaw II students achieved significantly higher academic achievement than animation students in the Light unit](jigsaw-ii-higher-achievement-than-animations-light-unit.md) — related
 - [Seventh graders taught the Light unit with Jigsaw II scored higher on a knowledge test two months later than those taught with reading-writing-presentation or animations](jigsaw-ii-highest-knowledge-retention.md) — related

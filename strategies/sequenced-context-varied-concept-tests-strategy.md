@@ -17,7 +17,7 @@ sources:
 # Use sequenced concept tests that address similar concepts in different contexts as peer instruction tools in quantum mechanics lectures
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 2 studies (1 causal, 1 design), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 3 studies (2 causal, 1 design), `q2`–`q3` · 0 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 The article describes designing "a sequence of multiple-choice questions to address similar concepts in diﬀerent contexts" for peer instruction on quantum measurement. For example, a sequence moves from expanding states in discrete energy eigenstates, to continuous position and momentum eigenstates, to a general continuous non-degenerate operator, so students generalize the projection method for calculating measurement probabilities. Concept tests are posed as multiple-choice questions, students discuss with peers, the class is polled, and the instructor gives explanations based on the responses.
@@ -42,7 +42,7 @@ The article describes designing "a sequence of multiple-choice questions to addr
 - [In a class of 18, student accuracy dropped across a concept-test sequence from mostly correct on a verbal question to only 33% correct on the harder graphical version](../claims/concept-test-sequence-accuracy-drop-ct2-ct3.md) [~W]
 - [Students using research-based learning tools (QuILT and concept tests) performed significantly better on quantum measurement assessments than students in traditionally taught comparison classes](../claims/quilt-concept-tests-improve-quantum-measurement-performance.md) [+W]
 - [The measurement QuILT improved student performance on questions about time development of the wavefunction after measurement beyond what concept tests alone achieved](../claims/quilt-improves-time-development-performance.md) [~W]
-- [Peer collaboration can produce co-construction of knowledge: pairs answered correctly questions neither member could answer individually, with 29% of responses moving from both-incorrect individually to correct as a pair](../claims/peer-interaction-co-construction-of-knowledge.md) [+W]
+- [Peer collaboration can produce co-construction of knowledge: pairs answered correctly questions neither member could answer individually, with 29% of responses moving from both-incorrect individually to correct as a pair](../claims/peer-co-construction-correct-group-response.md) [+W]
 - [In-class concept tests resolved many student difficulties distinguishing stationary states from eigenstates of operators corresponding to other observables](../claims/concept-tests-resolve-stationary-state-difficulties.md) [+W]
 
 ## Related Strategies

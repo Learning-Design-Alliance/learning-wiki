@@ -43,8 +43,9 @@ Clinical skills were assessed by a complete joint puncture on a manikin, scored 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [BOPPPS teaching significantly improves skill scores compared with lecture-based learning in Chinese medical education (SMD 1.15)](boppps-improves-skill-scores-vs-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [The BOPPPS-based micro-lecture system showed no significant advantage over ordinary teaching for doctor-patient communication skills, informed consent, or humanistic care, which the authors deem unsuitable for micro-lecture delivery](boppps-microlecture-no-communication-advantage.md) — possibly the same claim (merge candidate)
 - [Orthopaedic postgraduates taught with a BOPPPS-based micro-lecture system outperformed ordinary-teaching peers on most Mini-CEX clinical diagnostic and decision-making domains (p < 0.007 after Bonferroni correction), except humanistic care](boppps-microlecture-mini-cex-diagnostic-advantage.md) — related
 - [In a comparison of two consecutive cohorts, adding peer role-play and peer assessment was associated with higher scores on non-technical clinical competencies (doctor-patient communication, humanistic care, preoperative preparation)](peer-roleplay-improves-nontechnical-clinical-competencies.md) — related

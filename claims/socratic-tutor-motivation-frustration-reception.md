@@ -43,6 +43,20 @@ Two sequential demonstration settings: an in-depth activity with pre-service tea
 
 > "The reception from this second group, which interacted with the updated tutor, was overwhelmingly positive, with many expressing surprise and enthusiasm for the Socratic interaction. This session also served as a successful technical test of the system’s scalability."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does a tutor that withholds the answer frustrate learners or put them off?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **5 distinct studies** (4 causal, 1 design), `q2`–`q3`, 1 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Eugenio Tufino 2025](https://doi.org/10.1142/s2661339525500143) | q2 · design · r2 | i? | this claim |
+| [Hou 2026](https://doi.org/10.48550/arxiv.2609.22993) | q3 · causal · r2 | i? | [Frustration under the contingent tutor sat between the answer-on-request assistant and the](contingent-tutor-frustration-between-baselines.md) (supports) |
+| [Alexandre Clin Deffarges 2026](https://doi.org/10.48550/arxiv.2609.00584) | q2 · causal · r2 | i? | [Socratic-mode participants progressively disengaged from the chatbot: message counts decli](socratic-mode-progressive-disengagement.md) (supports) |
+| [Madeleine Eastwood 2026](https://doi.org/10.48550/arxiv.2609.29995) | q3 · causal · r2 | i? | [Students rate the Socratic + Full Context AI TA significantly lowest for perceived support](socratic-full-context-ai-ta-lowest-task-completion-rating.md) (supports) |
+| Asher 2026 | q3 · causal · r3 | i1 | [Socratic tutoring lowered perceived cost and frustration despite the extra time, contrary ](socratic-tutoring-lowers-cost-frustration.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

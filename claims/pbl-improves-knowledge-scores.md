@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PBL methods produce significantly better knowledge scores than traditional teaching among dental students (pooled MD 4.15)
-description: PBL methods produce significantly better knowledge scores than traditional teaching among dental students (pooled MD 4.15)
+title: "Across four studies of dental students, knowledge scores averaged higher with PBL than with traditional teaching (pooled mean difference 4.15), but the printed range of -0.35 to 8.65 includes zero"
+description: "Across four studies of dental students, knowledge scores averaged higher with PBL than with traditional teaching (pooled mean difference 4.15), but the printed range of -0.35 to 8.65 includes zero"
 id: pbl-improves-knowledge-scores
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# PBL methods produce significantly better knowledge scores than traditional teaching among dental students (pooled MD 4.15)
+# Across four studies of dental students, knowledge scores averaged higher with PBL than with traditional teaching (pooled mean difference 4.15), but the printed range of -0.35 to 8.65 includes zero
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r1` · `q3`
@@ -47,7 +47,7 @@ Random-effects meta-analysis of four studies (116 PBL and 117 TT students) asses
 ## Related Claims
 - [The review rejects the null hypothesis that PBL and traditional teaching do not differ in improving radiographic interpretation skills](null-hypothesis-rejected-pbl-vs-tt.md) — related
 - [PBL methods produce significantly better radiographic interpretation skills than traditional teaching among dental students (pooled MD 0.54)](pbl-improves-radiographic-interpretation-skills.md) — related
-- [Student satisfaction favours traditional teaching over PBL methods (pooled MD -0.14), conflicting with the skills and knowledge findings](satisfaction-favours-traditional-teaching.md) — related
+- [A meta-analysis of two studies with dental students found no reliable difference in satisfaction between problem-based and traditional teaching (pooled difference -0.14, range -0.36 to 0.08)](satisfaction-favours-traditional-teaching.md) — related
 - [AI-powered PBL/CBL outperforms traditional lectures for knowledge acquisition, but shows no significant advantage over AI-free PBL/CBL](ai-pbl-cbl-knowledge-subgroups.md) — related
 - [Emerging teaching methods (PBL, CBL, FC) significantly improve dental students' exam scores compared to lecture-based learning](emerging-methods-improve-dental-exam-scores.md) — a broader claim this one bears on
 - [AI-powered PBL/CBL shows favourable but heterogeneous effects on clinical reasoning capability that could not be statistically pooled](ai-pbl-cbl-clinical-reasoning.md) — related

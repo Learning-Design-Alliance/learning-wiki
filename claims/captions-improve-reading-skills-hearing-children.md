@@ -47,7 +47,7 @@ Review describes Linebarger, Piotrowski, and Greenwood (2010), a study of 70 hea
 ## Related Claims
 - [Captions benefit D/deaf and hearing children equally, with no interaction between hearing status and captioning](captions-benefit-deaf-and-hearing-children-equally.md) — related
 - [Same-language captions improve second-language learners' listening comprehension across languages and genres](captions-improve-l2-listening-comprehension-across-genres.md) — related
-- [Providing captions of any type improved general listening comprehension of EFL students compared with no captions](captions-any-type-effective-listening.md) — related
+- [Providing captions of any type improved general listening comprehension of EFL students compared with no captions](caption-mode-anova-full-beats-keyword-beats-none.md) — related
 - [Same-language (English) captions yield better second-language recall than native-language (Japanese) captions](same-language-captions-beat-native-language-captions-l2-recall.md) — related
 - [Captions-only video tutorials are more effective than sign language only or the combination for deaf students' acquisition of declarative content](captions-only-best-declarative-deaf-video.md) — related
 - [Combining sign language and captions simultaneously is the least effective delivery method for both declarative and procedural content in this study](combined-sign-captions-least-effective.md) — related

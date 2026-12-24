@@ -62,8 +62,9 @@ Random-effects pooling of three studies (929 participants) reporting satisfactio
 
 ## Discussion
 
-
 ## Related Claims
+
+- [BOPPPS teaching yields significantly higher teaching satisfaction than LBL (OR 3.64)](boppps-higher-teaching-satisfaction-vs-lbl.md) — the general claim this finding bears on, with the studies behind it
 - [Blended BOPPPS teaching is associated with higher classroom satisfaction than LBL](blended-boppps-higher-satisfaction.md) — possibly the same claim (merge candidate)
 - [BOPPPS teaching significantly improves final examination scores compared with traditional teaching in undergraduate clinical and health education](boppps-improves-final-examination-scores.md) — related
 - [Learning initiative was higher with BOPPPS than with traditional teaching in a review of mostly non-randomised studies](boppps-improves-learning-initiative.md) — related

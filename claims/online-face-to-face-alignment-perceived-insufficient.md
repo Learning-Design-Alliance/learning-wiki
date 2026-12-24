@@ -45,5 +45,5 @@ Open-ended questionnaire comments on the face-to-face component. One student sai
 
 
 ## Related Claims
-- [Blended Learning Improves Outcomes](blended-learning-improves-outcomes.md) — related
+- [In studies from 1996 to 2008, blended courses gave moderately better learning than face-to-face courses, though materials, teaching and learning time often differed as well](blended-learning-improves-outcomes.md) — related
 - [In open-ended evaluations, 73% of blended-semester students named a blended learning component as effective, while 15% raised problems with the balance of online and in-class components](open-ended-feedback-favors-blended-elements.md) — related

@@ -43,8 +43,11 @@ Three-group comparison in which all groups received the same theoretical prepara
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Realism effects on learning depend on knowledge type: advantages for surface learning, disadvantages for abstract content](knowledge-type-moderates-realism-effects.md) — the general claim this finding bears on, with the studies behind it
+
+- [Schematic visual games show larger learning effects than realistic games, which show no significant benefit over nongame conditions](schematic-visuals-outperform-realistic.md) — the general claim this finding bears on, with the studies behind it
 - [Learning achievements differ significantly among hyper-realistic virtual simulation, schematic simulation and traditional laboratory groups studying optics](anova-significant-three-optics-learning-environments.md) — possibly the same claim (merge candidate)
 - [Realistic visual detail can raise retention despite higher extraneous load ratings (the realism paradox), with benefits tied to test objectives](realism-paradox-detail-retention-load.md) — related
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — related

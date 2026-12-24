@@ -41,6 +41,18 @@ From the same triangulated analysis of listener ratings of 40 French L2 speakers
 
 > "Lexical richness and fluency measures differentiated between low-level learners; grammatical and discourse-level measures differentiated between high-level learners; and word stress errors discriminated between learners of all levels."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do stress, rhythm and intonation decide how easily listeners understand a learner?* This table gathers the studies behind this claim and the 2 narrower claims that bear on it: **3 distinct studies** (2 causal, 1 associational), `q1`–`q3`, 0 of 3 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Talia Isaacs and Pavel Trofimovich 2012](https://doi.org/10.1017/s0272263112000150) | q3 · associational · r2 | i? | this claim |
+| [Levis and Levis 2018](https://doi.org/10.5070/b5.35968) | q2 · causal · r1 | i? | [Instruction on contrastive stress significantly improves rated comprehensibility of interm](contrastive-stress-instruction-improves-comprehensibility.md) (supports) |
+| [Al-Ahdal 2015](https://doi.org/10.5539/elt.v8n10p100) | q1 · causal · r1 | i? | [Researchers concluded from a small pilot that native speakers rating Saudi learners' Engli](ns-raters-focus-on-prosodic-elements.md) (supports) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

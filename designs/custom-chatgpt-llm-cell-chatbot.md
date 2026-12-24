@@ -17,7 +17,7 @@ sources:
 # Custom ChatGPT-based LLM chatbot 'Cell' with uploaded course knowledge base for open-ended learning dialogue
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 An LLM-based learning assistant created as a custom configuration of OpenAI's ChatGPT, deployed in the 2024 cohort. It "generates free-form responses conditioned on conversational context and an uploaded course-specific knowledge base", including lecture slides, sample test questions, and course information. Behavioural customization through explicit guidelines and predefined conversation starters shaped its distinct personality, enabling open-ended questions and adaptive explanations at the cost of hallucination risks.
@@ -37,7 +37,7 @@ An LLM-based learning assistant created as a custom configuration of OpenAI's Ch
 - personalized practice, adaptive feedback, and open-ended Q&A on Excel data-processing topics
 
 ### Claims
-- [Llm Chatbot No Posttest Difference Both Groups Improved](../claims/llm-chatbot-no-posttest-difference-both-groups-improved.md) [+M]
+- [Llm Chatbot No Posttest Difference Both Groups Improved](../claims/llm-chatbot-no-significant-posttest-difference-2024.md) [+M]
 - [Llm Chatbot Engagement Critical Usability](../claims/llm-chatbot-engagement-critical-usability.md) [+M]
 
 ## Related Designs

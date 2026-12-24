@@ -43,8 +43,9 @@ Views of "the value of math and physics" shaped participation in "specific physi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Interviewed biology students at one university welcomed physics and mathematics applications when they saw them as relevant to biology, and some resisted when they did not](authentic-relevance-drives-life-science-student-engagement.md) — the general claim this finding bears on, with the studies behind it
 - [In a reformed introductory biology course, students report expecting knowledge to consist of facts given by authority, and this expectation shapes their exam and study strategies](biology-students-authority-facts-expectation.md) — related
 - [Some students hold robust expectations about learning biology that impede the implementation of even well-orchestrated reforms](sticky-expectations-impede-reform.md) — a broader claim this one bears on
 - [In the studied organismal biology course, instructors' uses of mathematics and physics fell into four categories: recalling, synthesizing data, calculating, and making sense of biological phenomena](four-categories-math-physics-use-biology-course.md) — related

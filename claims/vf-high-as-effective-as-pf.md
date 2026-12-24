@@ -41,6 +41,19 @@ In the same randomized four-condition experiment, Bonferroni-corrected post-hoc 
 
 > "students in the VF-high condition, who were presented with a high-diversity modeling example of the PF-generation process, did not differ significantly from students who engaged in PF themselves (p =.193, 95% CI [-0.79, 0.17], Cohen’s d = 0.292), and even outperformed PF in descriptive terms."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Before instruction, does looking at other people's failed attempts teach as much as failing at the problem yourself?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (4 causal), `q3`, 2 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Thomas C. Braas 2025](https://doi.org/10.1007/s11251-025-09706-x) | q3 · causal · r2 | i? | this claim |
+| [Hämmerle 2026](https://doi.org/10.1007/s11251-026-09822-2) | q3 · causal · r? | i? | [Learning the CVS with self-generated, vicarious, combined, or no errors during PS-I does n](cvs-error-type-no-posttest-differences.md) (supports) |
+| [Christian Hartmann 2021](https://doi.org/10.1007/s11251-020-09528-z) | q3 · causal · r2 | i2; i1; i3 | [Observing the complete problem-solving-and-failing process (VF-process) was more effective](vf-process-outperforms-pf-conceptual-knowledge.md) (qualifies); [Prior knowledge moderated the VF-process advantage over PF: the benefit of observing the p](prior-knowledge-moderates-vf-process-vs-pf.md) (qualifies) |
+| [Kapur 2014](https://doi.org/10.1111/cogs.12107) | q3 · causal · r2 | i3 · large effect, d=1.35 conceptual and 1.23 transfer (PF over VF); d=0.80 conceptual (VF over DI) | [Generating solutions before instruction beat studying peers' failed solutions on conceptua](generating-solutions-beats-studying-peer-failures.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: Post-hoc p values of .014 and .010 are called significant against a stated corrected alpha of .008; the conceptual posttest has Cronbach alpha of -0.001 (reported by the authors as a limitation).
 

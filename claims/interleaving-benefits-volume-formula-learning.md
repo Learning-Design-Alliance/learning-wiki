@@ -62,8 +62,9 @@ In the same Experiment 1 final test, the omnibus ANOVA on formula retrieval for 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [A greater dose of interleaved mathematics practice produces higher final-test scores than blocked practice across more than a dozen randomized controlled studies](interleaved-practice-higher-delayed-test-scores-rcts.md) — the general claim this finding bears on, with the studies behind it
 - [The interleaving benefit for math volume problems is the same size with or without discriminative contrast, supporting the distributed-practice hypothesis](distributed-practice-drives-interleaving-effect.md) — related
 - [Interleaved practice produced lower practice-phase performance than blocked practice, replicating prior findings](interleaved-practice-lower-practice-performance.md) — related
 - [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) — related

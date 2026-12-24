@@ -43,8 +43,9 @@ Narrative review attributing this to Fiorella (2022b): college students wrote ex
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding relevant pictures or graphics to text improves learning from it, with a small pooled effect on reading comprehension, though whether dual coding explains the benefit is disputed](dual-coding-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Drawing can underperform the generative strategy of explaining, particularly on verbally aligned tests](explaining-outperforms-drawing.md) — related
 - [Visualizing support—provided diagrams or learner-generated drawings—facilitates higher-quality explanations and better comprehension than explaining text alone](visualizing-support-facilitates-explaining.md) — related
 - [Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here](generative-processing-improves-learning.md) — related

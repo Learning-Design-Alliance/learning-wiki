@@ -45,6 +45,8 @@ Independent t-test on writing posttest scores for two intact groups of 30 interm
 Problems in the article itself, found on checking this page against it: Table 22 prints identical means (7.79) for both groups with t = 2.65, which is impossible; the R = .582 printed for t(58) = 3.27 should be about .39.
 
 ## Related Claims
+
+- [Peer assessment of writing yields outcomes at least as good as teacher assessment and sometimes better](peer-writing-assessment-as-good-as-teacher.md) — the general claim this finding bears on, with the studies behind it
 - [Both peer-assisted mediation and tutor-intervention significantly improved learners' attitudes toward writing, with no significant difference between the two conditions.](both-conditions-improve-writing-attitude.md) — related
 - [Learners' writing scores rose significantly from pretest to posttest within the peer-assisted mediation group.](peer-mediation-within-group-writing-gain.md) — a narrower finding that bears on this claim
 - [Tutor-intervention did not produce a statistically significant improvement in writing scores from pretest to posttest within the tutor group.](tutor-intervention-no-significant-writing-gain.md) — a narrower finding that bears on this claim

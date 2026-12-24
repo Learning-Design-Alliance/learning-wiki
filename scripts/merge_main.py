@@ -66,6 +66,7 @@ GENERATED = [
     "*/index.md",
     "checks.md",
     "pooled-estimates.md",
+    "disagreements.md",
     "evidence.md",
     "reverse-index.json",
     "wiki-index.json",

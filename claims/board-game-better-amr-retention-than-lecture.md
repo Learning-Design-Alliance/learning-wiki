@@ -43,8 +43,9 @@ Single-blinded parallel-group RCT of 93 female adult volunteers randomized to a 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that simulation games support near transfer of knowledge but evidence for long-term or far transfer is less robust](simulation-near-transfer-robust-far-transfer-weak.md) — the general claim this finding bears on, with the studies behind it
 - [Both the board game and the lecture significantly improved AMR knowledge immediately after the intervention, with no significant difference between the two formats at T1 or T2.](both-formats-improve-amr-knowledge-immediately.md) — related
 - [Knowledge scores relapsed significantly from immediately after the intervention to one-month follow-up in both groups, with a significantly greater reduction in the lecture group.](knowledge-relapse-t2-to-t3-greater-in-lecture-group.md) — related
 - [A play-based EF intervention produced significantly greater EF growth in the experimental group than in the control group between pre-test and 8-month follow-up](play-intervention-ef-growth-t1-t3.md) — related

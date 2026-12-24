@@ -41,7 +41,7 @@ The VA strategy is a six-week online argumentation process in which teacher cand
 
 ## Claims
 
-- [VA strategy does not enhance teacher candidates' SHOM; scores slightly and non-significantly decrease](../claims/va-strategy-fails-to-enhance-shom.md) [-W]
+- [VA strategy does not enhance teacher candidates' SHOM; scores slightly and non-significantly decrease](../claims/suspension-of-belief-enhanced.md) [-W]
 - [VA strategy significantly improves teacher candidates' argumentation skills with large effect sizes](../claims/va-strategy-improves-argumentation-skills.md) [+W]
 
 ## Related Patterns

@@ -64,7 +64,7 @@ Linear mixed model on all 500 per-question learning-delta change scores with par
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a tutor that answers with guiding questions, rather than giving answers or explanations, produce more learning?* This table gathers the studies behind this claim and the 15 narrower claims that bear on it: **5 distinct studies** (5 causal), `q2`–`q3`, 3 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a tutor that answers with guiding questions, rather than giving answers or explanations, produce more learning?* This table gathers the studies behind this claim and the 18 narrower claims that bear on it: **9 distinct studies** (8 causal, 1 quant-synthesis), `q2`–`q3`, 5 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -73,11 +73,21 @@ Linear mixed model on all 500 per-question learning-delta change scores with par
 | [Han Xue 2026](https://doi.org/10.3390/bs16071069) | q2 / q3 · causal · r? | i3; i2; i?; i1 | [The customized agent's advantage in short-term task improvement emerges under directive fe](agent-type-outcome-advantage-only-under-directive-feedback.md) (counts against); [Socratic feedback is associated with higher task orientation and comprehension monitoring ](socratic-feedback-comprehension-monitoring-task-orientation.md) (counts against); [Directive feedback is associated with higher cognitive load than Socratic feedback, with n](directive-feedback-higher-cognitive-load.md) (counts against); [Qualitatively, Socratic prompts supported reflective monitoring while directive feedback w](socratic-prompts-reflection-directive-overload-qualitative.md) (counts against) |
 | [Hou 2026](https://doi.org/10.48550/arxiv.2609.22993) | q3 · causal · r2 | i? | [A contingent AI tutor places metacognitive demand equal to a question-only tutor and highe](contingent-tutor-metacognitive-demand-matches-withholding-tutor.md) (qualifies); [Frustration under the contingent tutor sat between the answer-on-request assistant and the](contingent-tutor-frustration-between-baselines.md) (qualifies); [A contingent tutor surrendered the full answer in one session in sixteen, against one in s](contingent-scaffolding-surrenders-full-answer-least.md) (qualifies) |
 | [Slezak 2011](https://doi.org/10.48550/arxiv.1110.0050) | q2 · causal · r2 | i?; i1 | [On a topic students had already met (work-energy theorem), groups led by a highly skilled ](instructor-quality-matters-with-prior-knowledge.md) (counts against); [Socratic dialogue by a skilled but inefficient teaching assistant underperformed: lengthy,](socratic-dialogue-needs-efficiency-and-summaries.md) (qualifies) |
+| Asher 2026 | q3 · causal · r3 | i1 | [Socratic LLM tutoring improved learning on practice-aligned transfer questions by 0.24 SD ](socratic-tutoring-practice-aligned-transfer-benefit.md) (counts against) |
+| [Dzikovska 2014](https://doi.org/10.1007/s40593-014-0017-9) | q3 · causal · r2 | i? | [Dynamically generated natural-language feedback was not demonstrated to be superior to a n](beetle-ii-elicit-vs-tell-no-superiority.md) (qualifies) |
+| [Chi et al. 2001](https://doi.org/10.1207/s15516709cog2504_1) | q2 · causal · r1 | i? | [Human tutoring has a medium effect over no tutoring, and one small study found no reliable](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) (qualifies) |
+| [VanLehn 2011](https://doi.org/10.1080/00461520.2011.611369) | q3 · quant-synthesis · r? | i2 · medium effect, d=0.79 (human tutoring vs. no tutoring) | [Human tutoring has a medium effect over no tutoring, and one small study found no reliable](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
 
 ## Related Claims
+
+- [Across the reviewed corpus, explanation-first and solution-withholding designs, graduated hints, and test- and rubric-grounded assessment are consistently associated with more positive reported outcomes than unconstrained chat interfaces](genai-design-patterns-outcome-valence.md) — the general claim this finding bears on, with the studies behind it
+
+- [Open AI use gives as good or better supported work, while limits on the AI improve later unaided work in some studies and not in others](genai-supported-performance-independent-divergence.md) — the general claim this finding bears on, with the studies behind it
+
+- [Persistence and performance costs concentrate among participants who used the AI to obtain direct solutions, while hint-users resemble controls](persistence-costs-concentrated-among-direct-solution-users.md) — the general claim this finding bears on, with the studies behind it
 
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [In the EEG-adaptive mode, mean learning gain per question rose from Δ = 3.16 on Q1 to Δ = 19.97 on Q9, which the authors read as a warm-up effect of an unfamiliar system](adaptive-mode-per-question-delta-increase-warm-up.md) — related

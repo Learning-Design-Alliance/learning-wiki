@@ -45,8 +45,9 @@ Regression results from both samples (high school n=64, college n=68) showed the
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Field-independent students show higher problem-solving ability than field-dependent students in junior high social studies](field-independent-higher-problem-solving-than-field-dependent.md) — the general claim this finding bears on, with the studies behind it
 - [Field-dependence-independence and figural creativity significantly predict spatial recall accuracy in both high school and college samples](fdi-figural-creativity-predict-spatial-recall.md) — related
 - [Map drawing after 30 min is more accurate for maps learned through covert-retrieval tests than for maps learned through equal conventional study time](covert-retrieval-tests-improve-map-learning.md) — related
 - [Media type showed no significant effect on the number of misplaced features in delayed spatial recall](no-media-effect-misplaced-features.md) — related

@@ -62,11 +62,12 @@ Marginal-effects estimation at the 25th, 50th, and 75th percentiles of baseline 
 
 ## Discussion
 
-
 ## Learner Variables
 - [General Cognitive Ability](../learner-variables/general-cognitive-ability.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
+
+- [Personalized sequencing gains are larger for beginners and for students in lower-tier schools](sequencing-gains-larger-for-beginners-and-lower-tier-schools.md) — the general claim this finding bears on, with the studies behind it
 - [Log-derived clustering of AMTES users identifies low- and high-intensity practice patterns differing in practice quantity and quality](amtes-two-practice-intensity-clusters.md) — related
 - [Voluntary extracurricular AMTES use is associated with a 2.09-point higher final history-taking examination score in propensity score-matched comparisons](amtes-voluntary-use-att-2-points.md) — related
 - [High-intensity AMTES practice did not yield a statistically significant advantage in final examination scores or excellence rate over low-intensity practice](high-intensity-practice-no-significant-gain.md) — related

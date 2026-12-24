@@ -44,7 +44,8 @@ Randomized controlled pre- and post-test study of 64 nurse anesthesia students a
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Spaced Practice Improves Retention](spaced-practice-improves-retention.md) — the general claim this finding bears on, with the studies behind it
 - [Knowledge after an anesthesia lecture differed by academic semester, with 3rd-semester students scoring lowest](semester-effect-knowledge-anesthesia-lecture.md) — related
 - [Authors conclude that 10-minute intervals in a lecture seem sufficient to promote knowledge acquisition and retention](ten-minute-intervals-sufficient-acquisition-retention.md) — related

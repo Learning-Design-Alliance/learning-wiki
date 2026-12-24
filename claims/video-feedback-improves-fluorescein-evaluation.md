@@ -46,5 +46,7 @@ Component analysis of the blinded practical assessment in the same 23-intern pil
 Problems in the article itself, found on checking this page against it: Theory exam pass rate and quartiles conflict: the control median is 86 yet only 5 of 11 passed (so 86 fails), while the experimental lower quartile is also 86 and all 12 passed (so 86 passes).
 
 ## Related Claims
+
+- [In surgical training, video-based coaching produces significantly larger improvement in technical skill from baseline to final assessment than control conditions](vbc-larger-change-scores-baseline.md) — the general claim this finding bears on, with the studies behind it
 - [Video-based feedback raises overall practical skills scores in OK lens fitting training compared with traditional verbal feedback](video-feedback-higher-ok-fitting-practical-skills.md) — a broader claim this one bears on
 - [Video-based feedback shows no significant advantage for protocol-based OK lens fitting components (documentation, selection, adjustment, overall procedure quality)](video-feedback-null-protocol-based-components.md) — related

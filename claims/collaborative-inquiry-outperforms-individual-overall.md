@@ -43,8 +43,9 @@ Comparison of two experiments run in different years at one school, one with 61 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Cooperative and small-group learning goes with higher achievement than competitive, individual or no-group instruction among early adolescents and STEM undergraduates](collaborative-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 - [Collaborative learners scored higher on intuitive knowledge than individual learners from a separate experiment, whether or not they constructed a representation](collaboration-enhances-intuitive-knowledge.md) — related
 - [Situational knowledge is fostered by collaboration, tool format, and tool-use, with arithmetical format outperforming textual](situational-knowledge-setting-format-tooluse.md) — related
 - [Pre-service teachers who worked in dyads with static expert-solution feedback diagnosed less accurately than those working alone or in dyads with adaptive feedback](individual-versus-dyad-simulation-collaboration.md) — related

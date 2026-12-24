@@ -43,7 +43,8 @@ In the same randomized experiment (N = 36), Bonferroni-corrected planned compari
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In one laboratory word-recall experiment, presenting words in a few long clusters gave no detectable advantage over massing them](distributed-beats-clustered-and-massed.md) — the general claim this finding bears on, with the studies behind it
 - [Clumped schedules do not differ from massed schedules on complex generalization gains](clumped-massed-no-difference-complex.md) — related
 - [Spaced lessons produce greater gains in simple generalization of science concepts than massed lessons in 5–7-year-old children](spaced-beats-massed-simple-generalization-children.md) — related

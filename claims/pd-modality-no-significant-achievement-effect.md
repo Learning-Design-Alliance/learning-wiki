@@ -43,8 +43,9 @@ Meta-regression of the modality moderator comparing three delivery formats; the 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Adding practice-based coaching to SEED-EI workshops yields significantly higher rates of correct embedded instruction trials and child response rates than workshops alone](coaching-outperforms-workshops-only-ei.md) — the general claim this finding bears on, with the studies behind it
 - [Coaching and expert support appeared in 30 of 35 studies, with coached classrooms showing larger gains in a randomized trial](pd-coaching-expert-support-gains.md) — related
 - [A practitioner review reports a meta-analysis of causal coaching studies as finding positive effects of coaching on teachers' instructional practice and student achievement, though one contrasting study found coached teachers no more effective](coaching-meta-analysis-positive-effects-instruction-achievement.md) — related
 - [Lasting pedagogical change is more likely when teachers try out strategies, receive feedback, and iteratively improve across multiple workshops](iterative-follow-up-supports-lasting-change.md) — related

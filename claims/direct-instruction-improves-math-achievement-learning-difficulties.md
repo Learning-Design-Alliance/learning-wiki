@@ -45,6 +45,8 @@ Randomized experimental study: 60 students with mathematics learning difficultie
 Problems in the article itself, found on checking this page against it: Post-test means disagree: Table 1 prints 40.73 and 22.70 for achievement but the ANCOVA text gives 36.33 and 18.30; Table 3 prints 34.47 and 22.77 for attitudes but the text gives 31.07 and 18.37. Both groups' means fall together, which covariate adjustment cannot do with near-equal pre-tests.
 
 ## Related Claims
+
+- [Meta-analytic evidence attributes a substantively important positive effect of explicit instruction on mathematics achievement for students with math disabilities](explicit-instruction-positive-effect-math-disabilities.md) — the general claim this finding bears on, with the studies behind it
 - [Direct instruction strategy improves attitudes toward mathematics among students with learning difficulties](direct-instruction-improves-math-attitudes.md) — related
 - [Within-group pre-to-post gains were much larger for the direct instruction group than for the traditionally taught control group](direct-instruction-larger-pre-post-gains.md) — related
 - [Multiple-intelligences-based science instruction produced significantly higher post-test achievement than traditional instruction in a quasi-experiment with fifth graders](mi-instruction-higher-science-achievement-quasi-experiment.md) — related

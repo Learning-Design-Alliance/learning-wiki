@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In one study of seventh and eighth graders, a problem-based group gained significantly more content knowledge than a simulation group, which made no knowledge gains"
-description: "In one study of seventh and eighth graders, a problem-based group gained significantly more content knowledge than a simulation group, which made no knowledge gains"
+title: "Seventh and eighth graders taught by problem-based learning gained more content knowledge than a simulation group in one study, while a trial with medical students found no significant difference"
+description: "Seventh and eighth graders taught by problem-based learning gained more content knowledge than a simulation group in one study, while a trial with medical students found no significant difference"
 id: problem-based-larger-knowledge-gains
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2012
-source_checked: 2026-12-24
 sources:
   - id: newell-2008
     resource: "https://www.ala.org/aasl/slmr"
@@ -30,11 +29,11 @@ sources:
     rigour: 2
 ---
 
-# In one study of seventh and eighth graders, a problem-based group gained significantly more content knowledge than a simulation group, which made no knowledge gains
+# Seventh and eighth graders taught by problem-based learning gained more content knowledge than a simulation group in one study, while a trial with medical students found no significant difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · n=43 medical students
-> **Currency** · newest study 2012 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · The claim was first written from a source with no registered publication record (a web page, book or unpublished report). Studies with a DOI have since been added beside it; read what each one tested before relying on the claim.
 
 ## Subclaims

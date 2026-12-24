@@ -60,6 +60,20 @@ Same random-effects meta-analysis, transfer outcome. The pooled effect was g = �
 
 > "and the transfer test, g = − 0.10, SE = 0.25, p = 0.696, with an aggregated sample size of N = 274 for the supported and N = 255 for the unsupported drawing condition"
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*When learners draw, does giving them parts, prompts or a finished picture to compare with help?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **5 distinct studies** (2 causal, 2 review, 1 quant-synthesis), `q2`–`q3`, 3 of 5 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Detlev Leutner · Johanna Biele 2025](https://doi.org/10.1007/s10648-025-10067-7) | q3 · quant-synthesis · r2 | i0; i1 | this claim; [Drawing support that facilitates integration significantly increases comprehension, while ](integration-facilitation-significant-moderator.md) (qualifies) |
+| [Steffen P. Schmidgall 2020](https://doi.org/10.1007/s11251-020-09513-6) | q3 · causal · r2 | i2 | [Unsupported drawing and drawing with local support outperformed reading only on a transfer](drawing-outperforms-control-transfer.md) (supports); [Drawing provided no benefit for lower-order recognition knowledge, and the local support c](drawing-no-recognition-benefit-local-worse.md) (supports) |
+| [Garvin Brod 2021](https://doi.org/10.1007/s10648-020-09571-9) | q2 / q3 · review · r2 | i2; i? | [Generating drawings is effective for university students but largely ineffective for eleme](drawing-ineffective-elementary.md) (qualifies) |
+| [Van Meter 2006](https://doi.org/10.1016/j.cedpsych.2005.04.001) | q3 · causal · r2 | i? | [Among sixth grade participants, supported drawing conditions outperformed control and the ](sixth-grade-supported-drawing-problem-solving-advantage.md) (counts against) |
+| [Fiorella 2023](https://doi.org/10.1007/s10648-023-09769-7) | q2 · review · r3 | i? | [Sequencing generated drawing before viewing a provided visual improves transfer, suggestin](drawing-before-provided-visual-improves-transfer.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

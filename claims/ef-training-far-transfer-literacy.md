@@ -41,11 +41,12 @@ Repeated measures LMM on the Literacy composite (Rhymes, Syllable fusion, Rapid 
 
 ## Discussion
 
-
 ## Learner Variables
 - [Academic and Critical Literacy](../learner-variables/academic-and-critical-literacy.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+
+- [False-belief training improved preschoolers' theory of mind scores but not their language skills, according to one study cited in the article](false-belief-training-no-language-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Teacher-delivered EF training did not improve response inhibition or working memory in preschoolers](ef-training-no-response-inhibition-wm-gains.md) — related
 - [Isolated EF interventions show robust near-term EF gains but poor transfer, including to early mathematics](isolated-ef-interventions-poor-transfer.md) — related
 - [The EF training improved preschoolers' spontaneous writing performance](ef-training-improves-writing-task.md) — related

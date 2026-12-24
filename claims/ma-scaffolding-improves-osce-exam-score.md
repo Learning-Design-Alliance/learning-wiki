@@ -106,6 +106,8 @@ This pilot trial compared practice with a structured AI standardised patient, pr
 No independent study was found that tests multi-agent scaffolding against a structured control without a language model. The nearest trials used a single AI patient. One found higher history-taking scores than bedside teaching, but its exam ran in the AI system that only the AI group had practised on. The other found no reliable gain over no extra practice, and was too small to settle the question. In the original trial, too, both groups were examined with an AI patient. The size of the multi-agent advantage therefore still rests on one trial.
 
 ## Related Claims
+
+- [Clinical reasoning and history-taking performance shows the most consistent favorable direction, with 7 of 8 studies (88%) favoring AI-enhanced virtual patients](ai-vp-history-taking-performance-favor-ai.md) — the general claim this finding bears on, with the studies behind it
 - [The largest OSCE-domain improvement from multi-agent scaffolding was in communication performance](communication-largest-osce-gain.md) — a narrower finding that bears on this claim
 - [The largest checklist-item gain from multi-agent scaffolding was in observable empathic expression, with additional gains in selected history-taking items](empathy-checklist-item-largest-gain.md) — related
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on

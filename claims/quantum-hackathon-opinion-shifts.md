@@ -44,6 +44,7 @@ Pre/post Likert survey (1–5 scale) of event attendees on interest in quantum c
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Hackathon participants reported increases in understanding, interest, skills, and confidence, and most expected to apply what they learned within the following year](hackathon-self-reported-gains-and-adoption.md) — the general claim this finding bears on, with the studies behind it
 - [After the hackathon, students became more familiar with the quantum computing topics covered, and freeform explanations from 5 students covered most event topics, though learning varied greatly across students](quantum-hackathon-familiarity-gain.md) — related

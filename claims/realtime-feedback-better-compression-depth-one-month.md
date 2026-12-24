@@ -43,8 +43,11 @@ Randomized simulation study of first-year medical students trained on Resusci An
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Training with corrective feedback devices improves retention of chest compression depth at 3 months, with a pooled mean difference of 17.99% in depth score](cpr-feedback-devices-retention-3-months.md) — the general claim this finding bears on, with the studies behind it
+
+- [Feedback based on intraoperative surgical performance improves surgical performance across live and simulated procedures](intraoperative-feedback-improves-surgical-performance.md) — the general claim this finding bears on, with the studies behind it
 - [Real-time feedback device use increases chest compression depth by trainee doctors in simulated CPR](truecpr-feedback-increases-compression-depth.md) — related
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — a broader claim this one bears on
 - [One month after training, the real-time feedback group compressed more slowly and closer to guideline rate than controls (116 vs 124 CPM, p = 0.034)](realtime-feedback-compression-rate-one-month.md) — related

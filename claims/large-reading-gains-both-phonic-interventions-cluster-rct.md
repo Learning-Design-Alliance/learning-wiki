@@ -80,8 +80,13 @@ In the same cluster RCT, the authors report that "these positive effects were su
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Early reading interventions in Grades K-3 yield moderate positive effects on code-focused reading skills](k-3-code-focused-interventions-moderate-effects.md) — the general claim this finding bears on, with the studies behind it
+
+- [Long-term effects of systematic phonics are short-lived, reducing from d = 0.29 immediately after training to d = 0.07 after about a year](suggate-phonics-long-term-effects-short-lived.md) — the general claim this finding bears on, with the studies behind it
+
+- [Phonics instruction has a small but statistically confirmed effect for children with reading disabilities, while Orton-Gillingham structured-literacy programs show positive but non-significant effects](structured-literacy-interventions-help-struggling-readers.md) — the general claim this finding bears on, with the studies behind it
 - [No significant differences between Phonics + SfV and Phonics + Morphology on any outcome, including irregular word reading](no-condition-differences-sfv-versus-morphology.md) — related
 - [Remedial reading programs show effects around 0.49 for struggling readers and 0.54 for more severe difficulties](remedial-reading-programs-effectful-struggling-readers.md) — a broader claim this one bears on
 - [Within-group improvement effect sizes (Cohen's d) from pre- to post-test were larger for the Think Bright group than the control group on every outcome measure](think-bright-larger-within-group-gains.md) — related

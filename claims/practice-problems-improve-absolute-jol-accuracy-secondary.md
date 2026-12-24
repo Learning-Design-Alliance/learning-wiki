@@ -49,4 +49,4 @@ Randomized classroom experiment with 143 Dutch 11th-grade students learning here
 - [Immediate versus delayed JOL timing does not significantly affect JOL accuracy when learning to solve problems from worked examples](jol-timing-no-effect-problem-solving.md) — related
 - [Practice problems after worked example study improve secondary students' regulation accuracy (restudy choices)](practice-problems-improve-regulation-accuracy-secondary.md) — related
 - [Monitoring accuracy interventions are more effective for retrospective confidence judgments than for judgments of learning](interventions-more-effective-rcj-than-jol.md) — related
-- [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) — related
+- [Students' self-assessments vary widely in accuracy, and studying modeled examples of self-assessment makes them more accurate](self-assessment-accuracy-is-low-without-training.md) — related

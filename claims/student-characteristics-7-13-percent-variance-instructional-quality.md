@@ -45,4 +45,4 @@ The review reports this school-sector same-teacher design study, attributing the
 
 
 ## Related Claims
-- [Classroom Design Affects Learning Progress](classroom-design-affects-learning-progress.md) — related
+- [In English primary schools, pupils' yearly progress is associated with the physical features of their classrooms](classroom-design-affects-learning-progress.md) — related

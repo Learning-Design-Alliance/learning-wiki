@@ -62,11 +62,12 @@ Monitoring data, interviews and case studies. Engagement was highest in one or b
 
 ## Discussion
 
-
 ## Learner Variables
 - [Motivation](../learner-variables/motivation.md) — outcome: instruction changes it
 
 ## Related Claims
+
+- [Members of one advisory board said that research seldom reaches teachers and can make them nervous](teachers-rarely-consult-research-decision-making.md) — the general claim this finding bears on, with the studies behind it
 - [In the Chess in Schools trial, lessons were felt to work less well when the class teacher did not take an active part](chess-class-teacher-engagement-effectiveness.md) — related
 - [Classroom observations in an affluent district found most teachers did not use deeper-learning strategies, with students passively listening to lectures](ousd-passive-lecture-unchallenged-students.md) — related
 - [In the Literacy Octopus trial, the few schools that changed practice described collaborating in school, trying approaches out and having a research champion](implementation-mechanisms-evidence-based-change.md) — related

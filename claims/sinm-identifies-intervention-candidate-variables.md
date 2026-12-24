@@ -47,5 +47,5 @@ Based on network analyses of PISA 2015 data from the Netherlands and Colombia, t
 ## Related Claims
 - [Enjoyment is central within the science interest network](enjoyment-central-in-science-interest-network.md) — a narrower finding that bears on this claim
 - [Science interest network structure is stable across subgroups within countries but sensitive to differences between countries](network-structure-stable-within-country-subgroups.md) — related
-- [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
+- [Learners who see a task as interesting, important or useful are more likely to choose it and engage with it](task-value-increases-motivation-and-engagement.md) — related
 - [In an AI-based early warning system, the predictive importance of CAM dimensions shifted over an instructional unit, with affect/metacognition self-reports leading early and cognitive artifacts gaining accuracy toward the end](early-warning-system-cam-predictive-importance-shifts-over-unit.md) — related

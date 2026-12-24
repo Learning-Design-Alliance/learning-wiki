@@ -43,8 +43,9 @@ Pretest–posttest ANCOVA of the EIS questionnaire in the 148-adolescent sample 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Across 23 Turkish studies with control groups, students given conflict resolution, peace education or peer mediation programs scored much higher on conflict resolution scales (Hedges' g = 1.256)](cre-pe-pm-large-overall-effect-conflict-resolution-skills.md) — the general claim this finding bears on, with the studies behind it
 - [Program effects were maintained one year later, and aggressive conflict-resolution strategies decreased significantly at follow-up](ei-program-effects-maintained-follow-up.md) — related
 - [An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control](ei-program-increases-adolescent-ei.md) — a broader claim this one bears on
 - [The program affected both genders similarly, except boys improved significantly more in emotional attention, clarity, and assertive strategies](ei-program-gender-differential-effect.md) — related

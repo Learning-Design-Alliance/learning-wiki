@@ -43,8 +43,9 @@ Omnibus two-way ANOVA in the quasi-experimental 2×2 factorial study found the "
 
 ## Discussion
 
-
 ## Related Claims
+
+- [No interaction between learning strategy (PBL vs Direct Instruction) and cognitive style on problem-solving ability](no-interaction-learning-strategy-cognitive-style-problem-solving.md) — the general claim this finding bears on, with the studies behind it
 - [Guided inquiry significantly outperformed conventional teaching among reflective-style students (simple effect)](guided-inquiry-favors-reflective-simple-effect.md) — a narrower finding that bears on this claim
 - [No significant difference between guided inquiry and conventional teaching among impulsive-style students](no-guided-inquiry-benefit-impulsive-students.md) — related
 - [Students with reflective cognitive style achieved higher science learning achievement than impulsive students](reflective-style-higher-science-achievement.md) — related

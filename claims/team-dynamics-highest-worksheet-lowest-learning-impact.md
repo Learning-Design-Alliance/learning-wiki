@@ -45,4 +45,4 @@ ANOVA comparing the five Learning Impact Questionnaire item scores (worksheet, p
 
 
 ## Related Claims
-- [Cold calling and volunteering to answer questions cause higher student anxiety than clickers, group work, or worksheets](cold-calling-volunteering-highest-anxiety.md) — related
+- [Students rate cold calling and volunteering to answer as more anxiety-provoking than clickers, group work or worksheets](cold-calling-volunteering-highest-anxiety.md) — related

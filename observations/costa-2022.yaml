@@ -1,0 +1,512 @@
+# Costa, Miranda & Melo (2022): meta-analysis of 12 studies of programmes built with the
+# four-component instructional design (4C/ID) model.
+#
+# Read from the accepted manuscript in the ISCTE-IUL repository, so locations are manuscript pages.
+# The pooled comparator is mixed: conventional teaching, part-task teaching, other designed
+# programmes, and in two single-group studies only the learners' own pre-test.
+#
+# Inconsistencies in the article, recorded as printed: Rosenberg-Kima (2012) is coded as a single
+# group with pre- and post-test although Table 2 gives it a comparison group (31 and 33); Flores
+# (2011) has d = 0.376 in Table 2 and 0.41 in Table 3; the database counts in the text do not add up
+# to the 127 records it states. Effects here are Table 3's, the ones that were pooled.
+#
+# Four single-study effects are kept: the two that compare whole-task with part-task instruction,
+# and the smallest and largest.
+
+schema_version: 2
+study:
+  key: costa-2022
+  citation: 'Costa, J. M., Miranda, G. L., & Melo, M. (2022). Four-component instructional design (4C/ID) model:
+    A meta-analysis on use and effect. Learning Environments Research, 25(2), 445-463.'
+  doi: 10.1007/s10984-021-09373-y
+  design:
+    family: meta-analysis
+    design_detail: 'Meta-analysis of 12 studies of educational programmes built with the whole 4C/ID model. By the
+      authors'' coding nine studies were quasi-experimental and three non-experimental (single group with pre-test
+      and post-test); none was coded experimental. Moderators: academic area, design, grade and outcome, by meta-regression.'
+    preregistration:
+      status: unreported
+  synthesis:
+    model: Cohen's d combined with random weights (Table 3); meta-regression for moderators
+    heterogeneity_statistic: I2 and Q
+    reporting_guideline: PRISMA
+    search:
+      databases:
+      - Web of Science
+      - Scopus
+      - ERIC
+      - DOAJ
+      - IEEEXplore
+      - DigiNole
+      date_range: From 1992; searched in the first week of May 2020
+      records_screened: 127
+      records_included: 12
+    inclusion:
+    - Instructional materials based on the whole 4C/ID model
+    - Quantitative empirical results that give or allow calculation of an effect size
+    - A measure of knowledge or complex skills
+    exclusion:
+    - Studies using only a segment of the 4C/ID model
+    - Results from self-assessment
+    data_handling:
+    - Effect sizes calculated as Cohen's d with the Lenhard and Lenhard application
+    - Two records added from reference lists
+    - A p-curve analysis is described in the Method; its result is not printed in the text
+    attempted_but_precluded:
+    - analysis: Duration of the intervention as a moderator
+      reason: Highly correlated with grade, and most of the 12 studies do not separate time and frequency
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: '2026-12-24'
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+appears_in:
+- claim: whole-task-performance-improves-transfer
+  bearing: supports
+  anchor: costa-et-al-2022
+evidence_base:
+  unit: studies
+  size:
+    value: 12
+    unit: studies
+  population:
+    description: Students in elementary school (1 study), high school (4 studies) and higher education or professional
+      training (7 studies), in computer science, physics, engineering, mathematics and health. The article prints
+      no total number of participants; samples ran from 22 to 160.
+    age_or_stage: Ages from 9-12 (elementary) to a mean of 30, given per study in Table 2
+  context:
+    setting: Classes and online or computer-based programmes lasting from one day to one year, in the USA, Turkey,
+      Bulgaria, Portugal, China, Ghana and the Netherlands
+  variation:
+  - dimension: Study design
+    distribution: nine quasi-experimental, three non-experimental
+  - dimension: Academic area
+    distribution: five in computer science, two in physics, one in mathematics, two in engineering, two in health
+  arms:
+  - id: fourcid-programme
+    description: 'An educational programme designed with the whole 4C/ID model: whole learning tasks, supportive
+      information, procedural information and part-task practice.'
+    elements:
+    - term: four-component instructional design (4C/ID)
+      anchors:
+      - patterns/4cid-four-component-instructional-design
+  - id: conventional-instruction
+    description: Conventional, expository, topic-centred or traditional teaching, as each study describes it.
+  - id: part-task-instruction
+    description: Part-task instruction on the same skill (Lim et al., 2009; Lim and Park, 2012).
+  - id: other-designed-instruction
+    description: 'Another designed programme: constructionist instruction (van Es and Jeuring, 2017) or a non-adaptive
+      tutorial (Flores, 2011).'
+  - id: own-pretest
+    description: The learners' own pre-test, in the single-group studies (Kolcu et al., 2020; Peng et al., 2017).
+comparisons:
+- id: fourcid-vs-comparison
+  kind: other
+  index_arm: fourcid-programme
+  reference_arm:
+  - conventional-instruction
+  - part-task-instruction
+  - other-designed-instruction
+  - own-pretest
+  description: The pooled contrast, over unlike comparators; most are other teaching, two studies have only a pre-test.
+- id: whole-task-vs-part-task
+  kind: between-groups
+  index_arm: fourcid-programme
+  reference_arm: part-task-instruction
+  description: 4C/ID whole-task instruction against part-task instruction, within single studies.
+- id: fourcid-vs-conventional
+  kind: between-groups
+  index_arm: fourcid-programme
+  reference_arm: conventional-instruction
+  description: 4C/ID classes against expository classes, within one study.
+- id: fourcid-vs-constructionism
+  kind: between-groups
+  index_arm: fourcid-programme
+  reference_arm: other-designed-instruction
+  description: 4C/ID instruction against constructionist instruction, within one study.
+observations:
+- id: pooled-performance
+  sample:
+    value: 12
+    unit: studies
+  comparison_ref: fourcid-vs-comparison
+  outcome:
+    construct: 'Performance: knowledge or complex skills'
+    source_language: performance
+    measure: Each primary study's test of knowledge or skill; self-assessments were excluded
+    scale: Cohen's d
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; the article does not say how long after instruction
+  result:
+    measure_type: cohens_d
+    estimate: 0.79
+    ci_lower: 0.5
+    ci_upper: 1.08
+    interval_type: confidence
+    k:
+      value: 12
+      unit: studies
+    heterogeneity:
+      statistic: I2
+      value: 78.6
+      unit: '%'
+      interpretation: 95% interval 63.1% to 87.6%; Q = 51.32, p < 0.0001; the authors call it a high degree of heterogeneity
+    interpretation: Described by the authors as a high effect
+    note: Table 3 heads its weights %W(random). A page break falls inside the printed interval.
+  moderators:
+    reported:
+    - variable: Grade of the participants
+      relationship: Significant moderator; the authors say effects were stronger in higher education
+      source_quote: the moderator Grade (p < 0.05) was statistically significant explaining, respectively, 76.22%
+        of the heterogeneity
+    - variable: Academic area
+      relationship: Not significant
+      source_quote: The moderator Area, in which studies were conducted, did not have a significant influence on
+        the effect size (p > 0.05)
+    - variable: Outcome (knowledge or complex skills)
+      relationship: Not significant
+      source_quote: The moderator Outcome was also not statistically significant (p > 0.05)
+    - variable: Study design
+      relationship: Not significant
+      source_quote: the Design of the study did not demonstrate any evidence of significant influence on the effect
+        size (p > 0.05)
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  observability_notes: Two of the 12 studies (Kolcu et al., 2020; Peng et al., 2017) had a single group with pre-
+    and post-test and no comparison group. The p-curve analysis announced in the Method is not reported in the text.
+  source_quote: These results suggest a high effect of the use of 4C/ID model on knowledge acquisition (d = 0.79
+    [0.50 ; ... 1.08] which, according to Coe (2002)
+  source_location: Results, manuscript pp. 17-18
+- id: moderator-grade
+  sample:
+    value: 12
+    unit: studies
+  comparison_ref: fourcid-vs-comparison
+  outcome:
+    construct: 'Performance: knowledge or complex skills'
+    source_language: performance
+    measure: Each primary study's test of knowledge or skill; self-assessments were excluded
+    scale: Cohen's d
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; the article does not say how long after instruction
+  result:
+    measure_type: other
+    k:
+      value: 12
+      unit: studies
+    model: Meta-regression; t-test on the beta weight of the moderator
+    estimate: 76.22
+    unit: '% of the heterogeneity explained'
+    p_value: < 0.05
+    note: A permutation test was also significant (p < 0.05). No pooled effect per grade level is printed.
+    interpretation: The authors conclude that higher education is the more suitable level for the model.
+  moderators:
+    reported:
+    - variable: Grade of the participants
+      relationship: Significant; stronger effects in higher education than in lower grades, by the authors' account
+      source_quote: the moderator Grade (p < 0.05) was statistically significant explaining, respectively, 76.22%
+        of the heterogeneity
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  observability_notes: Table 1 defines grade as higher education or high school, but one study (van Es and Jeuring,
+    2017) was in elementary schools and has the lowest effect. The four high school effects in Table 3 are 0.41,
+    1.03, 1.09 and 1.48, the last being the largest of all 12. Grade was also highly correlated with duration (0.639),
+    which was dropped from the analysis.
+  source_quote: the moderator Grade (p < 0.05) was statistically significant explaining, respectively, 76.22% of
+    the heterogeneity
+  source_location: Sensitivity Analysis, manuscript p. 20
+- id: moderator-outcome
+  sample:
+    value: 12
+    unit: studies
+  comparison_ref: fourcid-vs-comparison
+  outcome:
+    construct: 'Performance: knowledge or complex skills'
+    source_language: performance
+    measure: Each primary study's test of knowledge or skill; self-assessments were excluded
+    scale: Cohen's d
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; the article does not say how long after instruction
+  result:
+    measure_type: other
+    k:
+      value: 12
+      unit: studies
+    model: Meta-regression; t-test on the beta weight of the moderator
+    p_value: '> 0.05'
+    interpretation: The authors read this as the model suiting both knowledge and skills
+  moderators:
+    reported:
+    - variable: Outcome (knowledge or complex skills)
+      relationship: Not significant
+      source_quote: The moderator Outcome was also not statistically significant (p > 0.05)
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: unreported
+    pooled_k: observed
+  source_quote: The moderator Outcome was also not statistically significant (p > 0.05)
+  source_location: Sensitivity Analysis, manuscript p. 20
+- id: moderator-area
+  sample:
+    value: 12
+    unit: studies
+  comparison_ref: fourcid-vs-comparison
+  outcome:
+    construct: 'Performance: knowledge or complex skills'
+    source_language: performance
+    measure: Each primary study's test of knowledge or skill; self-assessments were excluded
+    scale: Cohen's d
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; the article does not say how long after instruction
+  result:
+    measure_type: other
+    k:
+      value: 12
+      unit: studies
+    model: Meta-regression; t-test on the beta weight of the moderator
+    p_value: '> 0.05'
+    interpretation: Not significant
+  moderators:
+    reported:
+    - variable: Academic area
+      relationship: Not significant
+      source_quote: The moderator Area, in which studies were conducted, did not have a significant influence on
+        the effect size (p > 0.05)
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: unreported
+    pooled_k: observed
+  source_quote: The moderator Area, in which studies were conducted, did not have a significant influence on the
+    effect size (p > 0.05)
+  source_location: Sensitivity Analysis, manuscript p. 20
+- id: moderator-design
+  sample:
+    value: 12
+    unit: studies
+  comparison_ref: fourcid-vs-comparison
+  outcome:
+    construct: 'Performance: knowledge or complex skills'
+    source_language: performance
+    measure: Each primary study's test of knowledge or skill; self-assessments were excluded
+    scale: Cohen's d
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; the article does not say how long after instruction
+  result:
+    measure_type: other
+    k:
+      value: 12
+      unit: studies
+    model: Meta-regression; t-test on the beta weight of the moderator
+    p_value: '> 0.05'
+    interpretation: Not significant
+  moderators:
+    reported:
+    - variable: Study design
+      relationship: Not significant
+      source_quote: the Design of the study did not demonstrate any evidence of significant influence on the effect
+        size (p > 0.05)
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: unreported
+    pooled_k: observed
+  source_quote: the Design of the study did not demonstrate any evidence of significant influence on the effect
+    size (p > 0.05)
+  source_location: Sensitivity Analysis, manuscript p. 20
+- id: lim-reiser-olina-2009
+  sample:
+    value: 51
+    unit: participants
+  comparison_ref: whole-task-vs-part-task
+  outcome:
+    construct: 'Performance: knowledge or complex skills'
+    source_language: performance
+    measure: Each primary study's test of knowledge or skill; self-assessments were excluded
+    scale: Cohen's d
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; the article does not say how long after instruction
+  result:
+    measure_type: cohens_d
+    estimate: 1.11
+    ci_lower: 0.522
+    ci_upper: 1.698
+    interval_type: confidence
+    k:
+      value: 1
+      unit: studies
+    note: Quasi-experiment in higher education, computer science, USA; 25 whole-task and 26 part-task students,
+      one day (2 x 60 minutes); complex skills test, 30.9 (SD 4.36) vs 24.6 (SD 6.67).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Lim et al. (2009) 1.1100 [ 0.5220; 1.6980]
+  source_location: Table 3; design and samples from Table 2
+- id: lim-park-2012
+  sample:
+    value: 22
+    unit: participants
+  comparison_ref: whole-task-vs-part-task
+  outcome:
+    construct: 'Performance: knowledge or complex skills'
+    source_language: performance
+    measure: Each primary study's test of knowledge or skill; self-assessments were excluded
+    scale: Cohen's d
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; the article does not say how long after instruction
+  result:
+    measure_type: cohens_d
+    estimate: 0.98
+    ci_lower: 0.1176
+    ci_upper: 1.8424
+    interval_type: confidence
+    k:
+      value: 1
+      unit: studies
+    note: Quasi-experiment in higher education, computer science, USA; 12 whole-task and 10 part-task students,
+      one semester; knowledge test.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Lim and Park (2012) 0.9800 [ 0.1176; 1.8424]
+  source_location: Table 3; design and samples from Table 2
+- id: melo-miranda-2014
+  sample:
+    value: 131
+    unit: participants
+  comparison_ref: fourcid-vs-conventional
+  outcome:
+    construct: 'Performance: knowledge or complex skills'
+    source_language: performance
+    measure: Each primary study's test of knowledge or skill; self-assessments were excluded
+    scale: Cohen's d
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; the article does not say how long after instruction
+  result:
+    measure_type: cohens_d
+    estimate: 1.48
+    ci_lower: 1.088
+    ci_upper: 1.872
+    interval_type: confidence
+    k:
+      value: 1
+      unit: studies
+    note: Quasi-experiment in high school physics, Portugal; 81 in 4C/ID classes and 50 in expository classes, two
+      weeks; transfer test. The largest of the 12 effects.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: Melo and Miranda (2014) 1.4800 [ 1.0880; 1.8720]
+  source_location: Table 3; design and samples from Table 2
+- id: van-es-jeuring-2017
+  sample:
+    value: 129
+    unit: participants
+  comparison_ref: fourcid-vs-constructionism
+  outcome:
+    construct: 'Performance: knowledge or complex skills'
+    source_language: performance
+    measure: Each primary study's test of knowledge or skill; self-assessments were excluded
+    scale: Cohen's d
+    direction: higher-is-better
+    role: capability-evidence
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: as measured in the primary studies; the article does not say how long after instruction
+  result:
+    measure_type: cohens_d
+    estimate: 0.02
+    ci_lower: -0.3132
+    ci_upper: 0.3532
+    interval_type: confidence
+    k:
+      value: 1
+      unit: studies
+    note: Quasi-experiment in elementary school programming, Netherlands, five lessons; the smallest of the 12 effects.
+      Table 2 prints groups of 75 and 55 beside a total of 129, and d = 0.019.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: partial
+    implementation_detail: partial
+    outcome_timing: unreported
+    effect_size: observed
+    pooled_k: observed
+  source_quote: van Es and Jeuring (2017) 0.0200 [-0.3132; 0.3532]
+  source_location: Table 3; design and samples from Table 2
+not_yet_extracted:
+- 'The other eight study effects in Table 3: Flores 0.41, Kolcu et al. 1.26, Martinez-Mediano and Losada 0.99, Melo
+  and Miranda (2015) 1.09, Peng et al. 0.43, Rosenberg-Kima 0.58, Sarfo and Elen 1.03, Zhao et al. 0.34, with intervals
+  and weights.'
+- Table 4, correlations among the moderators.
+- Full meta-regression, permutation test and p-curve output, said to be in supporting information not seen here.

@@ -43,8 +43,9 @@ Qualitative analysis of focus group discussions with seven urban educators after
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Teachers who held participatory design meetings reported changes in educational practice far more frequently than control teachers](pd-teachers-reported-more-changes.md) — the general claim this finding bears on, with the studies behind it
 - [Course-based emphasis on reframing and stakeholder inquiry shifts pre-service teachers toward informed-designer stances](course-emphasis-on-reframing-shifts-teachers-toward-designerly-stances.md) — related
 - [Dispositions such as openness and shared responsibility are shaped by conditions, not fixed individual traits](dispositions-shaped-by-conditions.md) — related
 - [Teachers doing their first action research projects struggled to document valid evidence of change, and many moved toward building explanations from classroom observation](action-research-epistemic-shift.md) — related

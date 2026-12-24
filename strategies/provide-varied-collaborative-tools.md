@@ -39,7 +39,7 @@ Provide students with a varied set of synchronous and asynchronous tools (e.g., 
 
 ## Claims
 
-- [Students communicate more frequently but with lower-quality content in the synchronous chat room than in the asynchronous discussion forum](../claims/synchronous-vs-asynchronous-communication-quality.md) [~W]
+- [In one cohort of 164 students, chat messages differ slightly from forum posts in their share of social and cognitive process words, but not in affective words](../claims/synchronous-vs-asynchronous-communication-quality.md) [~W]
 - [Forum discussion contains more social and regulative comments and longer messages; anchored discussion is briefer with more messages](../claims/forum-more-social-regulative-comments.md) [~W]
 - [Synchronous private messages are shorter, easier to read, and use fewer academic words than asynchronous notes in dual-mode online courses](../claims/sync-messages-shorter-easier-less-academic-than-notes.md) [~W]
 

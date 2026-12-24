@@ -74,7 +74,7 @@ Argumentation improves conceptual understanding and scientific reasoning because
 - [Argumentation-based learning activities did not produce a statistically significant difference in 7th graders' conceptual understanding of Force and Motion compared with regular instruction](../claims/argumentation-no-significant-conceptual-understanding-gain-force-motion.md) [-W] — attached 2026-11-01 from Buber et al. (2017), which proposed "Learning activities based on argumentation for the 7th grade Force and Motion unit"; tests this page's relationship.
 
 ## The evidence by question
-- *Does structured argument with peers improve learners' individual argument and content learning?* [Argumentation Improves Reasoning](../claims/argumentation-improves-reasoning.md) [+S]
+- *Does structured argument with peers improve learners' individual argument and content learning?* [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](../claims/argumentation-improves-reasoning.md) [+S]
 - *Does AI feedback or AI support improve learners' arguments and justifications, and in which designs?* [Direct GenAI-supported feedback improves immediate argument-quality gain over peer feedback, while reflective and hybrid designs outperform direct GenAI feedback](../claims/genai-feedback-design-argument-quality-gain.md) [+M]
 
 ## Related Elements

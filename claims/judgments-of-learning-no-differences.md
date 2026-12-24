@@ -43,7 +43,8 @@ Post-immediate-posttest judgment-of-learning ratings in the 115-participant expe
 
 ## Discussion
 
-
 ## Related Claims
+
+- [About two thirds of learners judged blocking more effective than interleaving, although blocking gave worse or no better test performance](metacognitive-illusion-blocking-interleaving.md) — the general claim this finding bears on, with the studies behind it
 - [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) — related
 - [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) — related

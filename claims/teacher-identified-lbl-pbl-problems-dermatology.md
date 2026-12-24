@@ -62,8 +62,9 @@ Teacher questionnaire item on PBL problems; the article adds that 70% believed P
 
 ## Discussion
 
-
 ## Related Claims
+
+- [PBL implementation challenges include increased workload, larger-than-recommended group sizes, and need for specialized training (review-reported)](pbl-implementation-challenges-workload-group-size.md) — the general claim this finding bears on, with the studies behind it
 - [Surveyed dermatology teachers showed high acceptance of the DCBL model, with 98.1% expecting enhanced learning outcomes and 100% willing to adopt it](dcbl-teacher-acceptance-expectations.md) — related
 - [Applying PBL widely in Chinese pediatric medical education is constrained by time demands, student knowledge-structure difficulties, and faculty and financial resources](pbl-adoption-barriers-chinese-pediatric-education.md) — related
 - [Students perceive case-based learning in preclinical physiology as more engaging and motivating than traditional didactic lectures in a resource-limited setting](cbl-perceived-more-engaging-than-lectures.md) — related

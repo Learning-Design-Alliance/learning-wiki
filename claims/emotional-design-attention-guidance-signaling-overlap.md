@@ -67,6 +67,6 @@ Authors' interpretive statement in the Discussion about conceptual boundaries be
 - [Anthropomorphism is the most common emotional design feature, implemented in 23 of 35 reviewed articles (66%)](anthropomorphism-most-common-emotional-design-feature.md) — related
 - [Review reports that advanced emotional design with endogenous visual characteristics promoted learning while simple format and basic emotional design did not (Bülbül & Kuzu, 2021)](bulbul-kuzu-advanced-emotional-design-learning.md) — related
 - [Visual sophistication of emotional design materials varies substantially and may act as a boundary condition for emotional design effects](design-sophistication-boundary-condition.md) — related
-- [Signaling Improves Learning](signaling-improves-learning.md) — a broader claim this one bears on
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — a broader claim this one bears on
 - [Highlighting shows low utility for improving learning outcomes](highlighting-low-utility.md) — related
 - [Highlighting a feature by drawing a line in the dirt establishes a figure that becomes a public event guiding others' perception](highlighting-line-in-dirt-public-event.md) — related

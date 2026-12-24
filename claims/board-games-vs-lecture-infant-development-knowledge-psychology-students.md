@@ -62,6 +62,9 @@ Post hoc group comparison in the same experiment. The board-game group "exhibite
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that simulation games support near transfer of knowledge but evidence for long-term or far transfer is less robust](simulation-near-transfer-robust-far-transfer-weak.md) — the general claim this finding bears on, with the studies behind it
+
+- [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [Psychology students' infant-development test scores do not differ significantly between posttest and follow-up, whether taught with board games or by lecture](infant-development-scores-posttest-followup-board-games-and-lecture.md) — related

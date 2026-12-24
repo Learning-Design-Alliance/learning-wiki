@@ -44,8 +44,9 @@ Quasi-experimental pretest-posttest control group study, 24 children aged 60–7
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Mathematics video games yield a small, marginally significant achievement advantage over traditional classroom instruction in PreK-12](gbl-math-small-positive-overall-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Preschool children in a classroom that played board games gained more in mathematical reasoning than children in a comparison classroom on change scores](board-game-change-score-analysis-corroborates-effect.md) — related
 - [The board-game classroom's advantage over the comparison classroom was larger for children with medium and high initial skill, becoming significant above a pretest score of about 73](board-game-effects-stronger-medium-high-initial-skill.md) — related
 - [A six-week Snakes and Ladders board-game intervention significantly improved overall hydration knowledge in 6–7-year-old children compared with a no-intervention control group](board-game-hydration-knowledge-gains-children.md) — related

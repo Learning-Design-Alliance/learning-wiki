@@ -61,6 +61,21 @@ Tukey post hoc test following the between-group ANOVA; the article reports "sign
 
 > "The Tukey post hoc test reveals significantly higher motivation values in the Design group compared to the other two groups (Biology: p = 0.003, Reconstruction: p < 0.001)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do design and hands-on making projects motivate learners more than ordinary lessons?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (3 causal, 1 quant-synthesis, 1 theoretical, 1 review), `q2`–`q3`, 2 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Markus Reiser 2024](https://doi.org/10.3390/educsci14060607) | q2 · causal · r2 | i2; i?; i1 | this claim; [Pupils reported higher intrinsic motivation for each of three hands-on STEM units than for](all-three-stem-interventions-raise-intrinsic-motivation.md) (qualifies); [The motivational advantage of design-based lessons is carried by the girls, with no signif](design-motivation-advantage-carried-by-girls.md) (qualifies) |
+| [Nikolina Ribarić 2025](https://doi.org/10.3390/educsci15091241) | q3 · causal · r2 | i? | [Students randomly assigned to a multi-day hands-on STEM programme report higher STEM motiv](multi-day-stem-program-between-group-motivation.md) (supports) |
+| [Fan Ouyang and Weiqi Xu 2024](https://doi.org/10.1186/s40594-024-00469-4) | q3 · quant-synthesis · r2 | i2 | [Educational robotics has a moderate effect on students' STEM learning attitudes](educational-robotics-effect-learning-attitudes.md) (supports) |
+| [Loyens 2008](https://doi.org/10.1007/s11251-008-9059-4) | q2 · theoretical · r3 | i? | [Students in a collaborative, project-based engineering design course gained declarative kn](dinsmore-project-based-declarative-only.md) (counts against) |
+| [Remy M. J. P. Rikers 2008](https://doi.org/10.1007/s11251-008-9067-4) | q2 · review · r2 | i? | [Students in a collaborative, project-based engineering design course gained declarative kn](dinsmore-project-based-declarative-only.md) (counts against) |
+| [Rahardjanto 2019](https://doi.org/10.29333/iji.2019.12212a) | q2 · causal · r2 | i? | [Hybrid-PjBL does not significantly increase learning motivation relative to conventional i](hybrid-pjbl-motivation-null.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: The gender effect size in the Reconstruction group (d = 0.170) does not match its own t(129) = 2.108 with 62 boys and 69 girls, which gives d of about 0.37.
 

@@ -98,15 +98,15 @@ Two seventh-grade classes in Turkey, 48 students in all, studied circles for fou
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does a concrete stage help at all over abstract symbols alone?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **12 distinct studies** (6 causal, 3 review, 2 quant-synthesis, 1 qualitative), `q2`–`q4`, 2 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does a concrete stage help at all over abstract symbols alone?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **17 distinct studies** (9 causal, 4 review, 2 quant-synthesis, 1 qualitative, 1 theoretical), `q2`–`q4`, 3 of 17 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Carbonneau et al. 2013](https://doi.org/10.1037/a0031084) | q4 · quant-synthesis · r2 | i? | this claim |
 | Holmes 2013 | q3 · quant-synthesis · r2 | i1 · small effect, standardised mean difference 0.22 | this claim |
 | [Kontas 2016](https://doi.org/10.5539/jel.v5n3p10) | q2 · causal · r2 | i? | this claim |
-| [Kontra et al. 2015](https://doi.org/10.1177/0956797615569355) | q3 · causal · r? | i? | [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) (supports) |
-| [Zacharia & Olympiou 2011](https://doi.org/10.1016/j.learninstruc.2010.03.001) | q2 · causal · r? | i? | [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) (supports) |
+| [Kontra et al. 2015](https://doi.org/10.1177/0956797615569355) | q3 · causal · r? | i? | [Brief physical experience improves physics quiz scores in one set of experiments, while ph](physical-experience-enhances-science-learning.md) (supports) |
+| [Zacharia & Olympiou 2011](https://doi.org/10.1016/j.learninstruc.2010.03.001) | q2 · causal · r? | i? | [Brief physical experience improves physics quiz scores in one set of experiments, while ph](physical-experience-enhances-science-learning.md) (supports) |
 | [Kutbay 2020](https://doi.org/10.46328/ijemst.v8i2.710) | q2 · causal · r2 | i? | [Abstract and concrete animation representations do not differ significantly in middle scho](abstract-concrete-representation-no-difference.md) (qualifies) |
 | [Malikova Z 2026](https://doi.org/10.3389/feduc.2026.1964629) | q2 · review · r3 | i? | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptua](simulation-advantage-immediate-not-sustained.md) (qualifies) |
 | [Yossi Ben-Zion 2026](https://doi.org/10.1103/s8dy-kqy5) | q2 · causal · r1 | i? | [Students in AI-generated and prebuilt simulation labs scored higher on immediate conceptua](simulation-advantage-immediate-not-sustained.md) (qualifies) |
@@ -114,6 +114,11 @@ Two seventh-grade classes in Turkey, 48 students in all, studied circles for fou
 | [Ahlquist 2020](https://doi.org/10.17161/jomr.v6i1.12051) | q2 · qualitative · r2 | i? | [In the owl game, being shown the solids and working with pictures and labels did not help ](owl-game-body-based-experience-needed-for-solids.md) (supports) |
 | [Kelly McNeil 2026](https://doi.org/10.51388/20.500.12265/284) | q2 · review · r2 | i? | [The review reports that real-world experiential simulations offer affordances beyond virtu](real-world-simulations-embodiment-affordances.md) (supports) |
 | [Yannier et al. 2022](https://doi.org/10.1080/10508406.2022.2032071) | q3 · causal · r2 | i3 · large, statistically reliable quantified effects on both concept learning (d=1.45) and engineering transfer (d=0.96), plus a 4x engagement-time difference | [AI-mediated feedback in hands-on exhibits improves learning and engagement](ai-mediated-feedback-in-hands-on-exhibits-improves-learning-and-engagement.md) (qualifies) |
+| [Purwadi 2019](https://doi.org/10.29333/iji.2019.12171a) | q2 · causal · r1 | i? | [Third graders in a class taught fractions with the Concrete-Pictorial-Abstract (CPA) strat](cpa-improves-mcu-mr-fractions-grade3.md) (supports) |
+| [Emily K. Miller 2025](https://doi.org/10.3390/educsci15030266) | q2 · review · r2 | i? | [The review reports that the Concrete–Representational–Abstract instructional sequence was ](cra-sequence-math-improvements-across-grade-levels.md) (supports) |
+| [Mark Boylan 2018](https://doi.org/10.3390/educsci8040202) | q2 · theoretical · r3 | i? | [Use of visual representations and concrete materials shows positive effects in RCTs and me](representations-manipulatives-positive-effects.md) (supports) |
+| [McNeil 2012](https://doi.org/10.1016/j.learninstruc.2012.05.001) | q3 · causal · r2 | i3; i? | [At immediate transfer, the concrete condition performed significantly worse than the gener](generic-beats-concrete-immediate-transfer.md) (counts against); [The generic condition's immediate advantage over the concrete condition dissipated by one ](generic-advantage-dissipates-over-weeks.md) (qualifies) |
+| [Amy Bennett 2019](https://doi.org/10.1037/edu0000318) | q3 · causal · r2 | i? | [Learning number symbols from multiple concrete representations carries a cost compared wit](cost-of-multiple-concrete-representations.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -155,8 +160,8 @@ Two separate meta-analyses agree on the direction. Carbonneau et al. compared co
 - [The visual cues instructors found most useful for explaining VR stage lighting were not the ones novice learners rated most helpful](representation-alignment-tension-expert-novice.md) — related
 - [Concreteness fading enables learners to build a store of memorable images usable when abstract symbols lose meaning](fading-builds-memorable-images.md) — related
 - [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](cognitive-disequilibrium-motivates-conceptual-change.md) — a proposed mechanism linking manipulation to conceptual learning
-- [Case-based learning improves exam performance](case-based-learning-improves-exam-performance.md) — an alternative contextualized, activity-based format
-- [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — related
+- [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — an alternative contextualized, activity-based format
+- [Brief physical experience improves physics quiz scores in one set of experiments, while physical and virtual experimentation teach heat and temperature concepts equally well in another](physical-experience-enhances-science-learning.md) — related
 - [Concreteness fading guides learners to strip away extraneous concrete properties and distill generic, generalizable properties](fading-distills-generalizable-properties.md) — related
 - [Symbols-only training improved kindergarteners' performance on difficult place value items, but base-10 blocks training did not](symbols-only-training-improves-difficult-items.md) — reports the opposite
 - [AI-mediated feedback in hands-on exhibits improves learning and engagement](ai-mediated-feedback-in-hands-on-exhibits-improves-learning-and-engagement.md) — related

@@ -43,7 +43,8 @@ Pre-post administration of the Haidet Classroom Engagement Survey (Cronbach's al
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Health learners respond positively to team-based learning, and in one non-randomised study medical students were more engaged in it than an earlier group was in lectures](tbl-improves-engagement.md) — the general claim this finding bears on, with the studies behind it
 - [Self-reported perceived collective efficacy for group learning rose significantly from pre-test to post-test after a TBL course, in one uncontrolled pre-post study](tbl-improves-perceived-collective-efficacy.md) — related
 - [Students' self-rated attitudes toward team-based learning rose significantly from pre-test to post-test after a TBL course, except satisfaction with group member evaluation, in one uncontrolled pre-post study](tbl-improves-teamwork-attitudes-except-peer-assessment.md) — related

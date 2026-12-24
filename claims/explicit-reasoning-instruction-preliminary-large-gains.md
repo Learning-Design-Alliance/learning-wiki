@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In one class of 14 non-science majors, preliminary explicit instruction in scientific reasoning patterns (e.g., IAT statement construction) was followed by a larger average normalized LCTSR gain (68%) than in earlier courses without it (11%, n=42)
-description: In one class of 14 non-science majors, preliminary explicit instruction in scientific reasoning patterns (e.g., IAT statement construction) was followed by a larger average normalized LCTSR gain (68%) than in earlier courses without it (11%, n=42)
+title: "In one class of about 15 students with no comparison group, inquiry physics with explicit reasoning activities was followed by a normalised gain of 0.68 on a scientific reasoning test"
+description: "In one class of about 15 students with no comparison group, inquiry physics with explicit reasoning activities was followed by a normalised gain of 0.68 on a scientific reasoning test"
 id: explicit-reasoning-instruction-preliminary-large-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# In one class of 14 non-science majors, preliminary explicit instruction in scientific reasoning patterns (e.g., IAT statement construction) was followed by a larger average normalized LCTSR gain (68%) than in earlier courses without it (11%, n=42)
+# In one class of about 15 students with no comparison group, inquiry physics with explicit reasoning activities was followed by a normalised gain of 0.68 on a scientific reasoning test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -44,7 +44,7 @@ Preliminary test class (15 students from both physics-major and general-educatio
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does teaching reasoning patterns explicitly develop learners' scientific reasoning more than content instruction or unguided inquiry does?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **9 distinct studies** (4 causal, 2 quant-synthesis, 2 review, 1 theoretical), `q1`–`q4`, 2 of 9 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does teaching reasoning patterns explicitly develop learners' scientific reasoning more than content instruction or unguided inquiry does?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **11 distinct studies** (5 causal, 3 review, 2 quant-synthesis, 1 theoretical), `q1`–`q4`, 2 of 11 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -53,10 +53,12 @@ Preliminary test class (15 students from both physics-major and general-educatio
 | [Alfieri et al. 2011](https://doi.org/10.1037/a0021017) | q4 · quant-synthesis · r? | i1 · small effect, d=0.38 favouring explicit instruction over unassisted discovery | [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) (supports) |
 | [Klahr & Nigam 2004](https://doi.org/10.1111/j.0956-7976.2004.00737.x) | q3 · causal · r? | i? | [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) (supports) |
 | [Kirschner et al. 2006](https://doi.org/10.1207/s15326985ep4102_1) | q2 · review · r? | i? | [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) (supports) |
-| [Manu Kapur 2016](https://doi.org/10.1080/00461520.2016.1155457) | q3 · theoretical · r3 | i? | [Direct instruction's advantages do not persist over the longer term](direct-instruction-advantages-vanish-long-term.md) (qualifies) |
-| [Zhou 2023](https://doi.org/10.1080/10494820.2023.2205904) | q3 · quant-synthesis · r? | i2 · medium effect, g=0.603 (learn to argue), g=0.596 (argue to learn) | [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) (qualifies) |
-| [Kuhn & Crowell 2011](https://doi.org/10.1177/0956797611402512) | q2 · causal · r? | i? | [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) (qualifies) |
+| [Manu Kapur 2016](https://doi.org/10.1080/00461520.2016.1155457) | q3 · theoretical · r3 | i? | [Direct instruction is neither necessary nor sufficient for lasting learning, and problem-b](direct-instruction-advantages-vanish-long-term.md) (qualifies) |
+| [Zhou 2023](https://doi.org/10.1080/10494820.2023.2205904) | q3 · quant-synthesis · r? | i2 · medium effect, g=0.603 (learn to argue), g=0.596 (argue to learn) | [Practising argumentation with peers, online or in dialogue, is followed by moderately bett](argumentation-improves-reasoning.md) (qualifies) |
+| [Kuhn & Crowell 2011](https://doi.org/10.1177/0956797611402512) | q2 · causal · r? | i? | [Practising argumentation with peers, online or in dialogue, is followed by moderately bett](argumentation-improves-reasoning.md) (qualifies) |
 | [reasoning-tests-1](https://doi.org/10.51388/20.500.12265/250) | q1 · review · r? | i? | [Productive discourse practices correlate with improved performance on standardized tests o](discourse-practices-correlate-reasoning-tests.md) (qualifies) |
+| [de Jong 2023](https://doi.org/10.1016/j.edurev.2023.100536) | q2 · review · r2 | i? | [Explicit teaching of the control-of-variables strategy shows no advantage over not explici](cvs-explicit-teaching-no-advantage.md) (counts against) |
+| Chen 2016 | q2 · causal · r? | i? | [The thesis reports, citing Klahr and Nigam (2004), that discovered and explicitly taught s](klahr-nigam-discovery-knowledge-quality-no-difference-cited.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -65,7 +67,7 @@ Preliminary test class (15 students from both physics-major and general-educatio
 ## Related Claims
 - [In physics-based courses for non-science majors taught with active-engagement pedagogy, normalized gains were 0.38–0.42 on content tests but 0.06 on a scientific-reasoning test](reformed-pedagogy-content-gains-but-no-reasoning-gains.md) — related
 - [Pre-instruction LCTSR scores correlate with normalized learning gains, most strongly for theoretical content (TUG-K r=0.59) and more weakly for descriptive content (DIRECT r=0.50)](lctsr-prescore-correlates-content-gains-theoretical-strongest.md) — related
-- [Argumentation Improves Reasoning](argumentation-improves-reasoning.md) — a broader claim this one bears on
+- [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — a broader claim this one bears on
 - [Productive discourse practices correlate with improved performance on standardized tests of reasoning](discourse-practices-correlate-reasoning-tests.md) — related
 - [Explicit teaching of the control-of-variables strategy shows no advantage over not explicitly teaching it, per the Schwichow et al. meta-analysis cited in the review](cvs-explicit-teaching-no-advantage.md) — related
 - [Scientific reasoning gains (LCTSR) are equal between flipped and nonflipped active classrooms and significant within both](lctsr-reasoning-gains-equal-flipped-nonflipped.md) — related

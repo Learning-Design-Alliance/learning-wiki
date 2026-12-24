@@ -43,8 +43,9 @@ Pairwise comparisons within the repeated measures ANOVA on test scores of 55 stu
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Trained skills show substantial loss over periods of nonuse, with decay growing from near zero immediately after training to over one standard deviation after more than a year](substantial-skill-loss-with-nonuse.md) — the general claim this finding bears on, with the studies behind it
 - [Students scored higher on software formatting tasks after demonstration-based video tutorials than before them, both during practice and two weeks later](dbt-video-tutorials-improve-procedural-knowledge.md) — related
 - [The demonstration-with-review tutorial outperformed the demonstration-only control on practice, immediate post-test and delayed post-test](review-tutorial-outperforms-demonstration-only.md) — related
 - [DBT-based video tutorials significantly raise both task relevance and self-efficacy from before to after training](dbt-tutorials-raise-task-relevance-self-efficacy.md) — related

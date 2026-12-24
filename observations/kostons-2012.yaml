@@ -1,0 +1,904 @@
+# Kostons, van Gog & Paas (2012): training self-assessment and task-selection
+# skills. Two randomised experiments with Dutch secondary students, on heredity
+# problems. Both are in this one file; arm and observation ids begin e1- or e2-.
+# `evidence_base.size` is Experiment 1 (80), the experiment the wiki claim cites,
+# and Experiment 2 (90) is in additional_sizes, because the article prints no total.
+# 
+# Both accuracy measures are ERROR scores: lower is more accurate. The article
+# prints its Experiment 2 d values as positive when training was better, and they
+# are kept that way.
+# 
+# Read from the authors' manuscript in the Wollongong repository ("In Press").
+# Section 3.2 says "learning gains as dependent variable" when introducing the two
+# accuracy analyses as well, which reads as a slip; the results are recorded under
+# the outcome each sentence names. The Experiment 2 contrasts are one-tailed. The
+# direction of misjudgement (over- or underestimating) is never reported.
+
+schema_version: 2
+
+study:
+  key: kostons-2012
+  citation: 'Kostons, D., van Gog, T., & Paas, F. (2012). Training self-assessment and task-selection
+    skills: A cognitive approach to improving self-regulated learning. Learning and Instruction, 22(2),
+    121–132.'
+  doi: 10.1016/j.learninstruc.2011.08.004
+  design:
+    family: randomized-controlled-trial
+    design_detail: 'Two experiments, each in one Dutch school. Experiment 1: 2 x 2 factorial, self-assessment
+      modeling examples (yes, no) by task-selection modeling examples (yes, no), students randomly assigned
+      to one of four conditions. Experiment 2: students in participating classes randomly assigned to
+      modeling, practice or control a week before the study; absences left the groups unequal. The article
+      calls both experiments and does not use the word trial.'
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+
+appears_in:
+- claim: self-assessment-accuracy-is-low-without-training
+  bearing: supports
+  anchor: kostons-et-al-2012
+
+evidence_base:
+  unit: participants
+  size:
+    value: 80
+    unit: participants
+  additional_sizes:
+  - value: 90
+    unit: participants
+    note: Experiment 2, a separate sample; `size` is Experiment 1
+  - value: 31
+    unit: participants
+    note: Experiment 2 participants whose posttest task-selection accuracy could not be computed because
+      of missing values
+  population:
+    description: 'Experiment 1: 80 Dutch students (44 female, 36 male) in the fourth year of pre-university
+      education, one school. Experiment 2: 90 Dutch students (50 female, 40 male) in the third year of
+      Higher General Secondary Education, one school. None had been taught heredity.'
+    age_or_stage: Experiment 1 age M = 15.23, SD = .53; Experiment 2 age M = 14.66, SD = .71
+    age:
+      unit: years
+      mean: 15.23
+      sd: 0.53
+      note: Experiment 1; Experiment 2 mean 14.66, SD .71
+  context:
+    setting: Computer room at the participants' school, one session of about 70 minutes (Experiment 1)
+      or 110 minutes (Experiment 2), heredity problems on the laws of Mendel at five levels of complexity.
+      Students got no feedback on their answers, self-assessments or task choices.
+  arms:
+  - id: e1-sa-ts
+    description: Experiment 1. Four screen-recorded modeling examples in which the model solves a heredity
+      problem, assesses their own performance step by step, and selects the next task from the performance
+      and mental effort scores.
+    size:
+      value: 20
+      unit: participants
+    elements:
+    - term: modeling examples
+      anchors:
+      - elements/modeling
+    dose:
+      amount: 4
+      unit: modeling examples
+      detail: Two at complexity level 1 and two at level 2; sessions of approximately 70 minutes including
+        the tests
+  - id: e1-sa
+    description: Experiment 1. The same four examples with the model solving the problem and assessing
+      their own performance, without task selection.
+    size:
+      value: 20
+      unit: participants
+    elements:
+    - term: modeling examples
+      anchors:
+      - elements/modeling
+    dose:
+      amount: 4
+      unit: modeling examples
+      detail: Two at complexity level 1 and two at level 2; sessions of approximately 70 minutes including
+        the tests
+  - id: e1-ts
+    description: Experiment 1. The same four examples with the model solving the problem and selecting
+      the next task from a performance score given without explanation.
+    size:
+      value: 19
+      unit: participants
+    elements:
+    - term: modeling examples
+      anchors:
+      - elements/modeling
+    dose:
+      amount: 4
+      unit: modeling examples
+      detail: Two at complexity level 1 and two at level 2; sessions of approximately 70 minutes including
+        the tests
+  - id: e1-no
+    description: Experiment 1. The same four examples with the model only solving the problem; students
+      spent the remaining time finding and correcting errors in the model's solution.
+    size:
+      value: 21
+      unit: participants
+    dose:
+      amount: 4
+      unit: modeling examples
+      detail: Two at complexity level 1 and two at level 2; sessions of approximately 70 minutes including
+        the tests
+  - id: e2-modeling
+    description: Experiment 2. Self-assessment and task-selection skills taught by modeling examples,
+      as in the combined condition of Experiment 1, then eight self-chosen practice tasks.
+    size:
+      value: 32
+      unit: participants
+    elements:
+    - term: modeling examples
+      anchors:
+      - elements/modeling
+    dose:
+      amount: 4
+      unit: modeling examples
+      detail: Two at complexity level 1 and two at level 2; sessions of approximately 110 minutes including
+        the tests
+  - id: e2-practice
+    description: Experiment 2. The assessment and selection rules explained without a concrete example;
+      students then watched the model solve each of four problems, assessed the model's performance and
+      chose the model's next task, then did eight self-chosen practice tasks.
+    size:
+      value: 25
+      unit: participants
+    dose:
+      amount: 4
+      unit: modeling examples
+      detail: Two at complexity level 1 and two at level 2; sessions of approximately 110 minutes including
+        the tests
+  - id: e2-control
+    description: 'Experiment 2. No teaching of self-assessment or task selection: students watched the
+      model solve the four problems and found and corrected errors, then did eight self-chosen practice
+      tasks.'
+    size:
+      value: 33
+      unit: participants
+    dose:
+      amount: 4
+      unit: modeling examples
+      detail: Two at complexity level 1 and two at level 2; sessions of approximately 110 minutes including
+        the tests
+
+comparisons:
+
+- id: e1-sa-examples
+  kind: between-groups
+  index_arm:
+  - e1-sa-ts
+  - e1-sa
+  reference_arm:
+  - e1-ts
+  - e1-no
+  description: Experiment 1, main effect of the factor self-assessment modeling examples (yes against
+    no).
+
+- id: e1-ts-examples
+  kind: between-groups
+  index_arm:
+  - e1-sa-ts
+  - e1-ts
+  reference_arm:
+  - e1-sa
+  - e1-no
+  description: Experiment 1, main effect of the factor task-selection modeling examples (yes against no).
+
+- id: e1-four-conditions
+  kind: between-groups
+  index_arm:
+  - e1-sa-ts
+  - e1-sa
+  - e1-ts
+  reference_arm: e1-no
+  description: Experiment 1, differences among the four conditions tested together.
+
+- id: e2-modeling-vs-control
+  kind: between-groups
+  index_arm: e2-modeling
+  reference_arm: e2-control
+  description: Experiment 2, training by modeling examples against no training; every group then chose
+    its own practice tasks.
+
+- id: e2-practice-vs-control
+  kind: between-groups
+  index_arm: e2-practice
+  reference_arm: e2-control
+  description: Experiment 2, training by explained rules and practice against no training.
+
+- id: e2-modeling-vs-practice
+  kind: between-groups
+  index_arm: e2-modeling
+  reference_arm: e2-practice
+  description: Experiment 2, the two kinds of training against each other.
+
+observations:
+
+- id: e1-self-assessment-accuracy-sa-examples
+  sample:
+    value: 80
+    unit: participants
+  comparison_ref: e1-sa-examples
+  outcome:
+    construct: Self-assessment accuracy
+    source_language: self-assessment accuracy
+    measure: Mean absolute difference between self-assessed and objective performance over five heredity
+      problems, leaving out problems where both scores were zero
+    scale: absolute difference on a 0-5 scale; 0 = fully accurate
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest directly after the modeling examples, same session (Experiment 1)
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.1
+    statistic: F(1, 76) = 8.04, MSE = 33.08
+    p_value: '.006'
+    model: '2 x 2 ANOVA: self-assessment modeling examples by task-selection modeling examples'
+    descriptives: studied self-assessment examples M = .81 (SD = .54), did not M = 1.23 (SD = .75); lower
+      is more accurate
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: participants who had studied self-assessment modeling examples were more accurate (M =
+    .81, SD = .54) than participants who had not studied those examples (M = 1.23, SD = .75), F(1, 76)
+    = 8.04, MSE = 33.08, p = .006, ηp 2 = .10.
+  source_location: 2.2.2
+
+- id: e1-mean-self-assessment-with-examples
+  arm_ref:
+  - e1-sa-ts
+  - e1-sa
+  outcome:
+    construct: Self-assessment accuracy
+    source_language: self-assessment accuracy
+    measure: Mean absolute difference between self-assessed and objective performance over five heredity
+      problems, leaving out problems where both scores were zero
+    scale: absolute difference on a 0-5 scale; 0 = fully accurate
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest directly after the modeling examples, same session (Experiment 1)
+  result:
+    measure_type: mean
+    estimate: 0.81
+    sd: 0.54
+    unit: points of absolute difference (0-5 scale)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The mean is pooled over two of the four cells; the article does not print the pooled
+    n, so no sample is given.
+  source_quote: participants who had studied self-assessment modeling examples were more accurate (M =
+    .81, SD = .54) than participants who had not studied those examples (M = 1.23, SD = .75), F(1, 76)
+    = 8.04, MSE = 33.08, p = .006, ηp 2 = .10.
+  source_location: 2.2.2
+
+- id: e1-mean-self-assessment-without-examples
+  arm_ref:
+  - e1-ts
+  - e1-no
+  outcome:
+    construct: Self-assessment accuracy
+    source_language: self-assessment accuracy
+    measure: Mean absolute difference between self-assessed and objective performance over five heredity
+      problems, leaving out problems where both scores were zero
+    scale: absolute difference on a 0-5 scale; 0 = fully accurate
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest directly after the modeling examples, same session (Experiment 1)
+  result:
+    measure_type: mean
+    estimate: 1.23
+    sd: 0.75
+    unit: points of absolute difference (0-5 scale)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The mean is pooled over two of the four cells; the article does not print the pooled
+    n, so no sample is given.
+  source_quote: participants who had studied self-assessment modeling examples were more accurate (M =
+    .81, SD = .54) than participants who had not studied those examples (M = 1.23, SD = .75), F(1, 76)
+    = 8.04, MSE = 33.08, p = .006, ηp 2 = .10.
+  source_location: 2.2.2
+
+- id: e1-self-assessment-accuracy-ts-examples
+  sample:
+    value: 80
+    unit: participants
+  comparison_ref: e1-ts-examples
+  outcome:
+    construct: Self-assessment accuracy
+    source_language: self-assessment accuracy
+    measure: Mean absolute difference between self-assessed and objective performance over five heredity
+      problems, leaving out problems where both scores were zero
+    scale: absolute difference on a 0-5 scale; 0 = fully accurate
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest directly after the modeling examples, same session (Experiment 1)
+  result:
+    measure_type: other
+    statistic: F(1, 76) < 1
+    p_value: ns
+    model: '2 x 2 ANOVA: self-assessment modeling examples by task-selection modeling examples'
+    interpretation: Training task selection did not make self-assessment more accurate; no interaction
+      between the two factors either.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: No main effect of Task-Selection Modeling Examples nor an interaction effect was found,
+    both F(1, 76) < 1, ns
+  source_location: 2.2.2
+
+- id: e1-task-selection-accuracy-ts-examples
+  comparison_ref: e1-ts-examples
+  outcome:
+    construct: Task-selection accuracy
+    source_language: task-selection accuracy
+    measure: Absolute difference between the step size recommended from the self-assessed performance
+      and mental effort scores and the step size the student chose
+    scale: absolute difference in rows of the task database; 0 = fully accurate
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest directly after the modeling examples, same session (Experiment 1)
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.14
+    statistic: F(1, 71) = 11.57, MSE = 323.27
+    p_value: '.001'
+    model: '2 x 2 ANOVA: self-assessment modeling examples by task-selection modeling examples'
+    descriptives: studied task-selection examples M = 2.31 (SD = 2.18), did not M = 3.96 (SD = 2.06);
+      lower is more accurate
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: Task-selection accuracy could not be computed for five of the 80 participants (missing
+    values); the article does not print the analysed n beyond the error degrees of freedom.
+  source_quote: participants who had studied task-selection modeling examples were more accurate (M =
+    2.31, SD = 2.18) than participants who had not studied those examples (M = 3.96, SD = 2.06), F(1,
+    71) = 11.57, MSE = 323.27, p = .001, ηp 2 = .14.
+  source_location: 2.2.3
+
+- id: e1-mean-task-selection-with-examples
+  arm_ref:
+  - e1-sa-ts
+  - e1-ts
+  outcome:
+    construct: Task-selection accuracy
+    source_language: task-selection accuracy
+    measure: Absolute difference between the step size recommended from the self-assessed performance
+      and mental effort scores and the step size the student chose
+    scale: absolute difference in rows of the task database; 0 = fully accurate
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest directly after the modeling examples, same session (Experiment 1)
+  result:
+    measure_type: mean
+    estimate: 2.31
+    sd: 2.18
+    unit: rows of absolute difference from the recommended step size
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The mean is pooled over two of the four cells; the article does not print the pooled
+    n, so no sample is given. Task-selection accuracy could not be computed for five of the 80 participants
+    (missing values); the article does not print the analysed n beyond the error degrees of freedom.
+  source_quote: participants who had studied task-selection modeling examples were more accurate (M =
+    2.31, SD = 2.18) than participants who had not studied those examples (M = 3.96, SD = 2.06), F(1,
+    71) = 11.57, MSE = 323.27, p = .001, ηp 2 = .14.
+  source_location: 2.2.3
+
+- id: e1-mean-task-selection-without-examples
+  arm_ref:
+  - e1-sa
+  - e1-no
+  outcome:
+    construct: Task-selection accuracy
+    source_language: task-selection accuracy
+    measure: Absolute difference between the step size recommended from the self-assessed performance
+      and mental effort scores and the step size the student chose
+    scale: absolute difference in rows of the task database; 0 = fully accurate
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest directly after the modeling examples, same session (Experiment 1)
+  result:
+    measure_type: mean
+    estimate: 3.96
+    sd: 2.06
+    unit: rows of absolute difference from the recommended step size
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: The mean is pooled over two of the four cells; the article does not print the pooled
+    n, so no sample is given. Task-selection accuracy could not be computed for five of the 80 participants
+    (missing values); the article does not print the analysed n beyond the error degrees of freedom.
+  source_quote: participants who had studied task-selection modeling examples were more accurate (M =
+    2.31, SD = 2.18) than participants who had not studied those examples (M = 3.96, SD = 2.06), F(1,
+    71) = 11.57, MSE = 323.27, p = .001, ηp 2 = .14.
+  source_location: 2.2.3
+
+- id: e1-knowledge-gain-conditions
+  comparison_ref: e1-four-conditions
+  outcome:
+    construct: Learning of heredity problem solving
+    source_language: pretest to posttest knowledge gain
+    measure: Five heredity problems on paper before and after training, one point per correct solution
+      step
+    scale: pretest to posttest gain, maximum 25
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest directly after the modeling examples, same session (Experiment 1)
+  result:
+    measure_type: other
+    statistic: F(3, 74) < 1
+    p_value: ns
+    model: '2 x 2 ANOVA: self-assessment modeling examples by task-selection modeling examples'
+    interpretation: In Experiment 1, where every student got the same tasks, the training made no difference
+      to problem-solving gains.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: Pretest data of two of the 80 participants were missing.
+  source_quote: did not show any significant differences between conditions, F(3, 74) < 1, ns.
+  source_location: 2.2.1
+
+- id: e2-self-assessment-accuracy-modeling-vs-control
+  comparison_ref: e2-modeling-vs-control
+  outcome:
+    construct: Self-assessment accuracy
+    source_language: self-assessment accuracy
+    measure: Mean absolute difference between self-assessed and objective performance over five heredity
+      problems, leaving out problems where both scores were zero
+    scale: absolute difference on a 0-5 scale; 0 = fully accurate
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest after training and eight self-chosen practice tasks, same session (Experiment 2)
+  result:
+    measure_type: cohens_d
+    estimate: 0.41
+    statistic: t(87) = 1.81
+    p_value: .037, one-tailed
+    model: ANOVA with planned contrasts over the three conditions
+    descriptives: 'Table 2: modeling M = 1.41 (SD = .78), control M = 1.71 (SD = .68); lower is more accurate'
+    note: Printed as a positive d in favour of modeling (more accurate).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: self-assessment accuracy on the posttest was higher in the Modeling condition than in
+    the Control condition, t(87)= 1.81, p = .037, one-tailed, d = 0.41.
+  source_location: 3.2.1 and Table 2
+  observability_notes: The article prints no analysed n for this contrast beyond the error degrees of
+    freedom; the arms carry the group sizes.
+
+- id: e2-self-assessment-accuracy-practice-vs-control
+  comparison_ref: e2-practice-vs-control
+  outcome:
+    construct: Self-assessment accuracy
+    source_language: self-assessment accuracy
+    measure: Mean absolute difference between self-assessed and objective performance over five heredity
+      problems, leaving out problems where both scores were zero
+    scale: absolute difference on a 0-5 scale; 0 = fully accurate
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest after training and eight self-chosen practice tasks, same session (Experiment 2)
+  result:
+    measure_type: other
+    statistic: t(87) < 1
+    p_value: ns
+    model: ANOVA with planned contrasts over the three conditions
+    descriptives: 'Table 2: practice M = 1.55 (SD = .48), control M = 1.71 (SD = .68)'
+    interpretation: Rules explained and practised on the model's work did not make self-assessment significantly
+      more accurate than no training. No condition differed in self-assessment accuracy during the self-regulated
+      learning phase either (all t(64) < 1).
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: there was no significant difference between the Control condition and the Practice condition,
+    t(87) < 1, ns.
+  source_location: 3.2.1 and Table 2
+  observability_notes: The article prints no analysed n for this contrast beyond the error degrees of
+    freedom; the arms carry the group sizes.
+
+- id: e2-task-selection-accuracy-posttest
+  comparison_ref: e2-modeling-vs-control
+  outcome:
+    construct: Task-selection accuracy
+    source_language: task-selection accuracy
+    measure: Absolute difference between the step size recommended from the self-assessed performance
+      and mental effort scores and the step size the student chose
+    scale: absolute difference in rows of the task database; 0 = fully accurate
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest after training and eight self-chosen practice tasks, same session (Experiment 2)
+  result:
+    measure_type: other
+    statistic: all t(56) < 1
+    p_value: ns
+    model: ANOVA with planned contrasts over the three conditions
+    descriptives: 'Table 2: modeling M = 4.20 (SD = 1.49), practice M = 4.87 (SD = 2.13), control M =
+      4.28 (SD = 1.87)'
+    note: The same sentence covers all three contrasts between conditions.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: 'Not computable for 31 of the 90 participants (missing values): 10 modeling, 9
+    practice, 12 control.'
+  source_quote: there were no significant differences between conditions in task- selection accuracy on
+    the posttest (all t(56) < 1, ns).
+  source_location: 3.2.2 and Table 2
+
+- id: e2-task-selection-accuracy-learning-phase-modeling
+  comparison_ref: e2-modeling-vs-control
+  outcome:
+    construct: Task-selection accuracy
+    source_language: task-selection accuracy
+    measure: Absolute difference between the step size recommended from the self-assessed performance
+      and mental effort scores and the step size the student chose
+    scale: absolute difference in rows of the task database; 0 = fully accurate
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the self-regulated learning phase, directly after training (Experiment 2)
+  result:
+    measure_type: cohens_d
+    estimate: 0.74
+    statistic: t(63) = 2.74
+    p_value: .004, one-tailed
+    model: ANOVA with planned contrasts over the three conditions
+    descriptives: 'Table 2: modeling M = 2.28 (SD = 1.60), control M = 3.90 (SD = 2.67); lower is more
+      accurate'
+    note: Conventional problems only; not every participant did one. Printed as a positive d in favour
+      of modeling.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: accuracy in the Modeling condition was higher than in the Control condition (t(63)= 2.74,
+    p = .004, one-tailed, d = 0.74)
+  source_location: 3.2.2 and Table 2
+  observability_notes: The article prints no analysed n for this contrast beyond the error degrees of
+    freedom; the arms carry the group sizes.
+
+- id: e2-task-selection-accuracy-learning-phase-practice
+  comparison_ref: e2-practice-vs-control
+  outcome:
+    construct: Task-selection accuracy
+    source_language: task-selection accuracy
+    measure: Absolute difference between the step size recommended from the self-assessed performance
+      and mental effort scores and the step size the student chose
+    scale: absolute difference in rows of the task database; 0 = fully accurate
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: during the self-regulated learning phase, directly after training (Experiment 2)
+  result:
+    measure_type: cohens_d
+    estimate: 0.75
+    statistic: t(63) = 2.52
+    p_value: .007, one-tailed
+    model: ANOVA with planned contrasts over the three conditions
+    descriptives: 'Table 2: practice M = 2.25 (SD = 1.60), control M = 3.90 (SD = 2.67); lower is more
+      accurate'
+    note: Conventional problems only. Printed as a positive d in favour of practice.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: accuracy in the Practice condition was higher than in the Control condition (t(63)= 2.52,
+    p = .007, one-tailed, d = 0.75)
+  source_location: 3.2.2 and Table 2
+  observability_notes: The article prints no analysed n for this contrast beyond the error degrees of
+    freedom; the arms carry the group sizes.
+
+- id: e2-learning-gain-modeling-vs-control
+  comparison_ref: e2-modeling-vs-control
+  outcome:
+    construct: Learning of heredity problem solving
+    source_language: pretest to posttest knowledge gain
+    measure: Five heredity problems on paper before and after training, one point per correct solution
+      step
+    scale: pretest to posttest gain, maximum 25
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest after training and eight self-chosen practice tasks, same session (Experiment 2)
+  result:
+    measure_type: cohens_d
+    estimate: 0.64
+    statistic: t(87) = 2.68
+    p_value: .005, one-tailed
+    model: ANOVA with planned contrasts over the three conditions
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the Control condition gained less knowledge than both the Modeling condition (t(87)= 2.68,
+    p = .005, one-tailed, d = 0.64)
+  source_location: 3.2.3
+  observability_notes: The article prints no analysed n for this contrast beyond the error degrees of
+    freedom; the arms carry the group sizes.
+
+- id: e2-learning-gain-practice-vs-control
+  comparison_ref: e2-practice-vs-control
+  outcome:
+    construct: Learning of heredity problem solving
+    source_language: pretest to posttest knowledge gain
+    measure: Five heredity problems on paper before and after training, one point per correct solution
+      step
+    scale: pretest to posttest gain, maximum 25
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest after training and eight self-chosen practice tasks, same session (Experiment 2)
+  result:
+    measure_type: cohens_d
+    estimate: 0.61
+    statistic: t(87) = 2.27
+    p_value: .013, one-tailed
+    model: ANOVA with planned contrasts over the three conditions
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: the Practice condition (t(87)= 2.27, p = .013, one-tailed, d = 0.61).
+  source_location: 3.2.3
+  observability_notes: The article prints no analysed n for this contrast beyond the error degrees of
+    freedom; the arms carry the group sizes.
+
+- id: e2-learning-gain-modeling-vs-practice
+  comparison_ref: e2-modeling-vs-practice
+  outcome:
+    construct: Learning of heredity problem solving
+    source_language: pretest to posttest knowledge gain
+    measure: Five heredity problems on paper before and after training, one point per correct solution
+      step
+    scale: pretest to posttest gain, maximum 25
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest after training and eight self-chosen practice tasks, same session (Experiment 2)
+  result:
+    measure_type: other
+    statistic: t(87) < 1
+    p_value: ns
+    model: ANOVA with planned contrasts over the three conditions
+    interpretation: Neither kind of training did better than the other.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: the Modeling and the Practice conditions did not differ from each other (t(87) < 1, ns).
+    3.3 Discussion
+  source_location: 3.2.3
+  observability_notes: The article prints no analysed n for this contrast beyond the error degrees of
+    freedom; the arms carry the group sizes.
+
+- id: e2-mean-gain-modeling
+  sample:
+    value: 32
+    unit: participants
+  arm_ref: e2-modeling
+  outcome:
+    construct: Learning of heredity problem solving
+    source_language: pretest to posttest knowledge gain
+    measure: Five heredity problems on paper before and after training, one point per correct solution
+      step
+    scale: pretest to posttest gain, maximum 25
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest after training and eight self-chosen practice tasks, same session (Experiment 2)
+  result:
+    measure_type: mean
+    estimate: 12.22
+    sd: 6.03
+    unit: points gained from pretest to posttest (maximum 25)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Learning gain (max. = 25) 12.22 (6.03) 11.84 (5.44) 8.15 (6.66)
+  source_location: Table 2; columns are modeling, practice, control
+
+- id: e2-mean-gain-practice
+  sample:
+    value: 25
+    unit: participants
+  arm_ref: e2-practice
+  outcome:
+    construct: Learning of heredity problem solving
+    source_language: pretest to posttest knowledge gain
+    measure: Five heredity problems on paper before and after training, one point per correct solution
+      step
+    scale: pretest to posttest gain, maximum 25
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest after training and eight self-chosen practice tasks, same session (Experiment 2)
+  result:
+    measure_type: mean
+    estimate: 11.84
+    sd: 5.44
+    unit: points gained from pretest to posttest (maximum 25)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Learning gain (max. = 25) 12.22 (6.03) 11.84 (5.44) 8.15 (6.66)
+  source_location: Table 2; columns are modeling, practice, control
+
+- id: e2-mean-gain-control
+  sample:
+    value: 33
+    unit: participants
+  arm_ref: e2-control
+  outcome:
+    construct: Learning of heredity problem solving
+    source_language: pretest to posttest knowledge gain
+    measure: Five heredity problems on paper before and after training, one point per correct solution
+      step
+    scale: pretest to posttest gain, maximum 25
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: posttest after training and eight self-chosen practice tasks, same session (Experiment 2)
+  result:
+    measure_type: mean
+    estimate: 8.15
+    sd: 6.66
+    unit: points gained from pretest to posttest (maximum 25)
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: Learning gain (max. = 25) 12.22 (6.03) 11.84 (5.44) 8.15 (6.66)
+  source_location: Table 2; columns are modeling, practice, control
+
+not_yet_extracted:
+- Experiment 1 overall pretest (M = 3.42, SD = 5.01) and posttest (M = 15.74, SD = 6.08) scores, all conditions
+  together.
+- Experiment 2 pretest and posttest scores per condition (Table 2).
+- No significant correlations among pretest scores, gains, self-assessment accuracy and task-selection
+  accuracy in either experiment (all p > .20); no coefficients printed.

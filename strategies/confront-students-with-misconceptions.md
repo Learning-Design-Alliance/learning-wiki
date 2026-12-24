@@ -41,7 +41,7 @@ Among the new kinds of studies the review proposes, such as design experiments, 
 - [Instruction that confronts science misconceptions (conceptual-conflict interventions, refutation text) produces conceptual change more often than standard exposition](../claims/misconceptions-interfere-with-new-learning.md) [+W]
 - [Student misconceptions can be read as knowledge elements that serve in some contexts and are refined and reorganised during learning, rather than as strongly held flawed ideas that instruction must confront and replace](../claims/misconceptions-are-knowledge-elements-refined-not-replaced.md) [-W]
 - [Naive science ideas are extremely persistent and probably never disappear even after extensive training such as a Ph.D. in physics, so conceptual change as replacement may never truly be achieved](../claims/naive-ideas-persist-phd-conceptual-change-replacement-questioned.md) [-W]
-- [Alternative conceptions persist alongside scientific conceptions and resist change even after instruction](../claims/alternative-conceptions-persist-coexist.md) [+W]
+- [A theoretical review of earlier behavioural and brain-imaging work argues that learning science suppresses earlier intuitions rather than replacing them](../claims/alternative-conceptions-persist-coexist.md) [+W]
 - [Verification-lab predictions derive from authoritative sources rather than students' own ideas, so students may never confront their misconceptions](../claims/verification-lab-predictions-authoritative-source.md) [+W]
 
 ## Related Patterns

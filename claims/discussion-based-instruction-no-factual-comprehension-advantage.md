@@ -43,8 +43,9 @@ One-way ANOVA on post-treatment factual comprehension scores across four conditi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Discussion-based instruction improves interpretive comprehension over basal instruction in EFL college students](discussion-based-instruction-improves-interpretive-comprehension-efl.md) — related
 - [English language learners given Instructional Conversations and Literature Logs scored higher on factual (0.82) and interpretive (0.80) story comprehension, with only the factual result confirmed as significant in the WWC's text](ic-ll-significant-story-comprehension-rct.md) — reports the opposite
 - [When implemented alone, neither Literature Logs nor Instructional Conversations produced statistically significant comprehension effects, in contrast to the combined intervention](ic-ll-single-component-effects-nonsignificant.md) — related

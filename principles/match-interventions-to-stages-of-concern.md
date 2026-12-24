@@ -31,7 +31,7 @@ sources:
 # Match the form and content of staff development interventions to clients' assessed Stages of Concern
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 23 claims (14 for, 9 mixed) · 11 studies (3 associational, 2 review, 2 qualitative, 2 design, 2 theoretical), `q1`–`q2` · 0 of 11 report an effect size · 23 claims rest on one study
+> **Evidence** · 25 claims (16 for, 9 mixed) · 13 studies (4 review, 3 associational, 2 qualitative, 2 design, 2 theoretical), `q1`–`q2` · 0 of 13 report an effect size · 24 claims rest on one study
 
 ## Conditional relationship
 
@@ -115,7 +115,7 @@ These rows are untested proposals. A concerns reading is itself an intervention 
 
 No claim in this wiki compares support matched to Stages of Concern or Levels of Use with uniform or mismatched support. The claims below bear on parts of the relationship.
 
-- [Teachers' concerns follow a developmental trend from lower to higher stages during curriculum implementation](../claims/stages-of-concern-developmental-trend.md) [+M]: Kansas elementary teachers implementing the SCIS science curriculum, assessed five times from May 1975 to April 1976, 30 with data at every point; Stage 0–2 concerns decreased and Stage 4–6 concerns increased. Associational, `r1`, no effect size. It supports the stage sequence the matching depends on, not the matching itself.
+- [In one year-long study of thirty elementary teachers using a new science curriculum, concerns showed a general developmental trend](../claims/stages-of-concern-developmental-trend.md) [+M]: Kansas elementary teachers implementing the SCIS science curriculum, assessed five times from May 1975 to April 1976, 30 with data at every point; Stage 0–2 concerns decreased and Stage 4–6 concerns increased. Associational, `r1`, no effect size. It supports the stage sequence the matching depends on, not the matching itself.
 - [After a two-week SCIS workshop, participants' concerns were lower at the early stages and higher at the later stages than before it, with no comparison group](../claims/workshop-shifts-concerns-toward-user-profile.md) [+M]: before-and-after profiles for the 1975 workshop group, and for ten users and ten nonusers within it; nonusers moved from a typical nonuser to a typical user profile. No comparison group and no effect size; the workshop was not designed as stage-matched, so this shows concerns move with an intervention, not that matching helps.
 - [Follow-up or post-implementation contact by change agents relates most strongly to adoption success; without it adoption falters](../claims/follow-up-contact-strongest-adoption-success-factor.md) [+M]: from the SRI evaluation of the National Diffusion Network as reported in Hall (1978): of the activities studied, none related more strongly and consistently to adoption success than follow-up contact, and moral support was its most frequent purpose. Second-hand, no effect size, coded `theoretical · r2`. It supports continued contact, which the matching relies on.
 - [The LoU Interview shows high interrater reliability, and the rating procedure was streamlined over two years without loss of agreement](../claims/lou-interview-interrater-reliability-high.md) [+M]: interrater reliability of .96 with 73% agreement in year two, and interviewer-only ratings agreeing with final ratings 87% of the time. It supports reading use reliably, a precondition for matching by use; it says nothing about outcomes.
@@ -132,7 +132,9 @@ Learners, innovations and decades differ across these claims (elementary science
 
 ## The evidence by question
 
-- *Do adopters' concerns move in the expected order, from self through task to impact concerns, over a period of use?* [Teachers' concerns follow a developmental trend from lower to higher stages during curriculum implementation](../claims/stages-of-concern-developmental-trend.md) [+M]
+- *Do adopters' concerns move in the expected order, from self through task to impact concerns, over a period of use?* [In one year-long study of thirty elementary teachers using a new science curriculum, concerns showed a general developmental trend](../claims/stages-of-concern-developmental-trend.md) [+M]
+- *Does professional development work better when it is fitted to the teachers' own needs?* [Effective CPD programs are tailored to participating teachers' specific needs and grounded in deep understanding of their contexts](../claims/cpd-programs-tailored-teacher-needs.md) [+W]
+- *Does professional development with follow-up over time change teaching more than a single session or short course?* [CPD programs extending beyond short-term interventions, with follow-up sessions and embedded support, are more likely to impact teaching practices](../claims/cpd-long-term-engagement-impact.md) [+M]
 
 ## Further evidence, not yet read against this model
 

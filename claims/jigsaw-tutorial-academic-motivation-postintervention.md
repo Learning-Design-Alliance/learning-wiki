@@ -79,6 +79,21 @@ Baseline comparison before the intervention found "no significant statistical di
 
 > "Independent t-test revealed no significant statistical difference between the two groups'ratings on academic motivation before the intervention (Table 4)."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Does jigsaw raise students' motivation, engagement or attitude to the subject?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (6 causal), `q2`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| [Haider Ambreen Khurshid 2025](https://doi.org/10.1186/s12909-025-07244-1) | q3 · causal · r2 | i? | this claim |
+| [Alireza Mortezaei Haftador 2021](https://doi.org/10.1186/s12909-021-02929-9) | q2 · causal · r1 | i? | [After the intervention, academic motivation and its intrinsic and extrinsic dimensions wer](ancova-flipped-jigsaw-higher-than-synchronous-online.md) (supports) |
+| [Chen Yiwen 2025](https://doi.org/10.3389/fpubh.2025.1437265) | q2 · causal · r2 | i2 | [Nursing students taught with jigsaw plus self-regulated learning instruction rated their o](jigsaw-srl-raises-learning-engagement.md) (qualifies) |
+| [Vaquero-Cristóbal 2021](https://doi.org/10.3390/educsci11120821) | q2 · causal · r1 | i? | [After a jigsaw and digitally supported task program, one group of university students rate](jigsaw-digital-program-prepost-psychological-gains.md) (qualifies) |
+| [Esin Özdemir 2016](https://doi.org/10.11114/jets.v4i5.1453) | q2 · causal · r1 | i? | [Self-regulated jigsaw IV did not significantly increase students' attitudes towards the En](jigsaw-iv-attitude-no-significant-increase.md) (counts against) |
+| Ataman Karacop 2017 | q2 · causal · r1 | i? | [Student teachers' opinions of the Jigsaw and confirmatory laboratory approaches do not dif](no-opinion-difference-between-laboratory-approaches.md) (counts against) |
+<!-- synthesis:end -->
+
 ## Discussion
 
 

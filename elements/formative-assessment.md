@@ -70,7 +70,7 @@ Formative assessment closes the gap between current and desired performance by m
 ## The evidence by question
 - *Does using assessment evidence during instruction raise achievement compared with the usual teaching?* [Assessment for learning improves achievement](../claims/assessment-for-learning-improves-achievement.md) [+S]
 - *What should the feedback after a check say, and who or what should give it?* [Feedback improves learning by a medium amount on average, but its effect varies widely with the information it carries, and a substantial share of feedback effects are negative](../claims/feedback-improves-learning.md) [+S]
-- *What stops formative assessment working in practice: stakes, grading, time and class size?* [Effective implementation of formative assessment is hindered by its complexity, summative-assessment pressure, and teachers' negative early experiences](../claims/formative-assessment-implementation-barriers.md) [~M]
+- *What stops formative assessment working in practice: stakes, grading, time and class size?* [Formative assessment is demanding to carry out, and adjusting later teaching from its information is very difficult, one article on secondary mathematics reports](../claims/formative-assessment-implementation-barriers.md) [~M]
 
 ## Related Elements
 - [Quizzes](quizzes.md) — the most common low-stakes instrument; frequent quizzing doubles as retrieval practice

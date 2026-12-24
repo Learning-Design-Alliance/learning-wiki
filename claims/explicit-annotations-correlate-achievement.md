@@ -62,8 +62,11 @@ Pearson correlations for inexplicit annotations (highlights, underlines) in the 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Better note quality and quantity relate to better memory, verbatim overlap relates negatively, and noted propositions are far more likely to be recalled](note-quality-quantity-verbatim-overlap-effects.md) — the general claim this finding bears on, with the studies behind it
+
+- [Learner highlighting of text gives a small memory benefit but no reliable comprehension benefit, and evidence on other forms of annotation is not yet recorded here](annotating-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Sixth graders using a web annotation tool scored higher than paper-and-pen classes when they could see classmates' annotations, with no reliable difference detected before sharing was added](annotation-tool-effect-only-with-sharing.md) — related
 - [Sixth-grade classes asked to read and annotate the textbook before class scored higher on social studies post-tests than classes not asked to, in both phases of an 8-week study](pre-reading-improves-achievement-social-course.md) — a broader claim this one bears on
 - [High- and low-learning groups do not differ significantly in the quantity or breadth of initiating annotations and re-annotations](reannotation-quantity-breadth-no-group-difference.md) — related

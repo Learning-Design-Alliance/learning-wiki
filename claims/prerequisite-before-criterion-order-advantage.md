@@ -43,8 +43,9 @@ Analysis of routine-problem scores in the randomized factorial experiment found 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In two randomized trials, young children taught each level of a mathematics learning trajectory in turn outscored children taught at the target level from the start](teaching-each-trajectory-level-beats-skipping-to-target.md) — the general claim this finding bears on, with the studies behind it
 - [Groups with little new prerequisite material spent more time on routine and transfer problems](little-prerequisite-groups-more-problem-time.md) — related
 - [Merely reading prerequisite material did not produce problem-solving gains comparable to prelearning it](mere-reading-prerequisites-insufficient.md) — related
 - [Pre-experimental availability of prerequisite material improved routine and transfer problem solving, persisting despite repeated re-introduction of criterion material](prelearned-prerequisite-availability-improves-problem-solving.md) — related

@@ -62,11 +62,12 @@ Ratios-unit ANCOVA: topic-specific prerequisite knowledge and school did not sig
 
 ## Discussion
 
-
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
+
+- [The relationship between learners' prior knowledge and the optimal instructional sequence may not be straightforward](prior-knowledge-sequence-relationship-not-straightforward.md) — the general claim this finding bears on, with the studies behind it
 - [The number of solution methods a student's group generated was the strongest measured predictor of posttest scores after Productive Failure in both topics](inventive-production-strongest-predictor-pf-learning.md) — related
 - [Students with very different prior math achievement generate similar numbers of representations and solution methods during Productive Failure](prior-achievement-weakly-associated-inventive-production.md) — related
 - [The two schools differed drastically in prior math achievement as measured by the PSLE](schools-differ-drastically-psle-prior-achievement.md) — related

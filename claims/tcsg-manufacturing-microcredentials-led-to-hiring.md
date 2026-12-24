@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In Georgia, a two-month accelerated manufacturing program with micro-credentials led to recent high school graduates being hired, including employers making an exception to their under-21 hiring practice
-description: In Georgia, a two-month accelerated manufacturing program with micro-credentials led to recent high school graduates being hired, including employers making an exception to their under-21 hiring practice
+title: "In a Georgia pilot, two of seven recent high school graduates in a two-month manufacturing program with micro-credentials were offered jobs, and employers made an exception to their practice of not hiring anyone under 21"
+description: "In a Georgia pilot, two of seven recent high school graduates in a two-month manufacturing program with micro-credentials were offered jobs, and employers made an exception to their practice of not hiring anyone under 21"
 id: tcsg-manufacturing-microcredentials-led-to-hiring
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 3
 ---
 
-# In Georgia, a two-month accelerated manufacturing program with micro-credentials led to recent high school graduates being hired, including employers making an exception to their under-21 hiring practice
+# In a Georgia pilot, two of seven recent high school graduates in a two-month manufacturing program with micro-credentials were offered jobs, and employers made an exception to their practice of not hiring anyone under 21
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`

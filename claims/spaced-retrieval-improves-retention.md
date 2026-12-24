@@ -115,7 +115,7 @@ The same quiz design was run in eight other introductory science, engineering an
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How many practice tests, and how should they be scheduled?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **12 distinct studies** (7 causal, 4 quant-synthesis, 1 review), `q2`–`q4`, 9 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How many practice tests, and how should they be scheduled?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **17 distinct studies** (11 causal, 4 quant-synthesis, 1 review, 1 qualitative), `q2`–`q4`, 10 of 17 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -131,6 +131,11 @@ The same quiz design was run in eight other introductory science, engineering an
 | [Adesope 2017](https://doi.org/10.3102/0034654316689306) | q4 · quant-synthesis · r3 | i2 | [A single practice test produced a larger effect (g = 0.70) than two or more practice tests](single-practice-test-larger-effect.md) (qualifies) |
 | [Yang 2020](https://doi.org/10.1037/bul0000309) | q4 · quant-synthesis · r3 | i?; i0; i1 | [The classroom testing effect increases with the number of test repetitions on the same con](test-repetitions-positive-relationship-classroom.md) (supports); [Both preclass (g = 0.186) and postclass (g = 0.536) quizzes enhance learning, with postcla](postclass-quizzes-and-longer-duration-larger-gains.md) (qualifies) |
 | [Mahir Akgun and Sacip Toker 2026](https://doi.org/10.48550/arxiv.2606.22328) | q3 · causal · r2 | i3 | [Adaptive spaced retrieval practice produced higher end-of-semester posttest performance th](adaptive-retrieval-posttest-retention-advantage.md) (supports) |
+| [Pashler 2003](https://doi.org/10.1037/0278-7393.29.6.1051) | q3 · causal · r2 | i? | [Longer lags between feedback tests significantly improve recall on a delayed final test, g](longer-lags-improve-delayed-final-test-recall.md) (supports) |
+| [Lyle et al. 2020](https://doi.org/10.1007/s10648-019-09489-x) | q3 · causal · r2 | i3 | [Increasing the spacing of retrieval practice improves within-semester retention of precalc](spacing-retrieval-practice-within-semester-precalc.md) (supports) |
+| [Lindquist 2024](https://doi.org/10.1007/s11251-024-09680-w) | q3 · causal · r2 | i? | [Weekly spaced recall quizzes on fundamental concepts significantly improve 6-month retenti](spaced-recall-quizzes-improve-long-term-retention-fundamental-math-concepts.md) (qualifies) |
+| [Bailey et al. 2021](https://doi.org/10.1371/journal.pone.0250143) | q3 · causal · r2 | i? | [Weekly spaced recall quizzes on fundamental concepts significantly improve 6-month retenti](spaced-recall-quizzes-improve-long-term-retention-fundamental-math-concepts.md) (qualifies); [In a course with frequent assessment, cumulative versus non-cumulative midterm format has ](cumulative-midterms-no-final-exam-effect-frequent-testing.md) (counts against) |
+| [Pooja K. Agarwal 2024](https://doi.org/10.1007/s10648-023-09839-w) | q2 · qualitative · r1 | i? | [In the author's cited longitudinal classroom experiments, lessons with retrieval practice ](classroom-experiments-retrieval-grades-and-spacing.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -232,7 +237,7 @@ The meta-analysis found a clear advantage for spaced over massed retrieval pract
 - [Consistent success at recalling physics solutions did not occur until after at least one unsuccessful spaced recall session, with improvement that was not monotonic](spaced-recall-success-after-unsuccessful-session.md) — related
 - [Spacing material at regular separated intervals beats cramming, and multitasking harms learning, according to cognitive psychology research cited by the article](spacing-beats-cramming-multitasking-harms-learning.md) — related
 - [Age at retrieval is not reliably associated with very long-term retention of course knowledge, with retention and confidence measures failing to load on a factor defined by retention interval and age.](age-at-retrieval-not-associated-retention.md) — related
-- [Spacing study opportunities impairs short-term performance but enhances long-term retention of verbal material, including complex materials](spacing-effect-learning-performance-dissociation.md) — related
+- [Spaced study of word pairs gives about the same immediate performance as massed study but better recall a week later](spacing-effect-learning-performance-dissociation.md) — related
 - [The relative benefit of wider spacing increases as the number of practice repetitions increases (in a Japanese–English paired-associate experiment)](spacing-benefit-increases-with-more-practice-repetitions.md) — related
 - [At every retention interval, final-test performance first rises and then falls as the gap between study sessions increases, with very large spacing effects when study time is equated](nonmonotonic-gap-effect-long-retention-intervals.md) — related
 - [Conditions that make performance improve rapidly often fail to support long-term retention and transfer, while conditions that slow apparent learning often optimize it](rapid-performance-gains-fail-long-term-retention.md) — a broader claim this one bears on

@@ -45,7 +45,7 @@ The article's narrative review of physics education research reports that studie
 
 
 ## Related Claims
-- [Multiple representations improve learning](multiple-representations-improve-learning.md) — a narrower finding that bears on this claim
+- [Adding a second kind of representation can improve learning, but the benefit depends on conditions such as whether learners can read the representations](multiple-representations-improve-learning.md) — a narrower finding that bears on this claim
 - [Cognitive Load Theory effects constrain the design of multiple external representations in QIST teaching](clt-effects-constrain-mer-design-qist.md) — related
 - [The author argues that combining simulations with experiments helps students see the connection between them and understand their limitations](simulation-experiment-combination-builds-connection-awareness.md) — related
 - [A physics educator argues from experience that students can learn science by inquiry with teacher-created simulations, and that more ambitious tasks have them create and remix their own](ejs-simulations-support-inquiry-learning.md) — related

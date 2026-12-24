@@ -47,6 +47,6 @@ Authors' report on the How to Train Your Robot online workshop, in which mailed 
 ## Related Claims
 - [Workshop participants converge on the claim that generative AI benefits accrue fastest to students who already understand the material](ai-benefits-accrue-to-stronger-students.md) — related
 - [Students rated regular announcements/e-mail reminders and grading rubrics for all assignments as the most beneficial learner-to-instructor strategies](announcements-rubrics-top-learner-instructor-strategies.md) — related
-- [Scheduled design cycles and peer review most successfully evoked iteration; the resources message and chat sessions were less successful](scheduled-cycles-and-peer-review-evoked-iteration-most.md) — related
+- [In one simulated design task, scheduled design phases prompted more iteration than later e-mails and chat sessions](scheduled-cycles-and-peer-review-evoked-iteration-most.md) — related
 - [A four-lesson AI and Robotics workshop with open-source robots and Montessori-based activities is feasible for children aged 6-9 in a low-resource Mexican town](pilot-ai-robotics-workshop-mexican-town-feasible.md) — related
 - [In virtual Rising Stargirls workshops, middle-school girls' self-reported engagement with science—talking about science with family and friends and excitement to take science classes—rose from pre-test to post-test in one uncontrolled pre-post study](rising-stargirls-virtual-engagement-gains.md) — related

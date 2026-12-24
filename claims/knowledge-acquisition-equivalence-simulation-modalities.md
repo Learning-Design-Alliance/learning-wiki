@@ -43,8 +43,9 @@ Secondary knowledge-acquisition analysis of the crossover study comparing pre-to
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In neonatal resuscitation training, high-fidelity simulation gives moderately better skill and slightly better knowledge than low-fidelity simulation, with three trials behind each result](hf-vs-lf-small-moderate-benefit.md) — the general claim this finding bears on, with the studies behind it
 - [Post-test medical knowledge performance was statistically equivalent between low-fidelity table-top and high-fidelity simulation groups in undergraduate emergency medicine education](post-test-equivalence-low-vs-high-fidelity-simulation.md) — related
 - [By subject, low-fidelity simulation was non-inferior to high-fidelity simulation on all four post-tests, but only the chest pain interval fell wholly within the ±1-point equivalence margin](subject-subgroup-post-test-cis-within-equivalence-margin.md) — related
 - [Knowledge and integrated scenario score differences fell within prespecified equivalence margins](blended-emt-knowledge-scenario-equivalence-met.md) — related

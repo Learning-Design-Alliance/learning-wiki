@@ -64,7 +64,7 @@ The survey reports, citing Mackness and Bell (2015) via Gonçalves and Osório (
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*How much choice, for whom: what happens when self-direction is wide open?* This table gathers the studies behind this claim and the 9 narrower claims that bear on it: **8 distinct studies** (2 review, 2 theoretical, 2 qualitative, 1 causal, 1 design), `q1`–`q3`, 1 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*How much choice, for whom: what happens when self-direction is wide open?* This table gathers the studies behind this claim and the 14 narrower claims that bear on it: **13 distinct studies** (4 review, 4 theoretical, 3 qualitative, 1 causal, 1 design), `q1`–`q3`, 1 of 13 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -76,6 +76,11 @@ The survey reports, citing Mackness and Bell (2015) via Gonçalves and Osório (
 | [Kexin Bella Yang 2026](https://doi.org/10.1145/3816902) | q2 · design · r2 | i? | [During pairing, both teachers and students favored shared decision-making over full studen](claim-shared-control-roles-and-content.md) (supports); [Both teachers and students preferred collaboration to begin when students signaled readine](claim-collab-starts-when-students-ready.md) (supports) |
 | Zak-Moskal 2020 | q2 · review · r2 | i? | [Choice in retention programs is linked to retention gains, but autonomy is rarely a tested](choice-autonomy-rarely-tested-in-retention-programs.md) (qualifies) |
 | Dombey 1999 | q1 · theoretical · r2 | i? | [Exercise of autonomy at one level may inhibit its development at another in early literacy](autonomy-at-one-level-may-inhibit-another.md) (qualifies) |
+| [Hanna Dumont and Douglas D. Ready 2023](https://doi.org/10.1038/s41539-023-00174-x) | q2 · theoretical · r3 | i? | [In one personalized learning system that relied on student self-regulation, low performers](self-regulatory-burden-harms-low-performers.md) (supports) |
+| [Garvin Brod 2023](https://doi.org/10.1007/s10648-023-09749-x) | q2 · review · r2 | i? | [Perceived control and choice benefit motivation and simple-fact learning, but most student](choice-benefits-motivation-but-learners-manage-poorly.md) (qualifies) |
+| [Joshua W. Tabor 2020](https://doi.org/10.1007/s11423-020-09878-y) | q1 · theoretical · r2 | i? | [Teachers tend to exert more control online while students are underprepared for autonomy, ](teacher-control-versus-student-autonomy-online.md) (supports) |
+| Claude Müller 2018 | q1 · qualitative · r1 | i? | [When about half of class time in a first-year business course was replaced by online self-](flex-negative-perceptions-self-regulation-interaction.md) (supports) |
+| [Chen 2025](https://doi.org/10.3390/higheredu4010006) | q2 / q3 · review · r2 | i? | [Students do not effectively use self-paced digital tools without grade incentives and supp](student-engagement-needs-incentives-support.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion

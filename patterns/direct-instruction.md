@@ -25,7 +25,7 @@ sources:
 # Direct Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 59 claims (30 for, 25 mixed, 4 against) · 75 studies (34 causal, 17 quant-synthesis, 15 review, 5 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 22 of 75 report an effect size · 47 claims rest on one study
+> **Evidence** · 64 claims (34 for, 26 mixed, 4 against) · 79 studies (36 causal, 20 quant-synthesis, 15 review, 5 theoretical, 2 associational, 1 qualitative), `q1`–`q4` · 25 of 79 report an effect size · 51 claims rest on one study
 
 ## Description and scope
 
@@ -103,6 +103,14 @@ Ask for four facts when the brief omits them: **the learners' unaided attempt at
 - *In second-language grammar, does explicit teaching help for simple rules as well as complex ones, and does it last?* [Explicit grammar teaching outperforms implicit teaching, for simple rules too](../claims/explicit-teaching-complex-rules-only-advantage.md) [+S]; [Instructed learners outperform others on simple rules](../claims/instructed-learners-outperform-others-simple-rules.md) [+M]; [Explicit teaching effective but not durable](../claims/explicit-teaching-effective-but-not-durable.md) [~M]
 - *Must the lesson be scripted for explicit teaching to work?* [Flexible and scripted first-grade interventions both effective](../claims/flexible-and-scripted-first-grade-interventions-both-effective.md) [+M]; [Lower adherence to scaffolding than to scripted components](../claims/scaffolding-lower-adherence-than-scripted-components.md) [~W]
 - *Does training teachers in an explicit-lesson model raise achievement by itself?* [ITIP lacks empirical evidence of improved achievement](../claims/itip-lacks-empirical-evidence-achievement.md) [~M]
+- *Does adopting a scripted Direct Instruction programme raise achievement in schools, and what does it depend on?* [Engelmann's Direct Instruction curricula improve academic outcomes across reading, mathematics, language and spelling](../claims/direct-instruction-improves-outcomes.md) [+M]
+- *Does explicit, step-by-step teaching raise mathematics achievement for learners who struggle with it?* [Meta-analytic evidence attributes a substantively important positive effect of explicit instruction on mathematics achievement for students with math disabilities](../claims/explicit-instruction-positive-effect-math-disabilities.md) [+W]
+- *In second-language grammar, does explicit instruction about a form help more than leaving it to implicit exposure?* [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction, as reported in the reviewed synthesis literature](../claims/explicit-l2-grammar-instruction-superior-to-implicit.md) [+S]
+- *Do second-language learners pick up polite routines such as refusals and apologies better when taught them explicitly?* [English learners taught pragmatic routines explicitly scored higher at post-test than learners taught them implicitly, though they had also started ahead](../claims/explicit-teaching-beats-implicit-for-pragmatic-routines.md) [+W]
+- *Does explicitly teaching reading strategies (modelled, practised and named) improve comprehension beyond reading practice alone, and how far does that hold in ordinary classrooms?* [Reading Strategy Instruction Improves Comprehension](../claims/reading-strategy-instruction-improves-comprehension.md) [+M]
+- *Does teaching reasoning patterns explicitly develop learners' scientific reasoning more than content instruction or unguided inquiry does?* [In one class of about 15 students with no comparison group, inquiry physics with explicit reasoning activities was followed by a normalised gain of 0.68 on a scientific reasoning test](../claims/explicit-reasoning-instruction-preliminary-large-gains.md) [+W]
+- *Does the advantage of explicit instruction last beyond the end of instruction?* [Direct instruction is neither necessary nor sufficient for lasting learning, and problem-based learning does better on long-term retention, in the studies one article reports](../claims/direct-instruction-advantages-vanish-long-term.md) [~M]
+- *Does teaching by demonstration raise achievement more than lecturing?* [Students taught agricultural science with the demonstration method achieved significantly higher post-test scores than students taught with the conventional lecture method](../claims/demonstration-method-higher-achievement-than-lecture.md) [+W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -163,8 +171,8 @@ This pattern is scoped to structured targets with a definable correct performanc
 - **Not settled:** the point at which to fade, and how to measure it, have no wiki evidence; no effect sizes are recorded for the reversal.
 
 ### Can the explanation be delivered as lecture alone?
-- **Default:** no; build student activity into class time. In 158 undergraduate STEM studies, exam and concept-inventory scores were 0.47 SD higher under active learning than traditional lecturing — [Active Learning Improves Exam Performance](../claims/active-learning-improves-exam-performance.md) [+S]
-- **Changes when:** the aim includes narrowing gaps for underrepresented or low-income students → only high-intensity active learning narrowed them (by 33% across 15 studies), so the share of class time that is active matters — [Active Learning Improves Exam Performance](../claims/active-learning-improves-exam-performance.md) [~S]
+- **Default:** no; build student activity into class time. In 158 undergraduate STEM studies, exam and concept-inventory scores were 0.47 SD higher under active learning than traditional lecturing — [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](../claims/active-learning-improves-exam-performance.md) [+S]
+- **Changes when:** the aim includes narrowing gaps for underrepresented or low-income students → only high-intensity active learning narrowed them (by 33% across 15 studies), so the share of class time that is active matters — [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](../claims/active-learning-improves-exam-performance.md) [~S]
 - **Tested with:** undergraduate STEM courses.
 - **Not settled:** "active learning" in these syntheses is not the same thing as direct instruction's guided practice, and no wiki claim tests a direct-instruction lesson with the guided-practice phase removed.
 
@@ -271,7 +279,7 @@ Direct instruction is the short-form canonical pattern for explicit explanation,
 - [Teacher Guided Inquiry Outperforms Student Led](../claims/teacher-guided-inquiry-outperforms-student-led.md) [+S]
 - [Productive Failure Improves Conceptual Learning](../claims/productive-failure-improves-conceptual-learning.md) [~S]
 - [Expertise Reversal Guidance Hurts Experts](../claims/expertise-reversal-effect.md) [~S]
-- [Active Learning Improves Exam Performance](../claims/active-learning-improves-exam-performance.md) [+S]
+- [In undergraduate STEM courses, active learning gives higher exam scores and fewer failures than traditional lecturing](../claims/active-learning-improves-exam-performance.md) [+S]
 - [Explicit L2 grammar instruction leads to larger learning effects than implicit instruction, as reported in the reviewed synthesis literature](../claims/explicit-l2-grammar-instruction-superior-to-implicit.md) [+S]
 - [Explicit grammar teaching outperforms implicit teaching; one review found the advantage only for complex rules, but a meta-analysis found it for simple rules too](../claims/explicit-teaching-complex-rules-only-advantage.md) [+S]
 - [In three intact EFL classes, the class taught the copular be explicitly outperformed the implicitly taught and untaught classes, but the advantage did not last](../claims/explicit-teaching-effective-but-not-durable.md) [~M]

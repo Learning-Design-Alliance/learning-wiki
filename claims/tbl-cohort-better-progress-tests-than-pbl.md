@@ -43,8 +43,11 @@ Comparison of assessment outcomes between the TBL cohort (n = 433) and two previ
 
 ## Discussion
 
-
 ## Related Claims
+
+- [In Iranian medical universities, team-based learning showed no consistent advantage over other active methods: no significant difference from standardized patients, and lower clinical evaluation scores than task-based learning](tbl-iran-mixed-vs-other-active-methods.md) — the general claim this finding bears on, with the studies behind it
+
+- [TBL produces significantly higher theoretical test scores than PBL in medical education (SMD = 0.37)](tbl-higher-theoretical-test-scores-than-pbl.md) — the general claim this finding bears on, with the studies behind it
 - [The TBL cohort performed significantly better in having CCA stations marked as 'excellent' compared with PBL cohorts, with similar performance in passing CCA stations.](tbl-cohort-better-cca-excellent-stations.md) — related
 - [TBL students achieve significantly higher post-test final scores than LBL students in medical education](tbl-higher-post-test-scores-than-lbl.md) — a broader claim this one bears on
 - [The TBL cohort scored significantly lower than both previous PBL cohorts on the Semester 2 test, while on the Semester 1 test it scored higher than one PBL cohort and lower than the other](tbl-cohort-worse-semester-tests-than-pbl.md) — related

@@ -41,6 +41,21 @@ Experiment with 44 freshmen of similar proficiency randomly divided into two gro
 
 > "The results suggested that the experimental group (M=13.68, SD=4.11) outperformed the control group (M=9.04, SD=5.25); t (42) = -4.63, p = 0.002."
 
+## Studies bearing on this claim
+
+<!-- synthesis:start -->
+*Do second-language learners improve more when the teacher gives graduated hints on their errors (dynamic assessment) than with usual teaching?* This table gathers the studies behind this claim and the 5 narrower claims that bear on it: **6 distinct studies** (6 causal), `q2`–`q3`, 1 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+
+| Study | Design | Effect as recorded | Bears on this claim through |
+|---|---|---|---|
+| Shabani 2018 | q3 · causal · r2 | i? | this claim |
+| [Ajideh 2012](https://doi.org/10.5539/elt.v5n12p141) | q2 · causal · r2 | i? | [University EFL students given five dynamic assessment sessions scored higher in reading co](dynamic-assessment-outperforms-non-dynamic-reading-posttest.md) (supports) |
+| [Mohammad Reza Amirian 2014](https://doi.org/10.7575/aiac.alls.v.5n.3p.191) | q2 · causal · r2 | i2 | [Iranian intermediate EFL learners taught through dynamic assessment outperformed a non-dyn](da-outperformed-nda-reading-comprehension-posttest.md) (supports) |
+| [Jafary et al. 2012](https://doi.org/10.5539/elt.v5n7p149) | q2 · causal · r2 | i? | [Dynamic assessment with mediated grammar testing produced higher post-test syntactic score](dynamic-assessment-outperforms-static-syntactic-development.md) (supports) |
+| [Gholam Reza Haji Pour Nezhad & Nasrin Shokrpour 2012](https://doi.org/10.5539/elt.v5n9p17) | q3 · causal · r1 | i? | [Dynamic task-type vocabulary instruction produces significantly better vocabulary gains th](dynamic-task-type-better-vocabulary-gains.md) (supports) |
+| [Hanifi et al. 2016](https://doi.org/10.7575/aiac.alls.v.7n.2p.163) | q2 · causal · r1 | i? | [Dynamic assessment significantly improves ESP learners' incidental vocabulary learning.](da-improves-esp-incidental-vocabulary.md) (qualifies) |
+<!-- synthesis:end -->
+
 ## Discussion
 Problems in the article itself, found on checking this page against it: Misprints in the article: the text gives t(42) = -4.63 for the posttest, which is the mean difference (Table 5 has t = -3.255), and participants aged 18 to 21 are given a mean age of 31.21.
 

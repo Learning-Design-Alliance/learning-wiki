@@ -46,10 +46,10 @@ The review identifies project-based learning as a technique in which “students
 - [A combination of learning approaches can significantly improve students' STEM learning and performance](../claims/combination-approach-improves-stem-learning.md) [+W]
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](../claims/students-report-hands-on-learning-most-effective.md) [+W]
 - [Spontaneous responsiveness to real-world events in PBL can deepen student-directed inquiry beyond what designed curriculum achieves](../claims/spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry.md) [+W]
-- [Authentic, challenging projects in the Learning Studio developed students' self-efficacy for future careers](../claims/authentic-projects-build-career-self-efficacy.md) [+W]
+- [Authors of a project report say that one student's podcasting project in the Learning Studio helped develop her self-efficacy and her belief that she could succeed as a podcaster](../claims/authentic-projects-build-career-self-efficacy.md) [+W]
 - [Students responded most positively to projects that felt authentic and were organized in a clear sequence with manageable milestones](../claims/student-engagement-authenticity-clear-sequence.md) [+W]
 - [Working with statistically messy authentic data in citizen science gave middle school students a window into scientists' world and intense experience with scientific reasoning](../claims/messy-radon-data-window-into-scientists-world.md) [+W]
-- [Students in interdisciplinary design studio courses reported high authentic motivation stemming from the problems rather than grades](../claims/studio-authentic-motivation-beyond-grades.md) [+W]
+- [Students in design studio courses report high personal motivation and attribute it to world impact, authentic career-relevant work, autonomy and outside collaboration](../claims/studio-authentic-motivation-beyond-grades.md) [+W]
 
 ## Related Patterns
 - [Project-Based Learning](../patterns/project-based-learning.md): carries out the whole pattern

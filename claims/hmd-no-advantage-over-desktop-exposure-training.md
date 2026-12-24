@@ -43,8 +43,9 @@ The randomized trial's T2 between-group comparison of the HMD (n=20) and desktop
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — the general claim this finding bears on, with the studies behind it
 - [Clinicians in both desktop and HMD groups showed significant within-group changes in exposure knowledge, self-efficacy, and negative beliefs about exposure from baseline to post-didactic training](didactic-workshop-improves-exposure-knowledge-self-efficacy-beliefs.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (effect size -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [HMD VR and 3D desktop VR assessments show no significant difference in concurrent validity for predicting training transfer](hmd-vs-desktop-vr-transfer-validity-null.md) — related

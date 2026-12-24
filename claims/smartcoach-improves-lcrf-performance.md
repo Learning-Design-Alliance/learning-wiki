@@ -62,8 +62,9 @@ Mann-Whitney U between-group comparison at LC5 in the same RCT. The article prin
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Feedback based on intraoperative surgical performance improves surgical performance across live and simulated procedures](intraoperative-feedback-improves-surgical-performance.md) — the general claim this finding bears on, with the studies behind it
 - [AI-assisted coaching substantially increases achievement of the critical view of safety in novice surgeons, which self-learning does not](smartcoach-improves-cvs-achievement.md) — a broader claim this one bears on
 - [AI-assisted coaching shows no significant differences versus self-learning in overall surgical efficiency or intraoperative adverse events](smartcoach-no-efficiency-or-iae-difference.md) — related
 - [Coached surgeons report improved CVS understanding and compliance and high satisfaction with the AI coaching program](smartcoach-satisfaction-and-cvs-perception.md) — related

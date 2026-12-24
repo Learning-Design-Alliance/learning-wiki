@@ -44,10 +44,11 @@ LM4 regressed posttest competence on QPE, ACT1 and PKS in the experimental-condi
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Learning gains from worked-out examples are substantially predicted by qualitative differences in self-explanation characteristics even when time-on-task is controlled](self-explanation-quality-predicts-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Pretest argumentation competence significantly predicts posttest argumentation competence after the intervention (Matthew effect).](prior-argumentation-competence-predicts-posttest.md) — related
 - [In one of two studies, prior knowledge in statistics related to argumentation competence before the intervention but not after it](statistics-prior-knowledge-pretest-not-posttest.md) — related
 - [Answers to elaborative interrogation questions were mostly poor in quality, and answer quality correlated positively with posttest scores](elaborative-interrogation-answer-quality-poor-correlates-with-posttest.md) — related
-- [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — related
+- [Asking learners why a stated fact is true helps memory in some studies but not others, and evidence from classrooms is limited](elaborative-interrogation-improves-learning.md) — related
 - [Learning from advocatory errors in a story-based design fosters psychology students’ argumentation competence (Study 1).](story-based-advocatory-errors-foster-argumentation-competence.md) — related

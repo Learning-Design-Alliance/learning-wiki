@@ -41,7 +41,7 @@ Whole-task performance accelerates skill acquisition and transfer by embedding l
 - Explicit performance criteria that align with professional standards rather than arbitrary classroom benchmarks.
 
 #### Constraints
-- Less effective for absolute novices who lack the prerequisite procedural fluency or vocabulary to engage with the task; initial part-task practice may be required to prevent cognitive overload [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [~M].
+- Less effective for absolute novices who lack the prerequisite procedural fluency or vocabulary to engage with the task; initial part-task practice may be required to prevent cognitive overload [Learners new to a complex task tend to rate its load or complexity lower when they study its parts before the whole, with mixed results on tests](../claims/part-task-practice-reduces-load-for-novices.md) [~M].
 - High implementation cost, often requiring specialized equipment, expert mentors, or longitudinal time commitments.
 - Risk of learner disorientation if task complexity is not carefully modulated or if scaffolding is removed prematurely.
 

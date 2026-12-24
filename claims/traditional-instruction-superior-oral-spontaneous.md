@@ -43,8 +43,9 @@ Between-group comparisons on the oral form and meaning/use test in the quasi-exp
 
 ## Discussion
 
-
 ## Related Claims
+
+- [CL-based instruction with image schemas improves Vietnamese EFL learners' knowledge of ten English prepositions more than traditional instruction](cl-image-schemas-outperform-traditional-preposition-instruction.md) — the general claim this finding bears on, with the studies behind it
 - [Both instructional options fostered use of the target structures in controlled and spontaneous performance with large within-group gains](both-instruction-options-effective-voices.md) — related
 - [Students taught the English active and passive voice with cognitive grammar explanations scored higher after the lessons and a week later, as did students taught standard rules](cg-based-voice-instruction-significant-gains.md) — related
 - [Instructional gains were larger on the form-focused measure than on the meaning/use-focused thematic structure measure](gains-larger-form-than-meaning-use-measure.md) — related

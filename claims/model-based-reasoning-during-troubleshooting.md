@@ -62,8 +62,9 @@ Line-by-line analysis of transcribed dialogue for two event types: isolation of 
 
 ## Discussion
 
-
 ## Related Claims
+
+- [Students in an upper-division physics lab engage in meaningful modeling of measurement tools, not just knob-turning](students-meaningfully-model-measurement-tools.md) — the general claim this finding bears on, with the studies behind it
 - [In an analysed excerpt, one pair of physics students used model-based reasoning throughout troubleshooting, moving between model construction, prediction, comparison and proposal](students-model-based-reasoning-throughout-troubleshooting.md) — possibly the same claim (merge candidate)
 - [The framework reliably captures and differentiates students' model-based reasoning in think-aloud lab interviews](framework-captures-and-differentiates-student-reasoning.md) — a broader claim this one bears on
 - [For one pair of physics students, constructing a model of the circuit enabled a prediction, which facilitated the Split-Half troubleshooting strategy](model-construction-enables-prediction-and-split-half.md) — a narrower finding that bears on this claim

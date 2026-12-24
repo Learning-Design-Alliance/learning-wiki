@@ -43,8 +43,9 @@ Random effects model analysis of 5 game-based learning studies (95% CI 0.642–2
 
 ## Discussion
 
-
 ## Related Claims
+
+- [The review reports that students learning with serious games often perform better on content knowledge assessments than those in traditional settings](serious-games-better-content-knowledge-than-traditional.md) — the general claim this finding bears on, with the studies behind it
 - [Computer-based teaching has a large, positive, significant effect on students' academic success compared with traditional teaching methods in Turkish studies from 2006-2014](cbt-large-positive-effect-academic-success-turkey-meta-analysis.md) — related
 - [Collaborative learning has a large positive effect on academic success in Turkish language instruction (REM ES = 0.816)](collaborative-learning-large-effect-turkish.md) — related
 - [Multiple intelligences-based learning has a large positive effect on academic success in Turkish language instruction (REM ES = 1.332)](multiple-intelligences-large-effect-turkish.md) — related
