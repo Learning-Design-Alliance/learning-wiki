@@ -1524,7 +1524,7 @@
 </tr>
 <tr>
 <td>Every evidence entry compared with its source by the faithfulness judge</td>
-<td>10,351 claims (10%)</td>
+<td>10,437 claims (10%)</td>
 </tr>
 <tr>
 <td>Claims citing at least one DOI</td>
@@ -1576,7 +1576,7 @@
 <h3 id="5-faithfulness-to-the-source">5. Faithfulness to the source<a class="headerlink" href="#5-faithfulness-to-the-source" title="Permanent link">&para;</a></h3>
 <p>A second model, from a different provider, reads each evidence entry beside the article it cites (full text where an open copy exists, otherwise the abstract) and checks every number, direction, population and design the page states. It runs on every claim that three or more design pages cite, and on every new batch. A failure stops the batch until a person or agent has read it; a judge error is dismissed with a written reason.</p>
 <p><strong>Cannot catch.</strong> A claim checked only against an abstract, for detail an abstract does not carry. The judge is a model and has been wrong; its failures are read before they are acted on.</p>
-<p><strong>Coverage.</strong> 10,351 claims (10%) have had every evidence entry compared with its source and passed; 672 judge failures were read and recorded with a reason. Each claim states this on its page, in its <em>Currency</em> line.</p>
+<p><strong>Coverage.</strong> 10,437 claims (10%) have had every evidence entry compared with its source and passed; 703 judge failures were read and recorded with a reason. Each claim states this on its page, in its <em>Currency</em> line.</p>
 <h3 id="6-can-the-source-be-believed">6. Can the source be believed?<a class="headerlink" href="#6-can-the-source-be-believed" title="Permanent link">&para;</a></h3>
 <p>Added 2026-10-25, after an audit of AI-in-education meta-analyses found that a study this wiki had made ten claims from reports an effect size of 1.374 (it cannot exceed 1) and cites five ChatGPT studies dated before ChatGPT existed. Each source's text is now read for statistics that cannot be right (a proportion of variance above 1, an ANOVA row whose mean square is not its sum of squares over its degrees of freedom, p values their own test statistics contradict), for references dated before the tool they name, and, for AI-era sources, for reference DOIs that do not exist or point to a different work. Every cited DOI is checked for a retraction, withdrawal or expression of concern. A high-severity finding stops the batch; a confirmed one removes the source's claims.</p>
 <p><strong>Cannot catch.</strong> Invented references that carry no DOI and no anachronism; errors that leave the arithmetic consistent; a source whose text was not available (abstract only).</p>
@@ -1588,7 +1588,7 @@
 <h3 id="8-evidence-codes">8. Evidence codes<a class="headerlink" href="#8-evidence-codes" title="Permanent link">&para;</a></h3>
 <p>Each evidence entry carries a design tier (<code>q1</code>–<code>q4</code>), an impact code (<code>i0</code>–<code>i3</code>, which must rest on an effect size the source prints, otherwise <code>i?</code>), a sample size with its unit, and a kind with a rigour rating judged against that kind's own standard (an interview study and a trial are each rated for what they are). Rigour is coded from the article, never from the wiki's paraphrase of it.</p>
 <p><strong>Cannot catch.</strong> Whether a study's conclusion is true. The codes describe how a study was done, not whether it was right.</p>
-<p><strong>Coverage.</strong> 130,859 evidence entries; 19,981 rest on a printed effect size and 110,910 report none (<code>i?</code>); 123,576 carry a rigour rating.</p>
+<p><strong>Coverage.</strong> 130,859 evidence entries; 19,985 rest on a printed effect size and 110,906 report none (<code>i?</code>); 123,576 carry a rigour rating.</p>
 <h3 id="9-duplicates-and-merges">9. Duplicates and merges<a class="headerlink" href="#9-duplicates-and-merges" title="Permanent link">&para;</a></h3>
 <p>Two claims stating the same finding are merged, and two pages on the same thing are folded together, only when two models judge them the same; the decisions are kept, so a pair judged different is not raised again.</p>
 <p><strong>Cannot catch.</strong> Near-duplicates phrased far apart.</p>
@@ -1603,7 +1603,7 @@
 <p><strong>Coverage.</strong> Every change to the wiki.</p>
 <h2 id="which-design-pages-meet-the-checking-standard">Which design pages meet the checking standard<a class="headerlink" href="#which-design-pages-meet-the-checking-standard" title="Permanent link">&para;</a></h2>
 <p>A principle or pattern page meets it when all of this holds today: its evidence is gathered in study tables; every general claim heading a table was <em>read back</em> (a reader shown only the evidence wrote down what it shows, and the claim's title said the same) and has not changed since; every study entry on those claims was compared with its source; and none cites a retracted paper. It is worked out from the records by <code>scripts/page_standard.py</code>, never declared. It means the page's evidence was checked by machines in these ways, not that the page is right.</p>
-<p><strong>24 of 306 pages meet it.</strong> What the others lack:</p>
+<p><strong>42 of 306 pages meet it.</strong> What the others lack:</p>
 <table>
 <thead>
 <tr>
@@ -1614,19 +1614,19 @@
 <tbody>
 <tr>
 <td>A general claim not fully compared with its sources</td>
-<td>273</td>
+<td>249</td>
 </tr>
 <tr>
 <td>A general claim not read back since it last changed</td>
-<td>92</td>
+<td>91</td>
 </tr>
 <tr>
 <td>A general claim whose title failed the read-back</td>
-<td>48</td>
+<td>47</td>
 </tr>
 </tbody>
 </table>
-<p>Pages that meet it: <a href="../patterns/analog-enactment-game/">analog enactment game</a>, <a href="../patterns/belief-reframing-intervention/">belief reframing intervention</a>, <a href="../patterns/boppps/">boppps</a>, <a href="../patterns/case-to-authentic-practice-progression/">case to authentic practice progression</a>, <a href="../patterns/content-pedagogy-practice-integration/">content pedagogy practice integration</a>, <a href="../patterns/design-based-learning/">design based learning</a>, <a href="../patterns/error-embedded-simulation/">error embedded simulation</a>, <a href="../patterns/evidence-informed-inquiry-cycle/">evidence informed inquiry cycle</a>, <a href="../patterns/gamified-team-competition/">gamified team competition</a>, <a href="../patterns/generate-compare-revise-cycles/">generate compare revise cycles</a>, <a href="../patterns/linked-course-learning-community/">linked course learning community</a>, <a href="../patterns/part-based-decomposition-of-complex-terms/">part based decomposition of complex terms</a>, <a href="../patterns/real-time-data-representation/">real time data representation</a>, <a href="../patterns/season-format-with-persisting-teams-and-culminating-event/">season format with persisting teams and culminating event</a>, <a href="../patterns/socratic-tutoring-dialogue/">socratic tutoring dialogue</a>, <a href="../patterns/station-rotation-cycle/">station rotation cycle</a>, <a href="../patterns/structured-ai-prompting-cycle/">structured ai prompting cycle</a>, <a href="../patterns/structured-creative-drama-session-cycle/">structured creative drama session cycle</a>, <a href="../patterns/time-bounded-collaborative-project-sprint/">time bounded collaborative project sprint</a>, <a href="../patterns/workshop-model/">workshop model</a>, <a href="../principles/developing-your-cultural-awareness/">developing your cultural awareness</a>, <a href="../principles/instructor-accessibility/">instructor accessibility</a>, <a href="../principles/link-programs-to-workforce-entry/">link programs to workforce entry</a>, <a href="../principles/video-replay-analysis/">video replay analysis</a>.</p>
+<p>Pages that meet it: <a href="../patterns/analog-enactment-game/">analog enactment game</a>, <a href="../patterns/belief-reframing-intervention/">belief reframing intervention</a>, <a href="../patterns/boppps/">boppps</a>, <a href="../patterns/case-to-authentic-practice-progression/">case to authentic practice progression</a>, <a href="../patterns/content-and-language-integrated-learning/">content and language integrated learning</a>, <a href="../patterns/content-pedagogy-practice-integration/">content pedagogy practice integration</a>, <a href="../patterns/cross-disciplinary-contextualization/">cross disciplinary contextualization</a>, <a href="../patterns/design-based-learning/">design based learning</a>, <a href="../patterns/educational-escape-room/">educational escape room</a>, <a href="../patterns/embodied-concept-enactment/">embodied concept enactment</a>, <a href="../patterns/error-embedded-simulation/">error embedded simulation</a>, <a href="../patterns/evidence-informed-inquiry-cycle/">evidence informed inquiry cycle</a>, <a href="../patterns/gamified-team-competition/">gamified team competition</a>, <a href="../patterns/generate-compare-revise-cycles/">generate compare revise cycles</a>, <a href="../patterns/guided-inquiry-tutorial-cycle/">guided inquiry tutorial cycle</a>, <a href="../patterns/linked-course-learning-community/">linked course learning community</a>, <a href="../patterns/mentored-small-group-research-projects/">mentored small group research projects</a>, <a href="../patterns/multi-tier-prevention-with-progress-monitoring/">multi tier prevention with progress monitoring</a>, <a href="../patterns/narrative-based-learning/">narrative based learning</a>, <a href="../patterns/part-based-decomposition-of-complex-terms/">part based decomposition of complex terms</a>, <a href="../patterns/professional-vision-development-through-video-analysis/">professional vision development through video analysis</a>, <a href="../patterns/real-time-data-representation/">real time data representation</a>, <a href="../patterns/season-format-with-persisting-teams-and-culminating-event/">season format with persisting teams and culminating event</a>, <a href="../patterns/socratic-tutoring-dialogue/">socratic tutoring dialogue</a>, <a href="../patterns/station-rotation-cycle/">station rotation cycle</a>, <a href="../patterns/stress-inoculation-training/">stress inoculation training</a>, <a href="../patterns/structured-ai-prompting-cycle/">structured ai prompting cycle</a>, <a href="../patterns/structured-creative-drama-session-cycle/">structured creative drama session cycle</a>, <a href="../patterns/time-bounded-collaborative-project-sprint/">time bounded collaborative project sprint</a>, <a href="../patterns/train-the-trainer-cascade/">train the trainer cascade</a>, <a href="../patterns/workshop-model/">workshop model</a>, <a href="../principles/developing-your-cultural-awareness/">developing your cultural awareness</a>, <a href="../principles/educational-readiness/">educational readiness</a>, <a href="../principles/flexible-grouping/">flexible grouping</a>, <a href="../principles/gamification/">gamification</a>, <a href="../principles/instructor-accessibility/">instructor accessibility</a>, <a href="../principles/link-programs-to-workforce-entry/">link programs to workforce entry</a>, <a href="../principles/match-interventions-to-stages-of-concern/">match interventions to stages of concern</a>, <a href="../principles/mindfulness-activities/">mindfulness activities</a>, <a href="../principles/universal-early-literacy-screening-thrice-yearly/">universal early literacy screening thrice yearly</a>, <a href="../principles/user-centered-design-for-learning/">user centered design for learning</a>, <a href="../principles/video-replay-analysis/">video replay analysis</a>.</p>
 <h2 id="removed-by-a-check">Removed by a check<a class="headerlink" href="#removed-by-a-check" title="Permanent link">&para;</a></h2>
 <p>Removals are logged with their reason in <code>eval/removed/pages.ndjson</code>; git history keeps every removed page.</p>
 <table>
