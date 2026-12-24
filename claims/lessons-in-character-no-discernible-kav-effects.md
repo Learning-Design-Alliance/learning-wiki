@@ -65,7 +65,7 @@ The quasi-experimental DeVargas (1998) study of 61 fifth-grade students in Fort 
 
 
 ## Related Claims
-- [Four of seven knowledge, attitudes, and values outcomes favor the comparison group, including ethnic identity (effect size -0.19) and both moral reasoning measures, none statistically significant](fhao-four-outcomes-favor-comparison-group.md) — related
+- [Three of seven knowledge, attitudes and values outcomes favored the comparison group over Facing History and Ourselves (ethnic identity, -0.19, and two moral reasoning scores, -0.10 and -0.07), none statistically significant](fhao-four-outcomes-favor-comparison-group.md) — related
 - [Lessons in Character shows no discernible effects on student behavior](lessons-in-character-no-discernible-behavior-effects.md) — related
 - [One item-level attitude finding, on teachers helping students who need extra help, was statistically significant in the randomized trial](lessons-in-character-teacher-help-item-significant.md) — related
 - [In the RCT, the average effect across knowledge, attitudes, and values outcomes was substantively important (0.35) but not statistically significant, with several individual outcomes null](tgfdv-rct-average-effect-not-significant.md) — related

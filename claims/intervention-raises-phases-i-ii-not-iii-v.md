@@ -47,3 +47,4 @@ Two sections of one online course were compared, without random assignment. Post
 ## Related Claims
 - [Students taught discussion strategies with post type labels used more elaborating-and-clarifying, making-connections, challenging, and questioning strategies than control students, with no significant difference in building](strategy-instruction-labels-increase-strategy-use.md) — related
 - [Students in the experimental group perceived that strategy instruction and labels positively impacted their online discussion and learning](positive-student-perceptions-of-strategy-labels.md) — related
+- [First-year online students wrote slightly more discussion posts in sections where instructors kept automatic reply titles than where instructors personalized their post titles](nonpersonalized-subject-headings-higher-post-quantity.md) — related

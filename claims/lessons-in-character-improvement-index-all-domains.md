@@ -46,7 +46,7 @@ WWC-computed improvement indices across the two reviewed studies, representing t
 
 
 ## Related Claims
-- [Four of seven knowledge, attitudes, and values outcomes favor the comparison group, including ethnic identity (effect size -0.19) and both moral reasoning measures, none statistically significant](fhao-four-outcomes-favor-comparison-group.md) — related
+- [Three of seven knowledge, attitudes and values outcomes favored the comparison group over Facing History and Ourselves (ethnic identity, -0.19, and two moral reasoning scores, -0.10 and -0.07), none statistically significant](fhao-four-outcomes-favor-comparison-group.md) — related
 - [CSC/CDP shows no discernible effects on knowledge, attitudes, and values](csc-no-discernible-kav-effects.md) — related
 - [CSC/CDP shows no discernible effects on academic achievement](csc-no-discernible-academic-effects.md) — related
 - [Lessons in Character shows no discernible effects on student behavior](lessons-in-character-no-discernible-behavior-effects.md) — related

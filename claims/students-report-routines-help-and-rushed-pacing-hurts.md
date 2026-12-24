@@ -70,7 +70,6 @@ Same section: students greatly appreciate when teachers slow the pace for questi
 - [Federally-funded adult ESL programs and citizenship classes largely exclude older beginner immigrants because instruction is designed for workforce-bound younger adults](older-beginners-excluded-from-standard-adl-esl.md) — related
 - [Clear Structure Improves Learning](clear-structure-improves-learning.md) — related
 - [Teachers viewed district pacing calendars and standardized assessments as impediments when they pressured rushing through material regardless of mastery](pacing-calendars-standardized-assessments-impediments.md) — related
-- [School mobility, especially frequent within-year moves, slows instructional pacing in schools with many mobile students](student-mobility-slows-instructional-pacing.md) — related
 - [Implementation of competency-based progression was limited by a perceived need to emphasize grade-level content and external policy constraints](competency-progression-limited-grade-level-emphasis.md) — related
 - [The example teaching sequences in the SEP Ciencias II work guide pack many expected learnings into few class hours (e.g., 5 in 6 hours for a Block 1 topic and 8 in 5 hours for a Block 2 topic), which the authors judge a considerable challenge for teachers](ciencias-ii-guide-overloaded-sequences.md) — related
 - [The supplemental model risks students skipping online work and course overload](supplemental-model-challenges.md) — related

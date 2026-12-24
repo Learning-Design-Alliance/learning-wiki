@@ -14,7 +14,7 @@ grain_size: lesson
 # Structured AI Prompting Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (14 for, 12 mixed, 3 against) · 23 studies (8 causal, 6 design, 3 theoretical, 2 review, 2 associational, 2 qualitative), `q1`–`q3` · 1 of 23 report an effect size · 27 claims rest on one study
+> **Evidence** · 30 claims (14 for, 13 mixed, 3 against) · 24 studies (8 causal, 6 design, 3 associational, 3 theoretical, 2 review, 2 qualitative), `q1`–`q3` · 1 of 24 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -108,6 +108,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Students' written descriptions of their AI use mentioned guided step-by-step workflows, deliberate prompt constraints and skepticism about AI output more often at the end of the semester than at the start](../claims/ai-workflows-shifted-toward-guided-use.md) [+M]
 - [Within this LMS-integrated design, personalised GPT use fell into four recurring cognitive partnership roles: conceptual tutor, co-designer, reflective mirror, and cognitive challenger](../claims/gpt-cognitive-partner-typology-four-roles.md) [~M]
 - [Reflection data tentatively indicate chain groups described more deliberate human-AI collaboration strategies, but reflection prompts differed by condition](../claims/question-chain-reflection-collaboration-themes.md) [~W] — attached 2026-12-23 from Xiuyu Lin et al. (2026), which proposed "Implement question chains as an instructional package of specific, sequenced, and required questions to guide learners' GenAI interaction"; tests this page's relationship.
+
+## Claims
+
+- [In a survey of 72 mostly AI-active higher education practitioners, more reported always experimenting with prompts (71%) than always collecting feedback and iterating on AI outputs (50%)](../claims/uneven-design-practices-feedback-gap.md) [~W]
 
 ## Related Patterns
 - [AI Tutoring](../patterns/ai-tutoring.md): the AI leads the exchange and adapts to the learner. Here the learner writes the prompts and judges the AI's output against criteria.

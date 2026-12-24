@@ -12,7 +12,7 @@ generated:
 # Connecting New Vocabulary to Texts
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 17 studies (7 review, 6 causal, 2 quant-synthesis, 2 theoretical), `q1`–`q4` · 2 of 17 report an effect size
+> **Evidence** · 4 claims (3 for, 1 mixed) · 18 studies (8 review, 6 causal, 2 quant-synthesis, 2 theoretical), `q1`–`q4` · 2 of 18 report an effect size
 
 ## Description
 This strategy embeds vocabulary instruction within the texts learners are actually reading, rather than teaching word lists in isolation. Teachers identify high-leverage words in a text (often Tier Two academic words per Beck et al.'s framework), provide brief student-friendly explanations tied to the text's themes, and connect new terms to concepts learners already hold. The goal is for words to be acquired as tools for understanding the text, not as isolated items to memorize.

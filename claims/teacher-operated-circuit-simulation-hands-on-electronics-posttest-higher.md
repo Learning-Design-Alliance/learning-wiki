@@ -67,3 +67,4 @@ ANCOVA with pre-test as covariate: "The adjusted difference between instructiona
 ## Related Claims
 - [Teacher Operated Circuit Simulation Practical Worksheet Scores Higher](teacher-operated-circuit-simulation-practical-worksheet-scores-higher.md)
 - [The advantage of classes shown a teacher-operated circuit simulation did not grow or shrink significantly across three successive practical activities](simulation-advantage-electronics-worksheets-stable-across-activities.md) — related
+- [Eighth graders in two schools whose circuit lessons combined questioning, experiments, demonstrations and discussion under the Herrmann Whole Brain method scored higher on a circuits concept test than students in two conventionally taught schools](hwbtm-outperforms-conventional-electric-circuits.md) — related

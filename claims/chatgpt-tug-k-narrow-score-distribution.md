@@ -53,3 +53,4 @@ Score-distribution analysis of the 60 ChatGPT surveys shown in Fig. 1: ChatGPT's
 - [Prompting ChatGPT with specific physics preconceptions introduces much response variance that approximates real student FCI distributions](preconception-prompting-yields-variance.md) — related
 - [GPT-5 Thinking scores 24/26 (92.3%) on the TUG-K v4.0 test of understanding graphs in kinematics](gpt5-thinking-tug-k-92-percent.md) — related
 - [GPT-5 achieves significantly higher item correctness than GPT-4 on the TUG-K, with a mean item improvement from 43% to 84%.](gpt5-outperforms-gpt4-tugk-item-correctness.md) — related
+- [Chatbots simulating 19 adults' survey answers matched which items were rated high or low but gave more extreme and much less varied answers than the people did](llm-survey-responses-extreme-low-variability.md) — related

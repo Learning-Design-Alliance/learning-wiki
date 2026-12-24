@@ -57,8 +57,6 @@ Fieldwork across seven CHSRI schools found teachers perceived small schools as h
 - [AI integration shifted staff roles from direct instruction to facilitation and increased workload](ai-integration-shifted-staff-roles-facilitation.md) — related
 - [Collegial interaction among adopting teachers increased over time, spanning informational, personal, management, consequence, and collaboration concerns](increasing-collegial-interaction-across-concern-stages.md) — related
 - [In interviews at one Chinese university, a senior English major said teachers lack time to give clear writing feedback and students care more about scores](insufficient-writing-feedback-scores-over-feedback.md) — related
-- [Schools with distinct educational models show positive achievement effects when they feature small size, personalization, positive relationships, and educator collaboration](model-schools-common-features.md) — related
-- [Chicago's professional development spending was not integrated into a comprehensive strategy for improving instruction](cps-pd-spending-not-integrated.md) — related
 - [In one interview study cited by an ERIC digest, peer reflective groups encouraged student teachers to question theories and their own views of teaching, and modeled collaborative professional development](peer-reflective-groups-challenge-student-teacher-views.md) — related
 - [Lack of time and heavy workload are organizational barriers to team-based professional development in higher education](time-workload-barriers-team-pd.md) — related
 - [Barriers to soft skills integration: time constraints, systemic obstacles, learner emotional strain, and adapting to new modalities](soft-skills-curricular-barriers-medical-education.md) — related

@@ -62,4 +62,3 @@ Faculty survey of N=63 introductory QISE courses at US institutions classifying 
 - [A preliminary expert-consulted list of core quantum computing concepts comprises ten concepts, with entanglement and superposition mentioned by the most experts](preliminary-quantum-core-concept-list.md) — related
 - [The article identifies seven quantum threshold concepts as conceptual gateways requiring targeted instructional strategies](quantum-threshold-concepts-set.md) — related
 - [In a purposively selected 36-textbook corpus, qubits appear explicitly in the vast majority of post-2000 university QM textbooks, but their contextualization follows two distinct patterns](qm-textbook-qubit-contextualization-patterns.md) — related
-- [Quantum computing introduces three core concepts — superposition, measurement, and entanglement — with cognitive demands that depart from classical intuitions](quantum-core-concepts-depart-classical-intuitions.md) — related

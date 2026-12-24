@@ -13,7 +13,7 @@ generated:
 # Test of mathematical representation ability with three indicators (visual, verbal, symbolic)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A researcher-developed test by Sari et al. for assessing eighth-grade students' visual, verbal, and symbolic mathematical representation ability, validated by six experts and reported with medium reliability (0.56).
@@ -25,7 +25,6 @@ A researcher-developed test by Sari et al. for assessing eighth-grade students' 
 - **Five-item performance-based test of mathematical communication skills**: A brief performance-based test of mathematical communication skills with five items targeting written explanations, visual representations such as drawings, and mathematical expressions; one item required "integrating symbols with a brief explanation". It "underwent content validation by a panel of five subject-matter experts and achieved a reliability coefficient of 0.86" and was administered before and after the five instructional sessions. (La Ndia et al. (2025))
 
 ### Claims
-- [The most prominent errors in mathematical representation for both REACT and traditionally taught students occur on the symbolic representation indicator (solving problems involving arithmetic symbols)](../claims/symbolic-representation-most-prominent-error-react-and-traditional.md) [+M]
 
 ## Related Products and Programmes
 -

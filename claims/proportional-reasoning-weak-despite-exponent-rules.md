@@ -49,3 +49,4 @@ First-week diagnostic math quiz and class discussion reported in the Challenges 
 - [The Lawson test is inadequate as a diagnostic of proportional reasoning as used in physics](lawson-test-inadequate-proportional-diagnostic.md) — related
 - [Students' ADK in high school physics centers on using correct procedure to produce correct answers rather than conceptual understanding](student-adk-procedure-over-conceptual-understanding.md) — related
 - [Generative students answer MCQs correctly when the correct answer is a mastered rule and have a high likelihood of errors when it is a confused rule](generative-students-profile-aligned-mcq-answers.md) — related
+- [Homework drill on exponents set in science contexts raised middle and high school students' computation scores more than the same drill without a context](scp-higher-computational-fluency-gains-than-traditional-drill.md) — related

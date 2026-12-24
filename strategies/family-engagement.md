@@ -29,7 +29,7 @@ sources:
 # Family Engagement
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 against) · 9 studies (4 quant-synthesis, 3 causal, 2 review), `q1`–`q3` · 3 of 9 report an effect size · 1 claim rests on one study
+> **Evidence** · 4 claims (4 for) · 8 studies (4 quant-synthesis, 3 causal, 1 review), `q3` · 3 of 8 report an effect size
 
 ## Description
 Family engagement is a sustained, collaborative practice in which families and school personnel partner to support children's learning and development. It spans behaviors at school (parent–teacher communication, shared expectations, participation in decision-making) and at home (supervision, high expectations, conversations about learning). Effective engagement is planned and reciprocal — schools actively build communication channels and model expectations rather than waiting for families to initiate contact.
@@ -95,7 +95,6 @@ Family engagement functions as an out-of-school support system that amplifies in
 
 ## Claims
 
-- [Historical legacy of boarding schools and biased attendance responses deepen generational distrust that undermines attendance partnerships with AI/AN families](../claims/boarding-school-legacy-distrust-undermines-attendance-efforts.md) [-W]
 
 ## Related Strategies
 

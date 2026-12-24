@@ -54,5 +54,4 @@ Twenty-three primary schools in Calderdale, West Yorkshire, were randomised: 11 
 - [The Perry Beeches Coaching Programme improved reading, spelling and grammar for low-attaining Year 7 pupils in four schools](perry-beeches-coaching-positive-impact-reading-spelling-grammar.md) — reports the opposite
 - [No reliable difference in Key Stage 2 numeracy or grammar, punctuation and spelling was detected between Research Learning Communities and control schools](rlc-secondary-outcomes-non-significant.md) — related
 - [Small-group Grammar for Writing showed no clearly reliable advantage over usual teaching in extended writing (effect size 0.24, interval reaching zero)](grammar-for-writing-small-group-versus-control-effect.md) — related
-- [No reliable difference in spelling and grammar was detected for pupils offered the Discover Summer School](discover-summer-school-no-significant-spelling-grammar-effect.md) — reports the opposite
 - [Pupils eligible for free school meals wrote better after SRSD with memorable experiences, but no reliable difference between their gain and other pupils' was detected](srsd-fsm-subgroup-larger-effect-not-significant.md) — related

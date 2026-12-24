@@ -13,7 +13,7 @@ generated:
 # Multisensory Instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 20 studies (8 causal, 8 review, 2 quant-synthesis, 2 theoretical), `q1`–`q4` · 4 of 20 report an effect size
+> **Evidence** · 5 claims (3 for, 2 mixed) · 21 studies (9 review, 8 causal, 2 quant-synthesis, 2 theoretical), `q1`–`q4` · 4 of 21 report an effect size
 
 ## Description
 Multisensory instruction teaches content through two or more sensory modalities at once — learners see a letter, say its sound, and trace or write it in the same lesson. The approach originated in the Orton-Gillingham-Stillman tradition for dyslexia remediation and underpins most structured literacy programs. Its core mechanism is not "matching learning styles" but pairing explicit, systematic phonics with simultaneous multimodal encoding and motor output.

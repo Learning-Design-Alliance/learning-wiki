@@ -82,4 +82,4 @@ Randomized experiment with 48 first-year medical students (27 experimental, 21 c
 - [Small-group discussion of a problem activates relevant prior knowledge, more than doubling free recall of propositions about the underlying process](problem-analysis-activates-prior-knowledge.md) — related
 - [The text-learning benefit of prior problem analysis is confined to explanatory propositions; recall of descriptive facts is not improved](recall-benefit-limited-to-explanatory-propositions.md) — related
 - [Novices and experts benefit alike from problem analysis before reading; the treatment-by-expertise interaction is not significant](problem-analysis-benefits-novices-and-experts-alike.md) — related
-- [Problem-based discussion prior to study does not increase the number of inaccurate propositions recalled](pbl-discussion-no-increase-inaccurate-propositions.md) — related
+- [No reliable difference in the number of inaccurate propositions recalled was detected between students who discussed a relevant problem before study and a control group (p < .92)](pbl-discussion-no-increase-inaccurate-propositions.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The effects of teacher autonomy support on Thai students' motivation do not interact with gender"
-description: "The effects of teacher autonomy support on Thai students' motivation do not interact with gender"
+title: "No reliable difference between boys and girls was detected in how teacher autonomy support related to Thai students' motivation (p = .346, 51 students)"
+description: "No reliable difference between boys and girls was detected in how teacher autonomy support related to Thai students' motivation (p = .346, 51 students)"
 id: tas-effects-no-gender-interaction
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The effects of teacher autonomy support on Thai students' motivation do not interact with gender
+# No reliable difference between boys and girls was detected in how teacher autonomy support related to Thai students' motivation (p = .346, 51 students)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

@@ -45,4 +45,3 @@ The article reports, citing Koretz, Linn, Dunbar, and Shepard (1991), Linn, Grau
 
 
 ## Related Claims
-- [Single composite accountability indicators are susceptible to gaming and Campbell's Law corruption pressures](composite-indicators-gaming-campbells-law.md) — a broader claim this one bears on

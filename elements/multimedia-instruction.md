@@ -13,7 +13,7 @@ generated:
 # Multimedia Instruction
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 114 claims (66 for, 43 mixed, 5 against) · 111 studies (83 causal, 11 quant-synthesis, 10 review, 3 theoretical, 2 associational, 2 qualitative), `q1`–`q4` · 32 of 111 report an effect size · 102 claims rest on one study
+> **Evidence** · 122 claims (71 for, 46 mixed, 5 against) · 119 studies (89 causal, 11 quant-synthesis, 11 review, 3 theoretical, 2 associational, 2 qualitative), `q1`–`q4` · 33 of 119 report an effect size · 110 claims rest on one study
 
 ## Description
 Multimedia instruction is the element in which teaching combines spoken or written language with visuals, diagrams, animation, or other media in a coordinated instructional sequence. It is useful when multiple representations clarify explanation and support comprehension.
@@ -150,6 +150,14 @@ Multimedia instruction is the element in which teaching combines spoken or writt
 - [Primary students taught science through avatar-based storytelling in a metaverse-type environment improved in learning and engagement over two weeks](../claims/avatar-storytelling-improved-learning-engagement-p001.md) [+W] — attached 2026-12-23 from Mehboob et al. (2025), which proposed "Avatar-based storytelling intervention with interactive science scripts in a metaverse-type environment"; tests this page's relationship.
 - [Adding an immersive-video education program to the usual consultation reduced radiation oncology patients' self-reported care plan anxiety more than the consultation alone in a small pilot](../claims/ipep-greater-care-plan-anxiety-reduction-pilot.md) [+M] — attached 2026-12-23 from Lash S et al. (2026), which proposed "Immersive patient education program (IPEP) for radiation oncology with flexible VR and flattened 360° video delivery".
 - [Adding an immersive-video education program to the usual consultation raised patients' self-reported understanding of radiation therapy more than the consultation alone in a small pilot](../claims/ipep-greater-understanding-gain-pilot.md) [+M] — attached 2026-12-23 from Lash S et al. (2026), which proposed "Immersive patient education program (IPEP) for radiation oncology with flexible VR and flattened 360° video delivery".
+- [Practical engineering students randomly assigned to learn the transistor from teacher-presented animation scored higher than peers taught with static diagrams, on both higher-order and lower-order problems](../claims/animation-bjt-larger-gains-higher-order-than-lower-order.md) [+W]
+- [First-year university students taught regular polyhedra with interactive animated lessons scored higher on a test than peers given traditional lectures on the same content](../claims/multimedia-lessons-higher-regular-polyhedra-scores.md) [+W]
+- [Practical engineering students randomly assigned to learn the transistor from animation reported more positive attitudes towards electronics afterwards than peers taught with static diagrams](../claims/animation-bjt-more-positive-attitudes-towards-electronics.md) [+W]
+- [After three weeks of films, visual materials and workshops on global warming, more preservice teachers reported saving water and energy than before, while reports changed little in a lecture-taught group](../claims/visual-materials-increase-friendly-behaviors.md) [+W]
+- [Nigerian secondary students whose electrochemistry lectures were supplemented with songs scored slightly higher on a test four weeks later than students whose lectures were supplemented with computer animation](../claims/lmm-higher-retention-than-lmc-electrochemistry.md) [~W]
+- [Teacher trainees taught learning theories with video podcasts gained more on a psychology test than a matched group taught conventionally, though no reliable difference in gains was detected on application questions](../claims/video-podcast-pretest-equivalent-posttest-difference.md) [~W]
+- [Beginner EFL students aged 12-14 whose teachers used comic strips made with Pixton scored higher on a grammar and vocabulary post-test than classes taught with posters, flashcards and slides](../claims/pixton-comic-strips-improve-efl-grammar-vocabulary-posttest.md) [+W]
+- [Seven days of English lessons using multimedia with physical objects to handle produced no reliable difference in preschoolers' working memory scores compared with conventional multimedia](../claims/grasplearn-no-wmc-gain-over-clearn.md) [~W]
 
 ## The evidence by question
 - *Do words with a relevant picture beat words alone?* [Multimedia Principle Improves Learning](../claims/multimedia-principle-improves-learning.md) [+S]

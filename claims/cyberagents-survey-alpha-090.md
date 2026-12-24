@@ -100,3 +100,4 @@ Reliability analysis of the post-study Likert survey administered to undergradua
 - [Cronbach's alpha does not provide evidence of scale unidimensionality, and overall alpha for multi-scale instruments can exceed the alphas of their component scales](alpha-not-unidimensionality-evidence.md) — related
 - [Formative evaluation shows high technology acceptance for the virtual ecological system (mean 4.09, alpha 0.81)](formative-evaluation-high-acceptance-vr-frog-system.md) — related
 - [The chatbot usability questionnaire and course tests showed high reliability in this study](chatbot-study-instruments-reliability.md) — related
+- [Two researchers scoring 95 interview quotations from eight teacher educators with the Reflective Judgment Model rubric reached high consistency (Cronbach's alpha .93), counting only quotations both had picked out](rjm-high-interrater-reliability-teacher-educators.md) — related

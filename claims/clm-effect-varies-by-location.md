@@ -74,3 +74,4 @@ Authors' interpretation (type e) offered in the Discussion to explain the locati
 - [Between-school differences and covariate-explained variance vary widely across countries and educational outcomes](design-parameters-vary-widely-across-countries-outcomes.md) — related
 - [AI intervention effects vary significantly by country, with Palestine (g = 6.538), Ethiopia (g = 2.559), and the UAE (g = 2.182) showing the highest impacts](ai-effect-country-moderator-preservice-teachers.md) — related
 - [Average effects of constructivist learning models vary widely between countries, on very few studies each](constructivist-learning-effect-varies-by-country-small-sets.md) — possibly the same claim (merge candidate)
+- [In Turkish studies, the achievement advantage of constructivist over traditional teaching varied by school subject, from moderate in physics to no reliable difference in religion](moderator-course-effect.md) — related

@@ -68,7 +68,7 @@ Same RCT, second comparison arm. Appendix A3.1 shows effect sizes from 0.00 to 0
 
 ## Related Claims
 - [Lexia Early Reading shows no significant advantage over Earobics on alphabetics, with several negative effects substantively important](lexia-versus-earobics-alphabetics-comparison.md) — possibly the same claim (merge candidate)
-- [Lexia Early Reading outperforms no supplemental instruction on kindergarten alphabetics outcomes in Gale (2006), significant by author but not WWC calculations](lexia-versus-control-kindergarten-alphabetics.md) — related
+- [At-risk kindergartners given Lexia Early Reading outscored those given no supplemental instruction on initial sounds (1.14) and phoneme segmentation (2.85), both confirmed as significant by the WWC](lexia-versus-control-kindergarten-alphabetics.md) — related
 - [In an Anchorage RCT with severe differential attrition, Earobics® effects on alphabetics were not statistically significant and one subtest showed a substantively important negative effect](earobics-rehmann-2005-null-and-negative-effects.md) — related
 - [In a Chicago quasi-experiment, Earobics®'s overall effect was not significant, but the CTOPP Sound Matching subtest showed a significant positive effect](earobics-valliath-2002-sound-matching-significant.md) — related
 - [In a Los Angeles RCT, Earobics® plus Open Court improved phonological awareness but not letter knowledge, phonics, or fluency](earobics-cognitive-concepts-2003-phonological-awareness-gains.md) — related

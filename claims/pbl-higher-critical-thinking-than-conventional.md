@@ -47,7 +47,7 @@ Only-posttest static-group comparison of 140 grade-ten students (70 PBL, 70 CL) 
 ## Related Claims
 - [The Aptitude Treatment Interaction model has a significant effect on students' mathematical creative thinking abilities compared to the Problem Based Learning model](ati-outperforms-pbl-math-creative-thinking.md) — related
 - [Experimental group scored higher than control group on post-test critical thinking at .05 significance](experimental-higher-critical-thinking-posttest.md) — related
-- [Junior high students taught with culture-based RME achieve higher post-test critical mathematical thinking scores than students taught with conventional mathematics education](rme-culture-based-better-critical-thinking-posttest.md) — related
+- [Junior high students taught with culture-based RME scored higher on a critical mathematical thinking post-test than conventionally taught students (60.48 against 51.56 of 100), though they also started higher (26.60 against 20.24)](rme-culture-based-better-critical-thinking-posttest.md) — related
 - [A targeted e-learning module on leukaemia produced significantly higher post-test scores than existing online resources in senior medical students](leukaemia-elearning-module-outperformed-existing-online-resources.md) — related
 - [In the high-level school (SMAN 1 Singaraja), students taught with the local culture-based 7E learning cycle scored higher in critical thinking than discovery-learning students (70.0 vs 58.4).](culture-based-7e-higher-critical-thinking-high-level-school.md) — related
 - [High school biology students in a class taught with problem-based learning gained more on a lateral thinking test than students in a conventionally taught class](pbl-higher-lateral-thinking-gains-biology.md) — related

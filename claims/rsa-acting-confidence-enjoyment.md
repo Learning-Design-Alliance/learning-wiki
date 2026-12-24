@@ -55,3 +55,4 @@ Findings on the A (Act) stage: despite limited rehearsal time and nervousness, s
 - [Teachers perceived that making students feel stressed during simulations is nonbeneficial for developing nursing students' critical thinking, favouring exciting and fun learning opportunities.](stress-free-motivating-climate-ct-nursing-sbl.md) — related
 - [Clinical instructors perceive SBE role-play as mitigating language barriers when teaching international students from non-English-speaking countries](sbe-language-barrier-mitigation.md) — related
 - [Students reported that the greatest difficulty lay in working in groups, while the most frequently shared feeling was enjoyment](student-difficulty-groupwork-enjoyment.md) — related
+- [First-year ESL students taught writing online said a discussion board made them more confident about expressing opinions than speaking up in class](discussion-board-lowers-l2-writing-anxiety.md) — related

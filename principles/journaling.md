@@ -27,7 +27,7 @@ sources:
 # Journaling
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 27 claims (16 for, 10 mixed, 1 against) · 38 studies (19 causal, 10 quant-synthesis, 3 review, 2 associational, 2 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 15 of 38 report an effect size · 16 claims rest on one study
+> **Evidence** · 29 claims (18 for, 10 mixed, 1 against) · 40 studies (20 causal, 10 quant-synthesis, 3 review, 2 associational, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 15 of 40 report an effect size · 18 claims rest on one study
 
 ## Conditional relationship
 
@@ -153,6 +153,8 @@ Better entries, more entries, self-regulation questionnaire scores, course exams
 - [Reflective journaling raises EFL learners' general self-efficacy: one-way ANOVA on posttest SGSES scores was significant across the four journaling conditions](../claims/reflective-journaling-raises-efl-self-efficacy-anova.md) [+W]
 - [Teacher feedback and peer feedback on collaborative journals did not differ significantly in their effect on self-efficacy](../claims/teacher-peer-feedback-no-significant-difference.md) [~W]
 - [Nursing students on clinical placement said a smartphone reflection app made regular reflection easier and lowered their mental workload](../claims/reflection-app-lowers-barriers-structural-reflection-nursing-placement.md) [+W]
+- [Pre-service teachers who kept learning journals in an educational psychology course reported more reflective thinking and self-regulated learning afterwards than those taught traditionally](../claims/learning-journals-improve-reflective-thinking.md) [+W]
+- [Several of six student teachers reasoned in a more sophisticated way about classroom dilemmas by the end of a semester of guided journaling and discussion](../claims/guided-reflection-increases-reflective-judgment-sophistication.md) [+W]
 
 ## Related Principles
 - [Purposeful Reflection](reflection.md) — journaling is one concrete routine for structured reflection.

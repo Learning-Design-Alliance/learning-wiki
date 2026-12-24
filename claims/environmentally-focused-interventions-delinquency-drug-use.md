@@ -45,10 +45,7 @@ Meta-analytic synthesis across program types. The article reports that "environm
 
 
 ## Related Claims
-- [Communities and neighborhoods rich in social networks have lower rates of crime, delinquency, and child abuse](community-social-networks-lower-problem-rates.md) — a broader claim this one bears on
 - [School-based prevention practices appear effective in reducing alcohol and drug use, dropout and nonattendance, and other conduct problems, with small average effects and considerable heterogeneity across studies](school-based-prevention-small-heterogeneous-effects.md) — related
 - [Effects on secondary behavioural outcomes (conduct problems, delinquency, substance use) are negligible or non-significant](secondary-behavioural-outcomes-negligible-nonsignificant.md) — reports the opposite
 - [School exclusionary policies paradoxically worsen dropout, delinquency, and achievement](school-exclusion-paradox-worse-outcomes.md) — related
-- [Peer programs, including cooperative learning strategies, were concluded to be the single most effective school-based approach for reducing youth alcohol and drug use](peer-programs-most-effective-drug-use-prevention.md) — related
 - [A practice brief reports, without printed effects, that self-regulation programmes improve cognitive regulation in high school students and young adults](sr-interventions-improve-cognitive-regulation-young-adults.md) — related
-- [Perry Preschool participants given opportunities to plan and make decisions were significantly less involved in drug use, delinquency, teen pregnancy, and school failure at age 19](perry-preschool-participation-reduced-problem-behaviors.md) — related

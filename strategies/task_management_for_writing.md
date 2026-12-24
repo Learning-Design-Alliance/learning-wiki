@@ -12,7 +12,7 @@ generated:
 # Task Management for Writing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (7 for, 1 mixed) · 25 studies (11 review, 6 causal, 4 quant-synthesis, 4 theoretical), `q1`–`q4` · 4 of 25 report an effect size
+> **Evidence** · 8 claims (7 for, 1 mixed) · 26 studies (12 review, 6 causal, 4 quant-synthesis, 4 theoretical), `q1`–`q4` · 4 of 26 report an effect size
 
 ## Description
 Task management for writing is a [self-regulated learning](../theories/self-regulated-learning.md) support that helps students break a writing assignment into planned subtasks (brainstorming, outlining, drafting, revising), allocate time to each, and manage distractions during work sessions. It is typically carried out through explicit planning conversations, written task schedules, and agreed routines for breaks and focus. The facilitator's role is to externalize the management function early and progressively hand it to the student.

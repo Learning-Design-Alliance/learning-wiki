@@ -12,7 +12,7 @@ generated:
 # Improved Air Quality
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Improved air quality is a physical-environment strategy that addresses ventilation rate, filtration, and pollutant source control in classrooms and other learning spaces. Poor indoor air quality is a major contributor to absenteeism, particularly for students with asthma, and is associated with "sick building syndrome" symptoms that depress attendance and performance for all occupants. Because bacteria, viruses, and allergens that contribute to childhood illness accumulate in poorly ventilated schools, air quality management functions as a precondition for learning rather than an instructional technique itself.
@@ -58,7 +58,6 @@ Classroom ventilation and air quality operate upstream of instruction: elevated 
 
 ## Claims
 
-- [Poor indoor air quality harms student health and can hinder academic success directly or indirectly](../claims/poor-iaq-harms-student-health-and-learning.md) [+W]
 
 ## Related Strategies
 

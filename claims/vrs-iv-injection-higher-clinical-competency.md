@@ -50,3 +50,4 @@ In the quasi-experimental study (n = 40), clinical practice competency medians r
 - [Nursing students trained with VRS for IV injection had significantly higher knowledge than those trained with an IV arm simulator](vrs-iv-injection-higher-knowledge.md) — related
 - [VRS for IV injection did not significantly improve performance confidence compared with IV arm simulator training](vrs-iv-injection-no-confidence-difference.md) — related
 - [An intravenous injection VR simulator program improved nursing students' knowledge, acceptance, and motivation](ivr-injection-vr-simulator-nursing-knowledge.md) — related
+- [Nursing students trained in drawing blood on a virtual reality simulator and those trained on a plastic arm showed no reliable difference in performance on real patients](no-significant-difference-traditional-vs-vrs-phlebotomy-metrics.md) — related

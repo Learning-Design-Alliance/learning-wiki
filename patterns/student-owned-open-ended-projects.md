@@ -14,7 +14,7 @@ grain_size: course
 # Student-Owned Open-Ended Projects
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (19 for, 5 mixed, 3 against) · 20 studies (10 design, 8 qualitative, 2 associational), `q1`–`q2` · 0 of 20 report an effect size · 27 claims rest on one study
+> **Evidence** · 29 claims (19 for, 7 mixed, 3 against) · 22 studies (11 design, 9 qualitative, 2 associational), `q1`–`q2` · 0 of 22 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -106,6 +106,11 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Self-paced problem-solving simulation projects can facilitate in-depth exploration of course contents (authors' experience)](../claims/self-paced-simulation-projects-in-depth-exploration.md) [+W]
 - [Students in a pilot computational-essay project reported that open-ended programming offered creative freedom at both a micro level (varied approaches to sub-tasks) and a macro level (choice of topics and projects)](../claims/computational-essays-creative-freedom-micro-macro.md) [+W]
 - [Students' open-ended feedback centered on teamwork, freedom and autonomy, the link between theory and reality, time constraints, low-cost tools, and the pleasure of being in the forest](../claims/student-feedback-themes-forest-physics.md) [+W]
+
+## Claims
+
+- [In a study of five university project-based courses, the one leaving most choice to student teams took longest to settle on projects, and its teachers and students had to tolerate uncertainty](../claims/flexible-cooperative-courses-demand-uncertainty-tolerance.md) [~W]
+- [Self-selected student teams on a co-instructed multidisciplinary capstone project received higher project grades from their own instructors than single-discipline teams in four of five courses](../claims/co-instructed-capstone-outperformed-traditional-4-of-5.md) [~W]
 
 ## Related Patterns
 - [Problem-Based Learning](problem-based-learning.md): usually the instructor supplies the problem; here students choose or define the question within scope limits and finish with a public presentation or defense.

@@ -51,3 +51,4 @@ Hyperparameter traversal comparing DKVMN and DKT across state dimensions 10–20
 - [AKT outperforms existing knowledge tracing methods on benchmark datasets in predicting future learner responses](akt-outperforms-kt-baselines-auc-benchmarks.md) — related
 - [SBRKT achieves the highest AUC on several knowledge tracing benchmarks and ranks second on the others, despite sparse discrete representations](sbrkt-auc-vs-baselines.md) — related
 - [HawkesKT trains faster with fewer parameters than state-of-the-art baselines, making it applicable to large-scale educational settings](hawkeskt-training-efficiency-advantage.md) — related
+- [A deep learning model using a student's whole response history predicted hint-taking 12 to 15 AUC percentage points better than one using only the last four actions](memory-augmented-model-improves-hint-prediction.md) — related

@@ -48,3 +48,4 @@ Instructor-conducted survey in the Physics 1 CAPA cohort of 86 students. The aut
 - [The author proposes that CAPA's achievement gains may be indirect, arising from the system forcing students to devote a minimal amount of self-study time](capa-gains-may-act-via-forced-study-time.md) — related
 - [Despite mid-semester complaints, about 80% of students chose to continue with CAPA when offered the option in Physics 2](eighty-percent-chose-capa-physics2.md) — related
 - [Self-reported weekly workload in the course stayed within the expected effort for a 9 ECTS class](rust-robotics-course-workload-within-9-ects.md) — related
+- [When about half of class time in a first-year business course was replaced by online self-study, students' most frequent complaints were trouble regulating their own learning, missing contact with others, and judging how long the work would take](flex-negative-perceptions-self-regulation-interaction.md) — related

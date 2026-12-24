@@ -45,6 +45,6 @@ Table 6 splits continuing students by whether they registered for at least one c
 
 
 ## Related Claims
-- [The take-up response was driven by male students and appeared across class years, with seniors responding as strongly as first-years](takeup-heterogeneity-gender-class-year.md) — related
+- [Postcards raised tutoring attendance significantly among male students (8.7 points) but not among female students (6.1 points), and first-years and seniors responded about equally while sophomores did not respond](takeup-heterogeneity-gender-class-year.md) — related
 - [No postcard message type (information, framing, $5 or $10 incentive) outperformed the others in increasing tutoring take-up](no-difference-across-postcard-messages.md) — related
 - [The postcards increased attendance at multiple tutoring sessions by 6.5 percentage points, suggesting durable changes in study habits](postcards-increase-multiple-tutoring-sessions.md) — related

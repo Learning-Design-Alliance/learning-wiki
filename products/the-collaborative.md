@@ -18,7 +18,7 @@ sources:
 # The Collaborative
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The Collaborative is a branded initiative run by its organizing collaborative to support state leaders through participatory design, relationship-building, collaboration, and leadership development.
@@ -29,7 +29,6 @@ The Collaborative is a branded initiative run by its organizing collaborative to
 - **Three measurable statewide teacher workforce goals: shortages, equitable access, and diversity**: The Collaborative proposes three goal areas anchoring statewide planning: addressing teacher shortages by increasing fully prepared teachers in designated shortage areas, improving equitable access so students in highest need schools have access to fully prepared and experienced teachers mirroring lowest need schools, and increasing teacher diversity to mirror the state. Each goal is structured with subgoals and metrics (Appendix A), informed by review of goals in Connecticut, Maryland, North Carolina, Pennsylvania, and Texas, and grounded in a long-term vision that "All learners have equitable access to a fully prepared educator workforce that mirrors the diversity of the student population." (White et al. (2025))
 
 ### Claims
-- [Half of all new California teaching credentials issued in 2023 went to teachers on substandard credentials](../claims/half-2023-ca-credentials-substandard.md) [+M]
 
 ## Related Products and Programmes
 

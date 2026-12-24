@@ -49,6 +49,5 @@ Randomized controlled trial of 73 high schools (37 EWIMS, 36 control) with 37,67
 - [EWIMS did not reduce the percentage of students with low GPA on the binary indicator, though continuous GPA was higher in EWIMS schools](ewims-low-gpa-mixed-effect.md) — related
 - [EWIMS did not reduce the percentage of students who were suspended after one year](ewims-no-effect-suspensions.md) — related
 - [EWIMS did not have a detectable impact on student progress in school (credits earned) after one year](ewims-no-effect-credits-progress.md) — related
-- [When educators partnered with families on attendance, chronic absenteeism rates dropped 15%](family-partnership-reduced-chronic-absenteeism-15-percent.md) — related
 - [EWIMS reduced the percentage of students who failed one or more courses after one year](ewims-reduced-course-failure-one-year.md) — related
 - [Chilean VI Region preschool children were absent for 14.2% of school days on average and 52.1% were chronically absent between 2011 and 2017](chilean-preschool-high-absenteeism-rates.md) — related

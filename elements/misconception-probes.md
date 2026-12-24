@@ -13,7 +13,7 @@ generated:
 # Misconception Probes
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 12 claims (5 for, 7 mixed) · 18 studies (6 causal, 3 quant-synthesis, 3 associational, 2 qualitative, 2 design, 1 review, 1 theoretical), `q1`–`q4` · 4 of 18 report an effect size · 9 claims rest on one study
+> **Evidence** · 12 claims (5 for, 7 mixed) · 18 studies (6 causal, 3 quant-synthesis, 3 associational, 3 design, 1 review, 1 qualitative, 1 theoretical), `q1`–`q4` · 4 of 18 report an effect size · 9 claims rest on one study
 
 ## Description
 A misconception probe is a carefully constructed question, scenario, or two-tier item (answer plus reasoning) that targets a known, documented misconception. Learners commit to an answer *before* instruction, making their intuitive model visible to themselves and the instructor. The probe functions as diagnosis, not assessment — its purpose is to activate the faulty schema so that subsequent instruction can directly challenge it.
@@ -54,7 +54,6 @@ Probes work because learners cannot revise a belief they do not realize they hol
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Immersive learning tools should surface misconceptions and track learner difficulties so instructors can adapt teaching and assessment](../claims/tools-should-surface-misconceptions-track-difficulties.md) [+W]
-- [A prediction graphing activity revealed preschool children's classification thinking and misconceptions, which class discussion and pictures corrected](../claims/prediction-graphing-reveals-classification-thinking.md) [+W]
 - [Mined misconception labels match personas' assigned misconceptions at F1 ≈ 0.56, a score that does not test whether generated questions elicit the named misconception](../claims/collearn-misconception-mining-f1.md) [~W]
 - [In the underlying laboratory study, only expository instruction combined with probes produced CVS learning, with transfer limited by grade level](../claims/lab-expository-instruction-probes-effective.md) [~W]
 - [Students' rules of operation for signed-number arithmetic are applied inconsistently by non-masters and stably by masters](../claims/arithmetic-rule-use-inconsistent-below-mastery-stable-at-mastery.md) [~M] — one probe response from a non-master is weak evidence of a stable misconception
@@ -62,6 +61,7 @@ Probes work because learners cannot revise a belief they do not realize they hol
 - [On distractor-driven science items, instruction can first strengthen students' attraction to an alternative conception before that preference declines](../claims/instruction-can-raise-attraction-to-alternative-conceptions-before-decline.md) [~M] — a rise in a misconception-matched distractor after instruction can mark progress
 - [LLM-generated distractors for math multiple-choice questions are judged mathematically valid more often than plausible to students, and rarely reproduce the full set of human-written distractors](../claims/llm-math-distractors-more-valid-than-plausible.md) [~M] — generated probe distractors need checking against real student responses
 - [Student misconceptions can be read as knowledge elements that serve in some contexts and are refined and reorganised during learning, rather than as strongly held flawed ideas that instruction must confront and replace](../claims/misconceptions-are-knowledge-elements-refined-not-replaced.md) [~W] — the [knowledge-in-pieces](../theories/knowledge-in-pieces.md) reading of what a probe surfaces
+- [In single-digit multiplication, nearly every item can be missed for almost any of 14 known causes, so diagnosis has to work from the specific wrong answer rather than from which item was missed](../claims/item-cause-density-precludes-cdms.md) [+W]
 
 ## The evidence by question
 

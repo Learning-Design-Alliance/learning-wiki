@@ -49,3 +49,4 @@ Accelerometer substudy (GT3x ActiGraph, Evenson cut points, school-hours time fi
 - [Duration and intensity of PA bouts may moderate attention effects, consistent with an inverted-U hypothesis](pa-duration-intensity-inverted-u-attention.md) — related
 - [Daily 10-min classroom exercise breaks for 9 weeks had no effect on children's aerobic fitness](exercise-breaks-no-fitness-effect.md) — related
 - [The authors argue the 2-hour daily physical activity target should be retained while motor competence is made an explicit learning outcome of its implementation, especially in primary school](motor-competence-explicit-outcome-two-hour-target.md) — related
+- [No reliable difference in fitness was detected between middle school students offered 4 weeks of daily 15-minute classroom activity breaks and control students in a four-class trial](itt-null-classroom-pa-fitness-effects.md) — related

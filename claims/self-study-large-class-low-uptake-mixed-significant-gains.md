@@ -68,3 +68,4 @@ Comparison of tutorial vs non-tutorial groups on recitation quizzes by self-repo
 - [Courseware can bridge gateway math learning gaps through tailored tutorials, study tools, diagnostics, and targeted practice](courseware-bridges-learning-gaps-gateway-math.md) — related
 - [The one-on-one implementation group scored considerably higher on paired problems than both self-study groups for all three tutorials](one-on-one-considerably-higher-than-self-study.md) — related
 - [In one-on-one think-aloud implementation, introductory physics students averaged above 80% on paired problems for all three tutorials](one-on-one-tutorial-implementation-above-80-paired-problems.md) — related
+- [Interviewed statistics students used and valued the courseware's ungraded practice checks more than its other features](students-value-ungraded-formative-practice-lumen-one.md) — related

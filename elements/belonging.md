@@ -18,7 +18,7 @@ sources:
 # Belonging
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 41 claims (25 for, 13 mixed, 3 against) · 31 studies (8 review, 6 qualitative, 5 associational, 5 theoretical, 4 causal, 2 quant-synthesis, 1 design), `q1`–`q4` · 3 of 31 report an effect size · 38 claims rest on one study
+> **Evidence** · 39 claims (24 for, 12 mixed, 3 against) · 29 studies (7 review, 6 qualitative, 5 associational, 4 causal, 4 theoretical, 2 quant-synthesis, 1 design), `q1`–`q4` · 3 of 29 report an effect size · 36 claims rest on one study
 
 ## Description
 Belonging is a learner's subjective sense of being a valued member of a learning community — accepted by peers and instructors, and confident that they fit there. It is not an activity but a psychological state that instructional designs can foster or undermine. Because belonging shapes persistence, engagement, and interpretation of difficulty, it functions as a motivational foundation on which other elements depend.
@@ -62,14 +62,12 @@ Belonging uncertainty — doubt about whether one fits in a setting — dispropo
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Short belonging interventions in college settings can produce significant and lasting effects](../claims/brief-belonging-interventions-lasting-effects.md) [+W]
 - [Instructional practices aligned to the Belonging MDP were associated with significant declines in students' perceptions that science required too much effort or threatened self-esteem](../claims/belonging-mdp-reduces-effort-and-threat-perceptions.md) [+W]
 - [Community college students want to feel connected to their college — faculty, staff, peers, and services — from entry through completion](../claims/students-want-connection-to-college-throughout-experience.md) [+W]
 - [School closures severed longstanding social connections, producing grief and us-vs-them dynamics, with increased student fights and bullying especially in the first transition year](../claims/closures-severed-connections-grief-us-them-dynamics.md) [+W]
 - [School closings severed longstanding social connections among families and staff, producing a period of mourning and us-vs-them dynamics](../claims/school-closings-severed-social-connections-mourning.md) [+W]
 - Inclusion Alone Cannot Bring Substantial Change [+M]
 - [Inclusion of students with disabilities often falls short because efforts start from a place of exclusion, making students guests who must earn access](../claims/disability-inclusion-starts-from-exclusion.md) [+W]
-- [Subgroup score differences largely reflect differing opportunities to learn, not inherent group traits](../claims/subgroup-differences-reflect-opportunities-to-learn.md) [~W]
 - [Students who remain in STEM majors report greater sense of belonging than leavers, and lack of science identity distinguishes leavers](../claims/belonging-associated-with-persistence-science-identity-differentiates-leavers.md) [+W]
 - [Girls' lower sense of belonging mediates the relation between gender-interest stereotypes and their lower interest in computer science, with the opposite mediation for boys](../claims/belonging-mediation-gender-interest-stereotypes.md) [+W]
 - [School belonging and GPA were modestly positively correlated among Latino sixth graders (r = .20)](../claims/belonging-gpa-correlation-latino-sixth-graders.md) [+W]
@@ -171,7 +169,6 @@ The principle holds that building a culture of true belonging must begin "with t
 
 - Inclusion Alone Cannot Bring Substantial Change [+M]
 - [Inclusion of students with disabilities often falls short because efforts start from a place of exclusion, making students guests who must earn access](../claims/disability-inclusion-starts-from-exclusion.md) [+W]
-- [Subgroup score differences largely reflect differing opportunities to learn, not inherent group traits](../claims/subgroup-differences-reflect-opportunities-to-learn.md) [~W]
 
 ## Related Principles
 

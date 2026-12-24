@@ -54,3 +54,4 @@ Observational analysis of NELS student and teacher surveys relating competency i
 - [K-12 officials increasingly attend to postsecondary outcomes but many are unsure how best to use the data](officials-unsure-how-to-use-postsecondary-data.md) — related
 - [Early prosocial behavior predicted later academic achievement more strongly than early academic skills](prosocial-behavior-predicts-achievement.md) — related
 - [Peer tutoring benefits extend to the tutors themselves, including confidence, autonomy, leadership, teamwork, and empowerment](peer-tutor-role-benefits-to-tutors.md) — related
+- [Saying \"good\" after chosen responses changed the responses only of undergraduates who worked out the rule and saw outcomes as outside their control](aware-externals-account-for-conditioning-effect.md) — related

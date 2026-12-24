@@ -13,7 +13,7 @@ generated:
 # Annotating
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 32 claims (10 for, 18 mixed, 4 against) · 44 studies (21 causal, 8 review, 7 quant-synthesis, 4 associational, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 12 of 44 report an effect size · 19 claims rest on one study
+> **Evidence** · 34 claims (11 for, 19 mixed, 4 against) · 45 studies (22 causal, 8 review, 7 quant-synthesis, 4 associational, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 12 of 45 report an effect size · 21 claims rest on one study
 
 ## Conditional relationship
 
@@ -116,6 +116,8 @@ Part 1 should weaken if well-selected learner highlighting fails to improve perf
 - [Tablet-supported annotation and sharing is associated with higher performance on procedural, equation-based exam questions](../claims/tablet-annotation-higher-procedural-performance.md) [~W]
 - [Tablet-supported annotation and sharing is associated with lower performance on theoretical, extended-response exam questions](../claims/tablet-annotation-lower-theoretical-performance.md) [-W]
 - [In an EFL listening test, students given audio only scored significantly higher than students given video on two of four texts, with no significant difference on the other two](../claims/aot-significant-texts-3-4-only.md) [~W]
+- [Sixth graders who wrote more text annotations while pre-reading scored higher on the post-test, while the number of highlights and underlines showed no reliable association with scores](../claims/explicit-annotations-correlate-achievement.md) [+W]
+- [Sixth graders using a web annotation tool scored higher than paper-and-pen classes when they could see classmates' annotations, with no reliable difference detected before sharing was added](../claims/annotation-tool-effect-only-with-sharing.md) [~W]
 
 ## Related Principles
 - [Note-taking](note-taking.md) — annotation is note-taking anchored directly to a source text

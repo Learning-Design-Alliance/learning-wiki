@@ -13,7 +13,7 @@ generated:
 # Student Behavioral Health Incentive Program (SBHIP)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A California initiative that distributed Medi-Cal managed care plan funding to county offices of education and local educational agencies from 2022 through 2024 to expand school-affiliated behavioral health services for TK–12 students.
@@ -22,8 +22,6 @@ A California initiative that distributed Medi-Cal managed care plan funding to c
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [LEAs most frequently used short-term behavioral health funds to expand internal staffing and direct services rather than partnerships and structural investments](../claims/short-term-funds-favor-internal-staffing.md) [+M]
-- [SBHIP needs assessments show LEAs' critical needs fall mainly into workforce needs and structural needs, with workforce needs described much more frequently](../claims/sbhip-needs-workforce-over-structural.md) [+M]
 
 ## Related Products and Programmes
 -

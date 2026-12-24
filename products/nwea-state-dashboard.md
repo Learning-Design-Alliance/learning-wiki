@@ -19,7 +19,7 @@ sources:
 # NWEA state dashboard
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (4 for, 2 mixed) · 2 studies (1 associational, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A NWEA dashboard that summarizes state-level MAP Growth achievement and growth trends and related COVID-19 learning-impact analyses for education stakeholders.
@@ -29,11 +29,6 @@ A NWEA dashboard that summarizes state-level MAP Growth achievement and growth t
 - **NWEA state dashboard for exploring educational impacts of COVID-19**: The NWEA state dashboard summarizes achievement and growth trends for students who took MAP Growth assessments in public schools within selected states. The guide states it "provides insight into the educational impacts of COVID-related academic disruptions" and aims to explain "the analyses, statistics, terms, and data included in the dashboard." It serves state-level users examining unfinished learning. (User guide for interpreting the NWEA state dashboard: Exploring the educational impacts of COVID-19 (2021))
 
 ### Claims
-- [The dashboard's cohort view restricts results to students who consistently tested across selected terms, and those outcomes may be positively biased](../claims/cohort-view-consistent-testers-positive-bias.md) [~W]
-- [The dashboard's cross-sectional view compares same-grade students across terms using the full sample of testers, but attrition is not random](../claims/cross-sectional-view-full-sample-attrition-caveat.md) [~W]
-- [The dashboard reports median achievement percentiles normed to a nationally representative pre-COVID sample and projected proficiency against state cut scores](../claims/dashboard-metrics-percentiles-and-proficiency-projections.md) [+W]
-- [The dashboard primarily focuses on grades 3 through 8 because remote and in-person MAP Growth results are largely comparable for grades 3 and up](../claims/grades-3-8-focus-remote-testing-comparability.md) [+W]
-- [The dashboard supports comparisons of achievement trends between student groups, including by school poverty level, with a recommendation to compare similar groups](../claims/student-group-comparisons-poverty-categories.md) [+W]
 - [The NWEA COVID-19 visualization provides state-level insights into 2020–2021 MAP Growth performance to inform academic recovery](../claims/nwea-visualization-state-level-covid-insights.md) [+W]
 
 ## Related Products and Programmes
@@ -68,11 +63,6 @@ The NWEA state dashboard summarizes achievement and growth trends for students w
 
 ## Claims
 
-- [The dashboard's cohort view restricts results to students who consistently tested across selected terms, and those outcomes may be positively biased](../claims/cohort-view-consistent-testers-positive-bias.md) [~W]
-- [The dashboard's cross-sectional view compares same-grade students across terms using the full sample of testers, but attrition is not random](../claims/cross-sectional-view-full-sample-attrition-caveat.md) [~W]
-- [The dashboard reports median achievement percentiles normed to a nationally representative pre-COVID sample and projected proficiency against state cut scores](../claims/dashboard-metrics-percentiles-and-proficiency-projections.md) [+W]
-- [The dashboard primarily focuses on grades 3 through 8 because remote and in-person MAP Growth results are largely comparable for grades 3 and up](../claims/grades-3-8-focus-remote-testing-comparability.md) [+W]
-- [The dashboard supports comparisons of achievement trends between student groups, including by school poverty level, with a recommendation to compare similar groups](../claims/student-group-comparisons-poverty-categories.md) [+W]
 - [The NWEA COVID-19 visualization provides state-level insights into 2020–2021 MAP Growth performance to inform academic recovery](../claims/nwea-visualization-state-level-covid-insights.md) [+W]
 
 ## Related Elements

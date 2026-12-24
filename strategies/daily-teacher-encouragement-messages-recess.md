@@ -17,7 +17,7 @@ sources:
 # Daily brief teacher encouragement messages before recess to promote moderate-to-vigorous physical activity
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The encouragement treatment had classroom teachers deliver "a brief message, encouraging them to make an active choice to engage in MVPA during recess" daily over a 6-week period before morning and lunch recess, preceded by a teacher-facilitated discussion of MVPA benefits. The study's results suggest this low-cost strategy raised children's confidence to be active without adult prompting, outperforming adult modeling of games.
@@ -40,7 +40,6 @@ The encouragement treatment had classroom teachers deliver "a brief message, enc
 
 ## Claims
 
-- [Teacher's encouragement is more effective than modeling by a competent adult at raising children's adult encouragement barrier self-efficacy for recess physical activity](../claims/teacher-encouragement-beats-modeling-adult-encouragement-barrier-self-efficacy.md) [+W]
 
 ## Related Patterns
 - [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Support the learner

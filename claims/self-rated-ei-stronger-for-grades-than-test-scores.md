@@ -46,5 +46,4 @@ Meta-analytic moderator analysis by type of academic-performance measure. The ar
 
 ## Related Claims
 - [Ability EI predicts academic performance more strongly than self-rated or mixed EI](ability-ei-stronger-predictor-than-rating-scale-ei.md) — related
-- [Course grades and GPA predict high school and college outcomes better than standardized test scores or coursework](grades-better-predictor-than-test-scores.md) — related
 - [Emotion regulation variables predict academic outcomes (GPA and academic honors) beyond Big Five personality traits and gender in high school students](era-predicts-academic-outcomes-beyond-big-five.md) — related

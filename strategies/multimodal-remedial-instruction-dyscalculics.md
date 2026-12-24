@@ -17,7 +17,7 @@ sources:
 # Deliver remedial instruction through blackboard work, group work, visual explanations and hands-on experiences
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends differentiated remedial instruction for dyscalculic learners: "Remedial instruction for this study included different features such as blackboard work, group work and activities through visual explanations and hands-on experiences." The treatment lasted one week (7 days x 45 minutes) and was followed by significant score gains.
@@ -38,7 +38,6 @@ The article recommends differentiated remedial instruction for dyscalculic learn
 
 ## Claims
 
-- [Among dyscalculic primary students, mathematical ability test scores rose significantly from pre-test to post-test after remedial instruction in a single-group study](../claims/remedial-instruction-enhances-mathematical-ability-dyscalculics.md) [+W]
 
 ## Related Strategies
 

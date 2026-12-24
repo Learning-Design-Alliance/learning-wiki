@@ -14,7 +14,7 @@ grain_size: course
 # Mentored Small-Group Research Projects
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (15 for, 13 mixed) · 26 studies (10 design, 6 qualitative, 5 causal, 4 associational, 1 review), `q1`–`q3` · 1 of 26 report an effect size · 27 claims rest on one study
+> **Evidence** · 29 claims (16 for, 13 mixed) · 27 studies (10 design, 6 qualitative, 5 causal, 4 associational, 1 quant-synthesis, 1 review), `q1`–`q3` · 2 of 27 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -112,6 +112,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Physics academics surveyed at one French university mostly favoured replacing problem-solving classes (TD) with tutoring, and 65% approved of combined lecture and problem-solving classes (cours-TD) as the only format](../claims/td-rejected-tutorat-cours-td-approved.md) [~W]
 - [Get-started information from PEER gave participants in a three-person case study a roadmap: for one, from research interest to a viable DBER research question and project; for another, for moving an existing project forward](../claims/get-started-information-roadmap-dber.md) [~M]
 - [Thematic analysis identified exemplary peer mentorship, tiered bidirectional knowledge transfer, and transformation of positive peer pressure into intrinsic motivation as three interrelated potential mechanisms of the model](../claims/three-mechanisms-cross-grade-collaborative-learning.md) [+W] — attached 2026-12-23 from Hu W et al. (2026), which proposed "Successful cross-grade collaborative learning implementation requires well-aligned progressive project design, clear role division with pre-service mentor training, and repositioning instructors as designers and facilitators".
+
+## Claims
+
+- [Peer-led learning in college courses showed larger achievement effects in studies where student leaders facilitated complete problem-based learning than in studies where they lectured or reviewed notes](../claims/pbl-facilitation-moderates-pll-effect.md) [+W]
 
 ## Related Patterns
 - [Problem-Based Learning](../patterns/problem-based-learning.md): this pattern's problems are open research topics, often drawn from mentors' own work, pursued by stable groups with a near-peer mentor whose direction fades, and it ends in a public report.

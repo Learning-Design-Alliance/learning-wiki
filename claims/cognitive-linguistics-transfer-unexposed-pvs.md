@@ -49,3 +49,4 @@ Independent-samples t test on unexposed phrasal verbs comparing control (mean 6.
 - [Intermediate Iranian EFL students taught phrasal verbs through cognitive-linguistic explanation scored higher on the taught verbs than a translation group](cognitive-linguistics-outperforms-translation-exposed-pvs.md) — related
 - [Selecting less-frequent versus most-productive particles made no meaningful difference to cognitive-linguistic treatment outcomes](particle-selection-no-meaningful-difference.md) — related
 - [First-year engineering students who practised with chatbots daily outside class ended with higher phrasal-verb skills than classmates who had lessons only](daily-chatbot-practice-higher-phrasal-verb-skills-engineering.md) — related
+- [Pre-intermediate EFL learners taught phrasal verbs with pictures used more of them in a speaking test than learners taught the same verbs with example sentences only](pictures-improve-active-phrasal-verb-use-speaking.md) — related

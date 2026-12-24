@@ -46,8 +46,8 @@ National experimental study mandated by the No Child Left Behind Act in which "v
 ## Related Claims
 
 - [The educational value of GAI is contingent on pedagogical integration, not on the technology itself](gai-value-contingent-on-pedagogical-integration.md) — the general claim this finding bears on, with the studies behind it
-- [In the 2005-2006 school year, only one of 10 computer-based reading and math software products had statistically significant positive effects on student outcomes](one-of-ten-software-products-significant-positive-effects.md) — a narrower finding that bears on this claim
-- [Software product effects changed between the first and second year of the study, warranting cohort-level comparison of effectiveness](software-effects-changed-between-cohorts.md) — related
+- [Across two years of data, one of 10 reading and mathematics software products (LeapTrack, fourth grade) had a statistically significant effect on test scores (effect size 0.09), and none did in the second year alone](one-of-ten-software-products-significant-positive-effects.md) — a narrower finding that bears on this claim
+- [With a second year of teacher experience, effects of software products fell in sixth-grade mathematics and rose in algebra I, with no reliable change detected in first- or fourth-grade reading](software-effects-changed-between-cohorts.md) — related
 - [Effects of reading software products were correlated with student-teacher ratio in first-grade classrooms and with amount of product use in fourth-grade classrooms](reading-software-effects-correlated-classroom-characteristics.md) — related
 - [Impacts of the curricula were not statistically significantly larger after schools had one year of experience using them (Cohort 2 fifth graders).](school-experience-did-not-enlarge-curriculum-impacts.md) — related
 - [The four supplemental reading comprehension curricula had no statistically significant impacts on students one year after the end of their implementation (Cohort 1 follow-up in sixth grade).](reading-curricula-no-impacts-one-year-after-implementation.md) — related

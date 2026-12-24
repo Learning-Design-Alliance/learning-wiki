@@ -18,7 +18,7 @@ sources:
 # Teacher residency model
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 8 claims (6 for, 2 mixed) · 7 studies (3 review, 3 associational, 1 qualitative), `q2` · 0 of 7 report an effect size · 7 claims rest on one study
+> **Evidence** · 7 claims (5 for, 2 mixed) · 6 studies (3 associational, 2 review, 1 qualitative), `q2` · 0 of 6 report an effect size · 6 claims rest on one study
 
 ## Description
 A teacher-preparation programme model run by partnerships between local education agencies and institutions of higher education, combining credential coursework, a yearlong mentored clinical placement, and financial support for residents.
@@ -41,7 +41,6 @@ A teacher-preparation programme model run by partnerships between local educatio
 - [Many programs face partnership alignment, hiring-placement, and administrative capacity challenges that limit financial sustainability](../claims/partnership-and-capacity-challenges-residencies.md) [~M]
 - [California residency program completers are more likely to identify as candidates of color than completers of other preparation pathways](../claims/residency-completers-more-likely-candidates-of-color.md) [+M]
 - [Residency completers report more intensive clinical experiences with higher support and are more likely to pass teaching performance assessments on their first attempt](../claims/residency-completers-intensive-clinical-first-attempt-pass.md) [+M]
-- [Teacher residency program graduates are more racially diverse than other new teachers and much more likely to stay in teaching, especially in sponsoring high-need districts](../claims/teacher-residencies-retain-diverse-candidates.md) [+M]
 - [Teacher residencies and preparation partnerships proved important to district recruitment during the pandemic](../claims/residencies-partnerships-support-pandemic-recruitment.md) [+M]
 - [Residency-prepared teachers remain in teaching and in their districts at higher rates than other novice teachers, typically 80–95% after 3 years](../claims/residency-graduates-higher-retention.md) [+M]
 - [Residency graduates report strongly positive perceptions of their preparation, and principals tend to perceive them as more effective than other novice teachers](../claims/residency-graduates-perceived-effective.md) [+M]

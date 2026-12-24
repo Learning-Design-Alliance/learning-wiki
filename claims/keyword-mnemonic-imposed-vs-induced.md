@@ -51,3 +51,4 @@ King-Sears, Mercer, and Sindelar (1992), narrated in the review: 37 students wit
 - [Summarization, highlighting, the keyword mnemonic, imagery for text, and rereading receive low utility assessments](five-techniques-low-utility.md) — related
 - [Mnemonic instruction improves recall of science facts in students with learning disabilities compared with questioning, free-study, and non-mnemonic instruction](mnemonic-instruction-science-facts-recall-ld.md) — related
 - [Mnemonic instruction improves recall of social studies content in students with learning disabilities compared with traditional instruction](mnemonic-instruction-social-studies-recall-ld.md) — related
+- [Middle school students with specific learning disabilities scored about as high on taught science concepts six weeks after keyword-strategy lessons as right after them](keyword-strategy-gains-retained-six-weeks.md) — related

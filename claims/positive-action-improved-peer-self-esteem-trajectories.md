@@ -51,3 +51,4 @@ Growth-curve analysis of a matched-pair cluster-randomized trial in 14 Chicago s
 - [In the randomized Chicago trial, students in Positive Action schools reported better social-emotional, mental health and some health-related outcomes](positive-action-improves-social-emotional-health-outcomes.md) — related
 - [Psychosocial interventions for low-income urban youth are more effective when delivered in community-based settings than within schools.](community-based-interventions-more-effective-than-school-based-in-urban-poverty.md) — related
 - [The BCLT program did not significantly improve youth participants' self-esteem compared to controls](bclt-self-esteem-not-significant.md) — related
+- [Students' self-reported social-emotional and character skills declined less with age in schools randomly assigned to Positive Action than in control schools in Hawai'i and Chicago](positive-action-slows-secd-decline.md) — related

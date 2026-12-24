@@ -71,7 +71,7 @@ A team-science randomized experiment with 26,911 incoming students at 22 diverse
 |---|---|---|---|
 | [Walton & Cohen 2011](https://doi.org/10.1126/science.1198364) | q3 · causal · r? | i? | this claim |
 | [Walton et al. 2023](https://doi.org/10.1126/science.ade4420) | q3 · causal · r3 | i? | this claim |
-| Jenny Nagaoka 2013 | q2 · review · r2 | i? | [Short belonging interventions in college settings can produce significant and lasting effe](brief-belonging-interventions-lasting-effects.md) (supports) |
+| Jenny Nagaoka 2013 | q2 · review · r2 | i? | Short belonging interventions in college settings can produce significant and lasting effe (supports) |
 | [Hausmann 2007](https://doi.org/10.1007/s11162-007-9052-9) | q3 · causal · r? | i? | [A belonging-enhancing intervention produced a smaller decline in sense of belonging over t](belonging-intervention-smaller-decline.md) (supports); [Both sense of belonging and intentions to persist decline over the first academic year](belonging-and-persistence-intentions-decline-first-year.md) (qualifies) |
 | [Norberg 2025](https://doi.org/10.1007/978-3-031-98465-5_24) | q2 · design · r2 | i? | [A single 30-minute session co-authoring math word problems with AMPT significantly increas](ampt-session-increased-math-belonging.md) (supports); [After the AMPT co-authoring session, attitudes towards mathematics other than sense of bel](ampt-other-attitudes-unchanged.md) (qualifies) |
 | Harris 2023 | q2 · design · r3 | i? | [Instructional practices aligned to the Belonging MDP were associated with significant decl](belonging-mdp-reduces-effort-and-threat-perceptions.md) (supports) |
@@ -115,7 +115,6 @@ Open questions include durability (whether effects persist beyond the transition
 - [Both sense of belonging and intentions to persist decline over the first academic year](belonging-and-persistence-intentions-decline-first-year.md) — related
 - [First-year students' sense of belonging to their university predicts intentions to persist, controlling for background variables and other persistence predictors](sense-of-belonging-predicts-persistence-intentions.md) — related
 - [Instructional practices aligned to the Belonging MDP were associated with significant declines in students' perceptions that science required too much effort or threatened self-esteem](belonging-mdp-reduces-effort-and-threat-perceptions.md) — related
-- [Short belonging interventions in college settings can produce significant and lasting effects](brief-belonging-interventions-lasting-effects.md) — a broader claim this one bears on
 - [The different elements of the Engagement Framework are interrelated in practice, with gains in one dimension reinforcing others](framework-elements-interrelated-in-practice.md) — a broader claim this one bears on
 - [The review argues that ignoring the social side of school carries costs including reified achievement gaps, diminished belonging and dropout, and unsafe school climates](costs-of-ignoring-social-side-of-school.md) — related
 - [The review reports that a brief values-affirmation writing assignment raised Black students' semester grades, narrowing the Black-White achievement gap](values-affirmation-grade-gains-reported.md) — related

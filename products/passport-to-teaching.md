@@ -23,7 +23,7 @@ sources:
 # Passport to Teaching
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (1 for, 3 mixed) · 3 studies (1 causal, 1 associational, 1 design), `q1`–`q2` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (1 for, 2 mixed) · 2 studies (1 causal, 1 associational), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The American Board for Certification of Teacher Excellence's Passport to Teaching is an examination-based teacher-certification programme intended to identify competent teachers regardless of their preparation route.
@@ -36,7 +36,6 @@ The American Board for Certification of Teacher Excellence's Passport to Teachin
 ### Claims
 - [Administrators gave a cautious assessment of the ABCTE Passport to Teaching program that certified the teachers](../claims/principals-cautious-assessment-abcte-program.md) [~M]
 - [School administrators gave a generally positive assessment of American Board-certified teachers based on supervisor surveys](../claims/principals-positive-assessment-abcte-certified-teachers.md) [+M]
-- [A five-year evaluation is assessing the impact of the Passport to Teaching credential on teacher performance measured by student achievement](../claims/passport-to-teaching-evaluation-student-achievement.md) [~W] — (also cited [+W])
 - [An evaluation study compares teachers trained through different routes to certification](../claims/evaluation-teachers-different-certification-routes.md) [~W]
 
 ## Related Products and Programmes
@@ -77,7 +76,6 @@ The Passport to Teaching is an examination-based teacher certification approach 
 
 - [Administrators gave a cautious assessment of the ABCTE Passport to Teaching program that certified the teachers](../claims/principals-cautious-assessment-abcte-program.md) [~W]
 - [School administrators gave a generally positive assessment of American Board-certified teachers based on supervisor surveys](../claims/principals-positive-assessment-abcte-certified-teachers.md) [+W]
-- [A five-year evaluation is assessing the impact of the Passport to Teaching credential on teacher performance measured by student achievement](../claims/passport-to-teaching-evaluation-student-achievement.md) [~W]
 
 ## Related Elements
 
@@ -119,7 +117,6 @@ Passport to Teaching is described as "the more recent Passport to Teaching, offe
 
 ## Claims
 
-- [A five-year evaluation is assessing the impact of the Passport to Teaching credential on teacher performance measured by student achievement](../claims/passport-to-teaching-evaluation-student-achievement.md) [+W]
 - [School administrators gave a generally positive assessment of American Board-certified teachers based on supervisor surveys](../claims/principals-positive-assessment-abcte-certified-teachers.md) [+W]
 - [Administrators gave a cautious assessment of the ABCTE Passport to Teaching program that certified the teachers](../claims/principals-cautious-assessment-abcte-program.md) [~W]
 
@@ -162,7 +159,6 @@ Passport to Teaching is a teacher certification credential developed by the Amer
 
 ## Claims
 
-- [A five-year evaluation is assessing the impact of the Passport to Teaching credential on teacher performance measured by student achievement](../claims/passport-to-teaching-evaluation-student-achievement.md) [~W]
 - [School administrators gave a generally positive assessment of American Board-certified teachers based on supervisor surveys](../claims/principals-positive-assessment-abcte-certified-teachers.md) [+M]
 - [Administrators gave a cautious assessment of the ABCTE Passport to Teaching program that certified the teachers](../claims/principals-cautious-assessment-abcte-program.md) [~M]
 - [An evaluation study compares teachers trained through different routes to certification](../claims/evaluation-teachers-different-certification-routes.md) [~W]

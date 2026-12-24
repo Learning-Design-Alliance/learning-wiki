@@ -47,6 +47,4 @@ School-type comparison in the national study finds CMO-affiliated schools ahead 
 ## Related Claims
 - [Charter school learning gains have risen across CREDO's three national studies](charter-learning-gains-risen-across-credo-studies.md) — a broader claim this one bears on
 - [Charter school students show more annual learning growth in reading and math than matched traditional public school peers](charter-students-more-days-learning-reading-math.md) — related
-- [Austin CMO-affiliated charters outperformed independent Austin charters in both subjects](austin-cmo-vs-independent-charter-growth.md) — related
-- [Virtual charter schools show far lower achievement, with students losing the equivalent of half a year of learning in reading and a full year in mathematics](virtual-charter-negative-achievement.md) — related
 - [National studies cited in the report found Rhode Island charter students outperformed traditional public school peers in reading and math](ri-charter-students-outperformed-tps-national-studies.md) — related

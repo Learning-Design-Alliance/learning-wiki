@@ -47,6 +47,5 @@ A 2020 analysis cited by this UK review shows stark gender differences across al
 
 ## Related Claims
 - [Girls show less confidence and interest in math and science from early adolescence, and a strong math/science self-concept predicts course choice and performance for both genders](girls-confidence-interest-gap-self-concept-predicts-choices.md) — related
-- [High school girls and boys take largely similar math and science coursework, with girls more likely to complete biology and chemistry and boys more likely to complete physics and calculus](gender-parity-high-school-math-science-course-taking.md) — related
 - [Girls and boys differ substantially in A-level subject choices (e.g. biology 63% girls vs 37% boys; physics 23% girls vs 77% boys) but not much in A-level results](sex-differences-in-subject-choice-not-achievement.md) — related
 - [Experimentally labeling a novel activity with a gender-interest stereotype causes 8-year-old girls to report lower interest and choose it less often](stereotype-label-causes-lower-girls-interest-novel-activity.md) — related

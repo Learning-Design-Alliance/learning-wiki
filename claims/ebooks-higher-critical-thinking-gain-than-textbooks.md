@@ -49,7 +49,6 @@ Non-parametric Mann-Whitney test (SPSS 18) on N-gain scores from a nonrandomized
 - [Posttest critical thinking scores averaged 11.64 in the e-book class versus 9.41 in the control class, with pretest means of 4.42 and 4.31](posttest-means-ebook-1164-vs-control-941.md) — a narrower finding that bears on this claim
 - [PBLCCS yields greater gains in mathematical critical thinking skill than Explicit Direct Instruction in a Number Theory course](pblccs-improves-mct-more-than-edi.md) — related
 - [The integrated approach produced significantly greater critical thinking skill improvement than the conventional method at both universities](integrated-approach-critical-thinking-improvement.md) — related
-- [Students taught with the ILSC model show greater enhancement of mathematical critical thinking ability than students taught conventionally](ilsc-model-enhances-mathematical-critical-thinking.md) — related
 - [DSI alone improves critical thinking skills more than conventional instruction](dsi-beats-conventional-critical-thinking.md) — related
 - [A management information systems cohort taught with constructive alignment earned higher final grades than the previous, traditionally taught cohort](constructive-alignment-improves-academic-performance-mis.md) — related
 - [Infusion learning strategy produces significantly higher mathematical argumentation post-test scores than conventional instruction among prospective mathematics teachers](infusion-strategy-improves-mathematical-argumentation.md) — related

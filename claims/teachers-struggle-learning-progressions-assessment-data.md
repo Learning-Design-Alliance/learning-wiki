@@ -45,6 +45,5 @@ The review reports findings from studies of teachers using learning progressions
 
 
 ## Related Claims
-- [Judging school improvement requires reading learning gain trends and output trends simultaneously, since either trend monitored alone can mislead](single-trend-reading-misleading.md) — related
 - [Current progress monitoring screeners have low positive predictive value for learning disability risk even at high effectiveness (PPV 34.5%, NPV 96.1% at r = 0.70)](progress-monitoring-low-ppv-baseline-screening.md) — related
 - [Residents judged procedure logbooks inadequate as assessment because they do not reflect performance, ensure direct observation or provide feedback](procedure-logbooks-inadequate-assessment.md) — related

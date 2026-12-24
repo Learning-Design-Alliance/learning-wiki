@@ -46,7 +46,6 @@ Registered trial that randomised 248 Year 6 pupils reading below the expected le
 
 
 ## Related Claims
-- [A prior US randomised trial of the underlying approach found small significant positive effects for First Grade but not Second Grade pupils](us-trial-alphie-approach-first-grade-effects.md) — related
 - [No reliable difference in reading or spelling was detected between struggling Year 7 readers given Units of Sound and those given usual support, in a trial that lost 46% of its pupils](units-of-sound-no-reliable-difference-reading-spelling.md) — related
 - [Paired Reading: no reliable difference in overall reading was detected for Year 7 tutees (-0.02) or Year 9 tutors (-0.06)](paired-reading-no-impact-overall-reading-ability.md) — related
 - [No reliable difference in reading was detected between Year 7 pupils taught the Vocabulary Enrichment Full Programme and pupils in usual English lessons](vefp-no-significant-impact-reading-ability.md) — related

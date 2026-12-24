@@ -13,7 +13,7 @@ generated:
 # Bullying Prevention and Intervention
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 31 claims (23 for, 7 mixed, 1 against) · 19 studies (6 causal, 5 review, 5 associational, 2 design, 1 theoretical), `q1`–`q3` · 4 of 19 report an effect size · 31 claims rest on one study
+> **Evidence** · 34 claims (23 for, 9 mixed, 2 against) · 20 studies (7 causal, 5 review, 5 associational, 2 design, 1 theoretical), `q1`–`q3` · 4 of 20 report an effect size · 34 claims rest on one study
 
 ## Conditional relationship
 
@@ -135,6 +135,9 @@ Bullying rated by teachers, bullying reported by students, fear of bullying, bys
 - [At the end of the study all learner focus groups said they understood bullying as repeated aggression and reported being confident defenders](../claims/learners-learned-definition-and-defending.md) [+W]
 - [Gender differences in victimization vary systematically across the physical, verbal, and relational components](../claims/gender-differences-vary-across-victimization-components.md) [~W]
 - [Victim and defender categories were highly unstable across the school year: only 16.8% of initially nondefended victims remained nondefended victims at T2](../claims/victim-defender-categories-unstable-across-year.md) [~W]
+- [No reliable difference in self-reported anxiety or depression was detected a month after junior high students received brief bystander bullying training, compared with a wait-list group](../claims/stac-anxiety-decrease-trend.md) [-W]
+- [Junior high students given brief bystander bullying training gained no reliably more in self-rated knowledge and confidence to intervene than wait-list students at the same school, as both groups rose](../claims/stac-knowledge-confidence-increase-both-groups-carryover.md) [~W]
+- [A month after brief bystander training, 70% of trained junior high students reported having seen bullying in the past month, against 39% of wait-list students](../claims/stac-increases-ability-identify-bullying.md) [~W]
 
 ## Related Principles
 - [Character Education](character-education.md) — schoolwide relationship-focused, non-punitive climate is a preventive foundation bullying-specific intervention builds on

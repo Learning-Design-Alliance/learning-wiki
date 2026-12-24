@@ -64,6 +64,5 @@ The paper cites Currie and Thomas (1995) on Head Start fadeout among minority pa
 
 
 ## Related Claims
-- [Early education investments generate $2 to $17 in returns for every dollar invested, with greater returns as children are followed further in life](early-education-investment-returns-two-to-seventeen-dollars.md) — related
 - [Simulation shows balanced investment across childhood outperforms adolescent-only remediation: 91% high school graduation and 37% college enrollment versus 35% higher cost for late-only policy](balanced-investment-beats-adolescent-remediation-simulation.md) — related
 - [Estimated technologies show self-productivity and complementarity, with sensitive periods differing by skill type: early for cognitive, later for noncognitive skills](estimated-technology-self-productivity-complementarity.md) — related

@@ -51,5 +51,5 @@ Three-year randomized controlled trial in 10 urban high schools; 553 students ra
 - [Students show signs of dropout risk early in high school, and schools that reach out in the ninth-grade year can keep them on track to graduate](ninth-grade-early-outreach-keeps-students-on-track.md) — a broader claim this one bears on
 - [Monitoring all students and proactively intervening on early warning signs has minimal-level evidence of improving dropout-related outcomes](proactive-monitoring-minimal-evidence.md) — related
 - [Check & Connect shows no significant effect on completion by one year after expected graduation (supplemental fifth-year finding)](check-and-connect-fifth-year-completion-null.md) — related
-- [Attendance, behavior, and course performance (the ABC indicators) reliably predict which secondary students are at risk of dropping out](abc-early-warning-indicators-predict-dropout.md) — related
 - [Check & Connect increases the percentage still enrolled at end of fourth year (supplemental finding)](check-and-connect-still-enrolled-supplemental.md) — reports the opposite
+- [Starting the City Connects student-support program earlier in elementary school was associated with lower high school dropout, with no reliable difference detected for students who started in grades 4 or 5](city-connects-earlier-exposure-stronger-effects.md) — related

@@ -48,6 +48,6 @@ Nationally representative online survey of 856 U.S. K-12 teachers asked about pa
 
 ## Related Claims
 - [Most teachers participate in informal professional development activities, which generate more satisfaction than formal in-service days](informal-pd-more-satisfying-than-in-service.md) — a narrower finding that bears on this claim
-- [Program dosage was low for many participants: nearly half of Talent Search participants received 10 or fewer hours of services a year](talent-search-low-dosage-half-participants.md) — related
 - [Teachers comply well with MBSR training and report high satisfaction, though they view it as unsuitable as a universal requirement](mbsr-teacher-compliance-satisfaction.md) — related
 - [Practitioners already undertake substantial CPC hours and consider 21–40 hours per annum adequate](cpc-hours-completed-and-preferred.md) — related
+- [In a survey of 856 US teachers, enjoyment of learning and fit with their own interests were cited more often as strong reasons for joining informal professional development than for joining formal professional development](informal-pd-engagement-and-intrinsic-reasons.md) — related

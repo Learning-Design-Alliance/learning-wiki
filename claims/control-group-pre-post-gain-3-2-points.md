@@ -46,6 +46,5 @@ Pre-test and post-test comparison of two intact classes: 5th B (24 students), ta
 
 
 ## Related Claims
-- [The AR group's mean score rose 4.5 points from pre-test (3.4) to post-test (7.9)](ar-group-pre-post-gain-4-5-points.md) — related
 - [The control group also improved from pre-test to post-test under conventional teaching, but less than the experimental group](control-group-also-improved-conventional-teaching.md) — related
 - [The control group's Business English Writing scores also improved significantly under traditional instruction, but by less than the WPP group](control-group-smaller-significant-writing-gain.md) — related

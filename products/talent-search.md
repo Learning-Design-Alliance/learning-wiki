@@ -19,7 +19,7 @@ sources:
 # Talent Search
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 A U.S. Department of Education TRIO programme that provides low-income and first-generation middle- and high-school students with academic support, advising, career development, college visits, and financial-aid assistance to help them complete high school and enter college.
@@ -30,7 +30,6 @@ A U.S. Department of Education TRIO programme that provides low-income and first
 ### Claims
 - [Across the two qualifying studies, Talent Search shows an average improvement index of +17 percentile points on completing school](../claims/talent-search-average-improvement-index-completing-school.md) [+W]
 - [Talent Search participants in Florida completed high school or GED at a significantly higher rate than matched comparison students (84% vs. 70%)](../claims/talent-search-florida-higher-completion-rate.md) [+W]
-- [Program dosage was low for many participants: nearly half of Talent Search participants received 10 or fewer hours of services a year](../claims/talent-search-low-dosage-half-participants.md) [~W]
 - [The WWC rated Talent Search as having potentially positive effects on completing school, capped below positive because both studies were quasi-experimental](../claims/talent-search-potentially-positive-effects-rating.md) [+W]
 - [Talent Search participants in Texas completed high school or GED at a significantly higher rate than matched comparison students (86% vs. 77%)](../claims/talent-search-texas-higher-completion-rate.md) [+W]
 
@@ -70,7 +69,6 @@ Talent Search is a federally funded TRIO program (under the Higher Education Act
 
 - [Across the two qualifying studies, Talent Search shows an average improvement index of +17 percentile points on completing school](../claims/talent-search-average-improvement-index-completing-school.md) [+W]
 - [Talent Search participants in Florida completed high school or GED at a significantly higher rate than matched comparison students (84% vs. 70%)](../claims/talent-search-florida-higher-completion-rate.md) [+W]
-- [Program dosage was low for many participants: nearly half of Talent Search participants received 10 or fewer hours of services a year](../claims/talent-search-low-dosage-half-participants.md) [~W]
 - [The WWC rated Talent Search as having potentially positive effects on completing school, capped below positive because both studies were quasi-experimental](../claims/talent-search-potentially-positive-effects-rating.md) [+W]
 - [Talent Search participants in Texas completed high school or GED at a significantly higher rate than matched comparison students (86% vs. 77%)](../claims/talent-search-texas-higher-completion-rate.md) [+W]
 

@@ -12,7 +12,7 @@ generated:
 # Metacognitive Strategies
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 25 studies (8 causal, 8 quant-synthesis, 6 review, 2 theoretical, 1 associational), `q1`–`q4` · 6 of 25 report an effect size
+> **Evidence** · 6 claims (5 for, 1 mixed) · 26 studies (8 causal, 8 quant-synthesis, 7 review, 2 theoretical, 1 associational), `q1`–`q4` · 6 of 26 report an effect size
 
 ## Description
 Metacognitive strategies teach students to think about their thinking: to plan an approach before a task, monitor comprehension and progress during it, and evaluate outcomes and strategy effectiveness afterward. They range from embedded prompts and checklists to explicit instruction in self-regulation routines, and they extend to managing motivation and effort, not just cognition.

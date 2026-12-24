@@ -46,7 +46,6 @@ Summative content analysis of the mediator relationships in the 42 reviewed stud
 
 ## Related Claims
 - [Secondary school achievement directly predicts early medical school exam performance among admitted students](secondary-school-achievement-predicts-m1-performance.md) — related
-- [Course grades and GPA predict high school and college outcomes better than standardized test scores or coursework](grades-better-predictor-than-test-scores.md) — related
 - [High school GPA is a better predictor of college graduation than standardized test scores, yet districts continue to rely on test-based readiness benchmarks](gpa-better-predictor-than-test-scores.md) — related
 - [The SES–academic performance relationship is positive in 25 studies, negative in 6, and not significant in 12](ses-relationship-three-types-content-analysis.md) — related
 - [Sex, family economic status, and college entrance exam scores are significant predictors of learning outcomes under the personalized learning mode](pal-covariate-sex-income-entrance-exam-effects.md) — related

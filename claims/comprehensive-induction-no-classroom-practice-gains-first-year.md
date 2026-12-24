@@ -72,8 +72,6 @@ Year 1 impacts from the randomized controlled study of two comprehensive teacher
 
 - [Comprehensive teacher induction generated no significant improvements in student achievement in the first year](comprehensive-induction-no-student-achievement-gains-first-year.md) — related
 - [Comprehensive teacher induction did not increase teacher retention during novice teachers' first year](comprehensive-induction-no-retention-gain-first-year.md) — related
-- [Working conditions shape educator retention and also influence recruitment decisions and the effectiveness of collaborative evaluation and induction](working-conditions-shape-retention-and-recruitment.md) — related
-- [Mathematica is examining whether high-intensity teacher induction programs lead to higher retention rates and other positive teacher and student outcomes](high-intensity-teacher-induction-retention-outcomes-study.md) — a broader claim this one bears on
 - [Comprehensive teacher induction showed no impacts on outcomes other than student achievement](induction-no-other-outcome-impacts.md) — a broader claim this one bears on
 - [Comprehensive teacher induction produced no measurable improvements whether delivered as a one-year or two-year program](induction-null-impacts-one-and-two-year-programs.md) — related
 - [Two years of comprehensive teacher induction can boost student achievement compared with business-as-usual induction](two-year-comprehensive-induction-boosts-achievement.md) — related
@@ -85,3 +83,4 @@ Year 1 impacts from the randomized controlled study of two comprehensive teacher
 - [Comprehensive induction significantly increased beginning teachers' receipt of induction support during the treatment years](comprehensive-induction-increased-support-receipt.md) — related
 - [One year of comprehensive induction did not change beginning teachers' classroom practices in literacy lessons](induction-no-impact-classroom-practices.md) — a narrower finding that bears on this claim
 - [Comprehensive induction had no impact on teacher satisfaction or feelings of preparedness](induction-no-impact-satisfaction-preparedness.md) — related
+- [New teachers whose schools were randomly assigned to comprehensive induction received more mentoring than those with usual district support, yet their observed teaching was not better](cti-zero-effect-not-due-to-low-participation.md) — a broader claim this one bears on

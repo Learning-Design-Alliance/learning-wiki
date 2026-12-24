@@ -61,3 +61,5 @@ Attendance recorded by the group leaders for 370 parents in the programme arm of
 - [For children eligible for free school meals, no reliable effect of SPOKES on reading was detected](spokes-no-fsm-impact.md) — related
 - [No reliable difference in children's behaviour or parenting was detected between SPOKES and control families at the end of the programme](spokes-no-posttest-social-behavioural-effect.md) — related
 - [In two of six SPOKES cohorts, children scored higher than controls on teacher-assessed reading at age seven, an outcome the trial had not planned](spokes-positive-ks1-literacy-effect.md) — related
+- [A four-session program for parents on starting school made no detectable difference to children's adjustment to school as rated by parents and teachers](parent-transition-program-no-child-adjustment-effect.md) — related
+- [No reliable difference in word identification or passage comprehension was detected between high school students who did twelve sessions of metronome tapping and students who had their regular class](smt-no-effect-letter-word-passage-comprehension.md) — related

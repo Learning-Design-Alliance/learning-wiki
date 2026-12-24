@@ -65,7 +65,6 @@ The issue brief's key findings report that surveyed students receiving the perso
 ## Related Claims
 
 - [The ability signal made students substantially more likely to take an AP exam and to pass more exams by year's end](personalized-ap-message-increases-exam-taking-and-passing.md) — related
-- [Small changes in the way information is presented can have a large impact on a person's decision to participate in a program](small-presentation-changes-large-participation-impact.md) — a broader claim this one bears on
 - [Students who received the ability signal enrolled in and passed about one more AP course the following year](ability-signal-one-more-ap-course.md) — related
 - [Survey data indicate the ability signal had informational value, leading students to revise self-assessed ability and AP plans consistent with Bayesian learning](ability-signal-informational-value-bayesian-updating.md) — related
 - [Students who were not surveyed for the study did not respond to the ability signal](non-surveyed-students-did-not-respond-to-signal.md) — related

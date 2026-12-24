@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Statistically significant effects reported by the CDP studies were not statistically significant as recalculated by the WWC
-description: Statistically significant effects reported by the CDP studies were not statistically significant as recalculated by the WWC
+title: "After WWC corrections, two classroom behavior effects in one study of the Child Development Project stayed significant, while reported effects on alcohol and marijuana use and on values and attitudes did not"
+description: "After WWC corrections, two classroom behavior effects in one study of the Child Development Project stayed significant, while reported effects on alcohol and marijuana use and on values and attitudes did not"
 id: wwc-recalculation-nullifies-reported-cdp-effects
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Statistically significant effects reported by the CDP studies were not statistically significant as recalculated by the WWC
+# After WWC corrections, two classroom behavior effects in one study of the Child Development Project stayed significant, while reported effects on alcohol and marijuana use and on values and attitudes did not
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2007 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the Six-District Study, reported significant effects on alcohol and marijuana use were not statistically significant after WWC corrections for clustering and multiple comparisons. [→ What Works Clearinghouse 2007](#what-works-clearinghouse-2007)
+`q2 i?` In the Six-District Study, reported significant effects on alcohol and marijuana use were not statistically significant after WWC corrections for clustering and multiple comparisons; in the San Ramon Study, effects on spontaneous prosocial behavior and on supportive, friendly and helpful behavior stayed significant. [→ What Works Clearinghouse 2007](#what-works-clearinghouse-2007)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ What Works Clearinghouse. (2007). Caring School Community™ WWC Intervention Re
 
 `q2 · i?` · `causal · r2`
 
-WWC re-analysis of the Six-District quasi-experimental study of CDP, which examined altruistic behavior and 19 indicators of problem behavior and victimization. The report states "none of these outcomes were statistically significant as calculated by the WWC" after corrections for clustering and multiple comparisons.
+The WWC reviewed two studies and rated the program's effects on behavior potentially positive. This entry quotes its re-analysis of the Six-District quasi-experimental study of CDP, which examined altruistic behavior and 19 indicators of problem behavior and victimization. The report states "none of these outcomes were statistically significant as calculated by the WWC" after corrections for clustering and multiple comparisons.
 
 > "The study reported statistically significant effects for two outcomes (use of alcohol and use of marijuana). However, none of these outcomes were statistically significant as calculated by the WWC."
 

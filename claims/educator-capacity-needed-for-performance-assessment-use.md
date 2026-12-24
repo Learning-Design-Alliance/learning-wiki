@@ -46,5 +46,4 @@ The commentary's reading of Stosich et al.'s (2018) review of PK-12 state-level 
 
 ## Related Claims
 - [District teams reported that meeting the same peers across many convenings built trust and made it easier to give and receive critiques of one another's plans](repeated-convenings-trust-enables-critique.md) — related
-- [District improvement teams valued CALLI for peer learning, expert access, and structure that built capacity for continuous improvement](calli-districts-valued-peer-learning-experts-structure.md) — related
 - [Reflections from research-practice partnerships credit relational trust and rapid-response adaptation with sustaining them through acute disruption](rpp-adaptive-practices-sustain-partnerships-during-disruption.md) — related

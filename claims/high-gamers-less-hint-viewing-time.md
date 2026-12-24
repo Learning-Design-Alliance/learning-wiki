@@ -51,3 +51,4 @@ Analysis of hint-viewing latency in the Andes logs, defined as time between hint
 - [When students generated a correct entry after a bottom-out hint, they were successful in about 90% of instances](bottom-out-hint-eventual-success-90-percent.md) — related
 - [High-level hints were the most frequently gamed feature in Andes, gamed on 58.6% of the time when provided](high-level-hints-most-gamed-feature.md) — related
 - [Students frequently used on-demand help ineffectively, and raw help frequency correlated negatively with learning gains](ineffective-help-seeking-log-data-findings.md) — related
+- [In a mathematics tutoring log, students who went straight to a hint tended to spend less time on the question than students who attempted it](hint-takers-spend-less-time-than-attempters.md) — related

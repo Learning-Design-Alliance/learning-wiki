@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The take-up response was driven by male students and appeared across class years, with seniors responding as strongly as first-years
-description: The take-up response was driven by male students and appeared across class years, with seniors responding as strongly as first-years
+title: "Postcards raised tutoring attendance significantly among male students (8.7 points) but not among female students (6.1 points), and first-years and seniors responded about equally while sophomores did not respond"
+description: "Postcards raised tutoring attendance significantly among male students (8.7 points) but not among female students (6.1 points), and first-years and seniors responded about equally while sophomores did not respond"
 id: takeup-heterogeneity-gender-class-year
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# The take-up response was driven by male students and appeared across class years, with seniors responding as strongly as first-years
+# Postcards raised tutoring attendance significantly among male students (8.7 points) but not among female students (6.1 points), and first-years and seniors responded about equally while sophomores did not respond
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q3`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i?` Male students responded more strongly to the postcards (8.7 percentage points, significant at 5%) than female students (6.1 points, not significant). [→ Nicholas Wilson and Todd Pugatch 2017](#nicholas-wilson-and-todd-pugatch-2017)
-`q3 i?` First-year students increased attendance by 11.4 percentage points while seniors increased by a nearly identical 11.0 points, suggesting information provision was not the only channel. [→ Nicholas Wilson and Todd Pugatch 2017 (2)](#nicholas-wilson-and-todd-pugatch-2017-2)
+`q3 i?` First-year students increased attendance by 11.4 percentage points while seniors increased by a nearly identical 11.0 points and sophomores did not respond, suggesting information provision was not the only channel. [→ Nicholas Wilson and Todd Pugatch 2017 (2)](#nicholas-wilson-and-todd-pugatch-2017-2)
 
 ## Evidence
 

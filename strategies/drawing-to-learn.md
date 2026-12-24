@@ -12,7 +12,7 @@ generated:
 # Drawing To Learn
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 24 studies (12 causal, 6 review, 4 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 6 of 24 report an effect size
+> **Evidence** · 5 claims (3 for, 2 mixed) · 25 studies (12 causal, 7 review, 4 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 6 of 25 report an effect size
 
 ## Description
 Drawing to learn asks learners to create their own external visual representations — sketches, concept diagrams, annotated illustrations — of the content they are studying. The generative act of translating verbal or numerical information into spatial form forces selection, organization, and integration of ideas, which is where the learning benefit arises. It differs from studying prepared visuals: the cognitive work of constructing the representation is done by the learner, not the designer.

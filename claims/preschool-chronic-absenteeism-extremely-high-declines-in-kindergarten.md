@@ -54,3 +54,4 @@ Descriptive analysis of CPS administrative attendance records for roughly 26,000
 - [Attendance in pre-kindergarten and kindergarten is important, and early-grade chronic absenteeism has identifiable risk factors](early-grades-chronic-absenteeism-risk-factors.md) — related
 - [Family circumstances pile up to worsen preschool attendance, and parent beliefs about attendance importance are related to absence rates](family-circumstances-and-parent-beliefs-relate-to-preschool-attendance.md) — related
 - [Chilean VI Region preschool children were absent for 14.2% of school days on average and 52.1% were chronically absent between 2011 and 2017](chilean-preschool-high-absenteeism-rates.md) — related
+- [Sickness accounted for just over half of the days Chicago preschool children missed, and transportation, child care and family obstacles for another 18 percent](health-primary-reason-preschool-absences.md) — related

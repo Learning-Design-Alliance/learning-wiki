@@ -13,7 +13,7 @@ generated:
 # Exercise Breaks
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 39 claims (19 for, 17 mixed, 3 against) · 26 studies (9 causal, 8 quant-synthesis, 5 review, 2 design, 1 associational, 1 qualitative), `q1`–`q3` · 8 of 26 report an effect size · 36 claims rest on one study
+> **Evidence** · 40 claims (19 for, 18 mixed, 3 against) · 27 studies (10 causal, 8 quant-synthesis, 5 review, 2 design, 1 associational, 1 qualitative), `q1`–`q3` · 8 of 27 report an effect size · 37 claims rest on one study
 
 ## Description
 Exercise breaks are brief (typically 4–20 minute) episodes of moderate-to-vigorous physical activity — movement games, stretching, jumping, or walking — inserted between instructional segments. They function as attention-restoration and consolidation opportunities rather than as fitness interventions, though regular classroom physical activity also contributes to health outcomes.
@@ -89,6 +89,7 @@ Short aerobic activity reliably improves subsequent attention and on-task behavi
 - [Teachers preferred moderate-intensity over vigorous-intensity active breaks, which they considered disruptive](../claims/acti-break-moderate-intensity-preference.md) [+W] — attached 2026-12-13 from Watson et al. (2017), which proposed "ACTI-BREAK programme: 5-min moderate-intensity classroom active breaks delivered three times daily for 6 weeks".
 - [Physical competence scores (CAMSA, plank, PACER) rose in children given active breaks, but did not differ significantly from control classes at post-test](../claims/active-breaks-improve-physical-competence-domain.md) [~W] — attached 2026-12-23 from Urbano-Mairena J et al. (2025), which proposed "7-week school-break active breaks program structured as active knowledge work plus progressively adjusted games".
 - [The active breaks program significantly improved the motivation and confidence domain within the experimental group and relative to control at post-test, except intrinsic motivation](../claims/active-breaks-improve-motivation-confidence.md) [+W] — attached 2026-12-23 from Urbano-Mairena J et al. (2025), which proposed "7-week school-break active breaks program structured as active knowledge work plus progressively adjusted games".
+- [Middle school students who attended at least 13 daily classroom physical activity breaks in 4 weeks had better cardiovascular endurance afterwards than control students, but they were a self-selected 37% of the group](../claims/high-adherence-cardiovascular-endurance-effect.md) [~W]
 
 ## Related Elements
 - [Attention](attention.md) — the resource exercise breaks restore; schedule breaks against attentional demand, not the clock alone

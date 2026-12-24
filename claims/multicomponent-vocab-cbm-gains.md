@@ -46,3 +46,4 @@ Study in which teachers were randomly assigned to treatment or comparison across
 
 ## Related Claims
 - [A standard Tier 2 multi-component reading intervention produced no statistically significant differences versus business-as-usual on any of seven reading outcomes for fourth graders at or below the 15th percentile in comprehension](standard-reading-intervention-no-significant-effect-lowest-comprehension.md) — related
+- [Six weeks of multi-component vocabulary instruction in fourth-grade social studies raised vocabulary scores by the end, while a small comprehension advantage appeared only when testing six weeks later was included](delayed-comprehension-emergence.md) — related

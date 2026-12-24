@@ -53,3 +53,4 @@ The publication's own abstract states it "Provides a comprehensive portrait of t
 - [Comprehensive teacher induction did not measurably increase the percentage of teachers remaining in their district or in the profession compared to business-as-usual induction](comprehensive-induction-no-retention-gains-year-two.md) — related
 - [Comprehensive induction supports keep new teachers in teaching at more than twice the rate of unsupported novices](comprehensive-induction-doubles-novice-retention.md) — related
 - [Comprehensive teacher induction did not increase teacher retention during the first year of teaching](comprehensive-induction-no-retention-gain-first-year.md) — related
+- [New teachers whose schools were randomly assigned to comprehensive induction received more mentoring than those with usual district support, yet their observed teaching was not better](cti-zero-effect-not-due-to-low-participation.md) — related

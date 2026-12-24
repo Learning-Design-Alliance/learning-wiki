@@ -66,11 +66,10 @@ Baseline imbalance study note: the treatment group scored higher on ScienceQuest
 
 ## Related Claims
 - [The playlist intervention showed no significant difference in post-implementation science attitudes on the Emerging STEM Learning Activation Survey](hero-elementary-playlists-no-significant-science-attitude-effect.md) — related
-- [Item-level analysis found significant post-intervention improvement on five ScienceQuest items corresponding to the Changing Motion and Classifying Matter playlists](sciencequest-item-level-gains-changing-motion-classifying-matter.md) — related
+- [In an exploratory item analysis, Hero Elementary playlist students improved more than comparison students on five ScienceQuest items, but only one difference reached the .05 level (p = 0.006) and overall scores did not differ reliably](sciencequest-item-level-gains-changing-motion-classifying-matter.md) — related
 - [Teachers reported finding Hero Elementary playlist hands-on activities relatively easy to implement, with lesson planning and hands-on materials supplied and prepped.](hero-elementary-hands-on-activities-easy-implementation-prepped-materials.md) — related
 - [Educators rarely facilitated connections between playlist activities or to students' lives; introductions focused on instructions and logistics, and debriefings were often unstructured reviews of the activity](educators-rarely-facilitated-connections-between-playlists.md) — related
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
-- [Digital notebooks presented technical difficulties with projection and loading during in-school implementation.](hero-elementary-notebook-technical-difficulties-projection-loading.md) — related
 - [Science-classroom studies of cooperative learning show mixed results, with several null or negative comparisons](cooperative-learning-science-studies-mixed.md) — related
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related
 - [No statistically significant difference in children's post-assessment ocean science scores between intervention and comparison groups](app-no-child-science-knowledge-difference.md) — related

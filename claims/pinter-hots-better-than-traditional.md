@@ -48,7 +48,6 @@ Univariate independent t-test within a quasi-experimental static group compariso
 ## Related Claims
 - Pinter Multivariate Effect Hots Communication
 - [Mathematical communication skills of 7th-grade algebra students taught with the PINTER model are better than those of students taught with traditional learning](pinter-communication-better-than-traditional.md) — related
-- [Grade-7 students taught algebra through Vygotsky's social constructivist approach achieved statistically significantly better posttest outcomes than students taught through traditional one-way teaching](social-constructivist-algebra-posttest-significant.md) — related
 - [After PINTER instruction, students produced multiple procedurally different solutions to the same algebra word problem](pinter-students-multiple-solution-procedures.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [The Constructivist Learning Model improved eighth-grade students' scientific thinking more than traditional teaching](clm-improves-scientific-thinking.md) — related

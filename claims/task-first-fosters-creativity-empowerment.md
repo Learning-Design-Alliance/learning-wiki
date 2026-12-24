@@ -52,3 +52,4 @@ Qualitative interview analysis (Interpretative Phenomenological Analysis) of thr
 - [Phase 1 needs assessment found mathematics teaching concentrated on traditional content-based approaches and did not foster creative thinking](phase1-teachers-lack-creative-thinking-strategies.md) — related
 - [Numerical exercises empower beginning quantum students to solve real problems without analytic solutions](computational-aspect-empowers-quantum-students.md) — related
 - [Restorative conversations empower students to solve their own problems constructively and provide a safe place for communication](restorative-conversations-empower-problem-solving.md) — related
+- [Primary teachers interviewed after watching both lesson orders felt that opening mathematics lessons with a challenging task engaged students and built persistence](task-first-builds-persistence.md) — related

@@ -49,7 +49,6 @@ The review's own synthesis of eight screened studies reporting recorded (not hyp
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [COVID-19 school closures in Pennsylvania are likely to have caused substantial learning losses, with harms concentrated in populations also disproportionately harmed by the disease](covid-closures-pennsylvania-learning-loss-equity.md) — related
 - [Four of eight studies observed increased inequality, with disadvantaged demographics experiencing larger Covid-19 learning losses](covid-learning-loss-inequality-increase.md) — related
 - [Recorded Covid-19 learning losses include 0.19 SD in math and 0.29 SD in Dutch for Belgian Grade 6 students and an average 0.08 SD loss for Dutch Grade 4–7 students](recorded-loss-magnitudes-belgium-netherlands.md) — a narrower finding that bears on this claim
 - [COVID-19-related school closures in spring 2020 had a negative overall effect on student achievement (median −0.08 SD across eleven studies)](covid-school-closures-negative-achievement-effect.md) — related

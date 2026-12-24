@@ -56,3 +56,4 @@ The article attributes the sensitivity finding to Fleer (1993). In this study, 2
 - [In a simulation of the polytomous DFIT method, test length, focal group distribution, number of DIF items and direction of DIF had little effect on detection rates, while the type of DIF did](polytomous-dfit-factors-little-effect.md) — related
 - [Item purification tended to flag more items as DIF with both methods, though not in every booklet comparison](item-purification-increases-dif-detection-sensitivity.md) — related
 - [The sensitivity of the simulator's performance metrics to some of its parameters is analyzed using Design of Experiments](sensitivity-analysis-design-of-experiments.md) — related
+- [In simulated tests with five-category items, the DFIT framework's NC-DIF index flagged every item whose difficulty differed between groups and at most 1% of unbiased items](polytomous-dfit-effective-dif-detection-simulation.md) — related

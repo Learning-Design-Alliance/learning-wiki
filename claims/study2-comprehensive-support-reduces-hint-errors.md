@@ -89,3 +89,4 @@ Study 2 timing: no difference before first hint; hint reading 6 vs. 5 seconds in
 - [Metacognitive feedback did not reduce help avoidance or improve performance on paper-based help-seeking measures in Study 1](help-tutor-no-effect-avoidance-paper-measures.md) — related
 - [Immediate metacognitive feedback on help-seeking errors improves students' help-seeking behavior while learning with a tutoring system](metacognitive-feedback-improves-help-seeking-behavior.md) — a broader claim this one bears on
 - [Feedback on help seeking produced a lasting improvement in how deliberately students used on-demand help, even after feedback was removed](help-tutor-feedback-lasting-help-seeking-improvement.md) — related
+- [Over 12 weeks of graduated whole-class prompting on essay revision, one class of English learners went from mostly silence or requests for hints to mostly correcting errors on their own](reciprocity-shifted-toward-self-regulation.md) — related

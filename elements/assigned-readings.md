@@ -13,7 +13,7 @@ generated:
 # Assigned Readings
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 7 claims (6 for, 1 against) · 10 studies (3 causal, 2 quant-synthesis, 2 review, 2 associational, 1 design), `q1`–`q4` · 2 of 10 report an effect size · 5 claims rest on one study
+> **Evidence** · 8 claims (7 for, 1 against) · 11 studies (4 causal, 2 quant-synthesis, 2 review, 2 associational, 1 design), `q1`–`q4` · 2 of 11 report an effect size · 6 claims rest on one study
 
 ## Description
 Assigned readings place curated texts — textbook chapters, articles, cases, or primary sources — in learners' hands so they build conceptual foundations at their own pace. The element shifts first exposure to content outside of group time, freeing synchronous sessions for application, discussion, and clarification.
@@ -58,6 +58,7 @@ Assigned readings support self-paced encoding and allow learners to revisit diff
 - [Most students in a large-enrollment introductory biology course completed at least some of the optional preclass reading guides, with about half completing the entire guide before class each day](../claims/high-preclass-reading-guide-completion-rates.md) [+W] — attached 2026-11-09 from Lieu et al. (2017), which proposed "Custom preclass reading guides for introductory biology textbook reading".
 - [Undergraduates in astronomy-related courses rated their ability to parse jargon in research literature higher after an Astrobites-based reading assignment than before it](../claims/astrobites-reading-jargon-perception-improved.md) [+W] — attached 2026-11-19 from Improving Undergraduate Astronomy Students' Skills with Research Literature via Accessible, which proposed "Astrobites Periodic Reading Assignment template"; tests this page's relationship.
 - [The reading assignment produced the largest perceived gains in students' ability to extract main takeaways of a paper](../claims/astrobites-reading-main-takeaways-largest-gain.md) [+M] — attached 2026-11-19 from Improving Undergraduate Astronomy Students' Skills with Research Literature via Accessible, which proposed "Astrobites Periodic Reading Assignment template"; tests this page's relationship.
+- [Sixth-grade classes asked to read and annotate the textbook before class scored higher on social studies post-tests than classes not asked to, in both phases of an 8-week study](../claims/pre-reading-improves-achievement-social-course.md) [+W]
 
 ## Related Elements
 - [Lecture](lectures.md) — readings front-load content so lecture time can focus on elaboration and application

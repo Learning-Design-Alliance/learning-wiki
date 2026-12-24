@@ -13,7 +13,7 @@ generated:
 # Proportional Reasoning
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 92 claims (63 show a difference, 22 mixed, 7 no difference) · 47 studies (27 causal, 9 associational, 4 design, 3 qualitative, 2 review, 1 quant-synthesis), `q1`–`q4` · 16 of 47 report an effect size · 90 claims rest on one study
+> **Evidence** · 94 claims (65 show a difference, 22 mixed, 7 no difference) · 48 studies (28 causal, 9 associational, 4 design, 3 qualitative, 2 review, 1 quant-synthesis), `q1`–`q4` · 16 of 48 report an effect size · 92 claims rest on one study
 
 ## Description
 Proportional reasoning is understanding ratio and how ratios relate to one another. The Learner Variability Navigator describes a ratio as a relationship between parts and wholes that can be written as a fraction, a percentage or a rate. It is assessed with tasks that ask learners to rank fractions shown in different forms (shaded shapes, numerals, decimals) by size, and with missing-value problems in which one quantity in a pair of equivalent ratios must be found.
@@ -128,6 +128,8 @@ LVN treats it as an essential part of arithmetic proficiency in primary school a
 - [The graphic-organizer treatment group improved significantly from pretest to posttest while the traditional-method control group did not](../claims/go-treatment-significant-prepost-gain-fractions.md) [+M] — measured as an outcome of the instruction studied
 - [Experimental group showed significantly greater improvement than the control group on compare-and-order items](../claims/moss-case-compare-order-advantage.md) [+M] — measured as an outcome of the instruction studied
 - [Experimental group showed significantly more improvement than the control group in translating among fractions, decimals, and percents](../claims/moss-case-interchangeability-advantage.md) [+M] — measured as an outcome of the instruction studied
+- [After being taught ratio problem strategies, sixth graders used a valid strategy in 81% of their test answers, against 37% for students taught the regular curriculum, and made fewer additive errors](../claims/strategy-teaching-increases-strategy-use-reduces-errors.md) [+W] — measured as an outcome of the instruction studied
+- [Sixth graders taught several strategies for solving ratio problems scored higher on a proportional reasoning test than classmates taught the regular curriculum](../claims/strategy-teaching-improves-proportional-reasoning-posttest.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Ranking Proportions Task** (e.g., Mazzocco & Devlin, 2008): Magnitude comparison for fractions and rational numbers where students rank order different representations of fractions including shaded circles, numerical fractions, and decimals.

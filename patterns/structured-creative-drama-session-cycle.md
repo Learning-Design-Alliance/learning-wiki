@@ -14,7 +14,7 @@ grain_size: lesson
 # Structured Creative Drama Session Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (17 for, 8 mixed) · 12 studies (5 causal, 4 quant-synthesis, 3 qualitative), `q1`–`q4` · 3 of 12 report an effect size · 25 claims rest on one study
+> **Evidence** · 26 claims (18 for, 8 mixed) · 13 studies (6 causal, 4 quant-synthesis, 3 qualitative), `q1`–`q4` · 3 of 13 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 
@@ -112,6 +112,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Fourth graders taught with creative drama scored higher on a social studies post-test than traditionally taught classes, after adjusting for pre-test scores](../claims/creative-drama-improves-social-studies-achievement.md) [+M]
 - [Fourth graders taught with creative drama reported more positive attitudes towards social studies than traditionally taught classes, after adjusting for pre-test attitudes](../claims/creative-drama-improves-attitude-towards-social-studies.md) [+M]
 - [Preschoolers taught vocabulary through structured, educator-led role-play scored higher on a vocabulary posttest than peers taught the same words with flashcards, repetition and worksheets](../claims/structured-role-play-vs-flashcards-preschool-vocabulary-scores.md) [+W] — attached 2026-12-23 from Zhiyenbayeva et al. (2026), which proposed "Structured thematic role-play sessions for preschool vocabulary".
+
+## Claims
+
+- [English learners taught idioms through role-play scored higher on an idiom test than those taught through sentence writing or definitions, and movie clips beat definitions, with no reliable difference detected between role-play and movie clips](../claims/role-play-most-effective-idiom-teaching-mode.md) [+W]
 
 ## Related Patterns
 - [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md): a general cycle of experience and reflection. This pattern fixes the experience as drama enactment and adds a warm-up and a settling phase.

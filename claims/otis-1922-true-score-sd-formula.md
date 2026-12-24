@@ -48,6 +48,5 @@ A rigorous algebraic derivation (the article's second proof): since X = x + e wi
 ## Related Claims
 - [When test items are parallel, Cronbach's alpha equals the reliability of the scale score, so it should be interpreted as a reliability coefficient](alpha-is-reliability-coefficient-knowledge-tests.md) — related
 - [In one 50-item test, reliability calculated from two matched halves of a single sitting was higher than the split-half correlation but lower than Cronbach's alpha](single-administration-theoretical-reliability-vectors.md) — related
-- [Preliminary findings indicate close correspondence between standard errors estimated from the derived formulae with plausible parameter values and standard errors obtained from fitting models to actual data.](csits-formulae-correspondence-actual-data.md) — related
 - [Classical test theory's validity and reliability claims cannot be generalized to individual assessment of nonstationary processes such as development and learning](test-theory-inapplicable-to-nonergodic-individuals.md) — related
 - [Effective test length can be derived analytically from a score's mean, variance, and reliability coefficient, and it increases with the possible score range](effective-length-estimated-from-reliability.md) — related

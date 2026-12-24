@@ -12,7 +12,7 @@ generated:
 # Deliberate Practice
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 mixed) · 24 studies (10 causal, 6 quant-synthesis, 5 review, 3 theoretical), `q1`–`q4` · 5 of 24 report an effect size
+> **Evidence** · 6 claims (5 for, 1 mixed) · 25 studies (10 causal, 6 quant-synthesis, 6 review, 3 theoretical), `q1`–`q4` · 5 of 25 report an effect size
 
 ## Description
 Deliberate practice is structured, effortful practice aimed at improving a specific, well-defined component of performance rather than merely repeating an activity. It requires an identified weakness, a targeted exercise just beyond current ability, immediate informative [feedback](../elements/feedback.md), and opportunities for repetition with refinement. The concept originates in Ericsson's research on expert performance, which found that accumulated deliberate practice — not general experience — distinguishes experts from non-experts [+M].

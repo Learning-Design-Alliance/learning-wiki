@@ -69,3 +69,4 @@ Poisson-fitted mixed regression (glmer) of expressive target vocabulary in the s
 ## Related Claims
 - [The three experimental groups did not differ in story memory at posttest](no-group-differences-story-memory.md) — related
 - [The three instructional formats did not differ reliably in the size of their global gains](no-significant-between-condition-global-gains.md) — related
+- [Spanish-speaking preschoolers in classrooms using interactive read-alouds and vocabulary games gained more Spanish expressive vocabulary than children in comparison classrooms, with no reliable difference in English](link-prepost-vocabulary-gains-spanish-english.md) — related

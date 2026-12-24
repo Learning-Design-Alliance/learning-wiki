@@ -86,3 +86,4 @@ Third practical worksheet, on rectifier diodes: "The mean difference was 2.71 po
 ## Related Claims
 - [Simulation Advantage Electronics Worksheets Stable Across Activities](simulation-advantage-electronics-worksheets-stable-across-activities.md)
 - [Eighth graders whose teacher demonstrated circuits in a simulator during hands-on electronics work scored higher on the final test than matched classes taught without it](teacher-operated-circuit-simulation-hands-on-electronics-posttest-higher.md) — related
+- [Eighth graders in two schools whose circuit lessons combined questioning, experiments, demonstrations and discussion under the Herrmann Whole Brain method scored higher on a circuits concept test than students in two conventionally taught schools](hwbtm-outperforms-conventional-electric-circuits.md) — related

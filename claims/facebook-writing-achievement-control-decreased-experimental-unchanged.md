@@ -70,6 +70,5 @@ Dependent samples t-test on the Facebook experimental group's essays (n=48) in t
 - [Writing self-efficacy increased significantly in both the Facebook experimental group and the control group](writing-self-efficacy-increased-both-groups.md) — related
 - [Facebook-based peer comment activities significantly improve students' writing quality over a semester](facebook-peer-comments-improve-writing-quality.md) — related
 - [English word knowledge fell from the first to the second week for most Turkish 6th graders taught conventionally, while it rose for most of those taught by phonetic association](control-group-success-declined-second-week.md) — related
-- [Assimilating and Diverging learners significantly outperform Converging and Accommodating learners on course achievement when learning via mobile Facebook](assimilating-diverging-outperform-converging-accommodating-mobile-facebook-achievement.md) — related
 - [Knowledge scores increased in the intervention group but decreased in the control group over the study week](knowledge-gains-intervention-decline-control.md) — related
 - [Scores changed significantly across the three observations in both groups, with the experimental group improving and the control group declining over successive observations](divergent-trajectory-rlc-versus-control-repeated-measures.md) — related

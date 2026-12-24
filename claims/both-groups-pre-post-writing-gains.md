@@ -71,3 +71,4 @@ Paired-sample t-test on the blogging experimental group (n=33); Table 3 reports 
 - [Iranian graduate students find blogging more motivating than pen-and-paper but not easier to use](blogging-motivating-not-easier.md) — related
 - [The experimental group scored significantly higher than the control group on all five targeted writing sub-skills at post-test.](whatsapp-tasks-writing-subskills-gains.md) — related
 - [Digital tools were found to have a positive effect on writing motivation](digital-tools-positive-effect-writing-motivation.md) — related
+- [In a review of student blogging, most studies without a control group reported gains in reflection and learning, but three of the five controlled studies found no significant learning gain](blogging-fosters-reflective-practice-learning.md) — related

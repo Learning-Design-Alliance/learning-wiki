@@ -47,6 +47,5 @@ Cohort comparison of administrative graduation records across successive ninth-g
 
 ## Related Claims
 - [Nearly one in five recent CPS ninth-graders were ever enrolled in an Options school, and their six-year graduation rate improved about 5 percentage points but remained below 50 percent](cps-options-school-enrollment-and-graduation.md) — related
-- [Suspensions in California lowered graduation rates by nearly 7 percentage points after controlling for other dropout factors](california-suspensions-lowered-graduation-7-points.md) — related
 - [The CHSRI graduation advantage was concentrated among students least likely to graduate, exceeding six percentage points in the lowest stratum versus about two in the highest](chsri-graduation-advantage-largest-lowest-stratum.md) — related
 - [The requirement structure decreased the percentage of graduates completing both chemistry and physics, because mandated earth or environmental science pushed the combination into a fourth year](cps-requirement-reduced-chemistry-physics-combination.md) — related

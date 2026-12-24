@@ -70,8 +70,6 @@ The review reports this workforce modelling estimate, attributed to Segal et al.
 - [Integration of psychological care appears most effective when it operates on multiple levels: routine distress assessment, frontline psycho-education and access to specialist interventions](layered-psychological-care-model-diabetes.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [In the SWEET pediatric registry, centres with ready access to psychological services showed lower rates of ketoacidosis and slightly lower HbA1c levels](sweet-registry-psychological-access-outcomes.md) — related
-- [Whole-person initiatives often fail to achieve desired outcomes because they operate in fragmented, uncoordinated siloes](whole-person-initiatives-fragmented-siloes-fail.md) — related
-- [Mixed delivery early care systems experience fragmentation that creates barriers such as siloed funding, inefficient subsidies, and workforce turnover](mixed-delivery-fragmentation-barriers.md) — related
 - [Foundations can serve more people by identifying and supporting effective interventions that are ready to be scaled](foundations-scale-by-supporting-ready-interventions.md) — related
 - [Contextual resource constraints in low- and middle-income settings may limit implementation of structured, feedback-intensive clinical teaching models](resource-constraints-limit-model-transferability.md) — related
 - [Barriers to nurses' diabetes knowledge acquisition include lack of guidelines, inadequate staffing, salary and training resources](barriers-nurse-diabetes-knowledge-ssa.md) — related

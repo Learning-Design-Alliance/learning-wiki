@@ -81,3 +81,4 @@ RDSEM within-person trend models (Model 3) on 212 session surveys; standardised 
 - [Boredom was fairly uncommon among Reasoning Mind students, occurring in only 10% of observations](reasoning-mind-boredom-uncommon.md) — related
 - [A 16-week project-based C-STEAM science course raises primary students' enjoyment, curiosity, and engagement and lowers boredom relative to regular science instruction](c-steam-course-raises-enjoyment-curiosity-engagement-lowers-boredom.md) — reports the opposite
 - [Within-group change over 16 weeks diverges by condition: the C-STEAM group gains on emotions and engagement while the control group declines](c-steam-within-group-gains-control-declines.md) — related
+- [Students learning qualitative research report early anxiety and confusion, especially about coding and unclear procedures, alongside excitement, surprise and humility](affective-dimension-anxiety-frustration-excitement-qualitative-research.md) — related

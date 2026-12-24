@@ -53,3 +53,4 @@ Design-narrative evaluation across iterations of the redesigned AR engine, illus
 - [Team members' technical aptitude shaped role adoption, with less game-experienced members taking passive roles and power asymmetries limiting exploration](technical-aptitude-shapes-team-roles.md) — related
 - [AR-introduced new rules could reduce the gap between players with different experience levels](ar-new-rules-reduce-experience-gap-between-players.md) — related
 - [Half of the reviewed games have a multiplayer design, mostly team-based, with distinct roles and inter-team competition less utilized](multiplayer-team-design-heritage-games.md) — related
+- [K-2 pairs playing the coding game Puzzlets took more turns and discussed strategy more after their teacher introduced switching driver and passenger roles, and most pairs could fix an incorrect tile sequence](puzzlets-debugging-progress-and-collaboration-growth.md) — related

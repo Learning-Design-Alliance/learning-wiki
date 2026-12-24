@@ -23,7 +23,7 @@ sources:
 # CLASP
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 8 claims (7 for, 1 mixed) · 3 studies (3 design), `q2`–`q3` · 1 of 3 report an effect size · 8 claims rest on one study
+> **Evidence** · 7 claims (6 for, 1 mixed) · 2 studies (2 design), `q2`–`q3` · 1 of 2 report an effect size · 7 claims rest on one study
 
 ## Description
 A three-quarter introductory physics curriculum for bioscience majors, developed and run at UC Davis and implemented in other university settings.
@@ -41,7 +41,6 @@ A three-quarter introductory physics curriculum for bioscience majors, developed
 - [CLASP students' MCAT Physical Science scores were slightly higher than Physics 5 students', but the difference was not statistically significant; Biological Science scores were identical on average](../claims/clasp-mcat-no-significant-difference.md) [~W]
 - [CLASP students' expert-like epistemologies (MPEX-II) were statistically unchanged over the quarter, unlike the declines reported for most standard and many reformed physics classes](../claims/clasp-mpex-epistemologies-unchanged.md) [+W]
 - [CLASP made limited progress on cooperative activities and little progress on developing replicable collaboration models](../claims/clasp-limited-collaboration-models.md) [+W]
-- [Cross-sector education partnerships that overcome common challenges are characterized by shared goals, mutually reinforcing activities, and effective communication](../claims/cross-sector-partnership-success-characteristics.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -178,7 +177,6 @@ The CLASP evaluation concluded that successful library-school collaboration requ
 ### Claims
 
 - [Clasp Limited Collaboration Models](../claims/clasp-limited-collaboration-models.md) [+M]
-- [Cross-sector education partnerships that overcome common challenges are characterized by shared goals, mutually reinforcing activities, and effective communication](../claims/cross-sector-partnership-success-characteristics.md) [+W]
 
 ## Related Principles
 - 

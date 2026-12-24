@@ -67,4 +67,3 @@ Questionnaire frequency analysis of the subgroup of experimental learners who di
 - [Young EFL learners report positive attitudes toward grammar consciousness-raising, viewing it as useful and age-appropriate](young-learners-positive-attitudes-gcr-questionnaire.md) — possibly the same claim (merge candidate)
 - [Grammar consciousness-raising activities produce significantly higher grammar posttest scores than deductive grammar teaching for young EFL learners](gcr-activities-significant-posttest-advantage-young-efl.md) — related
 - [EFL students taught with indirect explicit grammar instruction (consciousness-raising tasks) significantly outperformed direct-instruction peers on rule analysis of English tenses](iegi-outperforms-degi-rule-analysis.md) — related
-- [Students held positive dispositions toward the modified Moore approach, but low prior-ability students disliked it and struggled](positive-disposition-modified-moore-low-pma-struggle.md) — related

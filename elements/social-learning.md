@@ -13,7 +13,7 @@ generated:
 # Social Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 35 claims (21 for, 11 mixed, 3 against) · 33 studies (10 causal, 8 qualitative, 5 quant-synthesis, 4 review, 3 associational, 2 theoretical, 1 design), `q1`–`q4` · 6 of 33 report an effect size · 33 claims rest on one study
+> **Evidence** · 34 claims (20 for, 11 mixed, 3 against) · 32 studies (10 causal, 8 qualitative, 5 quant-synthesis, 3 review, 3 associational, 2 theoretical, 1 design), `q1`–`q4` · 6 of 32 report an effect size · 32 claims rest on one study
 
 ## Description
 Social learning is the element in which interaction with peers, models, or communities is treated as a direct source of learning.
@@ -32,7 +32,6 @@ Social learning is the element in which interaction with peers, models, or commu
 - [Peer monitoring among MBA learners goes beyond CoI social presence by involving professionally relevant evaluation of peers' contributions](../claims/peer-monitoring-exceeds-social-presence.md) [+W]
 - [Student-created Facebook groups support self-directed design learning and sharing of expertise outside the formal curriculum](../claims/sns-groups-support-informal-design-learning.md) [+W]
 - [A descriptive report of a blended online peer-assisted learning community in a Zhejiang Normal University distance-education course asserts, without reported data, that it promoted interpersonal interaction and informal learning](../claims/blended-peer-assisted-learning-experiment-effective-at-zjnu.md) [+W]
-- [Positive learning communities and collaborative social interaction drive learning](../claims/social-connection-and-collaboration-drive-learning.md) [+W]
 - [Collaboration spread outside formal grant activities via the observational effect of collaboration in three grantee sites but did not extend beyond the grant in other sites](../claims/observational-effect-spread-collaboration-three-sites.md) [~W]
 - [Observing a male model enhances perceived competence more from pretest to posttest than observing a female model, for both male and female observers](../claims/male-model-boosts-perceived-competence.md) [~W]
 - [Learning from a male model is more enjoyable and leads to greater willingness to receive similar instruction for male students than for female students](../claims/gender-interaction-instruction-enjoyment.md) [~W]

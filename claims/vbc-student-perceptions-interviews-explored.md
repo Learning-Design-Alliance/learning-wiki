@@ -54,3 +54,4 @@ Interviews with five of the 32 students in the same study, grouped into six them
 - [AI reduces foreign language anxiety and strengthens self-efficacy and self-confidence, supporting the Affective Foundation Pathway](ai-reduces-fl-anxiety-private-practice.md) — a broader claim this one bears on
 - [EFL students report that games reduce speaking stress and improve speaking skills](games-reduce-speaking-stress-improve-skills.md) — related
 - [For some students, AI-generated feedback reduces the perceived personal risk of exposing weaknesses, functioning as a psychologically safe space for feedback seeking](ai-feedback-reduces-perceived-personal-risk.md) — related
+- [First-year ESL students taught writing online said a discussion board made them more confident about expressing opinions than speaking up in class](discussion-board-lowers-l2-writing-anxiety.md) — related

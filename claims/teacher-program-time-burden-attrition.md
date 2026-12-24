@@ -65,6 +65,5 @@ Attrition reported by 65 of the reviewed studies (73.86%). The authors note they
 
 ## Related Claims
 - [Students and faculty value real-world examples in gateway math, but limited resources and training often lead to procedural instruction](real-world-relevance-gateway-math-procedural-instruction.md) — related
-- [Structural and fiscal conditions—including grade-3 class-size incentive cliffs and declining enrollment—jeopardize the bilingual teacher pipeline and program sustainability](structural-fiscal-risks-bilingual-pipeline-sustainability.md) — related
 - [ECHO session attendance is variable, higher among prescribers than non-prescribers, with time demands and clinic leadership support as reported barriers](echo-attendance-prescribers-barriers.md) — related
 - [Deliberate practice carries stated limitations: it is time-consuming, mentally and physically demanding, and risks burnout without rest](deliberate-practice-limitations-burnout.md) — related

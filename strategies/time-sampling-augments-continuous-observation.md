@@ -17,7 +17,7 @@ sources:
 # Augment continuous computerized observation with a time-sampling component to identify variables behind data-trend changes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The authors' concluding recommendation for observational research design: although computers minimize measurement error in continuous recording, "a time-sampling component can augment continuous data collectionby identifying variablesassociatedwith changes in data trends." Time sampling is positioned as a complement that helps surface variables associated with trend changes rather than a replacement for continuous real-time recording.
@@ -39,7 +39,6 @@ The authors' concluding recommendation for observational research design: althou
 
 ## Claims
 
-- [With appropriate software, laptop computers offer more cost- and time-efficient observational data collection than bar-code readers or hand-held computers](../claims/laptops-cost-time-efficient-observation.md) [+W]
 
 ## Related Strategies
 - 

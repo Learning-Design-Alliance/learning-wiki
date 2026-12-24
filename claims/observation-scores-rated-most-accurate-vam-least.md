@@ -57,3 +57,4 @@ Survey of approximately 12,000 CPS teachers comparing perceived accuracy of REAC
 - [A majority of teachers believed REACH relied too heavily on standardized tests, with special education teachers especially critical](teachers-hesitant-student-growth-evaluation.md) — related
 - [Most teachers judged their REACH evaluators fair and able to assess instruction accurately](teachers-view-evaluator-ratings-fair-accurate.md) — related
 - [Classroom observations revealed subtle but decisive teaching differences correlated with the difference in learning outcomes](observed-classroom-differences-correlated-with-outcomes.md) — related
+- [Teachers' classroom observation scores were modestly associated with their own value-added scores (correlation 0.35 after correcting for measurement error) and only weakly with performance-task and school-wide literacy growth scores](reach-observation-value-added-correlation-0349.md) — related

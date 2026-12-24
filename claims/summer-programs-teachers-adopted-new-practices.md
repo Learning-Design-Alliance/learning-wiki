@@ -47,5 +47,6 @@ The brief's key findings report that "Teachers made use of new instructional pra
 ## Related Claims
 - [An NSF-funded replication of Math Corps operated in three new cities across summers 2017–2019 with independent evaluation](math-corps-nsf-funded-three-city-replication.md) — related
 - [Students in three summer math programs showed large improvements in grades the semester after the program](summer-math-programs-large-grade-improvements-next-semester.md) — related
-- [Teachers who made nonproductive adaptations were more likely to adapt lessons to on-grade-level content while delivering the lesson](nonproductive-adapters-on-grade-level-during-delivery.md) — related
-- [Middle school math teachers are more likely to make productive than nonproductive adaptations to curricula](teachers-more-productive-than-nonproductive-adaptations.md) — related
+- [Teachers' nonproductive adaptations of math lessons, found in 9 lessons, were mostly to on-grade-level content (67 percent) and mostly made while delivering the lesson (78 percent)](nonproductive-adapters-on-grade-level-during-delivery.md) — related
+- [When middle school math teachers adapted curriculum lessons, 21 of 30 adapted lessons were productive (connected to the intended standard in a learning progression) and 9 were not](teachers-more-productive-than-nonproductive-adaptations.md) — related
+- [Letting teacher teams adapt a summer reading programme, rather than follow it as written, led teachers with past experience of the programme to report using more of its practices in regular lessons, with no reliable difference for teachers new to it](adaptive-practice-incorporation-experience-interaction.md) — related

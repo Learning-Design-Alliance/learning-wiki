@@ -46,7 +46,6 @@ The brief's analysis section on assessing POGs, an author interpretation drawn f
 
 
 ## Related Claims
-- [The authors assert that innovative assessment measures capture POG competencies more fully than traditional standardized tests](innovative-assessments-capture-pog-competencies.md) — related
 - [Districts face validity, reliability, comparability, and accountability-tension challenges in assessing future-ready skills](pog-assessment-validity-reliability-challenges.md) — a narrower finding that bears on this claim
 - [Alternative student growth measures brought financial costs and implementation challenges around teacher time, test administration, and rigor](implementation-costs-and-challenges-growth-measures.md) — related
 - [Evidence on reliability and validity of alternative student growth measures, especially student learning objectives, is limited](limited-reliability-validity-evidence-alternative-growth-measures.md) — related
@@ -57,5 +56,4 @@ The brief's analysis section on assessing POGs, an author interpretation drawn f
 - [Measuring SEL involves a tradeoff between measuring narrower discrete skills and measuring broader competencies](sel-measurement-narrow-skills-versus-broad-competency-tradeoff.md) — related
 - [Implementation of competency-based progression was limited by a perceived need to emphasize grade-level content and external policy constraints](competency-progression-limited-grade-level-emphasis.md) — related
 - [An analysis of 69 district Portraits of a Graduate finds six Skill Sets that capture 90 percent of the attributes districts articulate](six-skill-sets-capture-90-percent-portrait-attributes.md) — related
-- [POG frameworks most frequently emphasize communication, critical thinking, collaboration, and perseverance/adaptability among their competencies](pog-competencies-communication-critical-thinking-most-frequent.md) — related
 - [Heavy emphasis on knowledge assessment may limit measurement of complex competencies such as advocacy and system-level engagement](knowledge-emphasis-limits-complex-hl-competency-assessment.md) — related

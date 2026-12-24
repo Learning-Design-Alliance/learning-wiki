@@ -13,7 +13,7 @@ generated:
 # Learning Analytics-Driven Feedback
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 90 claims (34 for, 40 mixed, 16 against) · 74 studies (23 review, 17 associational, 9 theoretical, 8 causal, 8 qualitative, 8 design, 1 quant-synthesis), `q1`–`q3` · 5 of 74 report an effect size · 87 claims rest on one study
+> **Evidence** · 92 claims (33 for, 42 mixed, 17 against) · 77 studies (23 review, 19 associational, 9 design, 9 theoretical, 8 causal, 8 qualitative, 1 quant-synthesis), `q1`–`q3` · 5 of 77 report an effect size · 89 claims rest on one study
 
 ## Description
 In face-to-face instruction, a teacher can visually notice disengagement or confusion; a distance instructor cannot, and many learners fail to recognize their own need for help or fail to seek it even when it is available ([Baker & Inventado, 2016](https://edtechbooks.org/lidtfoundations/educational_data_mining_and_learning_analytics)). Educational data mining (EDM) and learning analytics (LA) address this by mining the large amounts of interaction data online and distance courses generate — content-management, discussion-forum, gradebook, and clickstream data — to build models that predict which learners are at risk and to surface feedback that would otherwise depend on an instructor noticing in person.
@@ -136,11 +136,14 @@ These models feed three uses that benefit learners directly: **automated feedbac
 - [AI models could forecast student outcomes, supporting personalised learning strategies and early intervention](../claims/ai-models-forecast-student-outcomes-personalised-learning.md) [+W]
 - [Most trainees found the automated SHAP-based feedback easy to understand and were satisfied with the assessment, with GOALS scores rated most informative](../claims/automated-feedback-acceptability-questionnaire.md) [+M] — attached 2026-11-06 from Ebina Koki et al. (2025), which proposed "Mocap-based real-time surgical skill assessment system with ML classification, GOALS prediction, and SHAP-generated feedback".
 - [Highly informative analytics-based feedback was rated as more helpful for ongoing learning than simple feedback](../claims/hif-improves-perceived-helpfulness.md) [+M] — attached 2026-12-11 from Joshua Weidlich et al. (2025), which proposed "Highly informative feedback (HIF) system using learning analytics".
+- [Ninth-grade grades, course failures, absences and on-track status predicted graduation for English learners in Chicago more accurately than English proficiency level or interrupted schooling](../claims/course-performance-more-predictive-than-ell-indicators.md) [~W]
+- [Nine college writing instructors who tried an automated writing-feedback tool asked for clearer and shorter feedback, control over its measures and targets, less added workload and a simpler interface](../claims/wat-c-four-design-priorities-instructor-focus-groups.md) [~W]
+- [A decision tree built on tutoring log data distinguished unproductive from productive persistence in online maths practice only modestly better than chance](../claims/j48-model-distinguishes-wheel-spinning-productive-persistence.md) [-W]
 
 ## The evidence by question
 
 - *Does flagging at-risk learners from their data and intervening on the flag improve grades, retention or completion?* [AI-powered predictive analytics improves academic performance by enabling early identification of at-risk students and timely intervention](../claims/ai-predictive-analytics-improves-academic-performance.md) [+M]
-- *Can models built from attendance, grades and interaction data tell which learners are at risk, early enough to act, and do they hold up in a new term or institution?* [Attendance, behavior, and course performance (the ABC indicators) reliably predict which secondary students are at risk of dropping out](../claims/abc-early-warning-indicators-predict-dropout.md) [+M]
+- *Can models built from attendance, grades and interaction data tell which learners are at risk, early enough to act, and do they hold up in a new term or institution?* Attendance, behavior, and course performance (the ABC indicators) reliably predict which secondary students are at risk of dropping out [+M]
 - *Are at-risk predictions equally accurate for every student group, and do fairness fixes close the gap?* [Both prior performance flags and the machine learning algorithm are less accurate when predicting outcomes for students who are Black](../claims/ews-and-algorithm-less-accurate-black-students.md) [~M]
 
 ## Related Elements

@@ -46,4 +46,3 @@ Spring 2010 observational data comparing intervention and control classrooms on 
 
 ## Related Claims
 - [Classroom instruction in CMP2 schools differed from control schools, with significantly more class time spent on activities like those CMP2 promotes](cmp2-implementation-instructional-contrast.md) — related
-- [Instruction organized to promote authentic intellectual work was associated with more complex student thinking and greater standardized test gains](authentic-intellectual-work-complex-thinking-gains.md) — related

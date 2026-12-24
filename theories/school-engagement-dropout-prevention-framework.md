@@ -17,7 +17,7 @@ sources:
 # School engagement as the organizing framework for dropout prevention
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The panel's organizing account holds that 'The panel viewed increasing student engagement as critical to preventing dropping out.' Engagement has behavioral components — attendance, class participation, effort, and avoidance of suspensions — and psychological components: 'interest and enthusiasm, a sense of belonging, and identification with the school.' Both aspects have been associated with dropping out, and disengagement may begin well before high school. The six recommendations are organized as diagnostic, targeted, and schoolwide means of increasing engagement.
@@ -39,7 +39,6 @@ The panel's organizing account holds that 'The panel viewed increasing student e
 
 ### Claims
 
-- [Attendance, behavior, and course performance (the ABC indicators) reliably predict which secondary students are at risk of dropping out](../claims/abc-early-warning-indicators-predict-dropout.md) [+W]
 
 ## Related Theories
 

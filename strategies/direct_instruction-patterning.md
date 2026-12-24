@@ -12,7 +12,7 @@ generated:
 # Direct Instruction Patterning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 13 studies (6 causal, 4 review, 2 quant-synthesis, 1 theoretical), `q1`–`q4` · 2 of 13 report an effect size
+> **Evidence** · 3 claims (2 for, 1 mixed) · 14 studies (6 causal, 5 review, 2 quant-synthesis, 1 theoretical), `q1`–`q4` · 2 of 14 report an effect size
 
 ## Description
 Direct Instruction Patterning is the deliberate design of example sequences, wording, and practice items so that learners can only induce the intended concept or rule from what is presented. Rooted in Engelmann and Carnine's Theory of Instruction, it treats instruction as an engineering problem: the "pattern" of examples (positives, negatives, minimally different cases) is arranged so the learner's generalization lands on the targeted feature and not on irrelevant surface details. It is typically carried out within a [Direct Instruction](../patterns/direct-instruction.md) lesson through scripted example sets, unison or rapid-fire responding, and tightly sequenced [Practice](../elements/practice.md).

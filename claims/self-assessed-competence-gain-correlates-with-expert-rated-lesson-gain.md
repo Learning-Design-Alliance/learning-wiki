@@ -50,3 +50,4 @@ Correlational analysis within the professional development study: "a moderate Sp
 - [Medical students' self-rated competency in all seven CanMEDS roles rose significantly from pre-test to post-test after role plays in a preclinical biochemistry seminar, in a within-group analysis](role-play-biochemistry-canmeds-self-appraisal-gain.md) — related
 - [Teachers with higher Framework for Teaching scores tended to make larger contributions to student achievement (value added)](framework-scores-relate-to-value-added.md) — related
 - [Professional development workshops and instructional support interventions positively impact teachers' performance in standard assessments](pdp-workshops-isi-positive-impact-standard-assessments.md) — related
+- [Teachers who knew more discrete mathematics after professional development also tended to teach in a more inquiry-based way](rtop-content-knowledge-correlation.md) — related

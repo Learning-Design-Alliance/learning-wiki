@@ -41,14 +41,14 @@ A preschool mathematics curriculum from SRA Real Math that sequences instruction
 
 ### Claims
 - [In a 2006 randomized trial, Building Blocks for Math significantly outperformed business-as-usual on the Early Mathematics Assessment](../claims/building-blocks-2006-rct-significant-math-gain.md) [+M]
-- [In a 2007 randomized trial, Building Blocks for Math significantly improved geometry but not number outcomes](../claims/building-blocks-2007-geometry-significant-number-null.md) [~M]
+- [In a 2007 randomized trial, Building Blocks for Math significantly improved geometry (effect size 1.40), while the difference on number was not statistically significant (0.75)](../claims/building-blocks-2007-geometry-significant-number-null.md) [~M]
 - [The evidence base for Building Blocks for Math is small and limited to the math domain](../claims/building-blocks-evidence-base-small-math-only.md) [~W]
 - [Building Blocks for Math outperformed Pre-K Mathematics with DLM Express in a head-to-head comparison on the Early Mathematics Assessment](../claims/building-blocks-outperformed-pre-k-mathematics-head-to-head.md) [+W]
 - [Building Blocks for Math has positive effects on preschool mathematics achievement according to the WWC](../claims/building-blocks-prek-positive-effects-math.md) [+M]
 - [In a 28-classroom cluster randomized trial, Building Blocks raised end-of-intervention REMA scores with an effect size of 1.07 (improvement index +36)](../claims/building-blocks-clements-2008-large-effect.md) [+M]
 - [In a large-scale 106-classroom cluster randomized trial, Building Blocks raised end-of-intervention REMA scores with an effect size of 0.48 (improvement index +18)](../claims/building-blocks-clements-2011-scale-up-effect.md) [+M]
 - [Building Blocks has a potentially positive effect on preschool mathematics achievement, with a pooled effect size of 0.58 across three studies meeting WWC standards](../claims/building-blocks-potentially-positive-preschool-math-effect.md) [+M]
-- [The Building Blocks pre-K implementation showed positive effects on pre-K mathematics (ES=.72) and kindergarten language competencies, with stronger first-grade effects for those with follow-through](../claims/triad-building-blocks-legacy-positive-effects.md) [+M]
+- [The TRIAD Building Blocks pre-K program raised mathematics by the end of pre-K (ES = .72) and, with follow-through, in first grade, but no full-sample effect remained in fourth grade](../claims/triad-building-blocks-legacy-positive-effects.md) [+M]
 - [TRIAD's pre-K and follow-through effects show no persistent impact on the full sample in children's fourth-grade year](../claims/triad-no-persistent-full-sample-impact-fourth-grade.md) [~M]
 
 ## Related Products and Programmes
@@ -88,7 +88,7 @@ The curriculum is structured around "empirically based learning trajectories (i.
 ### Claims
 
 - [In a 2006 randomized trial, Building Blocks for Math significantly outperformed business-as-usual on the Early Mathematics Assessment](../claims/building-blocks-2006-rct-significant-math-gain.md) [+M]
-- [In a 2007 randomized trial, Building Blocks for Math significantly improved geometry but not number outcomes](../claims/building-blocks-2007-geometry-significant-number-null.md) [~M]
+- [In a 2007 randomized trial, Building Blocks for Math significantly improved geometry (effect size 1.40), while the difference on number was not statistically significant (0.75)](../claims/building-blocks-2007-geometry-significant-number-null.md) [~M]
 - [The evidence base for Building Blocks for Math is small and limited to the math domain](../claims/building-blocks-evidence-base-small-math-only.md) [~W]
 - [Building Blocks for Math outperformed Pre-K Mathematics with DLM Express in a head-to-head comparison on the Early Mathematics Assessment](../claims/building-blocks-outperformed-pre-k-mathematics-head-to-head.md) [+W]
 - [Building Blocks for Math has positive effects on preschool mathematics achievement according to the WWC](../claims/building-blocks-prek-positive-effects-math.md) [+M]

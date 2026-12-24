@@ -46,7 +46,7 @@ SEM indirect-path test using the MODEL INDIRECT function in Mplus, with kinderga
 
 ## Related Claims
 - [Hours of individual ECSE services were not significantly associated with literacy outcomes, and KITS effects remain significant after accounting for service hours.](ecse-service-hours-not-associated-literacy.md) — related
-- [Ready, Set, Leap!® effects do not persist to kindergarten follow-up on oral language, print knowledge, or math measures](ready-set-leap-null-kindergarten-followup.md) — related
+- [No reliable difference was detected between Ready, Set, Leap!® and comparison children on oral language, print knowledge, or math measures at kindergarten follow-up](ready-set-leap-null-kindergarten-followup.md) — related
 - [Children who attend pre-kindergarten are advanced on language, reading, writing, and math skills compared to similar children who did not attend](prek-advanced-language-reading-writing-math.md) — a broader claim this one bears on
 - [An 11-week teacher-delivered phonological awareness intervention significantly improves kindergarten children's phoneme segmentation, letter knowledge, reading, and invented spelling](teacher-delivered-phoneme-awareness-kindergarten-improves-early-literacy.md) — related
 - [A greater percentage of KITS children than services-as-usual children moved into the low-risk category for reading difficulties on DIBELS and CAPT benchmarks over the summer.](kits-benchmark-risk-category-shifts.md) — related

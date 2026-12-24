@@ -49,4 +49,4 @@ Problems in the article itself, found on checking this page against it: Experime
 - [The TTST advantage persists in a pure-list design, ruling out differential rehearsal (Experiment 4)](ttst-advantage-not-differential-rehearsal.md) — related
 - [Retrieval before re-presentation (TTST) improves final cued recall of nonsense-syllable/number pairs relative to pure study (Experiment 1)](ttst-beats-pure-st-nonsense-pairs.md) — related
 - [The TTST advantage replicates with meaningful Eskimo/English word pairs (Experiment 2)](ttst-beats-pure-st-eskimo-pairs.md) — related
-- [The testing effect replicates when test/study and study trials are presented in blocked order, ruling out retrieval of other pairs during study trials](testing-effect-replicates-blocked-order.md) — related
+- [The testing effect replicated when test/study and study trials were presented in separate blocks, which made retrieval of other pairs during study trials unlikely](testing-effect-replicates-blocked-order.md) — related

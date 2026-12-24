@@ -47,7 +47,6 @@ The brief's own description states the central assertion without reporting data 
 
 
 ## Related Claims
-- [COVID-19 school closures in Pennsylvania are likely to have caused substantial learning losses, with harms concentrated in populations also disproportionately harmed by the disease](covid-closures-pennsylvania-learning-loss-equity.md) — a narrower finding that bears on this claim
 - [NWEA's 2024 technical brief examines pandemic impacts on science achievement and gains from 2019 through 2024, continuing research on COVID-19 school-closure effects on learning](covid-science-achievement-trends-2019-2024-brief.md) — related
 - [Students with disabilities may have experienced disproportionate academic impacts from COVID-19, according to NWEA research](swd-disproportionate-covid-academic-impacts.md) — a narrower finding that bears on this claim
 - [COVID-19 school closures highlighted the need to understand promising remote learning strategies when no classroom alternatives exist](covid-closures-highlight-remote-learning-strategy-need.md) — related

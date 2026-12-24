@@ -45,7 +45,6 @@ Thematic analysis by two subject matter experts coding student game questions wi
 
 
 ## Related Claims
-- [An earlier analysis found 94% of student game questions were Knowledge-level and none exceeded Application](barbour-kromrei-94-percent-knowledge-questions.md) — possibly the same claim (merge candidate)
 - [Published studies of homemade PowerPoint games show no significant performance difference between game-creating and control groups](ppt-games-no-performance-difference-studies.md) — related
 - [Students who created games twice did not write significantly more higher-order questions than students who created games once](repeat-game-design-no-significant-question-gain.md) — related
 - [Student-authored physics questions mostly require application or analysis, with under 5% at the lowest recall level](student-questions-majority-above-recall-bloom.md) — related

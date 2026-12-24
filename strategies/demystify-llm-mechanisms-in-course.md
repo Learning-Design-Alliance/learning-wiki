@@ -40,7 +40,7 @@ The authors propose integrating lessons on how LLMs work into computing courses,
 ## Claims
 
 - [Human-persona framing associated with more role-based prompting and higher prompt counts, though neither association survived multiple-comparison correction](../claims/human-persona-framing-role-based-prompting-prompt-count.md) [+W]
-- [Students' LLM knowledge concentrated at the Pattern/Predictive level, with few students articulating architecture or critical limitations](../claims/llm-knowledge-concentrated-pattern-predictive.md) [+W]
+- [Computing students' knowledge of LLMs was most often at the Pattern/Predictive level (143 of 283), with fewer describing architecture (76) and only four stating critical limitations](../claims/llm-knowledge-concentrated-pattern-predictive.md) [+W]
 - [Higher LLM knowledge was weakly associated with greater preference for context-rich prompting, and with no other style or prompt count](../claims/llm-knowledge-context-rich-prompting-association.md) [+W]
 - [Students who framed LLMs as machines reported higher LLM knowledge than those who framed them as human (exploratory, small association)](../claims/machine-persona-framing-associated-higher-llm-knowledge.md) [+W]
 - [Post-CS1 students most often conceptualize LLMs as human assistants, with human-persona framings outnumbering machine framings](../claims/students-frame-llms-as-human-assistants.md) [+W]

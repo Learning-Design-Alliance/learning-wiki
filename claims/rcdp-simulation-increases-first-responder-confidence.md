@@ -55,3 +55,4 @@ Paired pre/post analysis of self-reported confidence on a 5-point Likert scale, 
 - [The e-learning program significantly increases participants' confidence in responding to suspected abuse cases](elearning-abuse-program-raises-confidence.md) — related
 - [Adult cardiorespiratory resuscitation knowledge scores rose significantly from pre-test to post-test after health simulation training in a multi-professional hospital team, in one single-group pre-post study](simulation-training-increases-crr-knowledge.md) — related
 - [Simulation-group residents reported increased self-confidence after training](simulation-training-self-confidence-gains.md) — related
+- [Residents taught resuscitation by rapid cycle deliberate practice rated their ability to take part higher, and their stress in taking part lower, than residents taught by immersive simulation, but not their ability to lead](rcdp-higher-rated-ability-to-participate.md) — related

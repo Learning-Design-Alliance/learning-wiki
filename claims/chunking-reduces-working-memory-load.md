@@ -128,3 +128,4 @@ This has a direct design consequence: chunking imposed from outside only helps w
 - [Humans process approximately four dimensions in parallel, a soft limit corresponding to one quaternary relation](four-dimensions-parallel-soft-limit.md) — related
 - [Segmentation breaks tasks into serial steps that each stay within processing capacity](segmentation-serial-steps-within-capacity.md) — related
 - [Chunk size is larger for more skilled players and the number of chunks is within the memory span, but the number of chunks is not invariant over skill levels](chunk-size-larger-for-skilled-players-chunk-count-not-invariant.md) — a narrower finding that bears on this claim
+- [Three months after studying a psychology chapter with a chunking outline, students scored higher on questions about concepts and rules than on discrimination or problem-solving questions](retention-varies-by-knowledge-type.md) — related

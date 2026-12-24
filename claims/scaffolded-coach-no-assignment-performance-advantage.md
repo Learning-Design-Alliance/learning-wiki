@@ -60,3 +60,5 @@ Descriptive comparison in a seven-week pilot with 33 master's students randomly 
 - [An undergraduate CS cohort that taught an LLM in four added assignments scored higher on assignments and projects, but not significantly higher on exams, than historical cohorts](learning-by-teaching-llm-improves-assignments-projects.md) — related
 - [The scaffolding word-learning advantage disappears in remote (online) learning sessions](scaffolding-advantage-disappears-remote.md) — related
 - [LLM-guided self-reflection after an assignment did not significantly improve exam scores two weeks later compared to no reflection (Study 1)](llm-reflection-exam-no-significant-gain-study1.md) — related
+- [No reliable difference was detected in statistics practice scores between undergraduates practising without an LLM, with unrestricted LLM use, or with guided LLM use](assisted-practice-scores-no-guided-advantage.md) — related
+- [No reliable difference was detected on a statistics exam two weeks after the course between undergraduates who had practised with guided LLM use, unrestricted LLM use or no LLM](delayed-final-exam-directional-nonconfirmatory.md) — related

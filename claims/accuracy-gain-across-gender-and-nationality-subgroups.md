@@ -43,7 +43,6 @@ Subgroup analyses of the paired pre/post performance test (N=92: 59 female, 33 m
 
 
 ## Related Claims
-- [Post-instruction gains held across gender subgroups (male and female)](remedial-instruction-gains-by-gender.md) — related
 - [In one uncontrolled pre-post study, learning gains in photosynthesis did not differ between male and female students after the Go-LAB inquiry intervention](golab-photosynthesis-gains-gender-independent.md) — related
 - [The RCI shows a gender bias absent from the same course's homework, exam, and ATAR measures](rci-gender-bias-not-in-other-assessment.md) — related
 - [Female students showed significantly higher FCI gains than male students in the paired 2020 data, despite males' higher pre-test mean](fci-gender-gain-advantage-females-uj-2020.md) — reports the opposite

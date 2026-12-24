@@ -13,7 +13,7 @@ generated:
 # Expectancy-Value Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 80 claims (50 for, 29 mixed, 1 against) · 61 studies (29 causal, 16 associational, 6 review, 4 qualitative, 3 quant-synthesis, 2 theoretical, 1 design), `q1`–`q4` · 19 of 61 report an effect size · 78 claims rest on one study
+> **Evidence** · 79 claims (49 for, 29 mixed, 1 against) · 60 studies (28 causal, 16 associational, 6 review, 4 qualitative, 3 quant-synthesis, 2 theoretical, 1 design), `q1`–`q4` · 19 of 60 report an effect size · 77 claims rest on one study
 
 ## Description
 Expectancy-Value Theory (Wigfield & Eccles, 2000) proposes that achievement behavior is most immediately predicted by two beliefs: **expectancy for success** (whether the learner believes they will do well on an upcoming task) and **task value** (why the learner believes the task is worth doing). Expectancy for success is conceptually distinct from present-tense **ability beliefs** — expectancy is about future potential, ability belief is about current competence — though the two are closely related in practice.
@@ -111,7 +111,6 @@ The theory is explicitly integrative — it is often used as the organizing fram
 - [In one chemistry study, a class taught with case-based instruction gained more than a traditionally taught class in self-reported extrinsic goal orientation, task value, control of learning beliefs, and self-efficacy, with no significant difference in intrinsic goal orientation or test anxiety](../claims/cbl-gains-four-motivation-subscales-not-two.md) [~M] — attached 2026-11-02 from Yalçınkaya et al. (2012), which proposed "Motivation as a goal-directed process inferred from choice, effort, and persistence".
 - [Students rated the cartoon condition as more enjoyable than bibliotherapy, though the difference was significant only at the alpha = 0.10 level](../claims/cartoon-condition-higher-enjoyment-rating.md) [~W]
 - [Sixth graders taught with the sports education model rated value/benefit and effort/importance higher than seventh graders taught with the direct teaching model](../claims/sem-raises-value-benefit-and-effort-importance.md) [+W]
-- [E-portfolio use improved ESL students' perceived value of writing and writing self-concept, but not writing anxiety](../claims/eportfolio-improves-writing-value-self-concept-not-anxiety.md) [+W]
 - [A parent-centered utility-value intervention increased adolescents' mathematics and science ACT scores by about 12 percentile points](../claims/parent-utility-value-intervention-act-scores.md) [+W] — attached 2026-11-03 from Rozek et al. (2016), which proposed "Expectancy-value theory: achievement-related choices depend on expectations for success and subjective task value, with utility value malleable to intervention".
 - [Perceived task value of LQ-type training increased significantly in the intervention group (d = 0.55) with a large gain-score difference between groups (d = 1.24)](../claims/lq-workshop-increased-task-value.md) [+W] — attached 2026-11-03 from Talvio et al. (2015), which proposed "Expectancy-value theory as a framework for understanding teacher motivation to attend and apply SEL training".
 - [Most first-year students expect a lower degree grade than they hope for, and few cite ability as key to success](../claims/student-grade-expectations-and-success-attributions.md) [~W]

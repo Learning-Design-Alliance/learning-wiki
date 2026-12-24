@@ -17,7 +17,7 @@ sources:
 # State policy package to expand equitable access to advanced coursework: credit transparency, automatic enrollment with opt-out, fee removal, disaggregated data reporting, and belonging supports
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The brief recommends that Massachusetts require public higher education institutions to be "transparent and consistent in awarding college credit" (e.g., Bills S.838 and H.1280, barring minimum score requirements above 3 without stated reasoning), expand course eligibility via automatic enrollment with family opt-out based on multiple measures, eliminate AP exam fee barriers, report enrollment data separated by course type and disaggregated by race and ethnicity, and invest in recruiting AP teachers of color, near-peer mentors, culturally sustaining curricula, and targeted supports such as AP Bootcamps.
@@ -40,7 +40,6 @@ The brief recommends that Massachusetts require public higher education institut
 
 ## Claims
 
-- [Years of science study in high school are directly related to college entrance exam achievement, and Hispanic and Black students complete advanced science courses at smaller rates](../claims/years-science-study-sat-achievement.md) [+W]
 
 ## Related Strategies
 

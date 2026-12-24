@@ -46,7 +46,6 @@ Descriptive analysis of 233 problems discussed in 152 meetings by 38 teams. The 
 
 
 ## Related Claims
-- [Improvement teams with representation from teachers, principals, and district leadership gained broader buy-in than teams missing any level](cross-level-team-composition-buy-in.md) — related
 - [TIPS-trained school teams define problems with greater precision (who, what, where, when, why) than untrained teams](tips-trained-teams-greater-problem-precision.md) — related
 - [Trained teams are more likely to report that solutions improved student behavior to goal, while untrained teams more often report worse or unclear status](trained-teams-report-goal-met-status.md) — related
 - [Trained teams are more likely than untrained teams to discuss summative evaluation decisions about solutions](trained-teams-summative-evaluation-decisions.md) — related

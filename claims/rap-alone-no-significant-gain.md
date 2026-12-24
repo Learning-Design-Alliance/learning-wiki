@@ -45,3 +45,5 @@ Teams of a low-achieving tutee and a high-achieving tutor were randomly assigned
 
 
 ## Related Claims
+- [Three weeks of peer-tutored practice in a paraphrasing strategy with a sticker reward produced no reliable reading comprehension advantage for struggling fourth graders over regular lessons](rap-between-group-differences-nonsignificant.md) — possibly the same claim (merge candidate)
+- [Struggling fourth graders' reading comprehension scores rose over four weeks of peer-tutored paraphrasing practice with scoring, progress graphs and praise, after three weeks of tutoring without these had brought no reliable gain](rap-peer-tutoring-motivational-system-significant-gains.md) — possibly the same claim (merge candidate)

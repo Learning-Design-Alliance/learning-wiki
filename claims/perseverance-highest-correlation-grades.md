@@ -65,6 +65,5 @@ Preliminary bivariate correlation analysis (Table 1) for the same sample. Autono
 
 ## Related Claims
 - [Grit-perseverance, but not grit-passion, is significantly and positively related to college academic performance](perseverance-not-passion-predicts-grades.md) — related
-- [Academic behaviors have the most immediate effect on course grades; directly targeting grit is not an evidenced lever](academic-behaviors-most-immediate-effect-grades.md) — related
 - [The framework's literature review reports students' academic mindsets, learning strategies, perseverance, and behaviors were clearly and significantly related to school performance](noncognitive-factors-related-to-school-performance-farrington-2012.md) — a broader claim this one bears on
 - [Perceived autonomy support relates indirectly to academic performance through needs satisfaction, intrinsic motivation, and perseverance, but not through passion](perseverance-mediation-autonomy-support-grades.md) — related

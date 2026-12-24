@@ -54,3 +54,4 @@ Bivariate Pearson correlation among behavioural and demographic measures in 49 s
 - [A 14-week teacher training program reduces primary school teachers' perceived stress relative to a no-training control group](teacher-training-reduces-teacher-perceived-stress.md) — related
 - [Perceived stress correlates negatively with self-regulation in study behavior among first-year psychology students](stress-negative-correlation-self-regulation.md) — related
 - [Improved emotion regulation indirectly improved self-acceptance and environmental mastery, with no direct effects on well-being](cl-emowell-mediation-wellbeing-indirect.md) — related
+- [In one district's survey, teachers who reported higher well-being scored higher on a test of emotion regulation, but no reliable association was detected between well-being and relationship management](wellbeing-predicts-emotion-regulation.md) — related

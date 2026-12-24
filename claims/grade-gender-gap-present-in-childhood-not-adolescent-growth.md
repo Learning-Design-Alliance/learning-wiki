@@ -50,4 +50,3 @@ Meta-regression of school data with average student age as a fixed-effect modera
 - [ACE-outcome associations did not differ between girls and boys](no-gender-differences-ace-associations.md) — related
 - [A medium gender difference in mental rotation favouring boys exists across adolescence and is already apparent at the beginning of adolescence](mental-rotation-gender-gap-adolescence-medium.md) — related
 - [Age moderates gender differences in both mental rotation and visualisation, with gaps continuing to grow during adolescence](age-moderates-spatial-gender-differences.md) — related
-- [Prior research attributes growing male superiority in word problem solving to age, with onset debated between sixth grade and high school](gender-gap-word-problems-increases-with-age.md) — related

@@ -17,7 +17,7 @@ sources:
 # Proactive summer outreach via advisors or personalized text messages to college-intending graduates
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 against) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (1 mixed, 1 against) · 2 studies (1 causal, 1 qualitative), `q1`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends that schools and access programs provide proactive summer outreach to college-intending students offering assistance in completing college financing and informational tasks, delivered by high school or access program counselors, by digital text message, or both. Evidence indicates being proactive with students is critical to connecting them to summer support. At minimum, schools can produce personalized summer pre-enrollment task worksheets; costlier options include intensive advising, which raised enrollment five percentage points.
@@ -39,6 +39,7 @@ The article recommends that schools and access programs provide proactive summer
 ## Claims
 
 - [Text-message college transition messaging did not increase college enrollment in the fall after high school graduation among GEAR UP students](../claims/gear-up-text-messaging-no-enrollment-impact.md) [-W]
+- [In a summer advising programme for low-income high school graduates, paying for college and completing paperwork left advisors and students little time to prepare for academic and campus life, advisors and students reported](../claims/summer-tasks-preclude-anticipatory-socialization.md) [~W]
 
 ## Related Strategies
 

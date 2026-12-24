@@ -48,7 +48,6 @@ Quasi-experimental pretest-posttest control group study with two intact eleventh
 Problems in the article itself, found on checking this page against it: The normalized gains do not fit the printed means: the chatbot class's learning independence went from 65.20 to 85.40, a normalized gain of about 0.58 and not 0.72, and the control class's from 64.80 to 72.15, about 0.21 and not 0.32; critical thinking differs in the same way. The abstract also pairs the 0.72 for learning independence with the control class's 0.38 for critical thinking.
 
 ## Related Claims
-- [Students taught with the ILSC model show greater enhancement of mathematical critical thinking ability than students taught conventionally](ilsc-model-enhances-mathematical-critical-thinking.md) — related
 - [Post-test critical-thinking means differed (82.61 vs 74.66) after near-identical pretest means (50.18 vs 49.57)](stim-hots-posttest-means-8261-vs-7466.md) — related
 - [In a Vietnamese quasi-experimental study, first- and second-year undergraduates taught mathematics with AI-chatbot-supported prompt-engineering training achieved higher post-test problem-solving scores than the control group (Cohen’s d = 1.36).](ai-chatbot-prompt-training-higher-problem-solving-scores.md) — related
 - [Eleventh graders who learned mathematics with AI chatbots rated their learning independence higher than a conventionally taught class (posttest M=85.40 vs 72.15, p < .001)](ai-chatbots-increase-learning-independence-grade-11.md) — related

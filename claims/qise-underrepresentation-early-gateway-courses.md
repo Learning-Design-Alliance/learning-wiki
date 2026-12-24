@@ -89,7 +89,6 @@ A forward-looking recommendation from the conclusion: introductory foundations c
 ## Related Claims
 - [Eighteen surveyed post-secondary QISE programs span the US and Europe and could collectively educate about 500 students per year once operating](eighteen-qise-programs-snapshot.md) — related
 - [Compass summer program participants are substantially more diverse than physics degree recipients nationally](compass-participants-more-diverse-than-physics-degrees.md) — related
-- [High school girls and boys take largely similar math and science coursework, with girls more likely to complete biology and chemistry and boys more likely to complete physics and calculus](gender-parity-high-school-math-science-course-taking.md) — related
 - [URM students earn a small share of physics degrees, with physics near the lowest fraction of the physical sciences for bachelor's degrees earned by Black/African-American and Hispanic Americans](urm-degree-representation-physics-lowest-physical-sciences.md) — related
 - [Women and racial minorities are underrepresented in the U.S. STEM workforce](women-urm-underrepresented-stem-workforce.md) — related
 - [The workshop proposed center outcomes targeting diversity because QISE fields currently have among the lowest percentages of women and of people who are African-American, Black, and/or Latine](qise-diversity-gap-motivates-center.md) — related

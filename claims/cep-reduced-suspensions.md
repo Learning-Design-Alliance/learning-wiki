@@ -47,6 +47,5 @@ Review of two difference-in-differences studies (Kho and Hunter; Domina et al.) 
 ## Related Claims
 - [CEP exposure improved daily attendance and graduation rates in new quasi-experimental studies, with effects strengthening over sustained implementation](cep-attendance-graduation-improvements.md) — related
 - [LCFF-induced spending increases reduced suspensions and expulsions, with larger effects for boys and the most pronounced effects for Black students](lcff-spending-reduces-suspension-expulsion-disparities.md) — related
-- [Suspensions in California lowered graduation rates by nearly 7 percentage points after controlling for other dropout factors](california-suspensions-lowered-graduation-7-points.md) — related
 - [School resource officers have limited effects on school safety and increase suspensions, expulsions, police referrals, and arrests, with larger negative effects for Black students and students with disabilities](sros-limited-safety-gains-negative-discipline-outcomes.md) — related
 - [Universal Free School Meals (including CEP) show the most consistent positive associations with attendance, test scores, graduation, and discipline outcomes](ufsm-consistent-academic-benefit.md) — a broader claim this one bears on

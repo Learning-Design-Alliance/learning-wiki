@@ -49,4 +49,3 @@ Dependency study across 10 problem instances from the same configuration (C = 40
 - [Increasing the number of courses per semester does not necessarily make FIC/DK-P easier to solve well](more-courses-not-easier-ficdkp.md) — related
 - [A genetic algorithm can find near-faultless curricula for full-scale FIC/DK-P instances despite intractability of exact methods](ga-near-faultless-curricula-ficdkp.md) — related
 - [Meeting the requisites of the student objective is the hardest constraint to satisfy in FIC/DK-P](objective-requisites-hardest-constraint.md) — related
-- [The framework-versus-instance separation let a second course run in a reduced configuration from a new course file with no change to the engines](depthstem-second-course-no-engine-change.md) — related

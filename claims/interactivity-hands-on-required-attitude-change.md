@@ -48,3 +48,4 @@ Comparison of the two multimedia groups: ESB used a CD material with "a lower le
 - [The interactive multimedia group (ESA) differed significantly from both other groups on post-test physics popularity](esa-significant-difference-posttest-popularity.md) — related
 - [Multimedia-assisted physics teaching significantly reduced students' negative attitudes to physics across all five measured aspects](multimedia-teaching-reduced-negative-physics-attitudes.md) — reports the opposite
 - [Multimedia design was a frequently reported facilitator, and one study found e-modules with more sophisticated visual and interactive features led to stronger learning outcomes](multimedia-design-facilitator-sophisticated-features.md) — related
+- [Computing students who studied a 15-hour module from an interactive multimedia CD scored higher on the post-test than students who studied it online with mentor support](imm-cd-higher-achievement-than-online-ignou.md) — related

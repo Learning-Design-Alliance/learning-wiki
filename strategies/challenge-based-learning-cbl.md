@@ -13,7 +13,7 @@ generated:
 # Challenge Based Learning (CBL)
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (5 for, 1 mixed, 1 against) · 24 studies (10 review, 5 causal, 5 theoretical, 4 quant-synthesis), `q1`–`q4` · 5 of 24 report an effect size
+> **Evidence** · 7 claims (5 for, 1 mixed, 1 against) · 25 studies (11 review, 5 causal, 5 theoretical, 4 quant-synthesis), `q1`–`q4` · 5 of 25 report an effect size
 
 ## Description
 Challenge Based Learning (CBL) is a collaborative, inquiry-driven framework in which learners identify a real-world challenge, investigate it through guided research, and act by developing and implementing evidence-based solutions. The framework moves through three interrelated phases — **Engage** (moving from a big idea to a concrete, learner-owned challenge), **Investigate** (guided and student-directed inquiry), and **Act** (designing, implementing, and evaluating solutions) — with documentation and reflection throughout. CBL was developed and piloted by Apple with educators and is documented in the *Challenge Based Learning White Paper* (Nichols & Cator, 2009; Apple Inc., 2011).

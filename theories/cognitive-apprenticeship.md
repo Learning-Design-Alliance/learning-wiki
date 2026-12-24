@@ -13,7 +13,7 @@ generated:
 # Cognitive Apprenticeship
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 17 claims (11 for, 4 mixed, 2 against) · 13 studies (7 causal, 3 qualitative, 2 theoretical, 1 associational), `q1`–`q3` · 1 of 13 report an effect size · 17 claims rest on one study
+> **Evidence** · 19 claims (11 for, 6 mixed, 2 against) · 14 studies (8 causal, 3 qualitative, 2 theoretical, 1 associational), `q1`–`q3` · 1 of 14 report an effect size · 19 claims rest on one study
 
 ## Description
 Cognitive apprenticeship is the theory that complex thinking is learned through modeled expert performance, coached participation, scaffolding, articulation, reflection, and gradual fading in authentic tasks.
@@ -37,6 +37,8 @@ Cognitive apprenticeship is the theory that complex thinking is learned through 
 - [Rubric scaffolding specifically improves diagnosis of presentation mistakes: the outline-plus-rubric group outperformed both other groups, which did not differ from each other](../claims/rubric-improves-presentation-self-diagnosis.md) [+W] — attached 2026-11-17 from E. Cohen et al. (2008), which proposed "Cognitive apprenticeship framing of scaffolded self-diagnosis tasks".
 - [Instructors' reported troubleshooting teaching practices largely align with the cognitive apprenticeship model (asking questions, coaching, verbalizing reasoning, modeling, fading support)](../claims/troubleshooting-teaching-aligns-cognitive-apprenticeship.md) [+W] — attached 2026-11-17 from Dimitri R. Dounas-Frazer et al. (2016), which proposed "Cognitive apprenticeship as a framework for troubleshooting instruction in electronics labs".
 - [Extended coaching outperformed extended modelling in interpreting dynamic sonographic imagery, a small-to-medium effect](../claims/extended-coaching-beats-modelling-dynamic-image-interpretation.md) [+W] — attached 2026-12-23 from Darici D et al. (2025), which proposed "Cognitive apprenticeship framework as the organising theory of the modelling–coaching trade-off".
+- [Under lecture teaching, community college students' standardized mathematics scores differed widely between two teachers, while under cognitive apprenticeship the same two teachers' classes scored about the same](../claims/teacher-method-interaction-significant-mpe-posttest.md) [~W]
+- [Community college technical mathematics classes taught by cognitive apprenticeship scored higher than lecture classes on hourly trigonometry tests, with no reliable difference detected on the end-of-course exams](../claims/hourly-exam-differences-trigonometry-not-algebra.md) [~W]
 
 ## Related Theories
 

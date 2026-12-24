@@ -50,4 +50,3 @@ Numerical simulation results shown in Figure 2, fitting MCM to the forgetting fu
 - [MCM predicts different optimal ISIs for two different types of material studied with identical ISI and RI conditions](mcm-material-specific-peak-prediction.md) — a narrower finding that bears on this claim
 - [The optimal interstudy interval increases as the retention interval increases](optimal-isi-increases-with-retention-interval.md) — a broader claim this one bears on
 - [The lag effect is non-monotonic: beyond an optimal ISI, further increases in ISI reduce final-test accuracy for a given retention interval](non-monotonic-lag-effect-optimal-isi.md) — related
-- [Optimal interstudy interval increases with retention interval, with final-test memory optimized when ISI is about 10%-20% of the retention interval](optimal-isi-10-20-percent-of-ri.md) — related

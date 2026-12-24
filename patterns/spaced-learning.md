@@ -14,7 +14,7 @@ grain_size: course
 # Spaced Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 103 claims (45 for, 52 mixed, 6 against) · 87 studies (51 causal, 13 review, 8 quant-synthesis, 8 associational, 4 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 23 of 87 report an effect size · 91 claims rest on one study
+> **Evidence** · 104 claims (45 for, 53 mixed, 6 against) · 87 studies (51 causal, 13 review, 8 quant-synthesis, 8 associational, 4 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 23 of 87 report an effect size · 92 claims rest on one study
 
 ## Description
 
@@ -193,6 +193,7 @@ The examples are local design instances, not additional observations from those 
 - [Blocked versus interleaved GPC practice showed no clear difference in first-grade test performance](../claims/blocked-interleaved-gpc-null.md) [~W]
 - [Adding spaces to SMART Spaces science slides gave no reliable gain in total test scores over the same slides without spaces in a small pilot trial](../claims/smart-spaces-spacing-no-reliable-gain-over-same-slides.md) [-W]
 - [SMART Spaces lessons combining ten-minute and 24-hour spaces gave slightly higher science gains than usual teaching in a small pilot trial (g = 0.19)](../claims/smart-spaces-significant-benefit-over-no-spaces-control-g019.md) [+W]
+- [Undergraduates learning African country locations gained more per practice trial when items were spaced by both accuracy and response time than under Atkinson's (1972) accuracy-based scheduling, immediately and a week later](../claims/arts-greater-trial-efficiency-than-atkinson.md) [~W]
 
 ## Examples
 - [Memdora collaborative deck layer](../designs/memdora-collaborative-deck-layer.md) — a teacher's shared deck updates for all followers while each learner's spacing stays individual

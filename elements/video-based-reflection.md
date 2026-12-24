@@ -22,7 +22,7 @@ sources:
 # Video-Based Reflection
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 11 claims (7 for, 4 mixed) · 9 studies (3 causal, 2 review, 2 qualitative, 1 quant-synthesis, 1 associational), `q1`–`q3` · 0 of 9 report an effect size · 11 claims rest on one study
+> **Evidence** · 12 claims (8 for, 4 mixed) · 10 studies (4 causal, 2 review, 2 qualitative, 1 quant-synthesis, 1 associational), `q1`–`q3` · 0 of 10 report an effect size · 12 claims rest on one study
 
 ## Description
 Video-based reflection is the element in which learners or practitioners review a recording of their own past activity to analyze choices, patterns, and next steps. The reviewer, not only an outside observer, does the interpreting — this is what distinguishes it from an instructor simply watching and evaluating footage. It has been used at very different grain sizes: young children interpreting video of their own unscripted play, and teacher teams interpreting video of their own classroom teaching within an ongoing professional-development partnership.
@@ -59,6 +59,7 @@ Video-based reflection is the element in which learners or practitioners review 
 - [Residents reported that eye-tracking video review improved feedback specificity and sensitized metacognitive insight about themselves as learners](../claims/etad-residents-metacognitive-sensitizer-qualitative.md) [+W] — attached 2026-11-06 from Braund H et al. (2024), which proposed "Eye-tracking augmented PEARLS debriefing (ETAD): first-person gaze video as a cueing mechanism within the PEARLS framework".
 - [CIVA-guided video-assisted reflection supports clinical reasoning, situational awareness, and recognition of potential complications](../claims/civa-video-reflection-clinical-reasoning-situational-awareness.md) [+W] — attached 2026-12-17 from Ma Jing et al. (2026), which proposed "Adapted CIVA video-assisted self-reflection on students' own recorded SP encounters"; tests this page's relationship.
 - [Participants with low confidence in public speaking become more confident and more objective in self-assessment after HMD-based VR reflection (condition 3)](../claims/vr-reflection-low-confidence-self-evaluation.md) [+W] — attached 2026-12-23 from Hangyu Zhou et al. (2021), which proposed "VR public speaking reflection system with avatar playback via HMD"; tests this page's relationship.
+- [In a six-teacher exploratory study, teachers of children with autism who reviewed videos of their own teaching with a mentor improved more in teaching accuracy than teachers who reviewed theirs alone](../claims/mentored-vsm-training-greatest-improvement.md) [+W]
 
 ## Related Elements
 

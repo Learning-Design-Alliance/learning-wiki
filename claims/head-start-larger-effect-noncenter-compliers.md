@@ -47,7 +47,6 @@ Model-based re-analysis of HSIS data, with results shown in Figures 1 and 2. The
 ## Related Claims
 - [The effect of the offer of Head Start differs by the alternative child care type a child would otherwise receive](head-start-effect-varies-by-alternative-care-type.md) — a broader claim this one bears on
 - [For Non-Center Compliers, the Head Start effect on PPVT appears to persist moderately, while WJ-III effects show little persistence](ppvt-persists-wj3-does-not-noncenter-compliers.md) — related
-- [Methods for estimating impacts when treatment effects vary apply to randomized controlled trials and are also applicable to quasi-experimental designs](varying-effects-methods-rct-and-quasi-experimental.md) — related
 - [Suggestive evidence of no beneficial effect of Head Start relative to other center care](no-benefit-head-start-versus-center-care.md) — related
 - [Head Start's vocabulary impacts are concentrated among children who would otherwise receive home-based care, with no average advantage over other center-based alternatives](counterfactual-care-type-moderates-head-start-impacts.md) — related
 - [Head Start's impacts on children's cognitive outcomes vary substantially across centers, but not for early numeracy](cross-site-variation-in-cognitive-outcome-impacts.md) — related

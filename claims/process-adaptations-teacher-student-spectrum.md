@@ -78,6 +78,5 @@ Student-focused adaptations included "a group format change (i.e., changing the 
 ## Related Claims
 - [Structural Adaptations Content Sequence Timing Sel](structural-adaptations-content-sequence-timing-sel.md)
 - [All 17 teachers implementing two SEL programs reported making at least one adaptation](all-17-teachers-made-adaptations-sel.md) — related
-- [Adult education programs implement technology along a spectrum of blended learning models, often multiple models within one program](adult-ed-blended-spectrum-multiple-models.md) — related
 - [Teachers' reasons for adapting SEL lessons grouped into program, student, and contextual factors](three-reason-categories-teacher-adaptation-sel.md) — related
 - [Teachers reported delivering Passport with high fidelity while simultaneously making adaptations to lesson content, timings and activities](passport-teachers-high-fidelity-with-adaptations.md) — related

@@ -54,6 +54,4 @@ Twenty-three primary schools in Calderdale, West Yorkshire, were randomised: 11 
 - [No reliable difference in liking reading or motivation to read was detected between pupils in the TextNow Transition Programme and controls](textnow-secondary-reading-attitudes-null.md) — related
 - [The TextNow Transition Programme lowered reading comprehension for pupils not eligible for free school meals, with no reliable difference detected for eligible pupils](textnow-fsm-differential-effect.md) — related
 - [No reliable difference in Key Stage 2 reading was detected between schools in Research Learning Communities and control schools after two years](rlc-no-impact-ks2-reading.md) — related
-- [No reliable difference in spelling and grammar was detected for pupils offered the Discover Summer School](discover-summer-school-no-significant-spelling-grammar-effect.md) — related
-- [No reliable difference in writing or reading was detected for the Discover Summer School, in a small trial with test results for under a third of pupils](discover-summer-school-no-significant-writing-effect.md) — reports the opposite
 - [Pupils eligible for free school meals wrote better after SRSD with memorable experiences, but no reliable difference between their gain and other pupils' was detected](srsd-fsm-subgroup-larger-effect-not-significant.md) — related

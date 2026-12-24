@@ -17,7 +17,7 @@ sources:
 # Implement 360-degree experiments in a game engine using spheres, directional transition points, and stimulus textures
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 This strategy operationalises the article's DT VR framework: map each 360-degree image or video to a sphere, place the camera at the starting sphere oriented as the participant should face, move the camera to other sphere centres to transition between stimuli, and place directional points inside each sphere as pointers to destinations. Calming or instructional messages are delivered by applying dedicated textures (e.g., a black image) to spheres. Events such as audio recordings can be triggered after a delay.
@@ -39,8 +39,6 @@ This strategy operationalises the article's DT VR framework: map each 360-degree
 
 ## Claims
 
-- [In educational contexts, DT VR produces comparable results to HMD VR for memory retention and theoretical knowledge acquisition](../claims/dt-vr-comparable-learning-outcomes-to-hmd.md) [+W]
-- [Desktop VR can be more efficient and less uncomfortable than immersive HMD VR, though HMDs enhance perceived control and immersion](../claims/dt-vr-greater-efficiency-less-discomfort-than-hmd.md) [+W]
 
 ## Related Strategies
 

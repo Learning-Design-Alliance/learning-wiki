@@ -18,7 +18,7 @@ sources:
 # Strengthen ties between teachers and parents rather than pressing for remote sanctions behind teaching
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 30 claims (23 for, 7 mixed) · 25 studies (9 causal, 5 quant-synthesis, 5 review, 4 associational, 2 qualitative), `q1`–`q4` · 9 of 25 report an effect size · 26 claims rest on one study
+> **Evidence** · 32 claims (25 for, 7 mixed) · 26 studies (10 causal, 5 quant-synthesis, 5 review, 4 associational, 2 qualitative), `q1`–`q4` · 9 of 26 report an effect size · 28 claims rest on one study
 
 ## Conditional relationship
 
@@ -143,6 +143,8 @@ Trust as rated by teachers, trust as rated by parents, children's behaviour, att
 ## Claims
 
 - [Virtual meeting options gave parents more flexible scheduling opportunities to communicate with educators during remote schooling](../claims/virtual-meetings-flexible-parent-communication.md) [+W]
+- [Special education teacher candidates required to interview a pupil's parent and share progress weekly rated their collaboration with parents higher than candidates given the usual assignment](../claims/family-collaboration-project-higher-ptrs-joining.md) [+W]
+- [When teachers sent messages and called parents about interactive homework, far more 8th grade parents had a five-minute conversation with the teacher than when the homework went home alone](../claims/teacher-outreach-increases-bidirectional-communication.md) [+W]
 
 ## Related Principles
 - [Developing Your Cultural Awareness](developing-your-cultural-awareness.md) — the educator's own learning, including what household visits change in the teacher.

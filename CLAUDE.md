@@ -298,8 +298,9 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
     must carry an exact quotation, which code finds in the text. The verdict is worked out by rule for the kind of study: causal,
     synthesis, associational, descriptive, qualitative or instrument. Guides, opinions and accounts of a programme with no
     comparison never pass. A null result passes like any other. Records, with the quotations, are in `sources/reports.ndjson`
-    (append-only, last one stands). Tested against agents who read 60 reports it had not been tuned on: 52 agreed, and 17 of
-    the 20 it passed were ones the reader trusted.
+    (append-only, last one stands). Tested against agents who read 60 reports it had not been tuned on: 52 agreed. Over the
+    1,476 reports then read in full, readers trusted 82% of those it passed and overruled a third of those it failed, so its
+    pass lets a claim stand and its fail only asks for a reading.
   - **A report it could not read is not judged, and nothing is removed for that.** A claim is removed only when every report
     behind it failed, an agent then read each in full and agreed (`--failing --unread` lists them, `--record` stores the
     reader's verdict, which stands over the models'), and nothing depends on it (it exempts what `prune_tier_b.py` exempts).

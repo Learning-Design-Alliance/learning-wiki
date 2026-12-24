@@ -66,4 +66,3 @@ The article's research-findings section states that "the optimal success rate fo
 ## Related Claims
 - [After up-front instruction, students start practice at about 65% correct and need about seven opportunities per knowledge component to reach 80%](practice-opportunities-needed-after-verbal-instruction.md) — related
 - [Immersive VR surgical simulator training improved pedicle screw placement success and accuracy rates in early-career attending spinal surgeons (review reports, citing Xin et al.)](ivrss-pedicle-screw-success-accuracy-xin-rct.md) — related
-- [OUSD's open-access dual enrollment program maintains an 82 percent course pass rate among predominantly first-generation, low-income students and students of color](ousd-open-access-dual-enrollment-high-pass-rates.md) — related

@@ -46,7 +46,6 @@ The article asserts, citing prior scoping reviews, that "diet and nutrition educ
 
 
 ## Related Claims
-- [Whole-person initiatives often fail to achieve desired outcomes because they operate in fragmented, uncoordinated siloes](whole-person-initiatives-fragmented-siloes-fail.md) — a broader claim this one bears on
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — a broader claim this one bears on
 - [Popular or fad diets restrict food choices and are often energy- and nutrient-deficient](popular-fad-diets-nutrient-deficient.md) — related
 - [Cost, equipment availability, maintenance and faculty training are reported implementation barriers for laparoscopic simulation, especially in resource-constrained settings](laparoscopic-simulation-implementation-barriers.md) — related

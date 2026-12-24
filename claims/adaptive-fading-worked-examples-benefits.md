@@ -63,3 +63,4 @@ One laboratory and one classroom experiment compared individualized (adaptive) f
 - [Adaptive fading of worked examples did not increase time on posttests or tutor time](adaptive-fading-no-extra-time-cost.md) — related
 - [In one circuit-analysis lesson, learners with low prior knowledge did better on same-structure problems with slow fading of worked steps, and learners with high prior knowledge did better with fast fading or none](fading-pace-effect-depends-on-prior-knowledge.md) — related
 - Lab 16 departs from the lab grammar as a scaffold-fading Pygame Hallmark assignment aligned to the AAC&U Problem Solving VALUE Rubric — related
+- [Algebra assignments pairing worked examples with practice problems showed no reliable overall gain over problem-only assignments, with a non-significant trend toward better procedural scores in high-minority classrooms](example-based-assignments-high-minority-classrooms-procedural-gains.md) — related

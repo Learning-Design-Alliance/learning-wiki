@@ -47,7 +47,7 @@ sources:
 # Collaborative Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 120 claims (56 for, 58 mixed, 6 against) · 120 studies (41 causal, 16 associational, 15 review, 15 theoretical, 14 quant-synthesis, 13 qualitative, 6 design), `q1`–`q4` · 27 of 120 report an effect size · 110 claims rest on one study
+> **Evidence** · 121 claims (56 for, 58 mixed, 7 against) · 120 studies (41 causal, 16 associational, 15 review, 15 theoretical, 14 quant-synthesis, 13 qualitative, 6 design), `q1`–`q4` · 27 of 120 report an effect size · 111 claims rest on one study
 
 ## Conditional relationship
 
@@ -222,6 +222,8 @@ Group performance during the task, individual understanding straight after it, d
 - [In a case study, a pair of secondary students working on blended collaborative tasks produced their own positions and reflected on them by comparing their views with those of classmates](../claims/blended-collaborative-activities-promote-authorial-production.md) [+W]
 - [Two teacher candidates observed that partner work kept grades 1–3 students more engaged than groups of three or more](../claims/partner-work-most-successful-primary.md) [+W]
 - [Teachers who chose online collaborative learning gained more on a short knowledge test than teachers who chose simulation-based learning](../claims/ocl-greater-knowledge-gains-than-sbl.md) [+W]
+- [When students shared a computer in pairs, one partner sometimes dominated or the first idea was accepted without discussion, even though the pairs were told to agree on every step](../claims/dyadic-domination-unequal-engagement.md) [-W]
+- [Students using simulation-based learning objects in pairs and alone showed no reliable difference in gains in three of four units, and those working alone gained more in the fourth](../claims/lo-modes-no-significant-difference-three-of-four-units.md) [-W]
 
 ## Related Principles
 - [Peer Discussion](peer-discussion.md) — structured talk is one of the main mechanisms through which collaborative learning produces understanding

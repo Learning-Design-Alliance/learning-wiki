@@ -46,3 +46,4 @@ Narrative review of prior theses in the introduction: the article attributes to 
 
 ## Related Claims
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related
+- [Secondary physics students taught heat energy by guided discovery scored higher on a transfer test about sound and light than those taught by demonstration, and both scored higher than those taught by expository teaching](guided-discovery-most-effective-physics-transfer.md) — related

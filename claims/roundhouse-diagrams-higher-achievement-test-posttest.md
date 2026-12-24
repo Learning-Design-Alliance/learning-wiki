@@ -45,5 +45,4 @@ Quasi-experimental pretest-posttest control-group study in a Diyarbakır high sc
 Problems in the article itself, found on checking this page against it: Prints an effect size of eta squared 0.12 together with d = 0.38; the reported t (2.531, n = 30 and 17) fits eta squared 0.12 but not d = 0.38. i2 was kept on the eta squared and the authors' label "medium".
 
 ## Related Claims
-- [Both groups showed statistically significant pretest-posttest gains on the short-answer questions test](both-groups-gain-short-answer-test.md) — related
 - [Writing poems as a writing-to-learn activity produced significantly higher Force and Motion achievement than conventional instruction in fifth-grade students](writing-poems-improves-force-motion-achievement.md) — a broader claim this one bears on

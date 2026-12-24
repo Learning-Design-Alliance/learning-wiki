@@ -17,7 +17,7 @@ sources:
 # Schools should train teachers to foster students' innate resilience through communication, relationships and protective-factor activities
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the finding that resilience can be fostered by teachers in regular classrooms, the authors recommend that "schools should adopt strategies and train teachers to teach youth about their innate resilience, provide meaningful opportunities for communication among students and with teachers". The recommendation set also includes developing positive student-teacher relationships, promoting positive peer relations through classroom and school activities, fostering academic self-determination, confidence and feelings of competence, and promoting creativity, self-esteem, self-efficacy, internal locus of control, sense of humor, stress coping skills, autonomy and optimism.
@@ -39,7 +39,6 @@ Based on the finding that resilience can be fostered by teachers in regular clas
 
 ## Claims
 
-- [A close bond with at least one caring adult is the most critical protective factor for resilient children](../claims/one-caring-adult-protective-bond.md) [+W]
 
 ## Related Strategies
 

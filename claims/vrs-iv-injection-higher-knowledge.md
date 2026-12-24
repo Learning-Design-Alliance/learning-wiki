@@ -51,3 +51,4 @@ Quasi-experimental nonequivalent control group pretest-post-test study of 40 sen
 - [VRS for IV injection did not significantly improve performance confidence compared with IV arm simulator training](vrs-iv-injection-no-confidence-difference.md) — related
 - [An intravenous injection VR simulator program improved nursing students' knowledge, acceptance, and motivation](ivr-injection-vr-simulator-nursing-knowledge.md) — possibly the same claim (merge candidate)
 - [Head-mounted display VR refresher training significantly improved registered nurses' knowledge of intravenous therapy and subcutaneous injection](hmd-vr-refresher-improved-nurses-procedure-knowledge.md) — related
+- [Nursing students trained in drawing blood on a virtual reality simulator and those trained on a plastic arm showed no reliable difference in performance on real patients](no-significant-difference-traditional-vs-vrs-phlebotomy-metrics.md) — related

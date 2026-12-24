@@ -51,7 +51,6 @@ This is the guide's expert assertion (type e) about why context familiarity matt
 - [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](seductive-details-effect.md) — the general claim this finding bears on, with the studies behind it
 
 - [Vocabulary Instruction Improves Comprehension](vocabulary-instruction-improves-comprehension.md) — the general claim this finding bears on, with the studies behind it
-- [Situated perspective explains Latino students' mathematical meaning-making in bilingual classrooms better than a discontinuity model (review reports Moschkovich, 1996)](situated-perspective-bilingual-math-meaning.md) — related
 - [A WestEd research bulletin reports a curriculum revision that replaced a decorative photograph in a math problem with a problem-relevant sketch, on the developers' view that such photographs distract students](decorative-images-distract-from-math-problems.md) — related
 - [Students with ADHD may experience six characteristic difficulties in introductory physics courses, including distraction, detail-focus, and slower processing of content presented via multiple means](six-adhd-difficulties-introductory-physics.md) — related
 - [Superfluous everyday details in a problem prompt distract ChatGPT-4 and degrade the physics quality of its responses](superfluous-context-degrades-chatgpt4-physics-responses.md) — a narrower finding that bears on this claim

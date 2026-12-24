@@ -1,0 +1,53 @@
+---
+type: claim
+title: "Running simulated students through a fraction tutor exposed an error in a Bayesian Knowledge Tracing implementation and showed that mastery rules differed widely in how much practice they assigned"
+description: "Running simulated students through a fraction tutor exposed an error in a Bayesian Knowledge Tracing implementation and showed that mastery rules differed widely in how much practice they assigned"
+id: simulated-students-evaluate-online-knowledge-tracing
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-09-25
+evidence_strength: moderate
+newest_evidence: 2021
+sources:
+  - id: sim-eval-1
+    resource: "https://eric.ed.gov/?id=ED615518"
+    title: "Zhang, Q., & MacLellan, C. J. (2021). Going Online: A simulated student approach for evaluating knowledge tracing in the context of mastery learning. Proceedings of The 14th International Conference on Educational Data Mining (EDM 2021), 331-337. https://eric.ed.gov/?id=ED615518"
+    author: "Zhang, Q., & MacLellan, C. J."
+    q: 2
+    i: "?"
+    kind: causal
+    rigour: 1
+---
+
+# Running simulated students through a fraction tutor exposed an error in a Bayesian Knowledge Tracing implementation and showed that mastery rules differed widely in how much practice they assigned
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r1` · `q2`
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` Simulated students exposed an error in a widely used Bayesian Knowledge Tracing (BKT) implementation and a weakness of Deep Knowledge Tracing; for the hardest problem type, BKT assigned about 11 to 14 problems and a three-correct-in-a-row rule about 17, out of 80. [→ sim-eval-1](#sim-eval-1)
+
+## Evidence
+
+### sim-eval-1
+
+Zhang, Q., & MacLellan, C. J. (2021). Going Online: A simulated student approach for evaluating knowledge tracing in the context of mastery learning. Proceedings of The 14th International Conference on Educational Data Mining (EDM 2021), 331-337. https://eric.ed.gov/?id=ED615518
+
+`q2 · i? · the article prints no effect size for this finding` · `causal · r1`
+
+Simulation study with 30 Apprentice agents per condition in a fraction arithmetic tutor. Six conditions were compared: random order, three correct in a row (Streak), three BKT settings and Deep Knowledge Tracing. BKT gave the fewest problems overall but sometimes stopped too early: predicted correctness at the end was 73% to 86% on three skills. Streak gave somewhat more practice than needed but behaved reasonably. No human students were tested, so whether the same ranking holds in classrooms is not shown.
+
+> "Our first key finding is that simulated students can successfully evaluate online knowledge tracing models."
+
+## Discussion
+
+
+## Related Claims
+- [BKT is the most efficient knowledge tracing approach overall in simulated online mastery learning, though DKT is more efficient for AS and M problems](bkt-most-efficient-online-mastery-learning.md) — a narrower finding that bears on this claim
+- [In simulated online mastery learning, BKT gave the fewest problems, Streak the second fewest, Random the most, and DKT gave almost as many as Random in one problem type and the least in the other two](problem-counts-by-knowledge-tracing-condition.md) — a narrower finding that bears on this claim
+- [Bayesian Knowledge Tracing learning rates estimated from simulated students correlated about 0.65 with those estimated from human students in fraction arithmetic, but guess and slip rates showed no notable correlation](simulated-data-initializes-bkt-parameters.md) — related
+- [In a preliminary 2×3 controlled lesson study across five backbone LLMs, structured student agents produce more differentiated mastery and misconception traces than a baseline simulator](structured-student-agents-differentiated-mastery-traces.md) — related
+- [In a simulated-student test, a tutor using Deep Knowledge Tracing to decide mastery kept treating skills in multi-step problems as unmastered and assigned nearly every problem of one type](dkt-limitation-multi-step-mastery-learning.md) — related
+- [Standard Bayesian Knowledge Tracing never lets a student's estimated mastery fall below the skill's learn rate, even when every answer is wrong](bkt-mastery-floor-above-learn-rate.md) — a narrower finding that bears on this claim

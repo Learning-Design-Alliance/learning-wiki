@@ -62,7 +62,6 @@ Stated limitation: the pooled state samples were heterogeneous by gender and eth
 
 
 ## Related Claims
-- [The dashboard's cohort view restricts results to students who consistently tested across selected terms, and those outcomes may be positively biased](cohort-view-consistent-testers-positive-bias.md) — related
 - [The authors conclude that MAP reading and mathematics CAT constructs are invariant across five time points in ten states (except Indiana mathematics), though their mathematics tables show strong-invariance CFI drops above 0.01 in most states](map-cat-longitudinal-construct-invariance-ten-states.md) — related
 - [Teacher effects may be heterogeneous across students of differing aptitudes, affecting growth modeling and teacher evaluation](teacher-effect-heterogeneity-across-aptitudes.md) — related
 - [Participant samples in AI trust research skew WEIRD: mostly Western, adult, university-educated participants, limiting external validity](weird-bias-ai-trust-research.md) — related

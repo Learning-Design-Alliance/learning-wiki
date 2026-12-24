@@ -17,7 +17,7 @@ sources:
 # Provide free, widely available, trained tutoring including peer, embedded, and group formats adapted to TYC schedules
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The Guidelines direct departments to provide free tutoring services with maximum availability, varied times and hours, and both in-person and online modalities, because TYC students often hold outside jobs and family responsibilities. Tutors should know course goals, be trained in effective tutoring strategies since "tutors and teaching assistants do not always notice the cues to student difficulties", and ideally have taken the course. Departments should consider Learning Assistants, embedded tutors, and group sessions with facilitation-experienced tutors.
@@ -40,7 +40,6 @@ The Guidelines direct departments to provide free tutoring services with maximum
 
 ## Claims
 
-- [Learning Assistant programs increase student gains in introductory physics and support physics-identity development for the assistants, per research cited in the Guidelines](../claims/learning-assistants-increase-introductory-physics-gains.md) [+W]
 
 ## Related Strategies
 

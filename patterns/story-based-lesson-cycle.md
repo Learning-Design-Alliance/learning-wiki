@@ -14,7 +14,7 @@ grain_size: lesson
 # Story-Based Lesson Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (16 for, 10 mixed, 1 against) · 18 studies (16 causal, 1 quant-synthesis, 1 design), `q1`–`q3` · 4 of 18 report an effect size · 26 claims rest on one study
+> **Evidence** · 28 claims (16 for, 11 mixed, 1 against) · 19 studies (17 causal, 1 quant-synthesis, 1 design), `q1`–`q3` · 5 of 19 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -99,6 +99,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Interviewed ODST students attributed improved comprehension and persistence to multimodal scaffolds and narrative features, while control students described audio-only tasks as fast, monotonous, and discouraging](../claims/odst-interview-perception-themes.md) [~M]
 - [Reading the story produced greater transportation into the discourse than reading the textbook excerpt](../claims/story-greater-transportation-than-textbook.md) [~M]
 - [Preschoolers receiving picture-book read-alouds with visual design and story grammar instruction scored significantly higher on the Story Grammar Composite than BAU peers](../claims/visual-narrative-intervention-sgc-gains.md) [+W] — attached 2026-12-23 from FitzPatrick et al. (2026), which proposed "Three-part before/during/after-reading lesson structure with illustration-focused discussion and student illustration creation"; tests this page's relationship.
+
+## Claims
+
+- [About 28 hours of small-group read-aloud and text discussion improved struggling middle-school readers' knowledge of taught words (d = .78), with no reliable difference detected on comprehension measures](../claims/study1-vocabulary-gain-no-standardized-transfer.md) [~W]
 
 ## Related Patterns
 - [Gagné's 9 Events of Instruction](../patterns/gagnes-9-events-of-instruction.md) is a general sequence of instructional events for any content; this cycle is narrower, with a story as the shared object of every phase.

@@ -31,7 +31,7 @@ A LeapFrog preschool early-reading curriculum using interactive books, multisens
 ### Claims
 - [Ready, Set, Leap!® shows no discernible effects on oral language, print knowledge, phonological processing, early reading/writing, or math in preschoolers](../claims/ready-set-leap-no-discernible-effects-preschool.md) [-W]
 - [Ready, Set, Leap!® has no significant effect on preschool early reading/writing (effect size 0.09)](../claims/ready-set-leap-null-early-reading-writing.md) [-W]
-- [Ready, Set, Leap!® effects do not persist to kindergarten follow-up on oral language, print knowledge, or math measures](../claims/ready-set-leap-null-kindergarten-followup.md) [-W]
+- [No reliable difference was detected between Ready, Set, Leap!® and comparison children on oral language, print knowledge, or math measures at kindergarten follow-up](../claims/ready-set-leap-null-kindergarten-followup.md) [-W]
 - [Ready, Set, Leap!® shows no significant effect on preschool math; the study authors' negative finding was not significant in WWC calculations](../claims/ready-set-leap-null-math.md) [-W]
 - [Ready, Set, Leap!® has no significant effect on preschool oral language (domain average effect size 0.02)](../claims/ready-set-leap-null-oral-language.md) [-W]
 - [Ready, Set, Leap!® has no significant effect on preschool phonological processing (domain average effect size 0.06)](../claims/ready-set-leap-null-phonological-processing.md) [-W]
@@ -76,7 +76,7 @@ Ready, Set, Leap!® is a preschool curriculum focusing on "early reading skills,
 
 - [Ready, Set, Leap!® shows no discernible effects on oral language, print knowledge, phonological processing, early reading/writing, or math in preschoolers](../claims/ready-set-leap-no-discernible-effects-preschool.md) [-W]
 - [Ready, Set, Leap!® has no significant effect on preschool early reading/writing (effect size 0.09)](../claims/ready-set-leap-null-early-reading-writing.md) [-W]
-- [Ready, Set, Leap!® effects do not persist to kindergarten follow-up on oral language, print knowledge, or math measures](../claims/ready-set-leap-null-kindergarten-followup.md) [-W]
+- [No reliable difference was detected between Ready, Set, Leap!® and comparison children on oral language, print knowledge, or math measures at kindergarten follow-up](../claims/ready-set-leap-null-kindergarten-followup.md) [-W]
 - [Ready, Set, Leap!® shows no significant effect on preschool math; the study authors' negative finding was not significant in WWC calculations](../claims/ready-set-leap-null-math.md) [-W]
 - [Ready, Set, Leap!® has no significant effect on preschool oral language (domain average effect size 0.02)](../claims/ready-set-leap-null-oral-language.md) [-W]
 - [Ready, Set, Leap!® has no significant effect on preschool phonological processing (domain average effect size 0.06)](../claims/ready-set-leap-null-phonological-processing.md) [-W]

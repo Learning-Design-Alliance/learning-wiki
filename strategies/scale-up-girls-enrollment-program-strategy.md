@@ -17,7 +17,7 @@ sources:
 # Adopt a girls' enrollment and persistence program across a broader set of schools, with a more rigorous follow-up study
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the GOAL results, the authors recommended that the Liberia Ministry of Education adopt a similar program across a broader set of schools, noting that "individual scholarships to girls are more effective than grants to schools" while strongly caveating that comparison. They also recommend the program as "a good candidate for a more rigorous study to confirm these findings," given the conservative bias in the current estimates.
@@ -40,10 +40,6 @@ Based on the GOAL results, the authors recommended that the Liberia Ministry of 
 
 ## Claims
 
-- [All three GOAL intervention models increased girls' enrollment, completion, and grade promotion in Liberian primary schools](../claims/goal-interventions-increased-girls-outcomes-liberia.md) [+W]
-- [Scholarship effects on girls' outcomes were larger than school-grant effects](../claims/scholarships-larger-effects-than-grants.md) [+W]
-- [Effects on completion and promotion were almost twice as large as effects on enrollment](../claims/persistence-effects-twice-enrollment-effects.md) [+W]
-- [Estimated effects ranged from 8 to more than 75 percent of baseline levels depending on intervention and outcome](../claims/goal-effects-range-8-to-75-percent-baseline.md) [+W]
 
 ## Related Strategies
 - 

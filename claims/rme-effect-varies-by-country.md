@@ -50,6 +50,6 @@ Moderator analysis across six countries of implementation; Indonesia contributed
 - [Geographical location does not significantly moderate the effect of RME on mathematical literacy](geographic-location-no-moderating-effect-rme-literacy.md) — related
 - [Implementing RME has a large positive overall effect on students' mathematical abilities compared to conventional approaches (g = 0.97)](rme-overall-positive-effect-mathematical-ability.md) — related
 - [Effect of MIT-based instruction does not differ significantly across Turkey's geographical regions](mit-effect-homogeneous-geographical-region.md) — related
-- [Students taught with culture-based RME show better character than students taught with conventional mathematics education](rme-culture-based-better-character.md) — related
+- [Students taught with culture-based RME scored higher on a character scale after teaching than conventionally taught students (74.97 against 67.84), with no baseline measure](rme-culture-based-better-character.md) — related
 - [Country of residence is the strongest moderator, explaining 45% of variance, with China, Indonesia and the UK differing significantly](country-moderator-45-percent.md) — related
 - [Average effects of constructivist learning models vary widely between countries, on very few studies each](constructivist-learning-effect-varies-by-country-small-sets.md) — related

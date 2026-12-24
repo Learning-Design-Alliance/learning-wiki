@@ -65,7 +65,7 @@ Randomized controlled trial, Appendix A4.2: diploma receipt was 5.3% for Job Cor
 
 ## Related Claims
 - [Career Academies have potentially positive effects on completing school: about 96% of academy students earned a diploma or GED within 8 years of expected graduation versus about 94% of comparison students (effect size 0.27, not statistically significant but substantively important).](career-academies-potentially-positive-completing-school.md) — related
-- [Job Corps' effect on completing school is larger for older youth (18–24) than for younger youth (16–17)](job-corps-completion-larger-older-youth.md) — related
+- [Job Corps significantly raised school completion for both older youth (18–24, effect size 0.40) and younger youth (16–17, effect size 0.26)](job-corps-completion-larger-older-youth.md) — related
 - [Job Corps has potentially positive effects on completing school: more youth without credentials earned a diploma or GED](job-corps-potentially-positive-completing-school.md) — related
 - [JOBSTART's completion gain came entirely from GED receipt, with a small significant negative effect on earning a high school diploma](jobstart-ged-gain-diploma-negative-effect.md) — related
 - [JOBSTART increased the likelihood that disadvantaged high school dropouts earned a high school diploma or GED certificate within 48 months of random assignment](jobstart-increased-diploma-or-ged-completion.md) — related

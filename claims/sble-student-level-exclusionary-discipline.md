@@ -50,4 +50,4 @@ Meta-analytic synthesis of four student-level studies of SBLE and crime/behavior
 - [SBLE is associated with higher exclusionary discipline rates, with no detectable improvements to school crime or violence](sble-increases-exclusionary-discipline.md) — possibly the same claim (merge candidate)
 - [Student-level analyses find no statistically significant association between SBLE and crime or behavior outcomes, from only four reports](sble-student-level-crime-behavior-null.md) — related
 - [School-based law enforcement use is associated with greater crime and behavior problems in studies using schools as the unit of analysis](sble-associated-greater-school-level-crime-behavior-problems.md) — related
-- [SBLE presence is unrelated to learning outcomes including achievement, proficiency, and attendance](sble-unrelated-learning-outcomes.md) — related
+- [No statistically significant relationship was found between school-based law enforcement and students' achievement, proficiency or attendance](sble-unrelated-learning-outcomes.md) — related

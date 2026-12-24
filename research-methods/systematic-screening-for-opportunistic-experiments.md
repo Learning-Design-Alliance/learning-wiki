@@ -22,7 +22,7 @@ sources:
 # Systematic screening for opportunistic experiments
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The guide recommends that researchers and policymakers "discuss issues to consider when identifying potential opportunistic experiments" before undertaking one, treating candidate screening as a deliberate step rather than an afterthought. Because opportunistic experiments piggyback on planned interventions or policy changes, the feasibility and validity of the resulting randomization depend on how well the opportunity is assessed up front.
@@ -34,7 +34,6 @@ The guide recommends that researchers and policymakers "discuss issues to consid
 - **Opportunistic experiments: RCTs of planned interventions or policy changes with minimal added disruption and cost**: The guide names and defines opportunistic experiments as "type of randomized controlled trial that study the effects of a planned intervention or policy change with minimal added disruption and cost." The framework rests on exploiting naturally occurring planned changes—such as policy shifts or program rollouts—as sources of randomization, so rigorous causal evidence can be obtained without designing a new study from scratch. The guide defines the concept, provides examples, and organizes practice around identifying candidate opportunities and completing the experiments. (Alexandra Resch et al. (2014))
 
 ### Claims
-- [The guide argues opportunistic experiments have potentially low cost while not conducting them has potentially high cost](../claims/opportunistic-experiments-low-cost-high-cost-of-inaction.md) [+W]
 
 ## Related Research Methods
 
@@ -111,7 +110,6 @@ The guide names and defines opportunistic experiments as "type of randomized con
 
 ### Claims
 
-- [The guide argues opportunistic experiments have potentially low cost while not conducting them has potentially high cost](../claims/opportunistic-experiments-low-cost-high-cost-of-inaction.md) [+W]
 
 ## Related Theories
 

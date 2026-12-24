@@ -52,3 +52,4 @@ For the remaining three factors of the acceptance questionnaire, the quasi-exper
 - [Participants who completed VRPST report high technology acceptance across usefulness, ease of use, and behavioral intention](vrpst-high-technology-acceptance.md) — related
 - [Experimental-group students report high agreement on the usefulness, ease of use, and intention to continue using VR-assisted teaching](high-agreement-vr-teaching-questionnaire.md) — related
 - [Students highly accepted the VR anatomy software 3D Organon for learning anatomy, with enjoyment the highest-rated GETAMEL variable (μ = 1.9)](high-acceptance-3d-organon-enjoyment-highest.md) — related
+- [Caribbean university students who often use a wide range of phone features report the highest intention to adopt mobile learning, and those who use few features report the lowest](adoption-intention-ordering-across-user-types.md) — related

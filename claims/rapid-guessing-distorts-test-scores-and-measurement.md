@@ -122,7 +122,6 @@ The article's abstract states the consequence of the opt-out conceptualization: 
 - [Rapid-guessing behavior occurs on only about 1% of item responses in a commercially available low-stakes assessment](rapid-guessing-one-percent-commercial-low-stakes-assessment.md) — a narrower finding that bears on this claim
 - [Rapid guessing can be identified from item-level response time, and its proper interpretation depends on contextual requirements](rapid-guessing-identification-and-context.md) — related
 - [Differing response styles create a construct-irrelevant source of bias that distorts fundamental inferences made from survey data](response-styles-construct-irrelevant-bias.md) — related
-- [Subgroup score differences largely reflect differing opportunities to learn, not inherent group traits](subgroup-differences-reflect-opportunities-to-learn.md) — related
 - [Disengaged responding biases observed scores from achievement tests and surveys in practically and statistically significant ways](disengaged-responding-biases-observed-scores.md) — a broader claim this one bears on
 - [Representational pictures enhance test-taker enjoyment, response certainty, and reduce rapid-guessing behaviour](representational-pictures-affective-metacognitive-benefits.md) — related
 - [Opting out has disadvantages: it can obscure implicit knowledge, enable excessive opting out, and complicate assessment](opting-out-disadvantages-assessment.md) — related
@@ -137,3 +136,5 @@ The article's abstract states the consequence of the opt-out conceptualization: 
 - [The Uncommon Answers Test identifies slightly more than 2% of real test takers as non-serious versus large fractions of simulated random guessers](uat-flags-slightly-over-2-percent-nonserious.md) — related
 - [OLM-based assessment can detect diverse student strategies that distort measurement, an advantage over conventional paper-and-pencil tests](olm-strategy-detection-advantage.md) — a narrower finding that bears on this claim
 - [Simulations of guessing strategies cannot explain the low confidence at low knowledge levels; best fits use approximately 25% guessers](guessing-simulations-cannot-explain-effect.md) — a narrower finding that bears on this claim
+- [In simulation, leaving rapid guesses out of adaptive-test scores removed nearly all the bias they caused, at the cost of larger standard errors](effort-moderated-cat-negligible-bias-simulation.md) — a narrower finding that bears on this claim
+- [On a low-stakes adaptive maths test, scores that left out rapid guesses fitted students' answers better than traditional scores, and the two scores differed more the more a student guessed](effort-moderated-scoring-more-accurate-better-fit.md) — a narrower finding that bears on this claim

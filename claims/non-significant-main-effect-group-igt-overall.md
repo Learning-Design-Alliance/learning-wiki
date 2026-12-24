@@ -47,4 +47,3 @@ The repeated measures ANOVA testing group status as the between-subjects factor 
 ## Related Claims
 - [Four of 10 Control participants achieved overall IGT indices below zero versus none from the PST group](four-control-participants-impaired-igt-none-pst.md) — related
 - [A significant interaction effect was observed between group status and trajectory of score differences across IGT trial blocks](significant-interaction-group-status-igt-trajectory.md) — related
-- [The EmMa course showed no significant effect on early childhood teachers' mathematical content knowledge](emma-no-effect-mck.md) — related

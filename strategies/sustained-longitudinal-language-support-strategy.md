@@ -46,7 +46,7 @@ Because time-limited preschool language gains faded by fourth grade, the article
 - [Early math intervention effects fadeout substantially, with 45% to 79% of original impacts decaying in the first year after end of treatment](../claims/early-math-intervention-fadeout-45-79-percent.md) [+W]
 - [Building Blocks pre-K math impacts faded as control-group children caught up: treatment gains ran about .50 sd faster than controls during the pre-K year but not afterward](../claims/building-blocks-counterfactual-catch-up-fadeout.md) [+W]
 - [Abecedarian children receiving both preschool and school-age intervention surpassed preschool-only peers by one-third of a standard deviation at age 8, with the advantage fading by age 21](../claims/abecedarian-extended-intervention-dosage-effect.md) [+W]
-- [The Building Blocks pre-K implementation showed positive effects on pre-K mathematics (ES=.72) and kindergarten language competencies, with stronger first-grade effects for those with follow-through](../claims/triad-building-blocks-legacy-positive-effects.md) [+W]
+- [The TRIAD Building Blocks pre-K program raised mathematics by the end of pre-K (ES = .72) and, with follow-through, in first grade, but no full-sample effect remained in fourth grade](../claims/triad-building-blocks-legacy-positive-effects.md) [+W]
 
 ## Related Strategies
 

@@ -41,7 +41,7 @@ The article's forward-looking recommendation is that early-intervention effects 
 
 ## Claims
 
-- [The Building Blocks pre-K implementation showed positive effects on pre-K mathematics (ES=.72) and kindergarten language competencies, with stronger first-grade effects for those with follow-through](../claims/triad-building-blocks-legacy-positive-effects.md) [+M]
+- [The TRIAD Building Blocks pre-K program raised mathematics by the end of pre-K (ES = .72) and, with follow-through, in first grade, but no full-sample effect remained in fourth grade](../claims/triad-building-blocks-legacy-positive-effects.md) [+M]
 - [During the treatment period, the TRIAD Follow-Through group outperformed both control and pre-K-only groups by end of first grade, while the pre-K-only group no longer differed from control](../claims/triad-follow-through-value-added-end-of-first-grade.md) [+M]
 - [TRIAD's pre-K and follow-through effects show no persistent impact on the full sample in children's fourth-grade year](../claims/triad-no-persistent-full-sample-impact-fourth-grade.md) [+W]
 - [For African-American children, the FT impact appeared stable at about 0.15 of a standard deviation in fall and spring of fourth grade but was not statistically significant at either time point](../claims/triad-ft-african-american-stable-015-not-significant.md) [+W]

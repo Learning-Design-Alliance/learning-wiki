@@ -48,7 +48,6 @@ Document analysis of pre- and post-test open-ended questionnaire responses from 
 - [All three instructional methods reduced or shifted students' misconceptions about pressure-related topics](all-three-methods-reduced-pressure-misconceptions.md) — related
 - [Students hold specific documented misconceptions about buoyancy, including that gases do not exert a buoyant force](buoyancy-misconception-list-gases.md) — a narrower finding that bears on this claim
 - [Misconceptions about atoms, compounds and mixtures detected at pre-test persisted or re-emerged at post-test in both experimental and control groups](misconceptions-persist-posttest-both-groups.md) — related
-- [Traditional instruction was associated with increases in some air pressure misconceptions](misconceptions-can-increase-in-traditional-instruction.md) — related
 - [Students in computer-based inquiry environments still held misconceptions about force and energy after instruction](persistent-misconceptions-computer-based-ibl.md) — related
 - [Effectiveness of conceptual change in misconceptions was determined to be the same in both groups, with one misconception favouring the control group](conceptual-change-effectiveness-same-both-groups.md) — related
 - [Technology enhanced conceptual change texts produced greater conceptual change about buoyant force than traditional instruction in a small quasi-experiment](tecct-greater-conceptual-change-than-traditional.md) — related

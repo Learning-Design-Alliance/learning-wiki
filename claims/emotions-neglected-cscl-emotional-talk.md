@@ -45,4 +45,3 @@ Narrative literature review by Slakmon and Schwarz drawing on political educatio
 
 
 ## Related Claims
-- [Balanced SEL frameworks cover intrapersonal, interpersonal, and cognitive competencies and mix skills, knowledge, and attitudes](balance-criterion-intrapersonal-interpersonal-cognitive-competencies.md) — related

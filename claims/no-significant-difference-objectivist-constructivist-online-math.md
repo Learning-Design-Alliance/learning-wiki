@@ -46,7 +46,6 @@ ANCOVA with pretest as covariate compared adjusted posttest means of the two int
 
 ## Related Claims
 - [Experimental and control groups did not differ significantly in pre-test science achievement before the intervention](7e-study-pretest-equivalence.md) — related
-- [Grade-7 students taught algebra through Vygotsky's social constructivist approach achieved statistically significantly better posttest outcomes than students taught through traditional one-way teaching](social-constructivist-algebra-posttest-significant.md) — reports the opposite
 - [Both groups were equal on the pre-test before the teaching intervention](equal-pretest-combined-vs-control.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — reports the opposite
 - [The four groups were equivalent in prior science knowledge before the intervention](gpa-study-pretest-equivalence.md) — related

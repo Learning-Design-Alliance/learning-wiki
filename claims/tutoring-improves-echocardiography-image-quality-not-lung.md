@@ -60,3 +60,4 @@ Blinded expert assessment of image quality on a 6-point scale during the same ev
 - [Medical students taught cardiac ultrasound hands-on by student teaching assistants scored higher on a 6-minute practical image-acquisition test than students taught by qualified trainers](peer-taught-cardiac-ultrasound-higher-practical-test-scores.md) — related
 - [AI guidance improved handheld ultrasound acquisition, while unsupervised device provision did not improve proficiency](handheld-ultrasound-ai-guidance-unsupervised-practice.md) — related
 - [Digital-textbook practice produced higher A4C image-interpretation mini-OSCE scores than printed practice in introductory echocardiography](digital-textbook-higher-a4c-mini-osce.md) — related
+- [Studies in a systematic review found that simulator practice improved medical students' heart examination skills, but detected no improvement in lung examination](sbme-cardiac-not-respiratory-auscultation.md) — related

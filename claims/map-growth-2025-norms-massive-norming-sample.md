@@ -47,7 +47,6 @@ The manual's introduction reports the full eligible sampling pool for the 2025 n
 
 ## Related Claims
 - [The 2025 MAP Growth norming sample showed no systematic differences from the U.S. public school target population on selected school-level correlates, with no standardized mean difference reaching the 0.2 threshold](map-growth-2025-norms-sample-representativeness-no-smd-above-02.md) — related
-- [Norming-sample testing volume is concentrated in kindergarten and grade 1, which together account for more than 70% of test events](spanish-foundational-skills-testing-volume-concentration.md) — related
 - [EISA-based MAP Growth testing produced slightly lower fall Mathematics scores but higher winter and spring Mathematics scores than traditional MAP Growth, and equipercentile linking was used to align the two versions for norming](eisa-fall-math-dip-winter-spring-higher-equipercentile-linking.md) — related
 - [The 2025 MAP Growth norms adopted a two-year, two-level piecewise mixed-effects design because two consecutive years of data are sufficient for within-year and adjacent-year growth norms](two-year-piecewise-design-sufficient-for-map-growth-norms.md) — related
 - [The course-specific MAP Growth norms were built from 747,936 test events administered to 342,821 students in Grades 6–12 across 50 states between Fall 2017 and Spring 2019.](map-course-specific-norms-sample-747936-events.md) — related

@@ -14,7 +14,7 @@ grain_size: course
 # Portfolio Assessment Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (16 for, 9 mixed, 4 against) · 17 studies (8 causal, 4 design, 2 theoretical, 1 review, 1 associational, 1 qualitative), `q1`–`q3` · 2 of 17 report an effect size · 29 claims rest on one study
+> **Evidence** · 30 claims (16 for, 10 mixed, 4 against) · 18 studies (8 causal, 4 design, 2 qualitative, 2 theoretical, 1 review, 1 associational), `q1`–`q3` · 2 of 18 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -115,6 +115,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [The portfolio-principles class scored higher on weighted depth of inquiry than both other Knowledge Forum classes](../claims/portfolio-principles-higher-depth-of-inquiry.md) [+M]
 - [Knowledge-building portfolio scores correlated with database participation, explanation quality, and conceptual understanding](../claims/portfolio-scores-correlate-participation-understanding.md) [+M]
 - [Collective portfolio scores explained additional variance in conceptual understanding beyond achievement, participation, and individual inquiry](../claims/collective-portfolio-scores-predict-understanding.md) [+M]
+
+## Claims
+
+- [In one university writing class for international students, most of ten students studied were confused by a reflective learning portfolio despite two days of explanation, and reports of confusion largely stopped only after they had assembled their own midterm portfolio](../claims/participation-appropriates-olr-conceptual-underpinnings.md) [~W]
 
 ## Related Patterns
 - [Constructive Alignment](../patterns/constructive-alignment.md): aligns outcomes, activities and assessment but does not require an accumulating, curated portfolio or a reflective justification.

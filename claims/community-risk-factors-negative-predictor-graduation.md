@@ -47,6 +47,4 @@ Linear regression of graduation rates on the estimated percent of the community 
 ## Related Claims
 - [Unemployment rate is a statistically significant negative linear predictor of 4-year graduation rate across DMV-area counties, with a 1 percentage point unemployment increase associated with a 2 percentage point graduation-rate drop](unemployment-negative-predictor-graduation-rate-dmv.md) — related
 - [Within every student category, freshman GPA, course failures, and absences are strongly related to five-year graduation rates, with large drops per half grade point, per additional course failure, and per absence band](freshman-indicators-predict-graduation-within-disability-categories.md) — related
-- [The first two semester course failures in ninth grade are associated with a 30 percentage point decrease in the probability of graduating](first-two-course-failures-30-point-graduation-decrease.md) — related
-- [Attendance, behavior, and course performance (the ABC indicators) reliably predict which secondary students are at risk of dropping out](abc-early-warning-indicators-predict-dropout.md) — a broader claim this one bears on
 - [Per-pupil spending shows no statistically significant relationship with 4-year graduation rate in the DMV sample](per-pupil-spending-not-significant-graduation-dmv.md) — related

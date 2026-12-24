@@ -22,7 +22,7 @@ sources:
 # Social Emotional Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 94 claims (60 for, 29 mixed, 5 against) · 92 studies (46 causal, 18 quant-synthesis, 18 review, 5 associational, 3 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 38 of 92 report an effect size · 78 claims rest on one study
+> **Evidence** · 109 claims (69 for, 32 mixed, 8 against) · 95 studies (48 causal, 18 quant-synthesis, 18 review, 6 associational, 3 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 38 of 95 report an effect size · 93 claims rest on one study
 
 ## Description and scope
 
@@ -230,6 +230,21 @@ This pattern is scoped to sustained, explicit teaching and reinforcement of name
 - [Implementation fidelity in SEL programs is closely linked to positive program outcomes for teachers and students](../claims/sel-fidelity-linked-outcomes.md) [+W]
 - [Higher school-component dosage is associated with better teacher-reported social skills and lower problem behavior](../claims/tertiary-first-step-dose-response-school-outcomes.md) [+W]
 - [In PATHS schools, moderate rather than low teaching quality went with higher Year 6 English and maths scores, while fidelity to the script and number of lessons did not](../claims/paths-implementation-quality-outcomes.md) [~W]
+- [In grade 3 to 5 classrooms using a social-emotional program, a rise in classroom emotional support was associated with less teacher-reported aggression and fewer conduct problems in spring](../claims/emotional-support-reduces-teacher-reported-aggression.md) [+W]
+- [Students in grades 4 to 7 taught a nine-lesson programme on respecting diverse strengths rose in self-reported self-respect, awareness of others and respect for others, while students in comparison schools declined](../claims/rd-program-increased-self-respect-awareness-of-others-and-respect-for-others.md) [+W]
+- [School test scores rose more with Positive Action than in control schools on Hawai'i's state tests, but no reliable overall difference was detected in Chicago](../claims/positive-action-effects-replicated-across-contexts.md) [~W]
+- [Teacher-recorded problem behavior fell faster over four semesters in Texas charter schools that used the Second Step social-emotional curriculum than in schools of the same system that did not, though it had started higher](../claims/second-step-reduces-problem-behaviors-longitudinal.md) [+W]
+- [No reliable difference in observed positive social behavior or engaged time was detected between classrooms using a classwide social skills program (SSIS-CIP) and control classrooms](../claims/ssis-cip-no-observed-behavior-effects.md) [-W]
+- [A classwide social skills program (SSIS-CIP) improved teacher-rated social skills and engagement more in primary classes that started with lower average ratings](../claims/ssis-cip-class-pretest-moderation.md) [~W]
+- [Fifth graders in schools randomly assigned to Student Success Skills lessons grew faster in teacher-rated assertion than those in control schools, from a lower starting point](../claims/sss-increased-assertion-growth-fifth-grade.md) [+W]
+- [No reliable difference in the growth of teacher-recorded prosocial behavior was detected between Texas charter schools that used the Second Step curriculum and schools of the same system that did not](../claims/second-step-no-effect-prosocial-behavior-growth.md) [-W]
+- [Fifth graders in schools randomly assigned to Student Success Skills lessons had slightly better growth in teacher-rated cooperation than those in control schools](../claims/sss-increased-cooperation-growth-fifth-grade.md) [+W]
+- [A 10-week classwide social skills program (SSIS-CIP) raised teachers' ratings of primary students' academic motivation (.34) and engagement (.29)](../claims/ssis-cip-academic-motivation-engagement-effects.md) [+W]
+- [Student Success Skills lessons produced no reliable difference in fifth graders' growth in self-efficacy, metacognitive activity, self-management, attention or self-control ratings compared with control schools](../claims/sss-no-effect-self-regulation-scales.md) [-W]
+- [Grade averages rose slightly faster over four semesters in Texas charter middle-grade schools that used the Second Step social-emotional curriculum than in schools of the same system that did not](../claims/second-step-improves-gpa-growth.md) [+W]
+- [Teacher-rated disruptive behavior rose over the year in control schools but not in schools randomly assigned to Student Success Skills lessons, a small difference on which the study's own tests disagreed](../claims/sss-prevented-rise-in-disruptive-behavior.md) [~W]
+- [Inclusive classroom teachers who took a six-hour social skills teaching program scored higher on a knowledge test than untrained teachers after training and at follow-up](../claims/sstp-increases-teacher-social-skills-teaching-knowledge.md) [+W]
+- [Fifth graders in schools randomly assigned to Student Success Skills lessons had slightly better growth in teacher-rated classroom engagement than those in control schools](../claims/sss-increased-engagement-growth-fifth-grade.md) [+W]
 
 ## Related Patterns
 - [Cooperative Learning](cooperative-learning.md) — depends on the relationship skills SEL develops; the two patterns are mutually reinforcing when group work carries individual accountability

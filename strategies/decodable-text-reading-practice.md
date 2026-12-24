@@ -13,7 +13,7 @@ generated:
 # Decodable Text Reading Practice
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 14 studies (6 review, 4 causal, 2 quant-synthesis, 2 theoretical), `q1`–`q4` · 3 of 14 report an effect size
+> **Evidence** · 3 claims (2 for, 1 mixed) · 15 studies (7 review, 4 causal, 2 quant-synthesis, 2 theoretical), `q1`–`q4` · 3 of 15 report an effect size
 
 ## Description
 Decodable texts are passages in which the majority of words are restricted to grapheme–phoneme correspondences that have been explicitly taught, plus a small controlled set of irregular high-frequency words. Learners read these texts aloud after receiving phonics instruction, so that every word encountered is one they can sound out rather than guess from pictures, context, or memorization. The practice consolidates letter–sound knowledge into fluent word recognition through repeated successful application.

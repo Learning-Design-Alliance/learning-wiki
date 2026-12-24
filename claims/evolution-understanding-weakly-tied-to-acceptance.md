@@ -51,3 +51,4 @@ Narrative review reporting Nadelson and Sinatra (2010), who compared preservice 
 - [Acceptance of evolution increases with academic tenure, and science majors outscore non-science majors at every level](acceptance-increases-tenure-science-majors.md) — related
 - [Students taught only evolution in high school show higher acceptance of evolution than peers taught creationism](high-school-evolution-only-higher-acceptance.md) — related
 - [Conflict-reducing practices increased acceptance of human evolution but did not significantly change general evolution acceptance in a randomized controlled study](crp-video-increases-human-evolution-acceptance-rct.md) — related
+- [Introductory biology students' self-rated understanding of climate change was only weakly correlated with their measured knowledge of climate science](weak-correlation-self-reported-measured-climate-knowledge.md) — related

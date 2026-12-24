@@ -54,4 +54,4 @@ Problems in the article itself, found on checking this page against it: Experime
 - [Total retrieval spacing improved one-week vocabulary recall while relative schedules were not distinguished](total-retrieval-spacing-beats-massed-but-relative-schedule-not-distinguished.md) — related
 - [Pretesting benefits for paired associates depend on semantic association between pair members, with cued-recall benefits typically not observed for unrelated pairs](semantic-association-moderates-pretesting.md) — related
 - [Cue-integration learning strongly improves recall of a 50-item word list, including cued delayed recall (Experiment 3)](cue-integration-improves-word-list-recall-exp3.md) — related
-- [The testing effect replicates when test/study and study trials are presented in blocked order, ruling out retrieval of other pairs during study trials](testing-effect-replicates-blocked-order.md) — related
+- [The testing effect replicated when test/study and study trials were presented in separate blocks, which made retrieval of other pairs during study trials unlikely](testing-effect-replicates-blocked-order.md) — related

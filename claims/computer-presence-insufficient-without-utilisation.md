@@ -45,3 +45,5 @@ The comparison of 31 schools found no significant difference in mean student sco
 
 
 ## Related Claims
+- [South African high schools given computer labs with drill-and-practice mathematics software at least four years earlier showed no reliable difference in school-leaving mathematics results from schools given them about one year earlier](khanya-computer-access-no-significant-difference-matric-mathematics-scores.md) — possibly the same claim (merge candidate)
+- [Eleven South African high schools showed no reliable change in school-leaving mathematics scores, pass rates or higher-level enrolment from before to after receiving computer labs with mathematics software](khanya-intervention-no-significant-change-mean-student-scores.md) — related

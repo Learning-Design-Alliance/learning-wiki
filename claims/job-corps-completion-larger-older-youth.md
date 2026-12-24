@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Job Corps' effect on completing school is larger for older youth (18–24) than for younger youth (16–17)"
-description: "Job Corps' effect on completing school is larger for older youth (18–24) than for younger youth (16–17)"
+title: "Job Corps significantly raised school completion for both older youth (18–24, effect size 0.40) and younger youth (16–17, effect size 0.26)"
+description: "Job Corps significantly raised school completion for both older youth (18–24, effect size 0.40) and younger youth (16–17, effect size 0.26)"
 id: job-corps-completion-larger-older-youth
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Job Corps' effect on completing school is larger for older youth (18–24) than for younger youth (16–17)
+# Job Corps significantly raised school completion for both older youth (18–24, effect size 0.40) and younger youth (16–17, effect size 0.26)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Among youth without a credential at baseline, the effect on earning a diploma or GED was statistically significant in both age subgroups, with a larger effect for ages 18–24 (0.40, +15) than ages 16–17 (0.26, +10). [→ Job Corps 2008](#job-corps-2008)
+`q3 i2` Among youth without a credential at baseline, the effect on earning a diploma or GED was statistically significant in both age subgroups, with a larger estimate for ages 18–24 (0.40, +15) than ages 16–17 (0.26, +10); the report prints no test of the difference between the age groups. [→ Job Corps 2008](#job-corps-2008)
 
 ## Evidence
 

@@ -74,5 +74,4 @@ The review reports this null finding for neuroanatomy learning, adding that the 
 - [No significant difference in anxiety between HMD VR and desktop VR groups, and both report low anxiety](no-anxiety-difference-between-vr-interfaces.md) — related
 - [VET students using VR with HMDs detected significantly more housing defects than students using a desktop computer](hmd-vr-more-defects-than-desktop-vet.md) — related
 - [Students learning the bisecting angle technique with EMBAT-VR rated the educational medium significantly higher than students learning with textbooks](embat-vr-higher-rated-than-textbook.md) — a narrower finding that bears on this claim
-- [Desktop VR can be more efficient and less uncomfortable than immersive HMD VR, though HMDs enhance perceived control and immersion](dt-vr-greater-efficiency-less-discomfort-than-hmd.md) — related
 - [High-immersion HMD virtual reality shows no outcome advantage over low-immersion desktop delivery for exposure-therapy training targets](hmd-no-advantage-over-desktop-exposure-training.md) — a narrower finding that bears on this claim

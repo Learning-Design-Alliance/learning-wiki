@@ -51,7 +51,7 @@ sources:
 # Inquiry-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 117 claims (68 for, 39 mixed, 10 against) · 133 studies (64 causal, 24 quant-synthesis, 13 review, 13 theoretical, 7 qualitative, 7 design, 5 associational), `q1`–`q4` · 38 of 133 report an effect size · 93 claims rest on one study
+> **Evidence** · 119 claims (69 for, 40 mixed, 10 against) · 135 studies (66 causal, 24 quant-synthesis, 13 review, 13 theoretical, 7 qualitative, 7 design, 5 associational), `q1`–`q4` · 38 of 135 report an effect size · 95 claims rest on one study
 
 ## Conditional relationship
 
@@ -248,6 +248,8 @@ An engaging investigation, an immediate conceptual gain, near transfer, far tran
 - [Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups](../claims/student-centred-methods-outperform-teacher-centred.md) [~W] — a Campbell review also found more student-centred classes ahead (g = 0.44) without testing guided inquiry separately, while in PISA 2015 data from six countries students reporting more frequent inquiry had lower science scores, an association that does not show inquiry lowered them.
 - [After inquiry activities on magnetic poles, more pre-service teachers correctly said a sphere magnet has two poles (58 of 65 three months later, against 28 of 65 before)](../claims/sphere-magnet-creates-cognitive-engagement.md) [~W]
 - [Learners split between strategic inquiry focused on assessment performance and exploratory inquiry valuing discovery and holistic understanding](../claims/exploring-3d-anatomy-strategic-exploratory-inquiry.md) [~W]
+- [Secondary physics students taught heat energy by guided discovery scored higher on a transfer test about sound and light than those taught by demonstration, and both scored higher than those taught by expository teaching](../claims/guided-discovery-most-effective-physics-transfer.md) [+W]
+- [No reliable difference was detected between boys and girls in how much reflective inquiry improved electronics achievement over conventional teaching](../claims/no-treatment-gender-interaction-electronic-works.md) [~W]
 
 ## Related Principles
 

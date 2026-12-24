@@ -66,7 +66,7 @@ sources:
 # Modality Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 44 claims (15 for, 23 mixed, 6 against) · 55 studies (32 causal, 9 review, 7 theoretical, 6 quant-synthesis, 1 associational), `q1`–`q4` · 21 of 55 report an effect size · 26 claims rest on one study
+> **Evidence** · 45 claims (16 for, 23 mixed, 6 against) · 56 studies (32 causal, 10 review, 7 theoretical, 6 quant-synthesis, 1 associational), `q1`–`q4` · 21 of 56 report an effect size · 27 claims rest on one study
 
 ## Conditional relationship
 
@@ -203,6 +203,7 @@ The expectation should weaken if new system-paced comparisons, with comparable l
 - [For a difficult text, the advantage of oral over written explaining on inference questions was statistically mediated by more personal references and then more concepts in the explanations](../claims/serial-mediation-social-presence-comprehensiveness.md) [~W]
 - [Pupils using the audio-and-image (AI) mode significantly outperformed pupils using the audio-image-text (AIT) mode on the music theory post-test](../claims/ai-mode-outperformed-ait-mode-music-theory.md) [~W]
 - [There was no significant difference in music theory post-test scores between pupils using the text-and-image (TI) mode and the audio-image-text (AIT) mode](../claims/ti-vs-ait-no-significant-difference.md) [-W]
+- [In a multimedia history graphic novel, narration without on-screen text went with the highest post-test scores, and no reliable difference in this pattern was detected between surface-approach and deep-approach students](../claims/no-interaction-learning-approach-treatment-mode.md) [+W]
 
 ## Related Principles
 - [Segmenting Principle](segmenting.md)

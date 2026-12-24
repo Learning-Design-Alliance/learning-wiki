@@ -29,7 +29,7 @@ Job Corps is a U.S. federally funded programme that provides economically disadv
 - **Job Corps residential education and vocational training program**: Job Corps is a federally funded education and job training program for economically disadvantaged youth ages 16 to 24, most of whom lack a high school diploma or GED certificate. Its core services — academic instruction, vocational training, and residential living services — are provided through centers, with self-paced, open-entry/open-exit enrollment; the average participant spends about eight months and receives more than 1,000 hours of instruction. Services include remedial reading and math, GED preparation, training for about 10 trades at a typical center, job placement assistance, and, for residents, dormitory housing with counseling, health services, social-skills training, and a biwe (Job Corps (2008))
 
 ### Claims
-- [Job Corps' effect on completing school is larger for older youth (18–24) than for younger youth (16–17)](../claims/job-corps-completion-larger-older-youth.md) [+W]
+- [Job Corps significantly raised school completion for both older youth (18–24, effect size 0.40) and younger youth (16–17, effect size 0.26)](../claims/job-corps-completion-larger-older-youth.md) [+W]
 - [Job Corps' completion effect came entirely from GED receipt, with a small statistically significant negative effect on earning a high school diploma](../claims/job-corps-ged-gain-diploma-decline.md) [~W]
 - [Job Corps substantially increased time spent in education and training relative to the control group during the 48-month follow-up](../claims/job-corps-more-education-training-hours.md) [+W]
 - [Job Corps shows no statistically significant or substantively important effect on years of schooling completed (progressing in school)](../claims/job-corps-no-effect-progressing-school.md) [-W]
@@ -71,7 +71,7 @@ Job Corps is a federally funded education and job training program for economica
 
 ## Claims
 
-- [Job Corps' effect on completing school is larger for older youth (18–24) than for younger youth (16–17)](../claims/job-corps-completion-larger-older-youth.md) [+W]
+- [Job Corps significantly raised school completion for both older youth (18–24, effect size 0.40) and younger youth (16–17, effect size 0.26)](../claims/job-corps-completion-larger-older-youth.md) [+W]
 - [Job Corps' completion effect came entirely from GED receipt, with a small statistically significant negative effect on earning a high school diploma](../claims/job-corps-ged-gain-diploma-decline.md) [~W]
 - [Job Corps substantially increased time spent in education and training relative to the control group during the 48-month follow-up](../claims/job-corps-more-education-training-hours.md) [+W]
 - [Job Corps shows no statistically significant or substantively important effect on years of schooling completed (progressing in school)](../claims/job-corps-no-effect-progressing-school.md) [-W]

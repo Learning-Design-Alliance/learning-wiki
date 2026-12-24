@@ -48,5 +48,4 @@ The essay's own critical assessment, citing Thurstone's 1938 six related intelli
 
 ## Related Claims
 - [Critics of multiple intelligences theory argue that little empirical research has tested whether its intelligences are autonomous faculties](mi-lacks-empirical-theory-testing.md) — related
-- [Gardner holds intelligences are not interchangeable, so one intelligence cannot substitute for another in learning a domain](intelligences-not-interchangeable.md) — related
 - [Stress-adapted children possess hidden talents that educators can take advantage of](hidden-talents-stress-adapted-children.md) — related

@@ -47,7 +47,6 @@ The abstract reports "high levels of marginal reliability and test engagement ac
 
 ## Related Claims
 - [The assessment's engagement feature had a consistently positive impact under both in-person and remote proctoring](engagement-feature-positive-impact-both-proctoring-modes.md) — related
-- [The dashboard primarily focuses on grades 3 through 8 because remote and in-person MAP Growth results are largely comparable for grades 3 and up](grades-3-8-focus-remote-testing-comparability.md) — related
 - [Findings of reliability, engagement, and consistent score trends increase confidence in the quality of remotely administered MAP Growth data in grades 3 and up](remote-map-growth-data-quality-confidence-grades-3-up.md) — a broader claim this one bears on
 - [The grade-level disengagement pattern was not meaningfully different between remote and in-school testing](disengagement-pattern-similar-remote-versus-in-school.md) — related
 - [Remote and in-person fall 2020 MAP Growth tests show comparable psychometric characteristics and indicators of test quality](remote-in-person-map-growth-comparability-fall-2020.md) — a broader claim this one bears on

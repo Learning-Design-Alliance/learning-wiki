@@ -50,6 +50,5 @@ Review-level synthesis in the Results section on teamwork and cooperation, drawi
 - [In school studies, cooperative and peer-learning methods that reward groups on every member's individual learning raised achievement more than methods without such rewards](cooperative-learning-group-rewards-and-individual-accountability.md) — related
 - [Small-group learning improves undergraduate STEM achievement](small-group-learning-improves-stem-achievement.md) — related
 - [Cooperative Learning Improves Achievement](cooperative-learning-improves-achievement.md) — related
-- [Peer competition enhanced motivation in individualist cultures but undermined it in collectivist settings in a large-scale PISA analysis](peer-competition-motivation-individualist-collectivist-pisa.md) — related
 - [Joy was the predominant emotion in compulsory primary education PE, linked to diverse content, cooperative games, absence of competitiveness and cathartic release](joy-predominant-cpe-pe.md) — related
 - [Gamification may backfire when competition or rewards shift attention and motivation away from the learning task](gamification-attention-shift-overjustification-caution.md) — related

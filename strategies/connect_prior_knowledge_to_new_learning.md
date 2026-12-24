@@ -13,7 +13,7 @@ generated:
 # Connect Prior Knowledge to New Learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 1 mixed, 1 against) · 14 studies (6 causal, 4 review, 3 quant-synthesis, 1 theoretical), `q1`–`q4` · 3 of 14 report an effect size
+> **Evidence** · 3 claims (1 for, 1 mixed, 1 against) · 15 studies (6 causal, 5 review, 3 quant-synthesis, 1 theoretical), `q1`–`q4` · 3 of 15 report an effect size
 
 ## Description
 This strategy deliberately surfaces what learners already know and links it to new content before, during, and after instruction. It includes activating prior knowledge through prompts and discussion, using [Analogies](../elements/analogies.md) to map familiar concepts onto unfamiliar ones, and relating new material to learners' experiences and real-world contexts. The goal is meaningful learning: new information is encoded as an elaboration of existing schemas rather than as isolated facts.

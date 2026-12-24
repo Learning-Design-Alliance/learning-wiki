@@ -13,7 +13,7 @@ generated:
 # Proximity
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 12 claims (8 for, 4 mixed) · 21 studies (8 causal, 5 review, 4 quant-synthesis, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 7 of 21 report an effect size · 9 claims rest on one study
+> **Evidence** · 12 claims (8 for, 4 mixed) · 22 studies (8 causal, 6 review, 4 quant-synthesis, 2 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 7 of 22 report an effect size · 9 claims rest on one study
 
 ## Description
 Proximity (spatial contiguity) is the design principle that related pieces of information — a label and the object it names, an explanation and the graphic it describes, feedback and the work it addresses — should be placed near one another rather than separated. When corresponding words and images are integrated, learners do not have to visually search for connections or hold one representation in working memory while locating the other.

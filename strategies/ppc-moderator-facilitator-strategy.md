@@ -17,7 +17,7 @@ sources:
 # Train teachers as non-directive PPC group moderators who leave youth in charge
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article prescribes a specific moderator role: accompany the groups so they run in a regulated and successful manner while leaving the young people in charge of the meeting and its course, so youth attribute subsequent success to themselves. Moderators use questions as the main means of communication, do not analyze themselves, do not work out solutions, avoid direct address and 'I' messages, and formulate a summary highlighting positive and helpful behavior. Facilitators are trained on 2 days with role-play of group meetings, and receive ongoing supervision in which teachers form a supportive group among themselves.
@@ -43,7 +43,6 @@ The article prescribes a specific moderator role: accompany the groups so they r
 
 ## Claims
 
-- [Positive school-based relationships support secondary students' learning and well-being, especially for youth experiencing poverty, trauma, and discrimination](../claims/positive-relationships-support-secondary-learning-wellbeing.md) [+W]
 
 ## Related Strategies
 

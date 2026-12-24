@@ -17,7 +17,7 @@ sources:
 # Refine AI-supported lesson design by clarifying assessment expectations, preserving revisiting access to completed questions, and strengthening icon–diagram visual links
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 Grounded in the convergence of gaze patterns and focus-group reports, the article points to design refinements for the assessment, navigation, and interactive materials: clearer expectations before submitting open-ended responses, exemplar responses, revision opportunities after AI feedback, "preserving previous responses and returning learners to the exact position from which they navigated away", and "clearer visual links between icons and their associated content". The strategy treats gaze analytics plus learner talk as complementary formative usability evidence.
@@ -44,7 +44,6 @@ Grounded in the convergence of gaze patterns and focus-group reports, the articl
 - [Sustained visual attention in the lesson concentrated on assessment elements and the navigation bar, which together accounted for roughly 62% of sustained dwell](../claims/assessment-navigation-sustained-attention-concentration.md) [+W]
 - [Students reported positive perceptions of the interactive materials and AI-generated feedback alongside usability concerns about navigation, icon clarity, and unclear assessment expectations](../claims/focus-group-usability-benefits-concerns.md) [+W]
 - [Learners followed partially shared navigation pathways through the lesson but differed substantially in revisiting and immediate return behavior](../claims/shared-navigation-differing-revisitation.md) [+W]
-- [Slide 28, an interactive diagram, functioned as a recurrent navigation hub with branching to popups and many revisits, and the assessment–navigation-bar AOI pair showed reciprocal switching in all recordings](../claims/slide-28-hub-reciprocal-assessment-navigation.md) [+W]
 - [High school students show individual differences in within-slide gaze allocation breadth and switching frequency when working through the same online lesson](../claims/within-slide-gaze-individual-differences-online-lesson.md) [+W]
 
 ## Related Strategies

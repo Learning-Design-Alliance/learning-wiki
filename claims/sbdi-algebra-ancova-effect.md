@@ -46,4 +46,3 @@ Problems in the article itself, found on checking this page against it: The ANCO
 ## Related Claims
 - [Senior high school students taught algebraic word problems with the Fishbone Diagram Strategy achieved significantly higher adjusted post-test scores than students taught conventionally](fishbone-strategy-higher-algebra-word-problem-achievement.md) — related
 - [The scaffolding-based differentiated instruction group improved fourteen points on the MAT (61 to 75) while the lecture group improved five points (60 to 65)](sbdi-algebra-descriptive-gains.md) — related
-- [Grade-7 students taught algebra through Vygotsky's social constructivist approach achieved statistically significantly better posttest outcomes than students taught through traditional one-way teaching](social-constructivist-algebra-posttest-significant.md) — related

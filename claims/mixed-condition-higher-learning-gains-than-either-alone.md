@@ -3,6 +3,7 @@ type: claim
 title: "In a fractions tutoring study, students who mixed collaborative and individual work had higher learning gains than students who did only one, mainly in 4th grade"
 description: "In a fractions tutoring study, students who mixed collaborative and individual work had higher learning gains than students who did only one, mainly in 4th grade"
 id: mixed-condition-higher-learning-gains-than-either-alone
+aliases: [mixed-condition-advantage-more-pronounced-for-4th-graders]
 status: review
 generated:
   by: "process:wiki-ingest"
@@ -27,7 +28,10 @@ sources:
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
+
 `q3 i1` The mixed condition had significantly higher pretest-to-posttest gains than collaborative-only (r = .16) and individual-only (r = .20), and the advantage was larger for 4th graders than for 5th graders. [→ Olsen 2017](#olsen-2017)
+
+`q2 i?` Learning gains were higher with the mix of collaborative and individual work than with collaborative only (r = .16) or individual only (r = .20), both p < .05. The advantage was larger for fourth than fifth graders (three-way interactions r = .25 and r = .18, both p < .05). [→ Olsen 2017](#olsen-2017)
 
 ## Evidence
 
@@ -41,12 +45,28 @@ HLM analysis of pretest/posttest scores from 307 students across three condition
 
 > "there was a significant difference between collaborative only and mixed, t(297) = -3.12, p < .05, r = .18, and a marginally significant difference between individual only and mixed, t(297) = -1.83, p = .07, r = .11, with mixed condition having higher test scores than the other conditions"
 
+<!-- merged 2026-12-24 from mixed-condition-advantage-more-pronounced-for-4th-graders: that page's entry for this study, which differed from the one above, kept verbatim.
+### Olsen 2017
+
+Olsen, J. K., Rummel, N., & Aleven, V. (2017). Learning Alone or Together? A Combination Can Be Best! The 12th International Conference on Computer Supported Collaborative Learning, Philadelphia, Pennsylvania. https://eric.ed.gov/?id=ED577021
+
+`q2 · i?` · `causal · r2`
+
+The authors call the study quasi-experimental: 18 fourth and fifth grade classes were randomly assigned to the mixed (7 classes), collaborative only (6) or individual only (5) version of a fractions tutor, used for three class periods, and 307 of 382 students were analysed. In the mixed version pairs worked on erroneous examples and students solved tutored problems alone. Scores rose from pretest to posttest across all conditions. Three cautions: the collaborative only group started significantly lower, the analysis did not account for classes, and among fifth graders the collaborative only group had the highest gains, which the authors say may reflect pretest differences. The effect sizes printed are correlations (r), so no impact code is given.
+
+> "For the three way interactions, there were a significant interactions for both the pretest/posttest, grade, and collaborative/mixed conditions, t(301) = 4.57, p < .05, r = .25"
+-->
+
 ## Discussion
 
 
+
 ## Related Claims
+
 - [The combined condition had higher learning gains than individual-only and collaborative-only conditions, but only among 4th grade students](combined-condition-higher-gains-grade-four-restricted.md) — related
 - [Students learning fractions with an AIED system achieved the best outcomes in a condition mixing individual and collaborative work rather than wholly either mode](combined-individual-collaborative-its-best-outcomes.md) — possibly the same claim (merge candidate)
 - [4th and 5th grade students learning fractions with an ITS show significant learning gains in individual, collaborative, and combined conditions](all-conditions-significant-fractions-its-gains.md) — related
 - [Students in the combined condition tended to make fewer errors and request fewer hints over time than students in individual-only or collaborative-only conditions](combined-condition-fewer-errors-and-hints.md) — related
 - [Elementary students using a collaborative ITS and those using it individually show equivalent learning gains on conceptual fraction test items](collaborative-its-equal-conceptual-gains-elementary.md) — related
+- [Students who worked with a partner for part of a fractions tutoring unit reported more interest in it than students who worked only alone, and no reliable difference from those always paired](mixed-condition-higher-situational-interest-than-individual-only.md) — related
+- [Fourth and seventh graders gained more knowledge of water molecules from an illustrated lesson when a tutor read the text to them than when they read it aloud themselves, and no reliable difference in this advantage between grades was detected](tutor-read-advantage-pronounced-younger-children.md) — related

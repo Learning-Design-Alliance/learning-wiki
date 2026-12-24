@@ -55,3 +55,4 @@ The brief follows more than 400,000 students who entered kindergarten in 2021-22
 - [After the pandemic, more students are off-track and further behind grade-level proficiency, deepening challenges for educators](post-covid-more-students-off-track-behind-grade-level.md) — related
 - [Chronically absent preschoolers are much more likely to stay chronically absent, and each successive year of chronic absenteeism compounds risk of low second-grade reading](preschool-absence-predicts-later-chronic-absence-and-reading-risk.md) — related
 - [Attendance in pre-kindergarten and kindergarten is important, and early-grade chronic absenteeism has identifiable risk factors](early-grades-chronic-absenteeism-risk-factors.md) — related
+- [Fewer than half of California kindergarten English learners who started with low English scores were proficient by the end of 5th grade, against nine in ten who started with high scores](proficiency-gains-by-initial-level.md) — related

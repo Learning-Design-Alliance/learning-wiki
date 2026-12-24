@@ -48,9 +48,9 @@ The guide's evidence summary for Recommendation 2 reports "Five randomized contr
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| Baker 2014 | q2 · review · r? | i? | this claim; [A WWC practice guide rests its recommendation to teach academic vocabulary intensively acr](academic-vocabulary-intensive-instruction-strong-evidence.md) (supports); [Structured opportunities to develop written language skills carry only minimal evidence, r](structured-writing-opportunities-minimal-evidence.md) (qualifies) |
-| Practitioner's guide to integrating literacy and science 2025 | q1 · design · r1 | i? | [Integrating literacy and science within authentic real-world experiences can produce great](integrated-literacy-science-greater-learning-than-separate.md) (supports) |
-| Haiwen Chu 2025 | q2 · design · r2 | i? | [Language development functions as a consequence of, not a prerequisite for, deep conceptua](language-consequence-not-prerequisite-math-el.md) (qualifies) |
+| Baker 2014 | q2 · review · r? | i? | this claim; [A WWC practice guide rests its recommendation to teach academic vocabulary intensively acr](academic-vocabulary-intensive-instruction-strong-evidence.md) (supports); Structured opportunities to develop written language skills carry only minimal evidence, r (qualifies) |
+| Practitioner's guide to integrating literacy and science 2025 | q1 · design · r1 | i? | Integrating literacy and science within authentic real-world experiences can produce great (supports) |
+| Haiwen Chu 2025 | q2 · design · r2 | i? | Language development functions as a consequence of, not a prerequisite for, deep conceptua (qualifies) |
 | [Suarez 2013](https://doi.org/10.1063/1.4789738) | q2 · qualitative · r2 | i? | [ELLs attempted academic terminology from prior lessons, with experience mediating their co](experience-mediate-connection-academic-language-vibration.md) (qualifies) |
 <!-- synthesis:end -->
 
@@ -58,13 +58,8 @@ The guide's evidence summary for Recommendation 2 reports "Five randomized contr
 
 
 ## Related Claims
-- [Small-group instructional intervention for students struggling in literacy and English language development is supported by six RCTs at moderate evidence level](small-group-intervention-literacy-eld-moderate-evidence.md) — related
 - [A WWC practice guide rests its recommendation to teach academic vocabulary intensively across several days on six studies meeting WWC standards (five RCTs, one quasi-experiment)](academic-vocabulary-intensive-instruction-strong-evidence.md) — related
-- [Structured opportunities to develop written language skills carry only minimal evidence, resting on two secondary-level studies](structured-writing-opportunities-minimal-evidence.md) — related
-- [Integrating literacy and science within authentic real-world experiences can produce greater learning in both areas than teaching either separately](integrated-literacy-science-greater-learning-than-separate.md) — related
-- [In RAMPUP field trials, English Learners' mathematical language became more monologic, authoritative, and technical within a single 40-minute jigsaw activity](el-language-monologic-authoritative-technical-growth.md) — related
 - [Integrating science and literacy instruction benefits elementary students](integrated-science-literacy-instruction-benefits-elementary.md) — related
 - [ELLs attempted academic terminology from prior lessons, with experience mediating their connection to the concept of vibration](experience-mediate-connection-academic-language-vibration.md) — a narrower finding that bears on this claim
-- [Language development functions as a consequence of, not a prerequisite for, deep conceptual exploration in secondary mathematics for English Learners](language-consequence-not-prerequisite-math-el.md) — related
 - [Integrated literacy and content-area instruction significantly improves comprehension, including on standardized measures (g = 0.40 overall; g = 0.25 standardized)](integrated-instruction-comprehension-g-040.md) — related
 - [Integrated literacy and content-area instruction significantly improves vocabulary in the elementary years (g = 0.91)](integrated-instruction-vocabulary-g-091.md) — related

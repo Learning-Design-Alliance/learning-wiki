@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 199 claims (126 show a difference, 34 mixed, 39 no difference) · 124 studies (71 causal, 18 associational, 15 review, 14 quant-synthesis, 4 design, 2 theoretical), `q1`–`q4` · 39 of 124 report an effect size · 193 claims rest on one study
+> **Evidence** · 197 claims (125 show a difference, 33 mixed, 39 no difference) · 122 studies (72 causal, 18 associational, 14 quant-synthesis, 14 review, 2 design, 2 theoretical), `q1`–`q4` · 40 of 122 report an effect size · 191 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.
@@ -51,7 +51,6 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [Four remedial reading interventions combined improved phonemic decoding, word reading accuracy and fluency, and reading comprehension for third-grade struggling readers one year after the interventions ended, though not on all measures](../claims/four-reading-interventions-improved-third-grade-reading-one-year-later.md) [~W] — instruction changes it
 - [In Gunn (1996), LiPS effects on word accuracy/fluency and phonemic decoding were negative and substantively important but not statistically significant](../claims/gunn-1996-negative-nonsignificant-alphabetics.md) [-W] — instruction changes it
 - [In Spanish, decoding accuracy is typically established earlier, after which rate becomes a more sensitive predictor of passage comprehension](../claims/spanish-transparent-orthography-rate-predictor.md) [+W] — learners who differ on it differ in outcomes
-- [In Spanish, decoding rate rather than decoding accuracy is the better predictor of passage comprehension](../claims/spanish-decoding-rate-better-predictor-than-accuracy.md) [+W] — learners who differ on it differ in outcomes
 - [In Torgesen et al. (2010), LiPS produced statistically significant positive effects on word accuracy/fluency, phonemic decoding, phonological awareness, and spelling versus a basal reading program](../claims/torgesen-2010-positive-alphabetics-effects.md) [+M] — instruction changes it
 - [Interventions combining repeated reading, modeled/assisted reading, and explicit feedback outperformed control groups in English reading fluency for emergent bilinguals](../claims/repeated-reading-modeling-feedback-outperform-control-eb-fluency.md) [+M] — instruction changes it
 - [Lexia Reading shows no discernible effects on reading fluency](../claims/lexia-reading-no-discernible-fluency.md) [-M] — instruction changes it
@@ -69,7 +68,6 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [Spoken–written advantages are larger for second-language and nonfluent first-language readers and for low prior knowledge learners](../claims/reader-fluency-prior-knowledge-moderate-redundancy.md) [+M] — an instructional effect differs with it
 - [Structured repetition gains in fluency depend on repeating the same task](../claims/structured-repetition-fluency-task-specific.md) [~M] — instruction changes it
 - [Two years of multicomponent fluency intervention produced greater word-reading and fluency growth than one year or control, with no comprehension differences](../claims/two-year-fluency-intervention-greater-word-reading-growth.md) [+M] — instruction changes it
-- [Word recognition fluency significantly predicted reading comprehension in grades 1-3, with rate becoming the stronger predictor by third grade](../claims/word-recognition-fluency-predicts-comprehension-grades-1-3.md) [+M] — learners who differ on it differ in outcomes
 - [Young developing readers rely more heavily on semantic and syntactic information for word-level analysis than adult readers, per Schwantes' study](../claims/young-readers-rely-on-semantic-syntactic-context-for-word-analysis.md) [+M] — learners who differ on it differ in outcomes
 - [Better mid-year oral reading fluency predicts lower separation anxiety symptoms at end of first grade](../claims/fluency-predicts-lower-separation-anxiety.md) [+M] — learners who differ on it differ in outcomes
 - [Children with ADHD show lower oral contextual and non-contextual reading fluency than controls despite intact word reading](../claims/adhd-reduced-oral-reading-fluency.md) [+M] — instruction changes it
@@ -230,7 +228,6 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [No treatment effects on oral reading fluency: DIBELS WCPM showed no group differences across all four conditions](../claims/dibels-wcpm-no-group-differences.md) [-W] — measured as an outcome of the instruction studied
 - [Multidimensional programs did not outperform controls on timed nonword reading efficiency (TOWRE NWRE) at 70 hours or one-year follow-up](../claims/multicomponent-no-advantage-timed-nonword-efficiency.md) [-M] — measured as an outcome of the instruction studied
 - [Fluency outcomes showed no significant treatment effects, and apparent effect sizes for sight word efficiency and passage fluency were confounded by pretest group differences](../claims/fluency-outcomes-no-treatment-effects.md) [-W] — measured as an outcome of the instruction studied
-- [People with dyslexia read texts containing infrequent or very long words with more difficulty](../claims/infrequent-long-words-harder-dyslexia.md) [~M] — learners who differ on it differ in outcomes
 - [RAN is more strongly associated with word reading fluency than with accuracy, whereas phonological awareness shows the converse pattern](../claims/ran-fluency-pa-accuracy-task-moderation.md) [+M] — learners who differ on it differ in outcomes
 - [A 15-week Welsh structured literacy intervention significantly improves Welsh word reading efficiency at posttest in bilingual children with poor reading skills (d = 0.21)](../claims/welsh-intervention-improves-welsh-word-reading-posttest.md) [+W] — measured as an outcome of the instruction studied
 - [A reading strategy intervention focusing on sublexical and contextual cues did not improve text or sentence reading fluency in children with comorbid fluency problems](../claims/reading-strategy-intervention-no-reading-fluency-effect.md) [-M] — measured as an outcome of the instruction studied
@@ -239,6 +236,7 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [Errors per minute fell moderately during repeated reading in adolescents with intellectual disability but returned toward baseline on untrained texts](../claims/rr-epm-accuracy-small-or-null-generalization.md) [~W] — measured as an outcome of the instruction studied
 - [Second graders in a class given visual-search training had higher adjusted post-test Arabic reading accuracy than children in business-as-usual classes](../claims/visual-search-training-improved-arabic-reading-accuracy.md) [+M] — measured as an outcome of the instruction studied
 - [Visual-search training did not produce a between-group difference in Arabic reading speed, consistent with no speed–accuracy trade-off being observed](../claims/visual-search-training-reading-speed-no-difference.md) [-M] — measured as an outcome of the instruction studied
+- [An eight-week summer program of matched books and parent-guided reading raised oral reading fluency in lower-achieving Grade 3 and 5 children compared with no program](../claims/summer-parent-book-reading-improves-reading-fluency.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Word Reading Efficiency (TOWRE)** (Torgesen et al., 1999): number of printed words read correctly in 45 seconds.

@@ -65,4 +65,3 @@ Trend analysis of ACT scores for Illinois-tested CPS juniors over roughly a deca
 
 
 ## Related Claims
-- [Chicago Public Schools improved dramatically between 1987 and 2017, with the biggest gains among students of color and low-income students](cps-decades-improvement-equitable-gains.md) — a broader claim this one bears on

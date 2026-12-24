@@ -13,7 +13,7 @@ generated:
 # Whole School Approach to school-based mental health and wellbeing
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 4 studies (2 design, 1 associational, 1 qualitative), `q1`–`q2` · 0 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 associational, 1 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 A school-wide framework for coordinating curriculum, learning, school environment, and family and community partnerships to support K–12 students' mental health, wellbeing, attendance, and academic outcomes.
@@ -24,9 +24,7 @@ A school-wide framework for coordinating curriculum, learning, school environmen
 ### Claims
 
 - [Increases in individual mental health supports, MHC referrals, and attendance counseling are associated with improvements in school-wide average attendance rate](../claims/mhwb-support-increases-attendance-association.md) [+W]
-- [Schools adopting a whole child approach are reported to see improved attendance, engagement, health, and academic performance](../claims/whole-child-approach-improved-outcomes.md) [+W]
 - [Health factors and academic outcomes are linked: meeting nutritional and fitness needs, school-based health centers, and positive school climate are associated with achievement, attendance, and behavior](../claims/health-factors-linked-academic-outcomes.md) [+W]
-- [Profiled New Mexico community schools showed improvement across attendance, graduation, achievement, climate, health access, and family engagement indicators](../claims/nm-community-schools-improved-outcomes-three-sites.md) [+W]
 
 ## Related Products and Programmes
 

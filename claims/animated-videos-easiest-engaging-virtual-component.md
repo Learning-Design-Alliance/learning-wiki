@@ -49,6 +49,6 @@ Teacher interview and survey data from Study 1's Results section: teachers "cons
 ## Related Claims
 - [Teachers reported finding Hero Elementary playlist hands-on activities relatively easy to implement, with lesson planning and hands-on materials supplied and prepped.](hero-elementary-hands-on-activities-easy-implementation-prepped-materials.md) — related
 - [Educators running a virtual science programme adapted its activities to their students' capacities, which the authors suggest gave students greater access to the content](educator-adaptations-greater-access-virtual-content.md) — related
-- [Students were highly engaged in the in-school environment, with engagement increasing over the implementation duration.](hero-elementary-in-school-student-engagement-increased.md) — related
+- [Teachers reported that students were highly engaged with Hero Elementary playlists in school and that engagement increased over the implementation period](hero-elementary-in-school-student-engagement-increased.md) — related
 - [Teachers reported the program was easy to implement and children enjoyed the activities, with modifications made for time, space, darkness, and plant-growth constraints](nico-nor-teacher-implementation-experience.md) — related
 - [64.53% of students recommended incorporating additional resources such as videos or animations to enrich the learning experience](students-recommend-more-resources-videos-animations.md) — related

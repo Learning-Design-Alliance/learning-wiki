@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Joint problem solving distinguishes top- from bottom-quartile Chicago high schools: half of top-quartile teachers describe strong processes plus 13 percent very strong, while bottom-quartile teachers most often describe weak processes (46 percent)"
-description: "Joint problem solving distinguishes top- from bottom-quartile Chicago high schools: half of top-quartile teachers describe strong processes plus 13 percent very strong, while bottom-quartile teachers most often descri..."
+title: "In top-quartile Chicago high schools on a 1997 joint problem solving scale, half of teachers described strong processes and 13 percent very strong, while bottom-quartile teachers most often described weak ones (46 percent)"
+description: "In top-quartile Chicago high schools on a 1997 joint problem solving scale, half of teachers described strong processes and 13 percent very strong, while bottom-quartile teachers most often described weak ones (46 percent)"
 id: joint-problem-solving-quartile-contrast-1997
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Joint problem solving distinguishes top- from bottom-quartile Chicago high schools: half of top-quartile teachers describe strong processes plus 13 percent very strong, while bottom-quartile teachers most often describe weak processes (46 percent)
+# In top-quartile Chicago high schools on a 1997 joint problem solving scale, half of teachers described strong processes and 13 percent very strong, while bottom-quartile teachers most often described weak ones (46 percent)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
@@ -38,7 +38,7 @@ Anthony Bryk, Stuart Luppescu, Diane King Bilcer, Gudelia Lopez, Jenny Nagaoka, 
 
 `q2 · i?` · `associational · r1`
 
-Descriptive quartile comparison from the Joint Problem Solving scale summary, which examines how well teachers talk through and solve problems with one another, including use of faculty meetings for problem solving. No significance test is reported.
+Descriptive quartile comparison from the Joint Problem Solving scale summary, which examines how well teachers talk through and solve problems with one another, including use of faculty meetings for problem solving. No significance test is reported. The quartiles are formed on this same scale, so a gap between them is expected by construction; the figures describe its size.
 
 > "Half of the teachers in the top quartile schools describe strong joint problem solving processes, while an additional 13 percent describe very strong processes. Teachers in the bottom quartile schools, on the other hand, are most likely to describe their joint problem solving as weak (46 percent)."
 
@@ -46,8 +46,6 @@ Descriptive quartile comparison from the Joint Problem Solving scale summary, wh
 
 
 ## Related Claims
-- [In bottom-quartile schools the School Improvement Plan is largely not implemented, with most teachers negative or mixed](bottom-quartile-schools-sip-not-implemented.md) — related
-- [Program coherence varies widely within quartiles: more than half of top-quartile teachers report moderate coherence and 32 percent report little or none, while 44 percent of bottom-quartile teachers report strong or very strong coherence](program-coherence-quartile-contrast-1997.md) — related
 - [Instructional leadership ratings are high even in bottom-quartile Chicago high schools: 85 percent of top-quartile teachers give strong or very strong ratings, and half of bottom-quartile teachers do so as well](instructional-leadership-high-ratings-both-quartiles-1997.md) — related
 - [Teacher-reported trust and influence vary sharply between top- and bottom-quartile schools on leadership measures](teacher-trust-influence-quartile-differences.md) — related
 - [Teacher-principal trust is far more prevalent in top-quartile schools than bottom-quartile schools](teacher-principal-trust-top-vs-bottom-quartile.md) — related

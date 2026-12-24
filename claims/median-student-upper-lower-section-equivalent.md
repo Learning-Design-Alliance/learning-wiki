@@ -46,4 +46,3 @@ Regression discontinuity design exploiting 60 school-specific cutoffs in trackin
 
 ## Related Claims
 - [Students at all levels of the initial achievement distribution benefited from tracking, including those assigned to lower-achieving peers](tracking-benefits-all-quantiles.md) — related
-- [Interest increases in AI-supported learning were concentrated among students in the middle and upper portions of the interest distribution; students with initially low interest showed no reliable change](ai-math-interest-quantile-differences.md) — related

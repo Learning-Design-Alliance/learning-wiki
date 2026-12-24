@@ -46,5 +46,4 @@ Analysis of California identification data (Exhibit E-3, from CASEMIS and CALPAD
 
 
 ## Related Claims
-- [Multilingual learners in California are disproportionately represented in special education, especially in the Specific Learning Disability category](california-ml-overrepresentation-sld.md) — a broader claim this one bears on
 - [Economically disadvantaged, English learner, special education, Black, and Hispanic students were more likely than peers to be ever below benchmark](student-group-early-literacy-disparities.md) — related

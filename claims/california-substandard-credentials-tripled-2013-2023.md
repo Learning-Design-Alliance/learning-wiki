@@ -64,4 +64,3 @@ The report cites a 2021 study (second-hand attribution) on turnover among underp
 
 
 ## Related Claims
-- [Half of all new California teaching credentials issued in 2023 went to teachers on substandard credentials](half-2023-ca-credentials-substandard.md) — possibly the same claim (merge candidate)

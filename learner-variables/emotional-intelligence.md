@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 233 claims (160 show a difference, 43 mixed, 30 no difference) · 145 studies (72 causal, 30 associational, 18 review, 17 quant-synthesis, 4 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 56 of 145 report an effect size · 224 claims rest on one study
+> **Evidence** · 236 claims (161 show a difference, 44 mixed, 31 no difference) · 147 studies (74 causal, 30 associational, 18 review, 17 quant-synthesis, 4 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 57 of 147 report an effect size · 227 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.
@@ -44,7 +44,7 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [Fast Track produced a positive, statistically significant effect on emotional/internal behavior for children at risk of emotional disturbance after one year](../claims/fast-track-positive-emotional-internal-behavior.md) [+M] — instruction changes it
 - [Four-year-olds who miss more preschool score lower on kindergarten readiness measures of math, letter recognition, and social-emotional development, even after controlling for incoming skills](../claims/preschool-absence-lower-kindergarten-readiness-scores.md) [+M] — instruction changes it
 - [Head Start shows no discernible effects on social-emotional development for 3- and 4-year-old children](../claims/head-start-no-discernible-social-emotional-effects.md) [-M] — instruction changes it
-- [In a quasi-experimental study, Too Good for Drugs and Violence produced statistically significant effects on attitudes toward violence, emotional competence, social and resistance skills, and goals and decisionmaking](../claims/tgfdv-quasi-experimental-significant-effects.md) [+M] — instruction changes it
+- [In a quasi-experimental study, Too Good for Drugs and Violence students scored significantly higher than comparison students on attitudes toward violence, emotional competence, and social and resistance skills](../claims/tgfdv-quasi-experimental-significant-effects.md) [+M] — instruction changes it
 - [In a randomized controlled trial, Too Good for Drugs and Violence produced statistically significant gains in perceptions of social and resistance skills and emotional competence](../claims/tgfdv-rct-significant-skill-perceptions.md) [+M] — instruction changes it
 - [LeBlanc and Matson (1995) found a statistically significant positive effect on one social-emotional outcome but insufficient information prevented WWC verification or inclusion in the rating](../claims/leblanc-matson-insufficient-reporting-excluded.md) [+W] — instruction changes it
 - Middle school social-emotional learning skills predict being off-track to graduate high school [+M] — learners who differ on it differ in outcomes
@@ -269,6 +269,9 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [A ten-lesson social and emotional learning program slightly increased how often teachers observed children aged 5–9 expressing anger constructively, compared with control classes](../claims/sel-program-increases-teacher-observed-constructive-anger-expression-ages-5-9-poland.md) [+M] — measured as an outcome of the instruction studied
 - [A ten-lesson social and emotional learning program slightly increased how often teachers observed children aged 5–9 naming their own and others' feelings, compared with control classes](../claims/sel-program-increases-teacher-observed-emotion-recognition-ages-5-9-poland.md) [+M] — measured as an outcome of the instruction studied
 - [Occupational therapy students' self-reported emotional regulation and emotional intelligence were not significantly correlated with their knowledge after an online course](../claims/emotional-regulation-intelligence-unrelated-online-course-knowledge-ot.md) [-M] — learners who differ on it differ in outcomes
+- [Children with autism in schools randomly assigned to a year-long, staff-delivered social programme improved more in emotion recognition, autism symptoms and social skills than those receiving usual services](../claims/schoolmax-superior-to-sau-primary-outcomes.md) [+W] — measured as an outcome of the instruction studied
+- [Emotional intelligence workshops, online or face-to-face, showed no reliable gain in undergraduates' emotional intelligence scores over no workshops](../claims/no-difference-online-versus-face-to-face-ei.md) [-W] — measured as an outcome of the instruction studied
+- [In an exploratory analysis of a school social intervention for children with autism, those with fewer disruptive behaviours at the start gained more in recognising emotions](../claims/externalizing-moderates-cam-c-outcome.md) [~W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

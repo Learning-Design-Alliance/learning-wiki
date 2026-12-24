@@ -53,3 +53,4 @@ Post-intervention regressions from the RCT controlling for autism severity and p
 - [ROOTS effects on mathematics achievement were not detected on first-grade follow-up measures](roots-no-first-grade-follow-up-effect.md) — related
 - [The caregiver-implemented intervention produced no improvement in broad-based expressive language (adjusted mean difference 0.37, P = .88)](caregiver-emt-no-broad-expressive-language-effect.md) — related
 - [FSSP improved children's receptive and expressive language on the PLS-4 relative to waitlist](fssp-improves-preschool-language.md) — reports the opposite
+- [In single-subject studies of children with autism, spoken language taught through structured, discrete-trial teaching showed a higher average generalization score than language taught through naturalistic teaching](contrived-approaches-greater-generalization-pnd.md) — related

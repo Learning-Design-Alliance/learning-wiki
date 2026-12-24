@@ -70,3 +70,4 @@ Same MANCOVA analysis; the article reports the partial eta squared showed teachi
 - [SS1 students taught refractive indices with the culturo-techno-contextual approach significantly outperformed students taught with the lecture method](ctca-outperformed-lecture-refractive-indices.md) — related
 - [No statistically significant gender difference in achievement or anxiety among students taught electrochemistry with CTCA](ctca-no-gender-difference-achievement-anxiety.md) — related
 - [CTCA in face-to-face and blended modes lowered chemistry learning anxiety more than the traditional lecture method](ctca-reduces-chemistry-learning-anxiety.md) — related
+- [Nigerian secondary students whose electrochemistry lectures were supplemented with songs scored slightly higher on a test four weeks later than students whose lectures were supplemented with computer animation](lmm-higher-retention-than-lmc-electrochemistry.md) — related

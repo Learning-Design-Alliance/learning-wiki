@@ -13,7 +13,7 @@ generated:
 # Grow Your Own Illinois program
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 An Illinois state-funded programme that supports community members and prospective high school candidates in becoming certified teachers through scholarships and partnerships among school districts, preparation programmes, and community-based organizations.
@@ -23,7 +23,6 @@ An Illinois state-funded programme that supports community members and prospecti
 
 ### Claims
 
-- [Grow Your Own program graduates remain in teaching longer than typical beginning teachers and teach in high-need schools at high rates](../claims/grow-your-own-graduates-retain-in-high-need-schools.md) [+M] (evidence on GYO programmes generally, not on this one)
 
 ## Related Products and Programmes
 

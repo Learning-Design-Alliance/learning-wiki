@@ -47,4 +47,3 @@ Problems in the article itself, found on checking this page against it: Describe
 ## Related Claims
 - [Critical thinking and emotional education each positively predict college students' ethical judgment (β = 0.22 and 0.25)](ct-ee-main-effects-ethical-judgment.md) — related
 - [Ethical judgment correlates positively with critical thinking (r = 0.38) and emotional education (r = 0.41) and negatively with emotional information tendency (r = −0.23)](ethical-judgment-correlations-ct-ee-eip.md) — related
-- [Attitudes, subjective norms, and perceived behavioral control predict intentions, with multiple correlations averaging .71](tpb-three-predictors-intention-average-r-71.md) — a broader claim this one bears on

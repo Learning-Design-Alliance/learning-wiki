@@ -75,3 +75,4 @@ Chest compression quality measures extracted from the SimPad SkillReporter in th
 - [Intervention teams initiated cardiac compressions 41 seconds faster than Control teams at the end of the first simulation week](cleims-resuscitation-compressions-year3.md) — related
 - [Access to the online ACLS simulator did not significantly reduce time to initiate chest compressions in the Mega Code](online-acls-simulator-no-compression-time-effect.md) — related
 - [Chest compression rate adequacy and compression fraction improved from the first to the second scenario independent of iMuVi use](inter-scenario-gains-compression-rate-fraction-independent-of-imuvi.md) — related
+- [Teams of residents trained by rapid cycle deliberate practice paused compressions for less time than teams trained by immersive simulation, with no reliable difference detected in eight other timed resuscitation actions](rcdp-other-timed-acls-metrics-null.md) — related

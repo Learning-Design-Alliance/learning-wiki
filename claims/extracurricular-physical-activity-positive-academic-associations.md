@@ -46,7 +46,6 @@ Review synthesis of 19 extracurricular physical activity studies (nine on inters
 
 ## Related Claims
 - [Baseline extracurricular physical activity significantly and positively predicts academic performance one year later among adolescents with high BMI](extracurricular-physical-activity-predicts-academic-performance-high-bmi.md) — a narrower finding that bears on this claim
-- [Low attendance is linked with lower academic skills, grades, and high school graduation, and high attendance with higher ones](attendance-linked-academic-skills-grades-graduation.md) — related
 - [Minimal-intensity physical activity such as walking is positively associated with teacher-reported academic performance scores among Shanghai fifth-graders](minimal-intensity-activity-positive-teacher-reported-aps.md) — related
 - [Distinct behavioral problems uniquely mediate the link between ACEs and high school dropout](distinct-behavioral-problems-uniquely-mediate-aces-dropout.md) — related
 - [Across 50 studies, slightly more than half of associations between school-based physical activity and academic performance were positive, 48% were not significant, and 1.5% were negative](school-physical-activity-academic-associations-majority-positive.md) — related

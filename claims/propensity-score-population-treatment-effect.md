@@ -74,3 +74,4 @@ Analysis of propensity score logit distributions (Figure 3) shows the remaining 
 - [Propensity score matching on respondent characteristics shows significantly different mean outcomes between trained and untrained groups, mitigating selection bias](psm-mitigates-selection-bias.md) — related
 - [Restricting analysis to students without performance-avoidance behavior shows earlier studies underestimated the population's transfer ability](earlier-studies-underestimated-transfer-ability.md) — related
 - [Posttest ability scores of module students were significantly higher than those of same-district high school pilot students and of college students](genetics-posttest-exceeds-pilot-scores.md) — related
+- [Grade averages rose slightly faster over four semesters in Texas charter middle-grade schools that used the Second Step social-emotional curriculum than in schools of the same system that did not](second-step-improves-gpa-growth.md) — related

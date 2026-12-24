@@ -37,7 +37,7 @@ King, G., & Jensen, N. (2020). Looking Back: How Prior-Year Attendance Impacts S
 
 `q3 · i1` · `associational · r2`
 
-Same fixed-effects models as the chronic-absence analysis, with HA defined as 5-9.9% of days absent (9-17 days of a 180-day year). Cohen's d effect sizes were ".14 and .22 SDs lower" in math and significant across grade levels; reading effects were smaller.
+Same fixed-effects models as the chronic-absence analysis, with HA defined as 5-9.9% of days absent (9-17 days of a 180-day year). Cohen's d effect sizes were ".14 and .22 SDs lower" in math and significant across grade levels; reading effects were smaller. Table 4 prints math effect sizes from 0.08 to 0.20.
 
 > "HA students started the subsequent school year at an achievement level between .14 and .22 SDs lower than NA students in math. These effects are all negative and significant across grade levels."
 
@@ -45,11 +45,10 @@ Same fixed-effects models as the chronic-absence analysis, with HA defined as 5-
 
 ## Related Claims
 
-- [Low attendance is linked with lower academic skills, grades, and high school graduation, and high attendance with higher ones](attendance-linked-academic-skills-grades-graduation.md) — the general claim this finding bears on, with the studies behind it
 - [Descriptively, prior-year chronically absent students achieved over half a standard deviation below their peers at the start of the following year](descriptive-half-sd-chronic-absent-gap.md) — related
 - [Even moderately absent students (0.1-4.9% of days) start the following year at significantly lower mathematics achievement (.07 to .15 SDs) than no-absence peers](moderate-absence-significant-starting-deficit.md) — related
 - [Students chronically absent (10%+) in the prior year start the following school year 0.22 to 0.47 SDs lower in mathematics than peers with no prior-year absences](prior-year-chronic-absence-lower-fall-math-achievement.md) — related
 - [Each single prior-year absence is associated with a .010 to .016 SD decrease in fall mathematics starting achievement the following year](single-absence-cumulative-fall-math-decline.md) — related
-- [Prior-year absence effects on starting achievement are much smaller in reading than mathematics and non-significant in most grade levels](reading-effects-smaller-nonsignificant-most-grades.md) — related
+- [Prior-year absence was linked to lower fall reading scores less strongly than to mathematics; the gap was significant in one of seven grades for chronically absent students and in six of seven for highly absent students](reading-effects-smaller-nonsignificant-most-grades.md) — related
 - [Consistently moderate authorised absences, never exceeding the 10% chronic-absence threshold, still significantly depress GCSE achievement](moderate-authorised-absences-below-chronic-threshold-harm-achievement.md) — related
 - [The relationship between student absences and achievement is approximately linear, with no discontinuity at the 18-absence chronic-absence threshold](absence-achievement-relationship-approximately-linear.md) — related

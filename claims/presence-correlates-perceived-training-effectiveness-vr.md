@@ -52,3 +52,4 @@ Cross-sectional one-group pretest-posttest study of 18 emergency physicians usin
 - [Perceived interaction control, VR visual reality, immersive learning, and motivation show substantial positive correlations, the highest between interaction control and VR visual reality](substantial-correlations-immersion-motivation-factors.md) — related
 - [Immersive presence and perceived cultural authenticity correlate with knowledge and attitude gains in VR participants](presence-authenticity-correlate-outcomes.md) — related
 - [Trainees who see VR leadership scenarios as more relevant also tend to see the training as more useful](vr-leadership-training-perceived-usefulness-correlates-with-scenario-relevance.md) — related
+- [In a review of 78 virtual reality studies, higher social presence tended to go with better learning outcomes and team performance, but could distract or add social pressure in large multi-user settings](social-presence-learning-outcomes-mixed.md) — related

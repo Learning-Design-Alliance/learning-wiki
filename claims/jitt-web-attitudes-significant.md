@@ -48,3 +48,4 @@ Problems in the article itself, found on checking this page against it: The betw
 - [The experimental group showed significantly more positive attitudes towards learning English than the control group on the post-test attitude scale](e-mind-maps-attitude-posttest-advantage.md) — related
 - [Vocational students taught with JiTT through web technologies scored higher in writing than a conventionally taught class, but they had also scored higher at the start](jitt-web-writing-ability-significant.md) — related
 - [The project-based learning group’s post-test attitudes towards English were significantly higher than the control group’s](pbl-post-test-attitude-exceeds-control.md) — related
+- [Kenyan secondary students taught atomic structure and the periodic table for four weeks with computer-based programmed instruction reported more positive attitudes than classes taught conventionally](pi-higher-posttest-attitude-sapt.md) — a narrower finding that bears on this claim

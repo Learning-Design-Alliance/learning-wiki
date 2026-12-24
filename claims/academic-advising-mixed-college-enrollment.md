@@ -37,7 +37,7 @@ Tierney, W. G., Bailey, T., Constantine, J., Finkelstein, N., & Hurd, N. F. (200
 
 `q3 · i?` · `review · r3`
 
-Review of academic advising studies for Recommendation 1 covering EXCEL, Talent Search, Middle College High School, Sponsor-a-Scholar, Upward Bound, and QOP. The footnote names Talent Search and Sponsor-a-Scholar as the two with positive enrollment impacts.
+Review of academic advising studies for Recommendation 1 covering EXCEL, Talent Search, Middle College High School, Sponsor-a-Scholar, Upward Bound, and QOP. The footnote names Talent Search and Sponsor-a-Scholar as the two with positive enrollment impacts. The guide says the impact of advising "could not be isolated from other program components".
 
 > "Two of these programs27 had a positive impact on college enrollment, whereas the other four programs 28 had no impact."
 

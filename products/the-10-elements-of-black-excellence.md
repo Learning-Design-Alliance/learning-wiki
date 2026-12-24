@@ -19,7 +19,7 @@ sources:
 # The 10 Elements of Black Excellence
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A community-informed framework developed by LBUSD's Center to organize its foundation, aims, and practical approaches for advancing Black excellence.
@@ -29,7 +29,6 @@ A community-informed framework developed by LBUSD's Center to organize its found
 - **The 10 Elements of Black Excellence as an organizing design pattern**: The brief organizes the Center's foundation around 10 Elements of Black Excellence: Empowering Genius, Overcoming Systemic Barriers, Embracing Black Identity, Liberating Greatness, Elevating Intergenerational Wisdom, Promoting Advocacy and Awareness, Centering Health and Well-Being, Uplifting the Community, Encouraging Authenticity, and Cultivating Beauty and Joy. Each element emerged from recurring themes in community listening sessions and is elaborated with community quotes, a collective definition, Center aims, and practical approaches. The brief notes "These elements were identified and named based on the expressed envisioning of representative voices of LBUSD's Black Community" and tha (Powell (2024))
 
 ### Claims
-- [The 10 Elements of Black Student Excellence emerged from qualitative analysis of listening sessions with more than 314 Black students, families, teachers, and community members](../claims/ten-elements-from-314-listening-sessions.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -65,7 +64,6 @@ The brief organizes the Center's foundation around 10 Elements of Black Excellen
 - Belonging, cultural pride, advocacy, well-being, and academic excellence
 
 ### Claims
-- [Ten Elements From 314 Listening Sessions](../claims/ten-elements-from-314-listening-sessions.md) [+M]
 
 ## Related Designs
 - 

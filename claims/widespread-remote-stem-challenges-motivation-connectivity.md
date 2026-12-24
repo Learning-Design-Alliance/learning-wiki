@@ -91,3 +91,5 @@ Same survey's technology-access items; 96% of students used home internet access
 - [Technical issues were among the most common barriers to remote facilitation, and technical problems declined after the first session](technical-issues-barrier-remote-facilitation.md) — related
 - [Digital NCD education faces implementation challenges including time constraints, outdated hardware, connectivity limits and low uptake](digital-hpe-implementation-challenges.md) — related
 - [TSCL implementation faced connectivity barriers, data access problems and uneven online participation, though most learners wanted continued exposure](tscl-connectivity-barriers.md) — related
+- [In spring 2020, 45% of surveyed US undergraduates whose STEM course moved online called staying motivated a major problem, about double any other non-technology challenge](covid-stem-motivation-top-challenge.md) — a narrower finding that bears on this claim
+- [College students whose in-person courses moved online in spring 2020 blamed problems more often on the unplanned move (45%) than on inherent limits of online learning (37%)](problems-attributed-unplanned-move-not-online-learning.md) — related

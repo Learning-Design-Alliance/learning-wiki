@@ -49,7 +49,6 @@ ANCOVA on the 30-student experimental group with pre-test as covariate; Levene's
 - [The game-based learning approach showed no significant gender differences in nutrition knowledge, attitudes, or food and drink habits](no-gender-differences-game-based-nutrition.md) — a narrower finding that bears on this claim
 - [Posttest achievement under jigsaw instruction did not differ significantly by gender](no-gender-difference-posttest-jigsaw.md) — related
 - [CT self-efficacy gains varied by gender, grade, and prior Minecraft experience, with significant increases for female students, Grade 8 students, and students with limited Minecraft experience](gbl-ct-self-efficacy-moderators.md) — related
-- [Post-instruction gains held across gender subgroups (male and female)](remedial-instruction-gains-by-gender.md) — related
 - [No significant gender difference in mastering thanking under explicit instruction: the second null hypothesis was retained](no-gender-difference-explicit-thanking-instruction.md) — related
 - [No significant difference in vocabulary achievement between male and female young learners learning vocabulary through games](no-gender-difference-game-based-vocabulary-learning.md) — a narrower finding that bears on this claim
 - [Female EFL learners attain significantly higher reading comprehension scores than male learners under question-generation strategy](female-efl-learners-outperform-males-reading-comprehension.md) — related

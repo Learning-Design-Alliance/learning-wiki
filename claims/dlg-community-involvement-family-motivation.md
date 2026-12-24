@@ -55,4 +55,3 @@ In the Mexican primary school case, "In the DLG, families participated with stud
 - [Parent Involvement Improves Early Reading](parent-involvement-improves-early-reading.md) — related
 - [Inclusive, family-focused co-curricular events deepened relationships between educators and parents](family-focused-co-curricular-events-relationships.md) — related
 - [DLG participation is associated with increased self-esteem across primary, special, and adult education](dlg-increase-self-esteem.md) — related
-- [Family engagement is connected to stronger social-emotional development, higher attendance, and better academic outcomes](family-engagement-linked-better-outcomes.md) — a broader claim this one bears on

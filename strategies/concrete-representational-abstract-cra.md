@@ -13,7 +13,7 @@ generated:
 # Concrete-Representational-Abstract (CRA)
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (4 for, 2 mixed, 1 against) · 28 studies (13 causal, 8 review, 6 quant-synthesis, 1 theoretical), `q1`–`q4` · 7 of 28 report an effect size
+> **Evidence** · 7 claims (4 for, 2 mixed, 1 against) · 29 studies (13 causal, 9 review, 6 quant-synthesis, 1 theoretical), `q1`–`q4` · 7 of 29 report an effect size
 
 ## Description
 CRA is an instructional approach that uses concrete materials, visual representations, and abstract symbols to teach math concepts. Learners first manipulate concrete objects to understand a concept, then draw pictures representing the objects, and finally use abstract numbers and symbols. As instructors move through the sequence, abstract symbols should be used *in conjunction with* concrete materials and drawings — not after them — to promote association between symbolic notation and the underlying quantities. The approach descends from Bruner's enactive–iconic–symbolic sequence and is a staple of special education mathematics instruction.

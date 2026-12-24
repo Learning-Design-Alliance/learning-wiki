@@ -31,7 +31,7 @@ sources:
 # Community-Based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 34 claims (23 for, 11 mixed) · 40 studies (15 causal, 6 associational, 6 qualitative, 5 review, 4 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 8 of 40 report an effect size · 28 claims rest on one study
+> **Evidence** · 35 claims (23 for, 12 mixed) · 40 studies (15 causal, 6 associational, 6 qualitative, 5 review, 4 quant-synthesis, 2 design, 2 theoretical), `q1`–`q4` · 8 of 40 report an effect size · 29 claims rest on one study
 
 ## Conditional relationship
 
@@ -145,6 +145,7 @@ Civic attitudes, self-reported self-efficacy, the quality of reflection, content
 - [Dental students' self-rated understanding of oral health and willingness to practise it were higher after a service learning programme](../claims/service-learning-improves-attitudes-willingness.md) [+W]
 - [Service learning participation is associated with improved dental knowledge scores in fourth-year dental students](../claims/service-learning-improves-dental-knowledge-scores.md) [+W]
 - [Pharmacy students who ran a breast cancer awareness campaign said in focus groups that they applied what they learned to their own health habits and to further outreach](../claims/pharmacy-students-behavioural-application-and-outreach.md) [+W]
+- [In one university's community-based learning courses, students' self-reported civic competence was associated with exploring diversity and with a syllabus that clearly connected the service work to course content](../claims/discussion-common-race-political-topics-underused.md) [~W]
 
 ## Related Principles
 - [Communities of Practice](communities-of-practice.md) — emphasizes learning through increasing participation in a practice community

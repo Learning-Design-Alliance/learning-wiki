@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The testing effect replicates when test/study and study trials are presented in blocked order, ruling out retrieval of other pairs during study trials
-description: The testing effect replicates when test/study and study trials are presented in blocked order, ruling out retrieval of other pairs during study trials
+title: "The testing effect replicated when test/study and study trials were presented in separate blocks, which made retrieval of other pairs during study trials unlikely"
+description: "The testing effect replicated when test/study and study trials were presented in separate blocks, which made retrieval of other pairs during study trials unlikely"
 id: testing-effect-replicates-blocked-order
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The testing effect replicates when test/study and study trials are presented in blocked order, ruling out retrieval of other pairs during study trials
+# The testing effect replicated when test/study and study trials were presented in separate blocks, which made retrieval of other pairs during study trials unlikely
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

@@ -55,3 +55,6 @@ Multi-site cluster randomized trial in 39 classrooms (20 SSIS-CIP, 19 control) i
 - [PTR-YC increases preschool children's social skills more than business-as-usual, as measured by the SSIS social skills subscale](ptr-yc-increases-ssis-social-skills-vs-bau.md) — related
 - [PTR-YC reduces preschool children's directly observed challenging behavior more than business-as-usual](ptr-yc-reduces-observed-challenging-behavior-vs-bau.md) — related
 - [PATHS showed no statistically significant primary effects on child-rated SSIS social skills or teacher-rated pro-social behavior](paths-no-primary-effects-child-rated-sec.md) — related
+- [A 10-week classwide social skills program (SSIS-CIP) raised teachers' ratings of primary students' academic motivation (.34) and engagement (.29)](ssis-cip-academic-motivation-engagement-effects.md) — related
+- [A classwide social skills program (SSIS-CIP) improved teacher-rated social skills and engagement more in primary classes that started with lower average ratings](ssis-cip-class-pretest-moderation.md) — possibly the same claim (merge candidate)
+- [No reliable difference in observed positive social behavior or engaged time was detected between classrooms using a classwide social skills program (SSIS-CIP) and control classrooms](ssis-cip-no-observed-behavior-effects.md) — related

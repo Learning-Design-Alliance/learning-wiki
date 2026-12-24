@@ -13,7 +13,7 @@ generated:
 # Self Affirmation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 24 claims (10 for, 12 mixed, 2 against) · 20 studies (10 causal, 3 review, 3 design, 2 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4` · 6 of 20 report an effect size · 20 claims rest on one study
+> **Evidence** · 27 claims (11 for, 12 mixed, 4 against) · 21 studies (11 causal, 3 review, 3 design, 2 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4` · 6 of 21 report an effect size · 23 claims rest on one study
 
 ## Conditional relationship
 
@@ -135,6 +135,9 @@ Grades in the targeted course, overall GPA, persistence, test anxiety and long-t
 - [In the first of two cohorts, African American and Hispanic students assigned to self-affirmation writing in grade 7 earned slightly higher grade 8 grades (d=0.152)](../claims/cohort-1-grade8-persistent-benefit.md) [+W]
 - [The article found no evidence of greater benefits for potentially threatened students or differential effectiveness by prior academic performance in cohort 2.](../claims/no-differential-benefit-threatened-or-prior-achievement.md) [-W]
 - [The article found no evidence that theorized moderators of self-affirmation effects (implementation, individual, or social-context differences) explained the difference between cohorts.](../claims/moderators-cannot-explain-difference.md) [~W]
+- [Hispanic seventh graders scored lower in reading and mathematics in the comparison group, but not among students randomly assigned to brief self-affirmation writing](../claims/self-affirmation-erased-hispanic-test-score-gap.md) [+W]
+- [Self-affirmation writing showed no detectable reduction in the Black-White test score gap among seventh graders in a district-wide randomised trial](../claims/self-affirmation-no-black-white-gap-reduction.md) [-W]
+- [Brief self-affirmation writing produced no detectable average gain in seventh graders' state test scores in a district-wide randomised trial](../claims/self-affirmation-no-overall-test-score-effect.md) [-W]
 
 ## Related Principles
 - [Check-ins](check-ins.md) — low-stakes affective touchpoints that, like affirmation, surface and regulate learner emotional states before demanding tasks

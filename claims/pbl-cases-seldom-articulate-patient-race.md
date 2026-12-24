@@ -45,4 +45,3 @@ The review cites MacLeod's analysis of a second-year PBL medical curriculum; the
 
 
 ## Related Claims
-- [Race is influential but not determinative in school change: it slows and complicates reform without dictating outcomes](race-influential-not-determinative.md) — related

@@ -46,7 +46,7 @@ Analysis of the annual Kansas MTSS School Survey (Table 1 and Figure 1) shows sc
 
 
 ## Related Claims
-- [Kansas schools moved from exploration to initial implementation of MTSS between 2012 and 2014, while full implementation stayed near 8%](kansas-mtss-schools-advance-implementation-stages.md) — a narrower finding that bears on this claim
+- [Among responding Kansas schools, the share at initial implementation of MTSS rose from 32.8% in 2012 to 72.4% in 2014, while full implementation was 6.1% in 2012 and 8.3% in 2014](kansas-mtss-schools-advance-implementation-stages.md) — a narrower finding that bears on this claim
 - [Schools with formal fidelity-monitoring processes achieved stronger MTSS implementation, and full implementers share leadership, professional development, and integration characteristics](kansas-mtss-fidelity-monitoring-stronger-implementation.md) — related
 - [Schools implementing MTSS demonstrate the framework's hallmarks, including stronger collaboration, data use, and aligned improvement initiatives](kansas-mtss-strong-implementation-hallmarks.md) — related
 - [Data-based decision making is the least-met full-implementation criterion while universal screening is the most-met](kansas-mtss-data-decision-making-least-met-criterion.md) — related

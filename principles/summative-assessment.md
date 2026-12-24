@@ -20,7 +20,7 @@ sources:
 # Summative Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 77 claims (18 for, 47 mixed, 12 against) · 75 studies (21 associational, 16 causal, 15 theoretical, 8 review, 7 qualitative, 5 quant-synthesis, 3 design), `q1`–`q4` · 9 of 75 report an effect size · 70 claims rest on one study
+> **Evidence** · 78 claims (18 for, 48 mixed, 12 against) · 76 studies (21 associational, 16 causal, 15 theoretical, 8 review, 8 qualitative, 5 quant-synthesis, 3 design), `q1`–`q4` · 9 of 76 report an effect size · 71 claims rest on one study
 
 ## Conditional relationship
 
@@ -170,6 +170,7 @@ A summative score at the end of a course, retention months later, transfer to a 
 - [Global rating scales discriminate between performance levels without a ceiling effect, making them useful for high-stakes summative assessment of advanced residents](../claims/global-rating-scales-summative-advanced-residents.md) [~W]
 - [Exploratory theme-level analyses found performance differences between exam formats varied by curricular content area](../claims/theme-dependent-performance-variation.md) [~W]
 - [In one small radiation oncology cohort, end-of-rotation OSCE scores correlated moderately with workplace-based plan-review (FCB-CHOPS, r = 0.61) and mini-CEX (r = 0.48) scores](../claims/osce-correlates-fcb-chops-mini-cex.md) [~W]
+- [When high-stakes exams did not change along with a communicative English curriculum, teachers reported teaching towards the exams instead](../claims/macro-testing-policy-misalignment-hinders-adoption.md) [~W]
 
 ## Related Principles
 - [Formative Assessment](formative-assessment.md)

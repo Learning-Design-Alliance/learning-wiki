@@ -48,6 +48,5 @@ Interview study across 7 CPS schools found "Teachers repeatedly lamented that th
 - [Colleagues were the most cited influential resource supporting instructional improvement efforts across seven Chicago schools](colleagues-most-cited-resource-instructional-improvement.md) — related
 - [Schools with stronger Instructional Improvement Support Systems supported teacher improvement regardless of whether efforts originated from evaluation data or elsewhere](stronger-iiss-supports-improvement-regardless-of-origin.md) — related
 - [Wiles and Bondi argue that a standing committee structure can sustain middle school change despite personnel turnover](committee-structure-sustains-change-despite-turnover.md) — related
-- [CPS currently lacks internal capacity to conduct substantial research, evaluation, or systematic use of data to improve teaching and learning](cps-lacks-capacity-to-use-data-for-improvement.md) — related
 - [A commentary argues that low-income US communities often have the schools that focus most on testing and have the fewest resources for interest-driven activities](low-income-schools-test-prep-crowds-out-interest-activities.md) — related
 - [Between 2020–21 and 2021–22, 15.1% of U.S. public school teachers moved schools or left the profession, and turnover is now about 20% higher than in 1992](us-teacher-turnover-15-percent-2021-22.md) — related

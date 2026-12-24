@@ -14,7 +14,7 @@ grain_size: lesson
 # Context-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (13 for, 13 mixed, 2 against) · 28 studies (12 causal, 5 review, 4 qualitative, 3 theoretical, 2 design, 1 quant-synthesis), `q1`–`q3` · 8 of 28 report an effect size · 27 claims rest on one study
+> **Evidence** · 29 claims (14 for, 13 mixed, 2 against) · 29 studies (12 causal, 5 review, 4 qualitative, 3 design, 3 theoretical, 1 quant-synthesis), `q1`–`q3` · 9 of 29 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -105,6 +105,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Indonesia's Grades 11-12 physics curriculum (Phase F) covers fewer core topics to leave time for project-based activities, according to the authors of a culture-based physics unit](../claims/indonesian-curriculum-phase-e-f-project-room.md) [+W]
 - [Learners construct theoretical understanding through varied approaches including deconstructing theory, distinguishing terminology, integrating with previous knowledge, openness to perspectives, personalizing, and application](../claims/sensemaking-approaches-varied.md) [~M]
 - [Secondary students taught physics and mathematics through soccer problems scored higher on a concept test, adjusting for pre-test, than students solving cooperative problems without a set context](../claims/soccer-context-stem-unit-higher-adjusted-physics-math-scores.md) [+M] — attached 2026-12-23 from Miguel Ángel Queiruga-Dios et al. (2025), which proposed "Single-context integrated STEM unit with cooperative problem solving"; tests this page's relationship.
+
+## Claims
+
+- [Physics students described half an expert-like problem-solving strategy more, on average, after a semester that included context-rich group problems (effect size 0.6, one class, no comparison group)](../claims/expansive-strategies-increase-half-per-student.md) [+W]
 
 ## Related Patterns
 - [Anchored Instruction](../patterns/anchored-instruction.md): anchors learning in a designed, shared problem narrative; this pattern draws the context from learners' own cultural or daily-life knowledge and ends by leaving it.

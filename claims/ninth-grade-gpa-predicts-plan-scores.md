@@ -46,7 +46,6 @@ Regression analysis of 2011-13 cohorts taking fall tenth-grade PLAN, using the s
 
 ## Related Claims
 - [Ninth-grade GPA strongly predicts on-time high school graduation, with an especially large gap between F and D students](ninth-grade-gpa-predicts-graduation.md) — related
-- [Ninth-grade on-track status predicts graduation more strongly than prior achievement, with a 55 percentage point gap after controls](ontrack-predicts-graduation-beyond-prior-achievement.md) — related
 - [Students with higher eighth-grade achievement saw larger core GPA declines across the transition to high school](higher-achievers-larger-gpa-declines-transition.md) — related
 - [CPS students make smaller improvements on sequential EPAS tests from grade to grade than students nationally with the same prior scores](cps-epas-gains-below-national-median.md) — related
 - [ISAT scores are not completely comparable over time: groups of students with nearly identical average fourth-grade scores and the same ninth-grade score had different average seventh-grade ISAT scores depending on the year tested](isat-scores-noncomparable-over-time.md) — related

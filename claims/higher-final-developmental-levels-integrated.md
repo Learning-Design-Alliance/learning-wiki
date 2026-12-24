@@ -45,6 +45,5 @@ Descriptive distribution of final developmental categories from the 97-student t
 
 ## Related Claims
 - [Pooled mean student APS development was 1.965 analytical code units under integrated instruction versus 1.059 under separate-subject instruction, a difference of +0.905](integrated-curriculum-greater-aps-development-pooled.md) — related
-- [Level-1 ('largely unaware') answers were more frequent in the control group (40%) than the experimental group (16%), while level-2 answers were nearly equal (44% vs 48%)](level1-difference-control-vs-experimental.md) — related
 - [All six APS dimensions favoured integrated instruction in pooled comparison, with the largest difference in problem identification (D1, +1.327) and the smallest in generating alternatives (D3, +0.328)](dimension-specific-aps-differences-d1-largest-d3-smallest.md) — related
 - [The continuous-assessment (usual-grade) composite showed the largest between-cohort gap (35.56 points, Hedges’ g = 3.34), but is partly structurally linked to the intervention](building-materials-reform-usual-grade-gap.md) — related

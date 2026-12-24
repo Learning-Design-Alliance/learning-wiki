@@ -54,3 +54,4 @@ Between-group comparison on the 60-item, five-dimension Self-Directed Learning A
 - [Only cognitive reconstruction, alternative activities, and self-comfort showed significant between-group differences among the strategy sub-dimensions](picture-book-positive-strategy-subdimension-differences.md) — related
 - [Self-directed learning ability scores were significantly higher across all five SRSSDL dimensions in the integrated 7E group than in the control group](7e-ipe-ent-self-directed-learning-higher.md) — related
 - [Grade 8 learners rated their self-directed learning higher in mathematics on all four dimensions after a six-week technology-supported cooperative learning intervention (Cycle 1)](tscl-cycle1-significant-sdl-gains.md) — related
+- [In two comparisons of ninth-grade classes, a three- to five-week time management program did not raise students' self-rated time management skills more than control](tm-intervention-no-self-reported-skill-gain.md) — related

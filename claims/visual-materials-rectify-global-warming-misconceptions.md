@@ -47,3 +47,4 @@ Analysis of open-ended question answers (Table 2) in a quasi-experimental pretes
 ## Related Claims
 - [PAIR-C scaffolding improved near transfer and, by the authors' account, deep understanding and misconception reduction in emergent-phenomena instruction](pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) — related
 - [Grade 11 students taught environmental education with the Four Noble Truths method plus metacognitive techniques scored higher than traditionally taught students on pretest-adjusted posttests of global warming knowledge, awareness, decreasing behavior and critical thinking, except in the deduction aspect](fnt-metacognitive-outperforms-traditional-global-warming.md) — related
+- [No reliable difference in global warming attitudes was detected between preservice teachers taught with films, visual materials and group workshops and those taught by lecture](ancova-no-significant-group-attitude-difference.md) — related

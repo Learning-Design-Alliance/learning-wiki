@@ -13,7 +13,7 @@ generated:
 # Practice Testing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 84 claims (40 for, 39 mixed, 5 against) · 66 studies (38 causal, 9 review, 8 associational, 7 quant-synthesis, 2 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 26 of 66 report an effect size · 74 claims rest on one study
+> **Evidence** · 87 claims (42 for, 39 mixed, 6 against) · 68 studies (39 causal, 9 review, 9 associational, 7 quant-synthesis, 2 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 26 of 68 report an effect size · 77 claims rest on one study
 
 ## Description
 Practice testing (retrieval practice) asks learners to recall or apply information from memory — via low- or no-stakes quizzes, flashcards, free recall, or problem-solving — before or instead of restudying. The act of successful retrieval itself strengthens memory and reveals gaps, making testing a learning event rather than merely an assessment event.
@@ -135,6 +135,9 @@ Retrieval practice produces substantially larger and more durable learning gains
 - [Students recalled a high percentage (87-88% on average) of concepts reinforced with the TtR strategy on unannounced midterm and final examinations](../claims/ttr-high-retention-87-88-percent.md) [+W] — attached 2026-11-02 from Divoll et al. (2010), which proposed "Ticket to retention (TtR) technique distinguished from other classroom assessment techniques in four ways".
 - [Productive vocabulary scores rose significantly from pre-test to post-test within both the paper-flashcard and digital-flashcard groups in the 12-week study](../claims/pf-df-significant-pv-gains.md) [+W]
 - [University students learning academic vocabulary with Quizlet digital flashcards outperformed wordlist learners on the academic vocabulary post-test](../claims/quizlet-flashcards-outperform-wordlists-academic-vocabulary-posttest.md) [+M] — attached 2026-12-11 from Boroughani T et al. (2023), which proposed "NAWL digital flashcards in Quizlet (19 fifty-word blocks) for academic vocabulary learning".
+- [Practising with multiple-choice or short-answer, factual or applied questions made no reliable difference to adults' scores on a test about one minute later](../claims/no-posttest-differences-between-practice-conditions.md) [-W]
+- [Among university learners using an online flashcard program, those who got more words right in it gained somewhat more on a vocabulary size test (r = .31 to .32)](../claims/word-engine-use-correlates-vst-gains.md) [+W]
+- [University classes assigned weekly online flashcard study gained far more on a vocabulary size test over a year than non-equivalent classes assigned one graded reader a week](../claims/word-engine-vst-gains-ancova.md) [+W]
 
 ## The evidence by question
 - *Does retrieving material (quizzes, practice tests, recall) improve later retention more than restudying it?* [Retrieval practice improves long-term retention](../claims/retrieval-practice-improves-retention.md) [+S]

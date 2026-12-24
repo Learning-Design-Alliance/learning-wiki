@@ -17,7 +17,7 @@ sources:
 # Kern County regional BLA workforce planning pilot
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A regional BLA workforce planning pilot that "brought together county, district, and educator preparation program partners in Kern County for a series of planning workshops in 2025 to examine recruitment and retention data and identify workforce strategies." The pilot is presented alongside the EL-WIN initiative as a scalable, replicable proof point demonstrating how districts, counties, and preparation programs can jointly analyze and coordinate supply and demand to address critical workforce needs.
@@ -37,7 +37,6 @@ A regional BLA workforce planning pilot that "brought together county, district,
 - expanding access to bilingual instructional programs that improve student achievement
 
 ### Claims
-- [Bla Educators Opt Out Of Bilingual Roles](../claims/bla-educators-opt-out-of-bilingual-roles.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

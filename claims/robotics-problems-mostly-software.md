@@ -49,3 +49,4 @@ Qualitative coding of student interviews after the first WOZ I intervention with
 - [WOZ I wizards judged the four-layer cognitive model appropriate for supporting students during robotics tasks](woz1-wizards-judge-cognitive-model-appropriate.md) — related
 - [WOZ I showed a descriptive pre-to-post improvement in students' programming ability, with no statistical significance calculated](woz1-descriptive-programming-gain-no-significance.md) — related
 - [Gamified robotics studies skew toward higher programming/software development skill tiers than GBL studies](gamified-studies-higher-programming-skill-tiers.md) — related
+- [Students in a problem-based programming course with LEGO robots found the robot work motivating but doubted they were learning enough theory and lost project time to collecting and building robots and finding space](robots-engaging-but-stressful.md) — related

@@ -50,3 +50,4 @@ Paired t-tests on 8,322 pairs comparing human reply sentiment with each fine-tun
 - [LLM-generated forum replies are more neutral and less varied in sentiment than human replies](llm-replies-more-neutral-than-human.md) — related
 - [Both fine-tuned models show regression toward the mean in score-wise bias, and error rises monotonically above score 3.0, with high scores hardest to predict](score-wise-bias-regression-to-mean-awe.md) — related
 - [LLM-generated news sentiment features did not improve ETF price-forecasting model performance in this project](sentiment-features-did-not-improve-etf-forecasting.md) — related
+- [LLM replies to messages from real problem-solving chats were not similar in meaning to what the human partner had actually replied, and adding chat history helped only slightly](llm-replies-low-alignment-with-human-replies.md) — related

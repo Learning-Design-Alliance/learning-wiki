@@ -50,4 +50,3 @@ Cross-sectional HLM in a sample that was 52% African American and 33% White chil
 ## Related Claims
 - [Even controlling for actual skill, older children, children with stronger social skills, and children with fewer inattentive symptoms were perceived as more academically able by preschool teachers](child-characteristics-bias-teacher-perceptions.md) — related
 - [Preschool teachers both over- and underestimate children's pre-academic abilities relative to objective assessment, with substantial numbers of children discrepant in each direction](preschool-teacher-perception-discrepancies-both-directions.md) — related
-- [Race, ethnicity, and class affect teacher perceptions and teacher behavior, including persistence with struggling students](social-cues-shape-teacher-persistence.md) — related

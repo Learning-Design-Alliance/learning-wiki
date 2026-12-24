@@ -14,7 +14,7 @@ grain_size: unit
 # Text-Set Reading
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (14 for, 10 mixed, 1 against) · 17 studies (11 causal, 4 quant-synthesis, 1 review, 1 qualitative), `q1`–`q4` · 7 of 17 report an effect size · 23 claims rest on one study
+> **Evidence** · 26 claims (15 for, 10 mixed, 1 against) · 18 studies (12 causal, 4 quant-synthesis, 1 review, 1 qualitative), `q1`–`q4` · 7 of 18 report an effect size · 24 claims rest on one study
 
 ## Description and scope
 
@@ -108,6 +108,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Prior studies report positive relationships between genre awareness or genre-based instruction and reading comprehension](../claims/prior-gbi-reading-studies-positive-findings.md) [+W]
 - [Effects of text structure instruction are maintained over time (g = 0.57 at delayed posttest)](../claims/tsi-maintenance-temporal-transfer.md) [+M]
 - [Effects of text structure instruction are significantly smaller when compared to competing comprehension instruction than to business-as-usual](../claims/tsi-effects-tempered-competing-treatments.md) [~M]
+
+## Claims
+
+- [Fifth-graders taught course texts through intertextual reading wrote essays rated higher for vocabulary richness than a group taught the same texts conventionally](../claims/intertextual-reading-vocabulary-richness.md) [+W]
 
 ## Related Patterns
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): organised around modelling, coaching and fading of expert practice; Text-Set Reading shares the fading but its defining feature is the curated set and the cross-text comparison.

@@ -13,7 +13,7 @@ generated:
 # Bioecological Model of Human Development
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 46 claims (29 for, 16 mixed, 1 against) · 39 studies (21 associational, 7 review, 6 quant-synthesis, 4 theoretical, 1 causal), `q1`–`q3` · 6 of 39 report an effect size · 44 claims rest on one study
+> **Evidence** · 45 claims (28 for, 16 mixed, 1 against) · 38 studies (21 associational, 6 quant-synthesis, 5 review, 4 theoretical, 2 causal), `q1`–`q3` · 6 of 38 report an effect size · 43 claims rest on one study
 
 ## Description
 Urie Bronfenbrenner's bioecological model holds that human development results from **proximal processes** — "stimulating, regular face-to-face interactions over extended periods with people, objects, or symbols" (Bronfenbrenner, 1994) — that realize a person's biological, psychological, and social potential. A parent shaping a child through parenting behaviors, modeling, and encouragement is a proximal process. Development is **transactional and bidirectional**: children affect their immediate contexts as much as contexts affect children — insecurely attached children are more emotionally demanding, and language-delayed children elicit less verbal exchange from adults.
@@ -44,8 +44,6 @@ The model also emphasizes **experience**: "the scientifically relevant features 
 ## Claims
 
 - [Motor development milestone timing varies by cultural childcare practice, but functional motor competence equalizes by middle childhood.](../claims/motor-milestones-vary-by-cultural-childcare-practices.md) [+W]
-- [College readiness is best understood as a property of interactions between students and the college context, not only individual skills](../claims/college-readiness-as-student-college-interaction.md) [+W]
-- [Positive developmental relationships are the active ingredient in effective child-serving systems, buffering stress and fueling learning](../claims/positive-developmental-relationships-active-ingredient.md) [+W]
 - [Neighborhood poverty concentration and parental press for academic achievement each had negative effects on students' civic commitments](../claims/poverty-concentration-and-parental-academic-press-negative-civic-effects.md) [~W]
 - [More positive parenting is associated with higher parent-reported curiosity at kindergarten in a nationally representative US sample](../claims/positive-parenting-associated-higher-kindergarten-curiosity.md) [+W] — attached 2026-10-17 from Shah PE et al. (2023), which proposed "Ecological (Bronfenbrenner) multi-level framework for contexts fostering early childhood curiosity".
 - [Mothers' initial engagement positively predicts children's behavioral self-control](../claims/mothers-initial-engagement-predicts-self-control.md) [+W] — attached 2026-10-17 from Tiago Ferreira et al. (2018), which proposed "Ecological and bioecological framing of parental engagement as a proximal process supporting self-regulation".
@@ -88,6 +86,7 @@ The model also emphasizes **experience**: "the scientifically relevant features 
 - [Parenting style is significantly associated with secondary students' academic performance: positively for authoritative parenting and negatively for authoritarian and permissive parenting](../claims/parenting-style-tauc-academic-performance-malakand.md) [+W] — attached 2026-11-07 from Ali Nayab et al. (2023), which proposed "Bronfenbrenner's socio-ecological model as the study's framework, restricted to micro- and meso-level systems".
 - [Out-of-school contexts — home cognitive stimulation and household poverty — partly explain both the kindergarten-year advantage of full-day kindergarten and its later fade-out](../claims/home-contexts-explain-part-of-full-day-advantage.md) [+W] — attached 2026-11-28 from Votruba-Drzal et al. (2008), which proposed "A bioecological, developmental perspective on kindergarten program type that treats achievement as heterogeneous individual trajectories embedded in multiple contexts"; tests this page's relationship.
 - [The effects of the CSRP intervention on kindergarten outcomes were moderated by the academic performance of the schools children attended after Head Start](../claims/csrp-effects-moderated-by-subsequent-school-performance.md) [+W] — attached 2026-12-13 from Zhai Fuhua et al. (2012), which proposed "Developmental cascades and cumulative ecological exposure as the account of sustained versus faded early intervention gains"; tests this page's relationship.
+- [A birth-to-two parent coaching programme in rural Pakistan was linked to better social skills and fewer behaviour problems at age four along one path through home environment quality, but its total indirect effect on either outcome was not reliable](../claims/home-environment-mediation-social-emotional-outcomes.md) [+W]
 
 ## The evidence by question
 - *Is closer parent involvement in a child's schooling associated with better student outcomes, and does the form of involvement matter?* [Parent involvement is associated with higher academic achievement in meta-analyses of mostly correlational studies](../claims/parent-involvement-improves-achievement.md) [+M]

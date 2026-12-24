@@ -60,3 +60,4 @@ Prospective randomized single-blinded study of 96 fourth-year medical students r
 - [Adding point-of-care ultrasound to physical examination sessions increased the number of students who received outstanding scores on an OSCE](ultrasound-increased-outstanding-osce-scores-dinh.md) — related
 - [Randomized study: medical students taught by trained fourth-year peers performed more operative steps correctly than resident-led groups](peer-assisted-learning-more-correct-steps.md) — related
 - [Theoretical knowledge did not differ significantly between blended-learning and conventional ultrasound course groups](blended-ultrasound-knowledge-no-difference.md) — related
+- [Most controlled studies comparing blended with purely online courses, or online courses with and without added media, found no significant difference in learning](narrative-synthesis-variants-of-online-learning.md) — a broader claim this one bears on

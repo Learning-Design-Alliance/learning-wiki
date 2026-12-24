@@ -47,4 +47,3 @@ Theoretical argument in the introduction and Section 1: children experience rhyt
 ## Related Claims
 - [Children from about five years old can begin to comprehend historical time, understood as identifying people, places and objects belonging to different past periods](historical-time-from-age-five.md) — reports the opposite
 - [Audiovisual media and new image technologies act as windows to the past that can enhance initiation into historical time, but require rigorous pedagogical examination](audiovisual-media-windows-to-the-past.md) — related
-- [The findings contradict Piaget's thesis that children under six or seven cannot decenter, supporting that preschoolers can take the perspective of others](preschoolers-decenter-contradicting-piaget.md) — related

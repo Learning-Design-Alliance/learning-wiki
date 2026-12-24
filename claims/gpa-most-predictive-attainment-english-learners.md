@@ -77,15 +77,12 @@ The same logistic regression comparison shows grades, attendance, and course fai
 
 ## Related Claims
 
-- [Course grades and GPA predict high school and college outcomes better than standardized test scores or coursework](grades-better-predictor-than-test-scores.md) — related
 - [Ninth-grade GPA with test scores was the best two-indicator prediction of college degree attainment for all English Learner groups, but the test-score relationship weakens within the same high school](gpa-test-scores-best-college-degree-prediction-el.md) — related
 - [Combining GPA or course failure rates with attendance provides the best prediction of high school graduation for most EL groups, while GPA plus test scores best predicts college degree attainment](indicator-combinations-best-prediction-el.md) — related
 - [High school GPA is a better predictor of college graduation than standardized test scores, yet districts continue to rely on test-based readiness benchmarks](gpa-better-predictor-than-test-scores.md) — related
 - [Ninth-grade GPA strongly predicts on-time high school graduation, with an especially large gap between F and D students](ninth-grade-gpa-predicts-graduation.md) — related
-- [Attendance and effort, more than test scores or demographics, drive course grades, GPA, course failure, graduation, and college readiness](attendance-effort-drive-grades-graduation.md) — related
 - [Attending higher-rated schools (CPS School Quality Rating Policy) is associated with better math, reading, and English proficiency test outcomes for ELs](higher-rated-schools-el-test-outcomes.md) — related
-- [College readiness is best understood as a property of interactions between students and the college context, not only individual skills](college-readiness-as-student-college-interaction.md) — related
 - [Across the college-going population, course grades are consistently the strongest indicators of students' general academic preparation](grades-strongest-indicator-academic-preparation.md) — a broader claim this one bears on
-- [In a Chicago middle-grades study, the combination of grades and attendance provided the best prediction of high school on-track rates, and adding test scores and grit measures did not further improve prediction](middle-grades-grades-attendance-best-prediction.md) — related
 - [High school debate participation is associated with improved graduation and college-readiness outcomes for at-risk adolescents](debate-participation-at-risk-college-readiness.md) — related
 - [UW GPA and SAT verbal were the most reliable predictors of failure risk in the initial biology course, with URM and EOP students disproportionately at high risk](uw-gpa-sat-verbal-predict-biology-failure.md) — related
+- [In Chicago, only students with a ninth-grade GPA above 3.0 had more than a 1-in-4 chance of earning a college degree within ten years, whether or not they were English learners, and those with IEPs who were long-term English learners averaged below 15% at every GPA](gpa-3-point-0-college-credential-threshold.md) — related

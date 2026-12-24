@@ -50,7 +50,7 @@ The abstract frames the article's contribution against the long-standing view th
 
 ## Related Claims
 - [Dually-identified EL/SPED students had the lowest scores with gaps widening over time, driven by larger summer loss](dually-identified-lowest-scores-widening-gaps.md) — related
-- [A well-implemented summer learning program (BELL) improves low-income children's reading test scores](bell-summer-program-improves-reading-scores.md) — related
+- [Low-income children offered the BELL summer program scored slightly higher in reading (effect size 0.08, p = .04) after adjusting for the control group's 16 extra school days, with no reliable difference before that adjustment](bell-summer-program-improves-reading-scores.md) — related
 - [Summer learning loss is common but not inevitable among K-12 students](summer-slide-common-but-not-inevitable.md) — related
 - [Learning loss varied considerably by school, with some schools seeing slides of 10 percentile points or more and others recording no losses or small gains](school-level-variation-in-learning-loss.md) — related
 - [Steeper summer learning losses for students with disabilities contribute to widening disparities with peers](swd-summer-loss-widens-disparities.md) — related

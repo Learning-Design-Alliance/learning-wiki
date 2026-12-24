@@ -1,7 +1,7 @@
 ---
 type: claim
-title: ALAS effects on progressing in school and completing school fade or are non-significant after the intervention
-description: ALAS effects on progressing in school and completing school fade or are non-significant after the intervention
+title: "After ALAS ended, no reliable difference was detected in being on track to graduate at the end of 11th grade (33% vs 26%) or in graduating on time (32% vs 27%)"
+description: "After ALAS ended, no reliable difference was detected in being on track to graduate at the end of 11th grade (33% vs 26%) or in graduating on time (32% vs 27%)"
 id: alas-progressing-completing-null-follow-up
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# ALAS effects on progressing in school and completing school fade or are non-significant after the intervention
+# After ALAS ended, no reliable difference was detected in being on track to graduate at the end of 11th grade (33% vs 26%) or in graduating on time (32% vs 27%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
 > **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` On-track-to-graduate differences at 11th grade (33% vs 26%) and on-time graduation at 12th grade (32% vs 27%) favored ALAS but were not statistically significant. [→ WWC Intervention Report: ALAS 2006](#wwc-intervention-report-alas-2006)
+`q3 i?` On-track-to-graduate differences at 11th grade (33% vs 26%) and on-time graduation at 12th grade (32% vs 27%) favored ALAS but were not statistically significant; in a subsample of 81 students, the 10th-grade on-track difference was still significant (44% vs 22%, effect size 0.61). [→ WWC Intervention Report: ALAS 2006](#wwc-intervention-report-alas-2006)
 
 ## Evidence
 
@@ -50,4 +50,3 @@ Subgroup analysis (Gándara et al., 1998; 81 of 94 initially randomized students
 - [ALAS increases the likelihood that high-risk students remain enrolled in school at the end of the intervention](alas-staying-in-school-positive-end-of-intervention.md) — related
 - [The WWC rates ALAS as having potentially positive effects on staying in school and progressing in school](alas-wwc-potentially-positive-rating.md) — related
 - [Grade 2 intervention effects persist in the medium term while grade 8 effects fade out and become non-significant](grade2-effects-persist-grade8-fade-out.md) — related
-- [EWS-style programs (Check & Connect, ALAS) showed positive effects on staying in school in U.S. WWC reviews](check-connect-alas-positive-staying-in-school.md) — related

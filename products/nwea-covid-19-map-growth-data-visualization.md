@@ -19,7 +19,7 @@ sources:
 # NWEA COVID-19 MAP Growth data visualization
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 associational, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 An interactive NWEA Research dashboard that visualizes state-level MAP Growth achievement and projected proficiency data for the 2020–2021 school year to inform understanding of pandemic-related learning impacts and recovery.
@@ -30,7 +30,6 @@ An interactive NWEA Research dashboard that visualizes state-level MAP Growth ac
 
 ### Claims
 - [The NWEA COVID-19 visualization provides state-level insights into 2020–2021 MAP Growth performance to inform academic recovery](../claims/nwea-visualization-state-level-covid-insights.md) [+W]
-- [The dashboard reports median achievement percentiles normed to a nationally representative pre-COVID sample and projected proficiency against state cut scores](../claims/dashboard-metrics-percentiles-and-proficiency-projections.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -65,7 +64,6 @@ An interactive data visualization developed by NWEA Research that, in the articl
 ## Claims
 
 - [The NWEA COVID-19 visualization provides state-level insights into 2020–2021 MAP Growth performance to inform academic recovery](../claims/nwea-visualization-state-level-covid-insights.md) [+W]
-- [The dashboard reports median achievement percentiles normed to a nationally representative pre-COVID sample and projected proficiency against state cut scores](../claims/dashboard-metrics-percentiles-and-proficiency-projections.md) [+W]
 
 ## Related Elements
 

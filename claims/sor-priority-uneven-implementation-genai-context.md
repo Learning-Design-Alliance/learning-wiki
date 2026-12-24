@@ -68,7 +68,5 @@ Interview participants reported that "districts had less to say" about how ELLs 
 - [Teachers and education leaders differ in which OpenSciEd challenges they prioritize: teachers rate student engagement higher, leaders rate materials adaptation and teacher capacity higher.](openscied-teacher-leader-priority-differences.md) — related
 - [Participants reported re-prioritizing relationship building with students and finding community and support for self-care](edcamp-dfl-relationships-and-self-care.md) — related
 - [In one dual-language program, an observer found signs that English was favoured over Spanish, contrary to the program's guidelines](english-priority-over-spanish-in-practice.md) — related
-- [Districts use no consistent way of referring to English Learner programs and their offices](no-consistent-el-program-terminology.md) — related
 - [Limited teacher knowledge of language development and curriculum procedures was the third key implementation barrier](knowledge-barriers-language-development-procedural.md) — related
-- [English Learner programs and services across districts are led by administrators with varied titles, many without apparent links to English Learners](varied-administrator-titles-el-services.md) — related
 - [Competing organisational priorities, timing conflicts and intervention design features were the main barriers to staff participation in the training](impetus-d-barriers-staff-participation-cfir.md) — related

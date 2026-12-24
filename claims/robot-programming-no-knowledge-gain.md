@@ -51,3 +51,4 @@ Control-group study over a three-and-a-half-month semester with an experimental 
 - [Programming self-concept developed significantly in the robot group while remaining stable in the control group](robot-programming-self-concept-gain.md) — related
 - [Neither error-belief inductions nor post-error prompts affected knowledge post-test performance](no-knowledge-gains-from-error-manipulations.md) — a narrower finding that bears on this claim
 - [IT undergraduates who built LEGO drawing robots scored higher on trochoid-curve exam tasks than classmates taught only with lectures and practicals](lego-drawing-robot-building-trochoid-exam-scores-vs-usual-teaching.md) — related
+- [Students in a problem-based programming course with LEGO robots found the robot work motivating but doubted they were learning enough theory and lost project time to collecting and building robots and finding space](robots-engaging-but-stressful.md) — related

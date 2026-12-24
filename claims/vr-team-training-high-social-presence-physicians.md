@@ -46,3 +46,4 @@ Pilot questionnaire administered during development testing with two surgeons an
 
 ## Related Claims
 - [Expert clinicians evaluate the VR interprofessional team training prototype as feasible and useful for medical training](expert-endorsement-vr-interprofessional-training-feasible.md) — related
+- [In a review of 78 virtual reality studies, higher social presence tended to go with better learning outcomes and team performance, but could distract or add social pressure in large multi-user settings](social-presence-learning-outcomes-mixed.md) — related

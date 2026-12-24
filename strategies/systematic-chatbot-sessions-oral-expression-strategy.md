@@ -17,7 +17,7 @@ sources:
 # Adopt systematic AI-chatbot practice sessions combined with guided pedagogical practices and adequate minimum technological conditions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 3 studies (2 review, 1 causal), `q2`–`q3` · 1 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (2 review), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends scheduling regular chatbot interaction sessions for EFL learners alongside conventional teaching, explicitly conditioned on guided pedagogical practices and minimum technology conditions. The conclusions state that "the systematic use of chatbots promotes significant development in English oral production, especially when combined with guided pedagogical practices and adequate minimum technological conditions". In the study, the experimental group completed scheduled chatbot sessions while the control group continued traditional activities.
@@ -42,8 +42,6 @@ The article recommends scheduling regular chatbot interaction sessions for EFL l
 
 - [AI integration is associated with improvements in teaching, learning, and administrative efficiency in higher education when supported by adequate infrastructure](../claims/ai-integration-improves-teaching-learning-admin-efficiency.md) [+W]
 - [Teachers' digital competence is a critical factor influencing both AI tool adoption and its pedagogical effectiveness](../claims/teacher-digital-competence-critical-ai-adoption.md) [~W]
-- [Third-level EFL students who practiced with AI chatbots scored significantly higher than control students on post-test oral expression across fluency, lexical variety, pronunciation, and communicative interaction](../claims/chatbot-raises-efl-oral-expression-posttest.md) [+W]
-- [EFL students who practised with AI chatbots scored much higher on post-test oral fluency than a conventionally taught group in a quasi-experiment (partial η² = 0.433)](../claims/chatbot-large-fluency-anova-effect.md) [+W]
 
 ## Related Strategies
 

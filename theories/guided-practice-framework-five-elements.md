@@ -18,7 +18,7 @@ sources:
 # Guided practice framework: five interacting elements for analyzing close-to-the-classroom work with teachers
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 quant-synthesis), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 quant-synthesis, 1 qualitative), `q1`–`q3` · 1 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors define guided practice as face-to-face, close-to-the-classroom work on teaching and learning to teach, carried out under labels such as clinical supervision, coaching, advising and mentoring. Rather than promote a specific model, they offer analytic tools: "These considerations led us to identify five interacting elements: (1) participants and their relationship, (2) goals, (3) practices, (4) context and (5) conceptual underpinnings." Practices sit at the center of the framework, and each element is analyzed descriptively and normatively. The framework is used to compare traditions and to study particular enactments of guided practice.
@@ -42,6 +42,7 @@ The authors define guided practice as face-to-face, close-to-the-classroom work 
 ### Claims
 
 - [Among nursing and midwifery students in Ethiopia, being followed by an instructor during procedures is associated with higher clinical practice competency (AOR = 2.97)](../claims/instructor-following-procedure-associated-competency-ethiopia.md) [+W]
+- [Interviewed teacher apprentices of color said time teaching in classrooms under a mentor was the most valuable part of their preparation, and that uneven mentoring weakened it](../claims/rtap-in-classroom-experience-most-valued.md) [+W]
 
 ## Related Theories
 - [Guided Practice Four Purposes](../patterns/professional-development.md)

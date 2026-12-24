@@ -68,3 +68,4 @@ Qualitative findings from 32 student focus groups. Students cited independence, 
 - [The authors report that secondary school students find the devices engaging and are surprised by mathematics' real-world applications](outreach-devices-found-engaging-surprising-real-world.md) — a narrower finding that bears on this claim
 - [Teamwork, collaboration, and real-world design application items drew the strongest agreement within the Establish Connections subscale](teamwork-realworld-strongest-connections-items.md) — related
 - [Instructors rate current instructional methods weakest for student engagement and workforce preparation](instructors-rate-engagement-workforce-prep-weakest.md) — related
+- [Sixteen mathematics teachers who had ChatGPT write active-learning tasks liked the hands-on, open-ended ideas but reported poor fit to their students and a lack of worksheets](teachers-appreciate-chatgpt-generative-learning-affordances.md) — related

@@ -13,7 +13,7 @@ generated:
 # Loss and Momentum Framework for community college student progression
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A framework associated with Pathways Analysis that organizes community-college progression into connection, entry, progress, and completion stages and links common loss points to institutional momentum strategies.
@@ -22,7 +22,6 @@ A framework associated with Pathways Analysis that organizes community-college p
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Developmental education is a major loss point: 60 percent of community college students are referred to developmental education but only 30 percent ever take subsequent college-level courses](../claims/developmental-education-loss-point-60-30.md) [+M]
 
 ## Related Products and Programmes
 -

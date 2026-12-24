@@ -45,4 +45,3 @@ Observed social-attitude data from the same one-group study, 31 valid samples; a
 
 
 ## Related Claims
-- [Discovery learning combined with three-phase listening significantly increased tenth-grade students' English listening scores in a one-group pretest-posttest study](discovery-learning-three-phase-listening-listening-gains.md) — related

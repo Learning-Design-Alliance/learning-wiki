@@ -17,7 +17,7 @@ sources:
 # Prioritize six coordinated future directions: equity, evidence-based design, curriculum coherence, workforce alignment, educator support, and infrastructure sharing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 review, 1 qualitative), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The review proposes shifting from isolated initiatives to coordinated ecosystem-level strategies, listing six priorities: "Equity and inclusion", "Evidence-based design", "Curriculum coherence", "Workforce alignment", "Educator support", and "Infrastructure sharing". These directions emphasize designing quantum education as a connected, adaptive system rather than a collection of independent efforts, to build a sustainable, inclusive, globally distributed quantum workforce.
@@ -40,7 +40,6 @@ The review proposes shifting from isolated initiatives to coordinated ecosystem-
 
 - [Access to quantum education remains uneven, concentrated in North America and Europe with limited access elsewhere](../claims/quantum-education-inequitable-global-access.md) [+W]
 - [Quantum education initiatives lack systematic evaluation of learning outcomes](../claims/quantum-education-lacks-empirical-evaluation.md) [+W]
-- [Mixed delivery early care systems experience fragmentation that creates barriers such as siloed funding, inefficient subsidies, and workforce turnover](../claims/mixed-delivery-fragmentation-barriers.md) [+W]
 
 ## Related Strategies
 

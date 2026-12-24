@@ -17,7 +17,7 @@ sources:
 # Use case management and parent engagement to support at-risk students identified by an Early Warning System
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 review), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Once the EWS identifies at-risk students, school directors, homeroom teachers, PTA members, and community members "develop relationships with parents of at -risk students through phone calls, conferences, and home visits" to keep parents informed of their children's progress and to teach parents how to better monitor attendance. Schools and communities then carry out "first response" activities including classroom practices, case management, and community and parental awareness building and involvement.
@@ -40,8 +40,6 @@ Once the EWS identifies at-risk students, school directors, homeroom teachers, P
 
 ## Claims
 
-- [EWS-style programs (Check & Connect, ALAS) showed positive effects on staying in school in U.S. WWC reviews](../claims/check-connect-alas-positive-staying-in-school.md) [+W]
-- [Attendance, behavior, and course performance (the ABC indicators) reliably predict which secondary students are at risk of dropping out](../claims/abc-early-warning-indicators-predict-dropout.md) [+W]
 
 ## Related Strategies
 

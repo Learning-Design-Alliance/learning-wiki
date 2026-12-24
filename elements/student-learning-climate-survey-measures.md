@@ -17,7 +17,7 @@ sources:
 # Student-reported learning climate measures covering academic press, personalism, peer support, classroom behavior, engagement, and safety
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 associational), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The 1994 student survey includes Rasch measures of the learning climate: Press Toward Academic Achievement (individual reliability 0.78), Peer Support for Academic Work (0.82), Classroom Behavior (0.65), Classroom Personalism (0.73), Academic Engagement (0.70), and Safety (0.74). Items ask students, for example, how many of their friends "Think doing homework is important?" and how safe they feel "In your classes," with response categories printed in footnotes and items ordered by difficulty within each measure.
@@ -39,7 +39,6 @@ The 1994 student survey includes Rasch measures of the learning climate: Press T
 ## Claims
 
 - [Academic achievement is more likely in classrooms that combine personalism with a strong press toward academic work](../claims/personalism-plus-press-toward-academic-work-achievement.md) [+W]
-- [Personalism and academic press each had only small influences on engagement, but their combination elevated student academic engagement substantially](../claims/personalism-press-combined-engagement.md) [+M]
 
 ## Related Elements
 

@@ -52,4 +52,3 @@ Authors' interpretation (§5.1) drawing on the study's RDD finding, framed with 
 - [Remedial reading programs show effects around 0.49 for struggling readers and 0.54 for more severe difficulties](remedial-reading-programs-effectful-struggling-readers.md) — a broader claim this one bears on
 - [Computer-assisted GraphoGame remediation outperformed regular remedial phonics on word reading fluency in at-risk Finnish first graders](graphogame-outperformed-regular-remedial-phonics-fluency.md) — related
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — related
-- [Word recognition fluency significantly predicted reading comprehension in grades 1-3, with rate becoming the stronger predictor by third grade](word-recognition-fluency-predicts-comprehension-grades-1-3.md) — related

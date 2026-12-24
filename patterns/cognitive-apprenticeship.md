@@ -38,7 +38,7 @@ grain_size: course, unit
 # Cognitive Apprenticeship
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 34 claims (16 for, 15 mixed, 3 against) · 37 studies (17 causal, 5 quant-synthesis, 4 review, 4 qualitative, 3 associational, 3 theoretical, 1 design), `q1`–`q4` · 6 of 37 report an effect size · 27 claims rest on one study
+> **Evidence** · 35 claims (16 for, 16 mixed, 3 against) · 37 studies (17 causal, 5 quant-synthesis, 4 review, 4 qualitative, 3 associational, 3 theoretical, 1 design), `q1`–`q4` · 6 of 37 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -162,6 +162,7 @@ This pattern is general across domains; a clinical round, a writing workshop or 
 - [The developers of a simulated learning companion with menu-based dialogue argue that it encourages students to reflect on and articulate what they are learning](../claims/menu-based-learning-companion-encourages-reflection-articulation.md) [+W]
 - [Desktop VR with scaffolded interaction and reflective self-explanation increases self-efficacy compared to traditional instruction](../claims/desktop-vr-scaffolded-self-explanation-self-efficacy.md) [+W]
 - [CA students in all four learning styles had significantly higher self-rated self-directed learning ability at post-test than at pre-test in one uncontrolled pre-post study](../claims/ca-all-learning-styles-improved-sdl-ability.md) [+W]
+- [Under lecture teaching, community college students' standardized mathematics scores differed widely between two teachers, while under cognitive apprenticeship the same two teachers' classes scored about the same](../claims/teacher-method-interaction-significant-mpe-posttest.md) [~W]
 
 ## Related Patterns
 - [Four-Component Instructional Design](4cid-four-component-instructional-design.md) — shares the principle of worked examples fading to full tasks; provides more formal scaffolding design rules for complex learning

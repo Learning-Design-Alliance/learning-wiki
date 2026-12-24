@@ -46,3 +46,6 @@ Twelve teachers who could attend the training were compared with 17 who wanted i
 
 ## Related Claims
 - [After the SSTP, teachers rewarded students' appropriate social behaviors, which they had not done before training](sstp-increases-rewarding-of-social-skills.md) — possibly the same claim (merge candidate)
+- [Inclusive classroom teachers who took a six-hour social skills teaching program scored higher on a knowledge test than untrained teachers after training and at follow-up](sstp-increases-teacher-social-skills-teaching-knowledge.md) — related
+- [Teachers trained in a six-hour social skills teaching program were observed using rewarding, prompting and modeling more often than untrained teachers after training and at follow-up](sstp-increases-use-of-teaching-techniques.md) — possibly the same claim (merge candidate)
+- [After a six-hour social skills teaching program, more social skills were rated critical for students with special needs by a majority of trained teachers, while a majority of untrained teachers rated none critical](sstp-raises-teacher-expectations-social-skills.md) — related

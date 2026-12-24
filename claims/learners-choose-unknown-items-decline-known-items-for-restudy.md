@@ -87,3 +87,4 @@ Experiment 4, unrelated word pairs: students "chose to study the unpresented ite
 - [Item selection depends on mastery goals: learners choose yet-to-be-learned items when mastery is possible but the easiest unlearned items when mastery is impossible](rpl-selection-depends-on-mastery-goal.md) — a broader claim this one bears on
 - [Choosing among items they have just failed on a test, learners restudy those they judge closer to being learned](learners-restudy-items-judged-closer-to-learned.md) — related
 - [Learners who saw hard word pairs once for one second chose them for restudy more often than learners in another experiment who saw them once for 2.5 seconds](less-prior-exposure-more-restudy-choice-hard-pairs.md) — related
+- [In a statewide online algebra platform, students with lower pretest math scores skipped more items and whole domains, and harder items were skipped more](vle-item-skipping-nonignorable-missingness.md) — related

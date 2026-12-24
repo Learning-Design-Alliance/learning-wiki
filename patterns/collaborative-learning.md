@@ -14,7 +14,7 @@ grain_size: lesson
 # Collaborative Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 74 claims (27 for, 43 mixed, 4 against) · 66 studies (26 causal, 9 review, 8 associational, 7 quant-synthesis, 7 theoretical, 6 qualitative, 3 design), `q1`–`q4` · 15 of 66 report an effect size · 69 claims rest on one study
+> **Evidence** · 76 claims (28 for, 44 mixed, 4 against) · 67 studies (27 causal, 9 review, 8 associational, 7 quant-synthesis, 7 theoretical, 6 qualitative, 3 design), `q1`–`q4` · 16 of 67 report an effect size · 71 claims rest on one study
 
 ## Description and scope
 
@@ -164,6 +164,8 @@ This pattern is scoped to pairs and small groups where each member's individual 
 - [Collaboration is rarely explicitly designed or measured in virtual-laboratory physics studies despite group work being the norm](../claims/collaboration-rarely-designed-or-measured.md) [~W]
 - [Treatment teachers provided more opportunities for student pairs to collaborate than control teachers](../claims/treatment-more-student-pair-collaboration.md) [+W]
 - [Conjunctive and additive group work both raised negative feelings about the task beforehand compared with individual work, with no significant difference afterwards](../claims/group-work-higher-prospective-negative-affect.md) [~W]
+- [Fractions tutoring that paired students on erroneous examples and had them solve problems alone gave larger gains than all-collaborative or all-individual tutoring, mainly in fourth grade](../claims/mixed-condition-higher-learning-gains-than-either-alone.md) [~W]
+- [In a review of nine studies of collaborative AI literacy activities, every study that aimed to improve AI literacy or a related skill reported an improvement, with no effect sizes given](../claims/all-studies-enhanced-targeted-construct.md) [+W]
 
 ## Related Patterns
 - [Collaborative Inquiry](../principles/inquiry-based-learning.md)

@@ -47,6 +47,5 @@ Reliability analysis of 10 final-test variants (13 tasks each, split into even a
 
 ## Related Claims
 - [Validity coefficients with external criteria provide a lower bound for a test's reliability](validity-lower-bound-reliability.md) — related
-- [Concept Test reliability was 0.72, rising to r = 0.84 after Spearman-Brown correction](concept-test-reliability-spearman-brown-084.md) — related
 - [Split-half analysis supports the internal consistency of the Turkish-adapted tool (Spearman–Brown = 0.800, Guttman = 0.796)](turkish-clt-tool-split-half-spearman-brown-0800.md) — related
 - [The posttest instrument showed high reliability and validity coefficients (Pearson .987; Spearman-Brown .985)](yati-posttest-reliability-validity.md) — related

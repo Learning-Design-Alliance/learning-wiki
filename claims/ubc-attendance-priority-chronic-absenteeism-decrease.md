@@ -53,4 +53,3 @@ The abstract reports that "the percentage of children with chronic absenteeism d
 - [Schools in which chronic absenteeism decreased implemented phone calls, mentorship programs, and text messaging with moderate or high fidelity more frequently than schools in which it increased](decreased-absenteeism-schools-fidelity-phone-mentorship-texting.md) — related
 - [During 2018/19, attendance-related text messaging increased more quickly in schools where chronic absenteeism decreased than in schools where it increased, where use remained flat](texting-increased-faster-in-decreased-absenteeism-schools.md) — related
 - [UBC schools that prioritized attendance showed an initial upward shift then a sustained downward shift in monthly absences on SPC charts](ubc-attendance-priority-spc-absence-shift.md) — related
-- [When educators partnered with families on attendance, chronic absenteeism rates dropped 15%](family-partnership-reduced-chronic-absenteeism-15-percent.md) — related

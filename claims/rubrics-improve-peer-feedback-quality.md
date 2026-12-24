@@ -102,3 +102,4 @@ In a MOOC writing course, the study compared students given "guided rubric" trai
 - [Tier 2 assessment tasks are non-standardizable by design, so closing the assessment gap requires trained professional judgment applied repeatedly rather than rubrics alone](tier2-assessment-nonstandardizable.md) — related
 - [Peer rating accuracy in interpreting varies by directionality, rating domain, rater experience, and interpretation quality](peer-rating-accuracy-varies-direction-domain-experience.md) — related
 - [Learning platform and setting conditions influence online peer feedback processes and outcomes](platform-and-setting-influence-peer-feedback.md) — related
+- [Ten interviewed EFL students said a writing rubric helped them see what good writing requires, though some found writing to its criteria stressful](rubric-interviews-appreciation-good-writing.md) — related

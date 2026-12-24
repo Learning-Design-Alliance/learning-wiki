@@ -51,7 +51,7 @@ Self-reported fixed mindset measured at the end of the second session in the nat
 |---|---|---|---|
 | [Yeager 2019](https://doi.org/10.1038/s41586-019-1466-y) | q4 · causal · r3 | i1 | this claim |
 | Gregory Chojnacki 2023 | q2 · causal · r? | i? | [Evidence of changes in growth mindset or math confidence after the summer programs was min](summer-math-programs-minimal-mindset-confidence-change.md) (counts against) |
-| Allensworth 2018 | q2 · review · r? | i? | [The same student can hold different mindsets in different classrooms, and grades rise or f](mindsets-vary-across-classrooms-with-teacher-practices.md) (supports) |
+| Allensworth 2018 | q2 · review · r? | i? | The same student can hold different mindsets in different classrooms, and grades rise or f (supports) |
 | David Blazar 2015 | q3 · associational · r? | i? | [Teachers who are effective at improving academic behaviors and mindsets are often not the ](teacher-effectiveness-noncognitive-uncorrelated-test-scores.md) (qualifies) |
 <!-- synthesis:end -->
 

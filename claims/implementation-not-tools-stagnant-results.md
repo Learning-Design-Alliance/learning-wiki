@@ -48,6 +48,5 @@ Authors' interpretive conclusion drawn from usage data across the three pilots; 
 - U.S. technology spending per learner is far lower in adult education (about $50) than in K-12 (about $145), signaling stagnant ed-tech innovation in adult learning — related
 - [A matched-comparison analysis found no effect of the TenMarks summer program on NWEA MAP math scores](tenmarks-summer-no-effect-map.md) — related
 - [Students used their assigned ed-tech tools far below recommended levels, and usage declined over the summer](low-declining-summer-edtech-usage.md) — related
-- [Adult education programs implement technology along a spectrum of blended learning models, often multiple models within one program](adult-ed-blended-spectrum-multiple-models.md) — related
 - [When refined prompts failed, novices overgeneralized and concluded LLMs could not detect anaphors, attributing failure to the model rather than to their prompting](novice-overgeneralization-llm-incapability.md) — related
 - [Educator involvement in choosing a pilot tool is associated with higher engagement and implementation fidelity, while lack of autonomy contributed to low usage and negative feelings](educator-buy-in-engagement-fidelity-edtech-pilots.md) — related

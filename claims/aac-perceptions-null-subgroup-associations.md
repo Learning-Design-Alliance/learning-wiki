@@ -84,7 +84,6 @@ Spearman correlation analysis of continuous factors in the survey. Training dura
 - [Treatment shows a moderate correlation with argumentation skill while demographic variables show negligible correlations](treatment-moderate-correlation-argumentation-demographics-negligible.md) — related
 - [Demographic variables showed negligible relationships with content knowledge posttests and teaching method](demographics-negligible-relationship-achievement-treatment.md) — related
 - [Posttest attitude differences did not vary by parents' educational level](mesnevi-values-education-no-parent-education-difference.md) — related
-- [Student background variables significantly affect learning motivation and demographic variables significantly affect learning achievement](background-demographic-variables-affect-motivation-achievement.md) — related
 - [Teacher support, basic psychological needs, learning motivation, and psychological well-being differ significantly across demographic subgroups](demographic-differences-embodied-tai-chi.md) — related
 - [Participants' prior ICT skills did not significantly correlate with e-learning experience or with blended learning score increment](prior-ict-skills-not-correlated-with-bl-outcomes.md) — related
 - [Problem Project scores show moderate positive correlations with final exam scores across all demographic subgroups](problem-project-correlates-with-final-exam.md) — related
@@ -94,3 +93,4 @@ Spearman correlation analysis of continuous factors in the survey. Training dura
 - [Planned subgroup analyses found no significant difference in intervention effect by attention-control use or chronic disease status for generalized programs](subgroups-attention-control-chronic-disease-null.md) — related
 - [SEGUE score improvement did not differ significantly by PGY level, specialty, or educational background in exploratory subgroup analyses](no-subgroup-differences-segue-improvement.md) — related
 - [Exploratory subgroup analyses show no evidence of differential learning effects across age, gender, or professional background](foamed-subgroups-no-differential-effects.md) — related
+- [No reliable differences in the benefits of a school social intervention for children with autism were detected by age, sex, IQ, language ability, autism symptoms, parent education or school poverty](schoolmax-no-moderation-demographics-iq-language-ses.md) — related

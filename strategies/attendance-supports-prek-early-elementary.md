@@ -17,7 +17,7 @@ sources:
 # Provide supports to improve attendance in pre-kindergarten and the early elementary years
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 associational), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (2 associational), `q2`–`q3` · 1 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends providing supports to improve attendance in pre-kindergarten and early elementary grades, arguing that improving attendance in these years "has the potential to reduce achievement gaps and redirect struggling students onto the pathway toward educational success." The recommendation follows directly from the study's findings on chronic absence and later outcomes.
@@ -42,6 +42,7 @@ The article recommends providing supports to improve attendance in pre-kindergar
 ## Claims
 
 - [Each single prior-year absence is associated with a .010 to .016 SD decrease in fall mathematics starting achievement the following year](../claims/single-absence-cumulative-fall-math-decline.md) [~W]
+- [Elementary students with higher attendance rates gained more in math and reading from fall to spring, in every grade from kindergarten to Grade 5](../claims/attendance-strong-predictor-growth-all-grades.md) [+W]
 
 ## Related Strategies
 

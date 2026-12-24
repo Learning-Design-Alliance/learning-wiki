@@ -52,3 +52,4 @@ Paired-samples analysis of the EG's five-point attitude questionnaire, covering 
 - [Eighth-standard students taught mathematics through cooperative learning achieved higher gain scores than control-group students taught by lecture method](cooperative-learning-higher-math-gain-scores-eighth-standard.md) — related
 - [Jigsaw cooperative learning produces greater knowledge retention than lecture-based teaching in delayed testing](jigsaw-greater-retention-vietnam-mae.md) — related
 - [Inquiry-based teaching improved students' perceived difficulty and usefulness of science subjects (strong effect)](ibse-improved-perceived-difficulty-usefulness-science-subjects.md) — related
+- [High-achieving Indonesian tenth graders who learned about renewable energy from a video-based biology website reported more interest in biology than those taught conventionally](eav-biology-website-improved-interest-high-achievers.md) — related

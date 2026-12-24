@@ -65,4 +65,4 @@ Same questionnaire data: Platform B mean comprehension rating was 3.65±0.29 ver
 
 ## Related Claims
 - [Most first-semester medical students misjudge their oral anatomy exam performance: 35.5% overestimate, 46.0% underestimate, and only 18.5% assess themselves accurately](self-assessment-accuracy-distribution-first-semester.md) — related
-- [First-semester medical students show a pronounced Dunning-Kruger effect: the correlation between self-assessment ability and actual oral anatomy exam performance is strongly negative (ρ = -0.590)](dke-first-semester-medical-students-negative-correlation.md) — related
+- [First-semester medical students who overestimated their oral anatomy exam score tended to have lower actual scores, and those who underestimated it higher ones (ρ = -0.590)](dke-first-semester-medical-students-negative-correlation.md) — related

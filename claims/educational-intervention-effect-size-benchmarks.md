@@ -64,4 +64,3 @@ The review's argument from best-evidence syntheses (Slavin, 1986; Cheung & Slavi
 
 
 ## Related Claims
-- [In one uncontrolled pre-post study, students' Repeated Reasoning (SMP 8) scores rose from pre-test to post-test after the Mindsets program (d ≈ 1.19; statistically significant, large)](mindsets-smp8-pre-post-improvement.md) — related

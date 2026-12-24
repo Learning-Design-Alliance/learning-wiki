@@ -14,7 +14,7 @@ grain_size: unit
 # WebQuest
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (11 for, 11 mixed, 3 against) · 16 studies (8 causal, 3 qualitative, 3 design, 2 review), `q1`–`q3` · 1 of 16 report an effect size · 25 claims rest on one study
+> **Evidence** · 26 claims (12 for, 11 mixed, 3 against) · 17 studies (9 causal, 3 qualitative, 3 design, 2 review), `q1`–`q3` · 1 of 17 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 
@@ -115,6 +115,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Claims
 
 - [No reliable difference in Year 7 reading comprehension was detected between Quest schools and schools teaching English as usual (g = -0.04)](../claims/quest-no-significant-reading-comprehension-effect.md) [-W]
+- [Physical education student teachers randomly assigned to learn teaching skills through a WebQuest with group work and peer teaching were rated higher on a taught lesson than those taught by lecture and modelling](../claims/webquest-outperforms-lecture-pe-teaching-performance.md) [+W]
 
 ## Related Patterns
 - [Problem-Based Learning](../patterns/problem-based-learning.md): learners meet an open problem and decide what they need to learn; here the task, the sources and the scaffolds are set by the teacher.

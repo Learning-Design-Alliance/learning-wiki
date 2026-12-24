@@ -13,7 +13,7 @@ generated:
 # Practice
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 54 claims (33 for, 17 mixed, 4 against) · 89 studies (48 causal, 16 quant-synthesis, 14 review, 5 theoretical, 3 associational, 2 design, 1 qualitative), `q1`–`q4` · 22 of 89 report an effect size · 31 claims rest on one study
+> **Evidence** · 57 claims (34 for, 19 mixed, 4 against) · 93 studies (51 causal, 16 quant-synthesis, 15 review, 5 theoretical, 3 associational, 2 design, 1 qualitative), `q1`–`q4` · 22 of 93 report an effect size · 34 claims rest on one study
 
 ## Description
 Practice asks learners to actively apply new knowledge or skills through structured activities rather than passively receiving information. It converts exposure into fluency and retention by requiring learners to generate responses, solve problems, or perform procedures under conditions that gradually approximate the target performance.
@@ -108,6 +108,9 @@ Practice is one of the most consistently supported instructional elements: activ
 - [Technical errors during biotissue training decreased significantly per attempt, but clinically relevant errors remained at the final attempt, especially for pancreaticojejunostomy](../claims/learnbot-error-decrease-residual-errors.md) [~W]
 - [Approximately 86.61% of trainees prioritize suturing and knot-tying practice as the most critical simulator training component](../claims/suturing-knot-tying-most-critical-component.md) [~W]
 - [A four-week home-based online typing-game intervention improves children's MABC-2 manual dexterity standard scores compared to a control group](../claims/typing-intervention-improves-mabc2-manual-dexterity.md) [+W] — attached 2026-11-09 from McGlashan H.L. et al. (2017), which proposed "Free online typing games (Dance Mat Typing, Typing Chef) as a home-based fine motor intervention for 8–10-year-olds"; tests this page's relationship.
+- [One session of mental rotation practice raised 6- to 8-year-olds' scores on the practised kind of rotation task, but no reliable difference was detected on a broader spatial relations test](../claims/no-transfer-spatial-relations-pma.md) [~W]
+- [First-graders weak at patterns who practiced complex patterns to mastery from November to April scored higher on taught and new kinds of pattern problems than classmates given equal time in reading, mathematics or social studies](../claims/patterning-instruction-beats-controls-on-patterning-tests.md) [+W]
+- [Undergraduates who practised Reversi with ordinary discs improved on practised and similar problems with or without move hints, but no reliable gain was detected when the discs were replaced by hard-to-read L shapes](../claims/two-types-of-germane-load-related-to-intrinsic-load.md) [~W]
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

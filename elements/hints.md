@@ -22,7 +22,7 @@ sources:
 # Hints
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 37 claims (18 for, 17 mixed, 2 against) · 27 studies (13 causal, 6 design, 2 review, 2 associational, 2 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 5 of 27 report an effect size · 35 claims rest on one study
+> **Evidence** · 41 claims (18 for, 21 mixed, 2 against) · 31 studies (15 causal, 7 design, 3 associational, 2 review, 2 qualitative, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 5 of 31 report an effect size · 39 claims rest on one study
 
 ## Description
 Hints are partial prompts or cues that help learners continue a task without fully giving away the answer. They are useful when the design goal is to preserve productive struggle while reducing the chance of stuckness, confusion, or abandonment.
@@ -87,6 +87,10 @@ Hints are partial prompts or cues that help learners continue a task without ful
 - [On tasks with GPT hints enabled, the experimental group scored higher on successful submissions averaged across attempts, with statistically parallel improvement slopes](../claims/gpt-hints-higher-successful-submissions.md) [+W] — attached 2026-11-19 from Maciej Pankiewicz et al. (2023), which proposed "RunCode automated assessment platform extended with GPT-3.5 hint generation via API"; tests this page's relationship.
 - [The EN→EN hint generation strategy yields the highest average student gains across setups](../claims/en-to-en-hint-strategy-highest-gains.md) [+W] — attached 2026-11-21 from Junior Cedric Tonga et al. (2025), which proposed "LLM-based student-tutor interaction simulation pipeline for multilingual math hinting".
 - [Hint language substantially impacts student gains, with English hints generally most effective from larger tutors but native-language hints competitive in specific cases](../claims/hint-language-impacts-student-gains.md) [+W] — attached 2026-11-21 from Junior Cedric Tonga et al. (2025), which proposed "LLM-based student-tutor interaction simulation pipeline for multilingual math hinting".
+- [In one ASSISTments video-versus-text hint experiment, choosing each student's hint with a model of individual effects had lower estimated policy risk than giving every student the same hint type](../claims/rcn-outperforms-ta-nt-cfr-assistments.md) [~W]
+- [No reliable difference by age (under 22 or over 22) was detected in how much better IELTS candidates wrote with interactive rather than pre-scripted dynamic assessment hints](../claims/no-da-age-interaction-writing-accuracy.md) [~W]
+- [In a mathematics tutoring log, students who went straight to a hint tended to spend less time on the question than students who attempted it](../claims/hint-takers-spend-less-time-than-attempters.md) [~W]
+- [Undergraduates who practised Reversi with ordinary discs improved on practised and similar problems with or without move hints, but no reliable gain was detected when the discs were replaced by hard-to-read L shapes](../claims/two-types-of-germane-load-related-to-intrinsic-load.md) [~W]
 
 ## The evidence by question
 

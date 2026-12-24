@@ -13,7 +13,7 @@ generated:
 # Puzzle Playground interaction demonstrator
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A Unity-built first-person VR puzzle game that introduces VR object interactions to newcomers through six progressively complex puzzle levels, developed by Elmar Eisemann.
@@ -22,7 +22,6 @@ A Unity-built first-person VR puzzle game that introduces VR object interactions
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [In a nine-person pilot, VR newcomers taught by the Puzzle Playground game did about as many tasks as a reading group and more than a presentation group that had less prior knowledge](../claims/puzzle-playground-faster-vr-interaction-learning.md) [+M]
 
 ## Related Products and Programmes
 -

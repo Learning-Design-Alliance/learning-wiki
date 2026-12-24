@@ -30,7 +30,7 @@ Little Books is a Good Year Books curriculum resource consisting of reproducible
 ### Claims
 - [The evidence base for Little Books is small: only one study met WWC standards, addressing only general reading achievement, with no studies meeting standards for alphabetics, fluency, or comprehension](../claims/little-books-evidence-base-small-one-domain.md) [~W]
 - [The improvement index for Little Books on general reading achievement is +12 percentile points for each delivery variation, averaging +12 percentile points across the study](../claims/little-books-improvement-index-plus-12-percentile.md) [+W]
-- [Using Little Books in kindergarten produces potentially positive effects on general reading achievement, with all three delivery variations (home only, school only, and home and school) outperforming a comparison condition on the Metropolitan Readiness Test](../claims/little-books-potentially-positive-general-reading-achievement.md) [+W]
+- [Kindergartners using Little Books at home, at school or both scored higher than a comparison group on a readiness test, but none of the differences was statistically significant (effect sizes 0.30 to 0.32)](../claims/little-books-potentially-positive-general-reading-achievement.md) [+W]
 - [Joint Book Reading Predicts Literacy Success](../claims/joint-book-reading-predicts-literacy-success.md) [+S]
 - [Parent Involvement Improves Early Reading](../claims/parent-involvement-improves-early-reading.md) [+M]
 
@@ -68,7 +68,7 @@ Little Books are sets of reproducible little books designed to be colored and re
 
 - [The evidence base for Little Books is small: only one study met WWC standards, addressing only general reading achievement, with no studies meeting standards for alphabetics, fluency, or comprehension](../claims/little-books-evidence-base-small-one-domain.md) [~W]
 - [The improvement index for Little Books on general reading achievement is +12 percentile points for each delivery variation, averaging +12 percentile points across the study](../claims/little-books-improvement-index-plus-12-percentile.md) [+W]
-- [Using Little Books in kindergarten produces potentially positive effects on general reading achievement, with all three delivery variations (home only, school only, and home and school) outperforming a comparison condition on the Metropolitan Readiness Test](../claims/little-books-potentially-positive-general-reading-achievement.md) [+W]
+- [Kindergartners using Little Books at home, at school or both scored higher than a comparison group on a readiness test, but none of the differences was statistically significant (effect sizes 0.30 to 0.32)](../claims/little-books-potentially-positive-general-reading-achievement.md) [+W]
 - [Joint Book Reading Predicts Literacy Success](../claims/joint-book-reading-predicts-literacy-success.md) [+S]
 - [Parent Involvement Improves Early Reading](../claims/parent-involvement-improves-early-reading.md) [+M]
 

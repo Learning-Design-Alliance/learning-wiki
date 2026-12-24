@@ -45,4 +45,3 @@ Inductive thematic analysis of 12 semi-structured teacher interviews found 8 of 
 
 
 ## Related Claims
-- [Video analysis showed teachers enacted the same MDP in different ways and situations, while perceiving barriers to consistent implementation](m-plans-enactment-variation-and-implementation-barriers.md) — related

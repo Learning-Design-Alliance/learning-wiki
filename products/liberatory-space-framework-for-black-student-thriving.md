@@ -13,7 +13,7 @@ generated:
 # Liberatory Space framework for Black student thriving
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A framework developed for Long Beach Unified School District's Black Community to guide the design of environments that promote Black students' belonging, identity affirmation, agency, and achievement.
@@ -22,7 +22,6 @@ A framework developed for Long Beach Unified School District's Black Community t
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [The 10 Elements of Black Student Excellence emerged from qualitative analysis of listening sessions with more than 314 Black students, families, teachers, and community members](../claims/ten-elements-from-314-listening-sessions.md) [+M]
 
 ## Related Products and Programmes
 -

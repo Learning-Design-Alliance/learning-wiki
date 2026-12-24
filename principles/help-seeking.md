@@ -22,7 +22,7 @@ sources:
 # Help Seeking
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 38 claims (10 for, 26 mixed, 2 against) · 28 studies (13 causal, 8 associational, 4 review, 2 design, 1 quant-synthesis), `q1`–`q3` · 9 of 28 report an effect size · 36 claims rest on one study
+> **Evidence** · 42 claims (10 for, 30 mixed, 2 against) · 31 studies (13 causal, 10 associational, 4 review, 2 design, 1 quant-synthesis, 1 qualitative), `q1`–`q3` · 9 of 31 report an effect size · 40 claims rest on one study
 
 ## Conditional relationship
 
@@ -75,6 +75,13 @@ A proposal. The wiki's claims test feedback on help seeking and describe who see
 - The Help Tutor evidence is one research group's classroom studies in geometry (Roll et al. 2011 and Koedinger et al. 2008 on the claim pages, summarised in Aleven 2016). Help-seeking behaviour improved with effect sizes up to d = 1.47 on in-tutor error rates; domain learning did not differ.
 - The goals, teacher-help and prior-knowledge claims are associational: they say who seeks help, not what seeking help causes.
 - One observational study found high hint users scoring about 0.15 SD lower on an algebra posttest than matched low users ([high hint users scored lower](../claims/high-hint-users-lower-posttest-observational.md) [~M]); heavy use may mark struggle rather than cause lower scores.
+
+## Claims
+
+- [Seventh-grade girls asked for slightly fewer hints and made slightly fewer attempts per problem than boys in the same classes on ASSISTments maths homework, with no reliable difference detected in time spent or accuracy](../claims/girls-fewer-hint-requests-attempts-assistments.md) [~W]
+- [Persistent students who asked for more than one answer-giving hint while leaving some problems without hints were more often stuck in unproductive persistence than persistent students overall](../claims/two-types-wheel-spinning-students-assistments.md) [~W]
+- [In a mathematics tutoring log, students who went straight to a hint tended to spend less time on the question than students who attempted it](../claims/hint-takers-spend-less-time-than-attempters.md) [~W]
+- [Over 12 weeks of graduated whole-class prompting on essay revision, one class of English learners went from mostly silence or requests for hints to mostly correcting errors on their own](../claims/reciprocity-shifted-toward-self-regulation.md) [~W]
 
 ## Examples
 

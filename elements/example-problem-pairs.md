@@ -13,7 +13,7 @@ generated:
 # Example Problem Pairs
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 8 claims (4 for, 3 mixed, 1 against) · 9 studies (3 causal, 3 review, 2 theoretical, 1 design), `q1`–`q3` · 1 of 9 report an effect size · 5 claims rest on one study
+> **Evidence** · 10 claims (4 for, 5 mixed, 1 against) · 11 studies (5 causal, 3 review, 2 theoretical, 1 design), `q1`–`q3` · 1 of 11 report an effect size · 7 claims rest on one study
 
 ## Description
 An example problem pair pairs a fully worked example with a structurally identical (isomorphic) problem that the learner must solve immediately afterward. The learner studies the expert solution, then applies the same procedure to a near-transfer task, alternating example study and problem solving across a sequence.
@@ -58,6 +58,8 @@ Example problem pairs reduce unguided search during early skill acquisition whil
 - [The worked example effect holds for the schema-acquisition goal, but other instructional goals may be better served by other means](../claims/worked-example-effect-goal-dependent.md) [~W]
 - [Solving an isomorphic practice problem after studying a worked example improves prospective monitoring accuracy, with mixed effects on regulation accuracy](../claims/practice-problem-after-example-improves-monitoring.md) [~W]
 - [Alternating examples and problems yielded more learning than examples alone and more conceptual knowledge than problem-solving alone](../claims/examples-plus-problems-beat-examples-alone.md) [+W]
+- [Giving Algebra I teachers supplemental worked-example pairs to compare produced no reliable difference in students' algebra scores after a year, when most used them less than once a week](../claims/comparison-curriculum-negligible-impact-algebra-i.md) [~W]
+- [Algebra assignments pairing worked examples with practice problems showed no reliable overall gain over problem-only assignments, with a non-significant trend toward better procedural scores in high-minority classrooms](../claims/example-based-assignments-high-minority-classrooms-procedural-gains.md) [~W]
 
 ## Related Elements
 - [Worked Examples](worked-examples.md) — the example component of the pair

@@ -46,3 +46,6 @@ Authors' discussion of the observation data: although teachers rewarded academic
 
 ## Related Claims
 - [After a six-hour training program, teachers began using social skills teaching techniques in observed lessons, while untrained teachers used only some rewarding](sstp-technique-use-ratio-55-to-92.md) — possibly the same claim (merge candidate)
+- [Inclusive classroom teachers who took a six-hour social skills teaching program scored higher on a knowledge test than untrained teachers after training and at follow-up](sstp-increases-teacher-social-skills-teaching-knowledge.md) — related
+- [Teachers trained in a six-hour social skills teaching program were observed using rewarding, prompting and modeling more often than untrained teachers after training and at follow-up](sstp-increases-use-of-teaching-techniques.md) — a broader claim this one bears on
+- [After a six-hour social skills teaching program, more social skills were rated critical for students with special needs by a majority of trained teachers, while a majority of untrained teachers rated none critical](sstp-raises-teacher-expectations-social-skills.md) — related

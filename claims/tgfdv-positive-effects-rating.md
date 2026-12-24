@@ -66,7 +66,7 @@ WWC rating rationale: criterion 1 required two or more studies showing statistic
 ## Related Claims
 - [Building Decision Skills combined with service learning has potentially positive effects on high school students' knowledge, attitudes, and values](bds-service-learning-potentially-positive-kav.md) — related
 - [The WWC rates Project CRISS® as having potentially positive effects on comprehension for adolescent learners, with an average improvement index of +20 percentile points](project-criss-potentially-positive-comprehension-rating.md) — related
-- [In a quasi-experimental study, Too Good for Drugs and Violence produced statistically significant effects on attitudes toward violence, emotional competence, social and resistance skills, and goals and decisionmaking](tgfdv-quasi-experimental-significant-effects.md) — related
+- [In a quasi-experimental study, Too Good for Drugs and Violence students scored significantly higher than comparison students on attitudes toward violence, emotional competence, and social and resistance skills](tgfdv-quasi-experimental-significant-effects.md) — related
 - [Too Good for Drugs shows no discernible effects on student knowledge, attitudes, and values across two randomized controlled trials](too-good-for-drugs-no-discernible-kav-effects.md) — reports the opposite
 - [In the RCT, the average effect across knowledge, attitudes, and values outcomes was substantively important (0.35) but not statistically significant, with several individual outcomes null](tgfdv-rct-average-effect-not-significant.md) — related
 - [WWC improvement indices for Too Good for Violence are +18 percentile points for behavior and +16 for knowledge, attitudes, and values](tgv-improvement-indices-18-16.md) — related

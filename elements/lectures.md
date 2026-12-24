@@ -14,7 +14,7 @@ generated:
 # Lectures
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 19 claims (10 for, 6 mixed, 3 against) · 40 studies (15 causal, 10 review, 8 quant-synthesis, 3 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 12 of 40 report an effect size · 11 claims rest on one study
+> **Evidence** · 19 claims (10 for, 6 mixed, 3 against) · 41 studies (15 causal, 11 review, 8 quant-synthesis, 3 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 12 of 41 report an effect size · 11 claims rest on one study
 
 ## Description
 A lecture is an instructor-led presentation that delivers content in a structured, sequenced format to a group of learners. It functions as an efficient means of transmitting foundational knowledge — explaining concepts, modeling reasoning, and organizing material — but its effectiveness depends on how attention is managed and how actively learners process the presented content.

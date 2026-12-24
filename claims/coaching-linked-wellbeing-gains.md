@@ -46,3 +46,4 @@ Qualitative thematic analysis (realised-value themes) of open-ended responses in
 
 ## Related Claims
 - [ADHD coaching helped college students with ADHD set more specific goals broken into component steps with incremental deadlines](adhd-coaching-improved-goal-attainment-process.md) — related
+- [Six college students with ADHD or learning disabilities said coaching helped them plan, manage emotions and persist at tasks, but survey scores showed no significant difference from uncoached students](coaching-improves-executive-functioning-skills-six-ways.md) — related

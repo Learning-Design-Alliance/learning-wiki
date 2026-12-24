@@ -46,4 +46,3 @@ Theoretical argument stated in the abstract: experiments operating for decades w
 
 ## Related Claims
 - [Enrollment in the specialized 'physicists' class increased across generations, which the authors attribute to attractive curricula and enriched activities](physicists-class-enrollment-growing.md) — related
-- [Researchers argue that the teacher shortage in poor school districts may stem more from retaining teachers than from attracting them](teacher-shortage-retention-not-recruitment-poor-districts.md) — related

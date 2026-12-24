@@ -73,3 +73,4 @@ The review reports two null results: Bolling et al.'s quasi-experiment (n = 617)
 - [Outdoor learning in nature reduces student stress (cortisol decline), but stress-restoration findings are mixed by measure and age](outdoor-learning-reduces-student-stress-cortisol.md) — related
 - [Students perceive diversity in learning—varied content, outdoor and technology-supported approaches, and physical activity—as essential to fun in learning](diversity-in-learning-fun-element.md) — related
 - [Nature exposure relieves stress in learners, including experimentally demonstrated reductions in heart rate and self-reported stress](nature-exposure-reduces-learner-stress.md) — related
+- [In one Ghanaian kindergarten class, researchers observed that children who rarely spoke in class were more engaged during outdoor lessons led by community Elders](elder-led-outdoor-learning-increases-participation.md) — a narrower finding that bears on this claim

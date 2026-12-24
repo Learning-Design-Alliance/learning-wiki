@@ -12,7 +12,7 @@ generated:
 # Task Analysis
 
 > **Design Method** · [All design methods](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 15 studies (7 causal, 6 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 1 of 15 report an effect size
+> **Evidence** · 3 claims (2 for, 1 mixed) · 16 studies (7 causal, 7 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 1 of 16 report an effect size
 
 ## Description
 Task analysis is the systematic decomposition of a target task into its constituent steps, subtasks, prerequisite knowledge, and — in its cognitive form — the invisible decisions and strategies experts use. It is carried out before instruction is designed, typically through expert interviews, observation, think-aloud protocols, or document analysis, and produces a structured map of what must be taught, sequenced, and practiced.

@@ -46,5 +46,4 @@ Quasi-experimental post-test comparison between group 1 (traditional memorizatio
 
 ## Related Claims
 - [Advanced-level English proficiency rose from 27% to 71% after multiple intelligences instruction](mi-instruction-advanced-proficiency-rise.md) — related
-- [Seventh graders taught with a Multiple Intelligences strategy developed more positive environmental attitudes than peers taught by traditional methods](mi-strategy-higher-environmental-attitude.md) — related
 - [Identifying students' multiple intelligences profiles increased motivation from 28% to 91% in a quasi-experimental EFL study](mi-profile-awareness-boosts-motivation-elt.md) — related

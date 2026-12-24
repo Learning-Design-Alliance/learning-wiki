@@ -68,4 +68,3 @@ Findings-section questionnaire item (N = 26): students agreed they found "the pr
 
 ## Related Claims
 - [Students experienced difficulty starting fieldwork due to the ambiguous nature of ill-structured problems, team-balance frustration, and felt 8 weeks were not enough](pf-course-reported-difficulties-ambiguity-team-balance-duration.md) — related
-- [Proof construction was more difficult than mathematical understanding tasks, with students showing seven recurring proof difficulties](proof-construction-harder-than-understanding.md) — related

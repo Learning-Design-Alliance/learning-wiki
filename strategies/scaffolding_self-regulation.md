@@ -13,7 +13,7 @@ generated:
 # Scaffolding Self-Regulation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 12 claims (8 for, 2 mixed, 2 against) · 34 studies (10 causal, 10 review, 8 quant-synthesis, 5 theoretical, 1 qualitative), `q1`–`q4` · 7 of 34 report an effect size
+> **Evidence** · 12 claims (8 for, 2 mixed, 2 against) · 35 studies (11 review, 10 causal, 8 quant-synthesis, 5 theoretical, 1 qualitative), `q1`–`q4` · 7 of 35 report an effect size
 
 ## Description
 Scaffolding self-regulation means providing temporary external structure — task breakdowns, prompts, models, and check-ins — that helps learners plan, monitor, and control their own behavior and emotional responses, then progressively withdrawing that structure as internal control develops. The goal is not task completion but the transfer of regulatory responsibility from teacher or system to learner. It is carried out through modeling of self-regulatory strategies, guided practice with prompts, and fading of support in an emotionally safe context where errors are treated as information rather than failure.

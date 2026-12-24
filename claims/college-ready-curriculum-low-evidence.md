@@ -45,8 +45,6 @@ The panel's review of course-taking studies for Recommendation 1. Six studies po
 
 
 ## Related Claims
-- [Mandated rigorous-curriculum policies in CPS sometimes had adverse consequences: the IDS initiative saw test scores decline and the college-prep-for-all policy increased course failure without achievement gains](mandated-rigor-policies-adverse-consequences.md) — related
 - [Three of four DCPS high schools mandating AP enrollment had higher AP exam taking and passing rates after the mandate, but passing rates remained generally low](ap-mandate-higher-taking-passing-rates-low.md) — related
-- [Students who received the personalized AP message were more likely to take an AP exam and passed a higher number of exams, making them eligible for college credit](personalized-ap-message-increases-exam-taking-and-passing.md) — related
+- [Students who received a personalized AP message and went over their PSAT report were more likely to take an AP exam and passed more exams, while the message had no detected effect in schools without that review](personalized-ap-message-increases-exam-taking-and-passing.md) — related
 - [Course availability can disrupt community college students' educational trajectories](course-availability-disrupts-community-college-trajectories.md) — related
-- [Years of science study in high school are directly related to college entrance exam achievement, and Hispanic and Black students complete advanced science courses at smaller rates](years-science-study-sat-achievement.md) — related

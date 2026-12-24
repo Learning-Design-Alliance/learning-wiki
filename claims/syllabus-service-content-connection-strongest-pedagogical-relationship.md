@@ -65,3 +65,4 @@ One correlational analysis of a five-year course-evaluation dataset is recorded.
 - [A specific civic education subject provides valuable knowledge but is insufficient on its own to develop civic competence](civic-subject-alone-insufficient.md) — related
 - [Students who reported exploring diversity in community-based learning courses also rated their civic competence higher on every outcome](diversity-enhances-all-civic-competence-outcomes.md) — related
 - [Community projects need conceptual framing to avoid narrowing the learning object](community-projects-need-conceptual-framing-to-avoid-narrowing-the-learning-object.md) — related
+- [In one university's community-based learning courses, students' self-reported civic competence was associated with exploring diversity and with a syllabus that clearly connected the service work to course content](discussion-common-race-political-topics-underused.md) — possibly the same claim (merge candidate)

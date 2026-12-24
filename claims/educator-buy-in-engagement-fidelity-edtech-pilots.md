@@ -84,3 +84,4 @@ Discussion section example: Highline teachers who reviewed and recommended Ratio
 - [Teachers were more involved with students who felt less competent, performed lower, and were less task-focused](teacher-involvement-lower-competence-students.md) — related
 - [Integrating hard scaffolds such as worksheets into PBL may reduce students' feelings of choice and autonomy](worksheets-may-reduce-autonomy-in-pbl.md) — related
 - [By May, Tools teachers were still enthusiastic about teaching while all control teachers were exhausted, with over three-quarters of Tools teachers but no control teachers choosing the most positive ratings](tools-rct-teacher-enthusiasm-burnout.md) — related
+- [Students who rated their teacher as knowing a piloted education technology program better also reported more benefit from it, on every outcome asked about](teacher-knowledge-higher-perceived-benefit.md) — related

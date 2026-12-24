@@ -36,7 +36,7 @@ sources:
 # Adaptive Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 101 claims (57 for, 40 mixed, 4 against) · 104 studies (42 causal, 22 review, 14 design, 10 quant-synthesis, 8 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 19 of 104 report an effect size · 89 claims rest on one study
+> **Evidence** · 104 claims (58 for, 41 mixed, 5 against) · 108 studies (43 causal, 23 review, 16 design, 10 quant-synthesis, 8 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 19 of 108 report an effect size · 92 claims rest on one study
 
 ## Conditional relationship
 
@@ -221,6 +221,9 @@ Within-system performance, aligned achievement, standardised achievement, delaye
 - [Only learners given the largest difficulty adaptations reported significant changes in perceived difficulty, and the changes were small](../claims/difficulty-adaptation-perceived-difficulty-changes.md) [~W]
 - [Maintenance and generalization evidence is sparse: five of nine studies had no maintenance data, and only one study reported generalization results](../claims/tcsm-sparse-maintenance-generalization.md) [~W]
 - [ITS effects are similar for low-achieving students and the general student population](../claims/its-effects-similar-low-achievers-general-population.md) [~W]
+- [In a simulated-student test, a tutor using Deep Knowledge Tracing to decide mastery kept treating skills in multi-step problems as unmastered and assigned nearly every problem of one type](../claims/dkt-limitation-multi-step-mastery-learning.md) [-W]
+- [Tracing the likely causes of a learner's multiplication errors worked best from the last 30 errors, the longest history tested, rather than from 1 to 15](../claims/larger-error-windows-improve-set-ranking.md) [+W]
+- [No reliable difference by age (under 22 or over 22) was detected in how much better IELTS candidates wrote with interactive rather than pre-scripted dynamic assessment hints](../claims/no-da-age-interaction-writing-accuracy.md) [~W]
 
 ## Related Principles
 - [Cognitive Load Management](cognitive-load-management.md) — adaptation is the primary mechanism for keeping intrinsic load matched to learner expertise over time

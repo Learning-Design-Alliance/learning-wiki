@@ -14,7 +14,7 @@ generated:
 # Simulation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 833 claims (586 for, 220 mixed, 27 against) · 565 studies (297 causal, 98 design, 84 review, 41 quant-synthesis, 22 associational, 20 qualitative, 3 theoretical), `q1`–`q4` · 97 of 565 report an effect size · 814 claims rest on one study
+> **Evidence** · 838 claims (588 for, 223 mixed, 27 against) · 567 studies (298 causal, 98 design, 85 review, 41 quant-synthesis, 22 associational, 20 qualitative, 3 theoretical), `q1`–`q4` · 97 of 567 report an effect size · 819 claims rest on one study
 
 ## Description
 A simulation is an interactive model of a real or hypothetical system — physical, biological, economic, social, or procedural — in which learners take actions, observe the consequences, and adjust their approach. Unlike a [Demonstration](demonstration.md), which presents expert performance for observation, a simulation makes the learner the actor, embedding practice inside a simplified environment where errors are safe and consequences are visible.
@@ -888,6 +888,11 @@ Simulations support learning by making system dynamics explorable: learners buil
 - [Memory for the order of putting on and removing protective equipment does not differ significantly between a VR game and an instructional video watched in a headset](../claims/no-significant-difference-ppe-order-memory-vr-game-vs-video-in-headset.md) [~W] — attached 2026-12-23 from Liang Zhou et al. (2025), which proposed "VR protective-equipment game with zoned rooms and doors that open only after a correct sequence".
 - [Chemistry undergraduates using VR molecular modelling show larger gains on spatial reasoning tests than a group taught with lectures, model kits and desktop software](../claims/chemistry-undergraduates-vr-molecular-modelling-larger-spatial-test-gains-than-kits-and-desktop.md) [+W] — attached 2026-12-23 from Simerpreet (2025), which proposed "VR molecular modelling environment with exploration, learning and assessment modes"; tests this page's relationship.
 - [Healthcare workers rate a simulated 3D radiation field and body dosimeter as helping them see exposure risk and adjust posture](../claims/healthcare-workers-rate-visible-radiation-field-in-simulation-as-highlighting-exposure-risk.md) [+W] — attached 2026-12-23 from Monaco Maria Grazia Lourdes et al. (2025), which proposed "Cross-reality operating room simulation with a visible radiation field and body dosimeter".
+- [All 19 studies in a systematic review reported better assessed performance among medical students after simulation training, with no pooled effect estimated](../claims/sbme-improves-knowledge-performance-undergraduates.md) [+W]
+- [Studies in a systematic review found that simulator practice improved medical students' heart examination skills, but detected no improvement in lung examination](../claims/sbme-cardiac-not-respiratory-auscultation.md) [~W]
+- [High school students' gains in knowledge and attitudes after playing online clinical trial simulations did not differ reliably by gender or by minority status](../claims/vct-benefits-across-gender-ethnicity.md) [~W]
+- [High school students who played two online clinical trial simulations gained slightly more knowledge of experimental design than students who played one](../claims/vct-two-simulations-greater-knowledge-gain.md) [+W]
+- [High school students who played two online clinical trial simulations did not differ reliably from those who played one in change in clinical trials career interest or in hopes of a scientific career](../claims/vct-possible-selves-small-gain-no-dose-effect.md) [~W]
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

@@ -50,8 +50,8 @@ Multisite impact-variation analysis (Bloom & Weiland, 2015; n = 3,465–3,529 de
 ## Related Claims
 - [Head Start impacts on vocabulary and numeracy are larger for dual language learners, especially those with low pretest scores, than for their peers](head-start-impacts-larger-for-dll-and-low-pretest-children.md) — related
 - [Head Start's impacts on children's enrollment in Head Start, center-based care, and high-quality care vary substantially across sites](head-start-enrollment-impacts-vary-across-sites.md) — related
-- [Methods for estimating impacts when treatment effects vary apply to randomized controlled trials and are also applicable to quasi-experimental designs](varying-effects-methods-rct-and-quasi-experimental.md) — related
 - [Head Start's vocabulary impacts are concentrated among children who would otherwise receive home-based care, with no average advantage over other center-based alternatives](counterfactual-care-type-moderates-head-start-impacts.md) — related
 - [Head Start's impacts on receptive vocabulary are larger in urban than rural communities, while impacts on oral comprehension are larger in rural communities](urban-rural-moderation-of-head-start-impacts.md) — related
 - [Head Start shows larger effects on cognitive outcomes relative to non-center care than relative to center care, with non-zero effects only for Non-Center Compliers](head-start-larger-effect-noncenter-compliers.md) — related
 - [Enrolment in Early Head Start was associated with higher cognitive skill scores at age three for children in poverty](early-head-start-higher-cognitive-scores-age-three.md) — related
+- [Each additional hour per day in Head Start raised low-income preschoolers' applied math problem scores by an estimated .046 SD](head-start-hour-wj-applied-problems-increase.md) — related

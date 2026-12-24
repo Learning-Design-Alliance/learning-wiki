@@ -31,7 +31,7 @@ sources:
 # Worked Examples
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 44 claims (22 for, 19 mixed, 3 against) · 44 studies (32 causal, 5 theoretical, 4 review, 3 quant-synthesis), `q1`–`q4` · 12 of 44 report an effect size · 31 claims rest on one study
+> **Evidence** · 46 claims (22 for, 21 mixed, 3 against) · 46 studies (34 causal, 5 theoretical, 4 review, 3 quant-synthesis), `q1`–`q4` · 12 of 46 report an effect size · 33 claims rest on one study
 
 ## Conditional relationship
 
@@ -174,6 +174,8 @@ The authors recommend assigning worked-example type by prior knowledge: "by appl
 - [Worked examples result in better performance than conventional problem solving with no guidance, per prior work cited in the thesis](../claims/worked-examples-better-than-problem-solving-cited.md) [+W]
 - [Worked-example effects in a 3D role-playing game for chemical formulas: significant on knowledge comprehension, marginal on knowledge application](../claims/worked-example-effect-3d-game-chemical-formulas.md) [~W]
 - [Preceding worked-example demonstrations increase instructional efficiency in technology-enhanced learning of sectional anatomy](../claims/worked-example-demonstrations-increase-instructional-efficiency.md) [+W]
+- [Algebra assignments pairing worked examples with practice problems showed no reliable overall gain over problem-only assignments, with a non-significant trend toward better procedural scores in high-minority classrooms](../claims/example-based-assignments-high-minority-classrooms-procedural-gains.md) [~W]
+- [Giving Algebra I teachers supplemental worked-example pairs to compare produced no reliable difference in students' algebra scores after a year, when most used them less than once a week](../claims/comparison-curriculum-negligible-impact-algebra-i.md) [~W]
 
 ## Examples
 

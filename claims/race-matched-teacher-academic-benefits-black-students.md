@@ -64,7 +64,6 @@ The review attributes this long-term finding to a second reanalysis of the same 
 
 
 ## Related Claims
-- [Research by others indicates pairing teachers and students of the same race significantly increases reading and math achievement of Black and White students and raises high school completion probability](race-matched-teacher-achievement-benefits.md) — possibly the same claim (merge candidate)
 - [Students of color benefit academically and behaviorally from having teachers of the same race.](same-race-teacher-benefits.md) — related
 - [Teacher impacts on Black students' test scores vary widely, from 0.2 standard deviations in middle school English to 0.5 standard deviations in elementary school math between high- and low-effectiveness teachers](teacher-effectiveness-black-students-varies-widely.md) — related
 - [Having a teacher highly effective for Black students shows no detrimental effect on non-Black students' test scores](no-detrimental-effect-non-black-students.md) — related

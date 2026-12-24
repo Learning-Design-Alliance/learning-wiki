@@ -12,7 +12,7 @@ generated:
 # Choice Based Learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 14 studies (6 review, 3 causal, 3 theoretical, 2 quant-synthesis), `q1`–`q4` · 2 of 14 report an effect size
+> **Evidence** · 3 claims (2 for, 1 mixed) · 15 studies (7 review, 3 causal, 3 theoretical, 2 quant-synthesis), `q1`–`q4` · 2 of 15 report an effect size
 
 ## Description
 Choice based learning structures decision points into instruction so learners select among meaningful options — what topic to study, which process to use, how to demonstrate learning, or where and with whom to work. The choices must be consequential and aligned to learning goals; offering trivial or overwhelming option sets does not produce the same effects.

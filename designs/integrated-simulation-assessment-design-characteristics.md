@@ -17,7 +17,7 @@ sources:
 # Integrated simulation performance assessment design characteristics
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The report enumerates four design characteristics of its integrated simulation performance assessment: "(a) relevant, project-based scenarios that include meaningful, real-world tasks; (b) individual and team processes and products; (c) a technology base using Web-based, networked systems; and (d) model-based assessments that integrate types of cognitive learning, grade level, and content area." This pattern describes the lesson/unit-level design of technology-based performance assessment suites combining individual and team tasks.
@@ -38,7 +38,6 @@ The report enumerates four design characteristics of its integrated simulation p
 
 ### Claims
 
-- [CRESST assessment tools show feasibility in evaluation data, but reliability and validity information is limited](../claims/cresst-tools-feasible-limited-validity.md) [+W]
 
 ## Related Patterns
 - 

@@ -51,10 +51,8 @@ Authors' analysis of California Longitudinal Pupil Achievement Data System (CALP
 ## Related Claims
 
 - [School test score averages are strongly related to the income of the families a school serves](school-test-scores-strongly-related-to-family-income.md) — the general claim this finding bears on, with the studies behind it
-- [OUSD's open-access dual enrollment program maintains an 82 percent course pass rate among predominantly first-generation, low-income students and students of color](ousd-open-access-dual-enrollment-high-pass-rates.md) — related
 - [Dual enrollment programs have positive effects on college degree attainment, with an average improvement index of +25 percentile points](dual-enrollment-positive-degree-attainment.md) — related
 - [Removing Criterion 4 would likely increase reclassification rates for ready students, particularly those with disabilities or from lower socioeconomic backgrounds, without harming academic performance](removing-criterion4-increases-reclassification.md) — related
-- [In OUSD dual enrollment courses, students most often identify the point person as their main source of support, at higher rates than the instructor, peers, or family](students-identify-point-person-main-support.md) — related
 - [In a 700-student open-ended systems programming project graded by specification document rather than code, in-person test failure rates rose and inspected code failed to meet specifications](open-ended-spec-project-rising-test-failure.md) — related
 - [The strongest college-readiness predictors measure four broad constructs: academic preparation, aspirations and expectations, socioeconomic status, and teacher perceptions](four-college-readiness-constructs-factor-analysis.md) — related
 - [Learners who had narrowly failed (code 2) or attained distinctions (code 7) in Grade 9 derived the greatest benefit from regular use](prior-attainment-codes-2-and-7-greatest-benefit.md) — related

@@ -69,4 +69,3 @@ Model 1 separate regressions for each support category on attendance change. Sch
 - [The association between support increases and outcomes is moderated by school poverty and racial composition](support-outcome-moderators-poverty-race.md) — related
 - [Increases in individual and school-wide supports are associated with DIBELS benchmark improvements in elementary schools, but not significantly in mutually controlled models](supports-dibels-benchmark-association.md) — related
 - [Staff agreement that schools provide adequate counseling and support services rose from 59 percent in 2021 to 70 percent in 2023](cal-well-staff-adequate-services-59-to-70-percent.md) — related
-- [Schools with YMHC members reported reductions in behavioral referrals and improved student attendance in Year 1](ymhc-schools-reported-referral-and-attendance-gains.md) — related

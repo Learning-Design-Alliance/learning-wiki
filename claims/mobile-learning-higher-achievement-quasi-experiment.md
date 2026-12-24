@@ -47,4 +47,3 @@ Quasi-experiment with 50 students in two equal groups (25 each) studying the Str
 ## Related Claims
 - [Mobile learning produced significantly higher conversational skills ratings than face-to-face learning in the same quasi-experiment](mobile-learning-conversational-skills-gain.md) — related
 - [Undergraduates taught with tablets and mobile access to course materials scored higher on a course achievement test than those taught by lectures with computer access to the materials](mobile-learning-improves-achievement-quasi-experiment.md) — possibly the same claim (merge candidate)
-- [Assimilating and Diverging learners significantly outperform Converging and Accommodating learners on course achievement when learning via mobile Facebook](assimilating-diverging-outperform-converging-accommodating-mobile-facebook-achievement.md) — related

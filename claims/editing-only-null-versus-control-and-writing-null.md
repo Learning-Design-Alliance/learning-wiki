@@ -45,3 +45,5 @@ Null and trend findings from the randomized design experiment's pairwise analyse
 
 
 ## Related Claims
+- [Four weeks of small-group editing lessons that contrasted home and school English raised scores on editing sentences into School English compared with no intervention, but not use of School English forms in story writing](dialect-awareness-beats-control-editing-task.md) — related
+- [Adding explicit contrast of home and school English to editing lessons gave no reliable gain over editing lessons alone at the .05 level, though editing scores leaned higher](dialect-awareness-marginal-dvar-and-beats-editing-only.md) — related

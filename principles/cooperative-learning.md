@@ -13,7 +13,7 @@ generated:
 # Cooperative Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 70 claims (40 for, 28 mixed, 2 against) · 65 studies (35 causal, 20 quant-synthesis, 6 review, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 24 of 65 report an effect size · 56 claims rest on one study
+> **Evidence** · 73 claims (42 for, 29 mixed, 2 against) · 66 studies (36 causal, 20 quant-synthesis, 6 review, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 24 of 66 report an effect size · 59 claims rest on one study
 
 ## Conditional relationship
 
@@ -141,6 +141,9 @@ Immediate group performance, individual achievement at the end of a unit, delaye
 - [Cooperative learning showed a significant cross-level interaction with pretest computation competence at posttest, with higher-pretest students benefiting more from CL than control peers](../claims/cl-pretest-cross-level-interaction-posttest.md) [~W]
 - [A 10-week structured intervention including cooperative learning produced no statistically significant main effects on non-counting computation competence of grade-2 persistent counters relative to a control group at posttest](../claims/structured-cooperative-intervention-no-main-effect-posttest.md) [-W]
 - [The cross-level interaction favoring cooperative learning for higher-pretest students was not found at follow-up, indicating no long-term impact](../claims/cl-interaction-not-persistent-follow-up.md) [~W]
+- [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in mathematics understanding than a conventionally taught group, but not five weeks after it stopped](../claims/tgt-improves-mathematics-understanding.md) [+W]
+- [Grade 11 students taught with cooperative Teams-Games-Tournament for five weeks scored higher in written mathematics communication than a conventionally taught group, but not five weeks after it stopped](../claims/tgt-improves-mathematics-communication.md) [+W]
+- [Five weeks after cooperative Teams-Games-Tournament lessons stopped, Grade 11 students' lead over a conventionally taught group in mathematics understanding and communication had gone](../claims/tgt-gains-not-sustained-after-withdrawal.md) [~W]
 
 ## Related Principles
 

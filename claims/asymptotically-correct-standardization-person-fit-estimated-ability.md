@@ -48,4 +48,3 @@ Analytical consequence reported in the article's abstract: the derived null dist
 ## Related Claims
 - [Asymptotic Null Distribution Linear Person Fit Estimated Ability](asymptotic-null-distribution-linear-person-fit-estimated-ability.md)
 - [Estimating the ability parameter usually decreases the asymptotic variance of linear person fit statistics](ability-estimation-usually-decreases-person-fit-asymptotic-variance.md) — related
-- [Preliminary findings indicate close correspondence between standard errors estimated from the derived formulae with plausible parameter values and standard errors obtained from fitting models to actual data.](csits-formulae-correspondence-actual-data.md) — related

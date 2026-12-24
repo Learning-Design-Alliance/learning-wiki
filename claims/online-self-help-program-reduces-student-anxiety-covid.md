@@ -51,3 +51,4 @@ Non-randomized controlled pilot study with 114 university students (46 intervent
 - [A four-week smartphone meditation app reduces psychological distress in school system employees at post-intervention and three-month follow-up](hmp-reduces-psychological-distress-school-employees.md) — related
 - [CBCS produced a significant posttest reduction in PSS scores versus waitlist control](cbcs-significant-posttest-pss-reduction-vs-waitlist.md) — related
 - [The program had little effect on students' coping strategies, with only humor use increasing in the intervention group](program-little-effect-coping-strategies-humor-increase.md) — related
+- [Teacher students shown humorous fish videos just before a fish dissection reported lower state anxiety than those shown a life-history film](humor-video-reduces-pre-dissection-anxiety.md) — related

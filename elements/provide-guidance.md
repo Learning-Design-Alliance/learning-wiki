@@ -13,7 +13,7 @@ generated:
 # Provide guidance
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 18 claims (9 for, 7 mixed, 2 against) · 35 studies (16 causal, 7 review, 5 quant-synthesis, 3 theoretical, 2 qualitative, 1 associational, 1 design), `q1`–`q4` · 5 of 35 report an effect size · 9 claims rest on one study
+> **Evidence** · 18 claims (9 for, 7 mixed, 2 against) · 36 studies (16 causal, 8 review, 5 quant-synthesis, 3 theoretical, 2 qualitative, 1 associational, 1 design), `q1`–`q4` · 5 of 36 report an effect size · 9 claims rest on one study
 
 ## Description
 Providing guidance means supplying learners with scaffolding, models, worked examples, or coaching support while they acquire new knowledge or skills. The instructor or system structures the task enough to prevent unproductive search and error, then progressively withdraws support as competence develops.

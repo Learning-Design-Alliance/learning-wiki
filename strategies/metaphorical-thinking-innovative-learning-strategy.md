@@ -17,7 +17,7 @@ sources:
 # Apply innovative learning such as the metaphorical thinking method from elementary to secondary education so teachers and students think more comprehensively
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends innovative learning to raise questioning ability: "it needs an effort in the form of innovative learning such as metaphorical Thinking method that can be applied from elementary to secondary education, so that both teachers and students will be accustomed to think more comprehensively from all directions of thought in solving problems of mathematics education." It rests on the experiment's finding that MT learning outperformed conventional learning.
@@ -42,8 +42,6 @@ The article recommends innovative learning to raise questioning ability: "it nee
 
 ## Claims
 
-- [Junior high mathematics teachers taught with metaphorical thinking learning show better mathematical questioning ability than teachers taught conventionally](../claims/metaphorical-thinking-improves-teacher-questioning-ability.md) [+W]
-- [Teachers' mathematical questioning ability falls short on the non-routine and open-ended question indicators in both learning conditions](../claims/questioning-ability-weak-on-non-routine-open-ended.md) [+W]
 
 ## Related Strategies
 - 

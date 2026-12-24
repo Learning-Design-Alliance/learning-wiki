@@ -45,8 +45,8 @@ Cross-level comparison in the Findings section of the quasi-experiment: the arti
 
 
 ## Related Claims
-- [Students taught with culture-based RME show better character than students taught with conventional mathematics education](rme-culture-based-better-character.md) — related
+- [Students taught with culture-based RME scored higher on a character scale after teaching than conventionally taught students (74.97 against 67.84), with no baseline measure](rme-culture-based-better-character.md) — related
 - [The gain (enhancement) in critical mathematical thinking skills is larger under culture-based RME than under conventional education](rme-culture-based-larger-critical-thinking-gain.md) — related
-- [Junior high students taught with culture-based RME achieve higher post-test critical mathematical thinking scores than students taught with conventional mathematics education](rme-culture-based-better-critical-thinking-posttest.md) — related
+- [Junior high students taught with culture-based RME scored higher on a critical mathematical thinking post-test than conventionally taught students (60.48 against 51.56 of 100), though they also started higher (26.60 against 20.24)](rme-culture-based-better-critical-thinking-posttest.md) — related
 - [Post-test critical thinking differences by early math skill level favor the RME group at every early math skill level](rme-critical-thinking-by-early-math-skills.md) — related
 - [Fifth graders taught mathematics through the Treffinger learning model with RME principles showed simultaneously better creative thinking skill and mathematics learning outcome than peers taught through the conventional learning model](treffinger-rme-better-creative-thinking-and-math-outcome-simultaneously.md) — related

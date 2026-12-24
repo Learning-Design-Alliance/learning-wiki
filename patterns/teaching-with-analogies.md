@@ -14,7 +14,7 @@ grain_size: lesson
 # Teaching with Analogies
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (11 for, 13 mixed, 6 against) · 24 studies (15 causal, 4 qualitative, 2 design, 1 quant-synthesis, 1 review, 1 theoretical), `q1`–`q3` · 5 of 24 report an effect size · 28 claims rest on one study
+> **Evidence** · 31 claims (12 for, 13 mixed, 6 against) · 25 studies (16 causal, 4 qualitative, 2 design, 1 quant-synthesis, 1 review, 1 theoretical), `q1`–`q3` · 5 of 25 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -110,6 +110,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [An a posteriori video analysis found the worksheet instructor used significantly more analogies, but a causal link between analogy use and students' Real-World Connections attitudes could not be confirmed](../claims/analogy-use-associated-real-world-connections.md) [~M]
 - [Studying model concept maps after worked/completion example pairs yields higher post-test conceptual knowledge than self-explaining or concept map completion in novice physiotherapy students](../claims/concept-map-study-higher-posttest-conceptual-knowledge.md) [~M]
 - [In its developers' own trials, a GPT-4 tool wrote informative text analogies for STEM concepts, but its image versions often left out parts of the analogy](../claims/tool-generates-informative-text-analogies.md) [+W]
+
+## Claims
+
+- [Seventh graders who used a water-analogy simulation and then real circuit kits scored higher on a simple electricity test than those who used only the simulation or only the kits](../claims/combined-simulation-laboratory-beats-either-alone-electricity.md) [+W]
 
 ## Related Patterns
 - [Develop Understanding](../patterns/develop-understanding.md): a broader pattern for building understanding of a topic; Teaching with Analogies is a narrower lesson routine that routes understanding through a mapped second domain.

@@ -19,7 +19,7 @@ sources:
 # CCSR theory of action
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A Consortium on Chicago School Research (CCSR) framework describing how interactive research-practice partnerships build district capacity through an ongoing search for solutions.
@@ -28,7 +28,6 @@ A Consortium on Chicago School Research (CCSR) framework describing how interact
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Decentralization and accountability acted as sorting mechanisms stratifying schools by initial capacity to respond](../claims/decentralization-accountability-sorting-mechanisms-school-capacity.md) [+M]
 
 ## Related Products and Programmes
 -
@@ -62,7 +61,6 @@ CCSR's theory of action holds that the proper role of research in urban school r
 - Building educator and district capacity to use evidence, manage decentralized decision making, and improve schools
 
 ### Claims
-- [Decentralization Accountability Sorting Mechanisms School Capacity](../claims/decentralization-accountability-sorting-mechanisms-school-capacity.md) [+M]
 
 ## Related Theories
 

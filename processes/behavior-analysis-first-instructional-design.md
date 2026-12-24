@@ -17,7 +17,7 @@ sources:
 # Analyze terminal behavior and objectives before manipulating teaching methods in instructional design
 
 > **Design Process** · [All design processes](index.md)
-> **Evidence** · 26 claims (17 for, 8 mixed, 1 against) · 27 studies (15 causal, 8 associational, 2 theoretical, 1 review, 1 design), `q1`–`q3` · 3 of 27 report an effect size · 25 claims rest on one study
+> **Evidence** · 29 claims (19 for, 9 mixed, 1 against) · 30 studies (16 causal, 10 associational, 2 theoretical, 1 review, 1 design), `q1`–`q3` · 3 of 30 report an effect size · 28 claims rest on one study
 
 ## Description
 Glaser's design orientation sets a task sequence: specify the terminal performance standard, determine student entry characteristics and prerequisites, construct procedures and materials to move the learner from one state to the other with provisions for motivation, and assess achieved competence against criteria. He argues analysis of behavior has been neglected yet has been the most influential element in recent instructional improvements, more so than manipulations of teaching method.
@@ -65,6 +65,9 @@ Glaser's design orientation sets a task sequence: specify the terminal performan
 - [Prior angiography experience, not instructional format, showed the most consistent association with objective performance](../claims/experience-most-consistent-performance-predictor.md) [+W]
 - [Baseline positioning performance was equivalent across all three groups and indicated a need for change](../claims/baseline-equivalent-need-for-change.md) [+W]
 - [Interns have higher baseline paediatric BLS knowledge than nurses](../claims/interns-higher-baseline-bls-knowledge-than-nurses.md) [~W]
+- [Seventh-graders' prior knowledge of the 50 states was more strongly associated with their scores in a map game than their state-test spatial-reasoning scores were](../claims/baseline-pretest-predicts-game-performance-better-than-cmt.md) [+W]
+- [Eighth graders whose two weeks of extra mathematics lessons were targeted by reports of the thinking levels they had not mastered scored higher on an algebra test than matched students given the usual extra lessons](../claims/wbes-supportive-education-higher-academic-success.md) [+W]
+- [Before instruction, tenth-grade vocational computing students commonly believed that processors exist only in computers, confused RAM with hard disks, and thought image quality depends only on the monitor](../claims/misconceptions-basic-computer-units.md) [~W]
 
 ## Related Principles
 - 

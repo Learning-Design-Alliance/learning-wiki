@@ -14,7 +14,7 @@ grain_size: course
 # Learner Experience Design (LXD)
 
 > **Design Process** · [All design processes](index.md)
-> **Evidence** · 34 claims (19 for, 13 mixed, 2 against) · 45 studies (17 causal, 9 review, 9 design, 4 quant-synthesis, 2 associational, 2 qualitative, 2 theoretical), `q1`–`q4` · 6 of 45 report an effect size · 30 claims rest on one study
+> **Evidence** · 36 claims (21 for, 13 mixed, 2 against) · 48 studies (17 causal, 10 review, 9 design, 4 quant-synthesis, 3 associational, 3 qualitative, 2 theoretical), `q1`–`q4` · 6 of 48 report an effect size · 32 claims rest on one study
 
 ## Description
 Learner Experience Design imports the methods of user-centred design — user research, personas and scenarios, prototyping, usability testing, heuristic evaluation — into instructional design, and makes one substantive claim while doing it: **usability is not polish applied after the instruction, it is part of the instruction.**
@@ -94,6 +94,8 @@ LXD inherits the empathize-and-test moves from [Design Thinking](design-thinking
 - [Students perceived the educational value of HoloLens as dependent on usability, learner control, and curricular integration](../claims/hololens-value-depends-on-implementation.md) [+W]
 - [Medical students who answered a survey after a VR anatomy session named headset ergonomics and occasional motion sickness as drawbacks](../claims/vr-barriers-headset-ergonomics-motion-sickness.md) [~W]
 - [Simulation-related variables (usability, satisfaction, presence, technology acceptance) do not predict training outcomes](../claims/simulation-variables-do-not-predict-outcomes.md) [-W]
+- [Second-grade teachers reported that students engaged less with a digital science notebook and eBooks once lessons moved from classroom to home, mainly because the platforms were hard to access and navigate without in-person help](../claims/notebook-ebook-engagement-dropped-distance-learning.md) [+W]
+- [Students who had technical problems with a piloted education technology program reported less engagement, confidence and understanding from it than students in the same district who had none](../claims/technical-difficulties-lower-perceived-benefit.md) [+W]
 
 #### Supporting
 - [Cognitive Load Reduction Improves Learning](../claims/cognitive-load-reduction-improves-learning.md) [+S] — the mechanism the whole argument rests on

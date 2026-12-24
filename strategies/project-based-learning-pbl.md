@@ -29,7 +29,7 @@ sources:
 # Project-Based Learning (PBL)
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (5 for, 2 mixed, 1 against) · 29 studies (10 quant-synthesis, 8 causal, 7 review, 4 theoretical), `q1`–`q4` · 14 of 29 report an effect size
+> **Evidence** · 8 claims (5 for, 2 mixed, 1 against) · 30 studies (10 quant-synthesis, 8 causal, 8 review, 4 theoretical), `q1`–`q4` · 14 of 30 report an effect size
 
 ## Description
 Project-Based Learning organizes instruction around a sustained inquiry into an authentic, driving question, culminating in a public product or artifact. Learners acquire content knowledge *through* the project work rather than before it, with the teacher acting as designer and facilitator rather than primary transmitter. Well-designed PBL follows a project arc: entry event and driving question, sustained investigation, iterative creation and critique, and a public presentation of the final product.

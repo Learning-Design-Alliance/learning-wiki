@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 42 claims (28 for, 8 mixed, 6 against) · 39 studies (13 causal, 8 qualitative, 6 review, 5 associational, 4 design, 3 quant-synthesis), `q1`–`q3` · 6 of 39 report an effect size · 42 claims rest on one study
+> **Evidence** · 43 claims (28 for, 9 mixed, 6 against) · 40 studies (14 causal, 8 qualitative, 6 review, 5 associational, 4 design, 3 quant-synthesis), `q1`–`q3` · 6 of 40 report an effect size · 43 claims rest on one study
 
 ## Description
 Critical thinking requires both a skill (analyzing the reliability and validity of information) and a disposition to actually apply that skill, in principle across any realm of knowledge, not only a single subject or topic (Halpern, 2003; Williams, Oliver, & Stockade, 2004). A critical thinker is not simply someone with a negative or fault-finding attitude; rather, the critical thinker asks key questions, evaluates evidence for ideas, reasons about problems logically and objectively, and expresses ideas and conclusions clearly and precisely — and can carry these habits of mind across more than one domain of life or knowledge.
@@ -78,11 +78,12 @@ Second, who should be taught critical thinking. Surveys have found that teachers
 - [A number theory class taught with problem-based learning and cognitive conflict gained slightly more than a direct-instruction class on four of five critical thinking items, but less on identification](../claims/pblccs-better-n-gain-each-mct-indicator.md) [+W]
 - [Teachers rated current student critical thinking as moderate and need for the model as highest](../claims/teacher-needs-survey-critical-thinking.md) [+W]
 - [Pre-service teachers’ critical thinking dispositions are generally low, with none scoring high on the CCTDI](../claims/preservice-teachers-low-cctdi-levels.md) [+W]
-- [Student performance on the exploration aspect of mathematical critical thinking is the weakest across both ILSC and conventional learning groups](../claims/exploration-aspect-weakest-mcta-indicator.md) [~W]
 - [Three interviewed students said an active, integrative engineering course stimulated independent and critical thinking despite initial discomfort with the teaching style](../claims/water-module-active-learning-reception.md) [+W]
 - [Distance education was perceived to negatively affect both professional competencies and critical thinking skills](../claims/distance-education-negative-effects-competencies-ct.md) [-W]
 - [Students engaged in evaluative and verification practices when encountering unreliable AI-generated writing content](../claims/visar-students-verify-ai-outputs.md) [+W] — attached 2026-11-21 from Yinuo Yang et al. (2026), which proposed "Critical AI literacy as a situated capability enacted through concrete writing practices".
 - [Pre-service teachers' self-reported critical thinking dispositions were higher after a 9-week critical thinking course than before it (dz = 0.67), with no comparison group](../claims/structured-ct-training-improves-dispositions.md) [+M] — attached 2026-12-23 from Önal İ et al. (2026), which proposed "Critical thinking as a two-dimension construct of dispositions and skills".
+- [No reliable difference in critical thinking disposition gains was detected between ninth-graders taught logic with contextualized courseware, with or without a teacher, and those taught by a teacher only](../claims/ctd-progress-no-group-difference-teacher-only-largest-gain.md) [~W]
+- [Adding training in observing facts and ruling out explanations to a critical thinking course went with larger gains in inductive reasoning, but no reliable difference in gains in total critical thinking or four other skills](../claims/diaprove-interaction-inductive-reasoning.md) [~W]
 
 ## The evidence by question
 - *Does teaching critical thinking explicitly, rather than expecting it to emerge from other activities, improve learners' critical thinking, and does it transfer beyond the subject it was taught in?* [Direct CT instruction combined with modeling, coaching, and discussion yields more consistent CT improvement than implicit teaching strategies](../claims/direct-ct-instruction-outperforms-implicit-strategies.md) [+M]

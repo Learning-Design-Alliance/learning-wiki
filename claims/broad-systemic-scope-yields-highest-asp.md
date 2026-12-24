@@ -65,11 +65,9 @@ Authors' interpretive conclusion (type e) drawn from the activity coding, explic
 
 
 ## Related Claims
-- [Experts report there is neither a clear definition nor a widely accepted model of restorative justice in schools](no-clear-definition-or-accepted-model-of-school-rj.md) — related
 - [Shifting to restorative practices reduced exclusionary discipline and its racial disparities while improving climate and achievement](restorative-practices-reduce-exclusionary-discipline.md) — related
 - [Restorative practices reduce exclusionary discipline and misbehavior and improve school climate, safety, and achievement, though implementation requires sustained investment](restorative-practices-improve-safety-climate-achievement.md) — related
 - [Schools implementing restorative justice report decreases in exclusionary discipline such as suspensions and expulsions](rj-implementation-associated-with-lower-exclusionary-discipline.md) — related
-- [Denver Public Schools' restorative justice reforms coincided with falling suspension rates and a narrowed Black-White suspension gap](denver-restorative-justice-suspension-gap-narrowed.md) — related
 - [A Learning Policy Institute report argues that SEL programs cannot support meaningful long-term growth in authoritarian, punitive or exclusionary schools, and recommends restorative practices](sel-requires-educative-inclusive-environments.md) — related
 - [Very few whole-school interventions in secondary schools solicit active student participation: only 22 reports, 16 studies and 13 programs met the review's inclusion criteria](few-secondary-whole-school-interventions-solicit-asp.md) — related
 - [Contextually sensitive programs combining structural change with community participation have improved educational and well-being outcomes](contextual-structural-community-programs-improved-outcomes.md) — related

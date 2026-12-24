@@ -14,7 +14,7 @@ grain_size: unit
 # Differentiated Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (15 for, 13 mixed, 2 against) · 28 studies (10 causal, 7 qualitative, 7 design, 2 associational, 1 review, 1 theoretical), `q1`–`q3` · 1 of 28 report an effect size · 29 claims rest on one study
+> **Evidence** · 31 claims (15 for, 14 mixed, 2 against) · 29 studies (11 causal, 7 qualitative, 7 design, 2 associational, 1 review, 1 theoretical), `q1`–`q3` · 1 of 29 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -112,6 +112,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Early-stage IDC growth shows simplification, linearity, and dogmatism, with focal points shifting from format to content to technology across rounds](../claims/novice-idc-growth-simplification-linearity-dogmatism.md) [~M]
 - [Students fall into four adaptivity profiles differing in strategy-specific adaptive use](../claims/four-adaptivity-clusters-subtraction-strategies.md) [~M]
 - [Over three learning study cycles, six teachers moved from discussing general methods to analysing the critical features of what pupils were to learn](../claims/teachers-learning-study-critical-features-shift.md) [+W]
+
+## Claims
+
+- [No reliable difference in mathematics attitude was detected between gifted fifth graders taught a differentiated fractions unit and matched classmates taught as usual, although attitudes rose only in the differentiated group](../claims/gifted-attitude-posttest-no-between-group-difference.md) [~W]
 
 ## Related Patterns
 - [Formative Assessment](formative-assessment.md): covers the evidence-gathering and feedback loop alone. Differentiated Instruction uses that loop to decide what content, tasks, products and groups to vary.

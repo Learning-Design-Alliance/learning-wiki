@@ -64,7 +64,6 @@ The same evaluation's reading contrast found no differences versus a regular aft
 
 
 ## Related Claims
-- [In a meta-analysis of 73 after-school programs, the presence of an academic component was the largest predictor of a program producing significant academic improvements](academic-component-largest-predictor-after-school-gains.md) — related
 - [SMART® tutoring produced a statistically significant positive effect on first-graders' word identification after two years of intervention](smart-significant-word-identification-effect.md) — related
 - [Fast Track produced a positive, statistically significant effect on reading achievement/literacy after one year, significant on the Spache DRS but not on the Woodcock-Johnson Letter-Word Identification subtest](fast-track-positive-reading-achievement-mixed-measures.md) — related
 - [UBMS provides intensive academic instruction in math and science](ubms-intensive-academic-instruction.md) — related

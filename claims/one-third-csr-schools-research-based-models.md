@@ -49,3 +49,5 @@ Descriptive analysis of model adoption using CSRQ Center ratings covering the 31
 
 - [No relationship existed between elementary reading achievement gains and selection of a model with a scientific research base](elementary-reading-no-relationship-research-model.md) — related
 - [Low-performing CSR elementary schools that adopted models with scientific research bases gained in mathematics achievement after three years](low-performing-elementary-csr-math-gains-research-models.md) — related
+- [Five years after US schools won federal grants to adopt comprehensive school reform models, their mathematics and reading scores had not grown more than those of matched schools without grants](csr-award-no-larger-achievement-growth-five-years.md) — related
+- [Among US middle schools with comprehensive school reform grants, those adopting reform models with a limited research base gained in mathematics over three years, while no reliable gain was detected overall for models with a stronger research base](middle-school-csr-limited-research-base-gains.md) — related

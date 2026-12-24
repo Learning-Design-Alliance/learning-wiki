@@ -49,5 +49,4 @@ Analysis of CDE staffing data (Figure 9) shows district-level age distributions;
 - [Low compensation and inconsistent qualification requirements undermine recruitment and retention of California's ECE workforce](california-ece-workforce-low-compensation-turnover.md) — related
 - [Retirement accounts for only a small portion of total teacher turnover](retirement-small-portion-of-teacher-turnover.md) — related
 - [High teacher attrition, near 8% annually, is the largest share of teacher demand, and halving it could virtually eliminate shortages](teacher-attrition-largest-demand-driver.md) — related
-- [California's CalSAAS dashboards exclude teacher turnover and retention data needed for workforce planning](calsaas-excludes-turnover-retention.md) — related
 - [Teacher age was associated with PBL adoption: teachers under 40 had the highest adoption rate and no teacher over 50 used PBL](teacher-age-pbl-adoption-inverted-u.md) — related

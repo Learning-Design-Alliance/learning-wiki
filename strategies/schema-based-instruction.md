@@ -13,7 +13,7 @@ generated:
 # Schema-Based Instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 2 mixed) · 16 studies (7 causal, 5 review, 2 quant-synthesis, 2 theoretical), `q1`–`q4` · 2 of 16 report an effect size
+> **Evidence** · 6 claims (4 for, 2 mixed) · 17 studies (7 causal, 6 review, 2 quant-synthesis, 2 theoretical), `q1`–`q4` · 2 of 17 report an effect size
 
 ## Description
 Schema-based instruction teaches learners to classify problems by their underlying structure — the semantic relationships among quantities — rather than by surface features or keywords. Learners are explicitly taught a small set of problem schemas (e.g., change, group, compare, rest for arithmetic word problems), given a diagram or map for representing each structure, and taught a routine: identify the schema, represent the relationships in the diagram, then plan and execute the solution. The strategy originated in special education and mathematics education research on word-problem solving [Xin & Jitendra, 1999](https://doi.org/10.1080/00220679909597622) [+S].

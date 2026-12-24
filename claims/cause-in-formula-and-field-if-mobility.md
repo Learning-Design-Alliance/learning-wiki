@@ -65,5 +65,4 @@ Conclusions of the Rainson et al. survey (Ref. 16) on two named misconceptions: 
 
 
 ## Related Claims
-- [A procedural \"answer is coming\" interpretation of the equals sign leads students to chain arithmetic and errors on missing-number equations](answer-coming-equals-sign-misconception.md) — related
 - [Two groups of mechanics students using the limits method first chose unphysical integration limits, failing to consider how the limits on either side of the equal sign relate](students-choose-unphysical-limits-ignoring-functional-relationship-across-equal-sign.md) — related

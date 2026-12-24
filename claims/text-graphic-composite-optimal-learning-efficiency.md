@@ -55,3 +55,4 @@ ANCOVA in two modules shows significant modality effects on knowledge acquisitio
 - [Visual-only text yields higher transfer than audio-visual text in immersive VR](vr-reverse-modality-effect-transfer.md) — related
 - [Biology students learned slightly more from system-paced than from self-paced narrated visualizations, a small difference significant only on a one-tailed test](system-pacing-beats-self-pacing-with-narration.md) — related
 - [A multimodal combination of L2 text, L2 audio, and image yields the highest recall and is preferred over text-only presentation during mobile multitasking](multimodal-text-audio-image-highest-recall.md) — related
+- [In a multimedia history graphic novel, narration without on-screen text went with the highest post-test scores, and no reliable difference in this pattern was detected between surface-approach and deep-approach students](no-interaction-learning-approach-treatment-mode.md) — related

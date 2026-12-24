@@ -17,7 +17,7 @@ sources:
 # Mathematica's congressionally mandated study of educational technology (reading and math software products, two student cohorts)
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 A congressionally mandated evaluation of educational technology conducted by Mathematica, examining computer-based reading and math software products across two student cohorts. The final report "presents effects for the 2005-2006 school year for 10 computer-based reading and math products," comparing product effects across the first and second year of implementation and examining whether teacher experience was related to changes in effects.
@@ -39,8 +39,8 @@ A congressionally mandated evaluation of educational technology conducted by Mat
 
 ## Claims
 
-- [In the 2005-2006 school year, only one of 10 computer-based reading and math software products had statistically significant positive effects on student outcomes](../claims/one-of-ten-software-products-significant-positive-effects.md) [+W]
-- [Software product effects changed between the first and second year of the study, warranting cohort-level comparison of effectiveness](../claims/software-effects-changed-between-cohorts.md) [+W]
+- [Across two years of data, one of 10 reading and mathematics software products (LeapTrack, fourth grade) had a statistically significant effect on test scores (effect size 0.09), and none did in the second year alone](../claims/one-of-ten-software-products-significant-positive-effects.md) [+W]
+- [With a second year of teacher experience, effects of software products fell in sixth-grade mathematics and rose in algebra I, with no reliable change detected in first- or fourth-grade reading](../claims/software-effects-changed-between-cohorts.md) [+W]
 - [Teacher experience using the software was not systematically related to changes in product effects between the first and second study year](../claims/teacher-experience-not-related-to-effect-changes.md) [+W]
 
 ## Related Elements

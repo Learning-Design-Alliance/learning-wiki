@@ -66,4 +66,3 @@ The review reports the same Swedish data showing graded girls "received better s
 ## Related Claims
 - [Stereotype threat reverses the gender gap in third-grade reading: boys underperform girls under threat but outperform them under reduced threat](stereotype-threat-reverses-boys-reading-gender-gap.md) — related
 - [Tenth grade perceived mathematics ability under challenge is the most influential predictor of advanced high school science course completion, and girls have 24.0% lower odds than boys of completing the most advanced science courses](math-ability-under-challenge-predicts-advanced-science-coursework.md) — related
-- [In the SRI quasi-experimental evaluation, students in high-quality Linked Learning pathways earned more credits, dropped out less, graduated on time more, and showed better ELA proficiency and college-going than peers](linked-learning-pathways-student-outcomes.md) — related

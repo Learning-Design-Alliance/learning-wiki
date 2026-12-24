@@ -18,7 +18,7 @@ sources:
 # Explicit Instruction: Internet Search
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 15 claims (9 for, 6 mixed) · 37 studies (16 causal, 10 review, 4 quant-synthesis, 3 theoretical, 2 associational, 2 qualitative), `q1`–`q4` · 4 of 37 report an effect size · 8 claims rest on one study
+> **Evidence** · 16 claims (10 for, 6 mixed) · 38 studies (16 causal, 11 review, 4 quant-synthesis, 3 theoretical, 2 associational, 2 qualitative), `q1`–`q4` · 4 of 38 report an effect size · 9 claims rest on one study
 
 ## Conditional relationship
 
@@ -151,6 +151,7 @@ Finding relevant sources on a practice question, choosing trustworthy ones, sear
 
 - [Literature searches built from fewer search blocks tend to have higher sensitivity and lower precision, on limited evidence](../claims/search-block-count-impacts-sensitivity-precision.md) [~W]
 - [A two-hour single intervention on Medline searching led intervention students to have fewer search errors and higher quality searches than control students](../claims/medline-searching-intervention-fewer-errors.md) [+W]
+- [Undergraduates given either an interactive guided tutorial or a six-minute screencast on database searching outscored untaught students on an immediate test, with no reliable difference detected between the two tutorials](../claims/gots-vs-screencast-no-significant-difference.md) [+W]
 
 ## Related Principles
 - [Evaluating Sources](evaluating-sources.md) — search and source evaluation are interdependent

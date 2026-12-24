@@ -53,3 +53,4 @@ Intraclass correlation coefficients computed from the school- and student-level 
 - [Assuming linear within-year achievement growth is often not justified, particularly in reading](linear-within-year-growth-assumption-unjustified-reading.md) — related
 - [Roughly 45% of variance in Chinese adolescents' achievement lies between schools, supporting multilevel modeling](between-school-variance-achievement-icc-pisa-china.md) — related
 - [Between-teacher variance in achievement exceeds between-school variance, especially for achievement gains](teacher-effects-larger-than-school-effects.md) — related
+- [Elementary students with higher attendance rates gained more in math and reading from fall to spring, in every grade from kindergarten to Grade 5](attendance-strong-predictor-growth-all-grades.md) — related

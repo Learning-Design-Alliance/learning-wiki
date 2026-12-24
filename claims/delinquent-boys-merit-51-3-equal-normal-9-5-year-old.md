@@ -48,3 +48,4 @@ Applied examination of 250 delinquent boys using the test and grading scale. The
 ## Related Claims
 - [Applying the Stanford revision to selected children in four California cities, Williams classified 32% feeble-minded, 20% borderline, 22% dull normal, and 26% normal or superior.](williams-stanford-revision-four-california-cities-classification.md) — related
 - [Scattering on the Binet scales does not support the claim that unequal development is the specific characteristic of the feeble-minded; normal pupils scatter most and imbeciles least](scattering-not-pathognomonic-of-feeble-mindedness.md) — related
+- [More external locus of control goes with lower achievement among 15-year-olds in regular high school, with no reliable association detected among court-placed delinquent peers, and with lower vocabulary-test IQ in both groups](achievement-locus-correlation-only-normal-adolescents.md) — related

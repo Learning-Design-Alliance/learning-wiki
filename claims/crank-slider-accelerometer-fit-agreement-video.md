@@ -48,3 +48,4 @@ Same demonstration run analyzed with the on-cart smartphone accelerometer via ph
 
 ## Related Claims
 - [MLLM-based analysis of smartphone accelerometer data aligns with conventional spreadsheet analysis of the same dataset](mllm-analysis-matches-spreadsheet-drag-coefficient.md) — related
+- [A smartphone browser app written entirely by an AI assistant measured angular velocity and angular acceleration within 1% of independent video analysis in a rotating-platform physics lab](uacm-angular-acceleration-three-methods-below-1-percent.md) — related

@@ -51,7 +51,7 @@ Randomized controlled trial (Bacon, 2001a) with 303 students in grades 9-12 acro
 
 ## Related Claims
 - [The WWC rated Too Good for Drugs and Violence as having positive effects on knowledge, attitudes, and values, with a cross-study domain-average effect size of 0.42](tgfdv-positive-effects-rating.md) — a broader claim this one bears on
-- [In a quasi-experimental study, Too Good for Drugs and Violence produced statistically significant effects on attitudes toward violence, emotional competence, social and resistance skills, and goals and decisionmaking](tgfdv-quasi-experimental-significant-effects.md) — related
+- [In a quasi-experimental study, Too Good for Drugs and Violence students scored significantly higher than comparison students on attitudes toward violence, emotional competence, and social and resistance skills](tgfdv-quasi-experimental-significant-effects.md) — related
 - [Too Good for Violence produces statistically significant positive effects on elementary students' behavior 20 weeks after the program ends](tgv-significant-behavior-effects-20-weeks.md) — related
 - [Too Good for Drugs shows no discernible effects on student knowledge, attitudes, and values across two randomized controlled trials](too-good-for-drugs-no-discernible-kav-effects.md) — related
 - [Too Good for Drugs has potentially positive effects on student behavior, with a WWC-computed domain average effect size of 0.25 that is not statistically significant](too-good-for-drugs-potentially-positive-behavior-effects.md) — related

@@ -46,4 +46,3 @@ Cluster randomized trial measuring growth on the MAP reading assessment across t
 
 ## Related Claims
 - [A sustained Grade 1-to-2 content literacy intervention improved science content reading comprehension (ES = .18) relative to control](more-sustained-content-literacy-science-comprehension-es18.md) — related
-- [Low-income children's test scores drop relative to higher-income peers during the summer months](low-income-summer-test-score-drop.md) — a broader claim this one bears on

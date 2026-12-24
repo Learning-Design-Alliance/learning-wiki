@@ -30,7 +30,7 @@ A supplemental preschool mathematics curriculum developed by Douglas Clements an
 
 ### Claims
 - [In a 2006 randomized trial, Building Blocks for Math significantly outperformed business-as-usual on the Early Mathematics Assessment](../claims/building-blocks-2006-rct-significant-math-gain.md) [+M]
-- [In a 2007 randomized trial, Building Blocks for Math significantly improved geometry but not number outcomes](../claims/building-blocks-2007-geometry-significant-number-null.md) [+M]
+- [In a 2007 randomized trial, Building Blocks for Math significantly improved geometry (effect size 1.40), while the difference on number was not statistically significant (0.75)](../claims/building-blocks-2007-geometry-significant-number-null.md) [+M]
 - [The evidence base for Building Blocks for Math is small and limited to the math domain](../claims/building-blocks-evidence-base-small-math-only.md) [~W]
 - [Building Blocks for Math outperformed Pre-K Mathematics with DLM Express in a head-to-head comparison on the Early Mathematics Assessment](../claims/building-blocks-outperformed-pre-k-mathematics-head-to-head.md) [+M]
 - [Building Blocks for Math has positive effects on preschool mathematics achievement according to the WWC](../claims/building-blocks-prek-positive-effects-math.md) [+M]
@@ -72,7 +72,7 @@ Building Blocks for Math is a supplemental mathematics curriculum for preschool 
 ## Claims
 
 - [In a 2006 randomized trial, Building Blocks for Math significantly outperformed business-as-usual on the Early Mathematics Assessment](../claims/building-blocks-2006-rct-significant-math-gain.md) [+M]
-- [In a 2007 randomized trial, Building Blocks for Math significantly improved geometry but not number outcomes](../claims/building-blocks-2007-geometry-significant-number-null.md) [+M]
+- [In a 2007 randomized trial, Building Blocks for Math significantly improved geometry (effect size 1.40), while the difference on number was not statistically significant (0.75)](../claims/building-blocks-2007-geometry-significant-number-null.md) [+M]
 - [The evidence base for Building Blocks for Math is small and limited to the math domain](../claims/building-blocks-evidence-base-small-math-only.md) [~W]
 - [Building Blocks for Math outperformed Pre-K Mathematics with DLM Express in a head-to-head comparison on the Early Mathematics Assessment](../claims/building-blocks-outperformed-pre-k-mathematics-head-to-head.md) [+M]
 - [Building Blocks for Math has positive effects on preschool mathematics achievement according to the WWC](../claims/building-blocks-prek-positive-effects-math.md) [+M]

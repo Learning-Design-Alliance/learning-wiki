@@ -19,7 +19,7 @@ sources:
 # Technology Education Curriculum Guide
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 design), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A curriculum guide issued by an education authority that specifies technology-education content, instructional approaches, course sequences, and time allocations for junior- and senior-high programmes.
@@ -29,7 +29,6 @@ A curriculum guide issued by an education authority that specifies technology-ed
 - **Recommended scope and sequence with per-cluster course time allocations**: The guide's recommended scope and sequence specifies content emphasis and instructional approach at each level, with concrete scheduling for junior high cluster exploration courses. For example, the Manufacturing cluster offers an "Enriched program: 1 period daily for 36 weeks" and a "Minimum program: 1 period daily for 18 weeks," while Graphic Communications and Energy and Power clusters offer 18-week enriched and 12-week minimum programs; a period is considered the equivalent of 50-55 minutes. At the senior high level, at least three courses should be available in each cluster, with no prerequisites for the first course in a sequence. (The Iowa Guide for Curriculum Improvement in Industrial Arts (1975))
 
 ### Claims
-- [The literature review reports a converging consensus that middle school is the ideal time to begin career exploration](../claims/middle-school-ideal-time-career-exploration-consensus.md) [+W]
 - [Early exposure to career pathways in high school is reported to enhance students' self-efficacy and occupational awareness](../claims/early-career-pathway-exposure-enhances-self-efficacy.md) [+W]
 
 ## Related Products and Programmes
@@ -103,7 +102,6 @@ The guide differentiates the function of industrial arts by school level: elemen
 
 ### Claims
 
-- [The literature review reports a converging consensus that middle school is the ideal time to begin career exploration](../claims/middle-school-ideal-time-career-exploration-consensus.md) [+W]
 - [Early exposure to career pathways in high school is reported to enhance students' self-efficacy and occupational awareness](../claims/early-career-pathway-exposure-enhances-self-efficacy.md) [+W]
 
 ## Related Patterns
@@ -146,7 +144,6 @@ The guide recommends a pyramid program structure (Figure 4) in which elementary 
 
 ### Claims
 
-- [The literature review reports a converging consensus that middle school is the ideal time to begin career exploration](../claims/middle-school-ideal-time-career-exploration-consensus.md) [+W]
 
 ## Related Patterns
 

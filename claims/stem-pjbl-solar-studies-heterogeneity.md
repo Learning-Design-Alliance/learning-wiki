@@ -55,3 +55,4 @@ Problems in the article itself, found on checking this page against it: The prin
 - [Controlled experiment: STEM–PjBL and control groups did not differ at pre-test but did at post-test, with a large effect (d = 1.27)](stem-pjbl-solar-experiment-post-test-difference.md) — related
 - [Meta-analytic evidence indicates project-based learning improves achievement, attitudes, and thinking skills, with effects conditional on design factors](pbl-meta-analytic-gains-conditional.md) — related
 - [In an exploratory meta-regression of 15 STEM-oriented studies, interactive digital tools and fully applied formats (PBL/PjBL/real-world) were associated with larger effects](meta-regression-moderators-atomic-physics-stem.md) — related
+- [STEM practices improved students' scientific process skills more than traditional teaching in a meta-analysis (mean effect 0.82), with results varying widely between studies](stem-practices-large-scientific-process-skills-effect.md) — related

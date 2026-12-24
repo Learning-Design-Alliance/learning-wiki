@@ -138,4 +138,4 @@ Follow-up ANOVAs on the trial's recall protocols showed both explanatory and des
 - [Analyzing a problem before reading facilitates overall free recall of a relevant expository text](exp2-problem-analysis-total-recall-gain.md) — related
 - [Small-group discussion of a problem activates relevant prior knowledge, more than doubling free recall of propositions about the underlying process](problem-analysis-activates-prior-knowledge.md) — related
 - [Novices and experts benefit alike from problem analysis before reading; the treatment-by-expertise interaction is not significant](problem-analysis-benefits-novices-and-experts-alike.md) — related
-- [Problem-based discussion prior to study does not increase the number of inaccurate propositions recalled](pbl-discussion-no-increase-inaccurate-propositions.md) — related
+- [No reliable difference in the number of inaccurate propositions recalled was detected between students who discussed a relevant problem before study and a control group (p < .92)](pbl-discussion-no-increase-inaccurate-propositions.md) — related

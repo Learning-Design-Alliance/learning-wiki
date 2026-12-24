@@ -47,4 +47,3 @@ Network analysis of the six implementation networks; Table II reports mean segre
 ## Related Claims
 - [Teaching in the integrated science course stages each natural science as a distinct, separate activity rather than showing sciences working together](bsc-teaching-stages-disciplines-separately.md) — related
 - [Joint clustering of receptive and expressive items yields six distinct clusters, supporting independent receptive and expressive dimensions](six-clusters-joint-receptive-expressive.md) — related
-- [Intensive remediation alone will not meet students' needs and, if segregating and stigmatizing, can deepen inequality and trauma](remediation-alone-insufficient-summer-learning.md) — related

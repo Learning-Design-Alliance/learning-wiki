@@ -45,3 +45,4 @@ Within-group Wilcoxon Signed-Rank comparison of the experimental group's (n=22) 
 Problems in the article itself, found on checking this page against it: The article prints the Wilcoxon statistic as 2.047 in Table 8 and 2.407 in the text; p=.041 fits 2.047. It also prints "p>.05" in the text for the group comparison that its Table 6 gives as p=.005.
 
 ## Related Claims
+- [Undergraduates taught introductory SQL face to face for two weeks scored higher on the final test than those who used an online course with 20 minutes of lecture per lesson](f2f-outperformed-blended-sql-final-test-pilot.md) — related

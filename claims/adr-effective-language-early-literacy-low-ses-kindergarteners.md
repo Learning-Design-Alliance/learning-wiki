@@ -54,3 +54,4 @@ Quasi-experimental study of 112 kindergarteners pre- and post-tested on language
 - [Parent Involvement Improves Early Reading](parent-involvement-improves-early-reading.md) — a broader claim this one bears on
 - [Joint Book Reading Predicts Literacy Success](joint-book-reading-predicts-literacy-success.md) — a broader claim this one bears on
 - [Dialogic Reading Improves Language Outcomes](dialogic-reading-improves-language-outcomes.md) — related
+- [Adding embedded videos, computer activities and take-home DVDs to a preschool and kindergarten literacy program showed no reliable difference in early reading or language after two years](atc-no-significant-word-attack-impact.md) — related

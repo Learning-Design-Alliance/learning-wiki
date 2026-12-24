@@ -33,7 +33,7 @@ Lexia Reading is a computerized supplemental phonics and reading-skills practice
 - [Lexia Reading has potentially positive effects on alphabetics for beginning readers](../claims/lexia-reading-potentially-positive-alphabetics.md) [+W]
 - [Lexia Reading has potentially positive effects on comprehension](../claims/lexia-reading-potentially-positive-comprehension.md) [+W]
 - [Subgroup advantages for low performers and Title I students exceed full-sample effects in two qualifying studies](../claims/lexia-subgroup-advantages-low-performers-title-i.md) [+W]
-- [Lexia Early Reading outperforms no supplemental instruction on kindergarten alphabetics outcomes in Gale (2006), significant by author but not WWC calculations](../claims/lexia-versus-control-kindergarten-alphabetics.md) [+W]
+- [At-risk kindergartners given Lexia Early Reading outscored those given no supplemental instruction on initial sounds (1.14) and phoneme segmentation (2.85), both confirmed as significant by the WWC](../claims/lexia-versus-control-kindergarten-alphabetics.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -72,7 +72,7 @@ Lexia Reading is a computerized reading program that "provides phonics instructi
 - [Lexia Reading has potentially positive effects on alphabetics for beginning readers](../claims/lexia-reading-potentially-positive-alphabetics.md) [+W]
 - [Lexia Reading has potentially positive effects on comprehension](../claims/lexia-reading-potentially-positive-comprehension.md) [+W]
 - [Subgroup advantages for low performers and Title I students exceed full-sample effects in two qualifying studies](../claims/lexia-subgroup-advantages-low-performers-title-i.md) [+W]
-- [Lexia Early Reading outperforms no supplemental instruction on kindergarten alphabetics outcomes in Gale (2006), significant by author but not WWC calculations](../claims/lexia-versus-control-kindergarten-alphabetics.md) [+W]
+- [At-risk kindergartners given Lexia Early Reading outscored those given no supplemental instruction on initial sounds (1.14) and phoneme segmentation (2.85), both confirmed as significant by the WWC](../claims/lexia-versus-control-kindergarten-alphabetics.md) [+W]
 
 ## Related Elements
 

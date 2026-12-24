@@ -53,3 +53,4 @@ Opinion-piece argument in the challenges section. The author grounds it in the c
 - [Teachers found it difficult to find questions ChatGPT-3.5 answers incorrectly because it is stronger on factual than conceptual questions](chatgpt35-factual-stronger-than-conceptual.md) — related
 - [AI-generated content lacking references reduced participants' intellectual curiosity and sustained attention](ai-content-without-references-reduces-curiosity-attention.md) — related
 - [Using GenAI as a dialogic agent in secondary school poetry tasks engendered critical thinking and creativity, with students verifying ChatGPT responses through follow-up research](dialogic-genai-engenders-critical-thinking.md) — related
+- [One former science teacher judged 98.3% of 240 sampled AI-written science questions aligned with their intended NGSS standards and found no wrong reference answers](human-review-983-percent-ngss-alignment.md) — related

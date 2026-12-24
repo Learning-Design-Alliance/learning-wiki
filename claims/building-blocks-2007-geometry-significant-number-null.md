@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In a 2007 randomized trial, Building Blocks for Math significantly improved geometry but not number outcomes
-description: In a 2007 randomized trial, Building Blocks for Math significantly improved geometry but not number outcomes
+title: "In a 2007 randomized trial, Building Blocks for Math significantly improved geometry (effect size 1.40), while the difference on number was not statistically significant (0.75)"
+description: "In a 2007 randomized trial, Building Blocks for Math significantly improved geometry (effect size 1.40), while the difference on number was not statistically significant (0.75)"
 id: building-blocks-2007-geometry-significant-number-null
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# In a 2007 randomized trial, Building Blocks for Math significantly improved geometry but not number outcomes
+# In a 2007 randomized trial, Building Blocks for Math significantly improved geometry (effect size 1.40), while the difference on number was not statistically significant (0.75)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
@@ -38,7 +38,7 @@ SRA Real Math Building Blocks PreK. (2007). WWC Intervention Report. What Works 
 
 `q3 · i2` · `causal · r2`
 
-Randomized trial of four preschool teachers (53-61 children) from low-income families in New York State over 25 weeks. Appendix A3 reports Geometry means of 15.75 versus 10.64, effect size 1.40, statistically significant, improvement index +42.
+Randomized trial of four preschool teachers (53-61 children) from low-income families in New York State over 25 weeks. Appendix A3 reports Geometry means of 15.75 versus 10.64, effect size 1.40, statistically significant, improvement index +42. The Number section difference (effect size 0.75, +27) was not statistically significant in the WWC's calculation.
 
 > "Clements and Sarama (2007) found a statistically significant difference favoring children in the Building Blocks for Math group on one of the two outcome measures assessed in this domain (Building Blocks Assessment of Early Mathematics, PreK–K: Geometry section) and this effect was confirmed to be statistically significant by the WWC."
 

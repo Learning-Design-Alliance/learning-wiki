@@ -47,3 +47,4 @@ Comparison of daily group averages across the ten-day testing of 97 seventh-grad
 ## Related Claims
 - [Individual children's memory span scores vary considerably between two testings five weeks apart](memory-span-individual-scores-vary-five-weeks.md) — possibly the same claim (merge candidate)
 - [Test-retest correlations of memory span are low, questioning the validity of a single memory span test](low-memory-span-retest-correlations.md) — related
+- [In a class-administered digit-span test that stopped at ten digits, 73 of 970 trials by 97 seventh graders reached the maximum, and scores on different days correlated only 0.54 on average](memory-span-ceiling-ten-digits.md) — related

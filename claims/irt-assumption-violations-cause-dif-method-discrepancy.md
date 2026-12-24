@@ -58,3 +58,4 @@ Authors' diagnostic discussion (type e): five items assess science and reading c
 - [ENEM Physics items concentrate on competency 6 and some items map to more than one skill, conflicting with IRT unidimensionality](enem-items-competency-6-multiskill-unidimensionality.md) — related
 - [Some Enem Natural Sciences items violate the monotonic increase postulated by the 3PL IRT model, raising unidimensionality concerns](enem-items-violate-irt-monotonicity.md) — related
 - [IRT models that assume conditional independence overestimate the precision with which examinee proficiency is measured](conditional-independence-overestimates-proficiency-precision.md) — related
+- [Two methods of checking test items for gender differences agreed on only three of the seven items each picked out on a 30-item state science performance assessment](ldf-identifies-seven-absolute-dif-items.md) — related

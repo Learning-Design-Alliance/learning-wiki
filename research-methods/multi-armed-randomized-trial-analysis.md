@@ -18,7 +18,7 @@ sources:
 # Multi-armed randomized trial analysis
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 5 claims (5 for) · 4 studies (3 causal, 1 theoretical), `q1`–`q3` · 0 of 4 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 3 studies (3 causal), `q1`–`q3` · 0 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 The report's guidance is that analysts running studies with several intervention arms should not simply reuse two-group methods: estimators "need to be modified for the multi-armed design," hypothesis tests across pairwise contrasts require multiple comparison adjustments, and CACE estimation demands attention to its complex identifying assumptions. The principle directs evaluation design and analysis choices in multi-armed education studies.
@@ -34,7 +34,6 @@ The report's guidance is that analysts running studies with several intervention
 - **Prefer uniform random allocation when arm means are not significantly different, to preserve statistical power in adaptive experiments**: When adaptive bandit experiments show no significant difference between conditions, the article recommends keeping uniform random allocation rather than letting the bandit exploit: "these algorithms lose statistical power compared to uniform random (i.e. traditional A/B testing) by favouring one arm over others." This preserves balanced data and instructors' ability to make beneficial choices based on experimental results. (Yanez et al. (2022))
 
 ### Claims
-- [Variance terms in multi-armed RCT estimators need slight adjustment under the finite-population framework, which can reduce precision](../claims/variance-adjustment-reduces-precision-multi-armed.md) [+W]
 - [Weekly behaviorally informed email nudges to elementary school teachers slightly improve students' math progress (1.89% increase) over a 4-week intervention](../claims/email-nudges-teachers-boost-math-progress.md) [+M]
 - [The most effective intervention, Nudging Weekly Logins, increased students' math progress by 5.06% (3.30% after winner's-curse adjustment) and was the only intervention significant after multiple-comparison correction](../claims/weekly-login-nudge-best-intervention.md) [+M]
 - [Thompson Sampling drastically shifted assignment toward a favoured arm with minimal exploration room, but the favoured arm varied across weeks](../claims/ts-drastic-shift-inconsistent-favoured-arm.md) [+W]
@@ -78,7 +77,6 @@ The article develops design-based estimators for average treatment effects in ra
 
 ### Claims
 
-- [Variance terms in multi-armed RCT estimators need slight adjustment under the finite-population framework, which can reduce precision](../claims/variance-adjustment-reduces-precision-multi-armed.md) [+W]
 
 ## Related Theories
 

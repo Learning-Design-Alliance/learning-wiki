@@ -17,7 +17,7 @@ sources:
 # Teach learners to critically evaluate AI-generated content by cross-referencing reliable sources, questioning plausibility, and recognising hallucination signs
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 4 studies (2 qualitative, 1 quant-synthesis, 1 theoretical), `q2` · 0 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 3 studies (2 qualitative, 1 quant-synthesis), `q2` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends that educators adopt a balanced and proactive approach to GenAI's imperfections by "teaching learners to critically evaluate AI-generated content by cross-referencing with reliable sources, questioning plausibility, and recognising signs of hallucination". It frames these steps as essential for cultivating AI literacy, addressing hallucination risk both intrinsically, through critical thinking skills, and extrinsically, through improved technological interfaces that signal potential inaccuracies.
@@ -39,7 +39,6 @@ The article recommends that educators adopt a balanced and proactive approach to
 
 ## Claims
 
-- [Hallucinations in GenAI occur with non-negligible frequency and increase with the complexity and specificity of queries](../claims/genai-hallucination-frequency-increases-with-query-complexity.md) [+W]
 - [Students rarely cross-check ChatGPT outputs, and use it most on topics where they have least knowledge, increasing risk of absorbing errors](../claims/students-rarely-cross-check-chatgpt-errors.md) [+W]
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](../claims/ai-math-risks-overreliance-errors-uncritical-trust.md) [+W]
 - [The most frequently cited ethical concerns about GenAI in research were hallucinated facts, fabricated references, and misleading content](../claims/hallucinated-facts-fabricated-references-top-concerns.md) [+W]

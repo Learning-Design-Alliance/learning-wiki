@@ -52,4 +52,3 @@ Problems in the article itself, found on checking this page against it: The arti
 - [Captioning mode significantly affected listening comprehension, with full captions outperforming keyword captions and both outperforming no captions](caption-mode-anova-full-beats-keyword-beats-none.md) — related
 - [Eighth graders who practised vocabulary with Instagram captions gained more on a vocabulary test than a class that did not](instagram-caption-improves-eighth-grade-vocabulary-mastery.md) — related
 - [After the treatment, the Instagram-caption group's vocabulary post-test mean (79.96) exceeded the control group's (68.92)](instagram-caption-posttest-mean-difference.md) — related
-- [Students taught descriptive writing through Instagram captions scored significantly higher than control-class students](instagram-captions-improve-descriptive-writing-scores.md) — related

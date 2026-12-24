@@ -47,3 +47,4 @@ Seventy-two tourism students were randomly distributed to Second Life or in-clas
 ## Related Claims
 - [A review of principal training describes problem-based learning that links coursework and practice as building candidates' skills and sense of self-efficacy](problem-based-principal-preparation-self-efficacy.md) — a broader claim this one bears on
 - [Despite restrictions and differences from traditional simulators, Second Life shows itself as a viable and flexible platform for microworlds and simulations](sl-viable-flexible-platform-microworlds.md) — related
+- [Tourism students' English performance in role-plays did not reliably differ between Second Life and the classroom](sl-vs-ftf-no-language-difference.md) — related

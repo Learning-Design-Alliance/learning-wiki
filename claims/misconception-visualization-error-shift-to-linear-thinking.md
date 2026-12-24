@@ -45,10 +45,7 @@ Paper-folding exponential growth question (Question 1, Table I) answered by 941 
 
 
 ## Related Claims
-- [A volume-formula misconception (writing volume as s × s × s for a cuboid cake) occurred only among traditionally taught students, not REACT students](volume-misconception-only-traditional-group.md) — related
-- [Traditionally taught students erred far more than REACT students on the visual representation indicator of making an image of a real-world situation](traditional-learning-visual-representation-error-1b.md) — related
 - [LLM errors on multimodal physics problems fall into four categories, with visual processing errors most prevalent, and error type distribution does not differ significantly across models](four-category-llm-multimodal-error-taxonomy.md) — related
-- [The mean percentage of student errors on mathematical representation was lower for REACT-strategy students (21.74%) than for traditionally taught students (47.92%)](react-lower-mean-error-percentage-than-traditional.md) — related
 - [Some student groups settled early on answers and ignored disconfirming evidence, such as attributing image effects to thickness rather than curvature](groups-ignored-disconfirming-evidence.md) — related
 - [Rocket-question answers show impetus misconceptions violating Newtonian inertia, appearing even more strongly when the question is asked in words than in pictograms](impetus-misconception-rocket-question-word-vs-pictogram.md) — related
 - [Behavioral learning curves in a procedural working memory task are better fit by an exponential model than a linear model across five training sessions](exponential-model-behavioral-procedural-learning-curves.md) — related

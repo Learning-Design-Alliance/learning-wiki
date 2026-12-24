@@ -12,7 +12,7 @@ generated:
 # Modeling Multi Step Processes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 16 studies (7 review, 6 causal, 2 quant-synthesis, 1 theoretical), `q1`–`q4` · 1 of 16 report an effect size
+> **Evidence** · 4 claims (3 for, 1 mixed) · 17 studies (8 review, 6 causal, 2 quant-synthesis, 1 theoretical), `q1`–`q4` · 1 of 17 report an effect size
 
 ## Description
 Modeling multi step processes is a strategy in which the instructor or system performs a complex procedure in full view of learners, executing and naming each step in order while articulating the reasoning and decision points between steps. It differs from a single-skill [Demonstration](../elements/demonstration.md) in that the target is a *sequence* — learners must acquire not only each step but the order, transitions, and conditional decisions that connect them. Effective models make the procedure's structure visible (e.g., a step list or flowchart alongside the performance) and are typically followed by guided [Practice](../elements/practice.md) with [Fading](../elements/fading.md).

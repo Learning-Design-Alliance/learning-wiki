@@ -46,6 +46,6 @@ Regression estimates by treatment arm in the same randomized postcard experiment
 
 ## Related Claims
 - [The postcards increased attendance at multiple tutoring sessions by 6.5 percentage points, suggesting durable changes in study habits](postcards-increase-multiple-tutoring-sessions.md) — related
-- [The take-up response was driven by male students and appeared across class years, with seniors responding as strongly as first-years](takeup-heterogeneity-gender-class-year.md) — related
+- [Postcards raised tutoring attendance significantly among male students (8.7 points) but not among female students (6.1 points), and first-years and seniors responded about equally while sophomores did not respond](takeup-heterogeneity-gender-class-year.md) — related
 - [Similar take-up among early and late course registrants suggests the postcard effect was not due to reduced procrastination](no-procrastination-channel-takeup.md) — related
 - [Instrumental-variable estimates found no evidence that tutoring affected term grades, though the experiment was underpowered for grade effects](tutoring-no-grade-effect-underpowered.md) — related

@@ -50,4 +50,4 @@ Secondary ANOVA from the same randomized recall study showing the accuracy gain 
 - [Problem-based discussion prior to studying a text did not significantly increase the number of inferences during immediate free recall](pbl-discussion-no-increase-in-immediate-inferences.md) — related
 - [Analyzing a problem before reading facilitates overall free recall of a relevant expository text](exp2-problem-analysis-total-recall-gain.md) — related
 - [The text-learning benefit of prior problem analysis is confined to explanatory propositions; recall of descriptive facts is not improved](recall-benefit-limited-to-explanatory-propositions.md) — related
-- [Problem-based discussion prior to study does not increase the number of inaccurate propositions recalled](pbl-discussion-no-increase-inaccurate-propositions.md) — possibly the same claim (merge candidate)
+- [No reliable difference in the number of inaccurate propositions recalled was detected between students who discussed a relevant problem before study and a control group (p < .92)](pbl-discussion-no-increase-inaccurate-propositions.md) — possibly the same claim (merge candidate)

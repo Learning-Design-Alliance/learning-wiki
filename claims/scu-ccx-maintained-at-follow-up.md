@@ -53,3 +53,4 @@ Randomized controlled trial of a 36-session multi-component intervention (caregi
 - [The intervention does not produce significant immediate or follow-up gains on generalized social communication or standardized language measures](no-significant-gains-nls-pls.md) — related
 - [Onsite training skill effects are larger at immediate post‐intervention than at follow‐up, while hybrid skill effects do not differ by assessment point](onsite-skill-effects-larger-immediate-post-intervention.md) — related
 - [Caregiver-report outcomes in autism intervention studies are subject to a placebo-by-proxy effect that can positively bias results in favor of the treatment group](caregiver-report-placebo-by-proxy-bias.md) — related
+- [In single-subject studies of children with autism, naturalistic language teaching showed a higher average improvement over baseline than structured, discrete-trial teaching](naturalistic-intervention-higher-pnd-than-contrived-autism.md) — related

@@ -13,7 +13,7 @@ generated:
 # LSA contour line-art rendering algorithm
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A screen-space algorithm and Unity URP Renderer Feature developed by Elmar Eisemann for generating stereo-compatible contour-like feature lines in virtual-reality scenes.
@@ -22,7 +22,6 @@ A screen-space algorithm and Unity URP Renderer Feature developed by Elmar Eisem
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Most VR study participants (15 of 18) judged LSA contour line art better than no stylization for understanding object shape](../claims/lsa-contours-preferred-geometric-understanding.md) [+M]
 
 ## Related Products and Programmes
 -

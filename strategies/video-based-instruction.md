@@ -12,7 +12,7 @@ generated:
 # Video Based Instruction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 17 studies (8 causal, 5 review, 2 quant-synthesis, 2 theoretical), `q1`–`q4` · 3 of 17 report an effect size
+> **Evidence** · 3 claims (3 for) · 18 studies (8 causal, 6 review, 2 quant-synthesis, 2 theoretical), `q1`–`q4` · 3 of 18 report an effect size
 
 ## Description
 Video based instruction delivers content through recorded audiovisual segments — narrated slides, screencasts, demonstrations, or talking-head presentations — that learners watch before, during, or after other learning activities. It is carried out by producing or curating video segments, typically kept short and focused on a single concept, and embedding them within a larger sequence that includes practice and feedback.

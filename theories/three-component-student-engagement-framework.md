@@ -17,7 +17,7 @@ sources:
 # Three-component model of student engagement: behavioral, emotional, and cognitive
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The synthesis organizes student engagement as three interrelated components. Behavioral engagement is doing academic work such as attending class and completing assignments; emotional engagement covers interest, enjoyment, or anxiety about material and feelings about teachers and school; cognitive engagement is actively working to master new skills. The review states that "Engagement has behavioral, emotional, and cognitive components" and that "In practice, all of these are interrelated," with only behavioral engagement observable by others, making it a crucial signal educators must attend to.
@@ -38,8 +38,6 @@ The synthesis organizes student engagement as three interrelated components. Beh
 
 ### Claims
 
-- [Attendance and effort, more than test scores or demographics, drive course grades, GPA, course failure, graduation, and college readiness](../claims/attendance-effort-drive-grades-graduation.md) [+W]
-- [Students with more positively oriented academic mindsets show better academic behaviors and earn better grades than students for whom the mindset beliefs do not feel true](../claims/positive-mindsets-better-behaviors-grades.md) [+W]
 
 ## Related Theories
 

@@ -77,3 +77,4 @@ Survey question B2 on which radiations are emitted by radioactive nucleus. Only 
 - [University students attribute headaches after phone use to radiation without conclusive evidence](symptoms-attributed-to-phone-radiation.md) — related
 - [Students believe all medical imaging techniques emit harmful radiation, including ultrasounds](ultrasounds-believed-harmful-radiation.md) — related
 - [Greek university students incorrectly believe mobile phones and Wi-Fi emit radioactivity](wifi-phones-emit-radioactivity-belief.md) — related
+- [Most of 40 pre-service biology teachers at a Brazilian university described environmental education as conservation or preservation, and few linked it to socioeconomic issues](ee-discourses-restricted-conservation-preservation.md) — related

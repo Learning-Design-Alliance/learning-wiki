@@ -49,4 +49,3 @@ Study in which eight users wearing the iView X eye tracker in five different env
 
 - [The Wordometer eye-tracking app estimates the number of words a person reads with an average error rate of 6.5 percent](wordometer-word-count-6-5-percent-error.md)
 - [Neither self-report nor eye tracking can reliably distinguish strategic from habituated behavior in empirical practice](measurement-cannot-separate-strategic-from-habituated.md)
-- [Webcam-based gaze features moderately correlate with eye-tracker-based features and can model user engagement and comprehension with similar accuracy](webcam-et-correlates-with-tracker-features.md) — related

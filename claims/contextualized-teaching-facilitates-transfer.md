@@ -49,7 +49,7 @@ Facilitator subtheme from interviews; participants reported that case-based teac
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Liang 2026](https://doi.org/10.3389/fneur.2026.1915268) | q2 · qualitative · r3 | i? | this claim |
-| Sebring 2021 | q2 · theoretical · r2 | i? | [Instruction organized to promote authentic intellectual work was associated with more comp](authentic-intellectual-work-complex-thinking-gains.md) (supports) |
+| Sebring 2021 | q2 · theoretical · r2 | i? | Instruction organized to promote authentic intellectual work was associated with more comp (supports) |
 | [Faramarz Samifanni 2020](https://doi.org/10.5539/elt.v13n3p100) | q1 · review · r2 | i? | [Meaningful L2 learning is achieved through a conducive environment and authentic tasks and](authentic-tasks-meaningful-l2-learning.md) (supports) |
 | Chu 2019 | q2 · qualitative · r2 | i? | [Among the five lessons rated highly for both mathematical sense-making and student questio](contextualized-story-problems-sense-making.md) (supports) |
 | [Viki M. Young 2026](https://doi.org/10.51388/20.500.12265/286) | q2 · qualitative · r2 | i? | [High school students report they learn best through interactive, hands-on projects, real-w](students-report-hands-on-learning-most-effective.md) (supports) |
@@ -86,7 +86,6 @@ Facilitator subtheme from interviews; participants reported that case-based teac
 - [Authentic assessment designs in higher education predominantly replicate professional workplace scenarios, with few addressing social authenticity](aa-designs-predominantly-professional-authenticity.md) — related
 - [In one qualitative study of interviews and open-ended questionnaires, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](ai-enables-authentic-contextualized-science-experiences.md) — related
 - [After implementing collaboratively designed changes (emergency trolley, grab bags, orientation rules), the second in-situ simulation showed smoother, faster emergency care delivery](simlab-second-iss-improved-equipment-access.md) — a narrower finding that bears on this claim
-- [Instruction organized to promote authentic intellectual work was associated with more complex student thinking and greater standardized test gains](authentic-intellectual-work-complex-thinking-gains.md) — related
 - [When a real-life quilt problem was turned into a contextualized mathematics task, its context dropped out during solving and both designers judged it too school-like](contextualized-real-life-task-reverted-to-pure-mathematics-and-felt-too-school.md) — related
 - [A real-life paediatric emergency occurring after the intervention was managed well by staff who had not participated in SimLab, suggesting cascade of the transformed practices](simlab-real-emergency-cascade-benefit.md) — a narrower finding that bears on this claim
 - [Students responded most positively to projects that felt authentic and were organized in a clear sequence with manageable milestones](student-engagement-authenticity-clear-sequence.md) — a narrower finding that bears on this claim

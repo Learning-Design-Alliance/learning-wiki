@@ -32,7 +32,7 @@ sources:
 # Cognitive Load Theory
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 80 claims (38 for, 40 mixed, 2 against) · 97 studies (56 causal, 19 review, 14 theoretical, 6 quant-synthesis, 2 qualitative), `q1`–`q4` · 25 of 97 report an effect size · 58 claims rest on one study
+> **Evidence** · 81 claims (38 for, 41 mixed, 2 against) · 98 studies (57 causal, 19 review, 14 theoretical, 6 quant-synthesis, 2 qualitative), `q1`–`q4` · 25 of 98 report an effect size · 59 claims rest on one study
 
 ## Conditional relationship
 
@@ -163,6 +163,7 @@ A learning-phase efficiency gain, immediate performance, near transfer, delayed 
 - [In one reviewed study, teaching orientation strategies to final-year medical students improved their performance on laparoscopic video and reduced cognitive burden](../claims/orientation-strategies-improve-novice-laparoscopic-performance.md) [+W]
 - [Authors suggest, without testing it, that switching between fraction and decimal notations overloads at-risk fourth graders and may explain why integrated teaching had no clear advantage over fractions-only teaching](../claims/cognitive-load-transcribing-limits-integrated-benefit.md) [+W]
 - [Extraneous cognitive load did not explain the lower transfer caused by irrelevant humour, and relevant humour did not raise learning through mental effort](../claims/humour-mediation-cognitive-load-unsupported.md) [-W]
+- [Printing finished free-body diagrams in mechanics problems lowered students' scores reliably only on the two of five problems whose diagrams split forces into components](../claims/fbds-with-force-decomposition-impede-most.md) [~W]
 
 ## Related Principles
 - [Scaffolding](scaffolding.md)

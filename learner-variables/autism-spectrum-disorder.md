@@ -14,7 +14,7 @@ generated:
 # Autism Spectrum Disorder
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 44 claims (25 show a difference, 14 mixed, 5 no difference) · 21 studies (5 quant-synthesis, 5 review, 5 associational, 3 causal, 2 theoretical, 1 qualitative), `q1`–`q3` · 6 of 21 report an effect size · 43 claims rest on one study
+> **Evidence** · 46 claims (26 show a difference, 14 mixed, 6 no difference) · 22 studies (5 quant-synthesis, 5 review, 5 associational, 4 causal, 2 theoretical, 1 qualitative), `q1`–`q3` · 7 of 22 report an effect size · 45 claims rest on one study
 
 ## How to read this page
 
@@ -67,6 +67,8 @@ In the research autism appears as a population a design targets (communication s
 - [Planning deficits are more characteristic of ASD and ASD + ADHD than ADHD and TD children](../claims/planning-deficit-asd-asd-adhd.md) [+W] — learners who differ on it differ in outcomes
 - [Response inhibition deficits are more impaired in ADHD and ASD + ADHD groups than in ASD and TD groups](../claims/inhibition-deficit-adhd-asd-adhd.md) [+W] — learners who differ on it differ in outcomes
 - [The ASD + ADHD group shares flexibility and planning deficits with ASD and response inhibition deficits with ADHD](../claims/asd-adhd-additive-comorbidity-ef.md) [+W] — learners who differ on it differ in outcomes
+- [Children with autism in schools randomly assigned to a year-long, staff-delivered social programme improved more in emotion recognition, autism symptoms and social skills than those receiving usual services](../claims/schoolmax-superior-to-sau-primary-outcomes.md) [+W] — measured as an outcome of the instruction studied
+- [No reliable differences in the benefits of a school social intervention for children with autism were detected by age, sex, IQ, language ability, autism symptoms, parent education or school poverty](../claims/schoolmax-no-moderation-demographics-iq-language-ses.md) [-W] — an instructional effect differs with it
 
 ### Differences found between autistic and non-autistic people
 - [Adults with ASD without intellectual disability show a large deficit in composite processing speed versus IQ-matched controls on standardized measures](../claims/asd-adults-processing-speed-composite-deficit.md) [+M] — learners who differ on it differ in outcomes

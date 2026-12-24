@@ -46,3 +46,4 @@ Final semi-structured interview with the experimental group only (16 respondents
 
 ## Related Claims
 - [Among the vocabulary-teaching methods used, students most often named computer games as the most enjoyable (57%), most beneficial (40%) and preferred (61%) option](students-prefer-computer-games-percentages.md) — related
+- [A review of six small, short studies reports that computer games helped foreign-language learning, mostly vocabulary, in five of them, but only two set a game against ordinary vocabulary teaching with a control group](computer-games-effective-vocabulary-acquisition-efl.md) — related

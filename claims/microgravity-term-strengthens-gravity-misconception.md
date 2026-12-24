@@ -67,5 +67,4 @@ The article states as background physics that 'the acceleration of the gravity d
 - [Gravitational definitions of weight leave students with misconceptions about weight and weightlessness](gravitational-weight-definitions-mislead-students.md) — related
 - [The review reports that primary-school children commonly lack a spherical-Earth gravity model and associate gravity with the presence of air](children-gravity-air-alternative-conceptions-reported.md) — related
 - [On ENEM 2009_Q27, most completers chose a distractor reflecting the misconception that gravity requires an atmosphere, and the item showed slightly negative discrimination](enem-gravity-atmosphere-misconception-2009-q27.md) — related
-- [Misconceptions can lead to other misconceptions as students interpret new concepts](misconceptions-interact-and-lead-to-other-misconceptions.md) — a broader claim this one bears on
 - [Students hold misconceptions about weight and struggle to apply weight concepts in weightlessness and accelerated environments](student-misconceptions-weight-weightlessness.md) — related

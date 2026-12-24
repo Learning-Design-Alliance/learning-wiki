@@ -53,6 +53,5 @@ Quasi-experimental pretest-posttest nonequivalent control group study of 96 seve
 - [Evidence on whether problem-based learning improves nursing students' critical thinking is mixed, with meta-analyses reaching opposite conclusions](pbl-critical-thinking-mixed-meta-analytic-evidence.md) — related
 - [Female students show significantly higher critical thinking skills than male students, with a small effect size](gender-difference-critical-thinking-female-higher.md) — related
 - [Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
-- [Students taught with the ILSC model show greater enhancement of mathematical critical thinking ability than students taught conventionally](ilsc-model-enhances-mathematical-critical-thinking.md) — related
 - [The QASEE model equalizes critical thinking outcomes across upper, middle, and lower academic ability groups](qasee-equalizes-critical-thinking-across-ability-levels.md) — related
 - [The RANDAI learning model has a statistically significant effect on pre-service biology teachers' critical thinking skills.](randai-ancova-effect-critical-thinking.md) — a narrower finding that bears on this claim

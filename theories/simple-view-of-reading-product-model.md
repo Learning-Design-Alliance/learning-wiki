@@ -17,7 +17,7 @@ sources:
 # Simple View of Reading: comprehension as the product of word recognition and language comprehension
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The Simple View of Reading, proposed by Gough and Tunmer in 1986, holds that reading comprehension is the product of word recognition and language comprehension. The paper uses it as a foundational framework: MAP Reading Fluency with Coach's learning progression and reports are organized around these two components, and the Foundational Skills Summary report presents data for decoding and language comprehension, which the paper says are "part of the Simple View of Reading."
@@ -40,7 +40,6 @@ The Simple View of Reading, proposed by Gough and Tunmer in 1986, holds that rea
 
 ### Claims
 
-- [Word recognition fluency significantly predicted reading comprehension in grades 1-3, with rate becoming the stronger predictor by third grade](../claims/word-recognition-fluency-predicts-comprehension-grades-1-3.md) [+W]
 
 ## Related Theories
 

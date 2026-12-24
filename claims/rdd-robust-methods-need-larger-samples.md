@@ -49,7 +49,6 @@ The paper's key finding on regression discontinuity designs: robust methods guar
 - [A regression discontinuity design on Review Exercise data supports a causal link between leveling up and higher assessment accuracy, at least for the first level-up](rdd-review-exercises-causal-leveling-up.md) — related
 - [Individual RD impact estimates show substantial variation in bias, warranting caution when interpreting single RD estimates](rd-individual-estimates-substantial-bias-variation.md) — related
 - [When well implemented, RD and experimental estimators produce impact estimates that are not significantly different and similar in magnitude on average](rd-well-implemented-matches-experimental-estimates.md) — related
-- [Author-reported RD findings count toward effectiveness ratings only if standard errors account for clustering of students at unique forcing variable values](rd-clustering-and-discreteness-requirement.md) — related
 - [State pre-K math impacts were positive in all five states but reliable only in Michigan and New Jersey](state-prek-math-impacts-michigan-new-jersey.md) — related
 - [State pre-K participation yielded significant standardized receptive vocabulary impacts only in New Jersey and Oklahoma, with two of the three other state coefficients positive](state-prek-receptive-vocabulary-impacts-nj-ok.md) — related
 - Estimated intervention effect was robust across bandwidths and functional forms in the regression discontinuity analysis — a narrower finding that bears on this claim

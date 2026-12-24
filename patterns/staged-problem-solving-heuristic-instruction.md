@@ -14,7 +14,7 @@ grain_size: lesson
 # Staged Problem-Solving Heuristic Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (14 for, 13 mixed, 3 against) · 28 studies (20 causal, 3 review, 2 design, 2 theoretical, 1 qualitative), `q1`–`q3` · 5 of 28 report an effect size · 29 claims rest on one study
+> **Evidence** · 31 claims (15 for, 13 mixed, 3 against) · 29 studies (21 causal, 3 review, 2 design, 2 theoretical, 1 qualitative), `q1`–`q3` · 5 of 29 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -109,6 +109,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [In Experiment 1, I-PS students solved the initial problem better, but PS-I students scored higher on the quizzes embedded in the instructional video](../claims/exp1-process-measures-problem-solving-and-quiz.md) [~M]
 - [Exploration before instruction increased variety of incorrect strategies and improved encoding of problem structure at midtest](../claims/exploration-strategy-variability-encoding.md) [~M]
 - [Children who explored before instruction solved intervention problems less accurately and used poorer strategies than instructed-first children](../claims/exploration-lower-intervention-accuracy.md) [~M]
+
+## Claims
+
+- [Tenth-grade girls taught mathematics for six weeks with explained content followed by Polya's problem-solving steps scored higher on an author-made post-test than girls taught by exposition alone](../claims/problem-solving-approach-beats-expository-secondary-math.md) [+W]
 
 ## Related Patterns
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): a broader frame of modeling, coaching and fading across authentic tasks; this pattern fixes one named stage sequence and uses it for non-routine problems.

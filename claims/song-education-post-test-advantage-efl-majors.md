@@ -49,3 +49,4 @@ Quasi-experiment with 48 first-year English majors in two parallel classes (24 e
 - [English verbal songs significantly improve connected speech aspects of adult EFL learners' speech production](english-verbal-songs-improve-connected-speech-production.md) — related
 - [Students' final comprehensive evaluation grade averaged 78.38 ± 7.12 under the O-AMAS blended course](oamas-final-comprehensive-grade-78.md) — related
 - [Chinese non-English-major undergraduates in a flipped pronunciation class scored higher on a pronunciation post-test than a class taught by lecture](flipped-pronunciation-module-higher-posttest-than-lecture-class.md) — related
+- [Pupils in grades 5 to 7 taught one song with computer-played multi-part accompaniment sang its melody and rhythm more accurately afterwards than pupils taught it with a block flute](notation-vocalization-program-improves-melody-singing.md) — related

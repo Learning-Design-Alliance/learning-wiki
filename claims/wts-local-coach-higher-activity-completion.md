@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the 2023/24 pilot, teachers with a local coach completed 47% of intended professional learning activities overall, compared with 9% for teachers without a local coach. [→ Patrick Rich 2025](#patrick-rich-2025)
+`q2 i?` In the 2023/24 pilot, teachers with a local coach completed about 76% of intended professional learning activities overall, compared with 9% for teachers without a local coach. [→ Patrick Rich 2025](#patrick-rich-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Patrick Rich, Audrey Altieri, Rachel Garrett. (2025). A pilot study of Write to 
 
 `q2 · i?` · `design · r2`
 
-Analysis of coach logs filled out for the 22 teachers who began the intervention shows participation in group learning, coach modeling, collaborative planning, and observations was 80%, 80%, 77%, and 76% for local-coach teachers versus 47% overall completion for no-local-coach teachers, per the printed figure.
+Analysis of coach logs filled out for the 22 teachers who began the intervention shows participation in group learning, coach modeling, collaborative planning, and observations was 80%, 80%, 77%, and 76% for the 15 local-coach teachers (76% overall), versus 47% for group learning, 0% for the other three activities and 9% overall for the 7 teachers without a local coach, as read from the printed figure.
 
 > "Teacher participation in the required professional learning activities was particularly low for those without a local coach. Participation was higher for those with a local coach, but even those teachers with local coaches were not able to attend all the activities."
 

@@ -55,3 +55,5 @@ ANCOVA on oral imitation new-item scores (verbs not receiving feedback) at delay
 - [No group differences on immediate posttests for either feedback type on either measure](no-immediate-posttest-feedback-group-differences.md) — related
 - [Corrective feedback effects on partially acquired structures may emerge only on delayed measures, not immediately](delayed-emergence-of-cf-effects-partially-acquired-structures.md) — related
 - [Explicit instruction is reported as more effective than implicit instruction for L2 grammar features](explicit-l2-grammar-instruction-superior-to-implicit.md) — related
+- [Adult ESL learners given metalinguistic corrective feedback on their errors scored higher on explicit grammatical knowledge tests than learners given no feedback](metalinguistic-feedback-improves-explicit-knowledge-esl.md) — related
+- [Adult ESL learners given metalinguistic corrective feedback on their errors scored higher on implicit grammatical knowledge tests than learners given no feedback](metalinguistic-feedback-improves-implicit-knowledge-esl.md) — related

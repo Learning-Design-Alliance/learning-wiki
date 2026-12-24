@@ -83,12 +83,9 @@ Measurement challenge from interviews: experts "for the most part knew of few su
 
 
 ## Related Claims
-- [Experts argue most school RJ implementation is weak and funding should first strengthen implementation before funding research](weak-implementation-before-research-funding.md) — related
 - [Implementing restorative justice in schools requires staff time, buy-in, training, and resources beyond traditional sanctions, with full climate shifts estimated to take three to five years](rj-implementation-demands-and-timeline.md) — related
 - [Qualitative studies report district-provided professional development and adequate preparation time as necessary factors for effective restorative justice implementation](rj-pd-and-time-necessary-for-implementation.md) — related
 - [Experts report reduced suspensions and expulsions and improved school climate as RJ implementation successes](rj-successes-reduced-suspensions-improved-climate.md) — related
-- [Many district and school data systems do not track restorative justice efforts or outcomes for students exposed to RJ processes](school-data-systems-do-not-track-rj.md) — related
 - [A practitioner guide advises expecting quick low-level successes after restorative practices training, but three to five years or more for improved behavior, academic growth and cultural shifts](restorative-practices-three-to-five-year-timeline.md) — related
 - [Resource limitations from the redesigned policy are felt at the program, district, and principal candidate levels](illinois-principal-preparation-resource-limitations.md) — related
 - [School climate data supported changes to the three schools' discipline systems](climate-data-discipline-system-changes.md) — related
-- [Experts report there is neither a clear definition nor a widely accepted model of restorative justice in schools](no-clear-definition-or-accepted-model-of-school-rj.md) — related

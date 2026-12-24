@@ -55,7 +55,7 @@ The article reports, citing Sticht's paper "Listening and Reading," that written
 | Neiburg 1997 | q1 · theoretical · r1 | i? | this claim |
 | [Khatib 2011](https://doi.org/10.5539/ies.v4n4p192) | q2 · causal · r2 | i? | [L2 oral language proficiency predicts reading comprehension more strongly than decoding sk](oral-proficiency-predicts-l2-reading-comprehension.md) (supports) |
 | [Kim 2013](https://doi.org/10.1007/s11145-013-9440-9) | q3 · associational · r2 | i? | [Vocabulary is uniquely and positively related to word reading and spelling in kindergartne](vocabulary-uniquely-related-word-reading-spelling-kindergarten.md) (supports) |
-| Rolla 2024 | q2 · review · r2 | i? | [Teachers' ratings on 16 English-readiness KEA items at kindergarten entry predicted Hispan](kea-english-readiness-ratings-predict-literacy-six-years.md) (supports) |
+| Rolla 2024 | q2 · review · r2 | i? | Teachers' ratings on 16 English-readiness KEA items at kindergarten entry predicted Hispan (supports) |
 | [Restrepo Ramos 2015](https://doi.org/10.15446/profile.v17n1.43957) | q2 · review · r2 | i? | [Correct word inference in reading requires knowing roughly 95-98% of surrounding words, co](vocabulary-coverage-thresholds-for-inference.md) (supports) |
 | Cook 2012 | q2 · associational · r2 | i? | [English Learners' initial ELP level influences the expected time frame for attaining the E](initial-elp-level-influences-time-to-proficiency.md) (supports) |
 | Gersten 2007 | q2 · review · r2 | i? | [Oral language measures of syntax, listening comprehension, and oral vocabulary do not pred](oral-language-measures-do-not-predict-reading-struggle.md) (qualifies) |
@@ -74,7 +74,6 @@ The article reports, citing Sticht's paper "Listening and Reading," that written
 - [Joint Book Reading Predicts Literacy Success](joint-book-reading-predicts-literacy-success.md) — related
 - [Sticht's Law holds that reading skill cannot exceed listening skill](sticht-law-reading-cannot-exceed-listening.md) — a narrower finding that bears on this claim
 - [The author of a 1997 conference paper reports finding no research supporting reverse transfer of skills from literacy to oral language](reverse-transfer-literacy-to-oral-unsupported.md) — related
-- [Teachers' ratings on 16 English-readiness KEA items at kindergarten entry predicted Hispanic/Latino children's English literacy achievement almost 6 years later](kea-english-readiness-ratings-predict-literacy-six-years.md) — related
 - [L2 oral language proficiency predicts reading comprehension more strongly than decoding skills](oral-proficiency-predicts-l2-reading-comprehension.md) — related
 - [Oral language measures of syntax, listening comprehension, and oral vocabulary do not predict which English learners will struggle with learning to read](oral-language-measures-do-not-predict-reading-struggle.md) — reports the opposite
 - [Vocabulary is uniquely and positively related to word reading and spelling in kindergartners after accounting for phonological awareness, alphabet knowledge fluency, and letter writing automaticity](vocabulary-uniquely-related-word-reading-spelling-kindergarten.md) — related

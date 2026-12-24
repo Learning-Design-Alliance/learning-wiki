@@ -55,3 +55,4 @@ The meta-analysis compared three types of AAC interventions across the included 
 - [Aided AAC systems show advantages over manual signs for acquiring requests, and motor imitation and matching skills predict manual sign acquisition](aided-systems-advantage-over-manual-signs.md) — related
 - [Individuals with developmental disabilities tend to prefer speech-generating devices over picture exchange and manual signs, with substantial individual differences](sgd-preference-over-pe-and-manual-signs.md) — related
 - [Parent Implemented Intervention Improves Outcomes](parent-implemented-intervention-improves-outcomes.md) — related
+- [Reviews of single-subject studies found no consistent difference between picture exchange and speech-generating devices for teaching requests to people with developmental disabilities](no-consistent-pe-vs-sgd-effectiveness-differences.md) — related

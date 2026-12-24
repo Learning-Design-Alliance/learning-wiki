@@ -31,7 +31,7 @@ sources:
 # Digital Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 99 claims (39 for, 53 mixed, 7 against) · 138 studies (51 causal, 26 review, 18 quant-synthesis, 18 theoretical, 13 associational, 8 qualitative, 4 design), `q1`–`q4` · 29 of 138 report an effect size · 78 claims rest on one study
+> **Evidence** · 101 claims (41 for, 53 mixed, 7 against) · 140 studies (51 causal, 27 review, 19 quant-synthesis, 18 theoretical, 13 associational, 8 qualitative, 4 design), `q1`–`q4` · 30 of 140 report an effect size · 80 claims rest on one study
 
 ## Conditional relationship
 
@@ -219,6 +219,8 @@ Access, use, assisted success, unaided immediate performance, delayed retention 
 - [Eighth graders who learned from a textbook scored higher on an immediate knowledge test than those who learned from a hypertext with the same teacher-led review, but not six weeks later](../claims/tal-higher-immediate-post-test-than-calt.md) [-W]
 - [Material resources in schools are a necessary but non-sufficient condition for effective ICT integration; an active and dynamic methodological approach must also be implemented.](../claims/escuela2-material-resources-insufficient.md) [+W]
 - [Knowledge scores rose from pretest to posttest in both telemedicine and in-person disaster preparedness courses; posttest scores did not differ significantly, but the in-person cohort gained more](../claims/telemedicine-in-person-disaster-course-equivalent-posttest.md) [~W]
+- [In a meta-analysis of 21 studies of university language learners, groups given feedback by computer scored higher on immediate posttests than comparison groups (g = 0.56)](../claims/call-feedback-medium-positive-effect.md) [+W]
+- [Across controlled studies, online learning's advantage over face-to-face instruction was larger where online learners spent more time on task (+0.46) than where they did not (+0.19)](../claims/time-on-task-moderates-online-advantage.md) [+W]
 
 ## Related Principles
 - [Flipped Learning](flipped-learning.md) — digital delivery often makes pre-class access and replayable initial exposure possible

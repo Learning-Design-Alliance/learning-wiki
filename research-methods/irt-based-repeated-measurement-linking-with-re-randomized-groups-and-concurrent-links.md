@@ -18,7 +18,7 @@ sources:
 # IRT-based repeated-measurement linking with re-randomized groups and concurrent links
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 design, 1 theoretical), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends an IRT framework for its repeated measurement linking design because IRT "easily allows for incomplete designs and for equality constraints between item parameters." The author notes that when new randomized groups are formed at each occasion and all links are put to work in concert, a classical test theory framework may be less suited. This makes the design practical for longitudinal growth measurement.
@@ -30,7 +30,6 @@ The article recommends an IRT framework for its repeated measurement linking des
 - **Repeated measurement linking design combining equivalent groups with common items over time**: A longitudinal data collection design in which randomly equivalent groups receive parallel forms at each occasion, with item blocks rotated across occasions so that each occasion shares common items with the previous and next occasion. As the article summarizes, "The common items were common across measurement occasions but never presented to the same individual twice." This is possible because the design is incomplete at each measurement occasion, and it allows multiple links whose assumptions can partly be tested. (Rijmen (2010))
 
 ### Claims
-- [Meaningful longitudinal linking depends on the construct not changing across measurement occasions](../claims/construct-stability-assumption-longitudinal-linking.md) [+W]
 - [Concurrent calibration yielded consistently lower and less fluctuating scale score means than separate calibration with chain or simultaneous equating, especially for older tests](../claims/concurrent-calibration-lower-scale-means-older-tests.md) [+M]
 - [Item parameter differences between chain and simultaneous equating were small (at most 12 items, 7%, flagged by RMSD), while comparisons involving concurrent calibration flagged up to 11% of items](../claims/rmsd-fewer-flagged-items-ch-vs-sm-than-cr.md) [+M]
 
@@ -67,7 +66,6 @@ A longitudinal data collection design in which randomly equivalent groups receiv
 
 ### Claims
 <!- - Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] - ->
-- [Meaningful longitudinal linking depends on the construct not changing across measurement occasions](../claims/construct-stability-assumption-longitudinal-linking.md) [+W]
 
 ## Related Elements
 - 
@@ -105,7 +103,6 @@ The article recommends an IRT framework for its repeated measurement linking des
 
 ### Claims
 
-- [Meaningful longitudinal linking depends on the construct not changing across measurement occasions](../claims/construct-stability-assumption-longitudinal-linking.md) [+W]
 
 ## Related Principles
 - 

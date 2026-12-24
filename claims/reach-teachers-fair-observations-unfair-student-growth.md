@@ -71,3 +71,4 @@ Year 3 MVMS teacher survey item on weight of student growth in final scores; the
 - [Most teachers judged their REACH evaluators fair and able to assess instruction accurately](teachers-view-evaluator-ratings-fair-accurate.md) — related
 - [In volunteered comments, pupils condemn teacher unfairness and favoritism, praising teachers who treat all pupils alike and give them a chance.](pupils-condemned-teacher-faults.md) — related
 - [Five first- and second-grade teachers co-designing reading monitoring tools rejected a fixed 50% success threshold and recommended flexible Acquired–Not Acquired categories](fixed-50-percent-reading-threshold-rejected.md) — related
+- [Teachers' classroom observation scores were modestly associated with their own value-added scores (correlation 0.35 after correcting for measurement error) and only weakly with performance-task and school-wide literacy growth scores](reach-observation-value-added-correlation-0349.md) — related

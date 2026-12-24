@@ -47,7 +47,6 @@ Descriptive analysis of fourth-quarter course grades for grades 4-8 students in 
 
 ## Related Claims
 - [Remote learning exacerbated pre-pandemic disparities in no-credit grades for low-income students and students of color in grades 4-8, but within-school differences were small](cps-nocredit-disparities-exacerbated-remote-learning.md) — related
-- [Post-pandemic course grades rose while test scores and attendance fell, raising questions about what grades signal](grades-rose-tests-attendance-fell.md) — reports the opposite
 - [Attendance and online platform participation remained predictive of students' course grades during remote learning, with relationships as large or larger than pre-pandemic](attendance-predictive-of-grades-remote-learning.md) — related
 - [Overall academic performance declined after the pandemic, with significantly lower final course grades despite better university access scores](postpandemic-academic-performance-decline.md) — related
 - [Pandemic remote learning had a relatively small overall impact on students' ability to keep up with the pace of instruction, with on-time and early submission identical across settings and slightly higher engagement during remote learning.](remote-learning-small-overall-impact-on-pace.md) — reports the opposite

@@ -13,7 +13,7 @@ generated:
 # Digital Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 93 claims (55 for, 33 mixed, 5 against) · 75 studies (40 causal, 9 review, 8 quant-synthesis, 6 associational, 5 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 11 of 75 report an effect size · 91 claims rest on one study
+> **Evidence** · 100 claims (58 for, 36 mixed, 6 against) · 81 studies (45 causal, 9 review, 8 quant-synthesis, 6 associational, 6 qualitative, 4 theoretical, 3 design), `q1`–`q4` · 12 of 81 report an effect size · 98 claims rest on one study
 
 ## Description
 Digital learning is the element in which instruction, resources, or interaction are mediated through digital tools, platforms, or networks. It is useful when learners need flexible access, interactive media, or non-linear exploration.
@@ -129,6 +129,13 @@ Digital learning is the element in which instruction, resources, or interaction 
 - [Eighth graders who practised vocabulary with Instagram captions gained more on a vocabulary test than a class that did not](../claims/instagram-caption-improves-eighth-grade-vocabulary-mastery.md) [+W] — attached 2026-12-23 from Artanti et al. (2025), which proposed "Instagram captions as instructional media for vocabulary mastery".
 - [An experimental group working with Duolingo, Padlet, Flip and Zoom achieved significantly higher communicative competence scores than a control group](../claims/online-platforms-raise-communicative-competence-scores.md) [+W] — attached 2026-12-23 from Iryna Trubenko et al. (2027), which proposed "Duolingo, Padlet, Flip and Zoom as online platforms for developing communicative and intercultural competence".
 - [An experimental group working with Duolingo, Padlet, Flip and Zoom scored significantly higher than a control group on the Intercultural Sensitivity Scale](../claims/online-platforms-raise-intercultural-competence-scores.md) [+W] — attached 2026-12-23 from Iryna Trubenko et al. (2027), which proposed "Duolingo, Padlet, Flip and Zoom as online platforms for developing communicative and intercultural competence".
+- [ESL students taught writing entirely online said that distractions at home and on social media got in the way and that they wanted more guidance from a teacher](../claims/learner-autonomy-hindrance-online-instruction.md) [~W]
+- [Pupils taught a science unit with an interactive computer-based package rated their own problem solving skills higher afterwards than pupils taught the unit traditionally](../claims/cbi-improves-problem-solving-skills.md) [~W]
+- [Algebra 1 students of teachers randomly assigned to connected classroom technology with training scored higher on an algebra posttest after one year than students of teachers using graphing calculators only (ES = 0.30)](../claims/cct-year1-cross-sectional-es030.md) [+W]
+- [Intermediate Iranian EFL learners who used the Memrise app outside class on top of face-to-face teaching scored about 3 points higher on a 40-item vocabulary test after 4 weeks than learners with face-to-face teaching alone](../claims/memrise-blended-learning-vocabulary-posttest-gain.md) [+W]
+- [A four-day citizen science project using phone apps raised ninth graders' self-reported interest in science and technology careers more than classroom presentations did](../claims/mobilap-increased-stem-career-interest.md) [~W]
+- [First-year English teaching students sent picture messages and mini tests on 40 idioms through WhatsApp for four weeks scored higher on the posttest than students given paper handouts](../claims/whatsapp-mms-idiom-instruction-outperforms-paper-activities.md) [+W]
+- [A four-day citizen science project using phone apps made no detectable difference to ninth graders' attitudes toward learning science or toward mobile learning](../claims/mobilap-no-effect-learning-and-mobile-attitudes.md) [-W]
 
 ## Related Elements
 

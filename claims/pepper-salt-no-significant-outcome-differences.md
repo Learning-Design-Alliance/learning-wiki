@@ -53,4 +53,3 @@ Three-level hierarchical linear model (students nested in sections nested in sem
 - [Within both lab conditions, scores rose from pre-test to post-test on all five constructs, with the largest Cohen's d for self-efficacy (d > 0.8)](prepost-gains-all-constructs-both-labs.md) — related
 - [The LCAS collaboration scale does not differentiate CURE students from traditional lab students](lcas-collaboration-no-group-difference.md) — related
 - [No statistically significant difference between SALT and PEPPER in the share of memos coded Felt like a scientist](felt-like-scientist-no-condition-difference.md) — related
-- [The authors’ prior study found no differences in lab performance metrics between SALT and PEPPER](salt-pepper-no-performance-difference.md) — related

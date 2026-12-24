@@ -68,3 +68,4 @@ Same regression models: the shape game condition also outperformed the number ga
 - [Children randomly assigned to play the magnitude comparison card game at home did not significantly improve their numerical skills relative to children who played the shape game](number-card-game-no-numerical-gains.md) — related
 - [More minutes reported playing the shape game were negatively associated with children's posttest shape naming scores, controlling for pretest scores](play-minutes-negatively-predict-shape-naming.md) — related
 - [Number Board Games Improve Numerical Knowledge](number-board-games-improve-numerical-knowledge.md) — related
+- [Preschoolers from low-income neighbourhoods given 12 weeks of PEG+CAT videos, games and parent support at home scored higher on ordinal numbers, spatial relationships and 3-D shapes than children who kept their usual home media habits](peg-cat-home-media-ordinal-spatial-3d-gains.md) — related

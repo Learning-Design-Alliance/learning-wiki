@@ -12,7 +12,7 @@ generated:
 # Live Writing Demonstrations
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 17 studies (6 causal, 5 quant-synthesis, 4 review, 1 associational, 1 theoretical), `q1`–`q4` · 4 of 17 report an effect size
+> **Evidence** · 4 claims (3 for, 1 mixed) · 18 studies (6 causal, 5 quant-synthesis, 5 review, 1 associational, 1 theoretical), `q1`–`q4` · 4 of 18 report an effect size
 
 ## Description
 Instructors demonstrate the writing process in real-time, composing text in front of learners while verbalizing their thought process, revisions, and decisions. Using a projector or shared document, the instructor drafts, revises, and sometimes deliberately struggles — making the normally invisible cognitive work of writing observable. Learners observe, critique, and contribute input, turning writing from a private product into a transparent, collaborative process.

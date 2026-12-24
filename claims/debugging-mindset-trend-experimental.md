@@ -50,4 +50,3 @@ Debugging mindset survey (Table III) mapping statements to four elements of Duwe
 - [Both groups showed a general growth mindset after the exam, with the experimental group disagreeing more strongly with fixed-intelligence statements, though not statistically significantly](growth-mindset-post-exam-groups.md) — related
 - [Developing comfort with failure emerged inductively and extends Campbell et al.'s growth mindset practice framework](comfort-with-failure-extends-campbell-framework.md) — related
 - [Frustration sometimes preceded persistence and sometimes co-occurred with it during debugging](frustration-precedes-cooccurs-persistence.md) — related
-- [Positive academic mindsets increase perseverance and academic behaviors, yielding higher grades; negative mindsets produce a self-defeating cycle](mindsets-increase-perseverance-behaviors-grades.md) — a broader claim this one bears on

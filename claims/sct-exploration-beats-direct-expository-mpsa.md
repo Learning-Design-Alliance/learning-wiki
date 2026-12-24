@@ -50,4 +50,3 @@ Quasi-experimental non-equivalent control group study of 266 eighth graders (92 
 - [SCT-Exploration gains were medium category on understanding problems, planning and solving, but low on the looking-back aspect, though still above the other two conditions](sct-looking-back-aspect-low.md) — related
 - [Within SCT-Exploration learning, middle category school students gained significantly more than top and lower category students, with no significant difference between top and lower](sct-middle-category-best-gain.md) — related
 - [There is no interaction between learning approach (SSML vs CL) and mathematical prior knowledge (upper, middle, low) on enhancement of MPSA](no-interaction-approach-mpk-mpsa.md) — related
-- [Learning model and students' early mathematical ability (KAM) interact in increasing mathematical problem-solving ability](interaction-learning-kam-problem-solving.md) — related

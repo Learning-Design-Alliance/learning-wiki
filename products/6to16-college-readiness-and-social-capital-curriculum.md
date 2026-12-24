@@ -28,7 +28,7 @@ A sixth- through eighth-grade college-readiness and social-capital curriculum or
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Students' attendance and middle grades on-track rates in Success schools improved during the first two program years, especially in Year 2](../claims/success-project-attendance-ontrack-improved.md) [+W]
+- [Attendance and middle grades on-track rates in Success schools rose above their earlier trends, but the rises were not statistically different from those in invited or same-network schools](../claims/success-project-attendance-ontrack-improved.md) [+W]
 - [Success schools' student GPAs did not show much improvement in the first two years](../claims/success-project-gpas-little-improvement.md) [-W]
 - [After two years, fewer graduates attended career academies and neighborhood high schools and more attended charter schools; these shifts were no different from comparison schools](../claims/success-project-high-school-enrollment-shifts.md) [~W]
 - [Students reported improved school-work priorities, peer academic behavior, teacher connection and support, and school connectedness after two years](../claims/success-project-survey-climate-improvements.md) [+W]
@@ -74,7 +74,7 @@ A sixth- through eighth-grade college-readiness and social-capital curriculum or
 
 ## Claims
 
-- [Students' attendance and middle grades on-track rates in Success schools improved during the first two program years, especially in Year 2](../claims/success-project-attendance-ontrack-improved.md) [+W]
+- [Attendance and middle grades on-track rates in Success schools rose above their earlier trends, but the rises were not statistically different from those in invited or same-network schools](../claims/success-project-attendance-ontrack-improved.md) [+W]
 - [Success schools' student GPAs did not show much improvement in the first two years](../claims/success-project-gpas-little-improvement.md) [-W]
 - [After two years, fewer graduates attended career academies and neighborhood high schools and more attended charter schools; these shifts were no different from comparison schools](../claims/success-project-high-school-enrollment-shifts.md) [~W]
 - [Students reported improved school-work priorities, peer academic behavior, teacher connection and support, and school connectedness after two years](../claims/success-project-survey-climate-improvements.md) [+W]

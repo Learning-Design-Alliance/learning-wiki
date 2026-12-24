@@ -13,7 +13,7 @@ generated:
 # Considering The Opposite
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 14 claims (6 for, 7 mixed, 1 against) · 30 studies (12 causal, 7 quant-synthesis, 6 review, 2 theoretical, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 7 of 30 report an effect size · 8 claims rest on one study
+> **Evidence** · 14 claims (6 for, 7 mixed, 1 against) · 31 studies (12 causal, 7 quant-synthesis, 7 review, 2 theoretical, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 7 of 31 report an effect size · 8 claims rest on one study
 
 ## Conditional relationship
 

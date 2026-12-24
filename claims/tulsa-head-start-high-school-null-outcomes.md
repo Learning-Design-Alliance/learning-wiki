@@ -48,6 +48,5 @@ Propensity score weighted regressions comparing CAP Head Start participants with
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Low attendance is linked with lower academic skills, grades, and high school graduation, and high attendance with higher ones](attendance-linked-academic-skills-grades-graduation.md) — a broader claim this one bears on
 - [Among Tulsa students, pre-K attendance but not Head Start attendance was associated with missing less school and with being less likely to fail courses or be retained in grade through the junior year of high school](tulsa-prek-high-school-engagement-outcomes.md) — related
 - [Subgroup analyses by race/ethnicity showed some differences in the pattern of pre-K and Head Start associations, favoring students of color](tulsa-ece-subgroup-race-ethnicity-differences.md) — related

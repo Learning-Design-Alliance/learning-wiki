@@ -45,3 +45,4 @@ This is the authors' interpretation rather than a directly tested result: camper
 
 
 ## Related Claims
+- [Campers who took a three-week disability awareness programme became more positive about including a peer with a physical disability, and about adapting basketball rules for him, while campers in the regular programme did not change](dcp-improved-general-attitudes-toward-inclusion-camp.md) — related

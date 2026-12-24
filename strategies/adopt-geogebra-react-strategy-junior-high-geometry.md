@@ -17,7 +17,7 @@ sources:
 # Use the GeoGebra-aided REACT strategy in junior high school mathematics, especially geometry
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 2 mixed) · 4 studies (3 causal, 1 design), `q1`–`q2` · 0 of 4 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (3 for, 2 mixed) · 3 studies (2 causal, 1 design), `q1`–`q2` · 0 of 3 report an effect size · 5 claims rest on one study
 
 ## Description
 The article recommends that mathematics teachers consider using the GeoGebra-aided REACT strategy in teaching mathematics, especially geometry, because the study found it effective in improving students' understanding of geometry concepts relative to conventional expository teaching. The recommendation extends to students of both high and low spatial ability, since no interaction with spatial ability was found.
@@ -43,7 +43,6 @@ The article recommends that mathematics teachers consider using the GeoGebra-aid
 
 - [Grade 8 students taught with a GeoGebra-aided REACT strategy show higher understanding of geometry concepts than students taught with conventional expository teaching](../claims/geogebra-react-higher-geometry-concept-understanding.md) [+W]
 - [No interaction between learning strategy and spatial ability on understanding of geometry concepts: the GeoGebra-aided REACT advantage holds for both high and low spatial ability students](../claims/no-strategy-spatial-ability-interaction-geometry.md) [+W]
-- [The mean percentage of student errors on mathematical representation was lower for REACT-strategy students (21.74%) than for traditionally taught students (47.92%)](../claims/react-lower-mean-error-percentage-than-traditional.md) [+W]
 - [Students with high spatial ability score higher on understanding of geometry concepts than students with low spatial ability in both teaching conditions](../claims/spatial-ability-main-effect-geometry-understanding.md) [~W]
 - [GeoGebra visualizations with slider controllers were perceived as useful and did not advantage mathematics students](../claims/geogebra-visualization-valued.md) [~W]
 - [A class taught geometry with structured inquiry scored significantly higher on a concept test than a conventionally taught class](../claims/structured-inquiry-higher-geometry-concept-understanding.md) [+W]

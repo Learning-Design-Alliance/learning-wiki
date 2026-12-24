@@ -66,7 +66,6 @@ The commentary reports Prosser and Sze's (2014) finding that medical students wh
 ## Related Claims
 - [Cognitive-only coaching improved accounting students' self-reported study approaches, academic self-concept and anxiety but lowered their GPA relative to controls; behavioural-only coaching reduced test anxiety, with a GPA gain significant only on a one-tailed test](cognitive-versus-behavioural-coaching-differential-effects.md) — related
 - [Statistically significant differences in approaches to learning can constitute small effects of little theoretical or practical importance](significant-differences-small-effects-approaches.md) — related
-- [Teachers' tested routines tended to focus on Justify in year one and most switched to a different deep-engagement area, most often Justify to Solve, in year two](routines-focused-justify-then-switch-dea.md) — related
 - [In the traditional lecture-based curriculum, students used about as much deep as surface approaches, whereas in both integrated curricula they used deeper and less surface approaches](traditional-lecture-curriculum-deep-surface-parity.md) — a narrower finding that bears on this claim
 - [Progress testing produced no significant changes in medical students' deep or surface approaches to learning compared with traditional assessments](pt-no-effect-approaches-learning.md) — a narrower finding that bears on this claim
 - [Non-significant changes in deep and surface learning approaches for intervention versus control groups](curriculum-embedded-interventions-null-learning-approach.md) — related

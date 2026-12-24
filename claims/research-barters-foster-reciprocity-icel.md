@@ -47,4 +47,3 @@ Autoethnographic reflection on funding and resources. The authors "observed that
 
 ## Related Claims
 - [In the Tucson household ethnography, exchanges within households' social networks were often reciprocal and built mutual trust through shared practical activities.](household-exchange-networks-are-reciprocal-and-build-trust.md) — related
-- [A two-year professional learning community helped eight REL Midwest researchers identify collaborative-research challenges and apply solutions in their alliance work](rel-midwest-plc-collaborative-research-lessons.md) — related

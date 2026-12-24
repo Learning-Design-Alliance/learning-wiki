@@ -73,6 +73,5 @@ Post hoc Bonferroni comparison of post-test motivation by ability level with une
 - [There is no interaction between learning approach (SSML vs CL) and mathematical prior knowledge (upper, middle, low) on enhancement of MPSA](no-interaction-approach-mpk-mpsa.md) — related
 - [Metacognitive teaching-learning improved students' self-regulated learning more than conventional teaching, overall and at high and medium MPK levels](mtl-improves-srl-overall.md) — related
 - [Metacognitive teaching-learning produced higher MLTA post-test scores and N-gain than conventional teaching among medium-MPK students, but not among low-MPK students or the total sample](mtl-better-mlta-medium-mpk-only.md) — related
-- [Improvement in mathematical analogical ability differs significantly by students' initial ability category, with higher initial ability associated with higher gain](initial-ability-category-analogical-gain-differences.md) — related
 - [Seventh-grade classes taught with soft-skill-based metacognitive learning gained more in mathematical problem solving than conventionally taught classes, with no significant interaction with prior knowledge](ssml-advantage-significant-only-middle-mpk.md) — related
 - [The treatment group showed significantly higher mathematics learning motivation than the control group](kara-module-motivation-group-effect.md) — related

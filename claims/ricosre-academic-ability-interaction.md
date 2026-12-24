@@ -53,6 +53,5 @@ ANCOVA interaction term (AA * Model) in the same quasi-experiment; the article p
 - [No interaction was found between learning approach and students' prior mathematical ability on critical thinking (with inconsistent printed F values)](no-interaction-learning-pma.md) — related
 - [The QASEE model equalizes critical thinking outcomes across upper, middle, and lower academic ability groups](qasee-equalizes-critical-thinking-across-ability-levels.md) — related
 - [There is no interaction between learning approach (SSML vs CL) and mathematical prior knowledge (upper, middle, low) on enhancement of MPSA](no-interaction-approach-mpk-mpsa.md) — related
-- [Learning approach and KAM show a significant interaction effect on teachers' mathematical questioning ability, though the article's text is internally inconsistent about it](learning-kam-interaction-questioning-ability.md) — related
 - [High academic ability students show higher critical thinking skills than low academic ability students](academic-ability-critical-thinking-gap.md) — related
 - [RICOSRE raises low-ability students' critical thinking to the level high-ability students attain under conventional instruction](ricosre-closes-critical-thinking-gap.md) — related

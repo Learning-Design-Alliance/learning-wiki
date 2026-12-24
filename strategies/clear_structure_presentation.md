@@ -12,7 +12,7 @@ generated:
 # Clear Structure Presentation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 17 studies (9 causal, 6 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 4 of 17 report an effect size
+> **Evidence** · 4 claims (3 for, 1 mixed) · 18 studies (9 causal, 7 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 4 of 18 report an effect size
 
 ## Description
 Clear structure presentation organizes content into an explicit, visible hierarchy before and during instruction: outlines, section headings, advance organizers, signposting language, and typographic signaling cues. The learner is never left to infer how ideas relate; the organization is made perceptible so that working memory is spent on comprehension rather than on reconstructing the author's logic.

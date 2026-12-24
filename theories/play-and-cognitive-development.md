@@ -13,7 +13,7 @@ generated:
 # Play and Cognitive Development
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 22 claims (15 for, 6 mixed, 1 against) · 19 studies (8 causal, 4 associational, 2 quant-synthesis, 2 review, 1 qualitative, 1 design, 1 theoretical), `q1`–`q3` · 5 of 19 report an effect size · 21 claims rest on one study
+> **Evidence** · 23 claims (16 for, 6 mixed, 1 against) · 19 studies (9 causal, 4 associational, 2 quant-synthesis, 1 review, 1 qualitative, 1 design, 1 theoretical), `q1`–`q3` · 5 of 19 report an effect size · 22 claims rest on one study
 
 ## Description
 Play is self-directed, individually constructed, imaginative activity, distinct from product-focused work, that serves cognitive skill development, social-emotional learning, and identity exploration. Piaget identified types of play that track a child's cognitive maturation; Smilansky added an intermediate category; Vygotsky offered a complementary account of *why* pretend play matters developmentally, independent of Piaget's stage framework.
@@ -47,7 +47,6 @@ Vygotsky treated pretend play as central to development in its own right: it let
 
 ## Claims
 
-- [Preschool block play complexity predicts later mathematics achievement, with relationships emerging by seventh grade](../claims/block-play-complexity-predicts-later-math-achievement.md) [+W]
 - [A growing share of LEAs adopted social-emotional and developmentally appropriate strategies, led by play-based learning at 82%](../claims/tk-sel-strategies-adoption-growth.md) [+W]
 - [Children aged 6–8 combining augmented reality with socio-dramatic play make significant progress toward explicit physics discourse](../claims/augmented-reality-play-physics-trajectory-young-children.md) [+W]
 - [Musical play intervention significantly increased children's metacognitive knowledge of strategies at interview](../claims/musical-play-intervention-metacognitive-knowledge-of-strategies-gains.md) [~W]
@@ -69,6 +68,8 @@ Vygotsky treated pretend play as central to development in its own right: it let
 - [First graders in the game group nearly all learned to identify negative integers after playing the board game, far exceeding control gains](../claims/negative-integer-identification-gains.md) [~W]
 - [Child-led sociodramatic play improved children's inhibitory control more than Adult-led play, Free play, and a story-listening control group](../claims/child-led-play-inhibitory-control-gains.md) [+W] — attached 2026-12-10 from Veresov N et al. (2021), which proposed "Cultural-historical account of sociodramatic play as the leading preschool activity for executive function development"; tests this page's relationship.
 - [No significant effects of play condition on children's gains in cognitive flexibility or working memory were registered](../claims/no-condition-effect-cognitive-flexibility-working-memory.md) [-W] — attached 2026-12-10 from Veresov N et al. (2021), which proposed "Cultural-historical account of sociodramatic play as the leading preschool activity for executive function development"; tests this page's relationship.
+- [Three sessions of pretend play with questions about the imaginary transformations raised nonconserving preschoolers' conservation of quantity above a drawing control, but less than direct conservation training](../claims/pretense-play-training-improves-conservation.md) [+W]
+- [Guided pretend play raised preschoolers' understanding of gender constancy one day after training, but no reliable difference was detected a week later, and conservation training showed none at either test](../claims/pretense-play-training-improves-gender-constancy-posttest-1.md) [+W]
 
 ## Related Theories
 

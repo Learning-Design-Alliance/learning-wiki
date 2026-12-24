@@ -13,7 +13,7 @@ generated:
 # Peer Teaching
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 33 claims (23 for, 10 mixed) · 26 studies (13 causal, 4 associational, 3 qualitative, 3 design, 2 quant-synthesis, 1 review), `q1`–`q4` · 3 of 26 report an effect size · 32 claims rest on one study
+> **Evidence** · 35 claims (23 for, 11 mixed, 1 against) · 28 studies (14 causal, 4 associational, 3 quant-synthesis, 3 qualitative, 3 design, 1 review), `q1`–`q4` · 3 of 28 report an effect size · 34 claims rest on one study
 
 ## Description
 Peer teaching places learners in the role of instructor: they explain, question, and elaborate material for classmates, then receive questions that probe their understanding. Preparing to teach and teaching itself force learners to reorganize knowledge, fill gaps, and articulate reasoning — a form of generative processing that benefits the teacher as much as the taught.
@@ -85,6 +85,8 @@ Peer teaching works because explaining to another person demands deeper processi
 - [Nursing students in the peer-led debriefing group showed better simulation performance than those in the instructor-led group](../claims/peer-led-better-simulation-performance.md) [+W] — attached 2026-12-11 from Xiaofeng He et al. (2024), which proposed "Peer facilitator preparation program: selection criteria, standardized training, and DASH competency evaluation"; tests this page's relationship.
 - [The peer teaching model produces significantly greater gains in basketball pedagogical key-point scores (SCK) than conventional teacher-led instruction for both overhead shooting and chest passing](../claims/peer-teaching-improves-sck-pedagogy-basketball.md) [+W] — attached 2026-12-23 from Yongsheng Pan et al. (2026), which proposed "Peer Teaching Model for physical education skill courses"; tests this page's relationship.
 - [Pre-service PE students trained to take the teacher role gained more pedagogical key-point knowledge (SCK) than those in the comparison role, a pattern seen in both basketball skills of a crossover design](../claims/teacher-role-greater-sck-gains.md) [+W] — attached 2026-12-23 from Yongsheng Pan et al. (2026), which proposed "Peer Teaching Model for physical education skill courses"; tests this page's relationship.
+- [Across 28 studies of peer-led learning in college courses, no reliable relationship was detected between session length (50 to 180 minutes) and the effect on achievement](../claims/session-duration-nonsignificant-moderator.md) [~W]
+- [Advanced university English learners who tutored weaker peers for 15 weeks scored no reliably differently on an English test from advanced learners who did not tutor](../claims/assistant-role-no-achievement-effect.md) [-W]
 
 ## Related Elements
 - [Collaboration](collaboration.md) — the broader interaction structure peer teaching sits within

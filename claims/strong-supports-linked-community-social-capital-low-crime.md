@@ -52,7 +52,7 @@ Community-context analysis using social capital measures from PHDCN surveys, Chi
 | Sebring 2006 | q2 · associational · r2 | i? | this claim; [School improvement rates varied by community type: Latino, racially diverse, and integrate](improvement-rates-vary-community-racial-composition.md) (supports) |
 | Easton 1991 | q2 · associational · r2 | i? | [Racial composition, student mobility, limited-English percentage, and low-income concentra](demographics-not-independent-reform-predictors.md) (qualifies) |
 | Stuart Luppescu and Holly Hart 2005 | q2 · associational · r2 | i? | [Teacher-principal trust is far more prevalent in top-quartile schools than bottom-quartile](teacher-principal-trust-top-vs-bottom-quartile.md) (supports) |
-| Sebring 1995 | q2 · associational · r1 | i? | [Parental support for student learning is substantially higher in top-quartile schools than](parental-support-higher-top-quartile-schools.md) (supports) |
+| Sebring 1995 | q2 · associational · r1 | i? | Parental support for student learning is substantially higher in top-quartile schools than (supports) |
 | Rural Turnaround: Challenges and Opportunities 2014 | q2 · qualitative · r1 | i? | [Strong local community connections and commitment can provide one of the biggest boosts to](rural-community-commitment-boosts-turnaround.md) (supports) |
 <!-- synthesis:end -->
 
@@ -64,4 +64,3 @@ Community-context analysis using social capital measures from PHDCN surveys, Chi
 - [After accounting for incoming academic achievement, neighborhood crime and poverty show effectively no relationship with school safety](achievement-composition-predicts-safety.md) — related
 - [Elementary schools strong on at least three of five essential organizational elements were 10 times more likely to improve and 30 times less likely to stagnate](schools-strong-three-plus-supports-ten-times-more-likely-improve.md) — related
 - [Schools strong in the five essential supports are more likely to improve academically](essential-supports-strength-linked-academic-improvement.md) — related
-- [Communities and neighborhoods rich in social networks have lower rates of crime, delinquency, and child abuse](community-social-networks-lower-problem-rates.md) — related

@@ -18,7 +18,7 @@ sources:
 # Strength and Retrieval Effort Account (New Theory of Disuse and Bifurcation)
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 28 claims (19 for, 7 mixed, 2 against) · 28 studies (15 causal, 6 quant-synthesis, 5 review, 1 design, 1 theoretical), `q1`–`q4` · 9 of 28 report an effect size · 23 claims rest on one study
+> **Evidence** · 29 claims (20 for, 7 mixed, 2 against) · 29 studies (16 causal, 6 quant-synthesis, 5 review, 1 design, 1 theoretical), `q1`–`q4` · 9 of 29 report an effect size · 24 claims rest on one study
 
 ## Description
 This account holds that effortful retrieval strengthens knowledge and that "The degree to which knowledge is strengthened is assumed to be proportional to the amount of effort involved in retrieval". Bjork and Bjork's new theory of disuse distinguishes storage and retrieval strength; the bifurcation account of Kornell et al. (2011) adds that only retrieved items are strengthened, explaining delay-dependent effects.
@@ -66,6 +66,7 @@ This account holds that effortful retrieval strengthens knowledge and that "The 
 - [Teaching from a script without retrieving the material did not enhance delayed comprehension relative to control](../claims/scripted-teaching-without-retrieval-no-learning-benefit.md) [~W] — attached 2026-12-05 from Koh et al. (2018), which proposed "Retrieval practice hypothesis of the learning-by-teaching benefit"; tests this page's relationship.
 - [With corrective feedback (Experiment 2), an intervening short-answer test produced the best final retention on both final test formats, exceeding re-exposure to the answers](../claims/exp2-feedback-sa-test-best-final-retention.md) [+M] — attached 2026-12-12 from Sean H. K. Kang et al. (2007), which proposed "Retrieval effort account: the more demanding the retrieval processes an intervening test engenders, the greater the benefit to final retention"; tests this page's relationship.
 - [In an actual college course, both short-answer and multiple-choice quizzes raised unit-exam performance relative to unquizzed content, while focused reading of the facts did not](../claims/classroom-quizzing-boosts-unit-exams.md) [+W] — attached 2026-12-13 from McDaniel et al. (2007), which proposed "Retrieval as a memory modifier: the testing effect depends on retrieval processes rather than mere reexposure"; tests this page's relationship.
+- [In a model of retrieval practice, each earlier correct answer predicted more later success when the questions were short answer, and slightly more when they were applied, than when they were multiple choice or factual](../claims/successful-difficult-retrieval-greater-future-success.md) [+W]
 
 ## The evidence by question
 

@@ -80,7 +80,6 @@ Same national student survey (n = 1,008, weighted sample 23% Hispanic, 15% Black
 - [Higher education digital divides are acute at MSIs, HBCUs, and TCUs, which have stark capability deficits in hardware, software, and broadband](msi-hbcu-tcu-digital-capability-deficits.md) — related
 - [Motivation, internet connectivity, and hardware/software problems were widespread challenges in remote STEM courses](widespread-remote-stem-challenges-motivation-connectivity.md) — related
 - [Community college students hold concrete quality criteria for edtech, including evidence of claims, accessibility, and peer and faculty connection](ccc-students-concrete-edtech-quality-criteria.md) — related
-- [AI/AN youth dropout rates reach up to 50 percent, and college matriculation and retention rates remain very low compared to White peers](ai-an-dropout-and-college-retention-rates.md) — related
 - [AI in adult education risks reinforcing existing inequalities via the digital divide, particularly for rural, low-income, and marginalized learners](ai-digital-divide-reinforces-inequality.md) — related
 - [GenAI-mediated digital inequality in higher education extends beyond access to tool capability, skills, and pedagogical support](genai-digital-inequality-beyond-access.md) — related
 - [Distributing hardware without capable software produced no measurable effect on mathematics or language scores in a large randomized evaluation, as the article reports citing Cristia et al.](olpc-randomized-hardware-null-no-score-effect.md) — related
@@ -117,3 +116,4 @@ Same national student survey (n = 1,008, weighted sample 23% Hispanic, 15% Black
 - [Digital inequity during online-only teaching risks widening gaps of inequality for less affluent students](digital-divide-widens-inequality-online-crisis.md) — related
 - [In 2021, teachers identified the learning process as unequal among students, with those attending school benefiting more in pronunciation and speaking](unequal-learning-process-attendance-2021.md) — related
 - [The digital-access interaction was negative but imprecise (−0.182 SD per resource; 95% CI −0.370 to 0.005; n = 457), leaving equity effects by household digital resources unresolved](generative-tutoring-digital-access-interaction-unresolved.md) — related
+- [College students whose in-person courses moved online in spring 2020 blamed problems more often on the unplanned move (45%) than on inherent limits of online learning (37%)](problems-attributed-unplanned-move-not-online-learning.md) — related

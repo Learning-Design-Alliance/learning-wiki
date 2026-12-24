@@ -85,7 +85,6 @@ Problems in the article itself, found on checking this page against it: The two 
 ## Related Claims
 - [Among CARS-matched pairs, children placed in inclusive kindergartens significantly outperformed peers in segregated settings on achievement, language, cognition, adaptive behavior, autism symptoms, and prosocial skills four years later](cars-matched-pairs-inclusive-outperform-segregated.md) — related
 - [Fully inclusive classrooms were rated higher than less inclusive ones on classroom climate and on having typical peers close by during instruction](inclusive-classrooms-higher-membership-and-climate.md) — related
-- [Intensive remediation alone will not meet students' needs and, if segregating and stigmatizing, can deepen inequality and trauma](remediation-alone-insufficient-summer-learning.md) — a broader claim this one bears on
 - [Teachers provided targeted extra support, immediate feedback, and reinforcers to learners with DD](targeted-support-feedback-reinforcers-dd.md) — related
 - [Prompting a learning disability shifts feedback toward word- and sentence-level remediation, simplified vocabulary, and lowered expectations](learning-disability-feedback-lowered-expectations.md) — related
 - [Qualitative interviews with data collectors attributed outcome differences between placements to curriculum content and dosage, paraeducator support styles, and teacher expectations](placement-outcome-differences-qualitative-themes.md) — possibly the same claim (merge candidate)

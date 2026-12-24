@@ -89,3 +89,4 @@ The same HSIS models found High Reach classrooms significantly worse on receptiv
 - [In FACES 2003 grantee fixed-effects models, few child-outcome differences emerged by curricular package, with children in other published-curriculum classrooms scoring lower on social skills than children in Creative Curriculum classrooms](faces-2003-grantee-fe-package-outcomes.md) — related
 - [The effect of the offer of Head Start differs by the alternative child care type a child would otherwise receive](head-start-effect-varies-by-alternative-care-type.md) — related
 - [Classroom quality differed across preschool curricula in all five samples, and math activity in the four that measured it, but no package was a consistent top performer](package-anova-differences-no-top-performer.md) — related
+- [Each additional hour per day in Head Start raised low-income preschoolers' applied math problem scores by an estimated .046 SD](head-start-hour-wj-applied-problems-increase.md) — related

@@ -13,7 +13,7 @@ generated:
 # Belief Reframing Message
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 14 claims (8 for, 5 mixed, 1 against) · 6 studies (3 causal, 2 design, 1 theoretical), `q1`–`q3` · 2 of 6 report an effect size · 14 claims rest on one study
+> **Evidence** · 15 claims (8 for, 5 mixed, 2 against) · 7 studies (4 causal, 2 design, 1 theoretical), `q1`–`q3` · 2 of 7 report an effect size · 15 claims rest on one study
 
 ## Description
 
@@ -83,6 +83,7 @@ The element is the first move in a belief-reframing intervention. Its job is to 
 - Fixed vs. malleable excellence messages shift giftedness perception [+M]: fixed messages led students to imagine a typical scholarship holder as more gifted than malleable messages did. This confirms the manipulation changed perception.
 - [Feedback helped one student reframe struggle](../claims/taylor-feedback-struggle-reframe.md) [+W]: after instructor feedback normalizing struggle, one student wrote that struggle means learning.
 - [Micro-interventions target the appraisal sequence](../claims/micro-intervention-targets-cognitive-appraisal-sequence.md) [+W]: a theoretical account of why reframing could work.
+- [A brief web message warning undergraduates not to underestimate goal difficulty backfired: they later rated their course goals as less difficult than a control group did](../claims/goal-difficulty-intervention-lowered-perceived-difficulty.md) [-W]
 
 ## Related Elements
 

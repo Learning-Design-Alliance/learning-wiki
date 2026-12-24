@@ -49,7 +49,6 @@ Narrative review summarizing prior studies of peer victimization and school adju
 
 ## Related Claims
 - [Bullied preadolescents score lower than matched non-bullied peers on reading, processing speed, and inhibitory control/attention over two years](bullying-lower-reading-processing-speed-inhibitory-control.md) — a narrower finding that bears on this claim
-- [Low attendance is linked with lower academic skills, grades, and high school graduation, and high attendance with higher ones](attendance-linked-academic-skills-grades-graduation.md) — a broader claim this one bears on
 - [Caregiver-reported bullying victimization is associated with higher odds of NSSI/passive suicidality and active suicidality in preadolescent children](bullying-associated-with-nssi-and-suicidality-preadolescents.md) — related
 - [Cooperative learning is associated with greater peer acceptance and cross-group friendships and has been shown to reduce bullying and perceived stress among marginalized students](cooperative-learning-promotes-inclusion.md) — related
 - [Substantial proportions of Indian adolescents report peer pressure, bullying at school, and emotional distress from teacher-student interaction](peer-pressure-bullying-teacher-distress-prevalence-india.md) — related

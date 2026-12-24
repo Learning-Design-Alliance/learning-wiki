@@ -17,7 +17,7 @@ sources:
 # Descriptive-writing task sequence: students post idol photos on Instagram with a class hashtag, draft captions, give peer feedback, and publish revised captions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 An implementable three-meeting recipe for teaching descriptive text with Instagram captions under a student-centred approach. Students create or use a test Instagram account and "use the hashtag #describemyidolips2 in their captions" so teachers and classmates can find and evaluate the writing. Meeting 1 covers caption examples, group vocabulary brainstorming about idols, caption structure, and templated controlled writing; meeting 2 involves writing a free caption, sharing drafts, peer editing, and revising from partner feedback; meeting 3 involves class discussion, teacher feedback, revision, and publishing final captions.
@@ -41,8 +41,6 @@ An implementable three-meeting recipe for teaching descriptive text with Instagr
 
 ## Claims
 
-- [Students taught descriptive writing through Instagram captions scored significantly higher than control-class students](../claims/instagram-captions-improve-descriptive-writing-scores.md) [+W]
-- [English teachers at one Indonesian Islamic senior high school reported that students struggled with generating ideas, organizing sentences and vocabulary in descriptive writing](../claims/indonesian-efs-students-descriptive-writing-difficulties.md) [+W]
 
 ## Related Strategies
 

@@ -19,7 +19,7 @@ sources:
 # Sociocultural Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 55 claims (43 for, 11 mixed, 1 against) · 61 studies (18 causal, 12 qualitative, 11 review, 7 quant-synthesis, 7 associational, 6 theoretical), `q1`–`q4` · 6 of 61 report an effect size · 49 claims rest on one study
+> **Evidence** · 54 claims (42 for, 11 mixed, 1 against) · 60 studies (18 causal, 12 qualitative, 10 review, 7 quant-synthesis, 7 associational, 6 theoretical), `q1`–`q4` · 6 of 60 report an effect size · 48 claims rest on one study
 
 ## Description
 Sociocultural theory originates in the work of Russian psychologist Lev Vygotsky (1924–1934) and holds that human development and higher-order thinking originate in social, historical, and cultural interaction rather than inside an isolated individual mind. Vygotsky summarized this as a developmental law: "Every function in the child's cultural development appears twice: first, on the social level, and later, on the individual level; first between people (interpsychological) and then inside the child (intrapsychological)" (Vygotsky, 1978, p. 57). Development is a transformation of participation in shared social activity, not a transmission of discrete facts or skills ([Polly et al., 2018](https://edtechbooks.org/lidtfoundations/sociocultural_perspectives_of_learning)).
@@ -87,7 +87,6 @@ A related developmental mechanism is **private speech**: children's habit of tal
 
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S] — articulation in social settings often improves understanding beyond passive exposure alone
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M] — comparing one’s thinking with others can improve judgment about current understanding and next steps
-- [Positive learning communities and collaborative social interaction drive learning](../claims/social-connection-and-collaboration-drive-learning.md) [+W]
 - [Students' appropriation of class interaction practices was mediated by prior sociohistorical educational experiences](../claims/prior-practices-mediate-class-interaction-appropriation.md) [+W]
 - [The relationship between scaffolding level and students' subsequent provide-context turns is not monotonic](../claims/provide-context-rate-nonmonotonic.md) [~W]
 - [Four reviewed CAs explicitly integrate pedagogical theories, including the Vygotskian perspective, the 4C/ID model, scaffolding, and gamification](../claims/four-cas-integrate-pedagogical-theories.md) [+W]
@@ -317,7 +316,6 @@ Social constructivism is strongest when learning depends on language, comparison
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M] — co-constructed learning improves when learners monitor the quality and direction of their discussion and shared work
 - [Teachers report AI tools foster collaborative, socially constructed learning through shared data and critical negotiation of AI outputs](../claims/ai-fosters-collaborative-social-construction.md) [+W]
 - [Transition network analysis shows the chatbot's prompts and explanations structured the interaction while participants generated their own interpretations](../claims/tna-chatbot-prompts-structure-user-interpretation.md) [~W]
-- [Positive learning communities and collaborative social interaction drive learning](../claims/social-connection-and-collaboration-drive-learning.md) [+W]
 - [Co-regulation led to shared understandings with effective patient management as a result (Lajoie and Lu)](../claims/co-regulation-shared-understanding-patient-management.md) [+W]
 - [Collaborative learners scored higher on intuitive knowledge than individual learners from a separate experiment, whether or not they constructed a representation](../claims/collaboration-enhances-intuitive-knowledge.md) [+W]
 - [The quality of mutual models appears to depend more on the quality of interactions than on individual representational abilities](../claims/interaction-quality-drives-mutual-modelling.md) [+W]

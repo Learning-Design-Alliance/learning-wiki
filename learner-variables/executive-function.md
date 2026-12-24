@@ -13,7 +13,7 @@ generated:
 # Executive Function
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 242 claims (144 show a difference, 53 mixed, 45 no difference) · 153 studies (59 causal, 46 associational, 23 review, 18 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 48 of 153 report an effect size · 235 claims rest on one study
+> **Evidence** · 244 claims (145 show a difference, 54 mixed, 45 no difference) · 154 studies (59 causal, 47 associational, 23 review, 18 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 48 of 154 report an effect size · 237 claims rest on one study
 
 ## Description
 Executive function covers inhibitory control, updating working memory, and shifting between tasks or rules. It is measured by performance tasks (such as the Stroop, Flanker and dimensional card-sort tasks) and by teacher or parent ratings. It develops through childhood and adolescence, predicts school readiness and achievement, moderates designs that load self-direction on learners, and is the target of training programmes, whose effects rarely transfer beyond the trained tasks. It underlies [self-regulation](self-regulation.md) and [attention](attention.md) and overlaps with [working memory](working-memory.md).
@@ -278,6 +278,8 @@ Executive function covers inhibitory control, updating working memory, and shift
 - [Ten weeks of structured fundamental motor skills sessions lead second graders to self-report better overall executive function than regular activity alone](../claims/motor-skills-sessions-better-self-reported-executive-function.md) [+M] — measured as an outcome of the instruction studied
 - [Ten weeks of structured motor skills sessions show no significant group difference in second graders' self-reported cognitive flexibility or theory of mind](../claims/motor-skills-no-difference-cognitive-flexibility-theory-of-mind.md) [-M] — measured as an outcome of the instruction studied
 - [Tenth-grade girls in a class given 12 metamemory training sessions report higher cognitive flexibility than an untrained class, after adjusting for pre-test](../claims/metamemory-training-class-reports-higher-cognitive-flexibility-than-untrained-class-tenth-grade-girls.md) [+M] — measured as an outcome of the instruction studied
+- [Among kindergarten and first-grade children who started low in cognitive flexibility, those who gained more in it had higher phonemic awareness and spelling scores and larger reading comprehension gains, while no significant correlation was found among children who started high](../claims/cf-literacy-correlations-limited-to-low-flexibility-children.md) [~W] — learners who differ on it differ in outcomes
+- [Kindergarten and first-grade students randomly assigned to five weeks of divergent-thinking games before phonemic awareness training gained more on a one-item cognitive flexibility test than students who heard stories instead](../claims/cognitive-flexibility-training-increases-cognitive-flexibility-growth.md) [+W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a child's executive function predict achievement, and through what?* [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](../claims/ef-predicts-preschool-math-growth.md) [+M]

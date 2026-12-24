@@ -47,4 +47,3 @@ Usability evaluation with the 11 preschool children comparing the two pilot game
 ## Related Claims
 - [Menu-based game selection was intuitive for most preschool children](menu-game-selection-intuitive-preschoolers.md) — related
 - [Preschool children needed guidance to create and understand user profiles in the serious-game app](preschool-children-profile-concept-not-assimilated.md) — related
-- [Preschool children seriated pinecones by size largely by trial and error, and seriating in reverse order was more challenging and needed extensive verbal cueing](pinecone-seriation-reverse-order-harder.md) — related

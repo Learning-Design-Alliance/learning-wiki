@@ -30,7 +30,7 @@ grain_size: unit
 # Mastery Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 38 claims (17 for, 19 mixed, 2 against) · 45 studies (24 causal, 9 quant-synthesis, 3 review, 3 theoretical, 2 associational, 2 qualitative, 2 design), `q1`–`q4` · 11 of 45 report an effect size · 27 claims rest on one study
+> **Evidence** · 39 claims (17 for, 20 mixed, 2 against) · 45 studies (24 causal, 9 quant-synthesis, 3 review, 3 theoretical, 2 associational, 2 qualitative, 2 design), `q1`–`q4` · 11 of 45 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -157,6 +157,7 @@ This pattern is scoped to cumulative units with a definable check. Performances 
 - [Quantile regression estimates show little evidence of heterogeneous Mathematics Mastery treatment effects across the post-test score distribution](../claims/mathematics-mastery-quantile-regression-little-heterogeneity.md) [~W]
 - [Gender did not significantly influence the achievement of Nigerian SS1 students taught the mole concept with mastery learning instructional strategy.](../claims/mastery-learning-gender-no-significant-effect-mole-concept.md) [~W]
 - [Mastery learning has an effect of ES = 0.58 across nine meta-analyses in Hattie (2009); an earlier synthesis reported .94 in elementary school, .72 in high school, and .65 in college](../claims/mastery-learning-effect-size-levels.md) [+W]
+- [After training in mastery learning, high school mathematics teachers made room for feedback and corrective work mainly by spending less class time on reviewing homework and independent practice](../claims/time-reallocated-across-instructional-functions.md) [~W]
 
 ## Related Patterns
 - [Game-Based Mastery Learning (e.g., Duolingo Pattern)](game-based-mastery-learning.md)

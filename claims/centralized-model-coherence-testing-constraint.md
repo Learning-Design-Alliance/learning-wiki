@@ -47,6 +47,5 @@ Descriptive-comparative analysis of the centralized model, illustrated by Israel
 ## Related Claims
 - [Contemporary giftedness scholarship has shifted from fixed psychometric traits toward developmental and systemic models](giftedness-shift-trait-to-systemic.md) — related
 - [An essay extending sociocultural theory to gifted education, citing Ford (2003), attributes the underrepresentation of culturally and linguistically diverse students in gifted education to identification measures biased toward another cultural background](culturally-diverse-underrepresentation-biased-measures.md) — related
-- [Whole-person initiatives often fail to achieve desired outcomes because they operate in fragmented, uncoordinated siloes](whole-person-initiatives-fragmented-siloes-fail.md) — related
 - [Cross-sector leadership programs were widely viewed as the most successful collaboration grant activities, while limited grant time period and scope and lack of goal clarity hindered implementation](leadership-programs-most-successful-grant-activities.md) — related
 - [Decentralized gifted education prioritizes flexibility but tends to generate fragmentation and unequal access, especially for underrepresented students](decentralized-model-fragmentation-unequal-access.md) — related

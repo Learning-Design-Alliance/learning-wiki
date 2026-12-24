@@ -48,5 +48,4 @@ Theoretical argument from the article's abstract, presented as the design implic
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Multiple-choice state tests are prone to ceiling and floor effects and do not measure higher-order skills well](multiple-choice-state-tests-limits-high-low-performers.md) — related
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — related

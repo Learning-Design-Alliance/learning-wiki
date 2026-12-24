@@ -49,4 +49,3 @@ Student questionnaire group-work section (n = 214) and staff questionnaire (n = 
 - [Students and staff perceived poster presentations as an effective and fair way to assess students’ ability to collect, analyse, interpret and present data](posters-effective-fair-assessment-research-ability.md) — related
 - [Students perceived group work on the poster as helping them learn more than working alone (89%) and encouraging interaction (93%)](poster-group-work-perceived-learning-benefit.md) — possibly the same claim (merge candidate)
 - [A gallery feedback activity significantly improved participants' course projects](gallery-poster-feedback-improved-projects.md) — related
-- [More fourth-year physics students presented posters at the college-wide Research Showcase as communication was emphasised in the curriculum and presenting became required, and several third-years now present too](research-showcase-poster-presentation-increase.md) — related

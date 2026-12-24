@@ -23,7 +23,7 @@ sources:
 # Peer Review
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 12 claims (9 for, 2 mixed, 1 against) · 17 studies (7 causal, 5 associational, 4 quant-synthesis, 1 design), `q1`–`q4` · 4 of 17 report an effect size · 8 claims rest on one study
+> **Evidence** · 13 claims (10 for, 2 mixed, 1 against) · 18 studies (8 causal, 5 associational, 4 quant-synthesis, 1 design), `q1`–`q4` · 4 of 18 report an effect size · 9 claims rest on one study
 
 ## Description
 Peer review is the element in which learners examine and respond to one another's work using shared criteria, prompts, or examples. It can improve drafts directly, but it is also valuable because evaluating peer work often sharpens learners' own judgment about quality.
@@ -69,6 +69,7 @@ Peer review is the element in which learners examine and respond to one another'
 - [Facebook-based peer comments outperform paper-and-pen peer comments on post-test writing quality](../claims/facebook-peer-comments-outperform-paper-pen.md) [~W] — attached 2026-11-01 from Ho et al. (2020), which proposed "Facebook group as a platform for asynchronous peer e-comments on writing drafts".
 - [Facebook-based peer comment activities significantly improve students' writing quality over a semester](../claims/facebook-peer-comments-improve-writing-quality.md) [+W] — attached 2026-11-01 from Ho et al. (2020), which proposed "Facebook group as a platform for asynchronous peer e-comments on writing drafts"; tests this page's relationship.
 - [Both Moodle and Facebook e-peer feedback significantly improved students' writing accuracy](../claims/e-peer-feedback-improves-writing-accuracy-both-platforms.md) [+W] — attached 2026-12-11 from Tran et al. (2023), which proposed "Moodle and Facebook as two e-peer feedback platforms for paragraph writing"; tests this page's relationship.
+- [8th graders revised their work more often after a 20-minute opener in which they judged and discussed peers' drawings than after a 10-minute teacher-led review, with no reliable difference in learning gains](../claims/researcher-designed-opener-higher-revision-rate.md) [+W]
 
 ## The evidence by question
 - *Should learners assess each other's work, and does it need a rubric or script?* [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](../claims/peer-assessment-improves-performance.md) [+M]

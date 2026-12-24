@@ -73,7 +73,6 @@ Between-group AttrakDiff2 comparison in the same RCT: all four scales showed no 
 - [MAR n-back training did not produce significantly higher immersion than traditional 2D n-back training on the modified IEQ](mar-nback-no-immersion-advantage-over-2d.md) — related
 - [Intention to use 360° videos does not differ significantly from conventional videos](360-video-conventional-video-no-intention-difference.md) — related
 - [360° videos create a stronger positive affect than conventional 2D videos among higher education students](360-video-stronger-positive-affect-than-2d.md) — reports the opposite
-- [360° video shows no statistically significant overall learning benefit, and practical-skills moderator contrasts for instructional approach and immersion level were not statistically significant](no-significant-benefit-360-video-and-moderators.md) — related
 - [Immersive 180° VR video instruction shows no significant advantage over 2D video on quiz-based learning achievement in a single-day trial](vr-180-video-quiz-achievement-no-difference.md) — related
 - [Novices who learned an abdominal examination in collaborative 360° VR scored lower on an immediate checklist than both video groups, while reporting high engagement and willingness to use VR again](collaborative-vr-low-performance-high-engagement.md) — related
 - [Video instruction plus facilitated peer discussion outperformed collaborative 360° VR on immediate abdominal-examination checklist performance](video-discussion-outperforms-collaborative-vr-checklist.md) — related

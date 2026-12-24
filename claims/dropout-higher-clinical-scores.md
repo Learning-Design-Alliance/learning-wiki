@@ -50,5 +50,4 @@ Mann-Whitney comparisons between completers and dropouts (intervention: 46 compl
 - [A substantial share of dropouts show no clear signs of disengagement or major problems in the years before dropping out](forty-percent-dropouts-no-clear-disengagement.md) — related
 - [For disengaged starters, starting low and failing to improve engagement was consequential, associated with a high probability of early drop-out, though about half improved](disengaged-starters-nonimproving-engagement-dropout.md) — related
 - [Reflective goal-setting reduced first-year drop-out: 33% in the treatment group versus 39% in the control group](reflective-goal-setting-reduces-first-year-drop-out.md) — related
-- [Attendance, behavior, and course performance (the ABC indicators) reliably predict which secondary students are at risk of dropping out](abc-early-warning-indicators-predict-dropout.md) — related
 - [Control-group students showed increases in substance use and academic burnout over the semester that were absent in the intervention group, suggesting the program protected against deterioration](program-protects-against-substance-use-burnout-increase.md) — related

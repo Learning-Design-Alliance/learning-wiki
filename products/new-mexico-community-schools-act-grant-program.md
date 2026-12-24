@@ -13,7 +13,7 @@ generated:
 # New Mexico Community Schools Act grant program
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 qualitative), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A New Mexico Public Education Department-administered grant programme that funds community-school coordinators, planning, implementation, and technical assistance for participating public schools.
@@ -24,8 +24,6 @@ A New Mexico Public Education Department-administered grant programme that funds
 
 ### Claims
 
-- [State investments in coordinators, professional development, and technical assistance were key to achieving community schools outcomes](../claims/state-investment-coordinators-pd-key-to-outcomes.md) [+W]
-- [Community schools funding availability and consistency strongly impacts continued implementation progress in Roswell](../claims/funding-availability-constrains-community-school-progress.md) [+W]
 
 ## Related Products and Programmes
 

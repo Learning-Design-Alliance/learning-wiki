@@ -50,3 +50,4 @@ Analysis of CELDT data for students designated LTEL7 in 2022–23, all of whom b
 - [Special education needs are much more prevalent among California students designated as LTEL7 (28%) than other ever-EL peers (11%)](special-education-needs-more-prevalent-ltel7.md) — related
 - [Large performance gaps on grades 6–8 and grade 11 CAASPP ELA and math tests, with LTEL7 students performing at lower levels than other ever-ELs](ltel7-caaspp-performance-gaps.md) — related
 - [Most LTEL7 students in middle grades began California schooling in kindergarten, but by high school most entered after kindergarten](ltel7-kindergarten-start-declines-by-grade.md) — related
+- [Fewer than half of California kindergarten English learners who started with low English scores were proficient by the end of 5th grade, against nine in ten who started with high scores](proficiency-gains-by-initial-level.md) — related

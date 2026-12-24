@@ -17,7 +17,7 @@ sources:
 # Improve equity and inclusion in introductory physics, including interventions to boost self-efficacy, growth mindset and sense of belonging
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 3 studies (2 review, 1 associational), `q2` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 2 studies (1 review, 1 associational), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends that physics departments direct equity and inclusion efforts at the introductory physics sequence, the only part of the curriculum showing gender-imbalanced performance. It states the findings "further suggest the need for ef- forts towards improving equity and inclusion in introduc- tory physics courses, including interventions designed to boost students’ self-eﬃcacy, growth mindset and sense of belonging in physics". It also urges a curriculum cohesive in "its positive and inclusive environment" as well as content, and urges researchers at other institutions to perform similar analyses.
@@ -41,7 +41,6 @@ The article recommends that physics departments direct equity and inclusion effo
 - [Among physics majors, men earn higher grades than women only in introductory physics courses, with small-to-medium effect sizes](../claims/gender-gap-only-introductory-physics-grades.md) [+W]
 - [Higher-performing women in Honors Physics courses are switching out of the physics major](../claims/high-performing-women-leaving-physics-major.md) [+W]
 - [A CCSR research review concludes that four academic mindsets (belonging, growth beliefs, self-efficacy and value) increase perseverance and improve academic behaviors](../claims/four-academic-mindsets-increase-perseverance-and-behaviors.md) [+W]
-- [Positive academic mindsets increase perseverance and academic behaviors, yielding higher grades; negative mindsets produce a self-defeating cycle](../claims/mindsets-increase-perseverance-behaviors-grades.md) [+W]
 
 ## Related Strategies
 

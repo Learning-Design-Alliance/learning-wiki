@@ -17,7 +17,7 @@ sources:
 # Use a Plan-Do-Study-Act ramp to build simulation complexity stepwise, repeating a cycle when objectives are unmet before escalating.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article demonstrates a PDSA ramp as "a framework for creating increasingly complex simulations in a stepwise, iterative fashion." Each cycle follows Plan (tailor scenario to learning objectives), Do (simulation plus facilitated debriefing with checklists), Study (assess performance, objectives, and latent safety threats), and Act (closed-loop debriefing with email summary; LSTs escalated to leadership). Progression is gated: "If the main learning objectives were fulfilled and no critical clinical issues were identified, we progressed up the PDSA ramp," otherwise the current simulation was repeated.
@@ -46,7 +46,6 @@ The article demonstrates a PDSA ramp as "a framework for creating increasingly c
 - [Participants in the culmination phases of the PDSA trauma simulation ramp rated it highly effective, with 100% agreeing it was an effective clinical teaching tool and more than 95% agreeing it would impact future practice, teamwork, and communication.](../claims/pdsa-ramp-simulations-high-participant-ratings.md) [+W]
 - [The PDSA ramp simulations identified knowledge gaps, performance deficiencies, and latent safety threats that were addressed in real time and through later cycles.](../claims/pdsa-simulations-identified-gaps-and-lsts.md) [+W]
 - [The authors of a stepwise trauma simulation programme judged that leadership skills were easier to teach in small teams first, before learners commanded larger teams in later cycles](../claims/stepwise-complexity-eases-leadership-skill-teaching.md) [+W]
-- [Teams that narrowed the first problem and ran small Plan-Do-Study-Act tests before scaling saw themselves as more effective improvers](../claims/small-pdsa-cycles-narrow-first-problem.md) [+W]
 
 ## Related Strategies
 

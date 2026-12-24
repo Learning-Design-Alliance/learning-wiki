@@ -48,7 +48,6 @@ Qualitative case study of Foxglove Elementary based on principal and teacher int
 
 ## Related Claims
 - [At Foxglove, the principal and coaches give teachers feedback on every assignment they share, alongside regular five-week progress reviews](foxglove-assignment-feedback-and-progress-reviews.md) — related
-- [Decentralization and accountability acted as sorting mechanisms stratifying schools by initial capacity to respond](decentralization-accountability-sorting-mechanisms-school-capacity.md) — a broader claim this one bears on
 - [The modern principal's job has expanded from administrative oversight to instructional leadership and staff collaboration](principal-role-expanded-beyond-administrative-oversight.md) — related
 - [GenAI improves administrative coordination of group work but its analyses of team members can be inaccurate and hallucinated](genai-administrative-efficiency-with-accuracy-limits.md) — related
 - [High-performing CHSRI schools shared four practices for guiding and sustaining instructional improvement: defining leadership responsibilities, creatively distributing them, institutionalizing routines, and focusing team work on school-wide goals](chsri-four-improvement-practices.md) — a broader claim this one bears on

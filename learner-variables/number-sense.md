@@ -13,7 +13,7 @@ generated:
 # Number Sense
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 193 claims (127 show a difference, 42 mixed, 24 no difference) · 90 studies (41 causal, 37 associational, 4 review, 2 quant-synthesis, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 36 of 90 report an effect size · 182 claims rest on one study
+> **Evidence** · 196 claims (128 show a difference, 44 mixed, 24 no difference) · 92 studies (43 causal, 38 associational, 4 review, 2 quant-synthesis, 2 design, 2 theoretical, 1 qualitative), `q1`–`q4` · 37 of 92 report an effect size · 185 claims rest on one study
 
 ## Description
 Number sense is a learner's grasp of how large numbers are and how they relate to one another. It is measured with magnitude comparison (which of two numbers or dot arrays is larger), number line estimation (placing a number on a line with labelled ends) and similar tasks. These measures correlate with mathematics achievement and predict later mathematics learning, and they can be improved by instruction such as number board games and number line activities. It is a domain-specific part of [prior knowledge](prior-knowledge.md) in mathematics.
@@ -44,7 +44,6 @@ Number sense is a learner's grasp of how large numbers are and how they relate t
 - [Number Board Games Improve Numerical Knowledge](../claims/number-board-games-improve-numerical-knowledge.md) [+M] — instruction changes it
 - [Numerical routines individualize through a three-stage sequence of vertical and horizontal bonding](../claims/numerical-routines-individualize-through-bonding.md) [+W] — instruction changes it
 - [Students in the TEC Summer Learning Program showed a 20% pre-to-post gain in numeracy skills](../claims/tec-summer-20-percent-numeracy-gain.md) [+W] — instruction changes it
-- [Vision is not required for developing number sense and math skills in BVI learners](../claims/vision-not-required-for-number-sense-bvi.md) [+W] — instruction changes it
 - [ANS acuity correlates with later number sets fluency but does not emerge as a unique predictor once symbolic knowledge is controlled](../claims/ans-acuity-not-unique-predictor-of-number-sets.md) [~M] — learners who differ on it differ in outcomes
 - [ANS acuity is not related to algebra achievement once covariates are controlled, whereas retrieval errors remain predictive](../claims/ans-not-related-to-algebra-achievement-after-covariates.md) [-M] — learners who differ on it differ in outcomes
 - [ANS acuity predicts accuracy of coordinate plane placements and expression evaluation accuracy, but not equation memory, in 9th graders](../claims/ans-acuity-predicts-coordinate-plane-and-expression-accuracy-not-equation-memory.md) [+M] — learners who differ on it differ in outcomes
@@ -228,6 +227,10 @@ Number sense is a learner's grasp of how large numbers are and how they relate t
 - [Number-sense progress during a self-regulated learning programme differed significantly between schools, with School E progressing more than Schools A and B and School D more than School B](../claims/school-differences-knowledge-progression-srl.md) [~M] — measured as an outcome of the instruction studied
 - [Post-hoc analyses suggest, but do not establish, that early nonsymbolic skill predicted later symbolic skill more strongly in number-line-trained preschoolers than in controls (interaction p = 0.090)](../claims/stronger-ans-sns-pathway-in-trained-group.md) [~M] — learners who differ on it differ in outcomes
 - [One year after a three-month one-to-one numeracy programme, at-risk Swedish pupils still show better conceptual number knowledge than pupils taught as usual](../claims/numeracy-tutoring-conceptual-knowledge-advantage-lasts-one-year.md) [+M] — measured as an outcome of the instruction studied
+- [Children offered Head Start had less widely spread receptive vocabulary, early numeracy and oral comprehension scores than control children after one year](../claims/head-start-reduced-residual-variance-vocabulary-numeracy.md) [+W] — measured as an outcome of the instruction studied
+- [Longer observed mathematics lessons were associated with larger kindergarten gains on a curriculum-based numeracy measure, but not reliably on a standardized mathematics test](../claims/duration-observation-significant-elm-encbm.md) [~W] — measured as an outcome of the instruction studied
+- [One year of offered Head Start had small positive effects on receptive vocabulary, early reading and early numeracy, with no reliable average effect detected on oral comprehension or self-regulation](../claims/head-start-small-average-impacts-four-outcomes.md) [+W] — measured as an outcome of the instruction studied
+- [Twelve weekly numeracy sessions gave no reliable advantage over drawing activities among 43 middle-income kindergarteners, but did in a follow-up analysis of the 25 with low starting scores](../claims/low-ability-kindergarteners-training-outperforms-control.md) [~W] — an instructional effect differs with it
 
 ## Related Learner Variables
 

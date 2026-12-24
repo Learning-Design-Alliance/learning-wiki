@@ -19,7 +19,7 @@ sources:
 # CRESST Integrated Assessment System
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A computer-based suite developed by CRESST that integrates collaborative and individual concept mapping, problem-solving, explanation, and metacognition tasks for assessing learning across ages and content areas.
@@ -28,7 +28,6 @@ A computer-based suite developed by CRESST that integrates collaborative and ind
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [CRESST assessment tools show feasibility in evaluation data, but reliability and validity information is limited](../claims/cresst-tools-feasible-limited-validity.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -68,7 +67,6 @@ The Integrated Assessment System is CRESST's collective name for a suite of soft
 
 ### Claims
 <!- - Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] - ->
-- [CRESST assessment tools show feasibility in evaluation data, but reliability and validity information is limited](../claims/cresst-tools-feasible-limited-validity.md) [+W]
 
 ## Related Elements
 

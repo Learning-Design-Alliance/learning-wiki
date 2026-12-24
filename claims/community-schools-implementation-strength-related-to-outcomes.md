@@ -65,12 +65,10 @@ The research review reports that recent research finds "longer and more sustaine
 
 
 ## Related Claims
-- [A review of 143 studies found well-designed, fully implemented community schools improve attendance, achievement, behavior, and school climate](community-schools-143-study-review-outcomes.md) — a narrower finding that bears on this claim
 - [Comprehensive community school interventions show positive impacts on student outcomes including attendance, achievement, graduation, and reduced achievement gaps](community-schools-comprehensive-positive-impact.md) — possibly the same claim (merge candidate)
 - [Community schools are associated with positive student outcomes including reduced absenteeism, improved academics, and more positive school climates](community-schools-positive-outcomes.md) — a narrower finding that bears on this claim
 - [Students reported improved school-work priorities, peer academic behavior, teacher connection and support, and school connectedness after two years](success-project-survey-climate-improvements.md) — related
 - [Implementation level was not significantly associated with most student and staff climate outcomes or any administrative outcomes](implementation-not-associated-most-outcomes.md) — reports the opposite
 - [Positive school climate, which principals shape, improves attendance, behavior, graduation, and achievement and buffers poverty effects](positive-school-climate-improves-attendance-achievement.md) — related
-- [Profiled New Mexico community schools showed improvement across attendance, graduation, achievement, climate, health access, and family engagement indicators](nm-community-schools-improved-outcomes-three-sites.md) — a narrower finding that bears on this claim
 - [Longer operating and better implemented community school programs yield more positive results for students and schools](implementation-dose-response-community-schools.md) — possibly the same claim (merge candidate)
 - [Implementing dialogic leadership is associated with improved academic outcomes, reduced absenteeism and increased learning progress](dialogic-leadership-improves-academic-outcomes.md) — related

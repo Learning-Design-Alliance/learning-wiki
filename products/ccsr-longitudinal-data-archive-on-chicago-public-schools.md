@@ -19,7 +19,7 @@ sources:
 # CCSR longitudinal data archive on Chicago Public Schools
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 design, 1 theoretical), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A linked longitudinal administrative and survey database of Chicago Public Schools students, schools, personnel, achievement, course-taking, postsecondary outcomes, and organizational conditions maintained by the Consortium on Chicago School Research.
@@ -28,8 +28,6 @@ A linked longitudinal administrative and survey database of Chicago Public Schoo
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Decentralization and accountability acted as sorting mechanisms stratifying schools by initial capacity to respond](../claims/decentralization-accountability-sorting-mechanisms-school-capacity.md) [+W]
-- [Over two decades, Chicago teachers reported increasing program coherence and higher trust in their principals](../claims/teacher-reports-coherence-trust-increased.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -64,8 +62,6 @@ The CCSR data archive is a linked longitudinal database on Chicago Public School
 
 ## Claims
 
-- [Decentralization and accountability acted as sorting mechanisms stratifying schools by initial capacity to respond](../claims/decentralization-accountability-sorting-mechanisms-school-capacity.md) [+W]
-- [Over two decades, Chicago teachers reported increasing program coherence and higher trust in their principals](../claims/teacher-reports-coherence-trust-increased.md) [+W]
 
 ## Related Elements
 

@@ -45,6 +45,5 @@ A programme evaluation of the Healthy Environments and Response to Trauma in Sch
 
 
 ## Related Claims
-- [Trauma-informed practices such as safe environments and positive relationships can mitigate the effects of trauma and promote resilience](trauma-informed-practices-mitigate-trauma-promote-resilience.md) — a broader claim this one bears on
 - [A prior intervention (Healthy Start Program) was associated with increased educator confidence, skills and knowledge at six months, but gains were not retained at 12 months.](healthy-start-gains-not-retained-12-months.md) — related
 - [MindMatters evaluations show improved resilience and school climate, with modest overall effects in the German secondary-school adaptation](mindmatters-evaluation-mixed-effects.md) — related

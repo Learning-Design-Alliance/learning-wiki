@@ -55,4 +55,3 @@ Findings on engagement measures — engagement questionnaires and observation of
 - [Grade 11 ABM students taught with an AI chatbot rated their behavioral and emotional engagement higher than students given standard instruction](ai-chatbots-increase-behavioral-emotional-engagement-abm.md) — related
 - [Interviewed English students said voice chatbots let them practise speaking more, at their own pace and without fear of being judged](vbc-student-perceptions-interviews-explored.md) — related
 - [Eleventh graders who learned mathematics with AI chatbots rated their learning independence higher than a conventionally taught class (posttest M=85.40 vs 72.15, p < .001)](ai-chatbots-increase-learning-independence-grade-11.md) — related
-- [EFL students who practised with AI chatbots scored much higher on post-test oral fluency than a conventionally taught group in a quasi-experiment (partial η² = 0.433)](chatbot-large-fluency-anova-effect.md) — related

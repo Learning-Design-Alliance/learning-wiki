@@ -20,7 +20,7 @@ sources:
 # Rapid-Cycle Deliberate Practice
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (13 for, 12 mixed, 2 against) · 19 studies (10 causal, 5 design, 2 review, 1 associational, 1 qualitative), `q1`–`q3` · 1 of 19 report an effect size · 27 claims rest on one study
+> **Evidence** · 29 claims (14 for, 13 mixed, 2 against) · 20 studies (11 causal, 5 design, 2 review, 1 associational, 1 qualitative), `q1`–`q3` · 1 of 20 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -108,6 +108,11 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Only one reviewed ITS (Selfit) organizes training in periodized cycles; most systems rely on repetition without structured plans](../claims/its-training-organization-selfit-only.md) [~M]
 - [Expansive learning actions in the meeting followed by and large the theory-predicted order, forming a mini-cycle of two main parts with iterations](../claims/learning-actions-follow-predicted-order-two-parts.md) [~M]
 - [Testing a pediatric EVD simulation scenario with five nursing students needed no setup modifications, using three brief feedback pauses with repetition cycles of no more than five minutes](../claims/rcdp-scenario-testing-mastery-no-modifications.md) [+W]
+
+## Claims
+
+- [Teams of residents trained by rapid cycle deliberate practice paused compressions for less time than teams trained by immersive simulation, with no reliable difference detected in eight other timed resuscitation actions](../claims/rcdp-other-timed-acls-metrics-null.md) [+W]
+- [Residents taught resuscitation by rapid cycle deliberate practice rated their ability to take part higher, and their stress in taking part lower, than residents taught by immersive simulation, but not their ability to lead](../claims/rcdp-higher-rated-ability-to-participate.md) [~W]
 
 ## Related Patterns
 - [Practice with Simulated People](../patterns/practice-with-simulated-people.md): practice with role-players and feedback typically after the scene; RCDP interrupts within the scene and repeats it.

@@ -27,7 +27,7 @@ sources:
 # Personalization
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 131 claims (76 for, 45 mixed, 10 against) · 139 studies (46 causal, 34 review, 13 associational, 13 theoretical, 12 qualitative, 11 design, 10 quant-synthesis), `q1`–`q4` · 16 of 139 report an effect size · 122 claims rest on one study
+> **Evidence** · 132 claims (76 for, 46 mixed, 10 against) · 141 studies (47 causal, 35 review, 13 associational, 13 theoretical, 12 qualitative, 11 design, 10 quant-synthesis), `q1`–`q4` · 17 of 141 report an effect size · 123 claims rest on one study
 
 ## Conditional relationship
 
@@ -240,6 +240,7 @@ Engagement, immediate achievement on an aligned test, time saved, delayed retent
 - [Learning-styles-based adaptive tutoring did not increase academic achievement relative to conventional computer-based tutoring in EFL](../claims/learning-styles-tutoring-no-achievement-gain-efl.md) [-W]
 - [Over a third of learning-outcome studies of computer-assisted language learning with advanced learners set tasks mismatched to learner proficiency, most often too easy](../claims/over-third-studies-task-proficiency-mismatch.md) [+W]
 - [Feedback orientation is described as a multidimensional quasi-trait, stable for about six months, that might help in tailoring feedback](../claims/feedback-orientation-quasi-trait-tailoring.md) [+W]
+- [Online-school third graders who practised multiplication facts in a program adapting to accuracy and response time gained more in accuracy and speed than matched students given standard maths lessons](../claims/arts-outperforms-standard-instruction-multiplication.md) [~W]
 
 ## Related Principles
 - [Adaptive Learning](adaptive-learning.md) — the system-driven end of the personalization spectrum, where algorithms adjust difficulty and sequencing

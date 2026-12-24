@@ -49,7 +49,6 @@ The authors report this from their own teaching experience, not from a controlle
 - [Affect Regulation](../learner-variables/affect-regulation.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Introducing more challenging work without sufficient supports or attention to students' emotions and learning strategies can lead to frustration, withdrawal, disruption, and less learning](unsupported-challenge-backfires.md) — related
 - [Watching funny videos before study makes elementary students feel significantly more positive (happier, more content) and less frustrated and bored before learning than watching neutral videos.](funny-videos-induce-positive-pre-learning-emotions.md) — related
 - [Self-reported student attitudes toward group work showed significant positive shifts over one SGL term in one single-group pre-post study, on three of four SAGE subscores, including a large drop in frustration](sgl-improved-student-attitudes-sage.md) — related
 - [User testing showed free-form note-taking frustrated users, prompting a redesign to drag-and-drop scaffolding that reduced frustration and improved engagement](drag-and-drop-notebook-scaffolding-redesign.md) — related

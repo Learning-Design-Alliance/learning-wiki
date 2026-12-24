@@ -18,7 +18,7 @@ sources:
 # Self-Directed Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 58 claims (19 for, 36 mixed, 3 against) · 70 studies (20 causal, 18 review, 11 quant-synthesis, 9 theoretical, 8 associational, 3 qualitative, 1 design), `q1`–`q4` · 11 of 70 report an effect size · 46 claims rest on one study
+> **Evidence** · 59 claims (19 for, 37 mixed, 3 against) · 72 studies (20 causal, 19 review, 11 quant-synthesis, 9 theoretical, 8 associational, 4 qualitative, 1 design), `q1`–`q4` · 11 of 72 report an effect size · 47 claims rest on one study
 
 ## Conditional relationship
 
@@ -166,6 +166,7 @@ Completion, achievement at the end of the course, self-reported autonomy or moti
 - [Thai business-English students interviewed after a blended course said its e-learning let them control the time and pace of study and take responsibility for their own learning](../claims/elearning-fosters-learner-autonomy-self-direction.md) [+W]
 - [In a single-group pre-post study, self-rated self-directed learning ability scores rose significantly among BA pragmatists and theorists, while no significant pre-post rise was reported among BA activists and reflectors](../claims/ba-pragmatists-theorists-only-improved-sdl-ability.md) [~W]
 - [Video-assisted PBL enhances self-directed learning readiness more than traditional PBL](../claims/video-assisted-pbl-enhances-self-directed-learning-readiness.md) [~W]
+- [When about half of class time in a first-year business course was replaced by online self-study, students' most frequent complaints were trouble regulating their own learning, missing contact with others, and judging how long the work would take](../claims/flex-negative-perceptions-self-regulation-interaction.md) [~W]
 
 ## Related Principles
 - [Self-Regulated Learning](self-regulated-learning.md) — provides the mechanism-level account of how learners plan, monitor, and revise

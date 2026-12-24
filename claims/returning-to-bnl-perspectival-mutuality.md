@@ -47,5 +47,4 @@ Episode 3 case analysis from a pilot with 15 seventh graders: one student, invit
 ## Related Claims
 - [Some students who solved integer problems correctly on a walking number line fell back on earlier rules and misconceptions when they moved to a desk-scale number line](walking-disrupts-misconceptions-which-resurface.md) — related
 - [Students' errors on the desk-scale number line cluster on subtracting a negative number, with fewer errors on subtracting a positive from a negative or adding a negative to a positive](snl-errors-subtracting-negative.md) — related
-- [Returning to direct somatic experience can re-vision thinking and change perception (attributed to Reason)](somatic-return-revisions-thinking.md) — a broader claim this one bears on
 - [After a lesson series, two sixth graders still compared negative integers in more than one way: one separated number-line order from absolute-value reasoning about debts, while the other changed her answer twice](post-lesson-flexible-perspective-switching.md) — related

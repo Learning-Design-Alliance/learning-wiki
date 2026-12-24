@@ -68,3 +68,4 @@ The review reports that in the multiple-choice studies the practice questions di
 - [Short-answer (production) and multiple-choice (recognition) retrieval practice produce no statistically significant difference in undergraduates' reading comprehension on a final MCQ test](production-vs-recognition-retrieval-practice-no-significant-difference-reading-comprehension.md) — related
 - [Feedback Enhances Retrieval Practice](feedback-enhances-retrieval-practice.md) — related
 - [Answering MCQs benefits learning when learners retrieve knowledge from memory to evaluate plausible alternatives, but such retrieval may not occur with easy-to-guess answers.](mcq-retrieval-not-always-occurs.md) — related
+- [Practising with multiple-choice or short-answer, factual or applied questions made no reliable difference to adults' scores on a test about one minute later](no-posttest-differences-between-practice-conditions.md) — related

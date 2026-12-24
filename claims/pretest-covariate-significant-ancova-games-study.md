@@ -55,4 +55,3 @@ Secondary analysis within the same ANCOVA of the three groups (n = 90 as printed
 - [Aislados produced a small significant improvement in adolescent health-related quality of life (d = 0.22)](aislados-increased-health-related-quality-of-life.md) — related
 - [Posttest learning outcomes and religious character correlate with pretest scores, with the pretest covariate significant for both outcomes](pretest-covariate-significant-both-outcomes.md) — a narrower finding that bears on this claim
 - [The group effect on post-test CFS remained significant after ANCOVA adjustment for baseline scores, department, and academic year](pk-ancova-group-effect.md) — related
-- [After adjusting for pre-test scores, students in VR-supported sports training still had higher test scores and self-reported motivation and engagement than traditionally taught students (p < .001)](ancova-vr-training-significant-controlling-pretest.md) — related

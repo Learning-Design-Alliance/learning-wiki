@@ -26,7 +26,7 @@ sources:
 # Framework of five essential supports and contextual resources for school improvement
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 55 claims (38 for, 17 mixed) · 45 studies (24 associational, 6 review, 6 qualitative, 4 causal, 3 design, 2 quant-synthesis), `q1`–`q4` · 5 of 45 report an effect size · 53 claims rest on one study
+> **Evidence** · 49 claims (34 for, 15 mixed) · 40 studies (24 associational, 5 qualitative, 4 causal, 3 design, 2 quant-synthesis, 2 review), `q1`–`q4` · 5 of 40 report an effect size · 47 claims rest on one study
 
 ## Description
 The CCSR framework holds that five in-school supports are all essential for improving student learning: leadership acting as a catalyst, parent-community ties, professional capacity, student-centered learning climate, and ambitious instruction. Leadership is inclusive, instruction-focused, and strategic, and it stimulates the other four supports; instruction is "the single most direct factor that affects student learning," but providing it depends on strength in the other supports. The supports are anchored in contextual resources: relational trust, structural factors such as school size and student stability, and local community social capital. The framework was developed with Chicago educators in the mid-1990s and used to guide CPS school-improvement planning and self-assessment.
@@ -67,11 +67,9 @@ The CCSR framework holds that five in-school supports are all essential for impr
 - [Chicago school organizational supports (leadership, professional capacity, parent involvement) improved across eras, but instructional quality did not, and student-reported teacher support declined after 2005](../claims/organizational-gains-without-instructional-gains.md) [~M]
 - [Elementary schools with clusters of three or more NBCTs demonstrate greater strength on 7 of 12 essential supports measures](../claims/nbct-clusters-elementary-stronger-essential-supports.md) [+W]
 - [The five essential supports reinforce each other and depend on a school environment infused with mutual trust](../claims/essential-supports-mutual-trust-reinforce-each-other.md) [+W]
-- [Principals actively engaged in prioritizing math at their sites were more likely to organize teacher learning time and involve coaches](../claims/engaged-principals-prioritize-teacher-math-learning.md) [+W]
 - [Schools strong in the essential supports are more likely to improve student learning over time](../claims/essential-supports-strength-linked-academic-improvement.md) [+W]
 - [Between schools, principal leadership has small positive indirect relationships with test-score gains and GPA through the learning climate and classroom instruction](../claims/leadership-achievement-between-schools-via-climate.md) [+W]
 - [At the organizational level, strategic leadership and climate, but not their general counterparts, are associated with implementer attitudes toward EBPs](../claims/organizational-strategic-factors-associated-with-attitudes.md) [+W]
-- [School climate functions as a setting-level indicator: students entering schools where they feel safe and supported attend more and earn higher grades, and Chicago's five essential supports survey responses are highly predictive of teacher and school performance](../claims/school-climate-setting-level-indicator-five-supports.md) [+W]
 - [Schools with strong professional community show faster instructional pacing than schools with weak professional community, including among high-poverty schools](../claims/professional-community-faster-pacing.md) [+W]
 - [Schools small by design showed significantly higher teacher influence and all four professional capacity measures](../claims/small-by-design-schools-higher-teacher-influence-and-capacity.md) [~W]
 - [Time for teacher learning and collaboration is scarce and fragmented under the standard CPS contract, limiting reform and professional community](../claims/teacher-collaboration-time-scarce-contract.md) [~W]
@@ -81,7 +79,6 @@ The CCSR framework holds that five in-school supports are all essential for impr
 - [Principals' instructional leadership practices are linked to improved student outcomes, largely through their support for teachers](../claims/instructional-leadership-linked-student-outcomes.md) [+W]
 - [As principals' professional development in instructional leadership increases, mathematics gains are significantly more pronounced for historically underserved students of color than for white and Asian students](../claims/instructional-leadership-pd-underserved-students.md) [+W]
 - [A district math administrator reported that schools supported by coaches with mathematics expertise showed greater gains and stronger collaborative structures than schools without such support](../claims/math-expertise-coaches-associated-greater-gains.md) [+W]
-- [Profiled New Mexico community schools showed improvement across attendance, graduation, achievement, climate, health access, and family engagement indicators](../claims/nm-community-schools-improved-outcomes-three-sites.md) [+W]
 - [Teachers reported that integrated community school supports allowed them to prioritize student-centered learning opportunities](../claims/integrated-supports-let-teachers-focus-on-learning.md) [+W]
 - [Positive school climate, which principals shape, improves attendance, behavior, graduation, and achievement and buffers poverty effects](../claims/positive-school-climate-improves-attendance-achievement.md) [+W]
 - [Strong local community connections and commitment can provide one of the biggest boosts to rural school turnaround efforts](../claims/rural-community-commitment-boosts-turnaround.md) [+W]
@@ -89,23 +86,18 @@ The CCSR framework holds that five in-school supports are all essential for impr
 - [In one case-study school, a principal's lack of Framework knowledge and inability to rate practice led teachers to perceive the new evaluation as subjective, undermining buy-in](../claims/principal-framework-knowledge-subjectivity-perception.md) [~W]
 - [In a large California study, principals' preparation quality and professional development access predicted teacher retention and student achievement gains](../claims/california-principal-preparation-pd-outcomes.md) [+W]
 - [Effective principals have positive effects on student outcomes including grades, test scores, attendance, discipline, and long-term attainment](../claims/effective-principals-positive-student-outcomes.md) [+W]
-- [A more positive school climate is related to improved academic achievement beyond socioeconomic status](../claims/positive-school-climate-linked-achievement.md) [+W]
 - [Teachers in schools with better organizational and learning climates have higher value-added and observation scores, even compared with schools serving similar students](../claims/school-climate-associated-higher-teacher-evaluation-scores.md) [+W]
-- [AI/AN students have comparatively low access to well-prepared teachers: 27 percent were taught mathematics by teachers with a mathematics degree, significantly lower than any comparison group](../claims/ai-an-teacher-quality-access-gap.md) [~W]
 - [Middle grades principals have lasting effects on students' high school outcomes and young-adult life outcomes, beyond contemporaneous achievement effects](../claims/middle-grades-principals-lasting-effects-student-outcomes.md) [+W]
-- [Parental support for student learning is substantially higher in top-quartile schools than in bottom-quartile schools](../claims/parental-support-higher-top-quartile-schools.md) [~W]
 - [Teachers rate principal instructional leadership highly even in many bottom-quartile schools](../claims/principal-instructional-leadership-ratings-distribution.md) [~W]
 - [Multiple dimensions of school climate were associated with lower school absences, with stronger relationships after the pandemic than before](../claims/school-climate-associated-with-lower-absences-post-pandemic.md) [+W]
 - [Mistrust between teachers and parents remained a low-level roadblock in 2017, while lack of parental support had grown as a top roadblock for almost one-third of administrators](../claims/parent-support-roadblock-grew-trust-low.md) [~W]
 - [Teacher-principal trust is far more prevalent in top-quartile schools than bottom-quartile schools](../claims/teacher-principal-trust-top-vs-bottom-quartile.md) [~W]
-- [Teachers in top-quartile schools hold their principals in high regard as facilitative, inclusive, committed leaders](../claims/top-quartile-schools-facilitative-principal-leadership.md) [+W]
 - [Elementary GPA improved more in schools with strong 5Essentials Survey scores, a new outcome beyond the original validation](../claims/elementary-gpa-strong-5essentials-measures.md) [+W]
 - [District-provided instructional resources supported strong practices only when instruction-ready and tied to professional learning; other resources showed a null or negative relationship](../claims/instruction-ready-resources-tied-to-professional-learning.md) [~W]
 - [Freshman OnTrack rates improved by as much as 3.25 percentage points more in high schools with strong 5Essentials Survey measures](../claims/freshman-ontrack-strong-5essentials-measures.md) [+W]
 - [Fewer than 10 percent of elementary schools with a sustained weakness in one essential support showed improvements in student outcomes (attributed to Bryk et al., 2010)](../claims/sustained-weakness-one-support-few-improve.md) [+W]
 - [Teachers reporting higher leadership effectiveness and supports have lower predicted turnover (9.0% vs. 18.7% for low-leadership teachers)](../claims/school-leadership-associated-with-lower-turnover.md) [+W]
 - [For DCPS students in grades 6 to 8, achievement gains under new principals were larger and statistically significant in both math and reading](../claims/dcps-grades-6-8-gains-significant-both-subjects.md) [+W]
-- [Program content focused on instruction, collegial organizations, and data use is associated with positive school outcomes](../claims/principal-program-content-instruction-collegial-data.md) [+W]
 - [Schools with high teacher turnover and large proportions of underprepared teachers are associated with lower achievement for all students and for students experiencing homelessness, after accounting for other factors](../claims/teacher-turnover-underprepared-teachers-lower-achievement-homeless.md) [~W]
 - [Among school-level factors, only principal leadership and school culture correlate positively with CMSE](../claims/cmse-school-level-correlates.md) [~W]
 - [Supportive leadership increased the likelihood of transitioning to the Ambitious profile](../claims/supportive-leadership-increases-ambitious-transition-likelihood.md) [+W]
@@ -113,11 +105,13 @@ The CCSR framework holds that five in-school supports are all essential for impr
 - [Strong leadership, data-informed instruction, positive school culture, and increased expectations were associated with improvement in schools undergoing state intervention](../claims/leadership-data-culture-expectations-associated-improvement.md) [+W]
 - [A parent-focused transition program increases parent involvement at school during the first term](../claims/parent-transition-program-increases-school-involvement.md) [+W]
 - [Eight school leadership practice types were significantly associated with student outcomes, while managing resources and redesigning the school were not](../claims/eight-leadership-practices-significant-two-nonsignificant.md) [+W] — attached 2026-12-10 from Tan et al. (2022), which proposed "Indirect effects model of school leadership".
+- [Illinois high schools that surveys rated stronger on leadership, teacher collaboration, family involvement, supportive climate and ambitious instruction had higher ACT scores and graduation rates, by small margins outside Chicago and larger ones within it](../claims/illinois-high-school-essentials-outcomes-cps.md) [+W]
+- [Among 12 Chicago elementary schools followed for up to five years, those that were strong or kept improving worked on several related areas at once, combined change strategies, secured aligned outside resources and shared leadership](../claims/multi-area-mutually-reinforcing-improvement-distinguishes-strong-schools.md) [+W]
 
 ## The evidence by question
 - *Are schools strong on several of the five essential supports more likely to improve student learning than schools weak on them?* [Elementary schools strong in three or more of the five essential supports were ten times more likely to substantially improve student math and reading scores (attributed to Bryk et al., 2010)](../claims/schools-strong-three-plus-supports-ten-times-more-likely-improve.md) [+M]
 - *Does principal leadership raise student outcomes, and by what route?* [Principals' instructional leadership practices are linked to improved student outcomes, largely through their support for teachers](../claims/instructional-leadership-linked-student-outcomes.md) [+M]
-- *Is a school's learning climate associated with achievement and attendance beyond the students it serves?* [A more positive school climate is related to improved academic achievement beyond socioeconomic status](../claims/positive-school-climate-linked-achievement.md) [+M]
+- *Is a school's learning climate associated with achievement and attendance beyond the students it serves?* A more positive school climate is related to improved academic achievement beyond socioeconomic status [+M]
 - *Do community context and relational trust condition whether a school builds the supports and improves?* [Schools with strong essential supports were more likely to sit in communities with strong social capital, low crime, and low density of abused or neglected children](../claims/strong-supports-linked-community-social-capital-low-crime.md) [+M]
 
 ## Related Theories
@@ -230,11 +224,9 @@ The report builds its measurement system on the five essentials framework develo
 
 - [Elementary schools strong in three or more of the five essential supports were ten times more likely to substantially improve student math and reading scores (attributed to Bryk et al., 2010)](../claims/schools-strong-three-plus-supports-ten-times-more-likely-improve.md) [+W]
 - [Fewer than 10 percent of elementary schools with a sustained weakness in one essential support showed improvements in student outcomes (attributed to Bryk et al., 2010)](../claims/sustained-weakness-one-support-few-improve.md) [+W]
-- [School climate functions as a setting-level indicator: students entering schools where they feel safe and supported attend more and earn higher grades, and Chicago's five essential supports survey responses are highly predictive of teacher and school performance](../claims/school-climate-setting-level-indicator-five-supports.md) [+W]
 - [Principals' instructional leadership practices are linked to improved student outcomes, largely through their support for teachers](../claims/instructional-leadership-linked-student-outcomes.md) [+W]
 - [Teachers in schools with better organizational and learning climates have higher value-added and observation scores, even compared with schools serving similar students](../claims/school-climate-associated-higher-teacher-evaluation-scores.md) [+W]
 - [Teachers rate principal instructional leadership highly even in many bottom-quartile schools](../claims/principal-instructional-leadership-ratings-distribution.md) [~W]
-- [Parental support for student learning is substantially higher in top-quartile schools than in bottom-quartile schools](../claims/parental-support-higher-top-quartile-schools.md) [~W]
 - [Teachers reporting higher leadership effectiveness and supports have lower predicted turnover (9.0% vs. 18.7% for low-leadership teachers)](../claims/school-leadership-associated-with-lower-turnover.md) [+W]
 
 ## Related Theories

@@ -49,6 +49,5 @@ Finding on interagency collaboration from the national PROMISE evaluation. The a
 - [Reflections from research-practice partnerships credit relational trust and rapid-response adaptation with sustaining them through acute disruption](rpp-adaptive-practices-sustain-partnerships-during-disruption.md) — related
 - [FEIP was associated with improvements in interagency collaboration and organizational capacity to support family engagement](feip-interagency-collaboration-capacity-improvements.md) — related
 - [FEIP was associated with improvements in professionals' knowledge and skills related to family engagement practice](feip-professional-knowledge-skills-improvements.md) — related
-- [Cross-sector education partnerships that overcome common challenges are characterized by shared goals, mutually reinforcing activities, and effective communication](cross-sector-partnership-success-characteristics.md) — a broader claim this one bears on
 - [After Colorado introduced financial incentives for community alternatives and an interagency agreement, residential placements fell by 7% in 1981 and 1982, then rose slightly in 1983](colorado-deinstitutionalization-incentives-declined-placements.md) — related
 - [Cross-sector professional learning communities aligned SEL between school day and expanded learning organizations](pcy-360-365-plc-evaluation-strengths.md) — related

@@ -46,3 +46,4 @@ The study trained scoring models on two sets of essays by non-native English wri
 
 
 ## Related Claims
+- [An automated scoring model's scores correlated .64 with human scores on 97 unseen English exam essays, below the .75 of an earlier model that included coherence features](fce-regression-comparable-to-prior-aes-work.md) — related

@@ -47,8 +47,7 @@ Quasi-experimental pretest-posttest control group study with "76 eighth-grade st
 Problems in the article itself, found on checking this page against it: The article contradicts itself on which class gained more: raw gains are 4.30 (chatbot) and 4.41 (control), N-Gains 0.25 and 0.21, and the text says both that the chatbot class improved slightly less and that it did slightly better.
 
 ## Related Claims
-- [Third-level EFL students who practiced with AI chatbots scored significantly higher than control students on post-test oral expression across fluency, lexical variety, pronunciation, and communicative interaction](chatbot-raises-efl-oral-expression-posttest.md) — related
 - [Guided ASR practice did not produce statistically significant improvement in any specific pronunciation error type, with some errors unimproved or regressed](asr-specific-error-types-no-significant-gains.md) — related
 - [Phonetic and phonological instruction delivered in a conventional setting also significantly improved ELLs' pronunciation of target English sounds](conventional-setting-significant-pronunciation-pre-post-gain.md) — related
 - [Grade XI students given a chatbot with visual features scored higher on a post-test than students taught conventionally (82.5 vs. 74.2) in a two-week quasi-experiment](ai-chatbot-visual-learners-posttest-outperformed-control.md) — reports the opposite
-- [EFL students who practised with AI chatbots scored much higher on post-test oral fluency than a conventionally taught group in a quasi-experiment (partial η² = 0.433)](chatbot-large-fluency-anova-effect.md) — related
+- [Third-grade EFL students in Jordan who practised pronunciation with speech recognition software scored higher on a pronunciation test than classmates taught with cassettes and print](asr-outperforms-regular-pronunciation-instruction.md) — related

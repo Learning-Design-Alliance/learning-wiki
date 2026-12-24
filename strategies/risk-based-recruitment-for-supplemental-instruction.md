@@ -17,7 +17,7 @@ sources:
 # Address voluntary-recruitment failure through mandatory or risk-based enrollment structures, while weighing the risk of reducing students' self-recognized need for remediation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 3 studies (2 causal, 1 review), `q2` · 0 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 Because voluntary recruitment enrolled only about 11–17% of high-risk students, the authors discuss alternative recruitment structures. Some institutions "build supplemental instruction into the mandatory structure of the lecture course," while others require only at-risk students to participate, identified via high school GPA, SAT scores, and socioeconomic status, or via placement exams before entrance. The authors caution that obligate remediation may prevent students from concluding on their own that they need to change study habits, increasing resistance to the strategies taught.
@@ -40,7 +40,6 @@ Because voluntary recruitment enrolled only about 11–17% of high-risk students
 ## Claims
 
 - [Voluntary recruitment enrolled only a minority of the target cohort of underperforming students (16.94% in Fall, 11.30% in Spring)](../claims/voluntary-recruitment-reaches-minority-of-target-cohort.md) [+W]
-- [Mandated rigorous-curriculum policies in CPS sometimes had adverse consequences: the IDS initiative saw test scores decline and the college-prep-for-all policy increased course failure without achievement gains](../claims/mandated-rigor-policies-adverse-consequences.md) [-W]
 - [Requiring all students to take college-prep ninth-grade courses did not increase dropout or reduce graduation, including for low-ability students](../claims/college-prep-all-no-dropout-increase.md) [+W]
 - [Taking Algebra I instead of remedial math raised Algebra credit attainment but increased failure rates and lowered math grades, with no test-score benefit](../claims/algebra-enrollment-raises-credit-and-failure.md) [~W]
 

@@ -50,3 +50,4 @@ The article describes a technique for animating electromagnetic fields and is no
 - [Contrasting problems show a graph can help on one problem and harm on another: verbal data reveal both more active graph use and more shallow, confident confirmation when graphs were present](graph-helpful-harmful-contrasting-cases.md) — related
 - [Frequent eye transitions between graph and problem statement were marginally associated with correct answers](graph-statement-transitions-performance.md) — related
 - [No overall multimedia effect on problem-solving performance in vector calculus: graphs did not significantly improve correctness](no-overall-multimedia-effect-vector-calculus.md) — related
+- [First-year physics students used to drawing their own free-body diagrams scored lower on mechanics problems when finished diagrams were printed in the problem statements than when they were not](fbds-in-problem-statements-impede-problem-solving.md) — related

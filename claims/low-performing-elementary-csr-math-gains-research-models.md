@@ -48,3 +48,5 @@ Analysis of achievement gains from 2002 to 2005 using CSRQ Center ratings of mod
 ## Related Claims
 - [No relationship existed between elementary reading achievement gains and selection of a model with a scientific research base](elementary-reading-no-relationship-research-model.md) — related
 - [Only one-third of CSR schools adopted reform models identified as having a scientific research base](one-third-csr-schools-research-based-models.md) — related
+- [Five years after US schools won federal grants to adopt comprehensive school reform models, their mathematics and reading scores had not grown more than those of matched schools without grants](csr-award-no-larger-achievement-growth-five-years.md) — related
+- [Among US middle schools with comprehensive school reform grants, those adopting reform models with a limited research base gained in mathematics over three years, while no reliable gain was detected overall for models with a stronger research base](middle-school-csr-limited-research-base-gains.md) — related

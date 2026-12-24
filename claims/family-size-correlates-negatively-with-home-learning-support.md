@@ -46,4 +46,3 @@ Descriptive correlation analysis (Table 1, N = 443) among demographic and home l
 ## Related Claims
 - [Educational processes fully mediate the effects of structural family characteristics and parental beliefs and interests on children's social–emotional competence](educational-processes-fully-mediate-home-environment-effects-on-social-emotional-competence.md) — related
 - [Structural family characteristics and parental beliefs and interests each significantly positively predict preschool children's social–emotional competence](structural-family-characteristics-and-parental-beliefs-predict-preschoolers-social-emotional-competence.md) — related
-- [Family engagement is connected to stronger social-emotional development, higher attendance, and better academic outcomes](family-engagement-linked-better-outcomes.md) — related

@@ -37,7 +37,7 @@ Alicia Demers, Ira Nichols-Barrer, Maria Bartlett, Adam Korte, Philip Gleason. (
 
 `q2 · i?` · `causal · r?`
 
-School-level impact analyses of KIPP Atlanta middle schools examining effects on academic achievement as measured by Georgia statewide assessments; the report states the schools "substantially improve student proficiency on Georgia statewide assessments". No effect size is printed in the available text.
+School-level impact analyses of KIPP Atlanta middle schools examining effects on academic achievement as measured by Georgia statewide assessments; the report states the schools "substantially improve student proficiency on Georgia statewide assessments". Against weighted comparison schools, the share scoring proficient or distinguished in 8th grade was 16 percentage points higher in English language arts and 21 points higher in mathematics (both p < .01). No standardized effect size is printed.
 
 > "Findings show that KIPP Atlanta middle schools substantially improve student proficiency on Georgia statewide assessments"
 
@@ -49,4 +49,4 @@ School-level impact analyses of KIPP Atlanta middle schools examining effects on
 - [In the vast majority of 22 KIPP middle schools, impacts on students' state assessment scores in math and reading are positive, statistically significant, and educationally substantial](kipp-middle-schools-positive-significant-math-reading-impacts.md) — a broader claim this one bears on
 - [KIPP middle schools show significant and substantial positive impacts on achievement in reading, math, science, and social studies](kipp-middle-school-achievement-impacts-four-subjects.md) — a broader claim this one bears on
 - [KIPP charter middle schools produce positive, statistically significant test-score effects in reading, math, science, and social studies](kipp-middle-schools-positive-significant-achievement-effects.md) — a broader claim this one bears on
-- [No detectable effects of KIPP Atlanta Collegiate High School on overall credential completion during the study period](kipp-atlanta-no-credential-completion-effect.md) — related
+- [No reliable difference in credential completion five years after graduation was detected between KIPP Atlanta Collegiate and comparison high schools in the main model (-0.7 percentage points, p = .44)](kipp-atlanta-no-credential-completion-effect.md) — related

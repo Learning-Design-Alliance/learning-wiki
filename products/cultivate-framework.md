@@ -19,7 +19,7 @@ sources:
 # Cultivate framework
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 associational, 1 design), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 A classroom-learning-conditions and student-beliefs framework, supported by the Cultivate Survey and playbook, that the University of Chicago Consortium on School Research provides for school teams to interpret data and improve learning and well-being.
@@ -28,7 +28,6 @@ A classroom-learning-conditions and student-beliefs framework, supported by the 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Students' survey reports of their school experiences predict later academic and well-being outcomes including attendance, grades, test scores, graduation, college enrollment, and well-being](../claims/student-experience-survey-reports-predict-school-outcomes.md) [+M]
 - [Each individual learning condition predicts I am Valued gains, with Classroom Community the largest (15.0 middle grades, 16.9 high school percentile points)](../claims/individual-learning-conditions-predict-valued-beliefs.md) [+W]
 - [All nine Cultivate learning condition measures show strong Rasch person reliability (0.82-0.87) in CPS administrations](../claims/cultivate-learning-condition-measures-strong-reliability.md) [+W]
 - [Within-year improvements in overall learning conditions predict large gains in students' I am Valued beliefs](../claims/cultivate-composite-predicts-valued-belief-gains.md) [+W]
@@ -65,7 +64,6 @@ The Cultivate framework is an explanatory model in which students' experiences o
 
 ### Claims
 
-- [Student Experience Survey Reports Predict School Outcomes](../claims/student-experience-survey-reports-predict-school-outcomes.md) [+M]
 - [Each individual learning condition predicts I am Valued gains, with Classroom Community the largest (15.0 middle grades, 16.9 high school percentile points)](../claims/individual-learning-conditions-predict-valued-beliefs.md) [+W]
 - [All nine Cultivate learning condition measures show strong Rasch person reliability (0.82-0.87) in CPS administrations](../claims/cultivate-learning-condition-measures-strong-reliability.md) [+W]
 - [Within-year improvements in overall learning conditions predict large gains in students' I am Valued beliefs](../claims/cultivate-composite-predicts-valued-belief-gains.md) [+W]

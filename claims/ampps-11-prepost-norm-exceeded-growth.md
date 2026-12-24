@@ -48,5 +48,4 @@ Exploratory, descriptive pre–post analysis of the A-Comp benchmark assessment 
 - [AMPPS-1:1 did not produce robust visual-analysis improvements in complex computation fluency for most of five students with math difficulties](ampps-11-computation-no-functional-relationship.md) — related
 - [AMPPS-1:1 participants showed minimal change in math self-concept from pre-baseline to post-intervention](ampps-11-math-self-concept-unchanged.md) — related
 - [Eighth graders in the Breakthrough Collaborative math tutoring pilot showed math score growth from beginning to end of year at both affiliates, similar to a national pre-pandemic sample](breakthrough-tutoring-math-gains-similar-national-sample.md) — related
-- [Under the 2025 norms, higher math growth expectations lower conditional growth percentiles for higher-growth students](2025-norms-lower-math-cgp-higher-growth-students.md) — related
 - [Four of five students improved in word-problem solving during AMPPS-1:1, with a medium, statistically significant pooled NAP effect but only one significant individual effect](ampps-11-word-problem-improvements.md) — related

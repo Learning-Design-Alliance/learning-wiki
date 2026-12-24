@@ -19,7 +19,7 @@ sources:
 # Charting Reform
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 6 claims (6 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 These Consortium on Chicago School Research survey instruments collect students' and teachers' views of school environment, classroom learning, parent involvement, governance, and teachers' professional work life.
@@ -30,7 +30,6 @@ These Consortium on Chicago School Research survey instruments collect students'
 - **Charting Reform student and teacher surveys with individualized school reports**: An element consisting of two surveys, Charting Reform: The Students Speak and Charting Reform: The Teachers' Turn, administered in Spring 1994 to sixth, eighth and tenth grade students and to elementary and high school teachers. The Consortium produced individualized school reports with summary profile graphs comparing a school to all participating schools and to similar schools, plus detailed Part II scale distributions with top and bottom quartile benchmarks and interpretation tables for scale scores. (Sebring et al. (1995))
 
 ### Claims
-- [The Charting Reform surveys reached 266 elementary schools and 40 high schools in Chicago in Spring 1994](../claims/charting-reform-surveys-266-elementary-40-high-schools.md) [+W]
 - [Teacher views of Local School Council contribution differ sharply between top and bottom quartile schools](../claims/lsc-contribution-views-differ-top-bottom-quartile-schools.md) [+W]
 - [Students' reports of parental support for learning are far higher in top quartile schools, where two-thirds report moderate or very supportive parents](../claims/parental-support-for-learning-quartile-contrast.md) [+W]
 - [Principal leadership regard is nearly unanimous in top quartile schools but low for about 40 percent of teachers in bottom quartile schools](../claims/principal-leadership-regard-quartile-contrast.md) [+W]
@@ -72,7 +71,6 @@ The Consortium on Chicago School Research administered the surveys Charting Refo
 
 ## Claims
 
-- [The Charting Reform surveys reached 266 elementary schools and 40 high schools in Chicago in Spring 1994](../claims/charting-reform-surveys-266-elementary-40-high-schools.md) [+W]
 
 ## Related Elements
 
@@ -114,7 +112,6 @@ An element consisting of two surveys, Charting Reform: The Students Speak and Ch
 
 ## Claims
 
-- [The Charting Reform surveys reached 266 elementary schools and 40 high schools in Chicago in Spring 1994](../claims/charting-reform-surveys-266-elementary-40-high-schools.md) [+W]
 - [Teacher views of Local School Council contribution differ sharply between top and bottom quartile schools](../claims/lsc-contribution-views-differ-top-bottom-quartile-schools.md) [+W]
 - [Students' reports of parental support for learning are far higher in top quartile schools, where two-thirds report moderate or very supportive parents](../claims/parental-support-for-learning-quartile-contrast.md) [+W]
 - [Principal leadership regard is nearly unanimous in top quartile schools but low for about 40 percent of teachers in bottom quartile schools](../claims/principal-leadership-regard-quartile-contrast.md) [+W]

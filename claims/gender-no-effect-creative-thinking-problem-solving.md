@@ -49,7 +49,6 @@ Independent samples t-test (Hypothesis 1) on creative thinking scores of 450 sec
 - [Problem Solving](../learner-variables/problem-solving.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Prior research attributes growing male superiority in word problem solving to age, with onset debated between sixth grade and high school](gender-gap-word-problems-increases-with-age.md) — related
 - [Male students report significantly higher overall technological self-efficacy than female students (p = 0.001)](overall-gender-gap-technological-confidence.md) — related
 - [Students across all genders perceive scientific citizenship positively](scientific-citizenship-positive-across-genders.md) — related
 - [Under concept mapping instruction, male students achieved significantly better than female students in trigonometry](concept-mapping-gender-advantage-males-trigonometry.md) — related

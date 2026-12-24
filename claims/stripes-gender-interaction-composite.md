@@ -66,3 +66,4 @@ Analysis of covariance on children with both baseline and endline scores (1829 i
 - [Hispanic children scored significantly lower than non-Hispanic children on post-intervention 12-skills, while boys and girls were not differentially impacted](all4kids-ethnicity-gap-no-sex-difference.md) — related
 - [No significant gender differences appeared in students' initial perceptions of history teaching effectiveness and transfer](no-gender-differences-initial-perception.md) — related
 - [The intervention improved cardiorespiratory fitness in girls (21.5 m, p = 0.01) and BMI in boys (-0.22 kg/m2, p = 0.01), with significant gender-by-school-type interactions](sex-specific-fitness-bmi-intervention-effects.md) — related
+- [In a 44-school randomised trial of ASSISTments online maths homework in grade 7, boys' test scores gained more than girls', whose own gain was not statistically significant](assistments-intervention-benefited-boys-more.md) — related

@@ -17,7 +17,7 @@ sources:
 # Spectrum of blended learning implementation models for adult education
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The report describes implementation models along a spectrum of blended learning, from models where the instructor delivers most teaching with little computer time, to models where most instruction is delivered by the product with the teacher supporting students individually as needed. Intermediate points include "In-class instruction + outside class practice on computer" and "In-class instruction + in-class lessons and practice on computer." The report found programs at both ends of the spectrum and many points in between.
@@ -39,7 +39,6 @@ The report describes implementation models along a spectrum of blended learning,
 
 ## Claims
 
-- [Adult education programs implement technology along a spectrum of blended learning models, often multiple models within one program](../claims/adult-ed-blended-spectrum-multiple-models.md) [+W]
 - [A high-touch blended model is recommended for the lowest-skilled adult learners, and online courses are thought to suit more advanced students filling gaps](../claims/blended-high-touch-lowest-skilled-adults.md) [+W]
 
 ## Related Elements

@@ -91,3 +91,4 @@ Zhang et al. (2015) inferred this from separate subgroups, and the two later stu
 - [PBL+LBL combination does not produce a significantly higher pass rate than LBL alone](pbl-lbl-combination-no-significant-pass-rate-gain.md) — related
 - [No significant difference among PPBL, HPBL, and lecturing groups on lower-order performance at posttest](no-posttest-difference-lower-order-performance.md) — same nursing experiment, lower-order test items at the end of the course
 - [Pure PBL and Hybrid PBL groups outperformed the lecturing group on overall and higher-order performance at posttest in pediatric nursing](pbl-higher-overall-higher-order-performance-posttest.md) — same nursing experiment, both PBL formats against lectures
+- [Most controlled studies comparing blended with purely online courses, or online courses with and without added media, found no significant difference in learning](narrative-synthesis-variants-of-online-learning.md) — related

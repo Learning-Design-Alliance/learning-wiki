@@ -38,7 +38,7 @@ Alicia Demers, Ira Nichols-Barrer, Maria Bartlett, Adam Korte, Philip Gleason. (
 
 `q2 · i?` · `causal · r?`
 
-School-level impact analyses across middle school grade levels; the report describes a pattern in which "impacts generally increasing across grade levels". The hedged wording ('generally') is retained; no per-grade statistics are printed in the available text.
+School-level impact analyses across middle school grade levels; the report describes a pattern in which "impacts generally increasing across grade levels". The hedged wording ('generally') is retained; the difference in proficiency grew from about 9 to 16 percentage points in English language arts and from 8 to 21 points in mathematics between 5th and 8th grade.
 
 > "with impacts generally increasing across grade levels"
 
@@ -51,4 +51,4 @@ School-level impact analyses across middle school grade levels; the report descr
 ## Related Claims
 - [KIPP Atlanta middle schools substantially improve student proficiency on Georgia statewide assessments](kipp-atlanta-middle-schools-improve-proficiency.md) — related
 - [In the vast majority of 22 KIPP middle schools, impacts on students' state assessment scores in math and reading are positive, statistically significant, and educationally substantial](kipp-middle-schools-positive-significant-math-reading-impacts.md) — a broader claim this one bears on
-- [No detectable effects of KIPP Atlanta Collegiate High School on overall credential completion during the study period](kipp-atlanta-no-credential-completion-effect.md) — related
+- [No reliable difference in credential completion five years after graduation was detected between KIPP Atlanta Collegiate and comparison high schools in the main model (-0.7 percentage points, p = .44)](kipp-atlanta-no-credential-completion-effect.md) — related

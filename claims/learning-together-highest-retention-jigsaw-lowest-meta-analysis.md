@@ -47,4 +47,3 @@ Meta-analysis of nine controlled studies on retention of pre-service teachers in
 ## Related Claims
 - [Learning cycle model, animation, reflective diaries and multiple intelligence based teaching each showed a very large retention effect for pre-service teachers, each in a single study](retention-very-large-effect-sizes-meta-analysis.md) — related
 - [For attitude of pre-service teachers, Transformative Learning Theory had the highest effect size (d=1,4760, huge) and Problem Based Learning the lowest (d=-0,3949, classified as negligible)](transformative-learning-highest-attitude-pbl-lowest.md) — related
-- [Learning Together technique significantly raised learning achievement in a Modern French Literature course, with the lowest pre-test students gaining the most](lt-technique-significant-achievement-gains-french-literature.md) — related

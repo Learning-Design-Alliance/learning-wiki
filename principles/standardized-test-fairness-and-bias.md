@@ -27,7 +27,7 @@ sources:
 # Standardized Test Fairness and Bias
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 83 claims (31 for, 47 mixed, 5 against) · 63 studies (23 associational, 19 causal, 9 review, 5 design, 4 theoretical, 2 quant-synthesis, 1 qualitative), `q1`–`q4` · 7 of 63 report an effect size · 80 claims rest on one study
+> **Evidence** · 87 claims (31 for, 51 mixed, 5 against) · 63 studies (23 associational, 19 causal, 9 review, 5 design, 4 theoretical, 2 quant-synthesis, 1 qualitative), `q1`–`q4` · 7 of 63 report an effect size · 84 claims rest on one study
 
 ## Conditional relationship
 
@@ -212,6 +212,10 @@ Item bias, differential prediction and the effect of testing conditions are sepa
 - [A test of teachers' computational thinking knowledge gave no significant overall advantage by home language or teaching subject, although three items favoured one group](../claims/ctck-dif-dtf-results.md) [+W]
 - [After online or face-to-face training, physical therapy students scored the synergistic ankle dorsiflexion and plantar flexion items of the FMA-LE least accurately, and no item differed significantly between groups](../claims/ankle-items-hardest-fma-le.md) [+W]
 - [Including ethnicity does not significantly change item discrimination](../claims/ethnicity-inclusion-no-discrimination-effect.md) [~W]
+- [Two methods of checking test items for gender differences agreed on only three of the seven items each picked out on a 30-item state science performance assessment](../claims/ldf-identifies-seven-absolute-dif-items.md) [~W]
+- [In simulated tests, the NCDIF index of item bias kept the same false-alarm rate when the two groups differed in ability, while SIBTEST's false-alarm rate rose](../claims/ncdif-type-i-error-robust-to-focal-distribution.md) [~W]
+- [In simulated tests with multi-category items, the NCDIF index of item bias wrongly flagged about 5% of fair items, but more when a fifth of the items were strongly biased or an item discriminated weakly](../claims/polytomous-dfit-type-i-error-near-alpha.md) [~W]
+- [In simulated tests, three methods for finding biased items detected large bias far more often than small bias, and usually did better with 1000 than with 500 examinees a group](../claims/polytomous-dif-detection-rate-factors.md) [~W]
 
 ## Related Principles
 - [Criterion- and Norm-Referenced Testing](criterion-and-norm-referenced-testing.md) — the norm-referenced tests (SAT, ACT) most directly implicated in the differential-prediction findings here

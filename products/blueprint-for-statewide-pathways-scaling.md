@@ -23,7 +23,7 @@ sources:
 # Blueprint for Statewide Pathways Scaling
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (1 review, 1 design, 1 theoretical), `q1`–`q3` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 design, 1 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 A Babineau et al. framework for coordinating state and regional policy, labor-market assessment, K–12 pathway scale-up, postsecondary alignment, and regional partnerships to expand career-connected pathways.
@@ -39,7 +39,6 @@ A Babineau et al. framework for coordinating state and regional policy, labor-ma
 ### Claims
 - [Alabama's cybersecurity labor market shows sustained demand, with about 18,778 professionals employed and 8,373 new job openings posted in 2024](../claims/alabama-cybersecurity-demand-18778-employed-8373-openings.md) [+M]
 - [The blueprint asserts that K-12 systems are well positioned to advance students into entry-level career credentials and employment](../claims/k12-systems-positioned-for-entry-level-career-credentials.md) [+W]
-- [Linked Learning benefits occurred only in pathways independently certified as high-quality on seven implementation dimensions](../claims/pathway-quality-certification-gating-effects.md) [+M]
 
 ## Related Products and Programmes
 

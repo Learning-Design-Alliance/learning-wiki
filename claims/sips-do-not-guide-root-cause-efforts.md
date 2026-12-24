@@ -63,6 +63,5 @@ The author's diagnostic claim from the paper's description section: SIPs reflect
 
 ## Related Claims
 
-- [In bottom-quartile schools the School Improvement Plan is largely not implemented, with most teachers negative or mixed](bottom-quartile-schools-sip-not-implemented.md) — related
 - [Most schools laid CI groundwork (72 percent root cause analysis), but fewer than two-thirds tied change ideas to their theory of practice improvement, and equity attention centered on achievement rather than access, identity, or agency](ci-groundwork-strong-theory-link-and-equity-depth-limited.md) — related
 - [Most LSCs are active in School Improvement Plan development, but fewer than a quarter are highly involved in the budget process](lsc-sip-active-budget-less-involved.md) — related

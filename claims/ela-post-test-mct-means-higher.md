@@ -45,5 +45,4 @@ Descriptive post-test means on the MCT for the four groups as printed in the con
 
 
 ## Related Claims
-- [ANOVA of post-test MCT scores across the four groups was statistically significant](anova-post-test-mct-significant.md) — a broader claim this one bears on
 - [Students taught with the Experiential Learning Approach scored significantly higher on the Mathematical Creativity Test than students taught with Conventional Teaching Methods](ela-higher-mathematical-creativity-than-ctm.md) — possibly the same claim (merge candidate)

@@ -46,10 +46,8 @@ Posttest-only control group experiment with 70 prospective-math-teacher students
 
 ## Related Claims
 - [Grade-10 students taught via a lab-rotation blended learning model scored significantly higher on a mathematics conceptual understanding post-test than students taught conventionally](blended-learning-lab-rotation-improves-math-conceptual-understanding.md) — related
-- [Junior high mathematics teachers taught with metaphorical thinking learning show better mathematical questioning ability than teachers taught conventionally](metaphorical-thinking-improves-teacher-questioning-ability.md) — related
-- [Junior high students taught with culture-based RME achieve higher post-test critical mathematical thinking scores than students taught with conventional mathematics education](rme-culture-based-better-critical-thinking-posttest.md) — related
+- [Junior high students taught with culture-based RME scored higher on a critical mathematical thinking post-test than conventionally taught students (60.48 against 51.56 of 100), though they also started higher (26.60 against 20.24)](rme-culture-based-better-critical-thinking-posttest.md) — related
 - [High school students taught with the SSCS model show higher mathematical problem-solving ability than students taught conventionally](sscs-improves-problem-solving-ability.md) — related
-- [Experiential learning-based Mathematics teaching material improves fifth-graders' Mathematics cognitive ability more than conventional teaching material](experiential-material-improves-math-cognitive-ability.md) — related
 - [Students taught Elementary Algebra with e-books showed significantly higher mathematical critical thinking gains than students taught with conventional textbooks](ebooks-higher-critical-thinking-gain-than-textbooks.md) — related
 - [Tertiary-level studies emphasize mathematical modeling yet conceptual difficulties persist among advanced students, and prospective teachers reproduce secondary students' conceptual errors](cl-n2l-conceptual-difficulties-persist-across-levels.md) — related
 - [Secondary students in Lima who took the ten-session PIBIAC chatbot programme scored higher on a critical thinking test than a non-randomised comparison class](pibiac-significant-overall-critical-thinking-gain.md) — related

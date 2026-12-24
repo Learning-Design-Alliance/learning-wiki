@@ -39,7 +39,7 @@ sources:
 # Cognitive Load Management
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 114 claims (53 for, 58 mixed, 3 against) · 110 studies (58 causal, 22 review, 11 quant-synthesis, 10 theoretical, 6 design, 2 associational, 1 qualitative), `q1`–`q4` · 35 of 110 report an effect size · 99 claims rest on one study
+> **Evidence** · 114 claims (53 for, 58 mixed, 3 against) · 111 studies (58 causal, 23 review, 11 quant-synthesis, 10 theoretical, 6 design, 2 associational, 1 qualitative), `q1`–`q4` · 35 of 111 report an effect size · 99 claims rest on one study
 
 ## Conditional relationship
 

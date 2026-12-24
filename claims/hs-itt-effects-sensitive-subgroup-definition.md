@@ -49,7 +49,6 @@ ITT regression analysis of Head Start assignment on PPVT, Woodcock–Johnson III
 
 ## Related Claims
 - [Measuring special needs earlier improves internal validity but narrows the subgroup to children diagnosed before preschool, creating an external validity trade-off](early-measurement-external-validity-tradeoff.md) — related
-- [Methods for estimating impacts when treatment effects vary apply to randomized controlled trials and are also applicable to quasi-experimental designs](varying-effects-methods-rct-and-quasi-experimental.md) — a broader claim this one bears on
 - [Head Start's vocabulary impacts are concentrated among children who would otherwise receive home-based care, with no average advantage over other center-based alternatives](counterfactual-care-type-moderates-head-start-impacts.md) — related
 - [Head Start impacts on vocabulary and numeracy are larger for dual language learners, especially those with low pretest scores, than for their peers](head-start-impacts-larger-for-dll-and-low-pretest-children.md) — related
 - [The effect of the offer of Head Start differs by the alternative child care type a child would otherwise receive](head-start-effect-varies-by-alternative-care-type.md) — related

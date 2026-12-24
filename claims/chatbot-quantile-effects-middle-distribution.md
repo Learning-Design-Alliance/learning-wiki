@@ -58,4 +58,3 @@ Quantile regression estimates (Koenker & Bassett, 1978) pooled across both cours
 - [Quantile regression showed significant Passport to Literacy effects only between the .40 and .70 quantiles of GMRT posttest comprehension](quantile-effects-gmrt-40-70-quantiles.md) — related
 - [Quantile regression estimates show little evidence of heterogeneous Mathematics Mastery treatment effects across the post-test score distribution](mathematics-mastery-quantile-regression-little-heterogeneity.md) — related
 - [Treatment effects show limited heterogeneity by student gender, grade and baseline school exam performance](limited-heterogeneity-treatment-effects.md) — reports the opposite
-- [Achievement gains in AI-supported mathematics learning differed across the score distribution: higher-achieving students improved earlier, while lower- and median-achieving students showed delayed improvement](ai-math-quantile-heterogeneous-trajectories.md) — related

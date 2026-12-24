@@ -48,6 +48,5 @@ The study's distribution analysis found "Eighty-four percent of mental health se
 
 ## Related Claims
 
-- [LEAs most frequently used short-term behavioral health funds to expand internal staffing and direct services rather than partnerships and structural investments](short-term-funds-favor-internal-staffing.md) — related
 - [School-based mental health supports benefit students, but staffing ratios and service availability fall far short of recommendations](school-mental-health-supports-benefits-and-shortages.md) — related
 - [California's statewide high-cost pools are among the lowest-funded in the nation, and SELPA directors report paperwork burdens outweigh their benefit](california-high-cost-pools-lowest-funded.md)

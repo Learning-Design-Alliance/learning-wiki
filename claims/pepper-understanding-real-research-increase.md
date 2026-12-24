@@ -50,6 +50,5 @@ Pearson χ2 test on memo prevalence of the Understanding real research code acro
 
 ## Related Claims
 - [No statistically significant difference between SALT and PEPPER in the share of memos coded Felt like a scientist](felt-like-scientist-no-condition-difference.md) — related
-- [The authors’ prior study found no differences in lab performance metrics between SALT and PEPPER](salt-pepper-no-performance-difference.md) — related
 - [Did real research was rare in both conditions and more prevalent in PEPPER, though not practically meaningful](did-real-research-rare-not-practical.md) — related
 - [In end-of-semester reflections, CURE students reported increased understanding of the process of science, named statistics, lab reports, and designing experiments as difficult, and expressed more positive views of labs than traditional students](cure-reflections-engagement-difficulty.md) — related

@@ -47,5 +47,4 @@ Qualitative interviews with seniors in three CPS high schools (from a longitudin
 ## Related Claims
 - [Among similarly qualified seniors, the high school attended largely determines coursetaking patterns](school-determines-senior-coursetaking.md) — related
 - [Taking AP courses or fourth-year math in senior year is associated with higher college enrollment but not with college retention](ap-fourth-year-math-enrollment-not-retention.md) — related
-- [Students show the highest learning gains in classes that are both challenging and where students actually do work aligned with teachers' expectations; grades are higher in challenging classrooms with high support than in easier classrooms with little support](challenge-plus-support-highest-gains.md) — related
 - [Students with strong qualifications took themselves out of four-year college planning, choosing early two-year enrollment as a low-risk solution when searches felt overwhelming and costly](early-two-year-low-risk-solution.md) — related

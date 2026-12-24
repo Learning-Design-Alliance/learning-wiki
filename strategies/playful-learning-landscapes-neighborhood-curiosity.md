@@ -17,7 +17,7 @@ sources:
 # Transform neighborhood spaces into safe, playful learning landscapes to foster caregiver-child interaction and curiosity in under-resourced communities
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 review, 1 associational), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors recommend community-based interventions that transform everyday neighborhood spaces (bus stops, supermarkets, laundromats) into safe, playful learning hubs, citing Playful Learning Landscapes and Urban Thinkscape. These installations are designed to "promote caregiver-child interaction and interactive discourse," fostering conversational exchanges dotted with questions — a behavior the authors associate with curiosity — and are proposed as a pathway by which safer, more playful neighborhoods could promote early childhood curiosity in lower-resourced families.
@@ -43,7 +43,6 @@ The authors recommend community-based interventions that transform everyday neig
 
 - [In very safe neighborhoods, curiosity does not differ between lower-resourced and higher-resourced children, while a gap appears in fairly safe neighborhoods](../claims/very-safe-neighborhood-closes-curiosity-gap.md) [+W]
 - [Living in a very safe neighborhood is associated with higher kindergarten curiosity, but only for lower- and middle-resourced children](../claims/very-safe-neighborhood-higher-curiosity-lower-middle-ses.md) [+W]
-- [Communities and neighborhoods rich in social networks have lower rates of crime, delinquency, and child abuse](../claims/community-social-networks-lower-problem-rates.md) [+W]
 
 ## Related Strategies
 

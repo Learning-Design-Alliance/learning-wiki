@@ -45,6 +45,5 @@ Instructor-reported outcomes across four consecutive years of teaching the cours
 
 
 ## Related Claims
-- [Low attendance is linked with lower academic skills, grades, and high school graduation, and high attendance with higher ones](attendance-linked-academic-skills-grades-graduation.md) — related
 - [Class attendance in the General Physics courses tended to drop after the midterm exam as the semester end approached.](attendance-drops-after-midterm.md) — related
 - [Some students in an additive manufacturing course expressed concern about the time demands and scope of its open-ended term projects](student-feedback-am-course-scope-concerns.md) — related

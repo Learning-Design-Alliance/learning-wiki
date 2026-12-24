@@ -76,6 +76,5 @@ Follow-up component of a large school-level randomized evaluation: 6,349 first-c
 - [Longer-run effects of targeted secondary interventions are small and not statistically significant, with only seven studies providing follow-up evidence](long-run-effects-null-seven-studies.md) — a broader claim this one bears on
 - [After one year, reading and mathematics software products did not increase or decrease test scores by amounts statistically different from zero](edtech-software-null-average-test-score-effects-year-one.md) — related
 - [The four reading interventions did not improve state assessment (PSSA) scores; for fifth graders they lowered reading and mathematics scores](interventions-did-not-improve-pssa-scores.md) — related
-- [A national evaluation design was produced to assess supplemental reading comprehension programs for fifth-grade students](national-evaluation-design-supplemental-reading-comprehension-fifth-grade.md) — related
 - [Student ratings collected at the end of a term or course have small to null impact on professors' instructional skills](end-of-term-ratings-low-impact.md) — a narrower finding that bears on this claim
 - [No statistically significant effects of SEL interventions for teachers were found at follow-up assessments](sel-teacher-interventions-no-significant-follow-up-effects.md) — related

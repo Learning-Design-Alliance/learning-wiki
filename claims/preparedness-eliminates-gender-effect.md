@@ -47,7 +47,6 @@ Mixed-effects model on 10 multiple-imputation datasets (1575 observations, 315 s
 ## Related Claims
 
 - [A gender gap of ~9 points appears even on a low-stakes diagnostic assessment, contradicting prior findings that the gap disappears in low-stakes assessments](gender-gap-persists-low-stakes-diagnostic.md)
-- [High school girls and boys take largely similar math and science coursework, with girls more likely to complete biology and chemistry and boys more likely to complete physics and calculus](gender-parity-high-school-math-science-course-taking.md)
 - [Women score lower than men in high-stakes final exams across advanced undergraduate STEM courses, with mean differences of 2.5 to ~7 points on a 100-point scale](gender-gap-high-stakes-exams-advanced-stem.md) — related
 - [High-school grades did not account for the gender gap in advanced STEM courses, which the authors suggest may reflect a ceiling effect in those grades](high-school-grades-ceiling-effect-gap.md) — related
 - [In fully adjusted models, girls attain lower marks in mathematics while boys perform better in physical education](gender-effects-fully-adjusted-models.md) — related

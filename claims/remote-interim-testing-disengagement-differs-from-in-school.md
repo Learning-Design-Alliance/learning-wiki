@@ -50,7 +50,6 @@ The page's abstract reports a comparison study of disengagement on an adaptive i
 - [Student disengagement on an adaptive interim assessment gradually increased across grade level](disengagement-increased-across-grade-level-remote-testing.md) — related
 - [The grade-level disengagement pattern was not meaningfully different between remote and in-school testing](disengagement-pattern-similar-remote-versus-in-school.md) — a narrower finding that bears on this claim
 - [The assessment's engagement feature had a consistently positive impact under both in-person and remote proctoring](engagement-feature-positive-impact-both-proctoring-modes.md) — related
-- [The dashboard primarily focuses on grades 3 through 8 because remote and in-person MAP Growth results are largely comparable for grades 3 and up](grades-3-8-focus-remote-testing-comparability.md) — related
 - [A meaningful percentage of Grade 8 state summative test events showed rapid guessing, varying by subject: 5.5% in mathematics, 6.7% in ELA, and 3.5% in science](rapid-guessing-state-summative-grade8-subject-rates.md) — related
 - [Remote and in-person fall 2020 MAP Growth tests show comparable psychometric characteristics and indicators of test quality](remote-in-person-map-growth-comparability-fall-2020.md) — related
 - [Test engagement was high across all grades on fall 2020 MAP Growth tests in both administration modes](map-growth-fall-2020-high-test-engagement.md) — related

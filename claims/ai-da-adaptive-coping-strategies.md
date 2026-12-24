@@ -48,3 +48,4 @@ First resilience theme in the qualitative Results. One student said the AI "sugg
 - [EFL learners said that repeated AI hints in AI-assisted dynamic assessment made struggle feel like part of learning and helped them not give up](ai-da-constructive-struggle-perseverance.md) — related
 - [Interviewed EFL students reported that ChatGPT-mediated mind mapping helped them break down complex ideas and visualize relationships between concepts](chatgpt-mind-mapping-perceived-benefits.md) — related
 - [Strictly true, ostensibly helpful hints can significantly worsen learning, as when a patch foraging hint about first picks reliably increased regret](true-hints-can-harm-experiential-learning.md) — related
+- [IELTS candidates given interactive, learner-responsive hints (interactionist dynamic assessment) wrote more accurately afterwards than candidates given pre-scripted hints](interactionist-da-higher-ielts-writing-accuracy.md) — related

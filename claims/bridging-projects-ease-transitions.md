@@ -45,6 +45,5 @@ Finding from the systematic review's Familiarity theme, reported as the review's
 
 
 ## Related Claims
-- [Students often slip off track during transition years (6th and 9th grade) even when they previously performed well](transition-years-slipping-off-track.md) — related
 - [Successful transition from intermediate to secondary school depends on both academic preparation and social-emotional learning skills suited to a more independent environment](transition-depends-on-academic-and-sel-preparation.md) — related
 - [A UK-focused systematic review identifies six key priority areas for primary-secondary school transitions: familiarity, relationships, intrapersonal skills, pastoral support, collaboration, and families](six-priority-areas-primary-secondary-transitions-review.md) — a broader claim this one bears on

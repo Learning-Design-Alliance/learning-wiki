@@ -49,3 +49,4 @@ Cross-version observational comparison of erroneous programs: in Version 2 the r
 - [After correcting for publication bias, no evidential value remains for an effect of red color on intellectual performance](red-color-publication-bias-no-evidential-value.md) — related
 - [Control color choice, color matching, presentation medium, and presentation timing showed no moderating effects on red color effects](red-color-moderators-null.md) — related
 - [Coherence textual changes improve tenth graders' main-idea performance on a scientific text](coherence-changes-improve-main-ideas.md) — a broader claim this one bears on
+- [Homework drill on exponents set in science contexts raised middle and high school students' computation scores more than the same drill without a context](scp-higher-computational-fluency-gains-than-traditional-drill.md) — related

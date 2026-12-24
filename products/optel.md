@@ -19,7 +19,7 @@ sources:
 # OPTEL
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 OPTEL is an observation protocol for teachers of English learners, developed and implemented by the California Department of Education with support from R15CC.
@@ -30,7 +30,6 @@ OPTEL is an observation protocol for teachers of English learners, developed and
 
 ### Claims
 
-- [Statewide OPTEL webinars showed high self-reported impact on participant knowledge and perceived quality](../claims/optel-webinar-high-survey-impact.md) [+W]
 
 ## Related Products and Programmes
 

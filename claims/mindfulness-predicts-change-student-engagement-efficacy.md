@@ -45,3 +45,4 @@ Longitudinal regression analysis of 30 wait-list control educators, predicting s
 
 
 ## Related Claims
+- [Middle school educators who reported more present-centered awareness in fall rated their own teaching efficacy higher in spring, after controlling for their fall efficacy](awareness-subscales-predict-all-efficacy-domains.md) — related

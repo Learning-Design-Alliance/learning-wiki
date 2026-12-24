@@ -17,7 +17,7 @@ sources:
 # Use post-presentation survey questions adapted from Sinclair to elicit and code learners' metacognitive justifications
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 Students answered eight questions adapted from Sinclair (1999) immediately following every oral presentation, covering why they chose the topic, how it went, what problems they had, and what they would have done differently. Responses were collected after the first presentation (third week) and the final presentation (last week), piloted before administration, and coded into the three metacognitive levels. The final question, "What else would you have done differently?", permitted responses offering alternatives to be categorized as level 3.
@@ -45,7 +45,6 @@ Students answered eight questions adapted from Sinclair (1999) immediately follo
 ## Claims
 
 - [Postgraduate students in a CLIL Spanish class demonstrated greater autonomy at posttest than students in a traditional textbook class, with 40% reaching the 'largely aware' level versus 12% in the control group](../claims/clil-class-greater-autonomy-posttest.md) [+W]
-- [Level-1 ('largely unaware') answers were more frequent in the control group (40%) than the experimental group (16%), while level-2 answers were nearly equal (44% vs 48%)](../claims/level1-difference-control-vs-experimental.md) [+W]
 - [Portfolio analysis showed 85% of experimental-group students completed all portfolio parts versus 57% of control-group students](../claims/portfolio-completion-85-versus-57.md) [+W]
 - [Similar shares of students in the CLIL class (61%) and the textbook class (57%) showed evidence of reflection in their portfolio writing](../claims/portfolio-reflection-61-percent-experimental.md) [+W]
 

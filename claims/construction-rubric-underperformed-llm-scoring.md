@@ -51,3 +51,4 @@ Result from the same 5-fold cross-validation comparison on the balanced dataset.
 - [Curricular chain-of-thought prompting improves competency-classification accuracy over zero-shot, with gains concentrated in larger models, while definition-based prompting does not improve performance](curricular-cot-improves-accuracy-larger-models.md) — related
 - [LLM-based automated assessment of student code self-explanations outperforms semantic similarity methods on a balanced classification task](llm-assessment-outperforms-semantic-similarity-code-explanations.md) — related
 - [Prompt quality and detailed scoring rubrics significantly influence the accuracy and consistency of LLM-generated grades](prompt-rubric-quality-drives-llm-grading.md) — reports the opposite
+- [Rewording a language model's marking prompt changed its balanced accuracy by 1 percentage point, while redesigning the rubric lowered it by 27 points](rubric-structure-part-of-assessment-construct.md) — related

@@ -12,7 +12,7 @@ generated:
 # Think-Alouds for Online Reading Strategies
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 20 studies (8 review, 6 causal, 3 quant-synthesis, 2 theoretical, 1 associational), `q1`–`q4` · 2 of 20 report an effect size
+> **Evidence** · 5 claims (4 for, 1 mixed) · 21 studies (9 review, 6 causal, 3 quant-synthesis, 2 theoretical, 1 associational), `q1`–`q4` · 2 of 21 report an effect size
 
 ## Description
 A think-aloud for online reading is an explicit modeling activity in which the teacher verbalizes the cognitive and metacognitive decisions involved in navigating digital texts — evaluating search results, judging source credibility, deciding which links to follow, monitoring comprehension across non-linear paths, and backtracking when a path proves unproductive. By making expert decision-making audible, the strategy converts the largely invisible processes of online reading into observable, imitable moves, supporting self-regulation and building the background knowledge needed to navigate non-linear texts.

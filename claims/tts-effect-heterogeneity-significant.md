@@ -47,4 +47,3 @@ Heterogeneity analysis within the same random effects meta-analysis of 22 studie
 ## Related Claims
 - [Read-aloud interventions produce a large positive effect on phonological awareness, and repeated reading interventions outperformed dialogic reading on this outcome](read-alouds-phonological-awareness-repeated-reading-stronger.md) — related
 - [Text-to-speech and read-aloud tools have a significant positive average effect on reading comprehension for students with reading disabilities (d̄ = .35)](tts-read-aloud-positive-average-effect-reading-disabilities.md) — related
-- [Reading with synthetic speech and read-aloud tools improves reading comprehension in students with reading difficulties (weighted average effect 0.35)](tts-read-aloud-comprehension-effect-0-35.md) — related

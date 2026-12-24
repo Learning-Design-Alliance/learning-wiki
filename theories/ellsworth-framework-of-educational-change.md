@@ -13,7 +13,7 @@ generated:
 # Ellsworth's Framework of Educational Change
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 7 claims (4 for, 3 mixed) · 5 studies (2 qualitative, 1 causal, 1 review, 1 associational), `q1`–`q2` · 0 of 5 report an effect size · 7 claims rest on one study
+> **Evidence** · 8 claims (5 for, 3 mixed) · 6 studies (2 review, 2 qualitative, 1 causal, 1 associational), `q1`–`q2` · 0 of 6 report an effect size · 8 claims rest on one study
 
 ## Description
 Ellsworth surveys the research on educational change and groups it into a small set of perspectives, or "models", each represented by one author or group. Following Rogers's observation that change is a special case of communication, Ellsworth arranges them into one framework. A **change agent** wishes to communicate an **innovation** to an **intended adopter**. This is done through a **change process**, which opens a channel through the **change environment**. The environment also contains **resistance**, which can disrupt the process or distort how the innovation appears to the adopter. Each model addresses one part of that picture:
@@ -55,6 +55,7 @@ Its concluding argument is systemic. A single innovation foreign to the rest of 
 - [Student dyads given planning software enacted changed practices not intended by designers or facilitators](../claims/planning-software-enactment-practices-changed-unintended.md) [~W]
 - [Students at the same university interpreted and responded to GenAI policy in markedly different ways, from embracing adoption to principled resistance](../claims/divergent-student-responses-genai-policy.md) [+W]
 - [Two-way, genuine district-teacher communication is associated with more effective TPE implementation](../claims/two-way-communication-supports-tpe-implementation.md) [+W]
+- [Teachers adopting communicative English curricula reported difficulty when colleagues, students or administrators did not support the change and when materials were lacking or classes were large](../claims/meso-lack-support-infrastructure-hinders-implementation.md) [+W]
 
 ## The evidence by question
 

@@ -50,4 +50,3 @@ Authors' interpretive argument about scope limits, not a tested result: the know
 - [Pre- and post-test score gains show no significant difference between online and offline learning](pre-post-gains-no-significant-difference.md)
 - [Multiple-choice question scores may not fully represent medical students' overall performance](mcq-scores-limited-assessment-scope.md) — related
 - [Interactive online learning designs with rich feedback, matched task difficulty and case-based strategies may explain larger online learning effects](interactive-design-drives-online-advantage.md) — related
-- [Multiple-choice state tests are prone to ceiling and floor effects and do not measure higher-order skills well](multiple-choice-state-tests-limits-high-low-performers.md) — related

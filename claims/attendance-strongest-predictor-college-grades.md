@@ -45,5 +45,4 @@ The article reports this meta-analytic finding, citing Credé and colleagues, in
 
 
 ## Related Claims
-- [Attendance and effort, more than test scores or demographics, drive course grades, GPA, course failure, graduation, and college readiness](attendance-effort-drive-grades-graduation.md) — related
 - [Metacognitive self-regulation is positively associated with college course grades and GPA](metacognitive-self-regulation-grades-gpa-association.md) — related

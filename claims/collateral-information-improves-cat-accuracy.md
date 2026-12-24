@@ -48,6 +48,4 @@ Monte Carlo simulation (10,000 generated response datasets per session) using ca
 ## Related Claims
 - [Without content balancing or exposure control, nine 5-item Chain-CAT administrations match pre-post accuracy with fewer total items](chain-cat-five-item-comparable-prepost-unconstrained.md) — related
 - [With content balancing and item exposure control imposed, 5-item Chain-CAT is less efficient than the pre-post method](chain-cat-five-item-worse-with-constraints.md) — related
-- [Joint IRT models including collateral information (raw score, gender, ethnicity) fit better than item-only base models for both tests](collateral-information-improves-joint-model-fit.md) — related
 - [Adding collateral information has little effect on ability and item parameter estimates but more effect on speed parameter estimates](ci-effects-small-on-ability-item-larger-on-speed.md) — related
-- [Scores from a different subject test can serve as collateral information: mathematics scores can improve reading item parameter estimation and vice versa](cross-test-scores-as-collateral-information.md) — related

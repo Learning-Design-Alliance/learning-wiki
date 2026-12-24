@@ -50,3 +50,4 @@ Descriptive pretest-posttest standardized mean differences for the 402 students 
 - [Remedial reading programs show effects around 0.49 for struggling readers and 0.54 for more severe difficulties](remedial-reading-programs-effectful-struggling-readers.md) — reports the opposite
 - [Only one of 38 severely struggling middle school readers met a standard-score benchmark of 93 for adequate response to intervention after the study](benchmark-93-adequate-response-met-by-one-student.md) — related
 - [STARI improved word recognition, morphological awareness, and efficiency of basic reading comprehension among struggling adolescent readers](stari-itt-gains-word-recognition-morphology-efficiency.md) — related
+- [A year of STARI, a supplementary reading programme for struggling middle school readers, made no reliable difference to scenario-based reading comprehension in a randomised trial (d = .11, p = .057)](stari-itt-improves-gisa-comprehension.md) — related

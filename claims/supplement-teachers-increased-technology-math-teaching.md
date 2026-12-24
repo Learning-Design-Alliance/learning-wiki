@@ -45,3 +45,4 @@ Teacher survey pre/post data (Table 4) show large pre-to-post increases in both 
 Problems in the article itself, found on checking this page against it: The article's text and Table 4 disagree on teachers' use of technology: the text reports a significantly greater increase in the supplement condition for shapes, numeracy and patterns, while the table shows larger rises for numerals and patterns with technology alone.
 
 ## Related Claims
+- [Preschoolers whose teachers used a structured PBS KIDS media-based mathematics supplement scored slightly higher on a test of the supplement's content than those whose teachers got the same technology without the curriculum, and than those taught as usual](transmedia-math-supplement-sba-beats-technology-media.md) — related

@@ -45,5 +45,4 @@ Exploratory heterogeneity analysis of treatment-by-class-size interactions with 
 
 
 ## Related Claims
-- [Strict class size caps raise per-student staffing costs as enrollment shrinks—a worked example shows a 44 percent cost increase when 1st grade enrollment falls from 75 to 52 students](class-size-caps-raise-costs-enrollment-decline.md) — related
 - [The similarity intervention produced no detectable effects on college instructor-student relationships, course grades, objectively graded final exams, or persistence](similarity-intervention-null-on-isr-grades-exams-persistence.md) — related

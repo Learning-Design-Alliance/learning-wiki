@@ -63,5 +63,4 @@ Wilcoxon signed-rank test on pre-to-post overall scores within the experimental 
 
 ## Related Claims
 - [Seventh-graders' advantage after an inquiry-based tea-heritage package was uneven across seven cognitive levels, smaller but significant at analysis (r = 0.403) and evaluation (r = 0.387)](ibl-gains-uneven-hierarchical-distribution.md) — a narrower finding that bears on this claim
-- [Experiential learning-based Mathematics teaching material improves fifth-graders' Mathematics cognitive ability more than conventional teaching material](experiential-material-improves-math-cognitive-ability.md) — related
 - [Seventh graders taught with a context-based instructional design scored higher on a post-test of ecosystem, biodiversity and environmental issues than those taught with the existing curriculum, after adjusting for prior readiness](context-based-ecosystem-design-higher-achievement.md) — related

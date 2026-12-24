@@ -13,7 +13,7 @@ generated:
 # Coaching
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 36 claims (21 for, 11 mixed, 4 against) · 43 studies (15 causal, 11 review, 5 quant-synthesis, 4 design, 3 associational, 3 qualitative, 2 theoretical), `q1`–`q4` · 7 of 43 report an effect size · 26 claims rest on one study
+> **Evidence** · 35 claims (21 for, 10 mixed, 4 against) · 42 studies (15 causal, 11 review, 5 quant-synthesis, 3 associational, 3 qualitative, 3 design, 2 theoretical), `q1`–`q4` · 7 of 42 report an effect size · 25 claims rest on one study
 
 ## Description
 Coaching is the provision of individualized support and guidance while learners actively perform a task. The coach observes performance, diagnoses gaps between current and target performance, and intervenes with hints, questions, modeling, or [Feedback](feedback.md) calibrated to what the learner needs at that moment. Unlike one-time instruction, coaching is sustained and adaptive — support rises and falls with learner performance.
@@ -54,7 +54,6 @@ Coaching accelerates skill development by keeping learners in a productive strug
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Adaptive AI feedback provides tailored scaffolding and AI simulates authentic interaction scenarios (Contextual Affordance Pathway)](../claims/ai-contextual-affordances-scaffolding-simulation.md) [+M]
-- [Long Beach schools with assigned math coaches showed markedly and disproportionately rising CAASPP scores, though causation could not be tied to coaching](../claims/long-beach-coach-assigned-schools-caaspp-rose.md) [~W]
 - [Students bound their reliance on AI feedback and advocate a hybrid model assigning AI broad language concerns and instructors individualized relational guidance](../claims/bounded-reliance-hybrid-feedback-preference.md) [+W]
 - [Coached teachers report more frequent impactful technology use practices developing student skills](../claims/coaching-increases-impactful-technology-use-practices.md) [+W]
 - [Generative AI-generated hints can be as effective as human-generated hints for mathematics performance, but ensuring accuracy requires validation procedures that discard a substantial share of generated hints](../claims/genai-hints-effective-but-require-validation.md) [~W]

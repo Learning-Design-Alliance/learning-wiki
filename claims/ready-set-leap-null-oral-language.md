@@ -51,7 +51,7 @@ Findings from two RCTs in the oral language domain. The appendix table prints a 
 ## Related Claims
 - [Ready, Set, Leap!® shows no discernible effects on oral language, print knowledge, phonological processing, early reading/writing, or math in preschoolers](ready-set-leap-no-discernible-effects-preschool.md) — a broader claim this one bears on
 - [Ready, Set, Leap!® has no significant effect on preschool early reading/writing (effect size 0.09)](ready-set-leap-null-early-reading-writing.md) — related
-- [Ready, Set, Leap!® effects do not persist to kindergarten follow-up on oral language, print knowledge, or math measures](ready-set-leap-null-kindergarten-followup.md) — related
+- [No reliable difference was detected between Ready, Set, Leap!® and comparison children on oral language, print knowledge, or math measures at kindergarten follow-up](ready-set-leap-null-kindergarten-followup.md) — related
 - [Ready, Set, Leap!® shows no significant effect on preschool math; the study authors' negative finding was not significant in WWC calculations](ready-set-leap-null-math.md) — related
 - [Ready, Set, Leap!® has no significant effect on preschool print knowledge (domain average effect size 0.06)](ready-set-leap-null-print-knowledge.md) — related
 - [Ready, Set, Leap!® has no significant effect on preschool phonological processing (domain average effect size 0.06)](ready-set-leap-null-phonological-processing.md) — related

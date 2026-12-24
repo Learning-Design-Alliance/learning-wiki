@@ -68,3 +68,4 @@ Null comparison within the same annotation study: for GPT-5.2 and GPT-4o under h
 - [Few-shot prompting produced minimal change in relative model rankings, with Llama showing marked improvement](few-shot-prompting-minimal-ranking-change.md) — related
 - [K-means clustering found inconsistent relationships between attention/engagement levels and score improvement, with lower attention or engagement sometimes associated with larger gains](kmeans-attention-engagement-improvement-inconsistent.md) — related
 - [Chain-of-thought prompting is significantly negatively associated with LLM–human agreement on TOEFL11 (β = −0.091)](cot-prompting-lower-llm-agreement-toefl11.md) — related
+- [Adding a persona, author names, a definition or instructions to a zero-shot prompt made no reliable overall difference to how well language models' essay coding correlated with human coding](prompt-type-minimal-impact-llm-coding.md) — related

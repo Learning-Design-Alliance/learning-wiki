@@ -51,5 +51,4 @@ Hierarchical linear modeling results (Table IV) using listwise deletion show a n
 - [Within both lab conditions, scores rose from pre-test to post-test on all five constructs, with the largest Cohen's d for self-efficacy (d > 0.8)](prepost-gains-all-constructs-both-labs.md) — related
 - [PLIC scores show no statistically significant pre- to post-instruction gains for students in FY, BFY, or graduate labs overall](no-significant-plic-gains-following-instruction.md) — related
 - [Students show a small statistically significant pre-to-post gain on the PLIC in matched samples](plic-small-prepost-gain.md) — related
-- [The authors’ prior study found no differences in lab performance metrics between SALT and PEPPER](salt-pepper-no-performance-difference.md) — related
 - [No statistically significant difference between SALT and PEPPER in the share of memos coded Felt like a scientist](felt-like-scientist-no-condition-difference.md) — reports the opposite

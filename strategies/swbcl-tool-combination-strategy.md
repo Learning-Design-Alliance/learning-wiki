@@ -17,7 +17,7 @@ sources:
 # Combine social web tools enabling social presence, teacher interaction and enjoyable collaboration to foster active learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (1 review, 1 associational), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends promoting active collaborative learning "using tools that allow for an appropriate social presence", combining tools enabling a wide range of activities from collaborative wiki writing to simultaneous conversations via forums and Skype. Teachers should use these tools to interact with students, provide guidance and technical support, and design fun, attractive study situations while clearly establishing rules of operation and evaluation.
@@ -44,7 +44,6 @@ The article recommends promoting active collaborative learning "using tools that
 - [Emotional engagement positively influences active learning and mediates the effects of interactions and social presence](../claims/emotional-engagement-mediation-active-learning.md) [+M]
 - [Teacher-student interaction positively influences active learning directly and via emotional engagement](../claims/teacher-student-interaction-active-learning.md) [+M]
 - [Student-student interaction does not directly affect active learning but works indirectly through emotional engagement](../claims/student-student-interaction-indirect-active-learning.md) [+M]
-- [Positive learning communities and collaborative social interaction drive learning](../claims/social-connection-and-collaboration-drive-learning.md) [+M]
 
 ## Related Strategies
 

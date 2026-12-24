@@ -52,4 +52,3 @@ Authors' synthesis of the engineering education and formative assessment literat
 - [In a large calculus lecture, using InkSurvey to reveal and repair a misconception left 1 of 87 students making the mistake on a later exam versus 12 of 103 in a comparable section without InkSurvey](inksurvey-triple-integral-misconception-repair.md) — related
 - [Real-time display of open-format student responses in calculus revealed a constant-bounds misconception that dropped after immediate class discussion](inksurvey-realtime-misconception-repair-calculus.md) — related
 - [Weekly training discussions of sample student work improved student success and feedback quality in prior calculus studies of PAR](sample-work-training-improved-calculus-outcomes.md) — related
-- [A pilot deployment of Edhivo supported high-frequency formative pre/post assessments across a full semester with a 36-student cohort](edhivo-pilot-high-frequency-formative-assessment.md) — related

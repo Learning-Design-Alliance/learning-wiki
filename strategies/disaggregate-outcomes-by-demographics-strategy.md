@@ -17,7 +17,7 @@ sources:
 # Disaggregate student outcome data by demographic variables when evaluating educational interventions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (1 qualitative, 1 design, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article argues that "The disaggregation of student data is an important practice in evaluating educational interventions, including active learning," because aggregate course-level effects can hide who benefits. It recommends examining outcomes at the student level disaggregated by demographic variables, and calls for future work with "stronger controls, deeper disaggregation, and more robust replication" across different undergraduate TBL contexts, plus investigation of outcomes such as motivation, engagement, and self-efficacy.
@@ -40,7 +40,6 @@ The article argues that "The disaggregation of student data is an important prac
 ## Claims
 
 - [Leaders caution that disaggregating data by student demographics is only the beginning of using continuous improvement for equity, not its entirety](../claims/data-disaggregation-beginning-not-entirety.md) [+W]
-- [Disaggregating by race and income can show aggregate subgroup gaps largely reflect differing subgroup compositions (hypothetical example)](../claims/intersectional-disaggregation-closes-aggregate-gaps-hypothetical.md) [+W]
 - [Launching RPP work with disaggregated student data highlighted equity issues without assigning blame](../claims/student-data-first-launch-highlighted-equity-without-blame.md) [+W]
 
 ## Related Strategies

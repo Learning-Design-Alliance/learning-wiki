@@ -17,7 +17,7 @@ sources:
 # Chicago Annenberg classroom assignment collection and scoring system
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 7 claims (7 for) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 7 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
 
 ## Description
 Teachers in grades three, six, and eight submitted typical and challenging writing and mathematics assignments; teacher raters scored them against rubrics for construction of knowledge, written communication, and connection to students’ lives, with many-facet Rasch adjustment onto a ten-point scale. In 1997 the analysis examined "a total of 349 assignments from 74 teachers," rising to 953 assignments in 1998 and 715 in 1999.
@@ -40,7 +40,6 @@ Teachers in grades three, six, and eight submitted typical and challenging writi
 ## Claims
 
 - [The intellectual quality of classroom assignments in Annenberg Challenge schools improved between 1997 and 1999, though some 1999 averages were lower than 1998](../claims/annenberg-assignment-quality-improved-1997-1999.md) [+W]
-- [A 1998 baseline study found typical Chicago assignments were mostly rudimentary basic-skills exercises, but most students completed the more demanding tasks they were given](../claims/baseline-assignments-rudimentary-but-students-completed-demanding-tasks.md) [+W]
 - [Assignments teachers designated as challenging tended to score higher on intellectual quality than typical assignments](../claims/challenging-assignments-score-higher-than-typical.md) [+W]
 - [More than 80 percent of sixth and eighth grade mathematics assignments in 1999 provided only minimal or no intellectual challenge](../claims/math-assignments-remained-low-challenge-1999.md) [+W]
 - [Writing assignments in 1999 showed more intellectual challenge than mathematics, with 48 to 64 percent reaching moderate or extensive challenge depending on grade](../claims/writing-assignments-more-challenge-than-math-1999.md) [+W]

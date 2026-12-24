@@ -45,3 +45,5 @@ Aggregating responses to the item that asked if the activity felt like work, pla
 
 
 ## Related Claims
+- [Among engineering students using a driving game for coursework, those who often played digital games in their own time reported lower engagement and intrinsic motivation than those who played less](playing-digital-games-often-lower-engagement-edutorcs.md) — related
+- [Engineering students reported higher engagement and intrinsic motivation and less negative feeling when coursework used a driving game, both against the previous non-game cohort and against their own non-game coursework](students-significantly-more-engaged-game-based-homework-labwork.md) — related

@@ -51,7 +51,6 @@ Views from teacher interviews, focus groups, surveys and lesson observations in 
 
 ## Related Claims
 - [Implementation data show teachers shifted independent practice toward in-class ASSISTments assignments, a change the study links to more equitable access for rural students with limited home connectivity](assistments-classwork-shift-rural-equity.md) — related
-- [Roughly 30% of U.S. k-12 students lacked high-speed internet or adequate devices for digital learning at home before the pandemic, with disparities by income and race](thirty-percent-students-lacked-internet-or-devices-2018.md) — related
 - [Roughly 30 percent of U.S. students (15 to 16 million) lacked adequate internet or device access in late 2020, with rural, Native American, Black, and Latino students disproportionately affected](homework-gap-scale-2020.md) — related
 - [Lesson observations indicated MathsFlip was delivered well, with class behaviour reflecting key components of a flipped learning approach](mathsflip-fidelity-observations-hots.md) — related
 - [The MathsFlip process evaluation identified ongoing technical and professional support for teachers and ample mathematics resources as the two elements that signalled likely successful implementation](mathsflip-implementation-support-resources.md) — related

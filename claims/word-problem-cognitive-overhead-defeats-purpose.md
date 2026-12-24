@@ -68,4 +68,3 @@ Theoretical argument continuing the cognitive-overhead analysis: routine, repeti
 - [Visual fraction models are limited as a main instructional approach: human vision restricts them to small integers, they are mathematically wrong in some aspects, and they have been obsolete as a main approach for centuries](visual-fraction-models-limited.md) — related
 - [Students in college physics courses perform poorly on conceptual questions while sometimes solving difficult multiple-step quantitative problems better](conceptual-questions-poor-quantitative-better.md) — related
 - [Students often bypass articulating assumptions when a ready-made mathematical model is available](assumptions-bypassed-with-ready-mathematical-model.md) — related
-- [Traditionally taught students erred far more than REACT students on the visual representation indicator of making an image of a real-world situation](traditional-learning-visual-representation-error-1b.md) — related

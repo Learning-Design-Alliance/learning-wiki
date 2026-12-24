@@ -47,3 +47,4 @@ Observational analysis of CSSS data disaggregated by staff role (Exhibit 5); the
 ## Related Claims
 - [African American secondary school staff perceived their schools' instructional equity less positively than staff of other races/ethnicities](african-american-staff-least-positive-instructional-equity-perceptions.md) — related
 - [Fewer than half of secondary staff strongly agreed that their schools foster instructional equity (46%) or respect for diversity (45%)](fewer-than-half-staff-strongly-agree-equity-diversity.md) — related
+- [School staff's knowledge of their role in a new special education model was linked more strongly to serving on a building team (beta=.555) than to hours of training (beta=.116)](role-awareness-attributable-to-team-membership.md) — related

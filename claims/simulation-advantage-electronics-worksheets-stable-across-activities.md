@@ -48,3 +48,4 @@ Repeated-measures ANOVA on students with all three worksheets: "The interaction 
 ## Related Claims
 - [Teacher Operated Circuit Simulation Practical Worksheet Scores Higher](teacher-operated-circuit-simulation-practical-worksheet-scores-higher.md)
 - [Eighth graders whose teacher demonstrated circuits in a simulator during hands-on electronics work scored higher on the final test than matched classes taught without it](teacher-operated-circuit-simulation-hands-on-electronics-posttest-higher.md) — related
+- [Eighth graders in two schools whose circuit lessons combined questioning, experiments, demonstrations and discussion under the Herrmann Whole Brain method scored higher on a circuits concept test than students in two conventionally taught schools](hwbtm-outperforms-conventional-electric-circuits.md) — related

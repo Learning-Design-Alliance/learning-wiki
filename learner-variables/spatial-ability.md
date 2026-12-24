@@ -13,7 +13,7 @@ generated:
 # Spatial Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 191 claims (130 show a difference, 35 mixed, 26 no difference) · 119 studies (61 causal, 30 associational, 14 review, 9 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 36 of 119 report an effect size · 189 claims rest on one study
+> **Evidence** · 194 claims (131 show a difference, 36 mixed, 27 no difference) · 122 studies (62 causal, 31 associational, 14 review, 10 quant-synthesis, 2 qualitative, 2 theoretical, 1 design), `q1`–`q4` · 37 of 122 report an effect size · 192 claims rest on one study
 
 ## Description
 Spatial ability covers mental rotation, visualising objects from other viewpoints, holding visual-spatial information in memory and reasoning about the relations among shapes. It is measured with timed tasks (mental rotation, paper folding, embedded figures). It correlates moderately with mathematics and science achievement and is strongly associated with entry into and success in STEM fields, and training studies show it can be improved. It overlaps with [general cognitive ability](general-cognitive-ability.md) and with visual-spatial [working memory](working-memory.md).
@@ -227,6 +227,9 @@ Spatial ability covers mental rotation, visualising objects from other viewpoint
 - [Memory for a virtual environment correlates with visuospatial working memory but not with how immersed people felt](../claims/visuospatial-working-memory-not-immersion-correlates-with-memory-for-virtual-environments.md) [+M] — learners who differ on it differ in outcomes
 - [Online origami lessons did not significantly change elementary students' spatial visualization, spatial attention, mental rotation or spatial transformation scores](../claims/online-origami-lessons-no-effect-spatial-skill-tests-elementary.md) [-M] — measured as an outcome of the instruction studied
 - [Spatial visualization and geometry scores rose from pre-test to post-test after a 12-week classroom origami program, while arithmetic did not, in one group with no comparison group](../claims/classroom-origami-lessons-pre-post-gains-spatial-visualization-geometry-not-arithmetic.md) [+M] — measured as an outcome of the instruction studied
+- [Across 20 published comparisons, animations averaged better learning outcomes than non-animated materials for both high and low spatial ability learners, though no confidence intervals or tests were reported](../claims/animations-effective-both-spatial-ability-groups.md) [-W] — an instructional effect differs with it
+- [One session of mental rotation practice raised 6- to 8-year-olds' scores on the practised kind of rotation task, but no reliable difference was detected on a broader spatial relations test](../claims/no-transfer-spatial-relations-pma.md) [~W] — measured as an outcome of the instruction studied
+- [Seventh-graders' prior knowledge of the 50 states was more strongly associated with their scores in a map game than their state-test spatial-reasoning scores were](../claims/baseline-pretest-predicts-game-performance-better-than-cmt.md) [+W] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

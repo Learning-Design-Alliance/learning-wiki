@@ -25,7 +25,7 @@ The Electric Company Summer Learning Program is a Sesame Workshop transmedia sum
 ### Claims
 - [Students in the TEC Summer Learning Program showed a 41% pre-to-post gain in mathematics vocabulary](../claims/tec-summer-41-percent-math-vocabulary-gain.md) [+M]
 - [Students in the TEC Summer Learning Program showed a 20% pre-to-post gain in numeracy skills](../claims/tec-summer-20-percent-numeracy-gain.md) [+M]
-- [Students in the TEC Summer Learning Program showed a 17% pre-to-post gain in phonics skills](../claims/tec-summer-17-percent-phonics-gain.md) [+M]
+- [Students in the TEC Summer Learning Program showed a 17% pre-to-post gain on two phonics items (1.04 to 1.22 correct)](../claims/tec-summer-17-percent-phonics-gain.md) [+M]
 
 ## Related Products and Programmes
 -

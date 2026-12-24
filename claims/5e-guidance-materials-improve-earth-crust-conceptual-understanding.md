@@ -51,3 +51,4 @@ Quasi-experimental pre-test-post-test study with a control group; 40 5th-grade s
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [Guidance during initial problem solving does not translate into better learning from subsequent instruction](initial-guidance-does-not-improve-learning-from-instruction.md) — related
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
+- [Inquiry tasks sampled from a widely used US Earth science textbook never asked students to pose their own research question or develop complex controls](holt-earth-science-missing-authentic-inquiry-features.md) — related

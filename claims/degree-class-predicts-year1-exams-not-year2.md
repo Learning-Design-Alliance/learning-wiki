@@ -47,4 +47,3 @@ Degree class significantly predicted exam 1 marks (B = 0.41, p = .001) and exam 
 ## Related Claims
 - [A-level points independently predict exam marks on all four exams during clinical psychology training](a-level-points-predict-clinical-psychology-training-exams.md) — related
 - [All UKCAT scale and total scores significantly predict theory-based exam performance throughout all 5 years of medical school, with small coefficients of roughly 0.1 to 0.2](ukcat-predicts-theory-exams-all-five-years.md) — related
-- [Course grades and GPA predict high school and college outcomes better than standardized test scores or coursework](grades-better-predictor-than-test-scores.md) — a broader claim this one bears on

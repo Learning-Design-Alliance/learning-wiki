@@ -46,4 +46,4 @@ Authors' observational analysis of the Course on physics laboratory in the new h
 
 ## Related Claims
 - [Teachers rate principal instructional leadership highly even in many bottom-quartile schools](principal-instructional-leadership-ratings-distribution.md) — related
-- [Joint problem solving distinguishes top- from bottom-quartile Chicago high schools: half of top-quartile teachers describe strong processes plus 13 percent very strong, while bottom-quartile teachers most often describe weak processes (46 percent)](joint-problem-solving-quartile-contrast-1997.md) — related
+- [In top-quartile Chicago high schools on a 1997 joint problem solving scale, half of teachers described strong processes and 13 percent very strong, while bottom-quartile teachers most often described weak ones (46 percent)](joint-problem-solving-quartile-contrast-1997.md) — related

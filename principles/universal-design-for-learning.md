@@ -35,7 +35,7 @@ sources:
 # Universal Design For Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 28 claims (19 for, 9 mixed) · 48 studies (16 review, 14 causal, 6 quant-synthesis, 4 qualitative, 4 theoretical, 3 design, 1 associational), `q1`–`q4` · 8 of 48 report an effect size · 19 claims rest on one study
+> **Evidence** · 31 claims (21 for, 10 mixed) · 50 studies (17 review, 15 causal, 6 quant-synthesis, 4 qualitative, 4 theoretical, 3 design, 1 associational), `q1`–`q4` · 8 of 50 report an effect size · 22 claims rest on one study
 
 ## Conditional relationship
 
@@ -161,6 +161,9 @@ The expectation should weaken if comparisons of a design with several routes aga
 - [After a professional development course, educators described UDL less as a static framework and more as a way of thinking built on moment-to-moment responsiveness to students' access needs](../claims/udl-reconceived-moment-to-moment-responsiveness.md) [~W]
 - [Support for learners who reason with external representations must be flexible enough to accommodate wide individual differences in representational knowledge](../claims/flexible-support-individual-differences-er.md) [+W]
 - [Learners used all the UDL-guided elements of a web-based chemistry platform and tended to keep to their first choice of text or video and of tasks with or without help](../claims/udl-elements-used-voluntarily.md) [+W]
+- [Students whose teachers chose to use the Three Block Model of UDL were observed actively engaged for more of lesson time than students of teachers who did not](../claims/udl-increases-active-engagement-doubles-active-time.md) [~W]
+- [Students in classes using UDL instructional practices without a community-building programme reported slightly more inclusiveness and autonomy than comparison students, with no reliable difference in classroom or school climate](../claims/udl-instruction-alone-raises-inclusivity-autonomy-not-climate.md) [+W]
+- [Students whose teachers chose to use the Three Block Model of UDL were observed interacting with peers more than students in comparison classes](../claims/udl-increases-peer-and-adult-interaction.md) [+W]
 
 ## Related Principles
 - [Multimodal Instruction](multimodal-instruction.md) — holds the conditional model for coordinated modes and alternative modes where one is inaccessible.

@@ -45,4 +45,3 @@ Two-year cohort trend analysis of math course-taking among high school eligible 
 
 
 ## Related Claims
-- [Chicago's Algebra Initiative raised the 8th-grade algebra pass rate from 4% in 2002 to about 20% by 2017 and closed two-thirds of the NAEP gap](cps-algebra-initiative-gains.md) — related

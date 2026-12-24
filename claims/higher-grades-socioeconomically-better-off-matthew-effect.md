@@ -49,7 +49,6 @@ Descriptive comparison of socioeconomic status between children reporting top gr
 
 ## Related Claims
 - [School test score averages are strongly related to the income of the families a school serves](school-test-scores-strongly-related-to-family-income.md) — related
-- [Low-income children's test scores drop relative to higher-income peers during the summer months](low-income-summer-test-score-drop.md) — related
 - [Non-symbolic addition performance does not differ by socioeconomic status, though wealthier children score higher on mathematics achievement tests](no-ses-difference-nonsymbolic-addition.md) — related
 - [Economically disadvantaged, English learner, special education, Black, and Hispanic students were more likely than peers to be ever below benchmark](student-group-early-literacy-disparities.md) — related
 - [Parental education, income-to-needs ratio, and neighborhood deprivation each predict self-reported school grades in the ABCD sample at both follow-up timepoints, with larger effects for parental education and income than for neighborhood deprivation](ses-indices-predict-self-reported-grades-abcd.md) — possibly the same claim (merge candidate)

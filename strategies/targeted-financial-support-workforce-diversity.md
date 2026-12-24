@@ -17,7 +17,7 @@ sources:
 # Financial support programs improve workforce diversity most when specifically targeted to underrepresented minoritized entrants
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 4 studies (1 review, 1 associational, 1 qualitative, 1 theoretical), `q2` · 0 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 3 studies (1 associational, 1 qualitative, 1 theoretical), `q2` · 0 of 3 report an effect size · 3 claims rest on one study
 
 ## Description
 Loan repayment and service-contingent scholarship programs reduce financial barriers to health professional education, which disproportionately affect underrepresented minority students. The article reports that "loan repayment programs for early‐career health professionals are most impactful for improving workforce diversity and representativeness if they are specifically targeted to underrepresented minoritized entrants," and similarly that scholarship programs are most impactful when designed to specifically appeal to and reach underrepresented minoritized students.
@@ -38,7 +38,6 @@ Loan repayment and service-contingent scholarship programs reduce financial barr
 
 ## Claims
 
-- [Service scholarship and loan forgiveness programs effectively recruit and retain high-quality professionals when they cover a significant portion of tuition or living costs](../claims/service-scholarships-recruit-retain-when-generous.md) [+M]
 - [Golden State Teacher Grant recipients reported the scholarship made teaching financially feasible and led them to plan longer stays in high-need schools](../claims/gstg-made-teaching-financially-feasible.md) [+W]
 - [Participation in NIH loan repayment programs is associated with longer stays at the NIH and in research careers](../claims/loan-repayment-participation-longer-research-stays.md) [+W]
 - [Funding to expand residency and training capacity improves workforce diversity only when it stipulates cohort diversity requirements](../claims/training-capacity-funding-diversity-requirements.md) [~W]

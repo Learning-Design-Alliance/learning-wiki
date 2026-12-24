@@ -17,7 +17,7 @@ sources:
 # Comparative usability evaluation design: 15 traditional and 15 crowdsourced testers on three LMS platforms, OBS recording, Molich and Dumas coding, Mann-Whitney U analysis
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article describes an experimental research design comparing two usability-evaluation methods on prominent global LMS platforms (Google Classroom, Canvas, and Edredo). Sessions were recorded and coded, then compared statistically. As printed: "An experimental research design involved 15 traditional and 15 crowdsourced testers who performed identical tasks. Sessions were recorded via OBS software and analyzed using the Molich and Dumas coding scheme," with the Mann-Whitney U test used for effectiveness, efficiency, and cost-effectiveness comparisons.
@@ -41,9 +41,6 @@ The article describes an experimental research design comparing two usability-ev
 - evaluating usability and user experience of learning management systems
 
 ### Claims
-- [Lms Usability Issues 170 Traditional 140 Crowdsourced](../claims/lms-usability-issues-170-traditional-140-crowdsourced.md) [+M]
-- [Key Issue Detection Parity Traditional Crowdsourced](../claims/key-issue-detection-parity-traditional-crowdsourced.md) [+M]
-- [Crowdsourced Testing 6 4X Cost Reduction](../claims/crowdsourced-testing-6-4x-cost-reduction.md) [+M]
 - Session Time Comparable Traditional Crowdsourced [+M]
 
 ## Sequence

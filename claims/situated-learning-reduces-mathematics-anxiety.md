@@ -51,5 +51,4 @@ Non-equivalent control group quasi-experiment with 99 seventh graders (49 experi
 - [Effortful control shows no significant relationship with mathematics anxiety in grade VII students](effortful-control-not-related-mathematics-anxiety.md) — related
 - [No interaction between treatment and effortful control on mathematics anxiety](no-treatment-effortful-control-interaction-math-anxiety.md) — related
 - [Eighth-standard students taught mathematics through cooperative learning achieved higher gain scores than control-group students taught by lecture method](cooperative-learning-higher-math-gain-scores-eighth-standard.md) — related
-- [Experiential learning-based Mathematics teaching material improves fifth-graders' Mathematics cognitive ability more than conventional teaching material](experiential-material-improves-math-cognitive-ability.md) — related
 - [Eighth graders' mathematics learning attitude scores were significantly higher in the experimental group at post-test than at pre-test following realistic context instruction](realistic-context-instruction-improved-math-attitude.md) — related

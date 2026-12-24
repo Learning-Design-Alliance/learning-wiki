@@ -19,7 +19,7 @@ sources:
 # Adaptive Through-Year Assessment (ATYA)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 mixed) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 NWEA's proposed through-year adaptive assessment system designed to measure both grade-level standards proficiency and academic growth while replacing an end-of-year state summative assessment.
@@ -29,10 +29,6 @@ NWEA's proposed through-year adaptive assessment system designed to measure both
 - **Adaptive Through-Year Assessment (ATYA) system proposed by NWEA**: The ATYA is NWEA's proposed through-year assessment system designed to replace the end-of-year state summative while measuring both grade-level standards proficiency and academic growth. The review states "The interim tests will adapt within grade to accurately assess every student against grade-level expectations, as well as above and below grade level as needed," using a state-specific vertical scale linked to the Rasch Unit (RIT) scale. It is designed to address challenges inherent to non-adaptive TCSAs. (Garron Gianopulos (2019))
 
 ### Claims
-- [Distributed blueprints with differing district pacing guides risk testing students on content they had no opportunity to learn](../claims/distributed-blueprint-otl-pacing-guide-challenge.md) [~W]
-- [The TCSA literature is sparse, with very few empirical or quantitative studies of the models' measurement properties](../claims/tcsa-literature-sparse-few-quantitative-studies.md) [~W]
-- [Simple addition of through-course results is appropriate only when learning is bounded to each testing period](../claims/wise-simple-addition-appropriate-bounded-learning.md) [~W]
-- [Wise's simulation under continuous learning recommended projection-based weighted averages for aggregating interim scores](../claims/wise-weighted-averages-projection-continuous-learning.md) [~W]
 
 ## Related Products and Programmes
 -
@@ -66,10 +62,6 @@ The ATYA is NWEA's proposed through-year assessment system designed to replace t
 
 ## Claims
 
-- [Distributed blueprints with differing district pacing guides risk testing students on content they had no opportunity to learn](../claims/distributed-blueprint-otl-pacing-guide-challenge.md) [~W]
-- [The TCSA literature is sparse, with very few empirical or quantitative studies of the models' measurement properties](../claims/tcsa-literature-sparse-few-quantitative-studies.md) [~W]
-- [Simple addition of through-course results is appropriate only when learning is bounded to each testing period](../claims/wise-simple-addition-appropriate-bounded-learning.md) [~W]
-- [Wise's simulation under continuous learning recommended projection-based weighted averages for aggregating interim scores](../claims/wise-weighted-averages-projection-continuous-learning.md) [~W]
 
 ## Related Elements
 

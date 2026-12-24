@@ -17,7 +17,7 @@ sources:
 # Recruit the rural teaching profession through state subsidies, supported by survey evidence and arguments from other professions' recruiting methods
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (1 review, 1 associational, 1 qualitative), `q2` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 associational, 1 qualitative), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The notice reports that Hertzog's monograph, having documented rural teaching conditions, "proposes plans for recruiting the profession through state subsidies." The strategy is to attract teachers into rural schools through state-funded subsidies, with the proposal backed by supporting data and by arguments drawn from how other professions recruit their members. The recommendation belongs to the monograph as characterized by the notice.
@@ -39,7 +39,6 @@ The notice reports that Hertzog's monograph, having documented rural teaching co
 
 ## Claims
 
-- [Service scholarship and loan forgiveness programs effectively recruit and retain high-quality professionals when they cover a significant portion of tuition or living costs](../claims/service-scholarships-recruit-retain-when-generous.md) [+W]
 - [Golden State Teacher Grant recipients reported the scholarship made teaching financially feasible and led them to plan longer stays in high-need schools](../claims/gstg-made-teaching-financially-feasible.md) [+W]
 - [Teacher salaries influence entry, supply, and retention in teaching](../claims/salary-increases-influence-teacher-supply-and-retention.md) [+W]
 

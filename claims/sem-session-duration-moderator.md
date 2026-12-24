@@ -67,7 +67,7 @@ Subgroup analysis for 30–60 minute sessions found a significant small effect (
 - [SEM is effective for students without prior SEM experience](sem-novice-experience-moderator.md) — related
 - [SEM intervention periods of no more than 18 sessions are effective; periods of 18 or more sessions show no significant effect](sem-period-moderator.md) — related
 - [I-VR interventions were typically short and isolated: 72% single exposure, durations of 6–30 minutes averaging 13 minutes](ivr-short-single-exposure-interventions.md) — related
-- [Trials of virtual simulation longer than 30 minutes showed larger skills effects than trials of shorter simulation, but the longer trials were also the nonimmersive ones](virtual-simulation-duration-over-30-minutes-skills.md) — related
+- [Trials of virtual simulation longer than 30 minutes showed larger skills effects than trials of shorter simulation, but the longer trials were also the nonimmersive ones](nonimmersive-virtual-simulation-more-effective-than-immersive.md) — related
 - [Psychological skills training effects on archery players do not differ significantly between less than 60 min and more than 60 min sessions](pst-archery-session-duration-null-moderator.md) — reports the opposite
 - [Intervention programs with ≥60 minutes of exercise activities significantly improved overall mental health compared to programs of less than 60 minutes.](60-minute-exercise-programs-improve-mental-health-compared-to-less-than-60-minutes.md) — related
 - [Visualization/imagery practice enhances athletes' sport performance, with strongest gains from regular short sessions](visualization-imagery-enhances-athletic-performance.md) — reports the opposite

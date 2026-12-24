@@ -37,7 +37,7 @@ McCarthy, B., Michel, L., Tiu, M., Atienza, S., Rice, J., Nakamoto, J., & Tafoya
 
 `q2 · i?` · `design · r2`
 
-Findings section of the mixed-methods formative evaluation reports the pre-to-post change on the mathematics vocabulary section of the student survey: "a 41% gain in their mathematics vocabulary from pre- to post-assesment." No effect size or test statistic is printed for this gain.
+Findings section of the mixed-methods formative evaluation reports the pre-to-post change on the mathematics vocabulary section of the student survey: "a 41% gain in their mathematics vocabulary from pre- to post-assesment." The mean rose from 8.10 to 11.40 of 20 words (N = 82, t = 12.33, p < .001, d = 0.96). This is a gain over time with no comparison group, so it is not coded as an effect.
 
 > "Students showed a 41% gain in their mathematics vocabulary from pre- to post-assesment."
 
@@ -47,6 +47,6 @@ Findings section of the mixed-methods formative evaluation reports the pre-to-po
 ## Related Claims
 - [Students in the TEC Summer Learning Program showed a 20% pre-to-post gain in numeracy skills](tec-summer-20-percent-numeracy-gain.md) — related
 - [Students' mathematical vocabulary use shifted from lower to higher rubric levels after the intervention](math-vocabulary-levels-improve-post-test.md) — a narrower finding that bears on this claim
-- [Students in the TEC Summer Learning Program showed a 17% pre-to-post gain in phonics skills](tec-summer-17-percent-phonics-gain.md) — related
+- [Students in the TEC Summer Learning Program showed a 17% pre-to-post gain on two phonics items (1.04 to 1.22 correct)](tec-summer-17-percent-phonics-gain.md) — related
 - [Students' explanation (argument, presentation) levels improved after the intervention, though gains were smaller than in vocabulary](explanation-levels-improve-post-test.md) — related
 - [Nearly all teachers implemented the TEC Summer Learning Program as planned despite wide variation in program conditions](tec-summer-high-fidelity-despite-variation.md) — related

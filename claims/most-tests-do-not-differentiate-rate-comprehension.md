@@ -47,5 +47,4 @@ The article's summary conclusion II.A.5 states that "the so-called 'rate' tests 
 
 ## Related Claims
 - [The Burgess test correlates more highly with rate and comprehension composites (0.82 and 0.80) than any other single test, and pairs well with the Thorndike-McCall](burgess-high-composite-correlations-team-with-thorndike-mccall.md) — related
-- [Scores from a different subject test can serve as collateral information: mathematics scores can improve reading item parameter estimation and vice versa](cross-test-scores-as-collateral-information.md) — related
 - [Rate and comprehension composites of silent reading tests correlate 0.84 in elementary grades](rate-comprehension-composites-correlate-084.md) — a narrower finding that bears on this claim

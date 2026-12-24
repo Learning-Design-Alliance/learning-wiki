@@ -17,7 +17,7 @@ sources:
 # Use cooperative group discussion with constructive problems to train critical thinking in mathematics
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that mathematics learning be focused on developing critical thinking by giving students freedom to try their own solutions through constructive problems and classroom discussion. "Critical thinking ability can be trained when that ability is applied in situations in classroom discu ssions that discuss certain mathematical concepts." In discussions, students argue rationally, and if a teacher consistently trains critical thinking, the learning output produces students with better critical thinking.
@@ -38,8 +38,6 @@ The article recommends that mathematics learning be focused on developing critic
 
 ## Claims
 
-- [Cognitive conflict from differing group opinions motivates students to revise their ideas in ILSC learning](../claims/cognitive-conflict-drives-idea-revision-ilsc.md) [+W]
-- [Students taught with the ILSC model show greater enhancement of mathematical critical thinking ability than students taught conventionally](../claims/ilsc-model-enhances-mathematical-critical-thinking.md) [+W]
 
 ## Related Strategies
 

@@ -67,3 +67,4 @@ National random-sample survey of 1,008 undergraduates whose in-person courses mo
 - [Student satisfaction slightly favours online eLearning: 4 of 29 studies showed higher satisfaction online, 20 showed no difference](online-elearning-satisfaction-mixed.md) — related
 - [FUS teachers reported satisfied implementation of the 40 writing activities despite COVID-19 disruption](fus-teacher-fidelity-satisfaction-covid.md) — related
 - [Students reported high satisfaction with the online Digital Health and Informatics course, including increased familiarity with nursing informatics](high-satisfaction-digital-health-course-evaluation.md) — related
+- [College students whose in-person courses moved online in spring 2020 blamed problems more often on the unplanned move (45%) than on inherent limits of online learning (37%)](problems-attributed-unplanned-move-not-online-learning.md) — related

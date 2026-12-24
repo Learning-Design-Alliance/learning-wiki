@@ -17,7 +17,7 @@ sources:
 # Three-dataset within-study comparison design varying pretest-selection correlation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's evidence base is a design combining "two within study comparisons and an especially strong quasi-experiment," each featuring "an educational intervention that seeks to improve achievement." Across the three datasets with two outcomes each, the design yields six instances in which the correlation between the pretest and the selection process is varied, with three low-correlation and three high-correlation cases, allowing within-study examination of how pretest measures reduce selection bias.
@@ -38,7 +38,6 @@ The article's evidence base is a design combining "two within study comparisons 
 
 ## Claims
 
-- [In the qualifying quasi-experimental study, at-risk Kindergarten students using Waterford Level One for 15-minute daily sessions were matched to comparison students and pretested in fall and posttested in spring](../claims/werp-hecht-close-study-design.md) [+W]
 
 ## Related Elements
 - 

@@ -68,7 +68,7 @@ sources:
 # Educators should act as mediators and facilitators of learning rather than content disseminators
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 59 claims (38 for, 20 mixed, 1 against) · 59 studies (13 causal, 11 qualitative, 11 theoretical, 10 review, 9 quant-synthesis, 3 associational, 2 design), `q1`–`q4` · 7 of 59 report an effect size · 54 claims rest on one study
+> **Evidence** · 60 claims (39 for, 20 mixed, 1 against) · 60 studies (13 causal, 11 qualitative, 11 theoretical, 10 quant-synthesis, 10 review, 3 associational, 2 design), `q1`–`q4` · 8 of 60 report an effect size · 55 claims rest on one study
 
 ## Conditional relationship
 
@@ -221,6 +221,7 @@ Reported engagement, end-of-unit understanding, exam performance, delayed retent
 - [In a course section using 3G mobile devices, the instructor's role was observed to shift from presenter of knowledge towards facilitator, with altered planning and class structure, though lecturing remained the main approach](../claims/mobile-use-shifts-lecturer-to-facilitator.md) [+W]
 - [G-DA instruction improved L2 writing performance: the experimental group outperformed the control group on the posttest](../claims/gda-outperformed-control-writing-posttest.md) [+W]
 - [Pupils taught mathematics in English (CLIL) with computer activities rated learning mathematics as more meaningful than pupils in ordinary mathematics classes](../claims/clil-maths-meaningfulness-shift.md) [+W]
+- [Peer-led learning in college courses showed larger achievement effects in studies where student leaders facilitated complete problem-based learning than in studies where they lectured or reviewed notes](../claims/pbl-facilitation-moderates-pll-effect.md) [+W]
 
 ## Related Principles
 - [Constructivism](cognitive-activation.md)

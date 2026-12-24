@@ -45,4 +45,3 @@ Post-test analysis of the explicit instruction group's DCT responses in this qua
 Problems in the article itself, found on checking this page against it: The printed 79.93% of the explicit group cannot be a share of its 19 students (15/19 is 78.95%, 16/19 is 84.21%), and the article says both that the explicit group did better on Figure 2 and that the implicit group did.
 
 ## Related Claims
-- [Implicitly instructed learners used 8 strategies (83% of the group) compared with only 3 strategies in the control group](implicit-group-eight-strategies-versus-control-three.md) — related

@@ -17,7 +17,7 @@ sources:
 # Accompany animated instructional material with guide flyers or booklets explaining its functioning principles
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that support documentation ship with any animated instructional resource so teachers understand how it works in teaching and learning. It states: "It is highly recommended that flyers or booklet serving as guide s should accompany any animated instructional material to pr ovided information dealing with the functioning pri nciples underlying how the material works". This addresses the intrinsic barriers of inadequate understanding that can lead to discontinuance of use.
@@ -38,7 +38,6 @@ The article recommends that support documentation ship with any animated instruc
 
 ## Claims
 
-- [Secondary students taught the human digestive system with an animated instructional DVD significantly outperformed orally taught controls at all three Bauchi locations](../claims/animated-instructional-resource-outperforms-oral-teaching-bauchi.md) [+M]
 
 ## Related Strategies
 

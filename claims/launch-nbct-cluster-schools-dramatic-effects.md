@@ -51,7 +51,7 @@ Analysis of teacher survey ratings in only two elementary schools that combined 
 - [Elementary schools with clusters of three or more NBCTs demonstrate greater strength on 7 of 12 essential supports measures](nbct-clusters-elementary-stronger-essential-supports.md) — related
 - [Elementary schools led by LAUNCH principals show higher teacher-parent interaction and more reformed literacy practices](launch-elementary-teacher-parent-interaction-reformed-literacy.md) — related
 - [Schools with teams of Fund-supported leaders and NBCT clusters show few differences from other schools](leadership-teams-few-differences.md) — reports the opposite
-- [High schools with clusters of at least three NBCTs score higher on professional capacity measures](nbct-clusters-high-schools-professional-capacity.md) — related
+- [Chicago high schools with at least three national-board-certified teachers scored higher on collective responsibility, innovation and teacher-teacher trust than high schools without such clusters](nbct-clusters-high-schools-professional-capacity.md) — related
 - [No differences in student learning gains found between LAUNCH or NLNS principals and comparable or veteran principals](no-learning-gains-differences-launch-nlns-principals.md) — related
 - [Elementary schools led by LAUNCH principals showed statistically significant but very small reading learning gains over schools led by other new principals, similar to veteran principals](launch-principals-small-reading-gain-advantage-over-new-principals.md) — related
 - [Elementary schools with clusters of board-certified teachers and candidates showed higher teacher influence, innovation, and slightly higher collective responsibility](nbct-clusters-higher-teacher-influence-innovation.md) — related

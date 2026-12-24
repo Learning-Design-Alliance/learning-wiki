@@ -14,7 +14,7 @@ grain_size: lesson
 # 5E Instructional Model
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (17 for, 11 mixed, 2 against) · 19 studies (11 causal, 2 quant-synthesis, 2 review, 2 qualitative, 1 associational, 1 design), `q1`–`q3` · 5 of 19 report an effect size · 29 claims rest on one study
+> **Evidence** · 32 claims (19 for, 11 mixed, 2 against) · 20 studies (12 causal, 2 quant-synthesis, 2 review, 2 qualitative, 1 associational, 1 design), `q1`–`q3` · 5 of 20 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -107,6 +107,11 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Grade 7 students' scores on a one-dimensional-motion problem-solving test rose from pre-test to post-test around 5E lessons, in one group with no comparison group](../claims/grade-7-motion-problem-solving-scores-rose-pre-post-5e-one-group.md) [+W] — attached 2026-12-23 from Sagario et al. (2026), which proposed "5E lesson for one-dimensional motion problem solving".
 - [Final exam scores in a remote sensing course were higher in semesters taught with an AI-supported 5E blended model than in earlier traditional semesters](../claims/ai-supported-5e-blended-course-higher-exam-scores-than-earlier-semesters-remote-sensing.md) [+M] — attached 2026-12-23 from Zhan et al. (2025), which proposed "Blended 5E unit with online preview, in-class inquiry and analytics feedback".
 - [In a single-group pre-post study with no comparison group in a remote sensing course, the failure rate fell and the excellent rate rose from before to after an AI-supported 5E blended model](../claims/ai-supported-5e-blended-course-lower-failure-rate-than-earlier-semesters-remote-sensing.md) [+W] — attached 2026-12-23 from Zhan et al. (2025), which proposed "Blended 5E unit with online preview, in-class inquiry and analytics feedback".
+
+## Claims
+
+- [Nigerian secondary students in two schools taught mathematics with the 5E model reported more interest in mathematics afterwards than students in two schools taught traditionally](../claims/5e-model-improves-math-interest-nigeria.md) [+W]
+- [Nigerian secondary students in two schools taught mathematics with the 5E model scored higher on a post-test than students in two schools taught traditionally](../claims/5e-model-improves-math-achievement-nigeria.md) [+W]
 
 ## Related Patterns
 - [Direct Instruction](../patterns/direct-instruction.md): starts from explicit teaching of the concept instead of an exploration that comes first; the order studies above compare the two orders.

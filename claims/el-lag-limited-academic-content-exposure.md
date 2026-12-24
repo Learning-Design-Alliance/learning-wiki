@@ -71,7 +71,6 @@ The abstract states this as framing: ELs "lag behind their peers in academic ach
 - [English learners can learn to read in English at the same rate as their monolingual peers in the primary grades](english-learners-read-same-rate-primary-grades.md) — related
 - [High school course-taking differs substantially among English learners depending on years spent as an EL](course-taking-heterogeneity-by-years-as-el.md) — related
 - [ELLs start middle school roughly .6 SD lower in math and .65 SD lower in reading, with faster reading growth (.13 SD) but no significantly faster math or self-efficacy growth](ell-lower-start-faster-reading-growth-only.md) — a narrower finding that bears on this claim
-- [In the Montebello blended science-language program, sentence frames limited student responses and teachers raised their expectations of English learners](montebello-program-teacher-insights.md) — related
 - [Large performance gaps on grades 6–8 and grade 11 CAASPP ELA and math tests, with LTEL7 students performing at lower levels than other ever-ELs](ltel7-caaspp-performance-gaps.md) — a narrower finding that bears on this claim
 - [Prior studies find significant course access gaps between ELs and non-ELs](prior-studies-el-non-el-course-access-gaps.md) — related
 - [Content taught only in a foreign language produced lower learning outcomes than native-language or bilingual instruction in two studies, which a preprint extends by argument to English-only AI tutors](double-burden-language-of-ai-instruction.md) — related
@@ -82,3 +81,4 @@ The abstract states this as framing: ELs "lag behind their peers in academic ach
 - [Daily exposure to a non-English language is associated with higher Calculation and Math Fluency scores, with early gaps narrowing by around Grade 4](non-english-exposure-math-fluency-calculation.md) — related
 - [ELLs score substantially below native English speakers on unaccommodated large-scale math and science assessments](ell-native-speaker-achievement-gap-math-science.md) — possibly the same claim (merge candidate)
 - [The combined purpose intervention and note closed the writing performance gap between nonnative and native English speakers](combined-purpose-interventions-closed-nonnative-achievement-gap.md) — related
+- [Pakistani students who spent a year in an after-school English programme using communicative activities scored higher on an English test than similar students who had only regular public school classes](access-program-outperforms-public-schools-elt-posttest.md) — a narrower finding that bears on this claim

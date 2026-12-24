@@ -13,7 +13,7 @@ generated:
 # Intelligence Testing: Uses and Limits
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 175 claims (62 for, 97 mixed, 16 against) · 90 studies (52 associational, 18 review, 10 theoretical, 5 design, 3 quant-synthesis, 2 causal), `q1`–`q3` · 11 of 90 report an effect size · 174 claims rest on one study
+> **Evidence** · 174 claims (62 for, 96 mixed, 16 against) · 89 studies (53 associational, 18 review, 8 theoretical, 5 design, 3 quant-synthesis, 2 causal), `q1`–`q3` · 11 of 89 report an effect size · 173 claims rest on one study
 
 ## Description
 The first intelligence test, the Binet-Simon test, grew out of Alfred Binet's 1904 appointment as France's Minister of Public Education, where he sought a way to identify children with developmental disabilities so they could receive appropriate support — Binet believed "abnormality" could be remediated, and strongly supported special education on that basis. It was the first test to distinguish "normal" children from those with developmental disabilities, and its later revision became the Stanford-Binet, one of the most widely used intelligence tests (Zimmerman & Schunk, 2003). Binet's original purpose — identifying students who need support — sits in some tension with how intelligence-test scores are more often used today, as a general ranking or classification device (see Constraints below).
@@ -53,7 +53,6 @@ Despite this psychometric strength, intelligence tests and the definitions of in
 
 - [Average scores on intelligence tests have risen substantially across generations worldwide](../claims/flynn-effect-rising-iq-scores-over-generations.md) [~M] — the basis for the requirement that tests be periodically re-standardized
 - [Teacher reports of noncognitive skills add predictive power beyond baseline IQ for most school outcomes](../claims/teacher-reports-add-power-beyond-iq.md) [~W]
-- [Test scores measure accumulated knowledge at a moment in time, not innate student ability](../claims/test-scores-measure-opportunity-not-innate-ability.md) [+W]
 - [Children with ADHD perform worse than controls on WISC-IV Coding but not on Coding Copy, indicating deficits beyond graphomotor speed](../claims/adhd-coding-deficit-beyond-graphomotor-speed.md) [~W]
 - [Curve estimation shows linear decline in processing speed after age 30, quadratic trajectories for category fluency and IQ, and no age change in letter fluency](../claims/curve-estimation-differential-age-trajectories.md) [~W]
 - [The set of executive-function and intelligence predictors of academic achievement differs across Grades 2, 4, and 6, with EF contributions appearing cumulative as students get older](../claims/ef-predictors-of-achievement-differ-across-grades.md) [~W]
@@ -80,7 +79,6 @@ Despite this psychometric strength, intelligence tests and the definitions of in
 - [The twelve-year tests of the Binet-Simon scale were unsatisfactory, with several individual tests too difficult for the children tested](../claims/binet-simon-twelve-year-tests-unsatisfactory.md) [-W]
 - [In 194 children under twelve, average Binet-Simon results fell in step with teachers' ratings from very bright to very dull](../claims/binet-simon-grades-individual-differences.md) [+W]
 - [Yerkes-Bridges coefficients of intelligence of 1.20 or more are attained by very different percentages of children at successive ages (34.5% at ages 4-5 down to 0% at ages 16-17 and 18-on), so they do not represent the same degree of brightness at all ages.](../claims/non-comparable-brightness-coefficients-yerkes-bridges.md) [~W]
-- [Summing all test scores into one general-intelligence rating manufactures the appearance of a general factor](../claims/score-summing-manufactures-general-factor.md) [~W]
 - [Verbal test segments correlate more highly with the composite intelligence criterion than non-verbal segments](../claims/verbal-tests-correlate-higher-than-non-verbal.md) [+W]
 - [In the Yerkes-Bridges alteration of the Binet Scale, equal point increments are assigned to digit-span steps whose growth intervals, as placed in the Binet Scale, are approximately 1, 3, 3, and 4 years.](../claims/unequal-point-increments-digit-span-yerkes-bridges.md) [~W]
 - [Exceptional Binet-Simon test outcomes were rare (4 per cent) and mostly attributable to error in adult judgments rather than the scale](../claims/binet-simon-exceptional-cases-4-percent.md) [+W]
@@ -226,6 +224,7 @@ Despite this psychometric strength, intelligence tests and the definitions of in
 - [The validity of g for predicting job performance is moderated by job complexity, ranging from .23 for low-complexity jobs to .58 for high-complexity jobs](../claims/g-validity-moderated-job-complexity.md) [+M] — attached 2026-11-24 from Nathan R. Kuncel et al. (2004), which proposed "Hierarchical model of cognitive abilities with g as the highest-order factor explaining cross-domain predictive validity"; tests this page's relationship.
 - [MAT validity is near zero or negative for heavily motivation-loaded criteria: student-teaching ratings (ρ = –.04) and number of courses completed (ρ = –.06)](../claims/mat-null-motivation-loaded-criteria.md) [~W] — attached 2026-11-24 from Nathan R. Kuncel et al. (2004), which proposed "Hierarchical model of cognitive abilities with g as the highest-order factor explaining cross-domain predictive validity"; tests this page's relationship.
 - [A dice-throwing hierarchy with no General Factor passes Spearman's R and C' criteria, with mean corrected values of 1.04 and 1.01](../claims/dice-hierarchy-passes-spearman-criterion.md) [-W] — attached 2026-11-29 from Godfrey H. Thomson (1916), which proposed "Spearman's hierarchy criterion as a purported proof of a General Factor"; tests this page's relationship.
+- [Among mostly Black, lower-income urban fifth graders, scores on four idea-generation tasks correlated with one another (average r = .66) but hardly at all with IQ (average r = .05)](../claims/creativity-dimension-present-in-lower-ses-children.md) [+W]
 
 ## Related Principles
 - [Supporting Gifted and Talented Students](../principles/supporting-gifted-and-talented-students.md) — giftedness classification is conventionally IQ-threshold-based, inheriting all of this principle's measurement caveats

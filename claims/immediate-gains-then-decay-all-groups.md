@@ -47,3 +47,5 @@ Aggregated longitudinal gain analysis (Table 2, plotted in Fig. 1) across the th
 ## Related Claims
 - [Visualizations on a flat classroom screen showed no significant advantage over no visualizations right after instruction, and weeks later the control classes had the larger gain](classroom-visualization-no-advantage.md) — related
 - [Students retained over 80% of learned E&M content after ~10 months without instruction, losing 9.7±2.4% (17.3±4.2% relative) between CUE midtests](cue-midtest-knowledge-decay-ten-months.md) — related
+- [Undergraduates taught about Solar System moons in a fulldome planetarium kept more of their gain three to four weeks later than classes shown the same visuals on a flat screen, although the immediate gains were similar](fulldome-immersion-greater-retention-moons.md) — related
+- [Undergraduates taught the seasons with visualizations in a digital planetarium gained more on quizzes than those shown the same visualizations on a classroom screen, though they started from lower scores](planetarium-seasons-larger-gains.md) — related

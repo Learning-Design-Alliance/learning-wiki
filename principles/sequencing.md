@@ -52,7 +52,7 @@ sources:
 # Sequencing
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 74 claims (46 for, 27 mixed, 1 against) · 78 studies (45 causal, 12 review, 11 theoretical, 4 quant-synthesis, 3 associational, 2 design, 1 qualitative), `q1`–`q4` · 15 of 78 report an effect size · 63 claims rest on one study
+> **Evidence** · 74 claims (46 for, 27 mixed, 1 against) · 79 studies (45 causal, 13 review, 11 theoretical, 4 quant-synthesis, 3 associational, 2 design, 1 qualitative), `q1`–`q4` · 15 of 79 report an effect size · 63 claims rest on one study
 
 ## Conditional relationship
 

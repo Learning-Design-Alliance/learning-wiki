@@ -13,7 +13,7 @@ generated:
 # Audience Analysis
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 48 claims (24 for, 23 mixed, 1 against) · 60 studies (19 causal, 17 associational, 10 review, 5 theoretical, 4 quant-synthesis, 3 qualitative, 2 design), `q1`–`q4` · 6 of 60 report an effect size · 43 claims rest on one study
+> **Evidence** · 46 claims (24 for, 21 mixed, 1 against) · 59 studies (18 causal, 17 associational, 11 review, 4 quant-synthesis, 4 qualitative, 3 theoretical, 2 design), `q1`–`q4` · 6 of 59 report an effect size · 41 claims rest on one study
 
 ## Description
 Audience analysis (often called learner analysis) is the systematic investigation of who the learners are — their prior knowledge, skills, motivations, language proficiency, demographics, and learning context — conducted before designing instruction. It functions as the evidence base for decisions about sequencing, vocabulary, examples, pacing, and support, replacing designer assumptions with data about the actual audience.
@@ -54,11 +54,9 @@ Audience analysis improves learning primarily by aligning instruction with learn
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [The prior knowledge of the intended audience determines a text's information density, rate of new information, and accompanying background](../claims/audience-prior-knowledge-determines-information-density.md) [+W]
-- [Analyzing practical-measure data across student groups helps teachers tailor CRSE instruction](../claims/practical-measure-data-tailors-crse-instruction.md) [+W]
 - [Demographic and contextual variables meaningfully differentiate the four GenAI adoption personas](../claims/demographics-differentiate-genai-personas.md) [+W]
 - [Baseline motivational states shape perceived AI benefits more than demographics, with female-coded gender the only significant demographic effect (lower perceived competence relief)](../claims/baseline-motivation-outweighs-demographics-ai-benefits.md) [~W]
 - [Cluster analysis identifies three stable learner profiles: Engaged and Literate, Uncritical Reliant, and Skeptical Minimal users](../claims/three-genai-learner-profiles.md) [+W]
-- [Subgroup categories such as FRL eligibility and multilingual learner status mask wide within-category variation](../claims/subgroup-categories-mask-within-category-variation.md) [~W]
 - [Users of a student success information system showed only a surface-level understanding of privacy, with FERPA serving as the extent of many interviewees' privacy knowledge](../claims/surface-level-privacy-understanding-users.md) [~W]
 - [Psychology undergraduates held few confident misconceptions about genAI, the most common being that AI chatbots perform web searches, an item the authors consider outdated](../claims/genai-misconceptions-web-search-item.md) [+W]
 - [AI-generated diagnostic information is inherently incomplete, focusing on performance data and omitting contextual and motivational information](../claims/ai-diagnostic-information-incomplete-contextual-knowledge-needed.md) [+W]
@@ -85,7 +83,6 @@ Audience analysis improves learning primarily by aligning instruction with learn
 - [Teachers rank language level, student interests, and student needs as top criteria for selecting authentic listening materials](../claims/teacher-criteria-selecting-authentic-listening-materials.md) [+W]
 - [The PD's spring impact on teacher knowledge was larger for teachers with higher baseline knowledge and not significant for those 1 SD below average](../claims/pd-knowledge-impact-varies-by-baseline-knowledge.md) [~W]
 - [Prior interest in programming was higher in the control group than in the experimental group before the treatment](../claims/prior-programming-interest-group-difference.md) [~W]
-- [Student background variables significantly affect learning motivation and demographic variables significantly affect learning achievement](../claims/background-demographic-variables-affect-motivation-achievement.md) [~W]
 - [Pre-test analysis showed participants across all four groups had inadequate knowledge of English classified ads rules, writing simple sentences instead of omitting articles, conjunctions, prepositions, verbs, and pronouns.](../claims/pretest-inadequate-classified-ads-rules.md) [+W]
 - [20% of students described as advanced-level learners were in fact no more than intermediate-high on the ACTFL scale](../claims/twenty-percent-claimed-advanced-actually-intermediate-high.md) [~W]
 - [Children enrolled in early education settings show great variability in skills and risk factors, with distinct language and literacy profiles rather than a homogeneous at-risk group](../claims/preschool-at-risk-children-heterogeneous-literacy-profiles.md) [+W]
@@ -97,6 +94,7 @@ Audience analysis improves learning primarily by aligning instruction with learn
 - [Most prenatal clinicians report prior TIC training exposure but only about a third attended TIC-specific training in the past two years](../claims/prior-tic-training-exposure-prenatal-clinicians.md) [~W]
 - [Interns have higher baseline paediatric BLS knowledge than nurses](../claims/interns-higher-baseline-bls-knowledge-than-nurses.md) [~W]
 - [Five distinct faculty personas emerged from interviews about physics assessment practices](../claims/personas-five-physics-faculty-archetypes.md) [+W] — attached 2026-11-17 from Adrian Madsen et al. (2012), which proposed "Five physics faculty personas: Paula the Skeptic, Raphael the Motivated Novice, Diane the Pragmatic Satisficer, Tim the Seeker, Marge the Proto-researcher".
+- [In focus groups, Puerto Rico teachers said technology workshops gave too much at once and too little time to practise, and wanted ones tailored to their subject and level](../claims/pr-teachers-dissatisfied-pd-want-tailored-workshops.md) [+W]
 
 ## The evidence by question
 

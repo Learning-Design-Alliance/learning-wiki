@@ -49,3 +49,4 @@ Independent t-test comparing post-test scores of the S group (n=24, mean 26.67) 
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
+- [Adult intermediate EFL learners who read course passages in mixed-ability pairs scored higher on a reading comprehension post-test than learners who read them in similar-ability pairs](asymmetrical-scaffolding-improves-reading-comprehension.md) — possibly the same claim (merge candidate)

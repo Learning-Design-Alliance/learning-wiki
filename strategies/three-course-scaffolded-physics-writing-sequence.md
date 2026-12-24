@@ -17,7 +17,7 @@ sources:
 # Scaffold writing instruction across a three-course sequence spanning the second through fourth year of the physics major
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The strategy distributes writing instruction over three required courses: a 3-credit Intermediate Laboratory course in the second or third year, a 3-credit Physics Capstone course moved to the fall of the third year, and a new 1-credit Physics Symposium course in the spring of the fourth year. Communication activities evolve from short pieces such as abstracts and research elevator pitches to longer, higher-stakes products such as papers, conference-style posters, and presentations. The article calls "the intentionality of expanding and connecting the writing and communication experiences across semesters" a particularly notable aspect of the innovations, and the first two courses carry the university's Writing in the Discipline designation.
@@ -39,8 +39,6 @@ The strategy distributes writing instruction over three required courses: a 3-cr
 
 ## Claims
 
-- [After the writing-curriculum redesign, the average number of physics students per year obtaining college-wide or university-wide research fellowships rose from one to four, about 20−25% of total awards](../claims/physics-writing-curriculum-fellowship-success-increase.md) [+W]
-- [More fourth-year physics students presented posters at the college-wide Research Showcase as communication was emphasised in the curriculum and presenting became required, and several third-years now present too](../claims/research-showcase-poster-presentation-increase.md) [+W]
 
 ## Related Strategies
 - 

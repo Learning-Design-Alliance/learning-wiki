@@ -73,8 +73,8 @@ Newmann, Bryk, and Nagaoka analyzed about 2,000 assignments and standardized tes
 |---|---|---|---|
 | Fred M. Newmann 2001 | q2 · associational · r2 | i?; i2 | this claim; [Exposure to high-quality assignments predicted substantially higher IGAP reading, mathemat](authentic-assignments-igap-value-added.md) (supports); [Both high- and low-prior-achieving students benefited from high-quality assignments, with ](high-and-low-achievers-benefit-authentic-assignments.md) (supports) |
 | Smylie 2006 | q3 · theoretical · r2 | i? | this claim |
-| Sebring 2021 | q2 · theoretical · r2 | i? | [Instruction organized to promote authentic intellectual work was associated with more comp](authentic-intellectual-work-complex-thinking-gains.md) (supports) |
-| Newmann 1998 | q1 · associational · r1 | i? | [The report cites research evidence that students exposed to authentic intellectual challen](authentic-challenges-increase-engagement.md) (supports) |
+| Sebring 2021 | q2 · theoretical · r2 | i? | Instruction organized to promote authentic intellectual work was associated with more comp (supports) |
+| Newmann 1998 | q1 · associational · r1 | i? | The report cites research evidence that students exposed to authentic intellectual challen (supports) |
 | Emmanuel Imiere 2019 | q2 · theoretical · r2 | i? | [The review reports that students receiving situated instruction outperformed a lecture-bas](situated-instruction-outperformed-abstract-control-causality.md) (supports) |
 | [Liang 2026](https://doi.org/10.3389/fneur.2026.1915268) | q2 · qualitative · r3 | i? | [Specialty nurses and their trainers reported that the closer training content is to authen](contextualized-teaching-facilitates-transfer.md) (supports) |
 | [van Merriënboer et al. 2006](https://doi.org/10.1002/acp.1250) | q2 · theoretical · r? | i? | [Courses built around whole tasks with the 4C/ID model raised performance on average in one](whole-task-performance-improves-transfer.md) (supports) |
@@ -92,7 +92,6 @@ Newmann, Bryk, and Nagaoka analyzed about 2,000 assignments and standardized tes
 
 ## Related Claims
 
-- [Instruction organized to promote authentic intellectual work was associated with more complex student thinking and greater standardized test gains](authentic-intellectual-work-complex-thinking-gains.md) — a broader claim this one bears on
 - [Exposure to high-quality assignments predicted substantially higher IGAP reading, mathematics, and writing performance (effect sizes 0.43, 0.64, 0.52)](authentic-assignments-igap-value-added.md) — related
 - [Classroom composition (prior achievement, race, socioeconomic status, gender) showed virtually no relationship to exposure to high-quality assignments](classroom-composition-not-linked-assignment-quality.md) — related
 - [Both high- and low-prior-achieving students benefited from high-quality assignments, with math favoring low achievers and reading favoring high achievers](high-and-low-achievers-benefit-authentic-assignments.md) — related
@@ -102,5 +101,4 @@ Newmann, Bryk, and Nagaoka analyzed about 2,000 assignments and standardized tes
 - [Reformed elementary schools made significant test-score improvements versus matched comparison schools, with gains growing gradually over four years](chicago-turnaround-elementary-test-score-gains-gradual.md) — related
 - [Interactive instruction is positively associated with one-year achievement gains in reading and mathematics in Chicago elementary schools](interactive-instruction-positive-achievement-gains-chicago.md) — related
 - [Assignments teachers designated as challenging tended to score higher on intellectual quality than typical assignments](challenging-assignments-score-higher-than-typical.md) — related
-- [The report cites research evidence that students exposed to authentic intellectual challenges are more engaged than students given conventional schoolwork](authentic-challenges-increase-engagement.md) — related
 - [Intellectually Ambitious Instruction Is Associated with Improved Student Learning Across Populations](intellectually-ambitious-instruction-improves-learning.md) — a broader claim this one bears on

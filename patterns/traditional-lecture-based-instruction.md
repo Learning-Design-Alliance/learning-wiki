@@ -21,7 +21,7 @@ sources:
 # Traditional Lecture-Based Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 110 claims (26 for, 39 mixed, 45 against) · 116 studies (52 causal, 28 quant-synthesis, 16 review, 8 theoretical, 5 associational, 5 qualitative, 2 design), `q1`–`q4` · 27 of 116 report an effect size · 93 claims rest on one study
+> **Evidence** · 119 claims (30 for, 41 mixed, 48 against) · 122 studies (57 causal, 28 quant-synthesis, 16 review, 8 theoretical, 6 qualitative, 5 associational, 2 design), `q1`–`q4` · 27 of 122 report an effect size · 102 claims rest on one study
 
 ## Description and scope
 
@@ -240,6 +240,15 @@ This pattern is scoped to courses where a lecturer's explanation to a whole grou
 - [Dental students taught with active learning more often reported independent practice 12 months later than the previous year's lecture cohort, including vital signs monitoring (46.7% vs. 3%, r = 0.512) and maximum safe local anesthetic dose calculation (82.6% vs. 44%, r = 0.398)](../claims/active-learning-greater-autonomous-clinical-practice-12-months.md) [-W]
 - [Facilitator notes described higher engagement in a problem-based, scaffolded mind-mapping session than in lectures, but engagement was not measured or compared](../claims/facilitator-observed-higher-engagement-than-lectures.md) [+W]
 - [Frontal-teaching students rated acquiring new knowledge higher than ICM students, while most other learning-experience items did not differ](../claims/ft-higher-new-knowledge-acquisition-rating.md) [~W]
+- [Intermediate algebra students in computer-lab \"emporium\" sections scored about five points higher on a common final exam than students in lecture sections, before adjusting for prior achievement](../claims/cb-emporium-higher-final-exam-college-algebra.md) [-W]
+- [College algebra students in computer-based math emporium sections scored about 11 to 13 points higher on a common posttest than students in lecture sections, in a non-randomised comparison](../claims/emporium-higher-posttest-college-algebra.md) [+W]
+- [Over four weeks of a blended computer course, no reliable difference in achievement was detected between pre-service teachers taught with a flipped classroom and those taught the same content by lecture in class](../claims/fc-model-no-significant-achievement-effect.md) [-W]
+- [In a non-randomised comparison in Nigeria, the algebra test advantage of students taught with games over those taught by lecture was larger among boys than among girls](../claims/method-gender-interaction-algebra-games.md) [+W]
+- [Nigerian junior secondary students taught algebraic expressions with card games and algebra tic-tac-toe scored higher on an algebra test than students taught by lecture, in a non-randomised comparison](../claims/games-enhance-algebraic-expressions-achievement-js2.md) [+W]
+- [In an introductory programming course, students in a problem-based design that alternated short lectures with group work said it left them secure and prepared for project work, while students in a lecture-led design said they felt unprepared to plan theirs](../claims/pbl-lecture-groupwork-security.md) [-W]
+- [Class XI students with learning disabilities in India taught English through computer-assisted instruction scored higher on the post-test than matched students taught by lecture](../claims/cai-outperforms-lecture-ld-posttest.md) [+W]
+- [In intermediate algebra, students with higher SAT math scores tended to do better in computer-lab \"emporium\" sections, and those with lower scores in lecture sections](../claims/sat-math-moderates-delivery-mode-effect.md) [~W]
+- [Algebra students in computer-lab \"emporium\" sections more often solved non-routine problems correctly than lecture students but less often saw what an equation meant in its context](../claims/cb-students-weaker-contextual-interpretation.md) [~W]
 
 ## Related Patterns
 - [Direct Instruction](direct-instruction.md) — the explain, model, guided-practice and hand-over policy; a lecture segment is its explanation step delivered to a large group

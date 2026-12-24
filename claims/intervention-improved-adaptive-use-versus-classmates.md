@@ -51,5 +51,4 @@ Intervention check comparing 67 children whose parents had signed them up for a 
 - [Implicit and explicit learning environments do not differ in third graders' accurate use of strategies](implicit-explicit-no-difference-accurate-strategy-use.md) — related
 - [Implicit and explicit learning environments do not differ in third graders' skills in adaptive use of strategies at post-test or at 3- and 8-month follow-ups](implicit-explicit-no-difference-adaptive-strategy-use.md) — related
 - [Implicitly taught students showed a more sustainable use of self-generated compensation strategies, which resisted the later introduction of standard algorithms](implicit-environment-sustainable-compensation-strategies.md) — related
-- [During COVID, a third-grade volume-of-reading strategy showed greater reading growth than a control group without the strategy](covid-volume-reading-growth-over-control.md) — related
 - [Interleaved third graders used shortcut strategies more often while blocked-condition students relied more on the standard written algorithm and stepwise strategy](interleaved-shifts-subtraction-strategy-distribution.md) — related

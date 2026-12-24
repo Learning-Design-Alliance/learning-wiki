@@ -50,3 +50,4 @@ Mann-Whitney U test on MAS posttest scores of 30 experiment and 30 control stude
 - [AI-supported inquiry-based learning significantly improved secondary students' attitudes toward mathematics compared with traditional instruction](ai-ibi-improves-attitudes-toward-mathematics.md) — related
 - [Teaching 9th-grade Functions through argumentation produces higher science process skills posttest scores than traditional teaching](argumentation-improves-science-process-skills-functions.md) — related
 - [Posttest attitudes towards mathematics differed significantly in favor of the manipulatives group over the traditional-instruction group](manipulatives-posttest-attitude-advantage-grade7.md) — related
+- [STEM practices improved students' attitudes toward the course more than traditional teaching in a meta-analysis (mean effect 0.62)](stem-practices-moderate-attitude-effect.md) — related

@@ -56,7 +56,6 @@ Descriptive statistics from Table 2 of the quasi-experiment (experimental n = 30
 - [Experimental and control groups were similar on pretests but differed vastly on posttests, with experimental posttest means near triple control means](pp-pretest-posttest-means-contrast.md) — related
 - [Both groups gained in thinking ability pre-to-post, but CoBl and traditional instruction did not differ in thinking ability (p = .501)](cobl-thinking-ability-no-group-difference.md) — related
 - [General science scores rose more from pretest to posttest in a cooperative learning group than in a traditionally taught group](cooperative-group-pretest-posttest-gain.md) — related
-- [Students taught with the ILSC model show greater enhancement of mathematical critical thinking ability than students taught conventionally](ilsc-model-enhances-mathematical-critical-thinking.md) — related
 - [Fifth-year hospital pharmacy students reported higher critical thinking and presentation skill gains than 3rd-year cardiovascular pharmacology students](journal-club-gains-vary-by-academic-year.md) — related
 - [The eBook and PowerPoint groups did not differ in pre-test cell identification scores](no-pretest-difference-ime-tpp.md) — related
 - [DSI alone improves critical thinking skills more than conventional instruction](dsi-beats-conventional-critical-thinking.md) — related

@@ -64,5 +64,4 @@ A 2012 study of Boston Teacher Residency graduates found first-year teachers as 
 
 
 ## Related Claims
-- [Students of residency graduates show achievement outcomes comparable to or better than other novices, with gains emerging over time](residency-graduates-student-achievement.md) — possibly the same claim (merge candidate)
 - [Residency graduates report strongly positive perceptions of their preparation, and principals tend to perceive them as more effective than other novice teachers](residency-graduates-perceived-effective.md) — related

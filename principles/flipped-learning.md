@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 261 claims (167 for, 87 mixed, 7 against) · 181 studies (120 causal, 24 quant-synthesis, 13 review, 12 design, 7 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 56 of 181 report an effect size · 247 claims rest on one study
+> **Evidence** · 265 claims (169 for, 88 mixed, 8 against) · 182 studies (121 causal, 24 quant-synthesis, 13 review, 12 design, 7 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 56 of 182 report an effect size · 251 claims rest on one study
 
 ## Conditional relationship
 
@@ -394,6 +394,10 @@ An end-of-course exam advantage, delayed retention, self-efficacy, preparation r
 - [Half of surveyed neuroanatomy students reported spending over two hours preparing for each pre-class test](../claims/pre-class-tests-preparation-time-investment.md) [~W]
 - [The FC/TPS pilot demonstrated high feasibility and learner acceptability but not proven efficacy](../claims/fc-tps-pilot-feasibility-not-efficacy.md) [~W]
 - [MathsFlip, a flipped-learning programme, gave no reliable difference in Key Stage 2 maths](../claims/mathsflip-no-significant-ks2-maths-impact.md) [-W]
+- [Over four weeks of a blended computer course, no reliable difference in achievement was detected between pre-service teachers taught with a flipped classroom and those taught the same content by lecture in class](../claims/fc-model-no-significant-achievement-effect.md) [-W]
+- [Sixth-grade classes asked to read and annotate the textbook before class scored higher on social studies post-tests than classes not asked to, in both phases of an 8-week study](../claims/pre-reading-improves-achievement-social-course.md) [+W]
+- [Across 25 controlled studies in Turkey, students in flipped classes outscored comparison students on achievement, and correcting for publication bias cut the pooled effect from g = 1.07 to 0.71](../claims/flipped-learning-publication-bias-turkey.md) [+W]
+- [Across 28 datasets from Turkey, no reliable difference in the effect of flipped learning on achievement was detected by education level, publication type or year](../claims/flipped-learning-moderators-nonsignificant.md) [~W]
 
 ## Related Principles
 - [Scaffolding and Fading](scaffolding-and-fading.md) — how support in the pre-class work and the live session is withdrawn across a term

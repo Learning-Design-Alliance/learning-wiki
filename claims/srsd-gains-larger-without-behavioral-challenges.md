@@ -48,3 +48,4 @@ In the same teacher-randomized SRSD trial comparing 28 students with behavioral 
 - [Students' cognitive capability is a weak and inconsistent predictor of writing gains from SRSD instruction](cognitive-ability-weak-inconsistent-predictor-srsd-gains.md) — related
 - [Tier 1 SRSD instruction delivered by general education teachers improves genre elements and quality of story and opinion essay writing for students with and without behavioral challenges](srsd-tier1-improves-writing-elements-quality.md) — related
 - [Tier 1 SRSD writing instruction produced no results for academic engaged time or overall level of behavioral problems](srsd-tier1-no-effects-engagement-problem-behavior.md) — related
+- [Self-regulated strategy development improved the writing of students with emotional and behavioral disorders, with large pooled effects on essay elements, quality and length but smaller ones in randomized trials than in single-case studies](srsd-writing-ebp-ebd.md) — related

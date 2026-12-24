@@ -71,3 +71,4 @@ Reflexive thematic analysis of the same 11 teachers' written responses (Table 2 
 - [STEM faculty show cautious adoption of genAI for teaching, mostly for preparing materials rather than student-facing tasks](faculty-cautious-genai-teaching-adoption.md) — related
 - [Faculty most commonly cite time cost and the belief that students need content first as reasons for not teaching process skills](content-coverage-barrier-to-skills-teaching.md) — related
 - [Lesson-planning-related skills (group 4) are the most frequently occurring skill set trained by microteaching in the reviewed articles](microteaching-skill-group-four-most-frequent.md) — related
+- [Sixteen mathematics teachers who had ChatGPT write active-learning tasks liked the hands-on, open-ended ideas but reported poor fit to their students and a lack of worksheets](teachers-appreciate-chatgpt-generative-learning-affordances.md) — related

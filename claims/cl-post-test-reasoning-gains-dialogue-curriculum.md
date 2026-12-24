@@ -47,4 +47,4 @@ Post-test Mann-Whitney U comparison of control and implementation year students'
 ## Related Claims
 - [Control-year students showed little consistent change in ethical reasoning from pre-test to post-test](cl-control-year-reasoning-stable-without-curriculum.md) — related
 - [Students receiving the dialogue-based curriculum improved significantly from pre-test to post-test on seven measures of ethical reasoning](cl-implementation-prepost-gains-seven-measures.md) — related
-- [Four of seven knowledge, attitudes, and values outcomes favor the comparison group, including ethnic identity (effect size -0.19) and both moral reasoning measures, none statistically significant](fhao-four-outcomes-favor-comparison-group.md) — related
+- [Three of seven knowledge, attitudes and values outcomes favored the comparison group over Facing History and Ourselves (ethnic identity, -0.19, and two moral reasoning scores, -0.10 and -0.07), none statistically significant](fhao-four-outcomes-favor-comparison-group.md) — related

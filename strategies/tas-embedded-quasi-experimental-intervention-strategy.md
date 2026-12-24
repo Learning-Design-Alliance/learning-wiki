@@ -44,7 +44,7 @@ The article's treatment procedure provides a replicable framework for implementi
 
 ## Claims
 
-- [The effects of teacher autonomy support on Thai students' motivation do not interact with gender](../claims/tas-effects-no-gender-interaction.md) [+W]
+- [No reliable difference between boys and girls was detected in how teacher autonomy support related to Thai students' motivation (p = .346, 51 students)](../claims/tas-effects-no-gender-interaction.md) [+W]
 
 ## Related Strategies
 

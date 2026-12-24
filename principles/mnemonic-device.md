@@ -22,7 +22,7 @@ sources:
 # Mnemonic Device
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 25 claims (15 for, 8 mixed, 2 against) · 32 studies (13 causal, 10 quant-synthesis, 9 review), `q2`–`q4` · 15 of 32 report an effect size · 18 claims rest on one study
+> **Evidence** · 26 claims (16 for, 8 mixed, 2 against) · 33 studies (14 causal, 10 quant-synthesis, 9 review), `q1`–`q4` · 15 of 33 report an effect size · 19 claims rest on one study
 
 ## Conditional relationship
 
@@ -143,6 +143,7 @@ Recall with the cue, recall without it, delayed recall, use in a task and unders
 ## Claims
 
 - [One meta-analysis reports mnemonic instruction as highly effective for teaching science facts to students with EBD; science interventions overall had a mean effect of .471](../claims/mnemonic-instruction-science-ebd.md) [+W]
+- [Middle school students with specific learning disabilities scored about as high on taught science concepts six weeks after keyword-strategy lessons as right after them](../claims/keyword-strategy-gains-retained-six-weeks.md) [+W]
 
 ## Related Principles
 - [Chunking](chunking.md) — many mnemonic devices work by organizing information into more manageable memory units.

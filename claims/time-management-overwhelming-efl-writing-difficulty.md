@@ -48,4 +48,3 @@ Interview findings elicited on writing difficulties faced by the 10 participants
 
 ## Related Claims
 - [Interviewed students valued idea generation and peer evaluation but reported difficulties with editing checklists and unhelpful peer feedback](mixed-interview-perceptions-peer-evaluation.md) — related
-- [English teachers at one Indonesian Islamic senior high school reported that students struggled with generating ideas, organizing sentences and vocabulary in descriptive writing](indonesian-efs-students-descriptive-writing-difficulties.md) — related

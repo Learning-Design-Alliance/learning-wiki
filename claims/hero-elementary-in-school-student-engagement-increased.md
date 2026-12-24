@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students were highly engaged in the in-school environment, with engagement increasing over the implementation duration.
-description: Students were highly engaged in the in-school environment, with engagement increasing over the implementation duration.
+title: "Teachers reported that students were highly engaged with Hero Elementary playlists in school and that engagement increased over the implementation period"
+description: "Teachers reported that students were highly engaged with Hero Elementary playlists in school and that engagement increased over the implementation period"
 id: hero-elementary-in-school-student-engagement-increased
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Students were highly engaged in the in-school environment, with engagement increasing over the implementation duration.
+# Teachers reported that students were highly engaged with Hero Elementary playlists in school and that engagement increased over the implementation period
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

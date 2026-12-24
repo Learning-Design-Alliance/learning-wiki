@@ -47,3 +47,5 @@ Ziad Mohammed Mahmoud Qabaja, Jamal Subhi Ismail Nafi’, Maisa’ Issa Khalil A
 ## Related Claims
 - [All training policies narrowed the prior-knowledge achievement gap from pretest to posttest, with BKT achieving the largest reduction (77.1%)](bkt-largest-achievement-gap-reduction.md) — a broader claim this one bears on
 - [DRL scaffolding significantly benefits high prior knowledge students while BKT does not, and condition-by-prior-knowledge interactions are not significant](drl-benefits-high-prior-knowledge-students.md) — related
+- [The reading comprehension advantage of the “SQP2RS via WTL” strategy over traditional teaching was larger for girls than for boys among Palestinian tenth graders, and largest for low-achieving girls](group-gender-interaction-favor-female-experimental.md) — related
+- [Tenth graders learning English in Palestine who were taught the “SQP2RS via WTL” reading-and-writing strategy for three months scored higher on reading comprehension than peers taught traditionally](sqp2rs-via-wtl-improves-reading-comprehension.md) — related

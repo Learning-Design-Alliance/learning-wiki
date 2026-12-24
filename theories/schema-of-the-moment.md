@@ -18,7 +18,7 @@ sources:
 # The schema-of-the-moment: cognition as a transient functional organization of simultaneously active neuronal elements
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The paper's central construct is the schema-of-the-moment, a momentary functional pattern created by the simultaneous activity of distributed neuronal elements, replacing the structural view of stored mental templates. The authors state that "it is in/terms of this 'functioning mass of the 'moment,'asBartlett(1932)andHead '(1920)'. 'calledit,thatallcognitiveactivity(including perception, affection, learning, etc.) takes place". It is assumed to be the only structural cognitive pattern existing in an individual at a given time; everything else is neuroanatomic.
@@ -43,7 +43,6 @@ The paper's central construct is the schema-of-the-moment, a momentary functiona
 
 ### Claims
 
-- [Cognition is a transient phenomenon created by the functioning of distributed components of the nervous system](../claims/cognition-transient-distributed-functioning.md) [+W]
 
 ## Related Theories
 
@@ -82,7 +81,6 @@ The paper argues that cognitive psychology, unlike artificial intelligence, must
 - building biologically plausible theories of cognition, memory, and comprehension
 
 ### Claims
-- [Cognition Transient Distributed Functioning](../claims/cognition-transient-distributed-functioning.md) [+W]
 
 ## Related Principles
 - 

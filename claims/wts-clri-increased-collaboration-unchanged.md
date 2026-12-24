@@ -36,7 +36,7 @@ sources:
 > **Currency** · newest study 2025 · checked against its sources 2026-10-20 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Average self-reported CLRI use rose from 3.14 to 3.44 over the year, while collaboration averaged 3.28, 3.30 and 3.14 at the beginning, middle and end of the year, which the report describes as unchanged overall (N = 20). [→ Patrick Rich 2025](#patrick-rich-2025)
+`q2 i?` Average self-reported CLRI use rose from 3.28 to 3.44 over the year, while collaboration averaged 3.14, 3.15 and 3.14 at the beginning, middle and end of the year, which the report describes as unchanged overall (N = 20). [→ Patrick Rich 2025](#patrick-rich-2025)
 `q2 i?` Teachers with a local coach showed higher growth in CLRI (0.20 vs. -0.19), but these differences were not statistically significant at the 5 percent level. [→ Patrick Rich 2025 (2)](#patrick-rich-2025-2)
 
 ## Evidence
@@ -47,7 +47,7 @@ Patrick Rich, Audrey Altieri, Rachel Garrett. (2025). A pilot study of Write to 
 
 `q2 · i?` · `design · r3`
 
-Teacher surveys at three time points (N = 20) show CLRI averages of 3.14, 3.15, and 3.44 and collaboration averages of 3.28, 3.30, and 3.14 on a 1-4 agreement scale; analysis used calculated averages.
+Teacher surveys at three time points (N = 20) show CLRI averages of 3.28, 3.30, and 3.44 and collaboration averages of 3.14, 3.15, and 3.14 on a 1-4 agreement scale (series matched to the report's statement that collaboration was unchanged); analysis used calculated averages.
 
 > "Teachers increased their use of CLRI practices over the course of the year. Teacher collaboration overall remained unchanged."
 
@@ -68,6 +68,5 @@ Survey-based subgroup comparison (N = 14 local coach, N = 6 no local coach) show
 - [Teacher confidence in teaching literacy and English learner students increased over the pilot year, especially with a local coach](wts-teacher-confidence-increased-over-year.md) — related
 - [Most pilot teachers used the Write to Succeed practices and found them easy to use and helpful for students, with ease of use increasing across semesters](wts-practices-used-and-rated-helpful.md) — related
 - [The SWELL logic model posits medium-term improvements in teachers' literacy instruction and ability to accommodate language learning and embed CLRI](swell-medium-term-teacher-instruction-outcomes.md) — related
-- [Analyzing practical-measure data across student groups helps teachers tailor CRSE instruction](practical-measure-data-tailors-crse-instruction.md) — related
 - [Using CulturAIEd increased K-12 teachers' confidence in identifying opportunities for cultural responsiveness](culturaied-increased-teacher-crp-confidence.md) — related
 - [Student teachers' collaborative activities increased significantly over workplace learning with a medium effect, regardless of student teaching format](collaborative-activities-time-effect-format-null.md) — related

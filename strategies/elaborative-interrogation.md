@@ -12,7 +12,7 @@ generated:
 # Elaborative Interrogation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 16 studies (6 causal, 5 review, 3 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 2 of 16 report an effect size
+> **Evidence** · 3 claims (2 for, 1 mixed) · 17 studies (6 causal, 6 review, 3 quant-synthesis, 1 associational, 1 theoretical), `q1`–`q4` · 2 of 17 report an effect size
 
 ## Description
 Elaborative interrogation asks learners to answer "why is this true?" or "why does this make sense?" prompts about facts they are studying, rather than passively rereading them. The generated explanations connect new material to existing knowledge, producing richer, more retrievable memory traces. It is typically applied to factual claims embedded in text or lists, one item at a time.

@@ -50,5 +50,4 @@ Descriptive post-test means from the quasi-experimental comparison of class B (I
 - [Eighth graders who practised vocabulary with Instagram captions gained more on a vocabulary test than a class that did not](instagram-caption-improves-eighth-grade-vocabulary-mastery.md) — possibly the same claim (merge candidate)
 - [Eighth graders taught vocabulary with printed Instagram captions gained more on a vocabulary test than a traditionally taught group](instagram-captions-improve-grade-eight-vocabulary-mastery.md) — related
 - [Instagram feed-based activities improved English vocabulary posttest performance of intermediate EFL learners relative to webinar-only instruction](instagram-feed-vocabulary-ev-gain.md) — related
-- [Students taught descriptive writing through Instagram captions scored significantly higher than control-class students](instagram-captions-improve-descriptive-writing-scores.md) — related
 - [EFL undergraduates in a class that watched captioned instructional videos scored higher on vocabulary tests than a class that watched the same videos without captions](captions-improve-vocabulary-acquisition-efl.md) — a broader claim this one bears on

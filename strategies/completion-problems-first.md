@@ -13,7 +13,7 @@ generated:
 # Completion Problems First
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (5 for, 1 mixed, 2 against) · 20 studies (10 causal, 5 review, 3 quant-synthesis, 2 theoretical), `q1`–`q4` · 2 of 20 report an effect size
+> **Evidence** · 8 claims (5 for, 1 mixed, 2 against) · 21 studies (10 causal, 6 review, 3 quant-synthesis, 2 theoretical), `q1`–`q4` · 2 of 21 report an effect size
 
 ## Description
 Completion problems first is a sequencing strategy in which learners' earliest practice tasks are partially completed — some steps or solution states are given, and learners fill in the remainder. It operationalizes the *completion strategy* (van Merriënboer) as a bridge between studying full [worked examples](../principles/worked-examples.md) and solving problems unaided, implementing a smooth [fading](../elements/fading.md) of guidance rather than an abrupt transition.

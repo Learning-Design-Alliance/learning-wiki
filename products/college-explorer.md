@@ -19,7 +19,7 @@ sources:
 # College Explorer
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 College Explorer is a data-visualization tool from NWEA Research that links MAP Growth scores with national benchmarks for colleges, universities, and majors to support post-secondary planning.
@@ -30,7 +30,6 @@ College Explorer is a data-visualization tool from NWEA Research that links MAP 
 - **NWEA College Explorer tool linking MAP Growth scores to higher-education benchmarks**: The College Explorer is a data visualization tool that "links MAP® Growth™ scores with national benchmarks for colleges, universities, and even specific majors." It is intended for use by students, parents, and teachers to develop pathways to higher education, and the page notes it can be combined "with goal setting and parent conferences" to help students plan for post-secondary education. (NWEA Research (2026))
 
 ### Claims
-- [Linking studies connect MAP Growth scores to state summative proficiency predictions and external measures](../claims/map-growth-linking-studies-predictions.md) [+W]
 
 ## Related Products and Programmes
 
@@ -66,7 +65,6 @@ The College Explorer is a data visualization tool that "links MAP® Growth™ sc
 
 ## Claims
 
-- [Linking studies connect MAP Growth scores to state summative proficiency predictions and external measures](../claims/map-growth-linking-studies-predictions.md) [+W]
 
 ## Related Elements
 

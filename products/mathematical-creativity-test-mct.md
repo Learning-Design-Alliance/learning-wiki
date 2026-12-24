@@ -13,7 +13,7 @@ generated:
 # Mathematical Creativity Test (MCT)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A researcher-developed post-test validated by Chesimet et al. with university experts and secondary mathematics teachers to measure four dimensions of mathematical creativity in secondary students.
@@ -23,7 +23,6 @@ A researcher-developed post-test validated by Chesimet et al. with university ex
 
 ### Claims
 
-- [ANOVA of post-test MCT scores across the four groups was statistically significant](../claims/anova-post-test-mct-significant.md) [+M]
 - [Post-test MCT mean scores were higher for the two ELA groups (35.53 and 32.79) than for the two CTM groups (25.83 and 24.98)](../claims/ela-post-test-mct-means-higher.md) [+M]
 
 ## Related Products and Programmes

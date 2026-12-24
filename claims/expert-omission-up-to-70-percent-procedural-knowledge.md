@@ -46,4 +46,3 @@ Background assertion in the Introduction, attributed by the authors to cognitive
 
 ## Related Claims
 - [Unstructured expert interviews miss up to 70% of the subtasks needed to describe a cognitive task](expert-interviews-miss-up-to-70-percent-subtasks.md) — possibly the same claim (merge candidate)
-- [Experts have reduced access to memory traces of their own cognitive processes due to automatization, and large domain knowledge can disadvantage performance on certain tasks](expert-automaticity-reduces-access-to-processes.md) — related

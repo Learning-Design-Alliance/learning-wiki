@@ -14,7 +14,7 @@ grain_size: lesson
 # Peer Teaching
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 64 claims (34 for, 26 mixed, 4 against) · 46 studies (23 causal, 11 quant-synthesis, 4 qualitative, 3 review, 3 design, 1 associational, 1 theoretical), `q1`–`q4` · 19 of 46 report an effect size · 57 claims rest on one study
+> **Evidence** · 70 claims (36 for, 29 mixed, 5 against) · 50 studies (26 causal, 12 quant-synthesis, 4 qualitative, 3 review, 3 design, 1 associational, 1 theoretical), `q1`–`q4` · 21 of 50 report an effect size · 63 claims rest on one study
 
 ## Description and scope
 
@@ -173,6 +173,12 @@ This pattern is scoped to learners teaching one another material they have met, 
 - [NM-PAL students reported significantly higher scores across all three KSA dimensions, but critical thinking and empathy-driven awareness items showed no significant differences](../claims/nm-pal-ksa-dimension-and-item-patterns.md) [~W]
 - [Paired Reading: no reliable difference in reading was detected for pupils eligible for free school meals](../claims/paired-reading-no-effect-fsm-pupils.md) [~W]
 - [Paired Reading: no reliable difference in overall reading was detected for Year 7 tutees (-0.02) or Year 9 tutors (-0.06)](../claims/paired-reading-no-impact-overall-reading-ability.md) [-W]
+- [Advanced university English learners who tutored weaker peers for 15 weeks scored no reliably differently on an English test from advanced learners who did not tutor](../claims/assistant-role-no-achievement-effect.md) [-W]
+- [No reliable difference in physiotherapy students' test scores was detected between content taught by peers and content taught by a clinical educator in small-group clinical sessions](../claims/peer-vs-educator-led-clinical-group-teaching-no-score-difference.md) [~W]
+- [Face-to-face peer-led learning is associated with higher achievement in college courses than comparison conditions without it, with an average effect of g = 0.36 across 28 studies](../claims/pll-moderate-positive-effect-cognitive-achievement.md) [+W]
+- [Reviews of mostly single-case studies found that direct instruction and peer tutoring improve reading for students with emotional and behavioral disorders](../claims/reading-interventions-direct-instruction-peer-tutoring-ebd.md) [+W]
+- [Struggling fourth graders' reading comprehension scores rose over four weeks of peer-tutored paraphrasing practice with scoring, progress graphs and praise, after three weeks of tutoring without these had brought no reliable gain](../claims/rap-peer-tutoring-motivational-system-significant-gains.md) [~W]
+- [Across 28 studies of peer-led learning in college courses, no reliable relationship was detected between session length (50 to 180 minutes) and the effect on achievement](../claims/session-duration-nonsignificant-moderator.md) [~W]
 
 ## Related Patterns
 - [Jigsaw](fostering-communities-of-learning-fcl.md)

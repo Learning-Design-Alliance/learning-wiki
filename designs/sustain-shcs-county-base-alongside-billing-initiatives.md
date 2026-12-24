@@ -17,7 +17,7 @@ sources:
 # Sustain school health centers with continued county operational funding alongside new billing initiatives
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The report concludes that new billing revenues cannot by themselves sustain school health centers: "New funding through the CYBHI's Fee Schedule and CalAIM's ECM benefit do not offer an obvious pathway to replace the county's investment in SHCs with operational funds." County operational funds play a critical role in sustaining SHC staffing models, and most county-funded personnel have little or no billing pathway. The report recommends that Healthy Schools and Communities identify other sustainability strategies, new partners, or expanded county funds to maintain operations.
@@ -38,7 +38,6 @@ The report concludes that new billing revenues cannot by themselves sustain scho
 
 ### Claims
 - County Funds 14 Percent Shc Budgets Limited Billing Pathways [+M]
-- [Fee Schedule Revenue Varies Across Shcs](../claims/fee-schedule-revenue-varies-across-shcs.md) [+M]
 
 ## Related Designs
 - 

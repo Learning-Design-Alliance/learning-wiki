@@ -51,7 +51,7 @@ Meta-analysis of 54 effect sizes from 38 experimental studies with control class
 - [RME is more effective in Indonesia, Malaysia, Turkey, and Thailand than in Greece and the United States](rme-effect-varies-by-country.md) — related
 - [Class capacity does not significantly moderate the effect of RME on mathematical literacy](class-capacity-no-moderating-effect-rme-literacy.md) — related
 - [RME combined with mathematical software yields larger effects than RME alone or RME with other methods](rme-plus-math-software-larger-effect.md) — related
-- [Students taught with culture-based RME show better character than students taught with conventional mathematics education](rme-culture-based-better-character.md) — related
+- [Students taught with culture-based RME scored higher on a character scale after teaching than conventionally taught students (74.97 against 67.84), with no baseline measure](rme-culture-based-better-character.md) — related
 - [The gain (enhancement) in critical mathematical thinking skills is larger under culture-based RME than under conventional education](rme-culture-based-larger-critical-thinking-gain.md) — a narrower finding that bears on this claim
 - [The RME approach produced a significantly larger gain in mathematical belief than traditional teaching (Cohen's d = 0.61)](rme-increases-mathematical-belief-gain.md) — a narrower finding that bears on this claim
 - [The RME approach produced significantly better arithmetic problem-solving gains than traditional teaching (Cohen's d = 0.25)](rme-improves-problem-solving-gain.md) — a narrower finding that bears on this claim

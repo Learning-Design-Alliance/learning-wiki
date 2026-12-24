@@ -50,3 +50,4 @@ Problems in the article itself, found on checking this page against it: Pretest 
 - [Descriptive post-test means favoured the 5E inquiry group (7.30 vs 6.35) over the traditional group](5e-study-descriptive-posttest-means.md) — related
 - [5E-model teaching of lamp brightness produced higher posttest achievement than traditional teaching in a quasi-experiment with 62 11th-grade students](5e-model-lamp-brightness-posttest-achievement.md) — related
 - [Learning cycle approach-based science teaching produced higher academic achievement post-test scores than teacher-centered teaching in 4th-grade students](learning-cycle-higher-achievement-posttest.md) — related
+- [Nigerian secondary students in two schools taught mathematics with the 5E model scored higher on a post-test than students in two schools taught traditionally](5e-model-improves-math-achievement-nigeria.md) — related

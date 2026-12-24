@@ -17,7 +17,7 @@ sources:
 # Four-principle science-communication training for scientists delivered through contributing to a shared Instagram account
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (2 design), `q1`–`q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The account doubles as an outreach training playground: the entire group of more than 80 people receives basic training in how to communicate science effectively. The training rests on four principles that are foundations of stakeholder communications training, "presented at the level that scientists can engage with it without prior media training": Audience (put yourself in your audience's perspective), Lead (start with a clear purpose and message), No jargon (simplify technical terms), and Storytelling (engage through personal stories and analogies rather than just facts). Contributors also learn modern science-communication planning: identify stakeholders, define objectives, select channels, develop a schedule, execute, and monitor and evaluate effectiveness.
@@ -42,9 +42,6 @@ The account doubles as an outreach training playground: the entire group of more
 
 ## Claims
 
-- [Mixed-language reels, automatically translated into the languages of the largest follower groups, are found successful](../claims/cmsatdesy-mixed-language-reels-successful.md) [+W]
-- [Personal \"journey to particle physics\" stories reach large audiences beyond the existing follower base and prompt engagement](../claims/cmsatdesy-personal-stories-perform-well.md) [+W]
-- [Technical posts did well when explained at the right level, and graphical explanations of detector construction reached tens of thousands of people in a single post](../claims/cmsatdesy-technical-topics-reach-widely-when-level-tailored.md) [+W]
 - [Typical institute outreach activities (bars, schools, TV, newspapers) do not reach the young adult to mid-30s age group](../claims/typical-outreach-misses-young-adults.md) [~W]
 
 ## Related Strategies

@@ -57,3 +57,4 @@ Archival administrative-record outcome (grade retention) in the group-randomized
 - [SWPBIS produces a very small improvement in teacher-rated prosocial behavior among elementary school children (ES = 0.17)](swpbis-improves-prosocial-behavior.md) — related
 - [School closings had no effect on grade retention rates or special education referrals for displaced students](no-effect-retention-special-education-referrals.md) — related
 - [SWPBIS effects on discipline referrals and school services tended to be greatest among children rated at-risk or high-risk at baseline](swpbis-effects-greatest-at-risk-high-risk-children.md) — related
+- [Children who had been in the HIPPY home-visiting programme as preschoolers were less often held back a grade by 5th, 7th and 9th grade than matched children who had not, with no reliable difference by 3rd grade](hippy-lower-grade-retention-grades-5-7-9.md) — related

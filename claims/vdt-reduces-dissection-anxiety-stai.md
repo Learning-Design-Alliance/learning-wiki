@@ -53,3 +53,4 @@ Bianchi et al. used the 40-item State-Trait Anxiety Inventory on 133 first-year 
 - [Trait anxiety in the sample was elevated (mean 49.03 ± 12.05; 22.8% classified as high)](elevated-trait-anxiety-first-year-cohort.md) — related
 - [Most students reported lower pre-exam anxiety before the collaborative whisper exam compared to traditional individual written examinations](whisper-exam-lower-perceived-stress.md) — related
 - [Friendly Feedback lowers course-related anxiety relative to weekly pass/fail testing throughout most of the dissection course](friendly-feedback-lowers-course-related-anxiety.md) — related
+- [Teacher students shown humorous fish videos just before a fish dissection reported lower state anxiety than those shown a life-history film](humor-video-reduces-pre-dissection-anxiety.md) — related

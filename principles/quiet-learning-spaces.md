@@ -30,7 +30,7 @@ sources:
 # Quiet Learning Spaces
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 22 claims (14 for, 7 mixed, 1 against) · 33 studies (11 causal, 8 review, 5 quant-synthesis, 5 associational, 3 theoretical, 1 qualitative), `q1`–`q4` · 7 of 33 report an effect size · 14 claims rest on one study
+> **Evidence** · 23 claims (14 for, 8 mixed, 1 against) · 34 studies (11 causal, 8 review, 5 quant-synthesis, 5 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 7 of 34 report an effect size · 15 claims rest on one study
 
 ## Conditional relationship
 
@@ -156,6 +156,7 @@ Claims this page cited before it was rewritten, and neighbouring claims found wh
 - [Chronic aircraft noise exposure is associated with lower reading comprehension in children, with a linear exposure–effect relationship](../claims/chronic-aircraft-noise-lower-reading-comprehension.md) [+M]
 - [Hiding phone notifications made no significant difference to quiz performance or to how long each phone use lasted](../claims/no-performance-difference-notification-settings.md) [-W]
 - [Third Space Learning's spoken online tuition was judged to work better when pupils sat apart in larger rooms, away from the noise of other sessions](../claims/tsl-room-spacing-condition.md) [+W]
+- [ESL students taught writing entirely online said that distractions at home and on social media got in the way and that they wanted more guidance from a teacher](../claims/learner-autonomy-hindrance-online-instruction.md) [~W]
 
 ## Related Principles
 - [Instructor Accessibility](instructor-accessibility.md) — accessible learning conditions include environmental supports, not just interpersonal support.

@@ -25,7 +25,7 @@ sources:
 # Comparing Cases
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 2 claims (2 for) · 6 studies (5 causal, 1 quant-synthesis), `q3`–`q4` · 3 of 6 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (3 for) · 7 studies (5 causal, 1 quant-synthesis, 1 associational), `q2`–`q4` · 3 of 7 report an effect size · 2 claims rest on one study
 
 ## Description
 Comparing cases is the element in which learners inspect two or more examples, solutions, texts, or scenarios side by side in order to notice meaningful similarities, differences, and governing principles. It is useful when the goal is abstraction, discrimination, or transfer beyond a single instance.
@@ -54,6 +54,7 @@ Comparing cases is the element in which learners inspect two or more examples, s
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](../claims/comparing-contrasting-cases-improves-learning.md) [+M]
 - [Analyzing contrasting cases before a lecture leads students to predict outcomes using the concepts exemplified in the cases they analyzed, in a crossover interaction](../claims/contrasting-cases-before-lecture-crossover-predictions.md) [+M] — attached 2026-12-13 from Daniel L. Schwartz et al. (1998), which proposed "Contrasting-case instructional materials: simplified experimental designs and person-by-person data with a graphing task"; tests this page's relationship.
+- [In Algebra I classes given worked-example pairs to compare, more total time with the materials was associated with higher conceptual and flexibility knowledge, but not reliably with procedural knowledge or a standardized test](../claims/dosage-improves-conceptual-flexibility-knowledge.md) [+W]
 
 ## Related Elements
 - [Non-Examples](non-examples.md)

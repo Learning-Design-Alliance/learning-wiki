@@ -13,7 +13,7 @@ generated:
 # Mathematical Flexibility
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 41 claims (28 show a difference, 10 mixed, 3 no difference) · 34 studies (19 causal, 8 associational, 4 qualitative, 2 quant-synthesis, 1 review), `q1`–`q4` · 12 of 34 report an effect size · 38 claims rest on one study
+> **Evidence** · 42 claims (28 show a difference, 11 mixed, 3 no difference) · 35 studies (19 causal, 9 associational, 4 qualitative, 2 quant-synthesis, 1 review), `q1`–`q4` · 12 of 35 report an effect size · 39 claims rest on one study
 
 ## Description
 Mathematical flexibility is the ability to keep several representations of a number in mind (a fraction as a shaded region, a decimal, a point on a line) and several ways of solving a problem, and to move among them adaptively, choosing the strategy that suits the problem rather than always using the same one. The Learner Variability Navigator says it helps learners understand concepts more deeply and find solutions more efficiently. It is measured with tasks that test knowledge of multiple strategies for solving equations and judgement of which is most efficient.
@@ -77,6 +77,7 @@ LVN follows it from preschool to grade 10. Its general counterpart is cognitive 
 - [Students in history-integrated lessons report improved situational strategy selection based on equation structure](../claims/history-lessons-situational-strategy-selection.md) [+W] — measured as an outcome of the instruction studied
 - [Students taught cubic equations through their history gained more from pretest to post-test in strategy flexibility than students taught standard methods](../claims/history-lessons-greater-flexibility-gain-scores.md) [+M] — measured as an outcome of the instruction studied
 - [Students taught cubic equations through their history used innovative first steps more often on a post-test than students taught standard methods](../claims/history-integrated-lessons-higher-cubic-flexibility.md) [+M] — measured as an outcome of the instruction studied
+- [In Algebra I classes given worked-example pairs to compare, more total time with the materials was associated with higher conceptual and flexibility knowledge, but not reliably with procedural knowledge or a standardized test](../claims/dosage-improves-conceptual-flexibility-knowledge.md) [~W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Flexibility in problem solving** (Star & Rittle-Johnson, 2008): Measures students' knowledge of multiple strategies and strategy efficiency in equation solving.

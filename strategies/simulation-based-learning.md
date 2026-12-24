@@ -13,7 +13,7 @@ generated:
 # Simulation Based Learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (5 for, 3 mixed) · 30 studies (14 causal, 9 quant-synthesis, 5 review, 2 theoretical), `q1`–`q4` · 10 of 30 report an effect size
+> **Evidence** · 8 claims (5 for, 3 mixed) · 31 studies (14 causal, 9 quant-synthesis, 6 review, 2 theoretical), `q1`–`q4` · 10 of 31 report an effect size
 
 ## Description
 Simulation based learning places learners inside an interactive model of a real task, environment, or system — a flight simulator, a standardized patient, a business game, a virtual lab — where they make decisions, act, and observe consequences without real-world risk. It is carried out through cycles of scenario engagement, feedback, and often structured debriefing, in which the simulated experience is reviewed and connected to underlying principles.

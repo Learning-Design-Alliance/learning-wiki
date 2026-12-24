@@ -14,7 +14,7 @@ grain_size: course
 # Simulate-Then-Authenticate
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (15 for, 14 mixed) · 21 studies (11 causal, 6 design, 2 qualitative, 1 quant-synthesis, 1 review), `q1`–`q3` · 6 of 21 report an effect size · 27 claims rest on one study
+> **Evidence** · 30 claims (16 for, 14 mixed) · 22 studies (12 causal, 6 design, 2 qualitative, 1 quant-synthesis, 1 review), `q1`–`q3` · 6 of 22 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -110,6 +110,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [In an electric-potentials laboratory, students who used either a prebuilt simulation or an AI-generated simulation scored significantly higher on immediate conceptual questions than students using physical equipment (η² = 0.359).](../claims/ai-and-prebuilt-sims-outperform-physical-lab-on-conceptual-questions.md) [~M]
 - [Instructors and student pilots report that the absence of physical motion feedback limits VR flight practice, notably in critical moments](../claims/no-motion-feedback-limits-vr-flight-practice.md) [~W] — attached 2026-12-23 from Vallès-Català et al. (2026), which proposed "Instructor-led VR rehearsal of the first real flight".
 - [Student pilots who rehearse in a 45-minute instructor-led VR session receive higher marks on their first real flight than those given a classroom session](../claims/vr-rehearsal-higher-first-real-flight-marks-than-classroom.md) [+M] — attached 2026-12-23 from Vallès-Català et al. (2026), which proposed "Use VR to complement classroom teaching and real flight in early pilot training"; tests this page's relationship.
+
+## Claims
+
+- [Seventh graders who used a water-analogy simulation and then real circuit kits scored higher on a simple electricity test than those who used only the simulation or only the kits](../claims/combined-simulation-laboratory-beats-either-alone-electricity.md) [+W]
 
 ## Related Patterns
 - [Experiential Learning Cycle](../patterns/experiential-learning-cycle.md): the general experience-reflect-conceptualise-test loop; this pattern fixes a medium order (simulation then real) and ends with an explicit comparison of the two data sets.

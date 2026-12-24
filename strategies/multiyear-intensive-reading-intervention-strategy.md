@@ -17,7 +17,7 @@ sources:
 # Plan for more than one year of intensive intervention for middle school students with significant reading problems
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (2 causal, 1 review), `q2`–`q3` · 1 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 Based on their findings and similar studies, the authors conclude that "a 1-year-long intervention will adequately meet the needs of relatively few struggling middle school readers and that most students, particularly those with significant reading problems, will require more intensive interventions that last for longer than 1 year." Even with two years of intervention, most students did not reach grade-level reading for understanding and will require further intervention.
@@ -40,7 +40,6 @@ Based on their findings and similar studies, the authors conclude that "a 1-year
 
 - [A year-long supplemental reading intervention produces a statistically significant, moderate advantage in sight word reading fluency for middle school students with LD](../claims/supplemental-reading-intervention-sight-word-fluency-gain.md) [+W]
 - [Neither treatment nor typical-practice students with severe reading difficulties demonstrated significant standard-score growth over the 13-week study](../claims/no-significant-growth-severe-adolescent-readers-either-condition.md) [+W]
-- [Intensive remediation alone will not meet students' needs and, if segregating and stigmatizing, can deepen inequality and trauma](../claims/remediation-alone-insufficient-summer-learning.md) [+W]
 
 ## Related Strategies
 

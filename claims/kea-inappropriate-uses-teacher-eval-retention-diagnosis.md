@@ -48,7 +48,6 @@ The report's Purposes of Kindergarten Entry Assessments section, an expert-conse
 
 ## Related Claims
 - [Assuming conversational fluency indicates English proficiency has led to bilingual children being misdiagnosed as learning disabled or retarded and to premature exit from support programs](conversational-fluency-misleading-proficiency-indicator.md) — related
-- [Teachers' ratings on 16 English-readiness KEA items at kindergarten entry predicted Hispanic/Latino children's English literacy achievement almost 6 years later](kea-english-readiness-ratings-predict-literacy-six-years.md) — reports the opposite
 - [Narrow, skills-only KEAs can narrow the kindergarten curriculum and foster inappropriate teaching, while holistic observational assessment can drive developmentally appropriate practice](narrow-kea-content-narrows-curriculum-holistic-assessment-supports-dap.md) — related
 - [Assessing multilingual learners for disabilities is hampered by a shortage of valid, linguistically appropriate measures and by testing only in English, so observations, language samples and portfolios are recommended alongside tests](assessment-barriers-young-multilingual-learners.md) — related
 - [High stakes should never be attached to observational measures used in formative evaluation of early childhood programs.](no-high-stakes-on-observational-measures.md) — a broader claim this one bears on

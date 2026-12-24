@@ -72,14 +72,14 @@ The authors' comparison of achievement across gender groups in the same test fou
 - [DIF was found for four items but could not be anticipated from differential response times between boys and girls alone](dif-not-predictable-from-differential-response-times.md) — related
 - [Boys and girls do not differ in the type of mental models of the day and night cycle they hold](no-gender-difference-day-night-mental-models.md) — related
 - [The experimental group answered achievement tests faster (6.18 minutes) than the control group (7.51 minutes)](cft-hypertext-design-faster-test-completion.md) — related
-- [Ability and speed are negatively correlated, and the reading test's ability estimates are more affected by speed than the math test's](negative-ability-speed-correlation-li52-stronger.md) — related
+- [The estimated correlation between ability and response speed was negative on both tests, and larger in size on the reading test than on the math test](negative-ability-speed-correlation-li52-stronger.md) — related
 - [Gender findings on adolescent creativity are mixed and depend on the domain or topic of the creativity test](gender-creativity-mixed-domain-dependent.md) — a broader claim this one bears on
 - [Girls were on average more accurate than boys in equation rearrangement, with no significant difference in speed](girls-more-accurate-equal-speed-equation-solving.md) — related
 - [The learning benefit of mathematics test practice is larger for boys than for girls](math-practice-effect-larger-for-boys.md) — related
 - [Choice latency is a valid cue for kindergarteners: faster recognition responses are associated with correct answers](choice-latency-valid-cue-kindergarteners.md) — related
-- [Screen reader choice affects time and effort for accessing math: JAWS users completed a quadratic-equation task faster than NVDA users](screen-reader-effort-quadratic-equation-bvi.md) — related
 - [Findings on gender differences in engagement with adaptive learning platforms are mixed, with some studies showing higher engagement among girls and others among boys](gender-engagement-adaptive-platforms-mixed.md) — related
 - [Benefits of practical life exercises for attention emerge for girls but not boys](practical-life-attention-gender-effect.md) — related
 - [Girls directed more visual attention to instructional content (virtual teacher and screen) while boys distributed attention more broadly including to virtual peer learners.](gender-differences-visual-attention-vr-classroom.md) — related
 - [Boys respond significantly faster than girls on the unspeeded low-stakes test, but the difference does not affect achievement](boys-faster-than-girls-unspeeded-test.md) — possibly the same claim (merge candidate)
 - [Girls show a much greater warm-up effect than boys: the gender response-time difference is concentrated at the beginning of the test and decreases with item position](girls-greater-warm-up-effect.md) — related
+- [On an untimed low-stakes physics test, girls took 10-15% longer per item than boys with no detected score difference, and faster work went with better-fitting answers only among boys](rt-likelihood-trend-boys-not-girls.md) — related

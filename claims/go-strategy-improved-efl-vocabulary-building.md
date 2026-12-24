@@ -49,3 +49,4 @@ Quasi-experiment with two intact classes of 51 students each, one class per cond
 - [Ninth-graders taught English reading texts with electronic mind maps (IMindMap) scored higher on a reading comprehension posttest than a class taught the traditional way](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
 - [More students in a class taught with graphic organizers made large vocabulary test gains over a semester than in a class taught traditionally](go-strategy-incremental-vocabulary-growth.md) — related
 - [An EFL class that read Macbeth as a graphic novel scored higher on a vocabulary question than a class that read the plain text](graphic-novels-improve-vocabulary-learning.md) — related
+- [First graders in two classes taught with tablet e-textbooks scored higher on a teacher-made end-of-semester test than two classes taught with paper textbooks in one Jordanian school](tablet-etextbook-outperformed-traditional-posttest.md) — related

@@ -17,7 +17,7 @@ sources:
 # Use brief social-psychological classroom interventions (e.g., belonging and mindset interventions) to raise women's belonging, self-efficacy, confidence and interest in physics
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 5 studies (2 review, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q3` · 0 of 5 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 4 studies (1 review, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends classroom interventions as one way to improve the learning environment: "Brief social-psychological classroom interventions, e.g., mindset and sense of belonging interventions, have been shown to increase women's sense of belonging and self-efficacy in the classroom, as well as boost their confidence and interest in physics". It reports the authors implemented a 25 minute belonging intervention in calculus-based physics classes that eliminated the gender gap in physics performance, and suggests it could be adapted for algebra-based courses.
@@ -42,7 +42,6 @@ The article recommends classroom interventions as one way to improve the learnin
 
 - [A CCSR research review concludes that four academic mindsets (belonging, growth beliefs, self-efficacy and value) increase perseverance and improve academic behaviors](../claims/four-academic-mindsets-increase-perseverance-and-behaviors.md) [+M]
 - [Students with a stronger sense of belonging tend to show more academic self-confidence, motivation, engagement and achievement (review reports Pedler et al.)](../claims/stronger-belonging-linked-engagement-achievement.md) [+M]
-- [Positive academic mindsets increase perseverance and academic behaviors, yielding higher grades; negative mindsets produce a self-defeating cycle](../claims/mindsets-increase-perseverance-behaviors-grades.md) [+M]
 - [In one woman's interview account, recognition from a peer teaching assistant and from the students she later taught as a peer teacher improved her sense of belonging and self-efficacy in physics-adjacent courses](../claims/recognition-boosts-belonging-self-efficacy-women-physics.md) [+W]
 - [In the SEM model, gender has no direct effects on end-of-physics-2 self-efficacy, interest or identity; gender directly predicts only physics 1 self-efficacy (b = 0.28) and interest (b = 0.36)](../claims/sem-no-direct-gender-effects-physics2-outcomes.md) [+W]
 

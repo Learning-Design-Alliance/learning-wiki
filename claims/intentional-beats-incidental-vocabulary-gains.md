@@ -127,3 +127,5 @@ The studies do not agree. Deliberate study of a list kept its advantage for thre
 - [A teacher's word choices in demonstrations affect students' word-specific learning efficiency: masking words from demonstrations slows their acquisition](teacher-word-choices-affect-student-acquisition.md) — related
 - [Mode of reading has a significant effect on incidental collocation learning from meaningful input](reading-mode-affects-incidental-collocation-learning.md) — related
 - [VR, AR, and ALT implementations consistently improve English vocabulary acquisition in ESL education](vr-ar-alt-improve-esl-vocabulary-acquisition.md) — related
+- [Teaching story words together with families of similar words whose meanings students infer from context was associated with higher standardised reading scores than the same basal readers alone in grades 4 and 5, but control students scored higher in grade 3](inductive-vocabulary-transfer-reading-comprehension.md) — related
+- [Teenage learners of English who heard 14 words sung to a familiar melody recalled more of them than learners who heard the words spoken](musical-mnemonic-delayed-recall-trial.md) — related

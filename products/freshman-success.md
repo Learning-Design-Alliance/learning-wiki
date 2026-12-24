@@ -19,7 +19,7 @@ sources:
 # Freshman Success
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 associational), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Freshman Success is a school-based ninth-grade monitoring and support programme that uses real-time reports to help staff keep students on track during the freshman year.
@@ -30,7 +30,6 @@ Freshman Success is a school-based ninth-grade monitoring and support programme 
 
 ### Claims
 
-- [Chicago's graduation-rate improvements have been credited to changed ninth-grade dropout-prevention practices triggered by on-track accountability and real-time data reports, and the review states accountability by itself was not sufficient](../claims/ontrack-accountability-realtime-data-graduation-gains.md) [+W]
 - [The report treats freshman on-track status as an early indicator correlated with later graduation and dropout](../claims/on-track-early-indicator-graduation.md) [+W]
 
 ## Related Products and Programmes

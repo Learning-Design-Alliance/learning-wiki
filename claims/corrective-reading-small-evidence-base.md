@@ -57,7 +57,6 @@ The WWC's review of the evidence base reports that 24 studies failed evidence sc
 - [The evidence base for Open Court Reading© is thin: of 185 identified studies, only two met WWC group design standards, and none met standards for alphabetics or reading fluency](open-court-reading-small-evidence-base-two-domains-uncovered.md) — related
 - [The evidence base for Read Well® with English language learners is small, resting on one randomized controlled trial of 34 students in one school](read-well-ell-evidence-base-small-one-rct.md) — related
 - [The evidence base for Headsprout Early Reading is limited to one small RCT, supporting only a potentially positive rating](headsprout-evidence-base-small-one-study.md) — related
-- [Small-group instructional intervention for students struggling in literacy and English language development is supported by six RCTs at moderate evidence level](small-group-intervention-literacy-eld-moderate-evidence.md) — related
 - [The evidence base for the program is a single RCT of 3,074 randomly assigned youth, with 1,196 in the follow-up analysis sample, and the WWC rates the extent of evidence as small](challengge-single-rct-small-evidence-base.md) — related
 - [The evidence base for the Wilson Reading System in beginning reading is small, with no studies addressing general reading achievement](wilson-reading-system-small-evidence-base.md) — related
 - [The evidence base for Building Blocks for Math is small and limited to the math domain](building-blocks-evidence-base-small-math-only.md) — related

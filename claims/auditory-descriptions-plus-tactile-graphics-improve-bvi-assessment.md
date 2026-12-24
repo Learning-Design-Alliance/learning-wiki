@@ -46,9 +46,6 @@ The review reports preliminary results from Ferrell et al. (2017) on auditory im
 ## Related Claims
 
 - [Multiple representations improve learning](multiple-representations-improve-learning.md) — the general claim this finding bears on, with the studies behind it
-- [Auditory math access works best when the technology is familiar: Math Speak aided expression identification, and BVI students performed similarly to or slightly better than traditional methods with familiar apps](auditory-access-familiar-technology-bvi-math.md) — related
-- [A multisensory tablet with tonal and vibration feedback produced no significant difference in graphics-comprehension accuracy compared with tactile graphics](multisensory-tablet-no-difference-tactile-graphics.md) — related
-- [BVI students face material and instructional barriers: late STEM materials, error-laden tactile worksheets, and variable teacher graphic descriptions](bvi-material-instructional-barriers.md) — related
 - [Score-access barriers push musicians with BLV toward memorization and listening-based learning, and accessible notation tools miss performance-critical details](blv-score-access-memorization-default.md) — related
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — a broader claim this one bears on
 - [Visual and auditory features of DPBL technologies are appreciated but tactile realism is limited](dpbl-visual-auditory-appreciated-tactile-limited.md) — related
@@ -59,4 +56,3 @@ The review reports preliminary results from Ferrell et al. (2017) on auditory im
 - [After piloting an astronomy show for blind and vision impaired audiences, its makers concluded that visuals need not be excluded, sounds need context first, and tactile models should be optional](dark-tour-of-universe-pilot-success.md) — related
 - [BVI users in a pilot test correctly associated faster vibrations with closer stars and slower vibrations with more distant stars](vibration-distance-mapping-intuitive-bvi.md) — related
 - [Alternative sensory-based experiments, assistive technology and tactile materials improve understanding and engagement for students with visual impairments](sensory-based-experiments-assistive-tech-tactile-materials-improve-understanding.md) — a broader claim this one bears on
-- [BLV participants extracted the intended planetary characteristics from the tactile models when guided by facilitators](blv-participants-extracted-intended-lessons-tactile-models.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: No detectable effects of KIPP Atlanta Collegiate High School on overall credential completion during the study period
-description: No detectable effects of KIPP Atlanta Collegiate High School on overall credential completion during the study period
+title: "No reliable difference in credential completion five years after graduation was detected between KIPP Atlanta Collegiate and comparison high schools in the main model (-0.7 percentage points, p = .44)"
+description: "No reliable difference in credential completion five years after graduation was detected between KIPP Atlanta Collegiate and comparison high schools in the main model (-0.7 percentage points, p = .44)"
 id: kipp-atlanta-no-credential-completion-effect
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: "?"
 ---
 
-# No detectable effects of KIPP Atlanta Collegiate High School on overall credential completion during the study period
+# No reliable difference in credential completion five years after graduation was detected between KIPP Atlanta Collegiate and comparison high schools in the main model (-0.7 percentage points, p = .44)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r?` · `q2`
@@ -38,7 +38,7 @@ Alicia Demers, Ira Nichols-Barrer, Maria Bartlett, Adam Korte, Philip Gleason. (
 
 `q2 · i?` · `associational · r?`
 
-Postsecondary outcomes analysis of KIPP alumni; the report states "no detectable effects on overall credential completion were observed during the study period". This is a null finding with no printed effect size; equivalence was not tested.
+Postsecondary outcomes analysis of KIPP alumni; the report states "no detectable effects on overall credential completion were observed during the study period". The main model gives -0.7 percentage points at five years (p = .440); the model that also controls for earlier achievement gives -6.1 points (p = .013), in favor of the comparison schools. The report warns that its data undercount credentials. Equivalence was not tested.
 
 > "no detectable effects on overall credential completion were observed during the study period"
 
@@ -46,7 +46,6 @@ Postsecondary outcomes analysis of KIPP alumni; the report states "no detectable
 
 
 ## Related Claims
-- [KIPP Atlanta Collegiate High School shows positive impacts on long-term college persistence](kipp-atlanta-collegiate-college-persistence.md) — related
 - [KIPP Atlanta Collegiate High School is associated with higher rates of initial college enrollment](kipp-atlanta-collegiate-higher-college-enrollment.md) — related
 - [KIPP Atlanta middle schools substantially improve student proficiency on Georgia statewide assessments](kipp-atlanta-middle-schools-improve-proficiency.md) — related
 - [KIPP Atlanta middle school impacts on proficiency generally increase across grade levels](kipp-atlanta-impacts-increase-across-grades.md) — related

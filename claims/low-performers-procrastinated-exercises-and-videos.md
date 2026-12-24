@@ -77,3 +77,4 @@ Subtracted epistemic network (Figure 8) comparing midterm high- and low-performi
 - [Goal-setting participation, word count, and GAP predict taking scheduled exams on time, suggesting reduced procrastination](goal-setting-predicts-taking-exams-on-time.md) — related
 - [Online-only instruction is associated with more self-directed learning behaviors and greater reported time on course activities than flipped instruction](online-only-more-self-directed-learning.md) — related
 - [Whether nursing students had passed the first anatomy exam was not significantly associated with how much or when they later watched the course videos](video-usage-timing-no-significant-first-exam-association.md) — related
+- [Students who later showed repeated prohibited behaviour in an exam had viewed less course material, submitted fewer assignments and watched videos on fewer days early in the semester](stable-lms-features-lower-in-high-risk-group.md) — related

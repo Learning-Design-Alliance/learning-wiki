@@ -48,7 +48,6 @@ Randomized controlled trial of 94 high-risk seventh graders (46 ALAS, 48 control
 - [ALAS effects on staying in school are not statistically significant two years after the intervention ends](alas-staying-in-school-null-follow-up.md) — related
 - [ALAS increases the likelihood that high-risk students stay on track to graduate on time at the end of the intervention](alas-progressing-in-school-positive-end-of-intervention.md) — related
 - [Check & Connect has statistically significant positive effects on staying in school for high school students with disabilities](check-and-connect-reduces-dropout-staying-in-school.md) — related
-- [ALAS effects on progressing in school and completing school fade or are non-significant after the intervention](alas-progressing-completing-null-follow-up.md) — related
+- [After ALAS ended, no reliable difference was detected in being on track to graduate at the end of 11th grade (33% vs 26%) or in graduating on time (32% vs 27%)](alas-progressing-completing-null-follow-up.md) — related
 - [Students show signs of dropout risk early in high school, and schools that reach out in the ninth-grade year can keep them on track to graduate](ninth-grade-early-outreach-keeps-students-on-track.md) — related
 - [Check & Connect increases credits accrued (progressing in school) in one RCT](check-and-connect-increases-credits-progressing.md) — related
-- [EWS-style programs (Check & Connect, ALAS) showed positive effects on staying in school in U.S. WWC reviews](check-connect-alas-positive-staying-in-school.md) — related

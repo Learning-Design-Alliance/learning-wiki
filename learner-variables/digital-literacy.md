@@ -13,7 +13,7 @@ generated:
 # Digital Literacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 142 claims (106 show a difference, 19 mixed, 17 no difference) · 116 studies (43 causal, 25 associational, 16 qualitative, 13 review, 9 design, 5 quant-synthesis, 5 theoretical), `q1`–`q4` · 24 of 116 report an effect size · 132 claims rest on one study
+> **Evidence** · 141 claims (105 show a difference, 19 mixed, 17 no difference) · 115 studies (43 causal, 25 associational, 15 qualitative, 13 review, 9 design, 5 quant-synthesis, 5 theoretical), `q1`–`q4` · 24 of 115 report an effect size · 131 claims rest on one study
 
 ## Description
 Whether a learner can *operate* the interface — distinct from [access](access.md), which is whether they can load it at all. It covers navigation, file handling, knowing what is clickable, and the confidence to explore without fear of breaking something. Every course here is delivered digitally, so this is never out of scope, and it is the dimension most often assumed away: a designer fluent in the interface cannot see it.
@@ -172,7 +172,6 @@ Whether a learner can *operate* the interface — distinct from [access](access.
 - [After adjusting for baseline ICT differences, the blended group showed a significant adjusted post-test ICT advantage (partial η2 = 0.048), interpreted cautiously due to baseline non-equivalence](../claims/blended-learning-ict-competence-ancova-advantage.md) [+M] — measured as an outcome of the instruction studied
 - [Digital tools literacy improved significantly over the three test stages (η2p = 0.59), with a significant Time × Year interaction](../claims/digital-tools-literacy-gain.md) [+M] — measured as an outcome of the instruction studied
 - [In AI-enhanced entrepreneurship instruction, students with higher digital literacy showed larger learning gains (30% vs 18% and 10%); no interaction test is printed](../claims/digital-literacy-moderates-ai-learning-gains.md) [+M] — learners who differ on it differ in outcomes
-- [Two students with little computer experience and negative attitudes to technology struggled to use an AI-supported mathematics platform](../claims/ai-literacy-barriers-to-benefit.md) [+W] — learners who differ on it differ in outcomes
 - [Digital literacy scores increased from pretest to posttest in both the CBL-AI class and the traditional teaching class](../claims/both-conditions-gained-digital-literacy.md) [+M] — measured as an outcome of the instruction studied
 - [Within the two participating classes, first-year vocational students receiving CBL-AI had higher posttest digital literacy scores than students receiving traditional teaching](../claims/cbl-ai-higher-posttest-digital-literacy-vocational.md) [+M] — measured as an outcome of the instruction studied
 

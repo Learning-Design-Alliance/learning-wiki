@@ -19,7 +19,7 @@ sources:
 # Direct Instruction
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 55 claims (29 for, 20 mixed, 6 against) · 77 studies (39 causal, 15 quant-synthesis, 12 review, 7 theoretical, 2 associational, 2 qualitative), `q1`–`q4` · 18 of 77 report an effect size · 39 claims rest on one study
+> **Evidence** · 56 claims (29 for, 20 mixed, 7 against) · 79 studies (40 causal, 15 quant-synthesis, 13 review, 7 theoretical, 2 associational, 2 qualitative), `q1`–`q4` · 18 of 79 report an effect size · 40 claims rest on one study
 
 ## Conditional relationship
 
@@ -140,6 +140,7 @@ Immediate procedural performance, conceptual understanding, transfer, delayed re
 - [The study could not determine which instruction type was better; per Figure 2 the implicit group slightly outperformed the explicit group by a small margin](../claims/instruction-type-comparison-inconclusive-implicit-slight-edge.md) [~W]
 - [Studies cited in one paper report that targeted teaching, such as calculation interventions, step-by-step instruction and multimedia lessons, helps learners with mathematics disabilities](../claims/early-explicit-intervention-math-disabilities-review.md) [+W]
 - [Three studies in a 20-article review reported higher achievement with problem-based learning, guided inquiry or cooperative learning than with traditional teaching or control groups](../claims/student-centred-methods-outperform-teacher-centred.md) [-W]
+- [Secondary physics students taught heat energy by guided discovery scored higher on a transfer test about sound and light than those taught by demonstration, and both scored higher than those taught by expository teaching](../claims/guided-discovery-most-effective-physics-transfer.md) [-W]
 
 ## Related Principles
 - [Modeling](modeling.md) — direct instruction depends on visible demonstration, not verbal explanation alone

@@ -46,3 +46,4 @@ ANCOVA on the researcher-developed Arabic achievement test (units 11 and 12) for
 
 ## Related Claims
 - [A Six Hats Model training program significantly improves creative thinking scores of gifted seventh-grade students](six-hats-training-improves-creative-thinking-gifted.md) — related
+- [University students trained with a six thinking hats program scored higher on an Islamic concepts test than students taught in the usual way](six-hats-program-improves-islamic-concepts-achievement.md) — related

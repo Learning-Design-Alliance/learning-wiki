@@ -45,3 +45,5 @@ Transfer question on high/low pressure areas and wind (Table 17): posttest fract
 
 
 ## Related Claims
+- [The belief that clouds always form above water stayed more common right after lessons showing a cloud experiment with a basin of hot water than after a traditional lesson](experiment-strengthens-water-surface-misconception.md) — related
+- [Students who worked in pairs through a tablet learning path on clouds and wind gained less than students in a teacher-led lesson, right after the lesson and a few weeks later](tablet-pc-gains-lower-than-other-formats.md) — related

@@ -17,7 +17,7 @@ sources:
 # Mediate seriation by labelling dimensions separately, using extremum/polarity ordering and loud self-questioning before ordering
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 3 studies (2 causal, 1 qualitative), `q2`–`q3` · 1 of 3 report an effect size · 7 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size · 6 claims rest on one study
 
 ## Description
 The article's mediation recipe teaches children to order multi-dimensional sets by analysing each dimension separately: "labelling dimensions (concepts) before starting the motoric activity", observing nuanced differences, inhibiting impulsiveness, loud self-questioning (e.g. asking which item is darkest or smallest), checking answers, and moving flexibly between dimensions. The extremum method has the child repeatedly select the largest remaining item; the polarity method starts from both extremes and works inward. The child moves to the next dimension only after completing the current one.
@@ -50,7 +50,6 @@ The article's mediation recipe teaches children to order multi-dimensional sets 
 - [Mediated seriation intervention transfers to math readiness more than unmediated practice](../claims/seriation-intervention-transfers-to-math-readiness.md) [+W]
 - [Seriational modifiability predicts post-teaching math readiness beyond prior math scores and demographics](../claims/seriational-modifiability-predicts-math-modifiability.md) [+W]
 - [Self-regulation moderated math gains — only low-self-regulation children improved after mediation — and insertion count significantly predicted math scores while measurements did not](../claims/nins-predicts-math-low-sr-gains.md) [+W]
-- [Preschool children seriated pinecones by size largely by trial and error, and seriating in reverse order was more challenging and needed extensive verbal cueing](../claims/pinecone-seriation-reverse-order-harder.md) [+W]
 
 ## Related Strategies
 - 

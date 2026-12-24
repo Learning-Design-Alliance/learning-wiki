@@ -49,5 +49,4 @@ Qualitative analysis of Extract 2, where learners Lesiba and Lebogang misread si
 
 ## Related Claims
 - [Learners' critical sharing of ideas and the teacher's intentional intervention were the two critical factors for effective folding back](critical-sharing-and-teacher-intervention-effective-folding-back.md) — related
-- [Situated perspective explains Latino students' mathematical meaning-making in bilingual classrooms better than a discontinuity model (review reports Moschkovich, 1996)](situated-perspective-bilingual-math-meaning.md) — related
 - [Folding back to inner layers of understanding supported Grade 10 learners' geometric reasoning on proof tasks](folding-back-supported-grade10-geometric-reasoning.md) — related

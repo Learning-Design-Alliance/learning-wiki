@@ -46,3 +46,4 @@ Same randomized geography experiment with 50 undergraduates; the article reports
 
 ## Related Claims
 - [ARTS's efficiency advantage over the Atkinson algorithm persists at one-week delayed post-test](arts-efficiency-advantage-persists-delayed-test.md) — related
+- [Undergraduates learning African country locations gained more per practice trial when items were spaced by both accuracy and response time than under Atkinson's (1972) accuracy-based scheduling, immediately and a week later](arts-greater-trial-efficiency-than-atkinson.md) — related

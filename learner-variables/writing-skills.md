@@ -13,7 +13,7 @@ generated:
 # Writing Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 298 claims (204 show a difference, 56 mixed, 38 no difference) · 192 studies (115 causal, 30 associational, 21 review, 15 quant-synthesis, 5 design, 4 theoretical, 2 qualitative), `q1`–`q4` · 64 of 192 report an effect size · 289 claims rest on one study
+> **Evidence** · 301 claims (206 show a difference, 56 mixed, 39 no difference) · 195 studies (117 causal, 30 associational, 22 review, 15 quant-synthesis, 5 design, 4 theoretical, 2 qualitative), `q1`–`q4` · 65 of 195 report an effect size · 292 claims rest on one study
 
 ## Description
 Writing skills run from the foundational to the compositional. At the foundation are the motor skills of handwriting, knowledge of letters and print, spelling, punctuation, capitalisation and writing speed. Composition is the expression of ideas in writing: setting goals for a piece, deciding on content and structure, and shaping it for an audience and purpose. Genre knowledge is knowing the elements, vocabulary and order a narrative, persuasive or informative text calls for, and argumentative reasoning is the ability to make and support a claim with evidence and judge other people's arguments. The Learner Variability Navigator covers these as five factors across early childhood, the primary and secondary grades and adult learning.
@@ -336,6 +336,9 @@ They are assessed with curriculum-based measures (copying, dictation, spelling, 
 - [In a study of a six-week cursive letter programme, handwriting, tapping and control groups did not differ significantly over time in phonological awareness, capital letter knowledge, letter writing or fine motor skills](../claims/cursive-letter-programme-no-effect-phonological-awareness-writing-motor.md) [-M] — measured as an outcome of the instruction studied
 - [Whether debating comes before or after SRSD writing lessons makes no significant difference to ninth graders' argumentative text quality](../claims/debate-before-or-after-srsd-no-difference-in-text-quality.md) [-M] — measured as an outcome of the instruction studied
 - [Younger preschoolers appeared to learn cursive letters better by tapping than by handwriting, while older preschoolers did about equally well with both](../claims/tapping-vs-handwriting-letters-younger-older-preschoolers.md) [~M] — measured as an outcome of the instruction studied
+- [A 20-week academic vocabulary program that included writing gave sixth graders small gains in standardised writing and larger gains in taught words, but no reliable gain in standardised reading comprehension](../claims/alias-vocabulary-improves-written-expression.md) [+W] — measured as an outcome of the instruction studied
+- [A year of National Writing Project professional development for grade 3-5 teachers produced no detectable improvement in students' writing quality](../claims/seed-pd-no-impact-student-writing-quality.md) [-W] — measured as an outcome of the instruction studied
+- [Self-regulated strategy development improved the writing of students with emotional and behavioral disorders, with large pooled effects on essay elements, quality and length but smaller ones in randomized trials than in single-case studies](../claims/srsd-writing-ebp-ebd.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Individual Achievement Test (Third Edition)** (Breaux & Frey, 2010): This multi-battery test can be used in a variety of settings to measure ability and screen for potential learning disabilities. There are extensive written expression sub-tests to analyze Composition abilities.

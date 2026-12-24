@@ -53,5 +53,4 @@ Analysis of PDE school climate survey scores from a pre-pandemic year (2018/19) 
 - [A 2021 review series aims to provide a definitive account of the best available evidence on how the COVID-19 pandemic affected America's students academically](pandemic-academic-miss-evidence-review-series.md) — related
 - [The review synthesized 110 studies on the effectiveness of remote learning practices in K-12 settings](rel-ma-remote-learning-review-110-studies.md) — related
 - [Students reported stronger relationships with teachers and peers during the remote/hybrid year, especially high school students, but these gains did not persist after returning in person](stronger-teacher-peer-relationships-remote-year.md) — related
-- [Students' perceptions of their classes and schools matter more for attendance in post-pandemic years than before the pandemic](student-perceptions-attendance-post-pandemic.md) — related
 - [Some learners found aspects of remote and hybrid instruction during the COVID-19 pandemic more inclusive and accessible than traditional in-person modes](remote-hybrid-more-accessible-some-learners.md) — related

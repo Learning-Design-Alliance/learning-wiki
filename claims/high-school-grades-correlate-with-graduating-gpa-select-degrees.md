@@ -48,5 +48,4 @@ Pearson correlation analysis between high school admission grades and graduating
 - [IB, IGCSE, SAT and Jordanian high school entrants graduated with the highest GPAs, with IB students earning the highest graduating GPA](ib-igcse-sat-jordanian-entrants-highest-graduating-gpa.md) — related
 - [Students admitted with Iraqi, Kuwaiti, Libyan, Malaysian and Saudi high school degrees were less likely to graduate than the rest of students](iraqi-kuwaiti-libyan-malaysian-saudi-degrees-less-likely-to-graduate.md) — related
 - [High school GPA is the strongest predictor of college admission, persistence, and graduation, more than ACT or SAT scores](hs-gpa-strongest-college-predictor.md) — a broader claim this one bears on
-- [Course grades and GPA predict high school and college outcomes better than standardized test scores or coursework](grades-better-predictor-than-test-scores.md) — a broader claim this one bears on
 - [High school GPA correlates significantly but weakly (0.3) with graduating GPA among Jordanian dental students](hs-gpa-weak-positive-correlation-dental-aa-gpa.md) — related

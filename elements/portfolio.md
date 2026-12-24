@@ -13,7 +13,7 @@ generated:
 # Portfolio
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 26 claims (20 for, 6 mixed) · 18 studies (9 causal, 3 associational, 2 qualitative, 2 design, 1 review, 1 theoretical), `q1`–`q3` · 1 of 18 report an effect size · 26 claims rest on one study
+> **Evidence** · 25 claims (18 for, 7 mixed) · 17 studies (8 causal, 3 associational, 3 qualitative, 2 design, 1 review), `q1`–`q3` · 1 of 17 report an effect size · 25 claims rest on one study
 
 ## Description
 A portfolio is a purposeful collection of learner work — artifacts, drafts, and reflections — assembled over time to document progress, demonstrate competence, and support self-evaluation. Unlike point-in-time [assessment](assessment.md), it captures process as well as product, and the learner typically participates in selecting and annotating what is included.
@@ -53,7 +53,6 @@ Portfolios support learning primarily by requiring learners to review, evaluate,
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [The portfolio adds context to holistic review that readers say helps level the playing field for applicants from under-resourced high schools](../claims/portfolio-adds-equity-context-holistic-review.md) [~W] — attached 2026-10-10 from Willis et al. (2022), which proposed "Ross Admissions Portfolio (Business Case Discussion + Artifact)".
-- [The authors assert that innovative assessment measures capture POG competencies more fully than traditional standardized tests](../claims/innovative-assessments-capture-pog-competencies.md) [+W]
 - [Skill portfolio measures stratify by demographics: men, younger cohorts, and more educated workers show higher specialisation](../claims/specialisation-demographic-stratification-linkedin.md) [~W]
 - [Ninth graders using Knowledge Forum with portfolios and knowledge-building principles showed higher database inquiry participation than the Knowledge Forum-only class](../claims/kf-portfolio-principles-higher-atk-inquiry.md) [+W]
 - [The portfolio-principles class produced more high-level explanations and deeper explanations than the other two Knowledge Forum classes](../claims/portfolio-principles-deeper-explanations.md) [+W]
@@ -66,7 +65,6 @@ Portfolios support learning primarily by requiring learners to review, evaluate,
 - [EFL tertiary students' ways-of-knowing scores rose significantly from pre- to post-assessment after reflective blogfolios, in one uncontrolled pre-post study](../claims/blogfolios-shifted-ways-of-knowing-toward-connected.md) [+W] — attached 2026-11-02 from Ammar (2016), which proposed "Reflective blogfolios: an online blog-based portfolio framework for a community of arguers in EFL writing classes".
 - [Portfolio analysis showed 85% of experimental-group students completed all portfolio parts versus 57% of control-group students](../claims/portfolio-completion-85-versus-57.md) [+W] — attached 2026-11-03 from Oliva Parera et al. (2015), which proposed "European Language Portfolio (PEL) adapted for the American graduate university context".
 - [Similar shares of students in the CLIL class (61%) and the textbook class (57%) showed evidence of reflection in their portfolio writing](../claims/portfolio-reflection-61-percent-experimental.md) [+W] — attached 2026-11-03 from Oliva Parera et al. (2015), which proposed "European Language Portfolio (PEL) adapted for the American graduate university context"; tests this page's relationship.
-- [E-portfolio use improved ESL students' perceived value of writing and writing self-concept, but not writing anxiety](../claims/eportfolio-improves-writing-value-self-concept-not-anxiety.md) [+W]
 - [Use of pre-structured e-portfolio forms varies greatly between trainees, with substantial percentages of non-use even for mandatory forms in later cohorts](../claims/high-variability-nonuse-of-eportfolio-forms.md) [~W] — attached 2026-11-08 from van der Gulden R et al. (2020), which proposed "Dutch GP training e-portfolio with eleven pre-structured forms designed to combine programmatic assessment with SRL support".
 - [E-portfolio content analysis shows groups addressed conceptualisation, practicality, and knowledge application in CBR](../claims/eportfolios-show-conceptualisation-practicality-application.md) [+M] — attached 2026-11-08 from Chung Eva Yin-han (2019), which proposed "E-portfolios as documentation and assessment tools for PBL processes and outcomes".
 - [Medical leads valued the ePortfolio as a way to systematically record and track students' progress and identify students needing remediation](../claims/eportfolio-tracked-student-progress-remediation.md) [+M] — attached 2026-11-09 from Bleasel J et al. (2016), which proposed "Sydney Medical Program Pebblepad ePortfolio for medicine long case feedback".
@@ -77,10 +75,11 @@ Portfolios support learning primarily by requiring learners to review, evaluate,
 - [Mathematics portfolio total-score rater reliability improved to moderately high levels in 1992-93, particularly in Grade 8](../claims/vermont-math-total-score-reliability-1993.md) [+W] — attached 2026-12-10 from Koretz et al. (1993), which proposed "Vermont statewide portfolio assessment program and its 1992-93 centralized scoring procedures".
 - [No significant difference in civic education learning outcomes between portfolio-assessed and objective-assessed students](../claims/portfolio-vs-objective-assessment-no-difference-civic.md) [~W] — attached 2026-12-10 from Sanjaya et al. (2022), which proposed "Portfolio assessment".
 - [Practitioner nurses who used an e-portfolio alongside clinical governance training scored significantly higher on post-test knowledge than nurses who received the same training alone](../claims/eportfolio-cg-training-higher-posttest-knowledge.md) [+W] — attached 2026-12-11 from Nastaran Najaffard et al. (2024), which proposed "Google Docs-based e-portfolio for weekly reflection on clinical governance standards".
+- [In one university writing class for international students, most of ten students studied were confused by a reflective learning portfolio despite two days of explanation, and reports of confusion largely stopped only after they had assembled their own midterm portfolio](../claims/participation-appropriates-olr-conceptual-underpinnings.md) [~W]
 
 ## The evidence by question
 - *Does building a portfolio in a course raise learners' engagement, achievement and persistence?* [Compared with non-ePortfolio peers, students in courses requiring ePortfolios were generally more engaged, earned higher grades, and were more likely to complete and persist, per the 26-institution project evidence](../claims/epportfolio-courses-engagement-grades-persistence.md) [+W]
-- *What does portfolio evidence add to assessment and selection decisions over a test, and can it be judged consistently?* [The authors assert that innovative assessment measures capture POG competencies more fully than traditional standardized tests](../claims/innovative-assessments-capture-pog-competencies.md) [+W]
+- *What does portfolio evidence add to assessment and selection decisions over a test, and can it be judged consistently?* The authors assert that innovative assessment measures capture POG competencies more fully than traditional standardized tests [+W]
 
 ## Related Elements
 - [Assessment](assessment.md) — portfolios are one assessment format; they need rubrics and scoring procedures to function as evaluation

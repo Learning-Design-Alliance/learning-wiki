@@ -48,3 +48,4 @@ Controlled experiment in which undergraduates learned word-number pairs with GSR
 ## Related Claims
 - [Arousal By Interval Interaction Significant](arousal-by-interval-interaction-significant.md)
 - [Skilled comprehenders show superior one-week retention of a taught knowledge base despite comparable immediate recall](skilled-comprehenders-better-delayed-knowledge-retention.md) — related
+- [University students recalled more words from a list of emotionally arousing words than from a list of less arousing words right after one study trial](high-arousal-words-recalled-better-free-recall.md) — related

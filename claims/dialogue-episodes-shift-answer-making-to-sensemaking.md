@@ -37,7 +37,7 @@ Antoinette Stone, Ruoning Zhang, Brian Utter (2026). AI is ready, but are the st
 
 `q2 · i?` · `qualitative · r2`
 
-Inductive coding of 134 student-GPT dialogue episodes from three graphing topics, compared with the same section's end-of-term assignment submissions, coded by two raters reaching 95% initial agreement. Table II shows Seeking Recipes fell from 52% to 22% and Relating, comparing, differentiating rose from 7% to 15%.
+Inductive coding of 134 student-GPT dialogue episodes from three graphing topics, compared with the same section's end-of-term assignment submissions, coded by two raters reaching 95% initial agreement. Table II shows Seeking Recipes fell from 52% to 22% and Relating, comparing, differentiating rose from 7% to 15%. The assignment was graded, and its rubric encouraged dialogue and asked for at least three iterative dialogue strings, so the cause of the shift is open.
 
 > "Seeking Recipes  52% 22% 
 Seeking Confirmation 26% 16% 

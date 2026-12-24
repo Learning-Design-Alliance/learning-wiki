@@ -52,3 +52,4 @@ Qualitative finding from interviews with 32 apprentices of color in Tennessee an
 - [Participants valued mentors who honestly shared the human costs and difficulties of computer science careers](bpdm-qualitative-relatable-mentors.md) — related
 - [Scholars especially value mentors who attend to their well-being as a whole person, and identity-matched mentoring relationships can be especially meaningful or transformative](whole-person-and-identity-matched-mentoring-valued.md) — related
 - [Peers and mentors played crucial roles in students' learning journeys in the Pathways program](peer-mentor-relationships-quantum-program.md) — related
+- [Interviewed teacher apprentices of color said time teaching in classrooms under a mentor was the most valuable part of their preparation, and that uneven mentoring weakened it](rtap-in-classroom-experience-most-valued.md) — a broader claim this one bears on

@@ -46,5 +46,4 @@ Comparative educator-satisfaction finding from the 10 evaluation districts, repo
 
 ## Related Claims
 - [Providing educators with performance feedback and offering pay-for-performance bonuses can improve student achievement, with positive cumulative impacts on math or reading in some years](performance-feedback-and-pay-for-performance-improve-achievement.md) — related
-- [The TIF evaluation is designed to estimate impacts of performance pay on student achievement and on educators' attitudes, awareness, mobility, and recruitment](tif-evaluation-outcome-domains-design.md) — related
 - [Most teachers and principals reported satisfaction with professional opportunities, school environment, and the TIF program](tif-most-educators-satisfied.md) — related

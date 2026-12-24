@@ -48,7 +48,6 @@ Descriptive statement from the NWEA Research page about the tool's purpose: it w
 
 ## Related Claims
 - [After the U.S. Department of Education offered assessment waivers to all 50 states in 2019-2020, many educators and policymakers advocated restarting assessment programs in 2020-2021 to evaluate teaching and learning and inform recovery policies](assessment-restart-advocacy-after-2020-waivers.md) — related
-- [The dashboard reports median achievement percentiles normed to a nationally representative pre-COVID sample and projected proficiency against state cut scores](dashboard-metrics-percentiles-and-proficiency-projections.md) — a narrower finding that bears on this claim
 - [Students with disabilities may have experienced disproportionate academic impacts from COVID-19, according to NWEA research](swd-disproportionate-covid-academic-impacts.md) — related
 - [NWEA reports positive recovery trends in K-2 academic recovery following the COVID pandemic](k2-academic-recovery-positive-trends-post-covid.md) — related
 - [A NWEA brief highlights middle school reading as an urgent challenge in academic recovery, with evidence of post-COVID-19 declines among struggling adolescent readers](struggling-adolescent-readers-post-covid-declines-brief.md) — related

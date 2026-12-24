@@ -47,3 +47,4 @@ Correlational analysis of the MEWS large-scale dataset (N = 2,722 upper-secondar
 - [Word-level CEFR distributions predicted with an LLM differentiate essay-level proficiency bands better than PoS-based predictions and yield stronger holistic-score correlations on EFCAMDAT](llm-word-features-essay-proficiency-efcamdat.md) — related
 - [Additional writing time produces moderate score increases, with mixed evidence on group effects](additional-essay-time-moderate-score-gains.md) — related
 - [Essay length correlated with both multiple-text comprehension indicators, which were not significantly associated with each other](essay-length-correlates-mtc-arguments-integration.md) — related
+- [The text features that best predicted human essay scores differed between two exams for learners of English, so one exam's scoring features may not suit another](aes-predictive-features-not-generalizable-across-corpora.md) — related

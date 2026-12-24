@@ -69,3 +69,4 @@ Open-response survey segments assigned multiple codes revealed "the interwoven n
 - [Open-project students more often cited lack of time, while requests for better equipment were similar across both lab formats](open-project-students-cite-lack-of-time.md) — related
 - [Lack of technical support and time constraints are the most frequently reported barriers to active learning in Middle Eastern healthcare colleges](barriers-technical-support-time-constraints-active-learning.md) — related
 - [Key barriers to SBE implementation are lack of knowledge or training, lack of awareness of resources, limited time and resources, and limited institutional support](sbe-barriers-knowledge-time-institutional-support.md) — a broader claim this one bears on
+- [Bhutanese grade 11 and 12 teachers and students most often named large classes in small rooms, then an overfull syllabus, as what limits Kagan cooperative learning structures](class-size-space-top-kcls-barrier.md) — related

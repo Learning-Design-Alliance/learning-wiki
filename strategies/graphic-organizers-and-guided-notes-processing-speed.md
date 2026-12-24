@@ -13,7 +13,7 @@ generated:
 # Graphic Organizers and Guided Notes (Processing Speed)
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 10 claims (5 for, 3 mixed, 2 against) · 33 studies (15 causal, 9 quant-synthesis, 8 review, 1 theoretical), `q1`–`q4` · 11 of 33 report an effect size
+> **Evidence** · 10 claims (5 for, 3 mixed, 2 against) · 34 studies (15 causal, 9 quant-synthesis, 9 review, 1 theoretical), `q1`–`q4` · 11 of 34 report an effect size
 
 ## Description
 This strategy provides students with pre-structured supports — graphic organizers (visual maps of relationships among ideas) or guided notes (lecture outlines with deliberate blanks, cues, and headings) — during direct instruction. The structure externalizes the organizational demands of note-taking so students can devote working memory to comprehending content rather than deciding what to record and how to format it.

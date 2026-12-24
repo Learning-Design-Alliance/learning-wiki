@@ -30,7 +30,7 @@ sources:
 # Video Replay Analysis
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 39 claims (26 for, 13 mixed) · 42 studies (11 qualitative, 9 causal, 7 quant-synthesis, 6 review, 4 design, 3 theoretical, 2 associational), `q1`–`q4` · 7 of 42 report an effect size · 34 claims rest on one study
+> **Evidence** · 41 claims (28 for, 13 mixed) · 43 studies (11 qualitative, 10 causal, 7 quant-synthesis, 6 review, 4 design, 3 theoretical, 2 associational), `q1`–`q4` · 7 of 43 report an effect size · 36 claims rest on one study
 
 ## Conditional relationship
 
@@ -166,6 +166,8 @@ Noticing in a recording, explaining it, the next performance and lasting change 
 - [In four studies residents tolerated being recorded or found video review useful for learning, and in one of them initial discomfort disappeared](../claims/resident-perceptions-video-recording-positive.md) [~W]
 - [In surgical training, video-based coaching produces significantly larger improvement in technical skill from baseline to final assessment than control conditions](../claims/vbc-larger-change-scores-baseline.md) [+W]
 - [Incorporating video review feedback into leadership training had a positive effect on emergency medicine residents' team-leader performance in a pilot study](../claims/video-review-feedback-resident-leadership-pilot.md) [+W]
+- [Pre-service clinical teachers who took a seminar and reviewed videos of their teaching with a researcher gave more evaluative, explanatory and movement-specific feedback than those given the seminar alone or no training](../claims/fishman-subcategory-differences-video-feedback-group.md) [+W]
+- [In a six-teacher exploratory study, teachers of children with autism who reviewed videos of their own teaching with a mentor improved more in teaching accuracy than teachers who reviewed theirs alone](../claims/mentored-vsm-training-greatest-improvement.md) [+W]
 
 ## Related Principles
 - [Purposeful Reflection](reflection.md) — replay provides concrete evidence for reflection instead of relying on memory alone.

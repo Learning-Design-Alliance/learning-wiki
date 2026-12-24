@@ -49,3 +49,4 @@ Narrative review attribution: the article reports, citing Scerbo et al. (2006), 
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
 - [VRS for IV injection did not significantly improve performance confidence compared with IV arm simulator training](vrs-iv-injection-no-confidence-difference.md) — related
 - [Prior studies comparing FCBS and SBE on nursing student performance report mixed findings, including null results](prior-fcbs-sbe-performance-mixed.md) — related
+- [Nursing students trained in drawing blood on a virtual reality simulator and those trained on a plastic arm showed no reliable difference in performance on real patients](no-significant-difference-traditional-vs-vrs-phlebotomy-metrics.md) — a narrower finding that bears on this claim

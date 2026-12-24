@@ -46,6 +46,5 @@ Survey ratings of preferred instructional approaches among staff and student res
 
 ## Related Claims
 - [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
-- [Integrating literacy and science within authentic real-world experiences can produce greater learning in both areas than teaching either separately](integrated-literacy-science-greater-learning-than-separate.md) — a broader claim this one bears on
 - [Organization-simulation knowledge practices support interdisciplinary learning](organization-simulation-knowledge-practices-support-interdisciplinary-learning.md) — related
 - [Engineering students prefer systematic creative-design approaches and technology-supported problem solving more than medical students](engineering-students-prefer-systematic-creativity-approaches.md) — related

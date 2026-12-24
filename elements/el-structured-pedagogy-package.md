@@ -18,7 +18,7 @@ sources:
 # Structured pedagogy package: student books, teachers' guides, and teacher professional development
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 3 claims (1 for, 1 mixed, 1 against) · 3 studies (2 causal, 1 qualitative), `q1`–`q3` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 4 studies (3 causal, 1 qualitative), `q1`–`q3` · 0 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 The brief describes structured pedagogy as "a coordinated approach to improving classroom instruction that involves provision of student materials and lesson plans, training, and continuous support." Its components include student books and textbooks, structured teachers' guides varying from scripts specifying "what teachers are expected to say" to suggested activities, and both pre- and in-service teacher professional development, which the brief calls essential. Programs "introduce skills gradually, building incrementally on the skills and knowledge students already have."
@@ -42,6 +42,7 @@ The brief describes structured pedagogy as "a coordinated approach to improving 
 - [Teacher participation in the MACE professional development program added no measurable effect on any student outcome](../claims/mace-pd-no-student-effect.md) [-W]
 - [The EGRS RCT found that the structured pedagogy model combining on-site coaching, quality materials, and scripted lesson plans was the most effective of the tested models for improving early grade reading outcomes](../claims/egrs-coaching-model-most-effective-rct.md) [+W]
 - [Classroom observations revealed uneven adherence to training, with repetition and chorus reading still dominating classes](../claims/observations-uneven-adherence-chorus-reading.md) [~W]
+- [Sixth-grade science teachers given biweekly training and scripted literacy-infused lessons spent more class time on English language support strategies than teachers following the usual district curriculum](../claims/treatment-teachers-more-esl-strategies-observation.md) [+W]
 
 ## Related Elements
 

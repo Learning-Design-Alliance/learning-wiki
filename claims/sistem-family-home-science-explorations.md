@@ -45,5 +45,4 @@ Documentation of families' home explorations and Parent/Educator meeting data; p
 
 
 ## Related Claims
-- [Family engagement is connected to stronger social-emotional development, higher attendance, and better academic outcomes](family-engagement-linked-better-outcomes.md) — a broader claim this one bears on
 - [Inclusive, family-focused co-curricular events deepened relationships between educators and parents](family-focused-co-curricular-events-relationships.md) — related

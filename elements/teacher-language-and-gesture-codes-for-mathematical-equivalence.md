@@ -18,7 +18,7 @@ sources:
 # Teacher Language and Gesture Coding Scheme for Mathematical Equivalence
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A coding scheme with four language codes (ISA, "is the same as"; DEF, definition; BAL, balance; FORM, equation form) and two gesture codes (GBAL, balance gesture; GSIDES, equation sides gesture) for a teacher's talk about equations. The authors developed it iteratively from classroom video, settling on a scheme "that focused on the teacher’s use of language around equations and the meaning of the equal sign during whole-group discussion."
@@ -43,6 +43,7 @@ A coding scheme with four language codes (ISA, "is the same as"; DEF, definition
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Across seven kindergarten equivalence lessons, the teacher's sides-of-equation gesture (GSIDES) was coded 38 times, the most of any language or gesture code](../claims/gsides-gesture-most-frequent-teacher-code-in-kindergarten-equal-sign-lessons.md) [+W]
+- [In one kindergarten class's early algebra lessons, the teacher mostly read \"=\" as \"is the same as\" and pointed to each side while students wrote equations, then spoke of equations as \"balanced\" when students judged and solved them](../claims/teacher-shifts-equal-sign-language-with-kindergarten-lesson-focus.md) [+W]
 
 ## Related Elements
 - [Gestures](../strategies/gestures.md)

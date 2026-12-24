@@ -19,7 +19,7 @@ sources:
 # Cognitive Styles
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 26 claims (3 for, 18 mixed, 5 against) · 26 studies (12 causal, 9 review, 3 theoretical, 1 quant-synthesis, 1 associational), `q1`–`q4` · 6 of 26 report an effect size · 23 claims rest on one study
+> **Evidence** · 26 claims (3 for, 18 mixed, 5 against) · 27 studies (12 causal, 10 review, 3 theoretical, 1 quant-synthesis, 1 associational), `q1`–`q4` · 6 of 27 report an effect size · 23 claims rest on one study
 
 ## Conditional relationship
 

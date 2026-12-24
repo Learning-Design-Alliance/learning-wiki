@@ -127,3 +127,5 @@ Following an earlier successful large-scale replication in the same Midwestern s
 - [The belonging intervention is highly cost-effective and scalable, at approximately $1.35 per student per academic year](belonging-intervention-low-cost-scalable.md) — related
 - [Values affirmation integrated into college science courses reduces gender and social class achievement gaps, but effects are context-sensitive](values-affirmation-college-gaps.md) — related
 - [Values affirmation effects on FG students' long-term GPAs are mediated by independent themes in their essays](values-affirmation-independence-mediation.md) — a narrower finding that bears on this claim
+- [Girls outscored boys in reading among seventh graders in the comparison group but not among those assigned self-affirmation writing, a result that did not hold in every analysis](self-affirmation-erased-female-reading-advantage.md) — related
+- [Self-affirmation writing showed no detectable reduction in the Black-White test score gap among seventh graders in a district-wide randomised trial](self-affirmation-no-black-white-gap-reduction.md) — reports the opposite

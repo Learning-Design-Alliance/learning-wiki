@@ -39,7 +39,7 @@ sources:
 # Teacher professional development should include ongoing activities like study teams and peer coaching rather than only occasional large-group sessions
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 67 claims (46 for, 17 mixed, 4 against) · 55 studies (15 causal, 11 review, 10 design, 8 qualitative, 6 associational, 4 quant-synthesis, 1 theoretical), `q1`–`q4` · 9 of 55 report an effect size · 59 claims rest on one study
+> **Evidence** · 74 claims (48 for, 20 mixed, 6 against) · 58 studies (17 causal, 11 review, 10 design, 9 qualitative, 6 associational, 4 quant-synthesis, 1 theoretical), `q1`–`q4` · 11 of 58 report an effect size · 66 claims rest on one study
 
 ## Conditional relationship
 
@@ -186,6 +186,13 @@ Observed practice, student achievement, teacher satisfaction and maintenance aft
 - [Teachers' use of instructional strategies, counted by observers, did not change significantly after brief CSC coaching](../claims/csc-coaching-no-significant-instructional-count-gains.md) [-W]
 - [Both experimental and control teachers made fewer fractions errors at post-test, with a larger drop in the lesson study with resource kit group, though no between-group test is reported](../claims/fraction-errors-reduced-both-groups-greater-in-experimental.md) [+W]
 - [Treatment teachers showed higher engagement in specific learning activities such as working with study groups and observing other teachers](../claims/cti-higher-engagement-learning-activities.md) [+W]
+- [Most teachers in a technology coaching programme said their teaching improved, and those who saw the coaching as a voluntary, non-evaluative partnership reported more improvement](../claims/coaching-improves-classroom-challenge-categories.md) [~W]
+- [Job-embedded professional development for early education leaders and teachers produced no reliable difference in children's teacher-rated learning and development after one or two years](../claims/ece-pdi-gold-prepost-null.md) [-W]
+- [First graders in schools given formative assessment tasks, rubrics and weekly teacher team meetings scored 0.24 standard deviations higher in mathematics than first graders in control schools](../claims/mfas-grade1-student-effect-024.md) [~W]
+- [Children enrolled for two years in centers whose leaders and teachers received job-embedded professional development grew faster in teacher-rated social-emotional development than comparison children, with no reliable difference in language, cognitive, literacy or mathematics growth](../claims/ece-pdi-two-year-sel-growth-effect.md) [+W]
+- [No reliable difference in observed classroom formative assessment practice was detected between teachers given a formative assessment system with weekly team meetings and control teachers](../claims/mfas-no-opfam-observation-effect.md) [-W]
+- [Rural science teachers and their coaches said teachers gain most from coaching when they are willing to engage, believe their students can adapt and know the basics of their subject](../claims/requisite-teacher-characteristics-qualitative-findings.md) [~W]
+- [Kindergartners in schools given formative assessment tasks, rubrics and weekly teacher team meetings scored 0.20 standard deviations higher in mathematics than kindergartners in control schools](../claims/mfas-kindergarten-student-effect-020.md) [+W]
 
 ## Related Principles
 

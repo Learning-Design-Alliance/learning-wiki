@@ -46,8 +46,6 @@ School-level profile regression analysis using statewide data predicted school a
 
 
 ## Related Claims
-- [Long Beach schools with assigned math coaches showed markedly and disproportionately rising CAASPP scores, though causation could not be tied to coaching](long-beach-coach-assigned-schools-caaspp-rose.md) — related
 - [MiC middle schools outperformed prediction in 2016 and 2017 but the advantage faded by 2018, while non-selected comparison districts improved significantly](mic-middle-school-advantage-faded-2018.md) — related
 - [The lowest-performing MiC elementary schools made increasingly greater progress beyond prediction as CCSS-M implementation deepened from 2016 to 2018](mic-lowest-elementary-schools-increasing-progress.md) — a narrower finding that bears on this claim
 - [English learners in nearly all MiC districts showed stronger annual CAASPP mathematics gains than their statewide peers from 2015 to 2017 despite remaining mostly at the lowest achievement level](mic-english-learners-stronger-gains.md) — related
-- [PPE schools showed larger percentage increases in proficient students than non-PPE schools on statewide ELA and mathematics assessments, 2015–2017](ppe-schools-achievement-gains-2015-2017.md) — related

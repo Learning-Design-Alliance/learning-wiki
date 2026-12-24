@@ -18,7 +18,7 @@ sources:
 # Combining challenge-based learning, community-engaged learning, COIL, and cross-university collaboration in one course design
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (2 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article presents a course-level design pattern in which societal engagement (via CBL and CEL), a global challenge, and collaboration (via COIL and a cross-university collaboration) are combined. "Figure 1 shows a visual conceptualization of the similarities and differences between the different approaches to societal en - gagement used to design this course," and Figure 2 summarizes how these approaches were integrated within the course. CBL structures experiential learning through engage, investigate, and act stages, while CEL emphasizes long-term reciprocal partnerships.
@@ -44,7 +44,6 @@ The article presents a course-level design pattern in which societal engagement 
 ### Claims
 
 - [Developing and delivering an integrated CBL/CEL/COIL planetary health course yielded three key lessons on flexibility, structural reform, and equitable partnerships](../claims/planetary-health-course-three-key-lessons.md) [+W]
-- [Cross-sector education partnerships that overcome common challenges are characterized by shared goals, mutually reinforcing activities, and effective communication](../claims/cross-sector-partnership-success-characteristics.md) [~W]
 
 ## Related Patterns
 
@@ -85,7 +84,6 @@ Institutions delivering shared cross-university courses face structural barriers
 ### Claims
 
 - [Developing and delivering an integrated CBL/CEL/COIL planetary health course yielded three key lessons on flexibility, structural reform, and equitable partnerships](../claims/planetary-health-course-three-key-lessons.md) [+W]
-- [Cross-sector education partnerships that overcome common challenges are characterized by shared goals, mutually reinforcing activities, and effective communication](../claims/cross-sector-partnership-success-characteristics.md) [~W]
 
 ## Related Principles
 - 

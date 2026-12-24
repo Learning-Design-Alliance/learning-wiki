@@ -46,3 +46,5 @@ Qualitative finding from focus group sessions. Several teacher-researchers regar
 
 ## Related Claims
 - [Implementation projects most commonly fail due to simplistic planning, lack of adaptation, and poor teamwork](implementation-failure-modes-planning-adaptation-teamwork.md) — related
+- [Teachers doing their first action research projects struggled to document valid evidence of change, and many moved toward building explanations from classroom observation](action-research-epistemic-shift.md) — related
+- [Urban teachers who completed action research projects described moving from fixing problems with ready-made solutions to asking how their students make sense of things](action-research-shifts-to-problem-posing.md) — a narrower finding that bears on this claim

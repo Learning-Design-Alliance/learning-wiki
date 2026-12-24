@@ -17,7 +17,7 @@ sources:
 # Include illustrated comic books in self-directed reading schemes
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that avid language learners consider illustrated comic books in their self-directed and self-selected reading lists. As the author states, "Students, by reading comic materials will be able to get a sense of pleasure which will, in turn, increase their interest and reading ability." This strategy leverages pleasurable reading to build reading habits and comprehension outside the classroom.
@@ -40,7 +40,6 @@ The article recommends that avid language learners consider illustrated comic bo
 
 ## Claims
 
-- [Comic reading materials improve EFL reading comprehension more than general texts and pictures](../claims/comic-materials-improve-efl-reading-comprehension.md) [+W]
 
 ## Related Strategies
 

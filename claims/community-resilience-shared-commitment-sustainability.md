@@ -48,6 +48,5 @@ Authors' lessons-learned reflection from the narrative analysis of the IMPDET pr
 ## Related Claims
 - [Voluntary external supervisors were critical to sustaining the program, requiring ethical and career incentives when economic resources are scarce](voluntary-supervisor-incentives-scarce-resources.md) — a narrower finding that bears on this claim
 - [Oakland Unified sustained its full-service community schools initiative through leadership turnover and lean funding by engaging stakeholders, braiding funding sources, and enacting formal policy commitments](ousd-sustained-fscs-through-stakeholders-funding-policy.md) — a broader claim this one bears on
-- [Schools with distinct educational models show positive achievement effects when they feature small size, personalization, positive relationships, and educator collaboration](model-schools-common-features.md) — related
 - [Positive pivotal factors in one sustainability pillar can compensate for negative pivotal factors in other pillars of an online study program](pillar-compensation-online-program-sustainability.md) — a broader claim this one bears on
 - [Project-based funding for OER risks the resource becoming obsolete when the funding duration runs out](oer-project-funding-obsolescence.md) — related

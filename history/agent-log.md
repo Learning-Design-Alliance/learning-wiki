@@ -5,6 +5,24 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-24 (afternoon) · 1,029 claims back, 642 out, on how their reports' studies were done
+
+- **What was judged.** The report check read 2,761 reports with no DOI: the ones behind claims removed on 2026-10-15 and 2026-11-28 for having none, and the ones behind
+  standing claims. About $75. 1,476 of them were then read in full by agents. **Readers trusted 451 of the 552 the check had passed (82%) and overruled it on 304 of the 924 it had
+  failed**, usually where a well-described study left one detail out. So a pass is enough for a claim to stand and a fail is only a reason to read. Readers' verdicts are in `sources/reports.ndjson`
+  under `reader` and stand over the models'.
+- **Back: 1,029 claims from 1,094 reports**, eight of them folded at once into a claim that already said the same. The old pages were recovered from history and each was checked against its report; 3,204 stayed out (costs, staffing counts, satisfaction, other
+  authors' findings, repeats, or a study not sound enough). Nearly every one that returned was corrected first: p values and sizes added, non-significant results
+  worded as "no reliable difference detected", correlations no longer called effects. 28 arXiv and 6 other reports turned out to have DOIs, now verified and cited.
+- **Blind check** of 60 of them by ten fresh readers: 31 faithful, 29 with a minor slip, none misleading. They doubted the study behind 8 of the 60. The slips are fixed.
+- **Out: 642 standing claims**: 604 whose every report failed and was read in full, and 38 that were not their report's own finding or were false to it. None was cited by a
+  principle, a pattern, ten or more designs or an observation record. The log is `eval/removed/pages.ndjson`.
+- 83 standing claims kept on sound reports had their wording corrected (9 of them had been marked for removal). 557 links into topic pages were added, each confirmed by a second model, and 117 into
+  learner-variable pages, whose old sections on the restored claims were dropped and rebuilt because some said instruction changed an outcome the study found unchanged.
+- **Not judged, and left alone:** claims whose report could not be downloaded. Mathematica's robots.txt refuses automated readers, so its reports were read only where ERIC holds a copy.
+  Four claims cite "Who Needs to Recover Algebra Credit" (hub-5676) while the cached text is another brief of that series: check them against the right one.
+- Six 1910s-1920s journal records had a modern article cached under their id. Their claims stay out, and the check's verdicts on those texts were dropped.
+
 ## 2026-12-24 (midday) · Reports with no DOI are judged on how the study was done, not on who published them
 
 - **Asked for by the maintainer**: "a better way to get and add reports to the trusted list based on quality of research not the organization's reputation

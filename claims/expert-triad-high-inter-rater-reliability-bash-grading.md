@@ -113,3 +113,4 @@ Inter-rater reliability analysis of three instructors' independent grades of the
 - [The teaching-evaluation questionnaire showed inter-rater reliability ICCs of 0.81/0.80 and criterion validity ICCs of 0.42/0.34 across Grades 2019–2020](pbl-questionnaire-reliability-iccs-immunochemistry.md) — related
 - [Automated AI scoring shows strong agreement with independent human grading across communication, history taking, clinical reasoning, and total score](ai-consultant-scoring-strong-human-agreement.md) — related
 - [Assessment instruments show excellent internal consistency and inter-rater reliability in the feasibility study](simulator-assessment-reliability-excellent.md) — related
+- [Two researchers scoring 95 interview quotations from eight teacher educators with the Reflective Judgment Model rubric reached high consistency (Cronbach's alpha .93), counting only quotations both had picked out](rjm-high-interrater-reliability-teacher-educators.md) — related

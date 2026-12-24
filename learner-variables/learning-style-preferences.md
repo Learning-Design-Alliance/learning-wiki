@@ -13,7 +13,7 @@ generated:
 # Learning-Style Preferences
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 99 claims (43 show a difference, 22 mixed, 34 no difference) · 60 studies (32 causal, 11 associational, 8 review, 4 design, 2 qualitative, 2 theoretical, 1 quant-synthesis), `q1`–`q3` · 11 of 60 report an effect size · 98 claims rest on one study
+> **Evidence** · 98 claims (43 show a difference, 21 mixed, 34 no difference) · 59 studies (31 causal, 11 associational, 8 review, 4 design, 2 qualitative, 2 theoretical, 1 quant-synthesis), `q1`–`q3` · 11 of 59 report an effect size · 97 claims rest on one study
 
 ## Bottom line
 
@@ -87,7 +87,6 @@ Learning-style preferences are learners' reported preferences for one mode or fo
 - [Using learning styles for differentiated instruction is problematic and not advisable to spend much teaching time on](../claims/learning-styles-problematic-for-di.md) [-W] — an effect differed by reported style in this study; matching to style is not supported overall
 - [Most learners report that visual input helps them understand speakers](../claims/visual-input-helps-comprehension-perceptions.md) [+M] — learners reporting different styles differed here; not a test of matching instruction to style
 - [Students' perception that visual strategies are better than traditional methods strongly predicts their preference for using them.](../claims/perceived-usefulness-predicts-preference-for-visual-strategies.md) [+M] — instruction changes reported style
-- [There is an interaction effect between cooperative learning model and Kolb learning style on learning results in Basics of Political Science](../claims/interaction-cooperative-model-learning-style-outcomes.md) [~M] — an effect differed by reported style in this study; matching to style is not supported overall
 - [Kinesthetic learners have higher emotional intelligence than auditory learners (8.35% higher) and read learners (6.11% higher)](../claims/kinesthetic-higher-emotional-intelligence-than-auditory-read.md) [+M] — learners reporting different styles differed here; not a test of matching instruction to style
 - [Learning style (auditory, read, kinesthetic) has a statistically significant effect on elementary students' emotional intelligence](../claims/learning-style-significant-effect-emotional-intelligence.md) [+M] — learners reporting different styles differed here; not a test of matching instruction to style
 - [The interaction between learning model and learning style on emotional intelligence is not significant](../claims/model-by-learning-style-interaction-not-significant.md) [-M] — an effect differed by reported style in this study; matching to style is not supported overall

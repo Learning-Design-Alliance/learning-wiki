@@ -47,4 +47,3 @@ The author's retrospective assessment, stated in the Executive Summary of this p
 ## Related Claims
 - [States used ESEA flexibility to move away from the 100 percent proficiency goal and target a narrower set of low-performing schools for support](esea-flexibility-narrowed-accountability-focus.md) — related
 - [A 2015 WestEd report attributes harm to AI/AN education to NCLB, citing research in which Navajo students' standardized test scores fell by as much as 50 percent over three years in highly scripted English programs](nclb-negative-effects-ai-an-students.md) — related
-- [Decentralization and accountability acted as sorting mechanisms stratifying schools by initial capacity to respond](decentralization-accountability-sorting-mechanisms-school-capacity.md) — related

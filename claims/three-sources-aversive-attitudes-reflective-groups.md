@@ -46,4 +46,3 @@ Thematic content analysis of focus group and individual interviews identified th
 
 ## Related Claims
 - [Preclinical medical students' attitudes toward reflective group discourse on professional challenges are diverse, with some valuing the mentoring program and others expressing aversive attitudes](diverse-student-attitudes-reflective-mentoring-groups.md) — a broader claim this one bears on
-- [Balanced SEL frameworks cover intrapersonal, interpersonal, and cognitive competencies and mix skills, knowledge, and attitudes](balance-criterion-intrapersonal-interpersonal-cognitive-competencies.md) — a broader claim this one bears on

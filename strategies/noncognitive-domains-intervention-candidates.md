@@ -17,7 +17,7 @@ sources:
 # Treat noncognitive domains (self-efficacy, personality, behavior problems) as plausible candidates for intervention to support educational achievement
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 8 claims (8 for) · 6 studies (2 quant-synthesis, 2 review, 1 associational, 1 theoretical), `q2`–`q3` · 1 of 6 report an effect size · 7 claims rest on one study
+> **Evidence** · 7 claims (7 for) · 5 studies (2 quant-synthesis, 1 review, 1 associational, 1 theoretical), `q2`–`q3` · 1 of 5 report an effect size · 6 claims rest on one study
 
 ## Description
 Because the study found strong connections between noncognitive domains and educational achievement, the authors recommend that "these domains are also plausible candidates for intervention". This is an implementable direction for educational practice: interventions targeting self-efficacy, personality-related traits, or behavior problems, alongside the trend toward personalized learning supported by educational technology.
@@ -46,7 +46,6 @@ Because the study found strong connections between noncognitive domains and educ
 - [GCSE core-subject achievement is more heritable (62%) than any of nine predictor domains (35–58%), with shared environment accounting for 26% of GCSE variance](../claims/gcse-heritability-62-percent-univariate.md) [+W]
 - [The nine domains jointly explain 75% of GCSE heritability; non-intelligence domains collectively explain 50%, nearly matching intelligence alone (51%)](../claims/multivariate-75-percent-gcse-heritability.md) [+W]
 - [The nine predictor domains account for 45% of the phenotypic variance of GCSE](../claims/nine-domains-45-percent-phenotypic-gcse-variance.md) [+W]
-- [Positive academic mindsets increase perseverance and academic behaviors, yielding higher grades; negative mindsets produce a self-defeating cycle](../claims/mindsets-increase-perseverance-behaviors-grades.md) [+W]
 - [The framework's literature review reports students' academic mindsets, learning strategies, perseverance, and behaviors were clearly and significantly related to school performance](../claims/noncognitive-factors-related-to-school-performance-farrington-2012.md) [+W]
 - [Positive teacher–student relationships are associated with greater student engagement and, more weakly, with achievement](../claims/teacher-student-relationships-improve-engagement.md) [+W]
 

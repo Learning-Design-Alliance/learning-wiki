@@ -46,4 +46,3 @@ ANOVA of post-test scores by study branch in the randomised pharmacology trial. 
 
 ## Related Claims
 - [E-learning students achieved the highest post-test scores, significantly higher than seminar and lecture groups](elearning-outperformed-instructed-groups-pharmacology-posttest.md) — related
-- [Second Life-based mathematics instruction significantly increased students' agreement that mathematics is interesting (z=2.95, p<.05)](sl-math-robot-interest-item-increase.md) — related

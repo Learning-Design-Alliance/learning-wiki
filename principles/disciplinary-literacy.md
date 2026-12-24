@@ -19,7 +19,7 @@ sources:
 # Disciplinary Literacy
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 21 claims (12 for, 9 mixed) · 36 studies (16 causal, 7 review, 5 theoretical, 4 quant-synthesis, 2 qualitative, 2 design), `q1`–`q4` · 8 of 36 report an effect size · 14 claims rest on one study
+> **Evidence** · 22 claims (12 for, 9 mixed, 1 against) · 38 studies (17 causal, 8 review, 5 theoretical, 4 quant-synthesis, 2 qualitative, 2 design), `q1`–`q4` · 9 of 38 report an effect size · 15 claims rest on one study
 
 ## Conditional relationship
 
@@ -145,6 +145,7 @@ Comprehension of new texts, the practised disciplinary thinking skill, disciplin
 
 - [Reading Apprenticeship® shows uncertain effects on social studies achievement in one study](../claims/reading-apprenticeship-uncertain-social-studies.md) [~W]
 - [Gevinson identified five dimensions of expert literary reading behavior shared across expert readers](../claims/gevinson-five-dimensions-expert-literary-reading.md) [+W]
+- [Training high school English, history and biology teachers in Reading Apprenticeship produced no reliable difference in students' literacy scores overall after two years](../claims/raise-full-sample-literacy-impact-not-significant.md) [-W]
 
 ## Related Principles
 - [Annotating](annotating.md) — annotation schemes can be discipline-specific (e.g., sourcing marginalia in history), making expert reading moves visible

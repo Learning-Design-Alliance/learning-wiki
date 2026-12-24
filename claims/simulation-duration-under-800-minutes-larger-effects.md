@@ -45,5 +45,7 @@ Moderator analysis by duration in the meta-analysis (Table 2): less than 800 min
 
 
 ## Related Claims
-- [Trials of virtual simulation longer than 30 minutes showed larger skills effects than trials of shorter simulation, but the longer trials were also the nonimmersive ones](virtual-simulation-duration-over-30-minutes-skills.md) — related
+- [Trials of virtual simulation longer than 30 minutes showed larger skills effects than trials of shorter simulation, but the longer trials were also the nonimmersive ones](nonimmersive-virtual-simulation-more-effective-than-immersive.md) — related
 - [Game duration moderates the effect of game-based learning on motivation, with longer game sessions showing a larger effect than shorter sessions](longer-game-sessions-larger-motivation-effect.md) — reports the opposite
+- [Korean elementary students' perceptions, attitudes and behavior toward people with disabilities improved after disability simulation programs, with a pooled d of .80 drawn mostly from pre-post comparisons without a control group](disability-simulation-elementary-korea-overall-effect-d-080.md) — a broader claim this one bears on
+- [Korean elementary students' attitudes and behavior toward people with disabilities improved after disability simulation programs, while the pooled gain in perception was not statistically reliable](disability-simulation-outcome-type-moderator-behavior-largest.md) — related

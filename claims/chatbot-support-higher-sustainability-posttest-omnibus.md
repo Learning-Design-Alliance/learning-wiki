@@ -46,7 +46,6 @@ One-way ANOVA on post-test scores of the quasi-experimental study of 120 student
 
 
 ## Related Claims
-- [EFL students who practised with AI chatbots scored much higher on post-test oral fluency than a conventionally taught group in a quasi-experiment (partial η² = 0.433)](chatbot-large-fluency-anova-effect.md) — related
 - [Students taught through traditional lecture-based instruction achieved significantly higher post-test achievement than students taught with an AI assistant](traditional-lectures-outperform-ai-assistants-achievement-test.md) — reports the opposite
 - [Nigerian secondary students taught with GenAI-chatbot-supported differentiated instruction scored higher on an adjusted English post-test than students given conventional differentiated instruction, in a quasi-experiment](genai-chatbot-support-raises-english-achievement.md) — a broader claim this one bears on
 - [Grade XI students given a chatbot with visual features scored higher on a post-test than students taught conventionally (82.5 vs. 74.2) in a two-week quasi-experiment](ai-chatbot-visual-learners-posttest-outperformed-control.md) — a broader claim this one bears on

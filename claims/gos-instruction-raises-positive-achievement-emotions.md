@@ -53,3 +53,4 @@ Quasi-experimental nonequivalent control group pretest-posttest study with fourt
 - [Students also use achievement emotions as cues when making postdictions about their comprehension](emotions-as-cues-postdictions.md) — related
 - [Prior research on graphic organizers shows generally positive but not unanimous effects on vocabulary learning](go-prior-research-mixed-positive.md) — related
 - [Emotionally enriched AI feedback does not significantly change positive emotions (enjoyment, hope, pride) or most other negative emotions, though boredom was descriptively lower](enriched-ai-feedback-positive-emotions-unchanged.md) — related
+- [Six weeks of multi-component vocabulary instruction in fourth-grade social studies raised vocabulary scores by the end, while a small comprehension advantage appeared only when testing six weeks later was included](delayed-comprehension-emergence.md) — related

@@ -77,3 +77,4 @@ Group comparison in the cluster-randomized controlled study (N = 195 ninth-grade
 - [Students taught with a chatbot-supported system that included a new distance course showed larger gains in digital-culture levels than a traditionally taught control group](chatbot-system-effective-digital-culture.md) — related
 - [Socratic tutoring raised situational interest and judgments of learning relative to explanation-only conditions](socratic-tutoring-raises-interest-and-jol.md) — related
 - [AI-enhanced instruction raised learners' self-reported motivation with a large effect](ai-instruction-raises-motivation.md) — related
+- [Nigerian secondary students in two schools taught mathematics with the 5E model reported more interest in mathematics afterwards than students in two schools taught traditionally](5e-model-improves-math-interest-nigeria.md) — related

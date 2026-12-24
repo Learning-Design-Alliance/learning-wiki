@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Delaying college enrollment was associated with low completion: only 8 percent of CPS students who delayed completed a degree or credential within six years"
-description: "Delaying college enrollment was associated with low completion: only 8 percent of CPS students who delayed completed a degree or credential within six years"
+title: "Among Chicago graduates who started college late, 28 percent of those entering a four-year college within two years, 14 percent of those entering a two-year college and 19 percent of later entrants completed a credential within six years"
+description: "Among Chicago graduates who started college late, 28 percent of those entering a four-year college within two years, 14 percent of those entering a two-year college and 19 percent of later entrants completed a credential within six years"
 id: delayed-enrollment-lower-completion
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Delaying college enrollment was associated with low completion: only 8 percent of CPS students who delayed completed a degree or credential within six years
+# Among Chicago graduates who started college late, 28 percent of those entering a four-year college within two years, 14 percent of those entering a two-year college and 19 percent of later entrants completed a credential within six years
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Only 8 percent of students who delayed college enrollment completed a degree or credential within six years. [→ Nagaoka 2021](#nagaoka-2021)
+`q2 i?` Completion within six years was 28 percent for students who first enrolled in a four-year college within two years of graduating, 14 percent for a two-year college, and 19 percent for those who enrolled later than two years. [→ Nagaoka 2021](#nagaoka-2021)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Nagaoka, J., Lee, J.S., Usher, A., & Seeskin, A. (2021). Navigating the maze: Un
 
 `q2 · i?` · `associational · r2`
 
-Observational analysis comparing CPS graduates who delayed college enrollment with other graduates over six years. The study reports "Only 8 percent" of delayers completed a degree or credential within six years; the association is descriptive and no standardized effect size is printed.
+Observational analysis comparing CPS graduates who delayed college enrollment with other graduates over six years. The report's "Only 8 percent" counts all graduates who did not enroll at once, 59 percent of whom had not enrolled at all within six years. Late starters also had less time to finish; the association is descriptive and no standardized effect size is printed.
 
 > "Delaying enrollment or taking a "gap year" resulted in lower college completion rates for many CPS students. Only 8 percent of students who delayed college enrollment completed a degree or credential within six years."
 
@@ -48,5 +48,4 @@ Observational analysis comparing CPS graduates who delayed college enrollment wi
 
 - [Stopping out was common and associated with non-completion: about 90 percent of CPS graduates who took a semester off did not finish a degree within six years](stopping-out-early-warning-non-completion.md) — related
 - [Each additional semester of continuous college enrollment is associated with a higher completion rate, but no specific semesters carry distinctive predictive value](continuous-enrollment-semesters-completion-gradient.md) — related
-- [Students who commit to a program of study within their first year are more likely to complete a credential or transfer within five years](early-program-entry-linked-to-completion.md) — related
 - [Course average in the two weed-out courses indicated progression to degree: six of ten non-completers failed one or both, and no student who passed both failed out](weed-out-course-average-predicts-degree-progression.md) — related

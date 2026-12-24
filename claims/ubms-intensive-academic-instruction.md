@@ -48,4 +48,3 @@ Descriptive finding from the national evaluation of UBMS, based on participant s
 - [Interim impact estimates suggest UBMS participation improves several student outcomes in high school and college](ubms-improves-high-school-college-outcomes.md) — related
 - [Preliminary estimates suggest UBMS participation increases the odds of majoring in math or science](ubms-increases-odds-math-science-major.md) — related
 - [Enhanced math instruction adapted to after-school settings produced modest but statistically significant math gains after one year, while enhanced reading instruction showed no differences](enhanced-academic-instruction-math-gains-reading-null.md) — related
-- [In a meta-analysis of 73 after-school programs, the presence of an academic component was the largest predictor of a program producing significant academic improvements](academic-component-largest-predictor-after-school-gains.md) — related

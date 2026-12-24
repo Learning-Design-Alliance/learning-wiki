@@ -48,8 +48,7 @@ The article's interpretive claim, stated in the abstract, that its seasonal-loss
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — outcome: instruction changes it
 
 ## Related Claims
-- [A well-implemented summer learning program (BELL) improves low-income children's reading test scores](bell-summer-program-improves-reading-scores.md) — related
+- [Low-income children offered the BELL summer program scored slightly higher in reading (effect size 0.08, p = .04) after adjusting for the control group's 16 extra school days, with no reliable difference before that adjustment](bell-summer-program-improves-reading-scores.md) — related
 - [Summer Bridge gains were relatively uniform across demographic and achievement groups, with highest-risk third graders benefiting most](summer-bridge-uniform-gains-across-groups.md) — related
-- [Low-income children's test scores drop relative to higher-income peers during the summer months](low-income-summer-test-score-drop.md) — related
 - [The reality of summer learning loss is more complex than the long-standing gap-widening account](summer-loss-more-complex-than-gap-account.md) — related
 - [Students who made the greatest school-year gains experienced the greatest summer learning loss](greatest-gains-greatest-summer-loss.md) — related

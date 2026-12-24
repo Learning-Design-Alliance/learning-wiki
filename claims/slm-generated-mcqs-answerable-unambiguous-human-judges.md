@@ -53,3 +53,4 @@ Human evaluation study: seven middle-school science teachers answered 64 MCQs ge
 - [Expert evaluation found the hybrid system's generated MCQ stems promising in usefulness and grammatical correctness](expert-evaluation-mcq-stems-promising.md) — related
 - [Expert validation found 2.8% of transcreated questions unanswerable, all stemming from one temporal-reasoning question, fixed by adding an average of 1.7 time-related words per modified passage](transcreation-validation-unanswerable-questions.md) — related
 - [The authors recommend a hybrid AI-human framework in which AI drafts MCQs and experts review, refine and validate them](hybrid-ai-human-mcq-workflow-recommendation.md) — related
+- [One former science teacher judged 98.3% of 240 sampled AI-written science questions aligned with their intended NGSS standards and found no wrong reference answers](human-review-983-percent-ngss-alignment.md) — related

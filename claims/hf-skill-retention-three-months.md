@@ -49,3 +49,4 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [Skill retention after simulation is rarely measured; at 2-month follow-up only the VR group maintained significant ISVS improvement](simulation-skill-retention-two-month-follow-up.md) — related
 - [Skill benefit of HF simulation holds against LF simulation (SMD = 0.36) but not against traditional training (SMD = -0.08)](hf-skill-benefit-lf-not-traditional.md) — related
 - [Long-term retention of high-fidelity simulation benefits is controversial: one RCT found no difference at 3 months while another found improvement after a median of 107 days](hf-simulation-retention-controversial.md) — reports the opposite
+- [Three of 19 studies in a systematic review reported that medical students retained knowledge better, or kept their skill, after simulation training](sbme-improves-knowledge-retention.md) — a broader claim this one bears on

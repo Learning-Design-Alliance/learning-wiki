@@ -67,7 +67,6 @@ The review attributes this to Cooper, Tindall-Ford, Chandler, and Sweller (2001)
 - [Isolated-interacting elements instruction yielded higher instructional efficiency for novices (Experiment 1)](exp1-instructional-efficiency-advantage.md) — related
 - [With conceptual material, the isolated-interacting elements condition was superior only at phase 2 for novices (Experiment 3)](exp3-conceptual-material-phase2-superiority.md) — a narrower finding that bears on this claim
 - [No performance benefit of isolated-interacting elements instruction for expert learners with conceptual material (Experiment 4)](exp4-no-benefit-expert-learners.md) — related
-- [Instructional procedures effective for novices become less effective, and may reverse, as expertise increases (expertise reversal effect)](expertise-reversal-element-status-change.md) — a broader claim this one bears on
 - [Novices in the isolated-interacting elements condition rated mental load lower across both phases (Experiment 1)](exp1-reduced-mental-load-novices.md) — related
 - [Learning elements first in isolation and then as interacting elements can facilitate learning of very high element interactivity material](isolated-interacting-elements-effect.md) — related
 - [Expertise changes the neural profile of motor imagery, with skilled performers showing reduced cM1 involvement and more abstract representations](expertise-shifts-imagery-neural-profile.md) — related

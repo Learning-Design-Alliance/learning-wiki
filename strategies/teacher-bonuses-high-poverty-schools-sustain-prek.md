@@ -17,7 +17,7 @@ sources:
 # Offer recruitment and retention bonuses to place highly effective teachers in high-poverty schools as a route to sustaining PreK effects
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 against) · 5 studies (3 causal, 1 associational, 1 design), `q1`–`q3` · 1 of 5 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 against) · 4 studies (3 causal, 1 associational), `q1`–`q3` · 1 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 The article proposes paying high quality teachers a premium for teaching in high poverty schools as one potential strategy for counteracting the inequitable distribution of effective teachers across schools. It cites prior research showing that "retention and recruitment bonuses for highly effective teachers not only increase student learning in high poverty schools but also increase the likelihood that highly effective teachers teach in high poverty schools." Such bonuses would function, in part, to promote a sustaining environment by increasing low-income students' exposure to highly effective teachers in the years after PreK.
@@ -42,7 +42,6 @@ The article proposes paying high quality teachers a premium for teaching in high
 - [Traditional salary schedules may not reward effective teaching or give the most effective teachers incentives to work in high-need schools, motivating performance-based compensation](../claims/traditional-salary-schedules-may-not-reward-effective-teaching.md) [+W]
 - [Providing educators with performance feedback and offering pay-for-performance bonuses can improve student achievement, with positive cumulative impacts on math or reading in some years](../claims/performance-feedback-and-pay-for-performance-improve-achievement.md) [+W]
 - [Educators in schools offering pay-for-performance bonuses tended to be less satisfied than those in schools without bonuses](../claims/tif-bonus-schools-lower-satisfaction.md) [-W]
-- [The TIF evaluation is designed to estimate impacts of performance pay on student achievement and on educators' attitudes, awareness, mobility, and recruitment](../claims/tif-evaluation-outcome-domains-design.md) [+W]
 
 ## Related Strategies
 

@@ -78,7 +78,6 @@ As hypothesized, the treatment-by-ability interaction was non-significant on bot
 - [Polya Method students outscore Dahmus Method students on the equation criterion for verbal problems](polya-method-beats-dahmus-on-equation-criterion.md) — related
 - [Dahmus Method students translated phrases successfully but failed to combine them into a single solution equation](dahmus-students-translate-but-no-single-equation.md) — related
 - [In a randomized classroom experiment on linear equations, students using worked-example assignments outscored control students on the unit posttest](worked-examples-classroom-exp1-main-effect.md) — related
-- [Learning model and students' early mathematical ability (KAM) interact in increasing mathematical problem-solving ability](interaction-learning-kam-problem-solving.md) — reports the opposite
-- [Prior mathematical ability (KAM) significantly affects teachers' mathematical questioning ability, with Good and Low KAM differing significantly](kam-affects-teacher-questioning-ability.md) — related
 - [Increased expertise in algebra manipulation is associated with greater resistance to Einstellung effects](einstellung-resistance-indicates-expertise.md) — related
 - [Students' written mathematical communication ability differed by self-confidence level: high-confidence students met all indicators, medium-confidence several, low-confidence only the first](self-confidence-levels-differentiate-communication-indicators.md) — related
+- [Under lecture teaching, community college students' standardized mathematics scores differed widely between two teachers, while under cognitive apprenticeship the same two teachers' classes scored about the same](teacher-method-interaction-significant-mpe-posttest.md) — related

@@ -48,5 +48,4 @@ Qualitative investigation-phase analysis of lesson plans, classroom implementati
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Teachers face stated constraints in arranging non-routine questions and expecting open-ended answers, including classroom culture and monotonous methods](constraints-posing-non-routine-open-questions.md) — related
 - [Analysis of 52 higher-education assessment plans found outcome-based orientation dominant, with dynamic elements subsumed under summative scoring](assessment-plans-outcome-based-dominant.md) — related

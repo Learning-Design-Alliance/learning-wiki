@@ -48,4 +48,3 @@ Descriptive analysis of DataQuest 2018/19 data (Figure E-4, Table 2) reports cha
 ## Related Claims
 - [South Carolina charter schools enroll larger shares of white students and smaller shares of students in poverty, ELLs, and special education students than TPS](sc-charter-demographic-composition-differs.md) — a broader claim this one bears on
 - [Additional special education costs vary substantially by primary disability category](disability-category-cost-variation.md) — related
-- [As total enrollment shrinks, the shares of English Learners, students with disabilities, and low-income students are growing, concentrating higher-need populations in districts with less funding](rising-need-share-amid-shrinking-enrollment.md) — related

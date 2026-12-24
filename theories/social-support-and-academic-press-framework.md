@@ -17,7 +17,7 @@ sources:
 # Social support for academic learning and academic press as complementary school conditions
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 6 claims (6 for) · 3 studies (2 associational, 1 qualitative), `q2`–`q3` · 0 of 3 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 3 studies (2 associational, 1 qualitative), `q2`–`q3` · 0 of 3 report an effect size · 5 claims rest on one study
 
 ## Description
 The report defines two complementary conditions for achievement. "Social support for academic learning" designates "the personal relationships that students have with people who may help them do well in school", drawn from teachers, parents, peers, and community. Academic press is "the extent to which school members, including teachers and students, experience a normative emphasis on academic success and conformity to specific standards of achievement", operating by giving direction and creating incentives. The framework holds the two are complementary rather than competing reform ideologies.
@@ -40,7 +40,6 @@ The report defines two complementary conditions for achievement. "Social support
 
 - [Press Plus Support Combined Gains](../claims/press-plus-support-combined-gains.md) [+M]
 - [School academic press is positively related to school-average reading and math achievement gains in Chicago middle grades](../claims/academic-press-positive-achievement-gains-chicago.md) [+W]
-- [Personalism and academic press each had only small influences on engagement, but their combination elevated student academic engagement substantially](../claims/personalism-press-combined-engagement.md) [+W]
 - [Students' social support is positively related to one-year reading and math achievement gains in Chicago middle grades, controlling for background and school characteristics](../claims/social-support-positive-achievement-gains-chicago.md) [+W]
 - [School Supports Including Academic Press, Social Support, and Instructional Program Coherence Relate to Achievement](../claims/school-supports-relate-to-achievement.md) [+W]
 - [Schools high on both personalism and academic press show substantially higher student academic engagement than schools high on either alone](../claims/personalism-plus-academic-press-elevates-engagement.md) [+W]

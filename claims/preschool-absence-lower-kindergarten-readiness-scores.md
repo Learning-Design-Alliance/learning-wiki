@@ -97,3 +97,4 @@ Null result from the same PLS analysis (n=1,265): the pre-literacy subscale show
 - [Days absent show a slightly greater negative relationship with standardized math achievement than with reading achievement](absences-negative-math-achievement-slightly-greater-than-reading.md) — related
 - [Chilean VI Region preschool children were absent for 14.2% of school days on average and 52.1% were chronically absent between 2011 and 2017](chilean-preschool-high-absenteeism-rates.md) — related
 - [Pre-K effects on standardized test scores faded to null by the end of high school while absenteeism effects remained generally durable](tulsa-prek-test-score-fadeout-attendance-durability.md) — related
+- [Children chronically absent in more years between preschool and second grade had lower second-grade reading fluency scores, before any adjustment for prior skill](multiyear-chronic-absenteeism-lower-second-grade-reading.md) — related

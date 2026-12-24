@@ -55,5 +55,4 @@ Cross-sectional online survey of 396 MALL users in EFL contexts, analyzed with P
 - [Performance expectancy significantly predicts both behavioral intention and actual use of MALL.](performance-expectancy-predicts-intention-and-use.md) — related
 - [MALL effect sizes show no visible correlation with grade level or sample size](mall-effect-independent-of-grade-and-sample-size.md) — related
 - [In extended UTAUT models, attitude is a significant positive predictor of both behavioral intention and use behavior](attitude-significant-predictor-bi-ub-utaut.md) — related
-- [The hypothesized intention-by-perceived-control interaction received little empirical support](tpb-intention-control-interaction-unsupported.md) — related
 - [In interviews, six WETA students spoke most often about its usefulness for their writing, and less often about ease of use, peer and teacher support, and technical conditions](weta-utaut-user-acceptance-performance-expectancy-dominant.md) — related

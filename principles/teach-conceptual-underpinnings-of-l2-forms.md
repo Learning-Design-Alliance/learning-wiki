@@ -16,7 +16,7 @@ sources:
 # Teach the conceptual underpinnings of L2 forms rather than only their structural aspects or formulaic units
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 27 claims (15 for, 9 mixed, 3 against) · 22 studies (9 causal, 5 theoretical, 3 quant-synthesis, 2 review, 2 associational, 1 qualitative), `q1`–`q3` · 1 of 22 report an effect size · 24 claims rest on one study
+> **Evidence** · 28 claims (15 for, 10 mixed, 3 against) · 23 studies (9 causal, 5 theoretical, 3 quant-synthesis, 2 review, 2 associational, 1 qualitative, 1 design), `q1`–`q3` · 1 of 23 report an effect size · 25 claims rest on one study
 
 ## Conditional relationship
 
@@ -153,6 +153,7 @@ Understanding the core sense, choosing correctly on practice items, choosing cor
 
 - [The connective and is multifunctional in L1 essays, functioning as resultive and other relations, which may explain its lower frequency in L2 writing](../claims/and-multifunctional-l1-essays.md) [+W]
 - [After instruction in thematic choice, Chinese college students' essays had a slightly larger share of conjunctions and a smaller share of conjunctive adjuncts in Theme position](../claims/conjunction-conjunctive-adjunct-shift-after-instruction.md) [+W]
+- [In an error analysis, cross-language mistakes in classifying students' self-regulated learning were mostly linked to chemistry terms whose everyday translation differs from their subject meaning](../claims/srl-transfer-errors-subject-specific-terminology.md) [~W]
 
 ## Related Principles
 - [Error Analysis](error-analysis.md) — learners studying errors beside correct examples; the teacher's analysis of learner language is the diagnostic step here.

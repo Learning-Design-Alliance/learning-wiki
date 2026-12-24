@@ -46,5 +46,4 @@ Randomized comparison using the Principal Survey reports "no statistically signi
 
 ## Related Claims
 - [The feedback intervention improved principal leadership, raising teacher-principal trust in Year 1 and both instructional leadership and trust in Year 2](feedback-improved-principal-leadership-trust.md) — related
-- [Over two decades, Chicago teachers reported increasing program coherence and higher trust in their principals](teacher-reports-coherence-trust-increased.md) — related
 - [Teachers in CHSRI schools reported statistically significantly higher perceptions of trust and collaboration than teachers in non-CHSRI schools](chrsi-teachers-higher-trust-collaboration-survey.md) — related

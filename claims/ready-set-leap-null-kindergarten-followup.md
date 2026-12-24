@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Ready, Set, Leap!® effects do not persist to kindergarten follow-up on oral language, print knowledge, or math measures"
-description: "Ready, Set, Leap!® effects do not persist to kindergarten follow-up on oral language, print knowledge, or math measures"
+title: "No reliable difference was detected between Ready, Set, Leap!® and comparison children on oral language, print knowledge, or math measures at kindergarten follow-up"
+description: "No reliable difference was detected between Ready, Set, Leap!® and comparison children on oral language, print knowledge, or math measures at kindergarten follow-up"
 id: ready-set-leap-null-kindergarten-followup
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Ready, Set, Leap!® effects do not persist to kindergarten follow-up on oral language, print knowledge, or math measures
+# No reliable difference was detected between Ready, Set, Leap!® and comparison children on oral language, print knowledge, or math measures at kindergarten follow-up
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

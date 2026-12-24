@@ -113,3 +113,4 @@ The evidence recorded above comes from single-case designs with students with or
 - [Monitoring tools produce a moderate effect on academic achievement (d = 0.42), supporting a reactivity effect](monitoring-tools-achievement-d042.md) — related
 - [Instituting TCSM produced larger Phi effects (Md = 0.74) than removing TCSM in reversal designs (Md = 0.32)](tcsm-instituting-larger-phi-than-removing.md) — related
 - [Teachers saw self-monitoring strategies as academically helpful to fifth graders, but teachers and students reported little change in behavior](qualitative-views-self-monitoring-strategies.md) — reports the opposite
+- [Academic interventions for students with or at risk of emotional and behavioral disorders raised on-task behavior more than they reduced disruptive behavior, in a meta-analysis of 32 single-case studies](academic-interventions-improve-academic-and-behavioral-outcomes-ebd.md) — related

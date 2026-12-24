@@ -17,7 +17,7 @@ sources:
 # Share early care information through trusted community channels and in families' routine settings and languages
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The report presents strategic communication as both an engine and a by-product of alignment and coherence, and recommends bidirectional communication that builds awareness while gathering timely, honest feedback. Listening session participants "asked for materials to be shared in places that are part of their routines (such as faith communities or community resource centers)," translated into multiple languages, and delivered through trusted community leaders. The principle holds that outreach should meet families where they are.
@@ -37,7 +37,6 @@ The report presents strategic communication as both an engine and a by-product o
 - Awareness of and access to high-quality early care and learning opportunities
 
 ### Claims
-- [Community listening sessions identified shared themes of access and affordability, market shifts, workforce development, wages, outreach, inclusion, family supports, and facilities](../claims/listening-session-shared-findings-themes.md) [~M] — the listening sessions where participants asked for materials in trusted, routine places
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -17,7 +17,7 @@ sources:
 # Four academic mindsets framework
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The review defines academic mindsets as psycho-social attitudes or beliefs about oneself in relation to academic work, naming four: "I belong in this academic community," "My ability and competence grow with my effort," "I can succeed at this," and "This work has value for me." The framework draws on goal theory, social learning theory, attribution theory, expectancy-value theory, self-efficacy, and locus of control, and includes learned helplessness and stereotype threat as ways positive mindsets are undermined by negative contextual conditions.
@@ -38,8 +38,6 @@ The review defines academic mindsets as psycho-social attitudes or beliefs about
 
 ### Claims
 
-- [Positive academic mindsets increase perseverance and academic behaviors, yielding higher grades; negative mindsets produce a self-defeating cycle](../claims/mindsets-increase-perseverance-behaviors-grades.md) [+W]
-- [Best leverage points for improving performance lie in teacher strategies for classroom context, mindsets, and learning strategies](../claims/leverage-points-context-mindsets-learning-strategies.md) [+W]
 
 ## Related Theories
 

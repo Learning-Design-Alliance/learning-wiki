@@ -46,7 +46,6 @@ Between-cohort comparison (2020 n = 54 vs. 2021 n = 37) of EF task performance; 
 
 ## Related Claims
 - [Student test-taking disengagement on remotely administered adaptive interim assessments differs from disengagement on the same assessment administered in school](remote-interim-testing-disengagement-differs-from-in-school.md) — related
-- [The dashboard primarily focuses on grades 3 through 8 because remote and in-person MAP Growth results are largely comparable for grades 3 and up](grades-3-8-focus-remote-testing-comparability.md) — a broader claim this one bears on
 - [Remote and in-person fall 2020 MAP Growth tests show comparable psychometric characteristics and indicators of test quality](remote-in-person-map-growth-comparability-fall-2020.md) — related
 - [In-person proctored nursing cohorts achieved significantly higher HESI scores and NCLEX readiness than remotely proctored (ProctorU) cohorts](in-person-proctored-higher-hesi-than-remote.md) — reports the opposite
 - [Remote and in-person MAP Growth test scores showed consistent trends for students in grades 3-8 in fall 2020](map-growth-remote-in-person-consistent-score-trends-grades-3-8.md) — related

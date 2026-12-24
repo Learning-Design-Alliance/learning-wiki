@@ -65,7 +65,7 @@ The article's review of its kindergarten-year evaluation, attributed to Sarama, 
 ## Related Claims
 - [TRIAD follow-through students significantly outperform control students in mathematics at the end of first grade (ITT, g = .38)](triad-ft-first-grade-itt-outperformed-control.md) — related
 - [TRIAD non-follow-through students significantly outperform control students in mathematics at the end of first grade (ITT, g = .21)](triad-nft-first-grade-itt-outperformed-control.md) — related
-- [The Building Blocks pre-K implementation showed positive effects on pre-K mathematics (ES=.72) and kindergarten language competencies, with stronger first-grade effects for those with follow-through](triad-building-blocks-legacy-positive-effects.md) — related
+- [The TRIAD Building Blocks pre-K program raised mathematics by the end of pre-K (ES = .72) and, with follow-through, in first grade, but no full-sample effect remained in fourth grade](triad-building-blocks-legacy-positive-effects.md) — related
 - [During the treatment period, the TRIAD Follow-Through group outperformed both control and pre-K-only groups by end of first grade, while the pre-K-only group no longer differed from control](triad-follow-through-value-added-end-of-first-grade.md) — related
 - [TRIAD's pre-K and follow-through effects show no persistent impact on the full sample in children's fourth-grade year](triad-no-persistent-full-sample-impact-fourth-grade.md) — related
 - [Fadeout of early mathematics intervention effects: treatment effects fade but remain significant at kindergarten follow-up](fadeout-early-math-intervention-effects-persist-but-diminish.md) — related

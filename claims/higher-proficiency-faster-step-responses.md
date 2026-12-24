@@ -42,7 +42,7 @@ Correlational analysis of student-level random-effect estimates from the iAFM an
 
 
 ## Related Claims
-- [Ability and speed are negatively correlated, and the reading test's ability estimates are more affected by speed than the math test's](negative-ability-speed-correlation-li52-stronger.md) — possibly the same claim (merge candidate)
+- [The estimated correlation between ability and response speed was negative on both tests, and larger in size on the reading test than on the math test](negative-ability-speed-correlation-li52-stronger.md) — possibly the same claim (merge candidate)
 - [The association between RT propensity and learning rate is moderated by prior proficiency: slower propensities predict greater learning efficiency for higher-proficiency students but are weakly negative for lower-proficiency students](rt-propensity-proficiency-interaction-learning.md) — related
 - [RT propensity shows no reliable main effect on learning rate, while prior proficiency is positively associated with learning rate](no-main-effect-rt-propensity-learning-rate.md) — related
 - [The RT propensity–learning relationship is strongest early in the class session and attenuates later](rt-learning-relationship-strongest-early-session.md) — related

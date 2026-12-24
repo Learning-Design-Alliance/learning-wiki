@@ -17,7 +17,7 @@ sources:
 # The learning sciences should empirically investigate how quantum information scientists actually think, work, and reason to complete the QCT framework
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The paper issues an explicit research invitation: identifying the full range of QCT concepts, practices, and perspectives requires empirical investigation of quantum information scientists' actual reasoning. It frames quantum technologies as cultural tools mediating human activity, in the Vygotskian sense, and calls for research on how they reshape learning, reasoning, and participation while attending critically to access, power, and justice.
@@ -38,10 +38,6 @@ The paper issues an explicit research invitation: identifying the full range of 
 
 ## Claims
 
-- [Quantum computing is argued to cultivate perspectives in learners: computing as a physical process, measurement affecting systems, designing under uncertainty, epistemic humility, and participatory awareness](../claims/qct-perspectives-physical-process-uncertainty-epistemic-humility.md) [+W]
-- [Quantum computing introduces three core concepts — superposition, measurement, and entanglement — with cognitive demands that depart from classical intuitions](../claims/quantum-core-concepts-depart-classical-intuitions.md) [+W]
-- [Access to quantum technologies confers power, so quantum computational participation raises social justice concerns about concentration among privileged groups](../claims/quantum-access-power-social-justice.md) [+W]
-- [Quantum literacy is argued to be a democratic necessity because concentrated computational capability risks decisions being made by a few technical elites](../claims/quantum-literacy-democratic-participation-necessity.md) [+W]
 
 ## Related Strategies
 

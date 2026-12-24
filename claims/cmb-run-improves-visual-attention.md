@@ -67,3 +67,4 @@ Randomised controlled trial (Niedermeier et al., n = 51) of a 10 min run at 13�
 - [Students' concentration reportedly fades after 15-20 minutes during a traditional lecture](concentration-fades-15-20-minutes-traditional-lecture.md) — related
 - [A 20- to 30-minute break improves average test performance by 1.7% of an SD](break-improves-test-scores-1-7-sd.md) — related
 - [A 9-week daily 10-min classroom exercise break program did not improve 9–12-year-old children's cognitive performance in selective attention, inhibition, or memory retrieval](daily-10-min-exercise-breaks-no-cognitive-improvement.md) — related
+- [Secondary classes that added a four-minute exercise circuit to twice-weekly physical education for ten weeks ran farther in a 12-minute run than classes with regular lessons, among both boys and girls](fitness-circuit-improved-cardiovascular-endurance-boys.md) — related

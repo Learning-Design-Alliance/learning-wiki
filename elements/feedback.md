@@ -13,7 +13,7 @@ generated:
 # Feedback
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 306 claims (155 for, 132 mixed, 19 against) · 243 studies (119 causal, 37 review, 30 quant-synthesis, 21 associational, 16 design, 10 qualitative, 10 theoretical), `q1`–`q4` · 63 of 243 report an effect size · 272 claims rest on one study
+> **Evidence** · 312 claims (159 for, 134 mixed, 19 against) · 247 studies (122 causal, 37 review, 31 quant-synthesis, 21 associational, 16 design, 10 qualitative, 10 theoretical), `q1`–`q4` · 65 of 247 report an effect size · 278 claims rest on one study
 
 ## Description
 Feedback is information provided to learners about their performance or understanding, intended to close the gap between current and desired performance. Effective feedback answers three questions: Where am I going? How am I doing? Where to next? ([Hattie & Timperley, 2007](https://doi.org/10.3102/003465430298487)). It functions as the corrective mechanism in any instructional cycle that includes [Practice](practice.md) or [Assessment](assessment.md).
@@ -354,6 +354,12 @@ Feedback is among the most powerful influences on learning, but its effects are 
 - [After controlling for pretest performance, students receiving AI-supported iterative feedback earned higher design quality scores than students in teacher-led critique](../claims/aiff-higher-design-quality-than-teacher-led-critique.md) [+M] — attached 2026-12-23 from Dai et al. (2027), which proposed "AIDesignCoach: a three-layer AI feedback system for iterative design critique"; tests this page's relationship.
 - [Both AI-generated and teacher feedback produced higher revised-essay quality than a no-feedback control in undergraduate argumentative writing](../claims/ai-and-teacher-feedback-beat-control-revised-essay-quality.md) [+M] — attached 2026-12-23 from Liu Y et al. (2026), which proposed "Locally deployed Qwen2.5-27B-Instruct rubric-based AI feedback pipeline"; tests this page's relationship.
 - [University students given AI-mediated formative feedback gained more on assessment scores over eight weeks than a non-equivalent control group (19.8 versus 9.0 points)](../claims/ai-formative-feedback-raises-assessment-scores-quasi-experiment.md) [+W] — attached 2026-12-23 from Darwin Joel Lozada López (2025), which proposed "Eight-week AI-mediated formative feedback intervention in university assessment"; tests this page's relationship.
+- [In a meta-analysis of 21 studies of university language learners, groups given feedback by computer scored higher on immediate posttests than comparison groups (g = 0.56)](../claims/call-feedback-medium-positive-effect.md) [+W]
+- [In a meta-analysis of 21 studies, the effect of computer-delivered language feedback differed by subject domain and target language, but most subgroups held only one to three studies](../claims/six-significant-moderators-call-feedback.md) [~W]
+- [Pre-service clinical teachers who took a seminar and reviewed videos of their teaching with a researcher gave more evaluative, explanatory and movement-specific feedback than those given the seminar alone or no training](../claims/fishman-subcategory-differences-video-feedback-group.md) [+W]
+- [Adult ESL learners given metalinguistic corrective feedback on their errors scored higher on explicit grammatical knowledge tests than learners given no feedback](../claims/metalinguistic-feedback-improves-explicit-knowledge-esl.md) [+W]
+- [Adult ESL learners given metalinguistic corrective feedback on their errors scored higher on implicit grammatical knowledge tests than learners given no feedback](../claims/metalinguistic-feedback-improves-implicit-knowledge-esl.md) [+W]
+- [Doing both reviewing and receiving peer feedback gave the best business plans among students whose families had run a business, while no reliable difference between assessment roles was detected for other students](../claims/family-experience-by-mode-interaction.md) [~W]
 
 ## Design Decisions
 <!-- Decision section (2026-09-30 pilot): drafted from the linked claim pages only; every choice

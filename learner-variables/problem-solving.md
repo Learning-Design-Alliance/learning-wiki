@@ -13,7 +13,7 @@ generated:
 # Problem Solving
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 284 claims (213 show a difference, 30 mixed, 41 no difference) · 231 studies (133 causal, 30 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 7 theoretical), `q1`–`q4` · 46 of 231 report an effect size · 276 claims rest on one study
+> **Evidence** · 283 claims (213 show a difference, 29 mixed, 41 no difference) · 231 studies (133 causal, 30 review, 16 associational, 16 qualitative, 15 design, 13 quant-synthesis, 7 theoretical), `q1`–`q4` · 47 of 231 report an effect size · 275 claims rest on one study
 
 ## Description
 Problem solving is the ability to work through a challenge that has no ready answer: defining the goal, drawing on relevant [prior knowledge](prior-knowledge.md), resources and skills, generating options and choosing among them. The LVN record (written for adult learners) treats it broadly, covering everyday, career and academic problems and conflicts, and includes both critical and creative thinking within it. It can be measured with scenario-based tasks in which learners analyse realistic problems from home, family and work life.
@@ -138,8 +138,6 @@ For adults, problem solving bears on navigating personal, workplace and educatio
 - [Interactive whiteboard groups showed more adaptive decision-making behavior earlier than traditional whiteboard groups in simulated medical emergencies](../claims/iwb-adaptive-decision-making-medical-emergency.md) [+M] — instruction changes it
 - [Overall, students receiving soft skill-based metacognitive learning show significantly higher enhancement of mathematical problem solving ability than students receiving conventional learning](../claims/ssml-higher-mpsa-enhancement-than-conventional.md) [+M] — instruction changes it
 - [The same intervention significantly improved learners' problem-solving, with a medium practical effect (d = 0.6)](../claims/business-simulation-intervention-improves-problem-solving.md) [+M] — instruction changes it
-- [Grade VIII students taught with a contextual learning model show higher increases in mathematical problem-solving ability than students taught with expository learning](../claims/contextual-learning-higher-problem-solving-gain.md) [+M] — instruction changes it
-- [Learning model and students' early mathematical ability (KAM) interact in increasing mathematical problem-solving ability](../claims/interaction-learning-kam-problem-solving.md) [~M] — instruction changes it
 - [Schema-based instruction improves immediate proportional problem-solving performance of seventh graders with mathematics problem-solving difficulties](../claims/sbi-improves-pps-posttest-mdps.md) [+M] — instruction changes it
 - [Gender does not significantly affect students' creative thinking in problem solving](../claims/gender-no-effect-creative-thinking-problem-solving.md) [-M] — learners who differ on it differ in outcomes
 - [The article attributes the recycle-materials advantage to problem-solving challenge, motivation, and creativity, and notes control-class students without worksheets scored lower](../claims/recycle-practicum-attributed-mechanisms.md) [+W] — instruction changes it
@@ -322,6 +320,7 @@ For adults, problem solving bears on navigating personal, workplace and educatio
 - [Within the PEH condition, increases in perceived psychological safety covaried with pre-post improvements in tactical decision-making (indirect effect ab = 0.160, exploratory)](../claims/peh-safety-decision-covariation.md) [~W] — measured as an outcome of the instruction studied
 - [A review reports that middle school students with learning disabilities improve at both solving and posing word problems when they pose problems from a model equation](../claims/comps-problem-posing-improves-solving-and-posing-learning-disabilities.md) [+M] — measured as an outcome of the instruction studied
 - [An opinion article argues that teaching mathematics, physics and chemistry as procedural exercises leaves engineering students without transferable problem-solving skills](../claims/simplified-procedural-basic-science-teaching-weakens-engineering-problem-solving-argument.md) [+W] — measured as an outcome of the instruction studied
+- [Women STEM doctoral students given about five hours with an online interpersonal problem-solving resource described the problem-solving steps better than wait-list controls](../claims/careerwise-rct-treatment-steps-knowledge.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Everyday Problem Solving Inventory** (Cornelius & Capsi, 1987): task-based assessment in which learners analyse 48 real-life scenarios about family, home, conflict and managing information.

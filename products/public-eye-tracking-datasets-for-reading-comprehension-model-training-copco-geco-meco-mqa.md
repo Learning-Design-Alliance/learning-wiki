@@ -13,7 +13,7 @@ generated:
 # Public eye-tracking datasets for reading-comprehension model training (CopCo, GECO, MECO, MQA-RC, OneStop, PoTeC, SB-SAT, WebQAmGaze and related corpora)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A collection of public eye-movement-in-reading corpora, including CopCo, GECO, MECO, MQA-RC, OneStop, PoTeC, SB-SAT and WebQAmGaze, produced by their respective research teams for reuse in reading-behavior and reading-comprehension modeling.
@@ -22,7 +22,6 @@ A collection of public eye-movement-in-reading corpora, including CopCo, GECO, M
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Webcam-based gaze features moderately correlate with eye-tracker-based features and can model user engagement and comprehension with similar accuracy](../claims/webcam-et-correlates-with-tracker-features.md) [~M]
 
 ## Related Products and Programmes
 -

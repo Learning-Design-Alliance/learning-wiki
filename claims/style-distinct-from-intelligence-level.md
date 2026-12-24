@@ -50,5 +50,4 @@ Theoretical argument in Sternberg's chapter contrasting standard ability theorie
 - [Sternberg argues that schools mostly reward executive styles and confuse style with level of intellect](schools-reward-executive-styles.md) — a narrower finding that bears on this claim
 - [Embedded figures test performance differed by sex and correlated relatively highly with intelligence](embedded-figures-test-sex-difference-intelligence-correlation.md) — related
 - [Sternberg argues that intellectual styles are probably partly socialized and, if so, modifiable to some degree](styles-socialized-and-modifiable.md) — related
-- [Instruction organized to promote authentic intellectual work was associated with more complex student thinking and greater standardized test gains](authentic-intellectual-work-complex-thinking-gains.md) — related
 - [Intelligence is positively associated with SPT accuracy, with strength varying by measure](intelligence-correlates-with-spt-accuracy.md) — related

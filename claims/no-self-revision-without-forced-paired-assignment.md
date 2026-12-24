@@ -52,3 +52,4 @@ A follow-up task in the revision-based assessment: students wrote a 125-word fir
 - [Feedback source does not significantly affect revised essay quality once initial draft quality is controlled](feedback-source-no-effect-on-revision-outcomes.md) — reports the opposite
 - [Reading-as-the-reader perspective-taking improves young writers' revision and new drafting of descriptive essays in both 5th and 9th grade](reading-as-the-reader-improves-revision-and-drafting.md) — related
 - [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — a broader claim this one bears on
+- [First-semester students randomised to write a prompted reflection after a general chemistry titration lab scored higher on a short-answer test about a week later than students who wrote none](reflective-writing-significant-posttest-gain-chemistry-lab.md) — related

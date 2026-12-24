@@ -18,7 +18,7 @@ sources:
 # Peer Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 29 claims (15 for, 13 mixed, 1 against) · 31 studies (13 causal, 7 associational, 4 quant-synthesis, 3 design, 2 qualitative, 1 review, 1 theoretical), `q1`–`q4` · 7 of 31 report an effect size · 23 claims rest on one study
+> **Evidence** · 31 claims (15 for, 15 mixed, 1 against) · 32 studies (13 causal, 8 associational, 4 quant-synthesis, 3 design, 2 qualitative, 1 review, 1 theoretical), `q1`–`q4` · 7 of 32 report an effect size · 25 claims rest on one study
 
 ## Description
 Peer assessment is the element in which learners evaluate the work or reasoning of peers against shared criteria. It is useful when the goal is both better feedback for the work and stronger learner judgment about quality.
@@ -70,6 +70,8 @@ Peer assessment is the element in which learners evaluate the work or reasoning 
 - [First-year medical students accept app-based anonymous peer assessment in PBL, with over two-thirds agreeing to implementation and finding the app easy to use](../claims/peera-student-acceptance-pbl.md) [+W] — attached 2026-12-17 from Mohammad Hirman Melissa et al. (2026), which proposed "PeerA: a mobile app for anonymous weekly peer assessment in PBL groups with anti-bias grading rules".
 - [Peer assessment agrees with expert evaluation for concise web page designs, but consistency decreases when page content is too diverse](../claims/peer-expert-consistency-concise-vs-diverse-designs.md) [~W] — attached 2026-12-22 from Ting-Chia Hsu; Shao-Chen Chang; Nan-Cen Liu (2018), which proposed "Eye-tracking ROI-based peer assessment procedure for web page design evaluation"; tests this page's relationship.
 - [Assessors giving higher versus lower scores exhibit different eye movement patterns, with the higher scorers' fixations matching experts on the best-designed site and lower scorers' fixations matching experts on the worst-designed site](../claims/score-level-differentiates-eye-movement-patterns.md) [+W] — attached 2026-12-22 from Ting-Chia Hsu; Shao-Chen Chang; Nan-Cen Liu (2018), which proposed "Eye-tracking ROI-based peer assessment procedure for web page design evaluation".
+- [MOOC peer graders who took a moderate time, about 20 minutes on most assignments, graded more consistently than those who took longer, and the fastest graders were unreliable and slightly generous](../claims/grading-time-sweet-spot-twenty-minutes.md) [~W]
+- [Adjusting MOOC peer grades for each grader's bias and reliability cut grading error by 33% and 31% on two course offerings, compared with taking the median of four peer grades](../claims/probabilistic-peer-grading-reduces-rmse-over-30-percent.md) [~W]
 
 ## The evidence by question
 

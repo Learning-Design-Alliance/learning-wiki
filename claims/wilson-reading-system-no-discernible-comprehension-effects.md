@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The Wilson Reading System shows no discernible effects on reading comprehension
-description: The Wilson Reading System shows no discernible effects on reading comprehension
+title: "A version of the Wilson Reading System limited to its word-level parts showed no reliable effect on third graders' reading comprehension (average effect size 0.17, not significant)"
+description: "A version of the Wilson Reading System limited to its word-level parts showed no reliable effect on third graders' reading comprehension (average effect size 0.17, not significant)"
 id: wilson-reading-system-no-discernible-comprehension-effects
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The Wilson Reading System shows no discernible effects on reading comprehension
+# A version of the Wilson Reading System limited to its word-level parts showed no reliable effect on third graders' reading comprehension (average effect size 0.17, not significant)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -37,7 +37,7 @@ What Works Clearinghouse, U.S. Department of Education. (2007). WWC Intervention
 
 `q3 · i?` · `causal · r2`
 
-The comprehension findings table reports GRADE passage comprehension effect size 0.28 (ns, improvement index +11) and WRMT-R passage comprehension effect size 0.07 (ns, +3), for a domain average effect size of 0.17, neither statistically significant nor substantively important under WWC criteria.
+The comprehension findings table reports GRADE passage comprehension effect size 0.28 (ns, improvement index +11) and WRMT-R passage comprehension effect size 0.07 (ns, +3), for a domain average effect size of 0.17, neither statistically significant nor substantively important under WWC criteria. The version tested used only the word-level parts and left out the program's comprehension and vocabulary routines.
 
 > "Torgesen et al. (2006) examined two outcomes in this domain (the WRMT–R passage comprehension subtest and the GRADE passage comprehension subtest) and reported no statistically significant effects."
 

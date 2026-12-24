@@ -47,3 +47,4 @@ Timing question in the year-one survey of the 13 participants. The article repor
 ## Related Claims
 - [Students preferred short SMS exercises answerable immediately without reference materials](sms-short-immediate-exercises-preferred.md) — related
 - [Most EFL students found SMS-based mini-lessons engaging](sms-mini-lessons-engaging-efl.md) — related
+- [University students randomly assigned to receive course content by SMS over seven weeks of a programming course scored higher on the posttest than students given the same content as a document in the final week](sms-group-pretest-posttest-gain.md) — related

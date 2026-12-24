@@ -17,7 +17,7 @@ sources:
 # GeoGebra-aided REACT geometry lesson pattern: relate to daily life, explore dynamically, apply, cooperate, transfer
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 5 claims (5 for) · 3 studies (2 causal, 1 design), `q2` · 0 of 3 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (1 causal, 1 design), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The article's lesson pattern begins by relating the subject matter to students' daily life as a contextual problem, then has students learn through discovery activities by manipulating GeoGebra software, apply concepts in problem solving, and develop communication skills. The discussion names four characteristics of the teaching: emphasis on in-depth understanding related to the material taught, link with the real world, teaching done by considering the principles of constructivism so students learn through concrete experiences, and accommodation of the three learning styles visual, auditory and kinesthetic.
@@ -42,7 +42,6 @@ The article's lesson pattern begins by relating the subject matter to students' 
 - [No interaction between learning strategy and spatial ability on understanding of geometry concepts: the GeoGebra-aided REACT advantage holds for both high and low spatial ability students](../claims/no-strategy-spatial-ability-interaction-geometry.md) [+W]
 - [Students with high spatial ability score higher on understanding of geometry concepts than students with low spatial ability in both teaching conditions](../claims/spatial-ability-main-effect-geometry-understanding.md) [+W]
 - [Preliminary study found textbook-only teaching and students whose geometry ability was limited to the visual skill](../claims/preliminary-visual-skill-only-finding.md) [+W]
-- [The mean percentage of student errors on mathematical representation was lower for REACT-strategy students (21.74%) than for traditionally taught students (47.92%)](../claims/react-lower-mean-error-percentage-than-traditional.md) [+W]
 
 ## Patterns Used
 - [Context-Based Learning](../patterns/context-based-learning.md): structuring the grade-8 geometry lesson as relating the topic to daily life, exploring it through GeoGebra manipulation, applying it in problem solving, cooperating, and transferring

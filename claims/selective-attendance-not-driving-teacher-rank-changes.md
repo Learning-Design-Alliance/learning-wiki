@@ -65,6 +65,5 @@ Descriptive attendance analysis probing whether selective attendance explains th
 
 ## Related Claims
 - [Academic and behavioral classroom factors, not student demographics, drive the effect of composition on evaluator ratings](academic-behavioral-factors-drive-rating-effect.md) — related
-- [Attendance and effort, more than test scores or demographics, drive course grades, GPA, course failure, graduation, and college readiness](attendance-effort-drive-grades-graduation.md) — related
 - [Higher tutorial attendance was associated with higher numbers of honors grades on the online long case examination](attendance-associated-with-honors-grades.md) — related
 - [Teachers' effectiveness ranks shift notably between traditional and flipped classroom formats, including rank reversals](teacher-effectiveness-rank-reversals-flipped-traditional.md) — related

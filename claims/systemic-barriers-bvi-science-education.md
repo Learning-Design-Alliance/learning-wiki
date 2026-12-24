@@ -65,7 +65,5 @@ Narrative review of barriers with citations to prior studies. The article report
 
 
 ## Related Claims
-- [BVI students face material and instructional barriers: late STEM materials, error-laden tactile worksheets, and variable teacher graphic descriptions](bvi-material-instructional-barriers.md) — a narrower finding that bears on this claim
-- [BVI students in schools with more academic supports outperform on standardized math tests](academic-supports-bvi-math-outperformance.md) — related
 - [Combining voiced auditory descriptions with tactile graphics increased braille readers' likelihood of answering assessment items correctly](auditory-descriptions-plus-tactile-graphics-improve-bvi-assessment.md) — related
 - [The item-quality and prediction work is part of a larger project aiming to make online math more accessible to students with visual impairments](larger-project-online-math-accessibility-vi.md) — related

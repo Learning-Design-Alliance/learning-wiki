@@ -17,7 +17,7 @@ sources:
 # Multi-armed RCT design-based framework for examining multiple interventions in a single study
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The report presents a design-based framework for multi-armed randomized controlled trials, which are "becoming increasingly common in social policy research to simultaneously examine the effects of multiple interventions in a single study." The framework extends two-group design-based estimation to settings where several research groups are compared in one experiment, addressing estimation, hypothesis testing, and causal identification for compliers.
@@ -38,7 +38,6 @@ The report presents a design-based framework for multi-armed randomized controll
 
 ### Claims
 
-- [Variance terms in multi-armed RCT estimators need slight adjustment under the finite-population framework, which can reduce precision](../claims/variance-adjustment-reduces-precision-multi-armed.md) [+W]
 
 ## Related Theories
 

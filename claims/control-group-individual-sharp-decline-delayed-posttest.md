@@ -84,3 +84,4 @@ Descriptive analysis of the control group's week-two retention results after con
 - [Control-group students taught with conventional coursebook vocabulary tasks showed a 2.8% decrease in scores over the same period](control-group-2-8-percent-decrease.md) — related
 - [The RPG condition showed 21–27% higher one-week vocabulary retention than the control, whose retention declined](rpg-higher-one-week-retention-slang.md) — related
 - [Vocabulary knowledge declined significantly over one week for all tasks except meaning, and the blank-filling task's advantage proved subject to diminution](time-effect-vocabulary-decline-task-b-diminution.md) — related
+- [Teenage English learners in Iran remembered more new words five weeks later when they had used them in group projects than when taught by translation and textbook exercises](pbl-improves-efl-vocabulary-retention.md) — related

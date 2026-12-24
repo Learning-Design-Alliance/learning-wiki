@@ -45,13 +45,11 @@ This literature summary with recommendations reports "a dearth of valid assessme
 
 
 ## Related Claims
-- [The authors assert that innovative assessment measures capture POG competencies more fully than traditional standardized tests](innovative-assessments-capture-pog-competencies.md) — a broader claim this one bears on
 - [Systems constraints on pre-referral include lack of appropriate observation tools, over-identification fears, and COVID-19 effects](prereferral-constraints-tools-perceptions-covid.md) — related
 - [Bilingual staff help differentiate typical language development from disability, but interviewees described no systematic process for doing so](bilingual-staff-differentiation-no-systematic-process.md) — related
 - [Narrow, skills-only KEAs can narrow the kindergarten curriculum and foster inappropriate teaching, while holistic observational assessment can drive developmentally appropriate practice](narrow-kea-content-narrows-curriculum-holistic-assessment-supports-dap.md) — related
 - [The portfolio adds context to holistic review that readers say helps level the playing field for applicants from under-resourced high schools](portfolio-adds-equity-context-holistic-review.md) — a narrower finding that bears on this claim
 - [It is inappropriate to use KEA scores to evaluate teachers or preschool programs, hold children back from kindergarten, or diagnose learning disabilities](kea-inappropriate-uses-teacher-eval-retention-diagnosis.md) — related
-- [Learning behaviors of typical multilingual development can resemble those of disability, complicating accurate identification](language-development-disability-behavior-overlap.md) — related
 - [State assessment design decisions inevitably shape classroom instruction, often narrowing curriculum and teaching practices](state-assessments-shape-instruction.md) — related
 - [Educators' efforts to support SEL are hampered by a lack of available, unbiased measures of related competencies](sel-measurement-lack-unbiased-measures.md) — related
 - [Curriculum-Based Language Assessment showed linguistic and content bias that did not accurately reflect the mathematical abilities of EAL/D students](cbla-linguistic-content-bias-eald-mathematics.md) — a narrower finding that bears on this claim

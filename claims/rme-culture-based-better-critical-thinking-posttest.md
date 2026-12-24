@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Junior high students taught with culture-based RME achieve higher post-test critical mathematical thinking scores than students taught with conventional mathematics education
-description: Junior high students taught with culture-based RME achieve higher post-test critical mathematical thinking scores than students taught with conventional mathematics education
+title: "Junior high students taught with culture-based RME scored higher on a critical mathematical thinking post-test than conventionally taught students (60.48 against 51.56 of 100), though they also started higher (26.60 against 20.24)"
+description: "Junior high students taught with culture-based RME scored higher on a critical mathematical thinking post-test than conventionally taught students (60.48 against 51.56 of 100), though they also started higher (26.60 against 20.24)"
 id: rme-culture-based-better-critical-thinking-posttest
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Junior high students taught with culture-based RME achieve higher post-test critical mathematical thinking scores than students taught with conventional mathematics education
+# Junior high students taught with culture-based RME scored higher on a critical mathematical thinking post-test than conventionally taught students (60.48 against 51.56 of 100), though they also started higher (26.60 against 20.24)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,7 +37,7 @@ Palinussa, A. L. (2013). Students' Critical Mathematical Thinking Skills and Cha
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental pretest-posttest study with control class of 106 grade 7 students in two Ambon junior high schools; t-test on post-test critical thinking scores showed a difference, with the RME group classified medium and the conventional group low. The article reports "Uji-t 0.000" in Table 2.
+Quasi-experimental pretest-posttest study with control class of 106 grade 7 students in two Ambon junior high schools; t-test on post-test critical thinking scores showed a difference, with the RME group classified medium and the conventional group low. The RME group also scored higher before teaching (26.60 against 20.24), and this t-test compares post-test scores without adjusting for that. The article reports "Uji-t 0.000" in Table 2.
 
 > "further analysis on the whole there is a difference in post test of critical thinking skills mathematical between students who were treated with RME culture-based (60.48 out of 100) better then students who treated with conventional learning (51.56 of 100)"
 
@@ -46,12 +46,11 @@ Quasi-experimental pretest-posttest study with control class of 106 grade 7 stud
 
 ## Related Claims
 - [Post-test critical thinking differences by early math skill level favor the RME group at every early math skill level](rme-critical-thinking-by-early-math-skills.md) — a narrower finding that bears on this claim
-- [Students taught with culture-based RME show better character than students taught with conventional mathematics education](rme-culture-based-better-character.md) — related
+- [Students taught with culture-based RME scored higher on a character scale after teaching than conventionally taught students (74.97 against 67.84), with no baseline measure](rme-culture-based-better-character.md) — related
 - [The gain (enhancement) in critical mathematical thinking skills is larger under culture-based RME than under conventional education](rme-culture-based-larger-critical-thinking-gain.md) — related
 - [Innovative learning models produce a large pooled effect on mathematical and statistical critical thinking compared with conventional instruction](innovative-models-large-effect-critical-thinking-math-stat.md) — a broader claim this one bears on
 - [Grade-ten students taught with problem-based learning achieved higher mathematics critical thinking scores than students taught with conventional learning](pbl-higher-critical-thinking-than-conventional.md) — related
 - [Culture-based RME outperforms school level: low-school RME students outperformed medium-school conventional students in achievement and gain](rme-effect-exceeds-school-level-effect.md) — related
-- [Students taught with the ILSC model show greater enhancement of mathematical critical thinking ability than students taught conventionally](ilsc-model-enhances-mathematical-critical-thinking.md) — related
 - [The RME approach produced significantly better arithmetic problem-solving gains than traditional teaching (Cohen's d = 0.25)](rme-improves-problem-solving-gain.md) — related
 - [RICOSRE produces higher critical thinking skills than conventional learning in eleventh-grade biology](ricosre-beats-conventional-critical-thinking.md) — related
 - [Fifth graders taught mathematics through the Treffinger learning model with RME principles showed simultaneously better creative thinking skill and mathematics learning outcome than peers taught through the conventional learning model](treffinger-rme-better-creative-thinking-and-math-outcome-simultaneously.md) — related

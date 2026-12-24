@@ -13,7 +13,7 @@ generated:
 # Massive Open Online Course (MOOC)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 46 claims (11 for, 28 mixed, 7 against) · 52 studies (14 causal, 12 associational, 10 review, 6 quant-synthesis, 6 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 12 of 52 report an effect size · 38 claims rest on one study
+> **Evidence** · 48 claims (12 for, 29 mixed, 7 against) · 53 studies (14 causal, 13 associational, 10 review, 6 quant-synthesis, 6 theoretical, 3 design, 1 qualitative), `q1`–`q4` · 12 of 53 report an effect size · 40 claims rest on one study
 
 ## Description and scope
 
@@ -176,6 +176,8 @@ This pattern is scoped to open courses at a scale where teacher time per learner
 - [In a large psychiatry MOOC on CBT, average weekly test scores rose slightly from the first to the final week, and 26% of enrolled participants completed the course](../claims/psychiatry-mooc-cbt-score-gains-low-completion.md) [~W]
 - [Test-takers rated an embedded question about feelings, shown at the end of the video, less helpful than two questions synchronized with the relevant scene](../claims/non-focalised-feelings-questions-ranked-lower.md) [-W]
 - [In a 15-member panel's model of blended MOOCs for English, technical learning support and learners' familiarity with MOOC platforms both influence and depend on many other factors](../claims/technical-support-linkage-variables-bmooc.md) [~W]
+- [A statistical model of MOOC peer grading gave trustworthy confidence estimates: when it was 90–95% confident of a grade, it was right more than 95% of the time](../claims/peer-grading-confidence-estimates-conservative.md) [+W]
+- [MOOC peer graders who took a moderate time, about 20 minutes on most assignments, graded more consistently than those who took longer, and the fastest graders were unreliable and slightly generous](../claims/grading-time-sweet-spot-twenty-minutes.md) [~W]
 
 ## Related Patterns
 - [Online Course Design (Community of Inquiry)](online-course-design.md) — shares concern for interaction design, but MOOC scale makes deep learner-instructor interaction impractical in a way a smaller online course does not face

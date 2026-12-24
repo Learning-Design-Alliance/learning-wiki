@@ -57,3 +57,4 @@ Secondary report: this review article describes Barnes and Stamper (2008), whose
 - [Dynamically generated proof graphs let LOGAX recognize all correct student solutions and give hints on them](dynamic-dams-recognize-all-student-solutions.md) — related
 - [Canonicalization reduces solution space size, with a 60% reduction for correct states versus 26% for incorrect states](canonicalization-reduces-solution-space-size.md) — related
 - [LLM-generated hints improve unassisted first-attempt success on the next problem for students with zero prior correctness (OR 1.07)](llm-hints-improve-next-problem-unassisted-success.md) — related
+- [A hint model that averages similar past students' work predicted capable students' next step better than using the single closest solution, but its hints did not reliably match tutors' hints better](chf-predicts-capable-student-edits-more-accurately.md) — related

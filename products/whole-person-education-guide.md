@@ -19,7 +19,7 @@ sources:
 # Whole-Person Education Guide
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A district-facing framework and facilitated planning guide for aligning whole-person education initiatives, developed for adoption by education systems.
@@ -31,7 +31,6 @@ A district-facing framework and facilitated planning guide for aligning whole-pe
 
 ### Claims
 
-- [Whole-person initiatives often fail to achieve desired outcomes because they operate in fragmented, uncoordinated siloes](../claims/whole-person-initiatives-fragmented-siloes-fail.md) [+W]
 
 ## Related Products and Programmes
 -

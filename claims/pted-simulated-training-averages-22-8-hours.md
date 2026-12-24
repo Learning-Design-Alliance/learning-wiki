@@ -48,5 +48,4 @@ Survey item on duration of received simulated training among 154 surgeons; overa
 - [Surgeons across experience levels rate identification of important anatomical structures as the most critical specific-skill category for PTED](anatomical-identification-most-critical-pted-skill-category.md) — related
 - [Cadaveric specimens are rated the most beneficial PTED simulation modality and low-fidelity bench-top models the least](cadaveric-specimens-preferred-pted-simulation-modality.md) — related
 - [Performance scores increased significantly with surgical experience, demonstrating strong construct validity](construct-validity-performance-scores-experience.md) — reports the opposite
-- [ANOVA of post-test MCT scores across the four groups was statistically significant](anova-post-test-mct-significant.md) — related
 - [More experienced surgeons rate knowledge of imaging anatomy and spatial perception as more important pre-operative general skills than trainees do](experience-level-differences-general-skill-importance-ratings.md) — related

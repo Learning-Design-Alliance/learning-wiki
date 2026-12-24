@@ -48,7 +48,7 @@ Analysis of CCSR 2007 teacher survey essential supports measures comparing schoo
 - [Elementary schools with clusters of three or more NBCTs demonstrate greater strength on 7 of 12 essential supports measures](nbct-clusters-elementary-stronger-essential-supports.md) — reports the opposite
 - [One-year learning gains similar for schools with leadership teams and schools without Fund leaders or NBCTs](leadership-teams-no-learning-gain-difference.md) — related
 - [Two LAUNCH elementary schools with NBCT clusters showed significantly positive differences on 8 of 16 school measures](launch-nbct-cluster-schools-dramatic-effects.md) — reports the opposite
-- [High schools with clusters of at least three NBCTs score higher on professional capacity measures](nbct-clusters-high-schools-professional-capacity.md) — reports the opposite
+- [Chicago high schools with at least three national-board-certified teachers scored higher on collective responsibility, innovation and teacher-teacher trust than high schools without such clusters](nbct-clusters-high-schools-professional-capacity.md) — reports the opposite
 - [No significant differences in one-year learning gains between schools with NBCT clusters and similar schools](nbct-clusters-no-learning-gain-difference.md) — related
 - [NBCTs report holding school leadership positions at higher rates than other teachers (50% vs 32%)](nbcts-assume-leadership-roles-more.md) — related
 - [Schools small by design showed significantly higher teacher influence and all four professional capacity measures](small-by-design-schools-higher-teacher-influence-and-capacity.md) — related

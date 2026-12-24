@@ -47,3 +47,5 @@ Shared storybook reading experiment by Horst et al. (2011a) as reviewed here: ni
 - [Contextual repetition advantage replicates across a week: 60% final-day recall for same stories versus 44% for different stories](contextual-replication-60-vs-44.md) — a broader claim this one bears on
 - [With total exposures held constant, preschoolers learn more words from three readings of one story than from one reading containing each word three times](mcleod-mcdade-repeated-story-exposures.md) — related
 - [When the pairing of target and competitor repeats, toddlers look significantly longer at the target before hearing its name](toddlers-anticipatory-look-repeated-context.md) — related
+- [In a three-week pilot with 23 preschoolers, adding animated e-books to printed picture books made no reliable difference to the vocabulary children used when retelling the stories](ebook-vocabulary-growth-both-groups-no-treatment-difference.md) — related
+- [Teenage learners of English who heard 14 words sung to a familiar melody recalled more of them than learners who heard the words spoken](musical-mnemonic-delayed-recall-trial.md) — related

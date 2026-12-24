@@ -48,3 +48,4 @@ ANCOVA on the delayed retention test taken three weeks later by 104 of the 113 s
 ## Related Claims
 - [MIT-based teaching produced significantly higher permanence-test scores three weeks after instruction than conventional teaching](mit-teaching-higher-permanence-scores-visual-arts.md) — related
 - [Medical students who practised catheterisation on a simulator scored higher four weeks later than those who only watched or had a lecture, and the lecture-only group's scores fell most](simulator-practice-better-four-week-retention.md) — related
+- [Three of 19 studies in a systematic review reported that medical students retained knowledge better, or kept their skill, after simulation training](sbme-improves-knowledge-retention.md) — a broader claim this one bears on

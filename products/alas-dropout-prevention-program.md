@@ -28,7 +28,7 @@ ALAS is a multi-component dropout-prevention programme for middle- and high-scho
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [ALAS effects on progressing in school and completing school fade or are non-significant after the intervention](../claims/alas-progressing-completing-null-follow-up.md) [-W]
+- [After ALAS ended, no reliable difference was detected in being on track to graduate at the end of 11th grade (33% vs 26%) or in graduating on time (32% vs 27%)](../claims/alas-progressing-completing-null-follow-up.md) [-W]
 - [ALAS increases the likelihood that high-risk students stay on track to graduate on time at the end of the intervention](../claims/alas-progressing-in-school-positive-end-of-intervention.md) [+W]
 - [ALAS effects on staying in school are not statistically significant two years after the intervention ends](../claims/alas-staying-in-school-null-follow-up.md) [-W]
 - [ALAS increases the likelihood that high-risk students remain enrolled in school at the end of the intervention](../claims/alas-staying-in-school-positive-end-of-intervention.md) [+W]
@@ -69,7 +69,7 @@ ALAS (Spanish for "wings") is an intervention for middle and high school student
 
 ## Claims
 
-- [ALAS effects on progressing in school and completing school fade or are non-significant after the intervention](../claims/alas-progressing-completing-null-follow-up.md) [-W]
+- [After ALAS ended, no reliable difference was detected in being on track to graduate at the end of 11th grade (33% vs 26%) or in graduating on time (32% vs 27%)](../claims/alas-progressing-completing-null-follow-up.md) [-W]
 - [ALAS increases the likelihood that high-risk students stay on track to graduate on time at the end of the intervention](../claims/alas-progressing-in-school-positive-end-of-intervention.md) [+W]
 - [ALAS effects on staying in school are not statistically significant two years after the intervention ends](../claims/alas-staying-in-school-null-follow-up.md) [-W]
 - [ALAS increases the likelihood that high-risk students remain enrolled in school at the end of the intervention](../claims/alas-staying-in-school-positive-end-of-intervention.md) [+W]

@@ -47,5 +47,3 @@ Document-analysis and literature findings on the current status of talent develo
 - [Experts identified six dimensions of sustainable university talent development, led by institutional vision and strategic sustainability](expert-six-dimensions-sustainable-talent-development.md) — related
 - Integrating talent programs into university strategic frameworks is reported to enhance innovation, research productivity, and societal impact — related
 - [Gulf higher-education experts hold that sustaining university talent programs depends on institutional vision, coordinated academic–administrative roles, and continuous evaluation](sustainability-requires-vision-coordination-evaluation.md) — related
-- [Piecemeal educator policymaking overburdens educators and can drive talented educators out of the profession](piecemeal-educator-policymaking-drains-talent.md) — related
-- [Disconnected educator data systems are a common implementation challenge; a unified talent data system can generate prioritization insights](unified-talent-data-system-generates-prioritization-insights.md) — related

@@ -13,7 +13,7 @@ generated:
 # Guided Video Viewing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 20 claims (13 for, 6 mixed, 1 against) · 15 studies (10 causal, 3 associational, 1 review, 1 qualitative), `q1`–`q3` · 3 of 15 report an effect size · 20 claims rest on one study
+> **Evidence** · 23 claims (15 for, 7 mixed, 1 against) · 18 studies (12 causal, 3 associational, 2 review, 1 qualitative), `q1`–`q3` · 3 of 18 report an effect size · 23 claims rest on one study
 
 ## Description
 
@@ -86,6 +86,9 @@ In practice, learners watch together in class or individually on their own devic
 - [Saudi female EFL students taught with captioned film clips showed greater incidental learning of lexical collocations than a control group](../claims/captioned-film-clips-improve-incidental-collocation-learning.md) [+M] — attached 2026-12-23 from Maha F. Alfahad (2025), which proposed "Captioned film clips as incidental collocation-learning input"; tests this page's relationship.
 - [Saudi female EFL students perceived captioned films as practical vocabulary-learning tools providing authentic language exposure and motivation](../claims/students-perceive-films-practical-authentic-motivating.md) [+W] — attached 2026-12-23 from Maha F. Alfahad (2025), which proposed "Captioned film clips as incidental collocation-learning input".
 - [Pairs of students watching a recorded tutoring session together show gains between those of interactive tutoring and solo watching, without differing significantly from either](../claims/paired-vicarious-observation-intermediate-gains-autotutor.md) [~M] — attached 2026-12-23 from Craig et al. (2004), which proposed "Recorded tutoring dialog for vicarious learners"; tests this page's relationship.
+- [Intermediate EFL learners who watched short BBC World clips scored higher on a test of the clips' vocabulary than a group shown no clips, and higher still when the clips had English subtitles](../claims/bimodal-subtitles-outperform-vocabulary-posttest.md) [+W]
+- [School-aged foreign language learners who watched videos with captions in the target language learned more vocabulary and understood more than learners who watched without captions, in studies gathered by a 2020 review](../claims/judicious-technology-use-fl-learning.md) [+W]
+- [Teacher students shown humorous fish videos just before a fish dissection reported less disgust than those shown a life-history film](../claims/humor-video-reduces-pre-dissection-disgust.md) [~W]
 
 ## Related Elements
 

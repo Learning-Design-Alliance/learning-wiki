@@ -26,7 +26,7 @@ sources:
 # Positive Self-talk
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 13 claims (6 for, 7 mixed) · 30 studies (12 causal, 7 quant-synthesis, 6 review, 4 theoretical, 1 associational), `q1`–`q4` · 11 of 30 report an effect size · 5 claims rest on one study
+> **Evidence** · 13 claims (6 for, 7 mixed) · 31 studies (12 causal, 7 quant-synthesis, 7 review, 4 theoretical, 1 associational), `q1`–`q4` · 11 of 31 report an effect size · 5 claims rest on one study
 
 ## Conditional relationship
 

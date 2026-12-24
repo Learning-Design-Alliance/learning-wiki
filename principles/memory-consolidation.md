@@ -31,7 +31,7 @@ sources:
 # Memory Consolidation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 57 claims (27 for, 26 mixed, 4 against) · 78 studies (49 causal, 13 quant-synthesis, 12 review, 3 associational, 1 theoretical), `q1`–`q4` · 21 of 78 report an effect size · 46 claims rest on one study
+> **Evidence** · 59 claims (28 for, 27 mixed, 4 against) · 80 studies (51 causal, 13 quant-synthesis, 12 review, 3 associational, 1 theoretical), `q1`–`q4` · 21 of 80 report an effect size · 48 claims rest on one study
 
 ## Conditional relationship
 
@@ -198,6 +198,8 @@ End-of-session performance, delayed recall, use in later tasks and use in the se
 - [ACLS skills appeared to decline by 12 months after simulation training in all three training groups, a descriptive trend based on the 11 of 62 trainees still assessed](../claims/acls-skill-decline-at-twelve-months.md) [-W]
 - [Clinicians' pulmonary rehabilitation knowledge scores were still above baseline three months after a short training program, with a small decline since training that was not significant after correction](../claims/pr-knowledge-decline-at-3-months-above-baseline.md) [~W]
 - [SMART Spaces lessons combining ten-minute and 24-hour spaces gave slightly higher science gains than usual teaching in a small pilot trial (g = 0.19)](../claims/smart-spaces-significant-benefit-over-no-spaces-control-g019.md) [+W]
+- [First-semester students randomised to write a prompted reflection after a general chemistry titration lab scored higher on a short-answer test about a week later than students who wrote none](../claims/reflective-writing-significant-posttest-gain-chemistry-lab.md) [~W]
+- [Teenage English learners in Iran remembered more new words five weeks later when they had used them in group projects than when taught by translation and textbook exercises](../claims/pbl-improves-efl-vocabulary-retention.md) [+W]
 
 ## Related Principles
 - [Spaced Learning](spaced-learning.md) — consolidation often depends on how review is distributed over time

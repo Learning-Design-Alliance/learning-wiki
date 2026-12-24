@@ -66,6 +66,7 @@ Survey-based analysis linking parent beliefs about the importance of preschool a
 ## Related Claims
 - [Attendance in pre-kindergarten and kindergarten is important, and early-grade chronic absenteeism has identifiable risk factors](early-grades-chronic-absenteeism-risk-factors.md) — a broader claim this one bears on
 - [Health is the most commonly reported reason preschool students miss school, with logistical obstacles second, and reasons differ by race/ethnicity](illness-and-logistics-reasons-preschool-absences.md) — related
-- [When educators partnered with families on attendance, chronic absenteeism rates dropped 15%](family-partnership-reduced-chronic-absenteeism-15-percent.md) — related
 - [Chronic absenteeism is extremely common among preschool students and declines substantially when children enter kindergarten](preschool-chronic-absenteeism-extremely-high-declines-in-kindergarten.md) — related
 - [UBC schools that prioritized attendance showed an initial upward shift then a sustained downward shift in monthly absences on SPC charts](ubc-attendance-priority-spc-absence-shift.md) — related
+- [Preschool children whose families faced more challenging circumstances missed more school: 5.6 percent of days with none, 12.9 percent with three or more](family-circumstances-cumulative-absence-burden.md) — possibly the same claim (merge candidate)
+- [Sickness accounted for just over half of the days Chicago preschool children missed, and transportation, child care and family obstacles for another 18 percent](health-primary-reason-preschool-absences.md) — related

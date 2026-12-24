@@ -17,7 +17,7 @@ sources:
 # Use the same early warning and college readiness indicator systems for English Learners as for other students, but apply subgroup-specific risk thresholds and targeted supports
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The study's policy takeaway is that "Schools do not need different systems of early warning and college readiness indicators for English Learners," because the best indicators are the same for most students, but the at-risk threshold differs for active ELs in high school. Recommended supports include improving former ELs' GPAs toward 3.0, monitoring late-arriving ELs through their first two years, prioritizing attendance and course passing over English proficiency for long-term ELs without IEPs, and improving attendance for long-term ELs with IEPs.
@@ -40,6 +40,7 @@ The study's policy takeaway is that "Schools do not need different systems of ea
 
 - [Ninth grade GPA is the best single predictor of high school graduation, college enrollment and degree completion for English Learners, except long-term English Learners with an IEP](../claims/gpa-most-predictive-attainment-english-learners.md) [~W] — (also cited [+W])
 - [Indicator performance differs across EL subgroups: former and late-arriving ELs had stronger ninth-grade GPAs and attendance than never ELs, while long-term ELs without IEPs had much lower GPAs](../claims/el-subgroup-indicator-distributions.md) [+W]
+- [In Chicago high schools, active English learners became at risk of not graduating once ninth-grade attendance fell below 95%, against 90% for former and never English learners, while a GPA above 2.0 went with about 90% graduation in every group except students with IEPs](../claims/el-risk-thresholds-gpa-attendance-graduation.md) [+W]
 
 ## Related Patterns
 - [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening

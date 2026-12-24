@@ -17,7 +17,7 @@ sources:
 # Metaphorical thinking in mathematics learning via conceptual metaphors
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article presents metaphorical thinking as a way of organising abstract mathematical concepts through concrete structures: "Abstract concepts that are organized through metaphorical thinking are expressed in concrete things based on structures and ways of reasoning based sensory -motor system called conceptual metaphor." It names three metaphorical conceptual forms — grounding, linking, and re-definitional metaphors — and links the approach to questioning by having students connect statements to questions, find conjectures, create ideas, and apply thinking to posed questions.
@@ -39,7 +39,6 @@ The article presents metaphorical thinking as a way of organising abstract mathe
 - mathematical understanding and reasoning
 
 ### Claims
-- [Metaphorical Thinking Improves Teacher Questioning Ability](../claims/metaphorical-thinking-improves-teacher-questioning-ability.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

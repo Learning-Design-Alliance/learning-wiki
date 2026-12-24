@@ -35,7 +35,7 @@ sources:
 # MAP Growth National Dashboard
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 11 claims (8 for, 3 mixed) · 10 studies (9 associational, 1 design), `q1`–`q2` · 0 of 10 report an effect size · 10 claims rest on one study
+> **Evidence** · 10 claims (7 for, 3 mixed) · 9 studies (8 associational, 1 design), `q1`–`q2` · 0 of 9 report an effect size · 9 claims rest on one study
 
 ## Description
 NWEA's dashboard software product that presents national student achievement and growth trend data from MAP Growth assessments.
@@ -54,7 +54,6 @@ NWEA's dashboard software product that presents national student achievement and
 - [The MAP Growth National Dashboard draws on a sample of over seven million students in 20,000 schools, about one in four US public schools](../claims/dashboard-sample-seven-million-students-20000-schools.md) [+W]
 - [State-level dashboard results are reported only when at least 20% of students were tested across most grades and the sample contains at least 10 students](../claims/dashboard-state-inclusion-thresholds-20-percent-10-students.md) [~W]
 - [The enhanced item-selection algorithm (EISA) causes shifts in math scores that were fully accounted for in the 2025 norms and the dashboard](../claims/eisa-causes-math-score-shifts-accounted-in-2025-norms.md) [~W]
-- [The dashboard reports median achievement percentiles normed to a nationally representative pre-COVID sample and projected proficiency against state cut scores](../claims/dashboard-metrics-percentiles-and-proficiency-projections.md) [+W]
 - [Spring 2025 MAP Growth data show a modest, incremental post-COVID recovery in math achievement](../claims/spring-2025-map-growth-modest-math-recovery.md) [+W]
 - [Reading achievement remained stalled as of Spring 2025 according to MAP Growth national data](../claims/spring-2025-map-growth-reading-stalled.md) [+W]
 - [NWEA reports positive recovery trends in K-2 academic recovery following the COVID pandemic](../claims/k2-academic-recovery-positive-trends-post-covid.md) [+W]
@@ -271,7 +270,6 @@ The guide organizes the dashboard's measures into two families: "Achievement met
 
 ### Claims
 
-- [The dashboard reports median achievement percentiles normed to a nationally representative pre-COVID sample and projected proficiency against state cut scores](../claims/dashboard-metrics-percentiles-and-proficiency-projections.md) [+W]
 
 ## Related Theories
 - 

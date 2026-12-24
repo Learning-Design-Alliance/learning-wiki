@@ -15,7 +15,7 @@ sources:
 # Drug-prevention-focused SEL programs should develop intra- and interpersonal and affective competencies with active student participation and interaction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 7 studies (4 quant-synthesis, 2 review, 1 causal), `q2`–`q4` · 4 of 7 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 6 studies (4 quant-synthesis, 1 causal, 1 review), `q3`–`q4` · 4 of 6 report an effect size · 1 claim rests on one study
 
 ## Description
 Drawing on the Tobler et al. (2000) meta-analysis of 207 school-based drug prevention programs, the article recommends that programs focus on developing students' interpersonal and affective competencies as well as knowledge about drugs, delivered interactively. The article reports that programs "who had an interactive delivery method, were the most effective", and in its discussion reiterates that interventions developing competencies "such as conflict -resolution, coping with stress and emotional regulation" with "active student participation and interaction, were the most successful in decreasing drug use".
@@ -36,7 +36,6 @@ Drawing on the Tobler et al. (2000) meta-analysis of 207 school-based drug preve
 
 ## Claims
 
-- [Peer programs, including cooperative learning strategies, were concluded to be the single most effective school-based approach for reducing youth alcohol and drug use](../claims/peer-programs-most-effective-drug-use-prevention.md) [+W]
 - [Environmentally focused interventions appear to be particularly effective for reducing delinquency and drug use](../claims/environmentally-focused-interventions-delinquency-drug-use.md) [+W]
 - [SEL programs improve social emotional skills](../claims/sel-programs-improve-social-emotional-skills.md) [+M]
 - [Social-emotional learning benefits persist at follow-up](../claims/sel-benefits-persist-follow-up.md) [+M]

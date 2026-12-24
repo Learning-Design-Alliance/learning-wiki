@@ -13,7 +13,7 @@ generated:
 # Cooperative Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 42 claims (28 for, 12 mixed, 2 against) · 33 studies (19 causal, 10 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q2`–`q3` · 11 of 33 report an effect size · 40 claims rest on one study
+> **Evidence** · 44 claims (29 for, 13 mixed, 2 against) · 35 studies (20 causal, 10 quant-synthesis, 2 review, 2 associational, 1 qualitative), `q1`–`q3` · 11 of 35 report an effect size · 42 claims rest on one study
 
 ## Description
 Cooperative learning organizes instruction so that small groups of learners work interdependently toward a shared goal, with each member responsible for both their own learning and their teammates' learning. It is distinguished from mere group work by deliberate structuring: positive interdependence, individual accountability, promotive interaction, social skills, and group processing (Johnson & Johnson's five elements).
@@ -94,6 +94,8 @@ Cooperative learning reliably improves achievement when group goals and individu
 - [The Cooperative Project-Based Learning intervention significantly increased anger management compared to control, with a very small printed effect size](../claims/cpbl-intervention-increased-anger-management.md) [+W] — attached 2026-12-10 from Antonio L. González-Gómez et al. (2021), which proposed "Cooperative Project-Based Learning intervention creating prosocial-values stories in literacy lessons".
 - [Online empathy did not change significantly after the Cooperative Project-Based Learning intervention](../claims/cpbl-no-online-empathy-change.md) [~W] — attached 2026-12-10 from Antonio L. González-Gómez et al. (2021), which proposed "Cooperative Project-Based Learning intervention creating prosocial-values stories in literacy lessons".
 - [42 of 45 primary studies (92.33%) reported statistically significant effects of cooperative learning on mathematics achievement, 3 did not](../claims/cooperative-learning-math-nigeria-primary-studies-significant.md) [+W] — attached 2026-12-13 from Chika Charity Ugwuanyi (2015), which proposed "Corpus of 45 Nigerian studies on cooperative learning and mathematics achievement, 2000–2013".
+- [Bhutanese grade 11 and 12 teachers and students most often named large classes in small rooms, then an overfull syllabus, as what limits Kagan cooperative learning structures](../claims/class-size-space-top-kcls-barrier.md) [~W]
+- [Nigerian senior secondary students taught quadratics for four weeks with team assisted individualisation or framing grids reported more positive mathematics attitudes than students taught by chalk and talk](../claims/tai-framing-more-effective-than-traditional-method-attitudes.md) [+W]
 
 ## Related Elements
 - [Coaching](coaching.md) — the teacher's role shifts to monitoring groups and intervening at the process level

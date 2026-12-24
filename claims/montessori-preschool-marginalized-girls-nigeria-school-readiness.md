@@ -70,3 +70,4 @@ Same trial, domain scores: the programme increased "early literacy skills (d T =
 - [Montessori preschool halves the income–achievement correlation and closes the income achievement gap by the end of preschool](montessori-preschool-income-achievement-gap.md) — related
 - [Children in high-fidelity Montessori classrooms show significantly greater gains in school readiness skills than children in supplemented Montessori or conventional classrooms](montessori-fidelity-greater-school-readiness-gains.md) — related
 - [Nine months of the youth-led LEAPS programme significantly improved children's school readiness (IDELA total score, Cohen's d = 0.31) in rural Pakistan](leaps-improves-school-readiness-idela.md) — related
+- [Interactive audio maths lessons raised maths scores for both preschool boys (0.21 SD) and girls (0.13 SD), with the larger gain for boys](tikichuela-widened-gender-gap.md) — related

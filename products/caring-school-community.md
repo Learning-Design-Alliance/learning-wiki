@@ -32,7 +32,7 @@ A multiyear K–6 school improvement programme developed by the Developmental St
 - [The Child Development Project/CSC shows potentially positive effects on student behavior, with an average improvement index of +8 percentile points](../claims/csc-potentially-positive-behavior-effects.md) [+W]
 - [CSC/CDP shows no discernible effects on academic achievement](../claims/csc-no-discernible-academic-effects.md) [-W]
 - [CSC/CDP shows no discernible effects on knowledge, attitudes, and values](../claims/csc-no-discernible-kav-effects.md) [-W]
-- [Statistically significant effects reported by the CDP studies were not statistically significant as recalculated by the WWC](../claims/wwc-recalculation-nullifies-reported-cdp-effects.md) [~W]
+- [After WWC corrections, two classroom behavior effects in one study of the Child Development Project stayed significant, while reported effects on alcohol and marijuana use and on values and attitudes did not](../claims/wwc-recalculation-nullifies-reported-cdp-effects.md) [~W]
 
 ## Related Products and Programmes
 -
@@ -69,7 +69,7 @@ Caring School Community™ (formerly the Child Development Project) is a multiye
 - [The Child Development Project/CSC shows potentially positive effects on student behavior, with an average improvement index of +8 percentile points](../claims/csc-potentially-positive-behavior-effects.md) [+W]
 - [CSC/CDP shows no discernible effects on academic achievement](../claims/csc-no-discernible-academic-effects.md) [-W]
 - [CSC/CDP shows no discernible effects on knowledge, attitudes, and values](../claims/csc-no-discernible-kav-effects.md) [-W]
-- [Statistically significant effects reported by the CDP studies were not statistically significant as recalculated by the WWC](../claims/wwc-recalculation-nullifies-reported-cdp-effects.md) [~W]
+- [After WWC corrections, two classroom behavior effects in one study of the Child Development Project stayed significant, while reported effects on alcohol and marijuana use and on values and attitudes did not](../claims/wwc-recalculation-nullifies-reported-cdp-effects.md) [~W]
 
 ## Related Elements
 - 

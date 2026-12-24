@@ -14,7 +14,7 @@ grain_size: unit
 # Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 37 claims (23 for, 14 mixed) · 21 studies (15 causal, 3 design, 2 review, 1 associational), `q1`–`q3` · 7 of 21 report an effect size · 37 claims rest on one study
+> **Evidence** · 38 claims (24 for, 14 mixed) · 22 studies (15 causal, 3 review, 3 design, 1 associational), `q1`–`q3` · 7 of 22 report an effect size · 38 claims rest on one study
 
 ## Description and scope
 
@@ -111,6 +111,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Video-prepared students showed no statistically significant performance decline one week later](../claims/instructional-video-skills-retained-one-week.md) [~W] — attached 2026-12-23 from Kurz et al. (2026), which proposed "Provide a short, structured instructional video before hands-on simulation so scheduled time is devoted to supervised deliberate practice"; tests this page's relationship.
 - [TST-trained residents achieved significantly higher spinal puncture competency scores than traditionally taught residents immediately after training](../claims/tst-higher-competency-scores-post-training.md) [+W] — attached 2026-12-23 from Qing W et al. (2025), which proposed "Three-phase segmented procedural training with per-stage objectives, achievement criteria, and time limits"; tests this page's relationship.
 - [Blind expert ratings of a short pop dance routine rose from the first to the last session of virtual reality practice, in one group with no comparison group](../claims/vr-pop-dance-practice-expert-rated-performance-rose-one-group.md) [+W] — attached 2026-12-23 from Huaping Kong (2025), which proposed "Demonstration, supported practice and unassisted performance for learning a movement routine in virtual reality".
+
+## Claims
+
+- [All 19 studies in a systematic review reported better assessed performance among medical students after simulation training, with no pooled effect estimated](../claims/sbme-improves-knowledge-performance-undergraduates.md) [+W]
 
 ## Related Patterns
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): also moves from expert modelling to coached practice to independence, but is organised around making expert thinking visible and fading support across tasks. This pattern is organised around a gated, checklist-scored sequence for one procedure.

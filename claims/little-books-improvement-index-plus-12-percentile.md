@@ -45,4 +45,4 @@ WWC computation from the single study meeting standards (Phillips et al., 1990 r
 
 
 ## Related Claims
-- [Using Little Books in kindergarten produces potentially positive effects on general reading achievement, with all three delivery variations (home only, school only, and home and school) outperforming a comparison condition on the Metropolitan Readiness Test](little-books-potentially-positive-general-reading-achievement.md) — related
+- [Kindergartners using Little Books at home, at school or both scored higher than a comparison group on a readiness test, but none of the differences was statistically significant (effect sizes 0.30 to 0.32)](little-books-potentially-positive-general-reading-achievement.md) — related

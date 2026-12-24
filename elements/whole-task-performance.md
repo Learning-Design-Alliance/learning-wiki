@@ -25,7 +25,7 @@ sources:
 # Whole-task performance
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 7 studies (3 causal, 3 theoretical, 1 quant-synthesis), `q1`–`q3` · 1 of 7 report an effect size · 2 claims rest on one study
+> **Evidence** · 3 claims (1 for, 1 mixed, 1 against) · 6 studies (3 causal, 2 theoretical, 1 quant-synthesis), `q1`–`q3` · 1 of 6 report an effect size · 1 claim rests on one study
 
 ## Description
 Whole-task performance engages learners in authentic, complex tasks that integrate multiple skills and knowledge areas simultaneously, mirroring the conditions of real-world practice. Rather than decomposing learning into isolated components, this element requires learners to coordinate knowledge across domains while solving meaningful, non-trivial problems. 
@@ -64,7 +64,6 @@ Whole-task performance accelerates skill acquisition and transfer by embedding l
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Instruction organized to promote authentic intellectual work was associated with more complex student thinking and greater standardized test gains](../claims/authentic-intellectual-work-complex-thinking-gains.md) [+W]
 - [mGBL makes more sense for teaching lower-level enabling content than complex performances that mix multiple learning domains](../claims/mgbl-suits-lower-level-enabling-content.md) [-W]
 
 ## Related Elements

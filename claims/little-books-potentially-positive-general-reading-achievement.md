@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Using Little Books in kindergarten produces potentially positive effects on general reading achievement, with all three delivery variations (home only, school only, and home and school) outperforming a comparison condition on the Metropolitan Readiness Test
-description: Using Little Books in kindergarten produces potentially positive effects on general reading achievement, with all three delivery variations (home only, school only, and home and school) outperforming a comparison cond...
+title: "Kindergartners using Little Books at home, at school or both scored higher than a comparison group on a readiness test, but none of the differences was statistically significant (effect sizes 0.30 to 0.32)"
+description: "Kindergartners using Little Books at home, at school or both scored higher than a comparison group on a readiness test, but none of the differences was statistically significant (effect sizes 0.30 to 0.32)"
 id: little-books-potentially-positive-general-reading-achievement
 status: review
 generated:
@@ -36,16 +36,16 @@ sources:
     rigour: "?"
 ---
 
-# Using Little Books in kindergarten produces potentially positive effects on general reading achievement, with all three delivery variations (home only, school only, and home and school) outperforming a comparison condition on the Metropolitan Readiness Test
+# Kindergartners using Little Books at home, at school or both scored higher than a comparison group on a readiness test, but none of the differences was statistically significant (effect sizes 0.30 to 0.32)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r?` · `q3` · `i1` small
 > **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` The home-only Little Books condition showed a positive effect on the Metropolitan Readiness Test versus comparison (effect size 0.31, not statistically significant after WWC clustering correction). [→ WWC Intervention Report: Little Books 2007](#wwc-intervention-report-little-books-2007)
-`q3 i1` The home-and-school Little Books condition showed a positive effect on the Metropolitan Readiness Test versus comparison (effect size 0.30, not statistically significant after WWC clustering correction). [→ WWC Intervention Report: Little Books 2007 (2)](#wwc-intervention-report-little-books-2007-2)
-`q3 i1` The school-only Little Books condition showed a positive effect on the Metropolitan Readiness Test versus comparison (effect size 0.32, not statistically significant after WWC clustering correction). [→ WWC Intervention Report: Little Books 2007 (3)](#wwc-intervention-report-little-books-2007-3)
+`q3 i1` The home-only Little Books group averaged higher on the Metropolitan Readiness Test than the comparison group (effect size 0.31, not statistically significant after WWC clustering correction). [→ WWC Intervention Report: Little Books 2007](#wwc-intervention-report-little-books-2007)
+`q3 i1` The home-and-school Little Books group averaged higher on the Metropolitan Readiness Test than the comparison group (effect size 0.30, not statistically significant after WWC clustering correction). [→ WWC Intervention Report: Little Books 2007 (2)](#wwc-intervention-report-little-books-2007-2)
+`q3 i1` The school-only Little Books group averaged higher on the Metropolitan Readiness Test than the comparison group (effect size 0.32, not statistically significant after WWC clustering correction). [→ WWC Intervention Report: Little Books 2007 (3)](#wwc-intervention-report-little-books-2007-3)
 
 ## Evidence
 

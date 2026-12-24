@@ -54,3 +54,4 @@ Review reports a study of 12 pre-university Dutch students and 6 teachers (Siers
 - [Students and teachers commonly believe all radiation is harmful, associating it with nuclear energy and danger](all-radiation-believed-harmful.md) — a broader claim this one bears on
 - [Greek non-physics-major undergraduate students hold inadequate and confused knowledge of general-interest nuclear issues, with incorrect answers exceeding correct ones in more than half of the questions](tei-students-faulty-nuclear-views.md) — related
 - [Students confuse nuclear fuel with reaction products regarding radioactive elements released in nuclear accidents](students-confuse-nuclear-fuel-reaction-products.md) — related
+- [Before instruction, tenth-grade vocational computing students commonly believed that processors exist only in computers, confused RAM with hard disks, and thought image quality depends only on the monitor](misconceptions-basic-computer-units.md) — related

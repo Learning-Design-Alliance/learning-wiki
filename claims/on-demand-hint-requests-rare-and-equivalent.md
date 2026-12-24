@@ -72,3 +72,5 @@ Null check before hypothesis testing in the 100-student study. The ART ANOVA on 
 - [Task goals increased requests for instrumental hints but did not affect requests for executive solutions](task-goal-increases-hint-requests-not-solutions.md) — related
 - [No recorded behavioral-log measure differed significantly among three agent conditions and a no-agent control](behavioral-logs-nonsignificant-across-conditions.md) — related
 - [Students credit immediate explanatory feedback, manageable difficulty steps, hints and varied input modes for enjoying algebra with an AI tutor](ai-tutor-features-students-credit-for-enjoyment-algebra.md) — related
+- [In a mathematics tutoring log, students who went straight to a hint tended to spend less time on the question than students who attempted it](hint-takers-spend-less-time-than-attempters.md) — related
+- [Over 12 weeks of graduated whole-class prompting on essay revision, one class of English learners went from mostly silence or requests for hints to mostly correcting errors on their own](reciprocity-shifted-toward-self-regulation.md) — related

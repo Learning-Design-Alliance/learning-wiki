@@ -45,4 +45,3 @@ Simulation of classrooms of varying sizes (Figure 1G): teachers with error rates
 
 
 ## Related Claims
-- [Strict class size caps raise per-student staffing costs as enrollment shrinks—a worked example shows a 44 percent cost increase when 1st grade enrollment falls from 75 to 52 students](class-size-caps-raise-costs-enrollment-decline.md) — related

@@ -134,3 +134,4 @@ Greater gains from combining the two modes are now supported by one experiment t
 - [Small-group discussion combined with a subsequent mini-lecture is reported to be substantially more effective than either alone, with group work benefiting weaker and stronger students alike](group-discussion-plus-mini-lecture-more-effective.md) — a narrower finding that bears on this claim
 - [Mode of reading has a significant effect on incidental collocation learning from meaningful input](reading-mode-affects-incidental-collocation-learning.md) — related
 - [Combining whole-class schema-broadening instruction with small-group tutoring yields better outcomes than either tier alone](two-tier-schema-instruction-combination.md) — related
+- [Teenage English learners in Iran remembered more new words five weeks later when they had used them in group projects than when taught by translation and textbook exercises](pbl-improves-efl-vocabulary-retention.md) — related

@@ -56,3 +56,4 @@ Within-group comparisons across the three assessment points (Table 4) showed the
 - [Tutorials with an electronic voting system produced small but significant benefits in long-term retention of problem-solving understanding for both tutorial topics](evs-small-significant-retention-problem-solving.md) — related
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [Six months after flipped seminars, students retained more topic knowledge than conventionally taught students](fc-six-month-long-term-retention.md) — related
+- [A review of six small, short studies reports that computer games helped foreign-language learning, mostly vocabulary, in five of them, but only two set a game against ordinary vocabulary teaching with a control group](computer-games-effective-vocabulary-acquisition-efl.md) — related

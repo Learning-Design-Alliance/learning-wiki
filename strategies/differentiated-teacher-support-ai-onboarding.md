@@ -17,7 +17,7 @@ sources:
 # Pair AI-supported mathematics instruction with differentiated teacher support, scaffolding for lower achievers, and structured onboarding and technological support
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 2 mixed) · 1 study (1 associational), `q3` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article's implications recommend that teachers not assume AI-supported learning produces uniform trajectories, and instead layer human support around the platform. It advises that "Lower-achieving students may require additional scaffolding and extended opportunities to build foundational skills before they can fully benefit from adaptive learning environments." It also recommends "structured onboarding and technological support" so all students can access AI-based tools, and complementary teacher-led activities to sustain interest beyond initial platform novelty.
@@ -38,12 +38,6 @@ The article's implications recommend that teachers not assume AI-supported learn
 
 ## Claims
 
-- [Two students with little computer experience and negative attitudes to technology struggled to use an AI-supported mathematics platform](../claims/ai-literacy-barriers-to-benefit.md) [+W]
-- [Rapid achievement growth in AI-supported mathematics learning did not continue to the end of the semester; scores plateaued between Time 3 and Time 4](../claims/ai-math-growth-plateau-time3-time4.md) [~M]
-- [Mathematics interest increased significantly after the first month of AI-supported learning but was not sustained through the end of the semester](../claims/ai-math-interest-early-gain-not-sustained.md) [~M]
-- [Interest increases in AI-supported learning were concentrated among students in the middle and upper portions of the interest distribution; students with initially low interest showed no reliable change](../claims/ai-math-interest-quantile-differences.md) [+M]
-- [Achievement gains in AI-supported mathematics learning differed across the score distribution: higher-achieving students improved earlier, while lower- and median-achieving students showed delayed improvement](../claims/ai-math-quantile-heterogeneous-trajectories.md) [+M]
-- [Mathematics achievement increased substantially during a semester-long AI-supported intervention, with the largest gains between the second and third measurement occasions](../claims/ai-supported-math-achievement-increase-plateau.md) [+M]
 
 ## Related Strategies
 

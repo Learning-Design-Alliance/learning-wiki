@@ -17,7 +17,7 @@ sources:
 # Summer reading programs should provide books matched to students' reading levels, encourage oral reading practice, and include scaffolding
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Based on its review of experimentally evaluated voluntary summer reading programs (e.g., Kim, 2006; [Kim & White, 2008](https://doi.org/10.1080/10888430701746849)), the article identifies the program features found effective: "programs that provide books matched to students’ reading levels, encourage children to practice reading orally, and are scaffolded". Parent scaffolding means adults assist beginning readers only when necessary, providing "just enough" help. The article contrasts these with programs that merely hand out books.
@@ -39,7 +39,7 @@ Based on its review of experimentally evaluated voluntary summer reading program
 
 ## Claims
 
-- [The BELL summer program increases the extent to which parents encourage their children to read during the subsequent school year](../claims/bell-summer-program-increases-parent-reading-encouragement.md) [+W]
+- [Parents of children offered the BELL summer program reported encouraging their children to read slightly more often in the following school year (effect size 0.15, p = .04)](../claims/bell-summer-program-increases-parent-reading-encouragement.md) [+W]
 
 ## Related Patterns
 - [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Scaffold the task

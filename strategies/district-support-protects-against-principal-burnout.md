@@ -17,7 +17,7 @@ sources:
 # District and collegial social support may protect principals against burnout in high-demand contexts
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 3 studies (2 review, 1 theoretical), `q2` · 0 of 3 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 review, 1 theoretical), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The review identifies social support from colleagues (including other principals in networks) and supervisors as correlated with lower burnout and as buffering the negative association between burnout and workload. Participating in district-sponsored professional learning networks was associated with lower burnout. Conversely, lack of central office support was associated with burnout. This suggests district-level support structures and principal networks may serve a protective role.
@@ -41,7 +41,6 @@ The review identifies social support from colleagues (including other principals
 ## Claims
 
 - [Teachers' effectiveness increases at a greater rate in supportive, collegial working environments and when they accumulate experience in the same grade level, subject, or district](../claims/experience-gains-greater-in-supportive-environments.md) [+M]
-- [Cohort-based principal preparation is associated with program completion, perceived preparedness, and supportive collegial environments](../claims/principal-cohort-learning-benefits.md) [+M]
 - [Cognitive reappraisal protects teachers from emotional exhaustion and burnout, while expressive suppression and surface acting are negatively linked to teaching effectiveness](../claims/reappraisal-protective-suppression-harmful-teachers.md) [+M]
 
 ## Related Strategies

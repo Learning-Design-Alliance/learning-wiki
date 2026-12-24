@@ -13,7 +13,7 @@ generated:
 # Age and Developmental Stage
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 313 claims (206 show a difference, 65 mixed, 42 no difference) · 262 studies (105 associational, 59 causal, 39 quant-synthesis, 33 review, 12 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 36 of 262 report an effect size · 310 claims rest on one study
+> **Evidence** · 312 claims (206 show a difference, 64 mixed, 42 no difference) · 261 studies (105 associational, 58 causal, 39 quant-synthesis, 33 review, 12 theoretical, 9 design, 5 qualitative), `q1`–`q4` · 36 of 261 report an effect size · 309 claims rest on one study
 
 ## Description
 Age and developmental stage cover a learner's chronological age, grade level, and the cognitive, language and social development that comes with them. Research uses them as a predictor (growth curves, when skills emerge), as a moderator (an approach that works for older students but not younger ones, or for adults but not children) and to define a population (early childhood, adolescents, adult learners). Age is often a stand-in for what actually matters, such as prior knowledge, reading skill or self-regulation, so a finding that differs by age is a reason to ask which of those it reflects.
@@ -90,7 +90,6 @@ Age and developmental stage cover a learner's chronological age, grade level, an
 - [No significant interaction between age group and treatment type in acceptability ratings](../claims/no-age-by-treatment-interaction-acceptability.md) [-W] — an instructional effect differs with it
 - [Children who enter kindergarten a year older start ahead and grow faster in kindergarten, but grow more slowly in 1st and 2nd grades, so their lead narrows](../claims/entry-age-growth-rate-tradeoff.md) [~W] — learners who differ on it differ in outcomes
 - [Older-arriving ESL learners transfer L1 knowledge efficiently, but learning slows once they outgrow their L1](../claims/l1-transfer-efficient-until-outgrown.md) [+W] — learners who differ on it differ in outcomes
-- [Prior research attributes growing male superiority in word problem solving to age, with onset debated between sixth grade and high school](../claims/gender-gap-word-problems-increases-with-age.md) [~M] — an instructional effect differs with it
 - [Prior work has elucidated factors contributing to middle and high school students' perceptions, but less is known about elementary students' perceptions](../claims/less-known-about-elementary-students-perceptions-of-teacher-interactions.md) [+W] — learners who differ on it differ in outcomes
 - [PS-I effects vary by grade level: slightly negative for 2nd–5th graders (g = −0.09) and positive for older groups, though not rising steadily](../claims/psi-effect-increases-with-grade-level.md) [+M] — an instructional effect differs with it
 - [Racial/ethnic disparities observed among older students are largely already in place among kindergartners](../claims/older-student-disparities-present-at-kindergarten.md) [+M] — learners who differ on it differ in outcomes

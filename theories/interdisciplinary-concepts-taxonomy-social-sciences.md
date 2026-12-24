@@ -17,7 +17,7 @@ sources:
 # Taxonomy of interdisciplinary concepts for organizing K-12 social sciences curricula
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The framework nominates a set of broad interdisciplinary concepts—citizenship, justice, freedom, diversity, culture, resources, multiple causation, needs, property, authority/power, scarcity, social control, morality, change, conflict, interdependence, environment, and truth—as organizers for curricula from kindergarten through grade twelve. It states that 'Certain concepts are recommended for organizing and developing the curricula in the social sciences' and that each is 'derived from more than one of the social science disciplines.' Each concept receives a discussion elaborating its constituent ideas.
@@ -39,7 +39,6 @@ The framework nominates a set of broad interdisciplinary concepts—citizenship,
 
 ### Claims
 
-- [The framework's first Goal I program goal is helping students understand interdisciplinary concepts through studies of human experience, with the remaining goals implicit in the illustrative objectives](../claims/goal-i-program-goals-explication.md) [+W]
 
 ## Related Theories
 

@@ -48,7 +48,6 @@ Quasi-experimental matched comparison using CREDO's Virtual Control Record metho
 - [Charter school students show more annual learning growth in reading and math than matched traditional public school peers](charter-students-more-days-learning-reading-math.md) — reports the opposite
 - [Students in New Mexico online charter schools show substantially weaker growth than their TPS virtual twins in both reading and math](nm-online-charter-weaker-growth.md) — reports the opposite
 - [Urban brick-and-mortar charter students in New Mexico outperform their TPS virtual twins in reading, while suburban, town, and rural charter students are on par](nm-urban-charter-reading-advantage.md) — related
-- [Virtual charter schools show far lower achievement, with students losing the equivalent of half a year of learning in reading and a full year in mathematics](virtual-charter-negative-achievement.md) — related
 - [Online charter students in New Mexico gain significantly less than brick-and-mortar charter students, offsetting brick-and-mortar reading gains in the aggregate](nm-online-behind-brick-and-mortar.md) — related
 - [Washington charter students' overall annual reading and math gains do not differ statistically from matched TPS peers](wa-charter-overall-gains-no-significant-difference.md) — related
 - [Some charter school students grow faster than their traditional public school peers](some-charter-students-grow-faster-than-tps-peers.md) — reports the opposite

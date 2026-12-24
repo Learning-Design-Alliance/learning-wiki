@@ -50,3 +50,4 @@ Multivariate logistic regression from the same faculty survey, using a newly-def
 - [High-quality mentorship is associated with nearly 4-fold odds of strong job satisfaction, and low-quality mentorship fares similarly to having no mentor](high-quality-mentorship-job-satisfaction.md) — related
 - [Mentorship is least prevalent among senior faculty and those on non-investigator career pathways](mentorship-lowest-non-investigator-pathways.md) — related
 - [Gifted students in extracurricular activities are typically not underachievers, and gifted students who reversed underachievement often credit an adult's influence](extracurriculars-mentoring-reverse-underachievement.md) — related
+- [Coding students who found an outside mentor after applying had higher odds of completing the course but lower odds of completing the apprenticeship, and those mentored before applying had lower odds of both](mentorship-timing-divergent-persistence-effects.md) — related

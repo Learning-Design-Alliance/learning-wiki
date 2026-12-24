@@ -38,7 +38,7 @@ As part of the same project, Mathematica assisted Pittsburgh Public Schools in d
 
 ## Claims
 
-- [Value-added models were developed to estimate teachers' and schools' contributions to student achievement in Pittsburgh Public Schools](../claims/pittsburgh-vam-teacher-school-effectiveness-estimates.md) [+W]
+- [In Pittsburgh, value-added estimates from three years of teaching distinguished more mathematics teachers from average than one-year estimates (48% against 35% in grades 4-5, 52% against 38% in grades 6-8)](../claims/pittsburgh-vam-teacher-school-effectiveness-estimates.md) [+W]
 - [Professional practice ratings, student surveys, and value-added measures each have the potential to differentiate teacher performance in Pittsburgh Public Schools](../claims/pittsburgh-three-measures-differentiate-teacher-performance.md) [+W]
 
 ## Related Elements

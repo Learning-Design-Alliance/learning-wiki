@@ -17,7 +17,7 @@ sources:
 # SEL frameworks as organizing tools distinct from the competencies they structure
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The brief distinguishes frameworks from competencies: competencies are the knowledge, attitudes, and skills people need to be socially and emotionally competent, while a framework organizes and names those competencies, their relationships, and the learning process and contexts. As the brief puts it, "a framework is a tool that helps to organize ideas in order to provide a foundation for thinking, communicating, and acting." Frameworks can have different numbers and levels of competencies; this brief addresses frameworks rather than each specific competency.
@@ -38,9 +38,6 @@ The brief distinguishes frameworks from competencies: competencies are the knowl
 
 ### Claims
 
-- [Balanced SEL frameworks cover intrapersonal, interpersonal, and cognitive competencies and mix skills, knowledge, and attitudes](../claims/balance-criterion-intrapersonal-interpersonal-cognitive-competencies.md) [+W]
-- [Fewer than 18% of 136 examined SEL frameworks explicitly reference culture and diversity](../claims/fewer-than-18-percent-sel-frameworks-reference-culture.md) [~W]
-- [Only 6% of 136 examined SEL frameworks explicitly deal with development](../claims/only-6-percent-of-136-sel-frameworks-address-development.md) [~W]
 
 ## Related Theories
 

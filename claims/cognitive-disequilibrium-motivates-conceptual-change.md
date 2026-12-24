@@ -135,7 +135,6 @@ Thirty-two undergraduates took part in eight computer-based "trialogues" about r
 - [Perturbation type determines the interaction types needed: conflicting evidence elicits argumentation](conflicting-evidence-increases-argumentation.md) — related
 - [Cognitive conflict induced by refutational texts and conflicting perspectives may promote epistemic belief change in student teachers](cognitive-conflict-interventions-change-epistemic-beliefs.md) — related
 - [The greater the reorganization of prior knowledge required, the harder new information is to acquire](reorganization-depth-difficulty-conceptual-change.md) — related
-- [Cognitive conflict from differing group opinions motivates students to revise their ideas in ILSC learning](cognitive-conflict-drives-idea-revision-ilsc.md) — a narrower finding that bears on this claim
 - [Scenarios should challenge participants to experience failures and feelings of inadequacy to drive reflection and learning](failure-driven-scenarios-drive-reflection.md) — related
 - [Instructors judged that the real-time link between Modellus animations and model mathematics helped students resolve difficulties in key concepts](modellus-real-time-correspondence-resolved-difficulties.md) — a narrower finding that bears on this claim
 - [The qualitative-prediction-and-consistency-check scaffold worked as intended for some students but not all](prediction-consistency-check-partial-success.md) — a narrower finding that bears on this claim

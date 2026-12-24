@@ -14,7 +14,7 @@ grain_size: unit
 # Self-Regulated Strategy Development (SRSD)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 34 claims (19 for, 14 mixed, 1 against) · 26 studies (15 causal, 5 quant-synthesis, 3 associational, 2 theoretical, 1 review), `q1`–`q4` · 10 of 26 report an effect size · 28 claims rest on one study
+> **Evidence** · 35 claims (20 for, 14 mixed, 1 against) · 27 studies (15 causal, 5 quant-synthesis, 3 associational, 2 review, 2 theoretical), `q1`–`q4` · 10 of 27 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -118,6 +118,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Lower-attaining pupils taught SRSD with memorable experiences across the move to secondary school scored higher in extended writing than pupils taught as usual (0.74)](../claims/srsd-memorable-experiences-improve-transition-writing.md) [+W]
 - [No reliable difference in spelling and grammar was detected between pupils taught SRSD with memorable experiences and control pupils](../claims/srsd-no-significant-spelling-grammar-effect.md) [~W]
 - [No reliable difference in reading was detected between pupils taught SRSD with memorable experiences and control pupils](../claims/srsd-no-significant-reading-effect.md) [~W]
+- [Self-regulated strategy development improved the writing of students with emotional and behavioral disorders, with large pooled effects on essay elements, quality and length but smaller ones in randomized trials than in single-case studies](../claims/srsd-writing-ebp-ebd.md) [+W]
 
 ## Related Patterns
 - [Self-Regulated Learning](../patterns/self-regulated-learning.md): a broader policy for building learners' regulation across tasks; this pattern teaches one domain strategy through a fixed staged sequence.

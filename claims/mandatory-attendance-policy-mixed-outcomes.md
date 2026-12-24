@@ -48,5 +48,4 @@ Review's account of Lamb et al, the only included study proposing a strategy. Th
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Mandated rigorous-curriculum policies in CPS sometimes had adverse consequences: the IDS initiative saw test scores decline and the college-prep-for-all policy increased course failure without achievement gains](mandated-rigor-policies-adverse-consequences.md) — related
 - [Systematic review finds no consistent longitudinal change in medical student attendance at in-person teaching sessions](no-consistent-change-medical-student-attendance.md) — reports the opposite

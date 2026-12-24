@@ -48,4 +48,4 @@ The year-one impact study of Chicago K-8 schools reports that although TAP led t
 ## Related Claims
 - [Chicago TAP did not fully implement its performance-based pay or value-added components as intended](chicago-tap-incomplete-implementation-pay-value-added.md) — related
 - [Chicago TAP did not raise student math or reading scores overall during the four-year rollout in Chicago Public Schools](chicago-tap-no-student-achievement-impact.md) — a broader claim this one bears on
-- [Mathematica conducted a multi-year evaluation of Chicago TAP, with this report detailing second-year results](chicago-tap-year-two-impact-evaluation.md) — related
+- [After two years, no reliable effect of the Teacher Advancement Program in Chicago on student test scores or teacher retention was detected against comparable schools](chicago-tap-year-two-impact-evaluation.md) — related

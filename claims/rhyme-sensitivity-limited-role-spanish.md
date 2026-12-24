@@ -49,4 +49,3 @@ The report states these abilities "tend to show reduced differentiation among re
 
 ## Related Claims
 - [Phoneme awareness is a stronger predictor of reading development than rhyme awareness](phoneme-awareness-stronger-predictor-than-rhyme.md) — a broader claim this one bears on
-- [Syllable awareness is a strong and prominent predictor of Spanish reading development](syllable-awareness-strong-predictor-spanish-reading.md) — related

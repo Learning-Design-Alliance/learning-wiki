@@ -70,8 +70,8 @@ A review advancing the lexical quality hypothesis: comprehension difficulty trac
 |---|---|---|---|
 | [LaBerge & Samuels 1974](<https://doi.org/10.1016/0010-0285(74)90015-2>) | q1 · theoretical · r? | i? | this claim |
 | [Perfetti 2007](https://doi.org/10.1080/10888430701530730) | q2 · review · r? | i? | this claim |
-| NWEA 2025 | q2 · design · r1 | i? | [In Spanish, decoding rate rather than decoding accuracy is the better predictor of passage](spanish-decoding-rate-better-predictor-than-accuracy.md) (supports) |
-| MAP Reading Fluency with Coach Evidence Base 2024 | q2 · review · r1 | i? | [Word recognition fluency significantly predicted reading comprehension in grades 1-3, with](word-recognition-fluency-predicts-comprehension-grades-1-3.md) (qualifies) |
+| NWEA 2025 | q2 · design · r1 | i? | In Spanish, decoding rate rather than decoding accuracy is the better predictor of passage (supports) |
+| MAP Reading Fluency with Coach Evidence Base 2024 | q2 · review · r1 | i? | Word recognition fluency significantly predicted reading comprehension in grades 1-3, with (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -108,8 +108,6 @@ either. Any design that rests on this claim is resting on a mechanism, and shoul
 - [Efficiency in phonological and orthographic processing contributes significantly to individual differences in adult ESL reading measures](phonological-orthographic-efficiency-predicts-esl-reading.md) — related
 - [Disadvantaged children may struggle with reading comprehension because they often lack general vocabulary and strategies for organizing information from text](disadvantaged-students-lack-vocabulary-and-comprehension-strategies.md) — related
 - [A 2024 vendor white paper describes three ways speech-recognition reading tutors may help early readers: word identification, attention to meaning, and motivation](asr-tutoring-supports-word-identification-attention-motivation.md) — related
-- [Word recognition fluency significantly predicted reading comprehension in grades 1-3, with rate becoming the stronger predictor by third grade](word-recognition-fluency-predicts-comprehension-grades-1-3.md) — related
-- [In a reservation-school literacy assessment study, fourth-grade AI/AN students were average or above in phonemic awareness, word recognition, vocabulary, and reading rate but low in comprehension](ai-an-fourth-grade-skills-comprehension-split.md) — related
 - [Productive cognitive offloading to AI can shift into cognitive surrender, abdicating learner intellectual agency](cognitive-offloading-shifts-to-cognitive-surrender.md) — related
 - [Cognitive offloading to AI during early learning can stifle development of stable knowledge and skills](ai-offloading-stifles-early-development.md) — related
 - [AIxSpeed phoneme-level adaptive playback yields higher listenability ratings than constant-speed playback at matched average speed](aixspeed-adaptive-playback-higher-listenability.md) — related
@@ -118,7 +116,6 @@ either. Any design that rests on this claim is resting on a mechanism, and shoul
 - [Attention is more strongly associated with reading and cognitive measures than hyperactivity, which correlates mainly with phonemic decoding and memory](attention-more-associated-reading-than-hyperactivity.md) — related
 - [Reading and writing are similar but not symmetric processes, with writing more demanding than reading](reading-writing-asymmetric-processes.md) — related
 - [Recording and listening to his own read-alouds helped the student read more accurately and comprehend more than following a teacher's read-aloud](self-recorded-reading-playback-improved-accuracy-case.md) — a narrower finding that bears on this claim
-- [Experts have reduced access to memory traces of their own cognitive processes due to automatization, and large domain knowledge can disadvantage performance on certain tasks](expert-automaticity-reduces-access-to-processes.md) — related
 - [Poor beginning readers overrely on a single information source rather than integrating all available cues](poor-readers-overrely-single-information-source.md) — related
 - [Automatization of the phonological component through pronunciation practice improves ESP students' reading comprehension more than traditional translation-based instruction](phonological-automatization-improves-esp-reading-comprehension.md) — a narrower finding that bears on this claim
 - [NWEA claims MAP Reading Fluency's mechanisms of change are hypothesized to lead to all students reading fluently with comprehension](map-rf-theory-action-overarching-goal.md) — related

@@ -23,7 +23,7 @@ sources:
 # CCSR five-category framework of noncognitive factors
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 12 claims (10 for, 2 mixed) · 7 studies (3 associational, 2 review, 1 causal, 1 quant-synthesis), `q2`–`q4` · 1 of 7 report an effect size · 11 claims rest on one study
+> **Evidence** · 7 claims (5 for, 2 mixed) · 5 studies (3 associational, 1 causal, 1 quant-synthesis), `q2`–`q4` · 1 of 5 report an effect size · 6 claims rest on one study
 
 ## Description
 A research-synthesis framework developed by the University of Chicago Consortium on Chicago School Research (CCSR) that organises noncognitive factors into academic behaviors, academic perseverance, social skills, learning strategies, and academic mindsets.
@@ -35,11 +35,6 @@ A research-synthesis framework developed by the University of Chicago Consortium
 - **Hypothesized model of noncognitive factors acting through behaviors within classroom and socio-cultural context**: The review proposes that mindsets give rise to perseverance, which manifests through academic behaviors, which shape academic performance — with academic behaviors as the proximal channel: "academic behaviors are most proximal to one's performance in school," and "virtually all other noncognitive factors work through academic behaviors to affect performance." The model is nested in School and Classroom Context and a larger Socio-Cultural Context including student background characteristics. Arrows are one-way only for simplicity; the authors anticipate reciprocal relationships and that "the actual relationships among these factors are no doubt messier and more complex than indicated in the i (Farrington et al. (2012))
 
 ### Claims
-- [Noncognitive factors have a direct positive relationship to students' school performance and future outcomes](../claims/noncognitive-factors-positive-relationship-school-performance.md) [+M]
-- [Academic behaviors have the most immediate effect on course grades; directly targeting grit is not an evidenced lever](../claims/academic-behaviors-most-immediate-effect-grades.md) [+W]
-- [Course grades and GPA predict high school and college outcomes better than standardized test scores or coursework](../claims/grades-better-predictor-than-test-scores.md) [+W]
-- [Best leverage points for improving performance lie in teacher strategies for classroom context, mindsets, and learning strategies](../claims/leverage-points-context-mindsets-learning-strategies.md) [+W]
-- [Positive academic mindsets increase perseverance and academic behaviors, yielding higher grades; negative mindsets produce a self-defeating cycle](../claims/mindsets-increase-perseverance-behaviors-grades.md) [+W]
 - [Classroom environment has a small positive within-student relationship with course grades that is mediated by student noncognitive factors](../claims/classroom-environment-grades-mediated-by-noncognitive-factors.md) [+M]
 - [Classroom environment is positively associated with students' self-reported motivation and other noncognitive factors within students](../claims/classroom-environment-relates-to-noncognitive-factors.md) [+W]
 - [Student-by-classroom interaction accounts for a substantial share of variation in noncognitive factors, indicating context-specific malleability](../claims/student-classroom-interaction-variance-noncognitive-factors.md) [+W]
@@ -84,10 +79,6 @@ The review defines noncognitive factors broadly, going "beyond a narrow referenc
 
 ### Claims
 
-- [Academic behaviors have the most immediate effect on course grades; directly targeting grit is not an evidenced lever](../claims/academic-behaviors-most-immediate-effect-grades.md) [+W]
-- [Course grades and GPA predict high school and college outcomes better than standardized test scores or coursework](../claims/grades-better-predictor-than-test-scores.md) [+W]
-- [Best leverage points for improving performance lie in teacher strategies for classroom context, mindsets, and learning strategies](../claims/leverage-points-context-mindsets-learning-strategies.md) [+W]
-- [Positive academic mindsets increase perseverance and academic behaviors, yielding higher grades; negative mindsets produce a self-defeating cycle](../claims/mindsets-increase-perseverance-behaviors-grades.md) [+W]
 
 ## Related Theories
 
@@ -176,9 +167,6 @@ The review proposes that mindsets give rise to perseverance, which manifests thr
 
 ### Claims
 
-- [Positive academic mindsets increase perseverance and academic behaviors, yielding higher grades; negative mindsets produce a self-defeating cycle](../claims/mindsets-increase-perseverance-behaviors-grades.md) [+W]
-- [Academic behaviors have the most immediate effect on course grades; directly targeting grit is not an evidenced lever](../claims/academic-behaviors-most-immediate-effect-grades.md) [+W]
-- [Best leverage points for improving performance lie in teacher strategies for classroom context, mindsets, and learning strategies](../claims/leverage-points-context-mindsets-learning-strategies.md) [+W]
 
 ## Related Theories
 

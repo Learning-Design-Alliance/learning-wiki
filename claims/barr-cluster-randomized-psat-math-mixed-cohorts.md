@@ -48,6 +48,6 @@ A large multi-site cluster randomized study across two cohorts of high schools i
 
 - [BARR produces a small statistically significant positive effect on NWEA MAP math outcomes in a multi-site student-level randomized trial](barr-multisite-rct-map-math-es-008.md) — related
 - [BARR produces a larger statistically significant effect on NWEA MAP math scores in a single-school student-level randomized study, stronger for struggling students](barr-suburban-rct-map-math-es-033.md) — related
-- [Software product effects changed between the first and second year of the study, warranting cohort-level comparison of effectiveness](software-effects-changed-between-cohorts.md) — related
+- [With a second year of teacher experience, effects of software products fell in sixth-grade mathematics and rose in algebra I, with no reliable change detected in first- or fourth-grade reading](software-effects-changed-between-cohorts.md) — related
 - [Woot Math reports that a multi-site randomized trial found significant effects of its adaptivity on learning and retention](woot-math-rct-adaptivity-significant-effects.md)
 - [Two student-level randomized studies in California, Maine, and Minnesota high schools found significant positive impacts on NWEA MAP reading (average effect size +0.09)](barr-student-level-rcts-nwea-map-reading-009.md) — related

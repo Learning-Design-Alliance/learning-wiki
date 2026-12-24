@@ -51,3 +51,4 @@ Analysis of the relative frequency of selected answer options across all 26 item
 - [LLMs' generation probabilities for multiple-choice distractors correlate moderately with how often students choose them](llm-distractor-likelihood-moderately-tracks-student-choices.md) — related
 - [Five-option MCQs contain substantially more non-functioning distractors than three-option MCQs](five-option-mcq-more-non-functioning-distractors.md) — related
 - [ChatGPT's TUG-K score distribution is much narrower than students' (interquartile range 2 vs 10)](chatgpt-tug-k-narrow-score-distribution.md) — related
+- [Chatbots simulating 19 adults' survey answers matched which items were rated high or low but gave more extreme and much less varied answers than the people did](llm-survey-responses-extreme-low-variability.md) — related

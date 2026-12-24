@@ -48,4 +48,3 @@ Reported from the trial's results section: high turnover (only 20% of baseline w
 ## Related Claims
 - [Two years of enhanced skills-based supervision produced a modestly larger improvement in primary eye care knowledge and skills test scores than routine supervision](enhanced-supervision-modest-score-gain-pec.md) — related
 - [Visual acuity testing capability is largely missing: only 14% of PHCWs were trained to measure visual acuity and 5.7% of health posts had a vision chart](visual-acuity-testing-missing-14-percent-trained-5-7-percent-charts.md) — related
-- [Mixed delivery early care systems experience fragmentation that creates barriers such as siloed funding, inefficient subsidies, and workforce turnover](mixed-delivery-fragmentation-barriers.md) — related

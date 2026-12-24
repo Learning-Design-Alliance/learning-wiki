@@ -48,6 +48,5 @@ Review synthesis of validation measures across five studies assessing phonemic a
 - [Phonological Awareness](../learner-variables/phonological-awareness.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Surface dyslexia shows a strong environmental contribution, consistent with an account combining mild phonological deficits and lack of reading opportunity](surface-dyslexia-environmental-contribution.md) — related
 - [Dyslexic readers show significant deficits in phonological awareness, in both phonological manipulation and nonword repetition tasks](phonological-awareness-deficit-meta-analytic.md) — a broader claim this one bears on
 - [Against reading-level controls, soft phonological profiles persist while soft surface profiles almost disappear, suggesting deviant versus delayed trajectories](rl-comparison-phonological-deviant-surface-delayed.md) — related

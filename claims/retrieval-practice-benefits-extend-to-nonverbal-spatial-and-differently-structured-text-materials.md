@@ -95,4 +95,3 @@ Problems in the article itself, found on checking this page against it: src_001.
 - [Concept mapping improves learning over most comparison conditions by a moderate average amount, but not over time-matched retrieval practice](concept-mapping-improves-learning.md) — related
 - [Retrieval practice enhances performance on final inference and transfer questions relative to restudying, although a single-word fill-in-the-blank task did not](retrieval-practice-improves-final-inference-and-transfer-questions.md) — related
 - [The testing benefit for map learning holds under both quadrant-based and relative-position-based scoring, liberal and stringent](testing-benefit-all-four-scoring-procedures.md) — a narrower finding that bears on this claim
-- [Covert retrieval practice improves nonverbal map learning relative to additional study](covert-retrieval-improves-map-learning.md) — a narrower finding that bears on this claim

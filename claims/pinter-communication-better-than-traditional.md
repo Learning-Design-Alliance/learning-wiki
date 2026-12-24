@@ -52,5 +52,4 @@ Independent t-test on mathematical communication scores in the same quasi-experi
 - Pinter Multivariate Effect Hots Communication
 - [Higher-order thinking skills of 7th-grade algebra students taught with the PINTER model are better than those of students taught with traditional learning](pinter-hots-better-than-traditional.md) — related
 - [After PINTER instruction, students produced multiple procedurally different solutions to the same algebra word problem](pinter-students-multiple-solution-procedures.md) — related
-- [Grade-7 students taught algebra through Vygotsky's social constructivist approach achieved statistically significantly better posttest outcomes than students taught through traditional one-way teaching](social-constructivist-algebra-posttest-significant.md) — related
 - [No statistically significant difference in mathematics achievement between objectivist-based and constructivist-based teaching strategies](no-significant-difference-objectivist-constructivist-online-math.md) — related

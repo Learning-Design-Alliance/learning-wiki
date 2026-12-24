@@ -14,7 +14,7 @@ grain_size: course
 # Linked-Course Learning Community
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 21 claims (7 for, 10 mixed, 4 against) · 15 studies (7 causal, 5 qualitative, 2 review, 1 associational), `q1`–`q3` · 2 of 15 report an effect size · 21 claims rest on one study
+> **Evidence** · 22 claims (7 for, 11 mixed, 4 against) · 16 studies (7 causal, 5 qualitative, 2 review, 1 quant-synthesis, 1 associational), `q1`–`q3` · 2 of 16 report an effect size · 22 claims rest on one study
 
 ## Description and scope
 
@@ -111,6 +111,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [All interviewed implementers received at least one form of implementation support, with community support and instructor agency the most commonly reported across methods](../claims/implementation-supports-community-and-agency-most-common.md) [~M]
 - [Short joint mapping workshops plus one-on-one counselling supported lecturers, while mapping alone frequently led to incomplete tasks](../claims/workshops-plus-one-on-one-mapping-support.md) [~M]
 - [First-generation community-perspective proposals are oriented towards three areas: promotion of natural supporting networks, work or support groups among teachers or schools, and orchestration of learning from a collaborative perspective](../claims/first-generation-three-proposal-areas.md) [~M]
+
+## Claims
+
+- [Across six randomized trials, one-semester learning communities for community college students in developmental English or math added about half a credit in the targeted subject and had no detectable effect on persistence](../claims/learning-communities-short-term-pooled-modest-impacts.md) [~W]
 
 ## Related Patterns
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): a general sequence of modeling, coaching and fading within one course; this pattern places that sequence in a second, paired course tied to the first course's live assignments and instructors.

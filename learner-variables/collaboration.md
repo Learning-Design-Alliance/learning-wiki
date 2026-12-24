@@ -13,7 +13,7 @@ generated:
 # Collaboration
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 251 claims (190 show a difference, 39 mixed, 22 no difference) · 220 studies (90 causal, 33 review, 28 qualitative, 24 associational, 23 design, 13 quant-synthesis, 9 theoretical), `q1`–`q4` · 26 of 220 report an effect size · 248 claims rest on one study
+> **Evidence** · 250 claims (189 show a difference, 39 mixed, 22 no difference) · 219 studies (90 causal, 32 review, 28 qualitative, 24 associational, 23 design, 13 quant-synthesis, 9 theoretical), `q1`–`q4` · 26 of 219 report an effect size · 247 claims rest on one study
 
 ## Description
 Collaboration is the ability to work with a diverse group toward a common goal: putting forward one's own ideas, listening to others' thoughts and needs, being flexible and compromising, and sharing responsibility for the result. It is measured in several ways, including observation, self-report, rating scales, standardised measures and performance tasks.
@@ -67,7 +67,6 @@ It overlaps with [social awareness and relationship skills](social-awareness-and
 - [Prospective teachers' qualitative feedback credited CCCT with communication, teamwork and engagement gains but noted unequal participation and time constraints](../claims/ccct-qualitative-strengths-challenges.md) [~W] — instruction changes it
 - [Research in language classes suggested cooperative learning was better than whole-class instruction for language skills and produced more student turns than teacher-centered classes](../claims/cooperative-learning-language-class-outcomes.md) [+M] — instruction changes it
 - [Transitions among higher-order collaborative behaviors were observed from pre-test to post-test after role design in human-GAI collaboration, among 58 students in 16 teams with no comparison group](../claims/role-design-facilitates-higher-order-behavior-transitions.md) [+W] — instruction changes it
-- [Schools where staff maintain strong relationships and collaborate frequently are more effective in supporting student learning and well-being, and collaboration and teacher leadership approaches contribute to staff retention](../claims/staff-collaboration-effectiveness-retention.md) [+M] — learners who differ on it differ in outcomes
 - [Several collaboration activities show promise in spreading effective practices across schools and staff, but overall progress in increasing collaboration has been limited](../claims/district-charter-collaboration-progress-limited-despite-promising-activities.md) [~M] — instruction changes it
 - [Several collaboration activities show promise in spreading effective practices, but overall progress in increasing collaboration has been limited](../claims/collaboration-progress-limited-despite-promise.md) [~M] — instruction changes it
 - [Groups of graduate students working online with generative AI scored higher on mind-map content after roles were assigned to students and AI than before, in a pretest-posttest study with no comparison group](../claims/role-design-enhances-collaborative-knowledge-construction-quality.md) [+W] — instruction changes it

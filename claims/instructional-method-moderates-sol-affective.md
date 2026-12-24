@@ -50,3 +50,4 @@ Mixed-effects moderator analysis within the synchronous vs. asynchronous affecti
 - [Synchronous online learning does not significantly improve affective outcomes compared with asynchronous online learning (g = 0.32, p = .051)](sol-asynchronous-affective-null.md) — related
 - [Synchronous online learning produces a statistically significant small advantage over asynchronous online learning for cognitive outcomes (g = 0.37)](sol-beats-asynchronous-cognitive-outcomes.md) — related
 - [Non-random assignment studies show larger synchronous learning effects than random-assignment studies](student-equivalence-moderates-sol-effects.md) — related
+- [Across 11 studies, live online classes built on interactive lessons beat asynchronous online learning on students' attitudes and satisfaction, while live online lectures showed no reliable advantage](interactive-lesson-moderator-sol-affective.md) — related

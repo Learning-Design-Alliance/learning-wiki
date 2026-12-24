@@ -14,7 +14,7 @@ grain_size: course
 # AI Tutoring
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 460 claims (209 for, 195 mixed, 56 against) · 347 studies (159 causal, 59 review, 42 design, 27 theoretical, 23 quant-synthesis, 20 associational, 17 qualitative), `q1`–`q4` · 87 of 347 report an effect size · 433 claims rest on one study
+> **Evidence** · 467 claims (212 for, 198 mixed, 57 against) · 352 studies (161 causal, 60 review, 43 design, 27 theoretical, 24 quant-synthesis, 20 associational, 17 qualitative), `q1`–`q4` · 90 of 352 report an effect size · 440 claims rest on one study
 
 ## Description and scope
 
@@ -449,6 +449,13 @@ This pattern is scoped to the tutor's moves within tasks and the handoff to peop
 - [One hour of AI-assisted training did not change dental students' error in judging caries depth differently from conventional training](../claims/conventional-group-error-increase-ai-group-stable.md) [~W]
 - [Students rated faculty-reviewed AI-generated pharmacology feedback 4 out of 5, but 8 of 20 AI feedback files needed faculty amendment before release](../claims/students-rate-moderated-ai-feedback-median-4-of-5.md) [~W]
 - [No reliable difference in reading comprehension was detected between Year 6 pupils given Tutoring with Alphie and pupils in normal classes, in a trial that lost over 70% of its pupils](../claims/tutoring-with-alphie-small-nonsignificant-reading-effect.md) [-W]
+- [No reliable difference was detected in statistics practice scores between undergraduates practising without an LLM, with unrestricted LLM use, or with guided LLM use](../claims/assisted-practice-scores-no-guided-advantage.md) [~W]
+- [Undergraduates who used an LLM in a guided, reasoning-first way during statistics practice scored higher than those without an LLM on the last of three no-help quizzes, but not reliably on the first two](../claims/guided-llm-no-help-quiz-advantage-exploratory.md) [+W]
+- [High school students randomly assigned to a geometry tutor that tracked, hinted at and scaffolded a hidden square-root skill separately scored higher on the post-test than students using a control tutor without these changes (d = 0.47)](../claims/redesigned-tutor-significant-posttest-gains.md) [+W]
+- [Across 123 effect sizes, LLM use raised knowledge and skill outcomes more when the LLM acted as tutor (g = 0.902) or partner (g = 0.842) than as a tool (g = 0.436), and most in interventions over eight weeks (g = 1.024)](../claims/qualification-moderators-role-duration.md) [+W]
+- [In one ASSISTments video-versus-text hint experiment, choosing each student's hint with a model of individual effects had lower estimated policy risk than giving every student the same hint type](../claims/rcn-outperforms-ta-nt-cfr-assistments.md) [~W]
+- [No reliable difference was detected on a statistics exam two weeks after the course between undergraduates who had practised with guided LLM use, unrestricted LLM use or no LLM](../claims/delayed-final-exam-directional-nonconfirmatory.md) [-W]
+- [A geometry tutor redesigned around the square-root step raised post-test scores on problems needing a square root, while no reliable difference was detected on the other problems](../claims/gains-driven-by-square-root-items.md) [~W]
 
 ## Examples
 - [ChatGPT as a virtual laboratory assistant in a sociotechnical system](../designs/sts-theory-chatgpt-virtual-laboratory-assistant.md) — ChatGPT answers lab questions beside human TAs, not in their place

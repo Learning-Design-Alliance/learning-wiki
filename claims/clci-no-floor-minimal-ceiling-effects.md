@@ -47,5 +47,4 @@ Histogram analysis of total test scores (maximum 30 points, excluding item Q2) f
 
 ## Related Claims
 - [Middle school students' CLCI total scores increase significantly from pretest to posttest after lessons on converging lenses](clci-pre-post-score-increase.md) — related
-- [Multiple-choice state tests are prone to ceiling and floor effects and do not measure higher-order skills well](multiple-choice-state-tests-limits-high-low-performers.md) — a broader claim this one bears on
 - [CLCI posttest and follow-up scores correlate more strongly with students' physics grades (r = –.42) than pretest scores (r = –.24)](clci-grades-correlation-criterion-validity.md) — related

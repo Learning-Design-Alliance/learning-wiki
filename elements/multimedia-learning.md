@@ -13,7 +13,7 @@ generated:
 # Multimedia Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 79 claims (55 for, 24 mixed) · 80 studies (50 causal, 8 review, 7 quant-synthesis, 6 associational, 5 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 23 of 80 report an effect size · 68 claims rest on one study
+> **Evidence** · 84 claims (55 for, 28 mixed, 1 against) · 86 studies (56 causal, 8 review, 7 quant-synthesis, 6 associational, 5 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 24 of 86 report an effect size · 72 claims rest on one study
 
 ## Description
 Multimedia learning is the element in which learners engage with coordinated combinations of words, visuals, audio, animation, or interactive media. It is useful when multiple representations clarify structure, process, or relationship more effectively than a single mode alone.
@@ -115,6 +115,11 @@ Multimedia learning is the element in which learners engage with coordinated com
 - [Sixth graders in VR-supported Tang poetry classes scored higher on an adjusted achievement post-test than traditionally taught classes, a small difference (partial η² = 0.04) in a non-randomised comparison](../claims/vr-tang-poetry-achievement-gain.md) [+M] — attached 2026-12-23 from Lin Cheng et al. (2026), which proposed "Immersive VR Tang poetry learning environment (panoramic scenes, narration, interactive recitation)".
 - [Post-session self-rated understanding was higher after the interactive 360 video module than after catheterization-laboratory observation](../claims/interactive-360-video-higher-post-session-understanding-than-cathlab-observation.md) [+W] — attached 2026-12-23 from Tanimoto T et al. (2026), which proposed "Interactive 360 immersive video module of nine video units with pointer-based selection, embedded explanations, and question-and-answer elements"; tests this page's relationship.
 - [Self-rated understanding rose more after interactive 360 video than after observation when each came first, and rose after the video in either order](../claims/interactive-360-video-larger-first-session-gains-either-order.md) [+W] — attached 2026-12-23 from Tanimoto T et al. (2026), which proposed "Interactive 360 immersive video module of nine video units with pointer-based selection, embedded explanations, and question-and-answer elements"; tests this page's relationship.
+- [Low-achieving Indonesian tenth graders who learned about renewable energy from a video-based biology website scored higher on a knowledge test than those taught conventionally, though they had also started somewhat ahead](../claims/eav-biology-website-improved-knowledge-low-achievers.md) [~W]
+- [In a three-week pilot with 23 preschoolers, adding animated e-books to printed picture books made no reliable difference to the vocabulary children used when retelling the stories](../claims/ebook-vocabulary-growth-both-groups-no-treatment-difference.md) [-W]
+- [In a very small trial, people with visual impairments who explored a space in a touch-and-sound virtual environment first did better on most real-space orientation tasks than those with only their mobility course, but no statistical test was reported](../claims/blindaid-experimental-more-successful-orientation-tasks.md) [~W]
+- [In a classroom-randomised trial moved online by school closures, no reliable difference in science knowledge was detected between second graders using the Hero Elementary multimedia program and those with usual science activities (effect size 0.15, p = .176)](../claims/hero-elementary-virtual-pivot-nonsignificant-achievement-effect.md) [~W]
+- [Seventh-grade pupils taught chemistry topics with a virtual laboratory scored higher on test tasks with visual elements than pupils taught without it, on four of five tasks](../claims/virtual-laboratory-improves-visualization-task-performance.md) [~W]
 
 ## The evidence by question
 

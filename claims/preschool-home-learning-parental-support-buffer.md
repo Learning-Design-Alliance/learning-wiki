@@ -53,3 +53,4 @@ The systematic review reports that preschool attendance, home learning activitie
 - [Joint Book Reading Predicts Literacy Success](joint-book-reading-predicts-literacy-success.md) — related
 - [Parent Involvement Improves Early Reading](parent-involvement-improves-early-reading.md) — related
 - [Understanding kindergarten expectations and acquiring tools to support children at home were especially beneficial for families without prior preschool or structured school experience](transition-program-benefits-families-without-preschool-experience.md) — related
+- [Adding embedded videos, computer activities and take-home DVDs to a preschool and kindergarten literacy program showed no reliable difference in early reading or language after two years](atc-no-significant-word-attack-impact.md) — related

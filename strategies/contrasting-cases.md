@@ -29,7 +29,7 @@ sources:
 # Contrasting Cases
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 10 claims (7 for, 2 mixed, 1 against) · 31 studies (18 causal, 7 quant-synthesis, 5 review, 1 theoretical), `q1`–`q4` · 7 of 31 report an effect size
+> **Evidence** · 10 claims (7 for, 2 mixed, 1 against) · 32 studies (18 causal, 7 quant-synthesis, 6 review, 1 theoretical), `q1`–`q4` · 7 of 32 report an effect size
 
 ## Description
 Contrasting cases are two or more examples deliberately built to be alike in most respects and different in exactly the respect the learner is supposed to notice. Placed side by side, the difference becomes perceptible in a way it never is when cases are met one at a time — a single case gives the learner nothing to measure it against, so its critical features and its incidental ones look alike. The strategy's defining move is the design of the contrast set, not the act of comparing: what varies across the cases is what learners will end up attending to, so the variation has to be built to point at the target feature and hold everything else still.

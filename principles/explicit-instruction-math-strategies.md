@@ -31,7 +31,7 @@ sources:
 # Explicit Instruction: Math Strategies
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 31 claims (23 for, 6 mixed, 2 against) · 42 studies (26 causal, 6 review, 4 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 11 of 42 report an effect size · 20 claims rest on one study
+> **Evidence** · 33 claims (25 for, 6 mixed, 2 against) · 43 studies (27 causal, 6 review, 4 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 11 of 43 report an effect size · 22 claims rest on one study
 
 ## Conditional relationship
 
@@ -160,6 +160,8 @@ Choosing a method, writing a correct equation, solving correctly, explaining why
 - [SBI did not moderate student growth over time in proportional problem solving for students with MD-PS](../claims/sbi-did-not-moderate-growth-over-time.md) [-W]
 - [SBI does not significantly improve general mathematical problem solving (GMADE) for students with mathematics difficulties, despite a non-negligible effect size](../claims/sbi-md-no-gmade-effect.md) [-W]
 - [SBI significantly improves seventh-grade students' general mathematical problem solving (GMADE) relative to business-as-usual instruction, contrary to prior SBI studies](../claims/sbi-improves-gmade-general-problem-solving.md) [~W]
+- [Sixth graders taught several strategies for solving ratio problems scored higher on a proportional reasoning test than classmates taught the regular curriculum](../claims/strategy-teaching-improves-proportional-reasoning-posttest.md) [+W]
+- [After being taught ratio problem strategies, sixth graders used a valid strategy in 81% of their test answers, against 37% for students taught the regular curriculum, and made fewer additive errors](../claims/strategy-teaching-increases-strategy-use-reduces-errors.md) [+W]
 
 ## Related Principles
 - [Worked Examples](worked-examples.md) — strategy instruction often begins with explicit modeled solutions

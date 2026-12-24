@@ -45,4 +45,3 @@ Authors' methodological recommendation in the analysis section (type e), not a t
 
 
 ## Related Claims
-- [Wise's simulation under continuous learning recommended projection-based weighted averages for aggregating interim scores](wise-weighted-averages-projection-continuous-learning.md) — related

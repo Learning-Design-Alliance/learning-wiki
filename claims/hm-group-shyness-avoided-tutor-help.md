@@ -46,4 +46,3 @@ Interview findings for the HM group: "2 out of the 3 students reported that they
 - [High-attendance, high-achieving students made good use of tutor feedback to explain automated feedback that was difficult to understand](hh-group-tutor-feedback-explains-automatic-feedback.md) — related
 - [Group work and discussion in the flipped classroom provided immediate feedback and supported shy students' participation, per the authors' observations](group-work-immediate-feedback-shy-students.md) — related
 - [Online chat and polls encouraged students, including shy students, to express misconceptions without fear of disrupting the class](chat-and-polls-encourage-misconception-expression.md) — related
-- [Compass Care participants reported increased student self-advocacy and confidence in asking for help](compass-care-student-self-advocacy.md) — related

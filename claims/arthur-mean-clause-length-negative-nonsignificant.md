@@ -49,5 +49,5 @@ In the WWC summary of study findings from the randomized controlled trial (n = 1
 
 ## Related Claims
 - [The average improvement index for Arthur in English language development is +11 percentile points, ranging from –5 to +17 across findings](arthur-improvement-index-plus-11.md) — related
-- [Watching Arthur improves English narrative skill development in kindergarten English language learners more than an alternative educational program (potentially positive effects)](arthur-potentially-positive-narrative-skill-effects.md) — related
+- [Kindergarten English language learners who watched Arthur scored higher on narrative skill than those who watched Between the Lions, but the difference was not statistically significant (effect size 0.44)](arthur-potentially-positive-narrative-skill-effects.md) — related
 - [The supporting evidence is a randomized controlled trial in which 108 kindergarten English learners watched 54 episodes of Arthur or Between the Lions over one school year](arthur-uchikoshi-rct-design.md) — related

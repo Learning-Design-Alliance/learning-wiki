@@ -79,3 +79,4 @@ Formal interaction testing in additional models including condition and perfecti
 ## Related Claims
 - [Perfectionistic strivings (Rigid Perfectionism) were not associated with laparoscopic skill retention in either practice condition.](rigid-perfectionism-not-associated-with-skill-retention-in-either-condition.md) — related
 - [Imposing a visuospatial working-memory load during peg-transfer practice did not impair practice performance or retention test performance at the group level.](working-memory-load-during-practice-does-not-impair-acquisition-or-retention.md) — related
+- [In a systematic review of 20 healthcare simulation studies, 11 found poorer performance under stress, eight found no significant difference and one found better performance](high-stress-simulation-impairs-performance.md) — related

@@ -46,6 +46,5 @@ The survey reports Ding et al. (2020)'s adversarial-setting experiments on short
 
 
 ## Related Claims
-- [Single composite accountability indicators are susceptible to gaming and Campbell's Law corruption pressures](composite-indicators-gaming-campbells-law.md) — related
 - [Concatenating hand-crafted linguistic features with neural essay representations significantly increases essay scoring performance](hybrid-features-boost-essay-scoring.md) — related
 - [Where labelled training data is limited, adding hand-crafted features improves the performance of neural text evaluation models](handcrafted-features-improve-neural-low-resource.md) — related

@@ -57,10 +57,10 @@ The authors summarize evidence from their data analyses and previous research fi
 - [Rapid guessing can be identified from item-level response time, and its proper interpretation depends on contextual requirements](rapid-guessing-identification-and-context.md) — related
 - [A method for identifying partial test-taking engagement is validated, with effort-moderated scores to be interpreted cautiously when partial engagement is indicated](partial-engagement-method-effort-moderated-scores-caution.md) — related
 - [Effort-moderated scoring estimates disengaged test takers' performance by excluding disengaged responses and scoring the remaining responses](em-scoring-excludes-disengaged-responses.md) — related
-- [Test scores measure accumulated knowledge at a moment in time, not innate student ability](test-scores-measure-opportunity-not-innate-ability.md) — related
 - [Differing response styles create a construct-irrelevant source of bias that distorts fundamental inferences made from survey data](response-styles-construct-irrelevant-bias.md) — related
 - [Aberrant student behavior produces systematic, non-random data biases: cheating concentrated in difficult exercises and domain-dependent rapid guessing](aberrant-behavior-systematic-data-biases.md) — a narrower finding that bears on this claim
 - [Slow test-takers perform as well as fast ones when given the time they need, and may perform better on difficult items](slow-test-takers-perform-as-well-as-fast-ones.md) — related
 - [OLM-based assessment can detect diverse student strategies that distort measurement, an advantage over conventional paper-and-pencil tests](olm-strategy-detection-advantage.md) — a narrower finding that bears on this claim
 - [Examinee effort can change abruptly during a test session, switching from solution behavior to rapid guessing partway through](effort-switches-mid-test-rapid-guessing.md) — related
 - [Item or test bias probably depends on latent variables irrelevant to the test constructor's primary goal](test-bias-depends-on-irrelevant-latent-variables.md) — related
+- [In simulation, leaving rapid guesses out of adaptive-test scores removed nearly all the bias they caused, at the cost of larger standard errors](effort-moderated-cat-negligible-bias-simulation.md) — a narrower finding that bears on this claim

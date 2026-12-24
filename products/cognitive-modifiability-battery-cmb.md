@@ -13,7 +13,7 @@ generated:
 # Cognitive Modifiability Battery (CMB)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 review), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A dynamic assessment and intervention instrument developed by Tzuriel for evaluating and supporting cognitive modifiability in young children, including children with complex learning difficulties.
@@ -25,7 +25,6 @@ A dynamic assessment and intervention instrument developed by Tzuriel for evalua
 ### Claims
 - [Dynamic assessment is useful for assessing outcome effects of cognitive education programs aimed at learning-how-to-learn skills](../claims/da-assesses-cognitive-education-program-outcomes.md) [+W]
 - [The mediational strategy is reported as more effective than other intervention approaches such as the graduated prompt](../claims/mediational-strategy-more-effective-than-graduated-prompt.md) [+W]
-- [Within the experimental group, RCPM scores improved significantly from pre-test to post-test following MLE intervention, while the control group showed no significant improvement](../claims/mle-intervention-significant-within-group-rcpm-gain.md) [+M]
 
 ## Related Products and Programmes
 

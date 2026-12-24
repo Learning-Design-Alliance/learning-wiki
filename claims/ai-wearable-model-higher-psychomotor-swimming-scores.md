@@ -47,4 +47,3 @@ Quasi-experimental study comparing an AI-wearable experimental group against a c
 ## Related Claims
 - [Students in peer-led swimming instruction reported higher satisfaction, learning initiative, collaborative communication and self-rated swimming skill than students in traditional instruction](peer-led-higher-satisfaction-and-learning-experience.md) — related
 - [Meta-analysis of seven dental-education trials finds psychomotor skills scores significantly improved following video demonstrations compared to live demonstrations (Cohen's d = 0.68), with high heterogeneity driven by one study](video-demonstration-psychomotor-skills-dental-meta-analysis.md) — related
-- [EFL students who practised with AI chatbots scored much higher on post-test oral fluency than a conventionally taught group in a quasi-experiment (partial η² = 0.433)](chatbot-large-fluency-anova-effect.md) — related

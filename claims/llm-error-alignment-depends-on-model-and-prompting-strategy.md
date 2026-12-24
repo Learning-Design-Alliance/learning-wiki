@@ -58,3 +58,4 @@ Two-stage structural alignment analysis comparing each LLM-generated error again
 - [Behavioral similarity between LLMs and learners does not guarantee mechanistic similarity](llm-behavioral-similarity-not-mechanistic-similarity.md) — related
 - [Reasoning-based misclassification detection is robust across LLM annotators but detectability varies by source model, with errors from o3 and GPT-5 easiest to detect and Claude 4.5 Sonnet errors hardest](verification-signal-varies-by-source-llm.md) — related
 - [Simulated-student validity requires behavioral fidelity, state calibration, and interventional fidelity, with five recurring hazards that flatter the tutor](simulator-validity-hazards-fidelity-requirements.md) — related
+- [Agreement with human coding of student essays depended on the language model: Claude Sonnet 4 had the lowest error and bias, and GPT 4.1 Mini did worst on every measure](llm-choice-affects-human-ai-coding-correspondence.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Multiple-strategy comprehension training appears to produce better comprehension than single-strategy training
-description: Multiple-strategy comprehension training appears to produce better comprehension than single-strategy training
+title: "A practice-guide panel concluded that teaching several comprehension strategies appears to work better than teaching one, though most of its studies compared strategies with usual teaching"
+description: "A practice-guide panel concluded that teaching several comprehension strategies appears to work better than teaching one, though most of its studies compared strategies with usual teaching"
 id: multiple-strategy-training-better-comprehension-than-single-strategy
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Multiple-strategy comprehension training appears to produce better comprehension than single-strategy training
+# A practice-guide panel concluded that teaching several comprehension strategies appears to work better than teaching one, though most of its studies compared strategies with usual teaching
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` All of the strong experimental studies supporting comprehension strategy instruction taught more than one strategy to the same students, and the panel concludes multiple-strategy training results in better comprehension than single-strategy training. [→ Kamil 2008](#kamil-2008)
+`q2 i?` All of the strong experimental studies supporting comprehension strategy instruction taught more than one strategy to the same students, and the panel infers from this that multiple-strategy training appears to result in better comprehension than single-strategy training. [→ Kamil 2008](#kamil-2008)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Kamil, M. L., Borman, G. D., Dole, J., Kral, C. C., Salinger, T., and Torgesen, 
 
 `q2 · i?` · `review · r2`
 
-Panel synthesis of the experimental studies meeting WWC standards behind Recommendation 2, citing examples such as main-idea finding with summarizing and connections-predictions-inference training. The claim is hedged ("It appears") and no effect size is printed.
+Panel synthesis of the experimental studies meeting WWC standards behind Recommendation 2, citing examples such as main-idea finding with summarizing and connections-predictions-inference training. The claim is hedged ("It appears") and no effect size is printed. The guide also says most studies compared strategies with business-as-usual teaching, so one or more strategies cannot be compared against another.
 
 > "It appears that multiple-strategy training results in better comprehension than sin- gle-strategy training. All the strong stud- ies that support this recommendation in- clude teaching more than one strategy to the same group of students."
 

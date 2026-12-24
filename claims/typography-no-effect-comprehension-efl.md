@@ -87,4 +87,3 @@ Independent t-test on comprehension by line spacing: set solid M = 17.46 vs. dou
 - [Line spacing (set solid vs. double) has no significant effect on EFL learners' reading speed](line-spacing-no-effect-reading-speed-efl.md) — a narrower finding that bears on this claim
 - [None of the typographical factors (font type, font size, line spacing) significantly affects EFL learners' delayed recalling](typography-no-effect-recalling-efl.md) — related
 - [12-point text is read faster than 10-point text among Iranian intermediate EFL learners](12pt-read-faster-than-10pt-efl.md) — related
-- [Text presentation has a significant effect on reading and comprehension for people with dyslexia](text-presentation-significant-effect-dyslexia.md) — related

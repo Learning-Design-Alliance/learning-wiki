@@ -14,7 +14,7 @@ grain_size: course
 # Multi-Tier Prevention with Progress Monitoring
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 32 claims (16 for, 9 mixed, 7 against) · 24 studies (10 causal, 4 quant-synthesis, 4 review, 2 associational, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 8 of 24 report an effect size · 32 claims rest on one study
+> **Evidence** · 33 claims (16 for, 10 mixed, 7 against) · 25 studies (11 causal, 4 quant-synthesis, 4 review, 2 associational, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 8 of 25 report an effect size · 33 claims rest on one study
 
 ## Description and scope
 
@@ -108,6 +108,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [When Response to Intervention was run in the last weeks of Year 6, some schools fitted in too few sessions to monitor pupils and adjust the support](../claims/rti-few-sessions-fidelity-problem.md) [-W]
 - [A trial of Response to Intervention for struggling Year 6 pupils gave no secure evidence of an effect: one reading test slightly favoured it and an English test did not](../claims/rti-ngrt-headline-effect-019-insecure.md) [-W]
 - [The REACH one-to-one reading programme raised weak readers' scores on a general reading test compared with usual provision (effect size 0.33)](../claims/reach-ri-four-months-reading-gain.md) [+W]
+- [Giving grade 5 teachers interim assessment reports three times a year produced no detected change in the first year in their self-reported maths content coverage, grouping, or remedial and enriched instruction](../claims/acuity-no-significant-content-coverage-contrast.md) [~W]
 
 ## Related Patterns
 - [Positive Behavioral Interventions And Supports](positive-behavioral-interventions-and-supports.md): the tiered framework for behaviour; this pattern tiers academic skill support by screening and progress data.

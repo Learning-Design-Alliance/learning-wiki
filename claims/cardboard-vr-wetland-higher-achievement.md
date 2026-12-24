@@ -47,7 +47,6 @@ Quasi-experimental teaching experiment with 42 seventh graders split evenly into
 ## Related Claims
 - [Cardboard VR inquiry-based learning produced significantly higher learning motivation than conventional teaching in the wetland ecology experiment](cardboard-vr-wetland-higher-motivation.md) — related
 - [Users reported high satisfaction with the cardboard VR wetland system, with slight dizziness the main complaint](cardboard-vr-wetland-satisfaction-dizziness.md) — related
-- [Experiential learning-based Mathematics teaching material improves fifth-graders' Mathematics cognitive ability more than conventional teaching material](experiential-material-improves-math-cognitive-ability.md) — a broader claim this one bears on
 - [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored higher on the post-test than peers taught by traditional lecture, but the reported significance does not match the printed scores](simulation-method-higher-posttest-human-body-unit.md) — a broader claim this one bears on
 - [Multimedia-supported 7E model materials produced significantly higher post-test achievement than traditional teaching in fifth-grade science](multimedia-7e-posttest-advantage.md) — a broader claim this one bears on
 - [Multiple-intelligences-based science instruction produced significantly higher post-test achievement than traditional instruction in a quasi-experiment with fifth graders](mi-instruction-higher-science-achievement-quasi-experiment.md) — a broader claim this one bears on

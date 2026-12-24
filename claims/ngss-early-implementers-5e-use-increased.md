@@ -45,5 +45,3 @@ Evaluation-team survey data in the Early Implementers' Reaction: 5E subsection o
 
 
 ## Related Claims
-- [Early Implementer teachers' weekly use of phenomena to frame science instruction more than doubled from 2015-16 to 2016-17](ngss-early-implementers-phenomena-use-increased.md) — related
-- [Most surveyed teachers reported that TLC experiences deepened their understanding of the NGSS dimensions and 3D approaches](tlc-deepened-ngss-understanding.md) — related

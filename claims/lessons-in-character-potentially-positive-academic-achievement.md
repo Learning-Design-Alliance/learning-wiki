@@ -39,7 +39,7 @@ Lessons in Character. (2006). WWC Intervention Report, What Works Clearinghouse,
 
 `q3 · i2` · `causal · r2`
 
-WWC recalculation of the Dietsch, Bayha, & Zheng (2005) randomized controlled trial of 372 fourth-grade students in 21 classrooms. The WWC found "0.46 Statistically significant" for mathematics grades and an attendance effect size of 0.48, also statistically significant; reading (ES 0.31) was not significant.
+WWC recalculation of the Dietsch, Bayha, & Zheng (2005) randomized controlled trial of 372 fourth-grade students in 21 classrooms; the grades and attendance results rest on 141 students in 4 classrooms. The WWC found "0.46 Statistically significant" for mathematics grades and an attendance effect size of 0.48, also statistically significant; reading (ES 0.31) was not significant.
 
 > "Mathematics grades Grade 4 4/141 2.95 (0.84) 2.56 (0.86) 0.39 0.46 Statistically significant +18"
 

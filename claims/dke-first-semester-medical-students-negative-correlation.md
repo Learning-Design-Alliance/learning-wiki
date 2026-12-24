@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "First-semester medical students show a pronounced Dunning-Kruger effect: the correlation between self-assessment ability and actual oral anatomy exam performance is strongly negative (ρ = -0.590)"
-description: "First-semester medical students show a pronounced Dunning-Kruger effect: the correlation between self-assessment ability and actual oral anatomy exam performance is strongly negative (ρ = -0.590)"
+title: "First-semester medical students who overestimated their oral anatomy exam score tended to have lower actual scores, and those who underestimated it higher ones (ρ = -0.590)"
+description: "First-semester medical students who overestimated their oral anatomy exam score tended to have lower actual scores, and those who underestimated it higher ones (ρ = -0.590)"
 id: dke-first-semester-medical-students-negative-correlation
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# First-semester medical students show a pronounced Dunning-Kruger effect: the correlation between self-assessment ability and actual oral anatomy exam performance is strongly negative (ρ = -0.590)
+# First-semester medical students who overestimated their oral anatomy exam score tended to have lower actual scores, and those who underestimated it higher ones (ρ = -0.590)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q3`
@@ -37,7 +37,7 @@ Knof Harald, Berndt Markus, Shiozawa Thomas. (2024). Prevalence of Dunning-Kruge
 
 `q3 · i?` · `associational · r1`
 
-Spearman correlational analysis of N = 426 first-semester medical students' self-assessed versus actual oral anatomy exam scores, collected before results were announced across three semester cohorts. The study reports "The correlation was ρ = -0.590 (p < 0.001)" overall, with gender-separated coefficients nearly identical. No effect size beyond the correlation is printed, so impact is coded i? (no magnitude reported; not a null effect).
+Spearman correlational analysis of N = 426 first-semester medical students' self-assessed versus actual oral anatomy exam scores, collected before results were announced across three semester cohorts. The study reports "The correlation was ρ = -0.590 (p < 0.001)" overall, with gender-separated coefficients nearly identical. Self-assessment ability was the self-rated score minus the actual score, so part of the negative correlation is built in, and students who failed the exam were excluded. No effect size beyond the correlation is printed, so impact is coded i? (no magnitude reported; not a null effect).
 
 > "The correlation was ρ = -0.590 (p < 0.001); separated by gender for females ρ = -0.591 (p < 0.001) and for males ρ = -0.580 (p < 0.001), indicating that the higher the overestimation, the lower the exam performance and the higher the underestimation the higher the actual exam performance"
 

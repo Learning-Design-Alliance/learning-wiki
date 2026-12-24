@@ -66,6 +66,5 @@ Same experiment. Neither aid nor delivery mode significantly predicted how far p
 ## Related Claims
 - [Hypothetical Aid Offer Raises Stated Graduate Enrolment Intent Minoritized](hypothetical-aid-offer-raises-stated-graduate-enrolment-intent-minoritized.md)
 - [A hypothetical offer of financial aid makes racially minoritized graduates more likely to choose full-time over part-time graduate study](hypothetical-aid-offer-raises-stated-full-time-graduate-study-choice.md) — related
-- [Service scholarship and loan forgiveness programs effectively recruit and retain high-quality professionals when they cover a significant portion of tuition or living costs](service-scholarships-recruit-retain-when-generous.md) — related
 - [The 2024 reduction of the maximum GSTG award from $20,000 to $10,000 left recipients with more unmet need, greater loan reliance, and more work during preparation](gstg-reduced-award-lessens-impact.md) — related
 - [Whether a graduate programme is online, hybrid or in person makes no significant difference to racially minoritized graduates’ stated willingness to attend](online-hybrid-in-person-no-difference-stated-graduate-enrolment-intent.md) — related

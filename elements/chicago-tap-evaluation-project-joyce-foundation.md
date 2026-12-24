@@ -38,7 +38,7 @@ The evaluation of the Chicago Teacher Advancement Program was a multi-year proje
 
 ## Claims
 
-- [Mathematica conducted a multi-year evaluation of Chicago TAP, with this report detailing second-year results](../claims/chicago-tap-year-two-impact-evaluation.md) [+W]
+- [After two years, no reliable effect of the Teacher Advancement Program in Chicago on student test scores or teacher retention was detected against comparable schools](../claims/chicago-tap-year-two-impact-evaluation.md) [+W]
 - [Chicago TAP increased the amount of mentoring, promotion opportunities, and compensation in participating schools relative to non-TAP schools](../claims/chicago-tap-increased-mentoring-promotion-compensation.md) [+M]
 - [Chicago TAP did not fully implement its performance-based pay or value-added components as intended](../claims/chicago-tap-incomplete-implementation-pay-value-added.md) [~M]
 - [Chicago TAP did not raise student math or reading scores overall during the four-year rollout in Chicago Public Schools](../claims/chicago-tap-no-student-achievement-impact.md) [-M]

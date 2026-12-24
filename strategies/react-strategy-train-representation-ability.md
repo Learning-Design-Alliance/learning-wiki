@@ -17,7 +17,7 @@ sources:
 # Teachers can use the REACT strategy to train students' mathematical representation ability
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 Based on the lower mean error percentage of the REACT group, the article recommends that "REACT strategy can be used by teachers to train students' mathematical representation ability". The recommendation rests on students being actively involved in constructing knowledge, working through worksheets, and freely asking the teacher and peers when difficulty arises, so difficulties are resolved and straightened out more quickly.
@@ -41,9 +41,6 @@ Based on the lower mean error percentage of the REACT group, the article recomme
 
 ## Claims
 
-- [The mean percentage of student errors on mathematical representation was lower for REACT-strategy students (21.74%) than for traditionally taught students (47.92%)](../claims/react-lower-mean-error-percentage-than-traditional.md) [+W]
-- [Traditionally taught students erred far more than REACT students on the visual representation indicator of making an image of a real-world situation](../claims/traditional-learning-visual-representation-error-1b.md) [+W]
-- [A volume-formula misconception (writing volume as s × s × s for a cuboid cake) occurred only among traditionally taught students, not REACT students](../claims/volume-misconception-only-traditional-group.md) [+W]
 
 ## Related Strategies
 - 

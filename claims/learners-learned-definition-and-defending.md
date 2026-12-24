@@ -70,3 +70,4 @@ Focus-group finding on the second objective, ability to defend, from learners' o
 - [REMind did not significantly change children's expectations that defending would help the victim feel better](remind-victim-outcome-expectations-not-significant.md) — related
 - [After the project, students understood that the risk of radiation essentially depends on its amount and kind](radiation-risk-understanding-amount-dependence.md) — related
 - [Authors report that participants seem to have better understood the laws of thermodynamics after the game](participants-better-understand-thermodynamics.md) — a narrower finding that bears on this claim
+- [Junior high students given brief bystander training did not reliably differ from wait-list students in reported use of four strategies for stopping bullying a month later](stac-strategy-use-no-group-differences.md) — related

@@ -68,7 +68,6 @@ Qualitative case study of two Japanese adult EFL learners using reflective journ
 - [A 15-week extensive reading course increased Japanese EFL learners' feelings of comfort with foreign-language reading (r = .54)](er-increased-comfort-efl-reading-attitude.md) — related
 - [A unique form of anxiety experienced in response to learning or using an L2 was identified in the mid-1980s](fla-identified-mid-1980s.md) — related
 - [SRL training programmes improve SRL strategies, motivation, academic achievement and reduce anxiety across age groups](srl-training-programmes-improve-outcomes.md) — related
-- [Children learn more effectively when they feel secure and have positive feelings about the people and content they encounter](security-and-positive-feelings-support-learning.md) — related
 - [Extensive reading reduced Japanese EFL learners' anxiety about foreign-language reading (r = .34)](er-reduced-anxiety-efl-reading-attitude.md) — related
 - [Extensive reading produced no measurable change in the perceived Practical Value of foreign-language reading (r = .09)](er-no-change-practical-value-attitude.md) — related
 - [An intelligent affective tutoring system recognizing facial expressions reduced anxiety and improved Japanese learning](affective-tutoring-reduces-japanese-learning-anxiety.md) — related
@@ -89,3 +88,5 @@ Qualitative case study of two Japanese adult EFL learners using reflective journ
 - [Some Thai first-grade EFL learners reported reduced oral confidence and performance anxiety during multisensory phonics instruction](learner-perceptions-multisensory-phonics-confidence-challenges.md) — a narrower finding that bears on this claim
 - [Thai first-grade EFL learners perceived multisensory phonics instruction as creating a cheerful atmosphere, emotional benefits, and improved memory retention](learner-perceptions-multisensory-phonics-positive.md) — related
 - [A 12-week hands-on reading-strategies programme shows no established overall advantage over standard lessons on eighth graders' self-reported reading motivation, anxiety, self-efficacy and attitude](hands-on-reading-strategy-sessions-no-overall-affective-advantage-eighth-grade.md) — related
+- [In one Thai English-immersion class of 37, students who failed an oral question-and-answer test reported higher foreign language anxiety than those who passed](flca-higher-failed-oral-qa.md) — related
+- [At one Thai secondary school, students with higher foreign language classroom anxiety scored slightly lower on English midterms, with a stronger association in a single immersion class of 37](flca-negative-correlation-english-performance-thai-secondary.md) — related

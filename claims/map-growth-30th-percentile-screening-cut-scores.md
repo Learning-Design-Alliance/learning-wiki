@@ -47,7 +47,6 @@ Classification accuracy analyses in the primary sample of students from five sta
 
 
 ## Related Claims
-- [The dashboard reports median achievement percentiles normed to a nationally representative pre-COVID sample and projected proficiency against state cut scores](dashboard-metrics-percentiles-and-proficiency-projections.md) — related
 - [Static percentile screening cut points carried across norm sets can under-identify students who remain below grade level](static-percentile-cutpoints-underidentify-post-renorming.md) — related
 - [Cross-validation in an independent Indiana sample was consistent with the primary-sample classification accuracy results](map-growth-cut-scores-cross-validation-indiana.md) — related
 - [Classification accuracy of the screening cut scores is lower for Grades K-2 than Grades 3-8, attributed to a 12-36 month lapse between MAP Growth and criterion measures](map-growth-screening-accuracy-lower-grades-k-2.md) — related

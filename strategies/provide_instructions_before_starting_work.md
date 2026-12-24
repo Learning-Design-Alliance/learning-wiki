@@ -12,7 +12,7 @@ generated:
 # Provide Instructions Before Starting Work
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 17 studies (7 causal, 4 review, 4 theoretical, 2 quant-synthesis), `q1`–`q4` · 3 of 17 report an effect size
+> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 18 studies (7 causal, 5 review, 4 theoretical, 2 quant-synthesis), `q1`–`q4` · 3 of 18 report an effect size
 
 ## Description
 This strategy delivers complete, comprehensible task instructions *before* learners begin work, so they understand the goal, the required steps, and the criteria for success before investing effort. Instructions specify what to do, in what order, with what resources, and against what standard — reducing aimless exploration and wasted effort during the task itself.

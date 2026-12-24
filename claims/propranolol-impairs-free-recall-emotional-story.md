@@ -49,3 +49,4 @@ Free recall results from the drug (propranolol vs placebo) by story (emotional v
 - [Propranolol impaired recognition memory for the emotional story but not for the neutral story](propranolol-impairs-recognition-emotional-story.md) — related
 - [Propranolol significantly impaired long-term memory for an emotionally arousing story but did not affect memory of an emotionally neutral story](propranolol-impaired-emotional-story-memory-not-neutral.md) — possibly the same claim (merge candidate)
 - [The impairing effect of propranolol on emotional-story memory was not due to reduced emotional responsiveness or to nonspecific sedative or attentional effects](propranolol-effect-not-sedative-or-emotional-responsiveness.md) — related
+- [University students recalled more words from a list of emotionally arousing words than from a list of less arousing words right after one study trial](high-arousal-words-recalled-better-free-recall.md) — related

@@ -35,7 +35,7 @@ sources:
 # Experiential Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 63 claims (46 for, 17 mixed) · 76 studies (29 causal, 14 quant-synthesis, 12 review, 11 qualitative, 5 theoretical, 3 associational, 2 design), `q1`–`q4` · 15 of 76 report an effect size · 51 claims rest on one study
+> **Evidence** · 64 claims (46 for, 18 mixed) · 77 studies (29 causal, 14 quant-synthesis, 12 review, 12 qualitative, 5 theoretical, 3 associational, 2 design), `q1`–`q4` · 15 of 77 report an effect size · 52 claims rest on one study
 
 ## Conditional relationship
 
@@ -195,6 +195,7 @@ An engaging experience, an immediate skill gain, an explanation, near transfer, 
 - [Students taught with the Experiential Learning Approach scored significantly higher on the Mathematical Creativity Test than students taught with Conventional Teaching Methods](../claims/ela-higher-mathematical-creativity-than-ctm.md) [+W]
 - [Mothers' independence in caring for a preterm infant was more strongly associated with experiential learning care than directly with their interaction with the nurse](../claims/elc-path-model-better-fit-than-direct-interaction.md) [+W]
 - [Nurses in an operational exercise empowerment program had higher disaster response competence than a comparison group after the program and at three months, in a quasi-experimental study](../claims/operational-exercise-program-increased-disaster-competence.md) [+W]
+- [Students in a problem-based programming course with LEGO robots found the robot work motivating but doubted they were learning enough theory and lost project time to collecting and building robots and finding space](../claims/robots-engaging-but-stressful.md) [~W]
 
 ## Related Principles
 - [Debriefing](debriefing.md) — a core mechanism for making experience educative

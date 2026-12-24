@@ -46,7 +46,6 @@ Two-way ANOVA interaction test (Table 3 and text) on 140 students. Both the text
 
 ## Related Claims
 - [Learning approach and school level each had a significant main effect on mathematics critical thinking ability in a two-way ANOVA](anova-main-effects-learning-and-school-level.md) — related
-- [Learning approach and KAM show a significant interaction effect on teachers' mathematical questioning ability, though the article's text is internally inconsistent about it](learning-kam-interaction-questioning-ability.md) — related
 - [Prior mathematical ability had a significant main effect on mathematics critical thinking ability](pma-significant-main-effect-critical-thinking.md) — related
 - [Learning model and academic ability interact in their effect on critical thinking skills](ricosre-academic-ability-interaction.md) — related
 - [The interaction between scientific-approach instructional books and academic ability had no effect on scientific-writing learning outcomes](book-academic-ability-interaction-null.md) — related

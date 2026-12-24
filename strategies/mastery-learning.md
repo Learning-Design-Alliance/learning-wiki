@@ -13,7 +13,7 @@ generated:
 # Mastery Learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 13 studies (6 review, 3 causal, 3 quant-synthesis, 1 theoretical), `q1`–`q4` · 3 of 13 report an effect size
+> **Evidence** · 3 claims (2 for, 1 mixed) · 14 studies (7 review, 3 causal, 3 quant-synthesis, 1 theoretical), `q1`–`q4` · 3 of 14 report an effect size
 
 ## Description
 Mastery learning restructures pacing so that achievement is held constant and time is allowed to vary: learners study a unit, take a formative assessment, receive corrective instruction on what they missed, and only advance once they reach a preset criterion (typically 80–90% correct). The cycle of instruction → assessment → corrective feedback → reassessment repeats until mastery is demonstrated.

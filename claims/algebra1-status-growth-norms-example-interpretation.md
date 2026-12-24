@@ -46,11 +46,7 @@ Worked example using the Algebra 1 norms snapshot (Figure 3.5). The report state
 
 
 ## Related Claims
-- [Under the 2025 norms, higher math growth expectations lower conditional growth percentiles for higher-growth students](2025-norms-lower-math-cgp-higher-growth-students.md) — related
-- [Norm shifts can change teacher evaluation CGP outcomes independently of instructional quality](cgp-norm-shifts-change-teacher-evaluation-outcomes.md) — related
-- [Norm shifts can raise achievement percentiles for schools serving struggling students even when RIT gains and projected proficiency do not improve](norm-shifts-raise-school-percentiles-struggling-students.md) — related
 - [Proficiency projections estimate the probability of reaching Meets proficiency on the state test from fall, winter, or spring RIT scores](map-growth-proficiency-projections-rit.md) — related
-- [Under the 2025 MAP Growth norms, the same reading RIT score can rank higher in achievement percentile due to national declines in achievement](2025-norms-raise-reading-achievement-percentiles.md) — related
 - [The course-specific MAP Growth norms were built from 747,936 test events administered to 342,821 students in Grades 6–12 across 50 states between Fall 2017 and Spring 2019.](map-course-specific-norms-sample-747936-events.md) — related
 - [Aspirational Growth defaults to 60th-percentile growth (met by about 40% of similar students) and is selectable from the 55th to 95th percentile in 5-percentile increments](aspirational-growth-percentile-options.md) — related
 - [Average growth maintains rather than improves a student's achievement percentile; growth must exceed average for a student to gain ground](average-growth-maintains-percentile.md) — related

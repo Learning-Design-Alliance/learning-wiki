@@ -17,7 +17,7 @@ sources:
 # Generate and modify in-class physics simulations by typing one sentence to an LLM, with the result placed on the slide in repositionable, click-revealed pieces
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The teacher types one sentence into Livelier (for example, about a ball falling with air resistance, a drag slider, and a velocity graph); Livelier wraps it in the instructions an LLM needs, the teacher pastes the request into any LLM and pastes the answer back, and the simulation appears on the slide in pieces that can be repositioned, resized, and faded in on separate clicks. Changing a simulation takes one more sentence, and the pieces keep their places. This works on a teacher's own simulations and on Open Source Physics simulations.
@@ -40,7 +40,6 @@ The teacher types one sentence into Livelier (for example, about a ball falling 
 
 ## Claims
 
-- [In one conference-audience poll, 26 of 46 people first said the normal force on a block decreases when a table is tilted; after running a simulation and talking to neighbors, 50 of 52 answered correctly](../claims/livelier-normal-force-prediction-simulation-sequence.md) [+W]
 
 ## Related Strategies
 

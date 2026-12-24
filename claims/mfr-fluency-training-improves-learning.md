@@ -73,3 +73,4 @@ Speed outcome of the same 250-student study, plotted in Fig. 8 as milliseconds t
 - [Procedural computation/estimation tutoring does not improve automatic fact retrieval](procedural-tutoring-no-fact-retrieval-gain.md) — related
 - [Students using Wayang Outpost earned higher state standardized test (MCAS) scores at year end than matched control students](wayang-higher-mcas-scores.md) — related
 - [Intelligent tutoring systems address specific learning gaps and adaptively respond to the evolving needs of each student](intelligent-tutoring-systems-address-learning-gaps-and-adapt-to-each-student.md) — related
+- [Online-school third graders who practised multiplication facts in a program adapting to accuracy and response time gained more in accuracy and speed than matched students given standard maths lessons](arts-outperforms-standard-instruction-multiplication.md) — related

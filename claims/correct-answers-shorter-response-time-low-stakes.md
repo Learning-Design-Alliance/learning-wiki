@@ -50,3 +50,4 @@ Secondary analysis of response-time logs from the PD09 low-stakes computer-based
 - [Boys respond significantly faster than girls on the unspeeded low-stakes test, but the difference does not affect achievement](boys-faster-than-girls-unspeeded-test.md) — related
 - [Higher prior proficiency is associated with faster step-level response-time propensities](higher-proficiency-faster-step-responses.md) — related
 - [Correct Kahoot! answers came faster than incorrect ones, except on very easy or very hard questions](kahoot-response-time-shorter-for-correct-answers-with-boundary.md) — related
+- [On an untimed low-stakes physics test, faster answers to an item tended to fit students' estimated ability better, especially on harder items](log-rt-likelihood-correlation-negative-depends-on-difficulty.md) — related

@@ -17,7 +17,7 @@ sources:
 # Support-and-pressure principal leadership framework for productive school improvement
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (2 associational), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 associational), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's central framework holds that principals of improving Chicago elementary schools lead by combining support and pressure on the adults who work with children. The authors state that such principals "skillfully use a combination of both support and pressure to enable and vitalize the efforts of adults who work directly with children." The framework organizes four leadership-style characteristics (inclusive/facilitative orientation, institutional focus on student learning, efficient management, and support-and-pressure) and three strategies (quick hits, long-term focus on the instructional core, strategic orientation) that together drive three substantive foci: strengthening parent/community ties, developing teachers' knowledge and skill with school-based professional community, and building trust, all aimed at improved student learning.
@@ -38,8 +38,6 @@ The article's central framework holds that principals of improving Chicago eleme
 
 ### Claims
 
-- [Chicago Elementary Achievement Growth 1990 1999](../claims/chicago-elementary-achievement-growth-1990-1999.md) [+M]
-- [Strong relational trust and cooperative adult effort distinguish improving schools from schools with flat or declining test scores](../claims/relational-trust-linked-school-improvement.md) [+W]
 - [Elementary principals in low-achieving schools spend more time on instruction while those in high-achieving schools spend more on external management](../claims/elementary-quartile-time-allocation-differences.md) [~W]
 
 ## Related Theories

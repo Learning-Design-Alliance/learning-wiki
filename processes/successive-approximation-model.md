@@ -14,7 +14,7 @@ grain_size: course
 # Successive Approximation Model (SAM)
 
 > **Design Process** · [All design processes](index.md)
-> **Evidence** · 8 claims (6 for, 1 mixed, 1 against) · 18 studies (5 quant-synthesis, 4 causal, 4 review, 2 design, 2 theoretical, 1 qualitative), `q1`–`q4` · 5 of 18 report an effect size · 5 claims rest on one study
+> **Evidence** · 8 claims (6 for, 1 mixed, 1 against) · 19 studies (5 quant-synthesis, 5 review, 4 causal, 2 design, 2 theoretical, 1 qualitative), `q1`–`q4` · 5 of 19 report an effect size · 5 claims rest on one study
 
 ## Description
 SAM is an iterative design process for courses, formulated by Michael Allen as an explicit alternative to running [ADDIE](systematic-instructional-design.md) as a waterfall. Its argument is empirical rather than philosophical: the phases of a systematic process are all sound, but performing each one *completely* before starting the next means the first real evidence about whether the design works arrives after the budget is spent.

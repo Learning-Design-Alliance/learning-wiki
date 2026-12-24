@@ -50,8 +50,7 @@ Quasi-experimental pretest-posttest nonequivalent control group study of 136 ele
 ## Related Claims
 - [Eleventh-grade chemistry students taught with a local culture-based 7E learning cycle model show higher critical thinking skills than students taught with discovery learning (overall sample).](culture-based-7e-higher-critical-thinking-overall.md) — related
 - [High academic ability students show higher critical thinking skills than low academic ability students](academic-ability-critical-thinking-gap.md) — related
-- [Junior high students taught with culture-based RME achieve higher post-test critical mathematical thinking scores than students taught with conventional mathematics education](rme-culture-based-better-critical-thinking-posttest.md) — related
-- [Students taught with the ILSC model show greater enhancement of mathematical critical thinking ability than students taught conventionally](ilsc-model-enhances-mathematical-critical-thinking.md) — related
+- [Junior high students taught with culture-based RME scored higher on a critical mathematical thinking post-test than conventionally taught students (60.48 against 51.56 of 100), though they also started higher (26.60 against 20.24)](rme-culture-based-better-critical-thinking-posttest.md) — related
 - [RICOSRE yields larger pretest-to-posttest critical thinking gains than conventional learning in both ability groups](ricosre-larger-gains-both-ability-groups.md) — a narrower finding that bears on this claim
 - [A Generative Learning-based biology module improves students' analytical thinking skills more than a conventional module](generative-learning-module-improves-analytical-thinking.md) — related
 - [The RANDAI learning model has a statistically significant effect on pre-service biology teachers' critical thinking skills.](randai-ancova-effect-critical-thinking.md) — related
