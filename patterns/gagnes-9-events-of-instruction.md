@@ -16,7 +16,7 @@ grain_size: lesson
 # Gagné's 9 Events of Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 14 claims (5 for, 8 mixed, 1 against) · 38 studies (15 causal, 10 review, 8 quant-synthesis, 3 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 10 of 38 report an effect size · 5 claims rest on one study
+> **Evidence** · 14 claims (5 for, 9 mixed) · 38 studies (15 causal, 10 review, 8 quant-synthesis, 3 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 10 of 38 report an effect size · 5 claims rest on one study
 
 ## Description and scope
 
@@ -84,7 +84,7 @@ Ask for three facts when the brief omits them: **what the learners can do on the
 | The lesson will be judged on learner satisfaction ratings | Also check performance on an unaided task; ratings did not track which events learners received | [The no-objectives group rated goal clarity highest](../claims/no-objectives-group-most-positive-attitudes.md) [~M]; [Students notice missing practice and examples](../claims/students-notice-missing-practice-and-examples.md) [~M] |
 | Learners cannot begin the target task | Run events 4 and 5 (presentation and guidance) in full | [Minimal guidance is less effective for novices](../claims/minimal-guidance-less-effective-for-novices.md) [+S] |
 | Some learners already perform the target unaided | Shorten events 4 and 5 for them and move to performance, feedback and transfer | [Expertise reversal effect](../claims/expertise-reversal-effect.md) [~S] |
-| Learners have little relevant prior knowledge for event 3 | Replace open "what do you know" recall with a few questions on the coming content; open activation showed little effect | [Pretesting enhances learning](../claims/pretesting-enhances-learning.md) [+M]; [Prior-knowledge activation had little effect on retention](../claims/prior-knowledge-activation-little-effect-on-retention.md) [-M] |
+| Learners have little relevant prior knowledge for event 3 | Replace open "what do you know" recall with a few questions on the coming content, or with a small-group discussion of a relevant problem; brief or open activation showed little effect on average | [Pretesting enhances learning](../claims/pretesting-enhances-learning.md) [+M]; [Prior-knowledge activation had little effect on retention](../claims/prior-knowledge-activation-little-effect-on-retention.md) [~M] (discussing a relevant problem before reading did raise recall of a science text for ninth graders new to the topic) |
 | The target must be recalled weeks later | Make event 9 retrieval practice in later sessions rather than a review at the end of this lesson | [Retrieval practice improves long-term retention](../claims/retrieval-practice-improves-retention.md) [+S] |
 | The target is a complex skill with a transfer goal | Replace a single linear pass through the events with whole tasks of increasing complexity (see 4C/ID) | [Whole-task practice improves transfer (design argument)](../claims/whole-task-performance-improves-transfer.md) [~W] |
 | `online-self-paced`, with learners directing their own work | State the objective briefly in performance terms and let learners check their own attempt against it | untested proposal |

@@ -196,7 +196,7 @@ actions:
         in:
         - novice
     - claim: element-interactivity-moderates-contiguity-effect
-      marker: +M
+      marker: ~M
       anchor: Fitting the design to a situation
       contrast: causal
       scope:

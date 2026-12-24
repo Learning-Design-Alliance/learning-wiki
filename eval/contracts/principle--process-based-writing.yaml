@@ -276,7 +276,7 @@ actions:
       quote: After writers have used the criteria on example texts, add a peer-review round
     evidence:
     - claim: peer-feedback-improves-writing
-      marker: +M
+      marker: ~M
       anchor: Default design
       contrast: causal
       scope:

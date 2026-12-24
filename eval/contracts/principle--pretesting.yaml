@@ -108,7 +108,7 @@ slots:
     - unknown
     source:
       anchor: Conditional relationship
-      quote: with arbitrary paired items (word pairs), only immediate correct-answer feedback produced the effect
+      quote: 'For word pairs the results conflict: in three studies one review describes, only immediate correct-answer feedback produced the effect'
   retention_timing:
     dimension: outcome
     premise: choice
@@ -227,7 +227,7 @@ actions:
         - immediate
     source:
       anchor: Fitting the design to a situation
-      quote: Show the correct answer immediately after each pretest item, not at the end of the set
+      quote: Show the correct answer immediately after each pretest item where you can, rather than at the end of the set
     evidence:
     - claim: feedback-timing-moderates-pretesting
       marker: ~M

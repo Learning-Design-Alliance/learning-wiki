@@ -317,7 +317,7 @@ actions:
         sees the work
     evidence:
     - claim: peer-feedback-improves-writing
-      marker: +M
+      marker: ~M
       anchor: Fitting the design to a situation
       contrast: causal
       scope:

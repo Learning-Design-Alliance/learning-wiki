@@ -268,8 +268,7 @@ actions:
         - online-instructor-led
     source:
       anchor: Fitting the design to a situation
-      quote: Build in social presence early (introductions, replying to named peers); it was the presence most associated
-        with self-reported regulation, an association only
+      quote: Build in social presence early (introductions, replying to named peers)
     evidence:
     - claim: social-presence-strongest-metacognition-association-cbi
       marker: ~W
