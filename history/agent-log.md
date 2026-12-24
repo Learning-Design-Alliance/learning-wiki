@@ -5,6 +5,21 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-24 (midday) · Reports with no DOI are judged on how the study was done, not on who published them
+
+- **Asked for by the maintainer**: "a better way to get and add reports to the trusted list based on quality of research not the organization's reputation
+  so you don't have to ask me each time." The list of organisations (`EVAL_ORG` in lint) is gone; its names survive only as words masked before judging.
+- **`scripts/report_quality.py`**: two models answer a fixed checklist from the report's text, each yes needs a quotation that code finds in the text, and a rule for the
+  kind of study gives the verdict. A third model votes where they differ and takes a second look at one or two missing checks. About 1.5 cents a report.
+- **Tested before use**, on three draws of 60 reports each read by agents who gave their own verdict: 44 of 51 agreed with the first version, 45 of 56 with the second, and
+  **52 of 60 with the version kept** (17 of the 20 it passed were trusted; 17 of the 22 trusted ones passed). Three of the five misses were surveys and reviews
+  failed because the models could not agree what kind of study they were; such a report is now held to the kind it comes nearest. That change came after the test and has been tried only on those cases.
+- **What the names had hidden:** of 17 reports from listed organisations in the first draw, 4 passed. Many are guides, briefs or summaries, not studies.
+- Every batch judges its new reports; lint's `claim_url_only` warning now says whether the report failed or has not been judged. An unread report is never a reason to remove a claim.
+- `source_lists.eric_twin` accepts ERIC's copy of a report when ERIC only adds a series and number to the title. It never accepts a snapshot, appendix or brief.
+- **Next, in the following entries:** the claims removed for having no DOI whose reports pass (7,112 old pages recovered from history) come back only after a reader has checked each
+  against its report, and standing claims whose every report failed are pruned.
+
 ## 2026-12-24 (morning) · Education Endowment Foundation trials restored
 
 - **The gap.** The no-DOI rule keeps a claim that rests on a named evaluation organisation's report, but the list left out the Education
