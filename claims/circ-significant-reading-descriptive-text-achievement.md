@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-10
 sources:
   - id: zainuddin-2015
     resource: "https://doi.org/10.5539/elt.v8n5p11"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The group taught with CIRC scored significantly higher on the descriptive-text reading post-test than the group taught with the classical method (means about 70 vs 52), after also scoring higher on the pre-test (about 52 vs 45). [→ Zainuddin 2015](#zainuddin-2015)

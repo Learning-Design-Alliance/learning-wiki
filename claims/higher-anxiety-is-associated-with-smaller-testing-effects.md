@@ -50,7 +50,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies (4 entries) · 2 causal `r1`–`r2`, 1 review `r2`–`r3` · `q2`–`q3`
-> **Currency** · newest study 2019 · 1 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2019 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Tse and Pu (2012) and Mok and Chan (2016), benefits regardless of anxiety scores, but smaller testing effects for higher trait anxiety. [→ Karpicke 2017](#karpicke-2017)

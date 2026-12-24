@@ -9,7 +9,6 @@ generated:
   at: 2026-11-18
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-12-22
 sources:
   - id: gürbüz-2019
     resource: "https://doi.org/10.1139/cjp-2018-0823"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Working in their free time (mostly evenings), students conceived and implemented projects of their own choice; ten projects were presented at the end of the school, including games, children's books, and detector demo boards with LEDs and Arduinos. [→ Gürbüz 2019](#gurbuz-2019)

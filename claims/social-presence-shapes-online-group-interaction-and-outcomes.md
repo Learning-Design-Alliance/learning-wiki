@@ -9,7 +9,6 @@ generated:
   at: 2026-10-21
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-12-05
 sources:
   - id: karel-kreijns-2022
     resource: "https://doi.org/10.1007/s10648-021-09623-8"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Drawing on earlier studies, the authors state that social presence influences how social interaction in online group learning unfolds, which in turn affects learning outcomes, and that social interaction may reinforce social presence. [→ Karel Kreijns 2022](#karel-kreijns-2022)

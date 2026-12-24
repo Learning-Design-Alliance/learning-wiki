@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-10
 sources:
   - id: cevriye-ergül-2016
     resource: "https://doi.org/10.11114/jets.v4i7.1565"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Children who had ADR only at home or only as whole-class reading scored higher on one expressive language test (TELD) than the other three ADR groups; the groups did not differ on TELD receptive language. [→ Cevriye Ergül 2016](#cevriye-ergul-2016)

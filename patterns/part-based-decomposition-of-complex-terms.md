@@ -14,7 +14,7 @@ grain_size: unit
 # Part-Based Decomposition of Complex Terms
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (17 for, 11 mixed, 2 against) · 18 studies (16 causal, 2 quant-synthesis), `q2`–`q3` · 11 of 18 report an effect size · 25 claims rest on one study
+> **Evidence** · 30 claims (17 for, 11 mixed, 2 against) · 18 studies (16 causal, 2 quant-synthesis), `q2`–`q3` · 10 of 18 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 

@@ -8,7 +8,6 @@ generated:
   at: 2026-08-29
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-22
 sources:
   - id: sinha-2022
     resource: "https://doi.org/10.1080/10508406.2021.1964506"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3` · `i1` small · n=132 university students (59% male), novices to the targeted concept (all had at least one semester of Python), 43-45 per condition
-> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 Automated frame-by-frame facial-emotion coding of 132 university students across three randomized problem-solving-before-instruction scaffolding conditions found that failure-driven scaffolding produces more shame and more diverse emotion sequences than success-driven scaffolding, and that the same emotion can correlate with posttest scores in opposite directions depending on the condition: disgust correlated positively under failure-driven scaffolding and negatively without scaffolding.
 

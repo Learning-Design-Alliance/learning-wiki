@@ -13,7 +13,7 @@ generated:
 # Revision
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 24 claims (17 for, 5 mixed, 2 against) · 31 studies (15 causal, 4 quant-synthesis, 4 associational, 4 qualitative, 2 design, 1 review, 1 theoretical), `q1`–`q4` · 5 of 31 report an effect size · 19 claims rest on one study
+> **Evidence** · 24 claims (17 for, 5 mixed, 2 against) · 31 studies (15 causal, 4 quant-synthesis, 4 associational, 4 qualitative, 2 design, 1 review, 1 theoretical), `q1`–`q4` · 4 of 31 report an effect size · 19 claims rest on one study
 
 ## Description
 Revision is the process by which learners rework a product — a text, design, solution, or argument — in response to [Feedback](feedback.md) and their own [Self-Assessment](self-assessment.md). It treats the first attempt as a draft rather than a final answer, making improvement itself the object of learning.

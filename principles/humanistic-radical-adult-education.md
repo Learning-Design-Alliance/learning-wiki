@@ -27,7 +27,7 @@ sources:
 # Adopt humanistic and radical approaches so adult learners develop as individuals and can question social injustice
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 17 claims (13 for, 4 mixed) · 13 studies (5 theoretical, 3 qualitative, 2 associational, 2 design, 1 causal), `q1`–`q2` · 1 of 13 report an effect size · 17 claims rest on one study
+> **Evidence** · 17 claims (13 for, 4 mixed) · 16 studies (5 theoretical, 3 causal, 3 associational, 3 qualitative, 2 design), `q1`–`q2` · 1 of 16 report an effect size · 16 claims rest on one study
 
 ## Conditional relationship
 

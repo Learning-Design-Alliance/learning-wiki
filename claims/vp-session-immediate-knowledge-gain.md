@@ -9,7 +9,6 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-10
 sources:
   - id: pantziaras-i-2015
     resource: "https://doi.org/10.2196/jmir.3497"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Resident psychiatrists' mean knowledge test score rose significantly from pre-interaction to post-interaction after one virtual patient session on a traumatized refugee case. [→ Pantziaras I 2015](#pantziaras-i-2015)

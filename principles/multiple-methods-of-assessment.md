@@ -35,7 +35,7 @@ sources:
 # Multiple Methods of Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 10 claims (2 for, 6 mixed, 2 against) · 7 studies (5 causal, 1 associational, 1 theoretical), `q2`–`q3` · 0 of 7 report an effect size · 10 claims rest on one study
+> **Evidence** · 65 claims (43 for, 20 mixed, 2 against) · 77 studies (20 causal, 17 associational, 11 review, 8 quant-synthesis, 8 theoretical, 7 design, 6 qualitative), `q1`–`q4` · 8 of 77 report an effect size · 56 claims rest on one study
 
 ## Conditional relationship
 

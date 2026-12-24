@@ -27,7 +27,7 @@ sources:
 # Personalization
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 131 claims (77 for, 44 mixed, 10 against) · 133 studies (43 causal, 33 review, 13 theoretical, 12 associational, 12 qualitative, 11 design, 9 quant-synthesis), `q1`–`q4` · 12 of 133 report an effect size · 123 claims rest on one study
+> **Evidence** · 131 claims (77 for, 44 mixed, 10 against) · 138 studies (45 causal, 34 review, 13 associational, 13 theoretical, 12 qualitative, 11 design, 10 quant-synthesis), `q1`–`q4` · 15 of 138 report an effect size · 122 claims rest on one study
 
 ## Conditional relationship
 

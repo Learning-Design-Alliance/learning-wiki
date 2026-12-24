@@ -9,7 +9,6 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-10
 sources:
   - id: janssen-2025
     resource: "https://doi.org/10.1186/s12909-025-08172-w"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q1`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` In a thematic analysis of 495 reflections by 55 students, the texts showed metacognitive engagement, awareness of communication nuances and changes of perspective, which the authors read as transformative learning. [→ Janssen 2025](#janssen-2025)

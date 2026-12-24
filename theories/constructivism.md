@@ -13,7 +13,7 @@ generated:
 # Constructivism
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 45 claims (25 for, 18 mixed, 2 against) · 47 studies (20 causal, 7 quant-synthesis, 7 theoretical, 5 associational, 3 review, 3 design, 2 qualitative), `q1`–`q4` · 8 of 47 report an effect size · 40 claims rest on one study
+> **Evidence** · 45 claims (25 for, 18 mixed, 2 against) · 47 studies (20 causal, 7 quant-synthesis, 7 theoretical, 5 associational, 3 review, 3 design, 2 qualitative), `q1`–`q4` · 7 of 47 report an effect size · 40 claims rest on one study
 
 ## Description
 Constructivism is the broad view that learners actively build understanding by connecting new experiences and information to what they already know. Rather than treating knowledge as something transmitted whole from teacher to learner, constructivist perspectives emphasize interpretation, prior knowledge, social interaction, and meaning-making.

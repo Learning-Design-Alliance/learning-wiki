@@ -14,7 +14,7 @@ grain_size: unit
 # Narrative-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (13 for, 11 mixed, 3 against) · 18 studies (9 causal, 3 qualitative, 3 design, 2 quant-synthesis, 1 theoretical), `q1`–`q3` · 3 of 18 report an effect size · 26 claims rest on one study
+> **Evidence** · 26 claims (12 for, 11 mixed, 3 against) · 17 studies (8 causal, 3 qualitative, 3 design, 2 quant-synthesis, 1 theoretical), `q1`–`q4` · 3 of 17 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 

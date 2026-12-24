@@ -19,7 +19,7 @@ sources:
 # Direct Instruction
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 6 studies (3 causal, 1 quant-synthesis, 1 review, 1 qualitative), `q3`–`q4` · 0 of 6 report an effect size · 1 claim rests on one study
+> **Evidence** · 55 claims (29 for, 20 mixed, 6 against) · 77 studies (39 causal, 15 quant-synthesis, 12 review, 7 theoretical, 2 associational, 2 qualitative), `q1`–`q4` · 18 of 77 report an effect size · 39 claims rest on one study
 
 ## Conditional relationship
 

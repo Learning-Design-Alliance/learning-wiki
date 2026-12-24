@@ -30,7 +30,7 @@ sources:
 # Explicit Instruction: Computer Basics
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 18 claims (12 for, 6 mixed) · 35 studies (15 causal, 9 review, 4 quant-synthesis, 3 theoretical, 2 qualitative, 1 associational, 1 design), `q1`–`q4` · 4 of 35 report an effect size · 11 claims rest on one study
+> **Evidence** · 18 claims (12 for, 6 mixed) · 35 studies (14 causal, 9 review, 4 quant-synthesis, 3 qualitative, 3 theoretical, 1 associational, 1 design), `q1`–`q4` · 4 of 35 report an effect size · 11 claims rest on one study
 
 ## Conditional relationship
 

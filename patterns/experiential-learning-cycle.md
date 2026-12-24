@@ -38,7 +38,7 @@ grain_size: unit, course
 # Experiential Learning Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 design), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 25 claims (13 for, 9 mixed, 3 against) · 55 studies (21 causal, 16 quant-synthesis, 10 review, 3 design, 3 theoretical, 2 qualitative), `q1`–`q4` · 16 of 55 report an effect size · 12 claims rest on one study
 
 ## Description and scope
 

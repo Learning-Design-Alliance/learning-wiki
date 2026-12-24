@@ -36,7 +36,7 @@ sources:
 # Communities of Practice
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 review, 1 qualitative), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 37 claims (26 for, 10 mixed, 1 against) · 37 studies (9 qualitative, 8 review, 6 causal, 5 associational, 4 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 5 of 37 report an effect size · 32 claims rest on one study
 
 ## Conditional relationship
 

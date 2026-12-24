@@ -9,7 +9,6 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-22
 sources:
   - id: delirrooyfard-ali-2026
     resource: "https://doi.org/10.1186/s12909-026-09094-x"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i3` Total mean clinical reasoning scores increased from 25.97 (SD 2.40) to 30.41 (SD 3.37), a mean difference of 4.44 with a large effect size (Cohen's d = 1.51, P < 0.001). [→ Delirrooyfard Ali 2026](#delirrooyfard-ali-2026)

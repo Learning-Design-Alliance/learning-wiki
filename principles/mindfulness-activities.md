@@ -26,7 +26,7 @@ sources:
 # Mindfulness Activities
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 22 claims (10 for, 11 mixed, 1 against) · 15 studies (6 quant-synthesis, 5 review, 2 causal, 1 design, 1 theoretical), `q1`–`q4` · 5 of 15 report an effect size · 19 claims rest on one study
+> **Evidence** · 22 claims (10 for, 11 mixed, 1 against) · 15 studies (6 quant-synthesis, 5 review, 2 causal, 1 design, 1 theoretical), `q1`–`q4` · 6 of 15 report an effect size · 19 claims rest on one study
 
 ## Conditional relationship
 

@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: mixed
 newest_evidence: 2016
-source_checked: 2026-12-22
 recheck_by: 2019
 sources:
   - id: gerich-2016
@@ -26,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2019**: tool and model accuracy changes quickly
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2019**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q1 i?` In one group of 25 prospective teachers with no comparison group, coping-skills scores did not change significantly from pre-test to post-test in the simulation data (F = 2.45, η² = .09), whereas they rose significantly from pre-test to post-test on the scenario test, with a large pre-post difference (F = 157.09, η² = .87). [→ Gerich 2016](#gerich-2016)

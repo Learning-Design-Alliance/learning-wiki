@@ -12,7 +12,7 @@ generated:
 # Multisensory Encoding
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (2 for, 1 mixed, 4 against) · 23 studies (11 causal, 5 quant-synthesis, 5 review, 2 theoretical), `q2`–`q4` · 7 of 23 report an effect size
+> **Evidence** · 7 claims (2 for, 1 mixed, 4 against) · 23 studies (11 causal, 5 quant-synthesis, 5 review, 2 theoretical), `q2`–`q4` · 8 of 23 report an effect size
 
 ## Description
 Multisensory encoding presents the same core content through more than one sensory modality — most commonly combining visual and auditory channels, but also including gesture, movement, and tactile experience. The goal is not decoration or redundancy but complementary representations: each channel carries part of the load or reinforces the same structure in a different format.

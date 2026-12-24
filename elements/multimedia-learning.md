@@ -13,7 +13,7 @@ generated:
 # Multimedia Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 80 claims (56 for, 24 mixed) · 81 studies (51 causal, 8 review, 7 quant-synthesis, 6 associational, 5 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 23 of 81 report an effect size · 69 claims rest on one study
+> **Evidence** · 79 claims (55 for, 24 mixed) · 80 studies (50 causal, 8 review, 7 quant-synthesis, 6 associational, 5 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 23 of 80 report an effect size · 68 claims rest on one study
 
 ## Description
 Multimedia learning is the element in which learners engage with coordinated combinations of words, visuals, audio, animation, or interactive media. It is useful when multiple representations clarify structure, process, or relationship more effectively than a single mode alone.

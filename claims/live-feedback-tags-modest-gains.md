@@ -9,7 +9,6 @@ generated:
   at: 2026-11-21
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-22
 sources:
   - id: bhavishya-tarun-2025
     resource: "https://doi.org/10.1109/fie63693.2025.11328658"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Adding live feedback tags to personalization yielded a mean Adaptability score of 4.55 out of 10 from a GPT-based evaluator, lower than static personalization alone (5.43) and higher than the untuned model (2.78). [→ Bhavishya Tarun 2025](#bhavishya-tarun-2025)

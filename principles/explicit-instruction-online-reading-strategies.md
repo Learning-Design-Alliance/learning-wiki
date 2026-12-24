@@ -22,7 +22,7 @@ sources:
 # Explicit Instruction: Online Reading Strategies
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 26 claims (16 for, 10 mixed) · 48 studies (21 causal, 11 quant-synthesis, 9 review, 3 associational, 2 qualitative, 2 theoretical), `q1`–`q4` · 12 of 48 report an effect size · 15 claims rest on one study
+> **Evidence** · 26 claims (15 for, 11 mixed) · 48 studies (21 causal, 11 quant-synthesis, 9 review, 3 associational, 2 qualitative, 2 theoretical), `q1`–`q4` · 14 of 48 report an effect size · 15 claims rest on one study
 
 ## Conditional relationship
 

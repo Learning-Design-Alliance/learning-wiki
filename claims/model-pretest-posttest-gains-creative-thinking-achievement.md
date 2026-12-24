@@ -9,7 +9,6 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-22
 sources:
   - id: sriwongchai-2015
     resource: "https://doi.org/10.5539/ies.v8n11p77"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Posttest learning achievement of the experimental group was significantly higher than pretest at the .01 level (dependent-samples t-test). [→ Sriwongchai 2015](#sriwongchai-2015)

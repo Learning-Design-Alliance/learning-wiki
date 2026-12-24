@@ -27,7 +27,7 @@ sources:
 # Scaffolding
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 6 claims (3 for, 3 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 105 claims (35 for, 59 mixed, 11 against) · 87 studies (51 causal, 12 review, 7 quant-synthesis, 7 design, 5 theoretical, 3 associational, 2 qualitative), `q1`–`q4` · 23 of 87 report an effect size · 95 claims rest on one study
 
 ## Conditional relationship
 

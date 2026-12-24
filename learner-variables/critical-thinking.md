@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 296 claims (221 show a difference, 42 mixed, 33 no difference) · 213 studies (121 causal, 28 review, 23 associational, 12 design, 11 theoretical, 10 quant-synthesis, 8 qualitative), `q1`–`q3` · 50 of 213 report an effect size · 293 claims rest on one study
+> **Evidence** · 295 claims (220 show a difference, 42 mixed, 33 no difference) · 212 studies (120 causal, 28 review, 23 associational, 12 design, 11 theoretical, 10 quant-synthesis, 8 qualitative), `q1`–`q3` · 50 of 212 report an effect size · 292 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.

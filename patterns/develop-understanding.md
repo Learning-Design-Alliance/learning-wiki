@@ -15,7 +15,7 @@ grain_size: lesson
 # Develop Understanding
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 48 claims (26 for, 20 mixed, 2 against) · 61 studies (31 causal, 10 review, 9 quant-synthesis, 4 qualitative, 4 theoretical, 2 design, 1 associational), `q1`–`q4` · 13 of 61 report an effect size · 39 claims rest on one study
+> **Evidence** · 48 claims (26 for, 20 mixed, 2 against) · 71 studies (38 causal, 11 quant-synthesis, 11 review, 4 qualitative, 4 theoretical, 2 design, 1 associational), `q1`–`q4` · 19 of 71 report an effect size · 35 claims rest on one study
 
 ## Description and scope
 

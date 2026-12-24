@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students revising a programming lab exam with instructor feedback raised their scores more than students revising with ChatGPT feedback, after controlling for midterm scores"
-description: "Students revising a programming lab exam with instructor feedback raised their scores more than students revising with ChatGPT feedback, after controlling for midterm scores"
+title: "In one small programming course, instructor feedback improved lab scores more than AI feedback; trials in other subjects find a teacher advantage on some outcomes and equivalence on others"
+description: "In one small programming course, instructor feedback improved lab scores more than AI feedback; trials in other subjects find a teacher advantage on some outcomes and equivalence on others"
 id: instructor-feedback-greater-lab-score-improvements-than-ai-feedback
 status: review
 generated:
@@ -47,7 +47,7 @@ sources:
     rigour: 2
 ---
 
-# Students revising a programming lab exam with instructor feedback raised their scores more than students revising with ChatGPT feedback, after controlling for midterm scores
+# In one small programming course, instructor feedback improved lab scores more than AI feedback; trials in other subjects find a teacher advantage on some outcomes and equivalence on others
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 4 causal `r1`–`r2` · `q2`–`q3` · `i0`–`i3`

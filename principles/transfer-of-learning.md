@@ -24,7 +24,7 @@ sources:
 # Transfer of Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 43 claims (28 for, 14 mixed, 1 against) · 58 studies (30 causal, 10 review, 7 quant-synthesis, 5 theoretical, 3 qualitative, 2 associational, 1 design), `q1`–`q4` · 13 of 58 report an effect size · 35 claims rest on one study
 
 ## Conditional relationship
 

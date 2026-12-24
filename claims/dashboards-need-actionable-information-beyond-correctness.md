@@ -9,7 +9,6 @@ generated:
   at: 2026-10-28
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: hankeln-2025
     resource: "https://doi.org/10.1007/s11423-025-10486-x"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q1`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The authors argue, citing earlier work, that a correctness overview alone seldom leads to real insights into how to improve learning, and that dashboard design should support teachers' practices of setting and unpacking learning goals. [→ Hankeln 2025](#hankeln-2025)

@@ -25,7 +25,7 @@ grain_size: unit
 # Self-Regulated Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 6 claims (3 for, 3 mixed) · 1 study (1 associational), `q3` · 1 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 92 claims (38 for, 50 mixed, 4 against) · 85 studies (37 causal, 14 review, 11 associational, 9 quant-synthesis, 8 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 25 of 85 report an effect size · 81 claims rest on one study
 
 ## Description and scope
 

@@ -120,7 +120,7 @@ Open questions include how summarization compares with other generative strategi
 - [Cognitive overload degrades learning](cognitive-overload-degrades-learning.md) — summarization can overload novices if the source material exceeds working-memory capacity.
 - [Cognitive load theory](../theories/cognitive-load-theory.md) — the theoretical framework for managing the demands summarization imposes.
 - [Information at higher levels of an acquired hierarchical organization is recalled better than information at lower levels](higher-hierarchy-levels-recalled-better.md) — related
-- [In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies](peer-feedback-improves-writing.md) — related
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — related
 - [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](peer-assessment-improves-performance.md) — related
 - [Activation improves learning](activation-improves-learning.md) — prior knowledge supports identifying main ideas in a text
 - [Group-level scaffolding training increases teacher process support and student participation](group-level-scaffolding-training-increases-teacher-process-support-and-student-participation.md) — related

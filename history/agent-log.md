@@ -5,6 +5,31 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-24 · 5,594 claims behind principle and pattern pages read against their articles; second studies; a maths review rebuilt
+
+- **Articles read in full or by section by agents: 3,822 studies, 5,594 claims** (5,643 readings): 37% faithful, 59% corrected, 4% (225)
+  removed. In a hand-sorted random 100 of the corrections, 64 changed what a reader would have been told: a before-after change or a
+  non-randomised difference written as caused (17), an outcome overstated (16), an author's remark written as a finding (11), a wrong
+  comparison (9), scope too broad (6), a wrong number (4), a citation (1). The rest added detail (17) or changed codes only (19). A second look at another
+  random 40 found one wrong. 1,513 edits on 263 principle and pattern pages follow the claims, and 407 markers were lowered. Still to
+  come: about 370 arXiv articles, 148 ERIC finds, and some 180 markers with no claim link beside them.
+- **Full texts from the maintainer (Chi 1994, Chi 2001, Kalyuga 2007).** Chi 2001 had been written from its abstract as "significantly
+  better transfer"; the article finds no significant difference on any question type. 17 pages repeated it. At least 332 entries on 277
+  claims behind principle and pattern pages still say they rest on an abstract.
+- **Second studies searched for 224 much-used single-study claims.** 440 entries from 356 studies. 79 claims gained independent support
+  (47 of them a contrary or null result as well); 113 gained a contrary result (33 opposite, 80 no difference detected); 58 gained only
+  related evidence or none, 6 an overlapping synthesis, 15 are nulls the new study fits. Only openly readable studies could be used, so
+  this is not the balance of the literature. 34 of 131 proposed retitles were made and 5 duplicate pairs merged. The entries have no
+  evidence cells yet, and pages citing the contrary claims have not been re-read for wording.
+- **Can the wiki rebuild a published synthesis? No.** Against Pellegrini et al. (2021), elementary maths, with the plan written first:
+  it holds 17 of 87 studies, 6 of the 17 with a usable effect, 4 of those 6 within 0.10; its average was 0.27 against 0.09. Reading 20 of
+  the reports blind did better (16 of 19 within 0.10). 52 of the 70 missing studies were never reviewed; 13 were read and their claims
+  later removed, many of them Education Endowment Foundation trials, which `EVAL_ORG` does not list. This supports the rule that the
+  wiki pools nothing itself.
+- **The docs deploy tries a refused push once more**: a pull request preview written while a deploy prepared its push made GitHub refuse it.
+- **`fetch_article` checks robots.txt at every redirect**, not only the first address: a doi.org link could reach a publisher that refuses
+  automated clients (`scripts/eval/test_fetch_redirects.py`, in CI).
+
 ## 2026-12-23 · One header and footer across the wiki, the reports and the simulator
 
 - **The three sites share three files, byte for byte** (`scripts/lda_bar.py`, `branding/lda-bar.css`, `branding/lda-bar.js` here):

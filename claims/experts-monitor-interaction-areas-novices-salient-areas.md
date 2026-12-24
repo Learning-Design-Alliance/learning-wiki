@@ -9,7 +9,6 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-22
 sources:
   - id: charlotte-e-wolff-2016
     resource: "https://doi.org/10.1007/s11251-016-9367-z"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2` · `i3` large
-> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In all four videos more areas were revisited significantly more by experts than by novices, and the groups monitored different kinds of areas, although total revisits did not differ significantly by expertise (p = 0.079). [→ Charlotte E. Wolff 2016](#charlotte-e-wolff-2016)

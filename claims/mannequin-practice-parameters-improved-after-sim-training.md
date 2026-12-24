@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
-> **Currency** · newest study 2024 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Time to obtain the view, view quality, image quality, structure visualization, interpretability and image stability were all significantly better after training than before it in one group of 28 residents (p< 10-3). [→ Maatouk Iyed 2024](#maatouk-iyed-2024)

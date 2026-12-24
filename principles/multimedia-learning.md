@@ -27,7 +27,7 @@ sources:
 # Multimedia Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 12 claims (7 for, 5 mixed) · 7 studies (3 review, 2 associational, 1 causal, 1 design), `q2`–`q3` · 1 of 7 report an effect size · 12 claims rest on one study
+> **Evidence** · 142 claims (66 for, 72 mixed, 4 against) · 152 studies (102 causal, 19 review, 16 quant-synthesis, 7 associational, 5 theoretical, 2 design, 1 qualitative), `q1`–`q4` · 55 of 152 report an effect size · 109 claims rest on one study
 
 ## Conditional relationship
 

@@ -9,7 +9,6 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-05
 recheck_by: 2028
 sources:
   - id: charlotte-zimmerman-2025
@@ -26,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Cronbach's alpha was 0.67, 0.69 and 0.73 in the three courses, so two fell just below the recommended 0.7 and reached it only within the 95% confidence range; correlations of score distributions across quarters were 0.89 to 0.95, against a benchmark of 0.9. [→ Charlotte Zimmerman 2025](#charlotte-zimmerman-2025)

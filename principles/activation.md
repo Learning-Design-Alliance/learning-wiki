@@ -28,7 +28,7 @@ sources:
 # Activation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 1 claim (1 for) · 3 studies (2 causal, 1 quant-synthesis), `q3` · 1 of 3 report an effect size
+> **Evidence** · 29 claims (13 for, 14 mixed, 2 against) · 40 studies (21 causal, 8 review, 7 quant-synthesis, 2 qualitative, 1 associational, 1 theoretical), `q1`–`q4` · 10 of 40 report an effect size · 16 claims rest on one study
 
 ## Conditional relationship
 

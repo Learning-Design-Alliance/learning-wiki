@@ -9,7 +9,6 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-22
 sources:
   - id: haas-d-2026
     resource: "https://doi.org/10.5811/westjem.50778"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Observed performance on the OSATS GRS improved from a mean of 22.5 (4.5) to 28.8 (6.3) between pre-test and three-month post-test (P < .001). [→ Haas D 2026](#haas-d-2026)

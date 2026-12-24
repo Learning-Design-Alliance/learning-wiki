@@ -36,7 +36,7 @@ sources:
 # Treat talking and writing as means to learning through dialogue-based, student-centered instruction
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 59 claims (43 for, 16 mixed) · 45 studies (18 causal, 8 review, 6 qualitative, 4 associational, 4 theoretical, 3 quant-synthesis, 2 design), `q1`–`q4` · 7 of 45 report an effect size · 55 claims rest on one study
+> **Evidence** · 59 claims (43 for, 16 mixed) · 47 studies (20 causal, 8 review, 6 qualitative, 4 associational, 4 theoretical, 3 quant-synthesis, 2 design), `q1`–`q4` · 9 of 47 report an effect size · 54 claims rest on one study
 
 ## Conditional relationship
 

@@ -9,7 +9,6 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-10
 sources:
   - id: liu-2022
     resource: "https://doi.org/10.1007/s11251-021-09571-4"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2` · `i2` medium
-> **Currency** · newest study 2022 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i2` Among 50 middle school students, the class that critiqued flawed experiments before virtual-lab inquiry scored higher on the scientific literacy post-test, adjusted for pre-test, than the class that watched a teacher demonstration. [→ Liu 2022](#liu-2022)

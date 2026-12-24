@@ -9,7 +9,6 @@ generated:
   at: 2026-11-10
 evidence_strength: weak
 newest_evidence: 2013
-source_checked: 2026-12-06
 sources:
   - id: lee-grace-y-2013
     resource: "https://doi.org/10.2147/CIA.S45726"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2013 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In the computer-assisted group, scores rose from pretest to post-test on the Mini-Mental State Examination (mean change 2.67, P = 0.04) and the Dementia Rating Scale (mean change 4.67, P = 0.03). Changes did not differ significantly between the computer-assisted, therapist-led and waiting-list groups on either test (P = 0.7 and P = 0.16). [→ Lee Grace Y 2013](#lee-grace-y-2013)

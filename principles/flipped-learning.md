@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (2 mixed) · 7 studies (2 causal, 2 review, 1 quant-synthesis, 1 qualitative, 1 theoretical), `q3`–`q4` · 0 of 7 report an effect size
+> **Evidence** · 260 claims (167 for, 87 mixed, 6 against) · 181 studies (120 causal, 24 quant-synthesis, 13 review, 12 design, 7 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 55 of 181 report an effect size · 246 claims rest on one study
 
 ## Conditional relationship
 

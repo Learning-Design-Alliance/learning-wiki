@@ -13,7 +13,7 @@ generated:
 # Academic Anxiety
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 409 claims (269 show a difference, 72 mixed, 68 no difference) · 269 studies (101 causal, 89 associational, 34 review, 17 quant-synthesis, 10 design, 9 qualitative, 9 theoretical), `q1`–`q4` · 69 of 269 report an effect size · 394 claims rest on one study
+> **Evidence** · 407 claims (267 show a difference, 72 mixed, 68 no difference) · 268 studies (100 causal, 89 associational, 34 review, 17 quant-synthesis, 10 design, 9 qualitative, 9 theoretical), `q1`–`q4` · 70 of 268 report an effect size · 392 claims rest on one study
 
 ## Description
 Academic anxiety is fear or tension aroused by a subject or by being evaluated in it. The research mostly studies three forms: mathematics anxiety, test anxiety and foreign-language anxiety, each measured with self-report scales. Anxiety predicts lower performance, partly because worry takes up [working memory](working-memory.md); it moderates instructional effects (timed or high-stakes formats hurt anxious learners more); and it is an outcome that some designs reduce, such as low-stakes practice testing and expressive writing before an exam. It is a narrower case of [affect regulation](affect-regulation.md).

@@ -46,7 +46,7 @@ Cross-sectional survey analysis of elementary teachers (1997 and 1999 Consortium
 
 ## Related Claims
 
-- [A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions](fifty-hours-content-specific-pd.md) — the general claim this finding bears on, with the studies behind it
+- [Roughly 50 hours of professional development in a specific area is often recommended, but the studies read here do not show that 50 hours is a threshold](fifty-hours-content-specific-pd.md) — the general claim this finding bears on, with the studies behind it
 - [Frequency, content, and quality of professional development are each positively related to elementary teachers' use of interactive instruction](pd-elements-related-interactive-instruction.md) — related
 - [Increased participation in professional development was not significantly related to later gains in school orientation toward innovation](pd-frequency-null-innovation-growth.md) — related
 - [Principal leadership, school orientation toward innovation, and teacher professional community promote professional development quality, with mutual reinforcement](school-supports-promote-pd-quality.md) — related

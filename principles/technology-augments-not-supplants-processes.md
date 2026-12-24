@@ -31,7 +31,7 @@ sources:
 # Technology should augment, not supplant, learning processes in student-centered environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 4 claims (2 for, 2 mixed) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 197 claims (125 for, 59 mixed, 13 against) · 175 studies (51 causal, 32 review, 31 qualitative, 31 theoretical, 17 design, 12 associational, 1 quant-synthesis), `q1`–`q4` · 14 of 175 report an effect size · 187 claims rest on one study
 
 ## Conditional relationship
 

@@ -9,7 +9,6 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-22
 sources:
   - id: farzaneh-kalantari-mahmood-hashemian-2016
     resource: "https://doi.org/10.5539/elt.v9n1p221"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Young upper-beginner EFL learners taught via storytelling scored significantly higher on a vocabulary posttest than control-group peers (t = 5.56, df = 28, p = 0.00). [→ Farzaneh Kalantari & Mahmood Hashemian 2016](#farzaneh-kalantari-mahmood-hashemian-2016)

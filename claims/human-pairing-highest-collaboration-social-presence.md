@@ -32,8 +32,8 @@ sources:
 # Students in human–human pairs reported more collaboration and social presence than students working with an AI partner or alone
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
-> **Currency** · newest study 2025 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 2 studies · 2 causal `r2` · `q2`–`q3` · `i1` small · n=20 computer science students in 10 pairs
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i1` Human–human pairs rated collaborative learning (d = 0.30) and social presence (d = 0.43) higher than AI-assisted students did, and students working alone gave the lowest ratings on both. [→ Fan 2025](#fan-2025)

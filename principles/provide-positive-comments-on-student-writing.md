@@ -18,7 +18,7 @@ sources:
 # Provide positive comments alongside constructive criticism when responding to student writing
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 22 claims (6 for, 11 mixed, 5 against) · 26 studies (7 causal, 7 review, 4 quant-synthesis, 4 associational, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 6 of 26 report an effect size · 15 claims rest on one study
+> **Evidence** · 22 claims (5 for, 12 mixed, 5 against) · 26 studies (7 causal, 7 review, 4 quant-synthesis, 4 associational, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 6 of 26 report an effect size · 15 claims rest on one study
 
 ## Conditional relationship
 

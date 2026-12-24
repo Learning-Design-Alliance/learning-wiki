@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions"
-description: "A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions"
+title: "Roughly 50 hours of professional development in a specific area is often recommended, but the studies read here do not show that 50 hours is a threshold"
+description: "Roughly 50 hours of professional development in a specific area is often recommended, but the studies read here do not show that 50 hours is a threshold"
 id: fifty-hours-content-specific-pd
 status: review
 generated:
@@ -47,7 +47,7 @@ sources:
     rigour: 2
 ---
 
-# A practitioner review cites the suggestion that professional development needs roughly 50 hours in a specific area to affect teaching and learning, and favours long-term, content-specific support over one-shot sessions
+# Roughly 50 hours of professional development in a specific area is often recommended, but the studies read here do not show that 50 hours is a threshold
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 quant-synthesis `r2`, 1 causal `r2`, 1 review `r3` · `q2`–`q3` · `i0` negligible

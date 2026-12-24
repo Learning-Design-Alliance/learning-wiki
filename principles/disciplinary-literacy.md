@@ -19,7 +19,7 @@ sources:
 # Disciplinary Literacy
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 21 claims (12 for, 9 mixed) · 36 studies (16 causal, 7 review, 5 theoretical, 4 quant-synthesis, 2 qualitative, 2 design), `q1`–`q4` · 8 of 36 report an effect size · 14 claims rest on one study
 
 ## Conditional relationship
 

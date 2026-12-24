@@ -9,7 +9,6 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: sven-scheu-2026
     resource: "https://doi.org/10.1186/s41239-026-00589-7"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` With all four app versions combined, self-reported use of cognitive (p < 0.001), metacognitive (p < 0.001) and external-resource strategies (p = 0.042) was higher at the 12-week follow-up than before the study; internal-resource strategies did not change significantly (p = 0.659), and no scale had changed significantly right after the three weeks. [→ Sven Scheu 2026](#sven-scheu-2026)

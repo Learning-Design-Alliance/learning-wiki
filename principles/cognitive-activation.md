@@ -30,7 +30,7 @@ sources:
 # Cognitive Activation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 44 claims (26 for, 16 mixed, 2 against) · 51 studies (25 causal, 6 qualitative, 5 review, 5 theoretical, 4 quant-synthesis, 4 associational, 2 design), `q1`–`q4` · 11 of 51 report an effect size · 38 claims rest on one study
+> **Evidence** · 44 claims (26 for, 16 mixed, 2 against) · 59 studies (33 causal, 6 qualitative, 5 review, 5 theoretical, 4 quant-synthesis, 4 associational, 2 design), `q1`–`q4` · 16 of 59 report an effect size · 32 claims rest on one study
 
 ## Conditional relationship
 

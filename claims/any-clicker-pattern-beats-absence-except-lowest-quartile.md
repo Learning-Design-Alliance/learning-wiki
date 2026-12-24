@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 2 associational `r2` · `q2`–`q3` · n=417 general chemistry students, 44 matched exam questions
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students with any clicker vote pattern scored significantly higher on exam questions than absent students, with correct-correct students scoring highest. [→ Dana L. Kirkwood-Watts 2022](#dana-l-kirkwood-watts-2022)

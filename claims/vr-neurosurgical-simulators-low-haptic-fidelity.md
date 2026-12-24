@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-13
 recheck_by: 2025
 sources:
   - id: chawla-shreya-2022
@@ -34,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r3` · `q2`–`q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-13 (automated, 2 of 2 entries) · not reviewed by a person · **overdue for a recheck since 2025**: tool and model accuracy changes quickly
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2025**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q3 i?` The review concludes that participants in all six VR studies reported low haptic fidelity despite favourable visual realism ratings, although its own results table shows good haptic ratings for drilling bone in one phantom-based system. [→ Chawla Shreya 2022](#chawla-shreya-2022)

@@ -9,7 +9,6 @@ generated:
   at: 2026-11-19
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-22
 sources:
   - id: barbosa-2022
     resource: "https://doi.org/10.1016/j.actaastro.2022.09.008"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Three students independently prepared and conducted a public observing session, operating the eVscope and helping audience members install and use the app. [→ Barbosa 2022](#barbosa-2022)

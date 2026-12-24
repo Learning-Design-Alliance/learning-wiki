@@ -9,7 +9,6 @@ generated:
   at: 2026-11-05
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-06
 sources:
   - id: sánchez-poveda-d-2026
     resource: "https://doi.org/10.2196/77702"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Two days after training, success in locating nerves with ultrasound did not differ significantly between simulator training and a lecture with audiovisual materials (interscalene approach: 14 of 17 against 17 of 17, P=.07). [→ Sánchez-Poveda D 2026](#sanchez-poveda-d-2026)

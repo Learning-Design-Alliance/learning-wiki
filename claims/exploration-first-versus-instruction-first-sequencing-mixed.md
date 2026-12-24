@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r2`–`r3` · `q1`–`q2`
-> **Currency** · newest study 2022 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` A meta-analysis found exploration followed by direct explicit instruction works only if the subsequent instruction directly explains the solutions; other studies support instruction-first, arguing exploration first overloads working memory. [→ Lin Zhang 2022](#lin-zhang-2022)

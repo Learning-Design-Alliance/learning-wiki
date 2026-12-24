@@ -8,7 +8,6 @@ generated:
 id: emotion-labeling-improves-regulation
 evidence_strength: weak
 newest_evidence: 2012
-source_checked: 2026-12-04
 sources:
   - id: kircanski-et-al-2012
     resource: "https://doi.org/10.1177/0956797612443830"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium · n=88 (22 per group)
-> **Currency** · newest study 2012 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 Tested with spider-fearful adults facing a live tarantula, not with learners during study.
 

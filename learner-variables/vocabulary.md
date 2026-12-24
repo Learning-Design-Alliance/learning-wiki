@@ -13,7 +13,7 @@ generated:
 # Vocabulary
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 269 claims (191 show a difference, 40 mixed, 38 no difference) · 193 studies (125 causal, 34 associational, 16 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 58 of 193 report an effect size · 258 claims rest on one study
+> **Evidence** · 269 claims (191 show a difference, 40 mixed, 38 no difference) · 193 studies (125 causal, 34 associational, 16 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 61 of 193 report an effect size · 258 claims rest on one study
 
 ## Description
 Vocabulary is the store of words a learner understands (receptive vocabulary) and uses (expressive or productive vocabulary), together with the strategies they use to work out unfamiliar words. It is measured with picture-vocabulary tests, in which a learner picks the picture matching a spoken word, with language samples that count the number and variety of words used, and, for older students, with measures of academic language features in writing.

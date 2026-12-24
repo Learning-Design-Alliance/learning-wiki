@@ -31,7 +31,7 @@ sources:
 # Phonics
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · no claims cited
+> **Evidence** · 39 claims (24 for, 9 mixed, 6 against) · 57 studies (17 causal, 15 quant-synthesis, 13 review, 6 theoretical, 5 associational, 1 qualitative), `q1`–`q4` · 17 of 57 report an effect size · 27 claims rest on one study
 
 ## Conditional relationship
 

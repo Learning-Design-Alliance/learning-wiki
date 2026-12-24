@@ -29,7 +29,7 @@ grain_size: unit
 # Problem-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 6 claims (4 for, 2 mixed) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 205 claims (100 for, 90 mixed, 15 against) · 150 studies (69 causal, 40 quant-synthesis, 12 review, 8 qualitative, 8 theoretical, 7 associational, 6 design), `q1`–`q4` · 42 of 150 report an effect size · 184 claims rest on one study
 
 ## Description and scope
 

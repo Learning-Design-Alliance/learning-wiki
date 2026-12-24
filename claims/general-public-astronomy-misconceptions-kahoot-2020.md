@@ -9,7 +9,6 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-12-22
 recheck_by: 2028
 sources:
   - id: postiglione-a-2023
@@ -42,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · design `r2` · `q1`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person · recheck by 2028: baselines and conditions change
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person · recheck by 2028: baselines and conditions change
 
 ## Subclaims
 `q1 i?` Among the European Researchers' Night 2020 live-broadcast participants who answered the Kahoot! question (about 40 of 70 viewers entered the game), 23% showed the common misconception that in summer the Sun is closer to Earth. [→ Postiglione A. 2023](#postiglione-a-2023)

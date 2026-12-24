@@ -47,7 +47,7 @@ sources:
 # Game-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 162 claims (98 for, 60 mixed, 4 against) · 130 studies (72 causal, 21 quant-synthesis, 19 review, 9 design, 5 theoretical, 3 associational, 1 qualitative), `q1`–`q4` · 43 of 130 report an effect size · 152 claims rest on one study
 
 ## Conditional relationship
 

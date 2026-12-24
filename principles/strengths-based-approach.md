@@ -43,7 +43,7 @@ sources:
 # Strengths-based Approach
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 27 claims (16 for, 9 mixed, 2 against) · 34 studies (10 review, 7 qualitative, 6 causal, 4 theoretical, 3 associational, 2 quant-synthesis, 2 design), `q1`–`q4` · 2 of 34 report an effect size · 19 claims rest on one study
 
 ## Conditional relationship
 

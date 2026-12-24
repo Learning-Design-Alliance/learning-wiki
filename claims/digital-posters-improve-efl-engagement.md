@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-22
 sources:
   - id: samah-zakareya-ahmad-2019
     resource: "https://doi.org/10.5539/jel.v8n4p169"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Third-year EFL students who created digital posters scored significantly higher on a self-report engagement questionnaire at posttest than controls (U = 57.00, p < 0.05). [→ Samah Zakareya Ahmad 2019](#samah-zakareya-ahmad-2019)

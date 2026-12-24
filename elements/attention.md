@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 35 claims (21 for, 11 mixed, 3 against) · 48 studies (22 causal, 12 review, 7 quant-synthesis, 3 associational, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 12 of 48 report an effect size · 26 claims rest on one study
+> **Evidence** · 35 claims (21 for, 11 mixed, 3 against) · 48 studies (22 causal, 12 review, 7 quant-synthesis, 3 associational, 2 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 13 of 48 report an effect size · 26 claims rest on one study
 
 ## Description
 Attention is the gateway to learning: information that is not attended to is not encoded, regardless of its quality or presentation. As an instructional element, "attention" refers to the deliberate design moves — signaling, salience, segmentation, and distraction management — that direct learners' limited attentional resources toward the content and interactions that matter.

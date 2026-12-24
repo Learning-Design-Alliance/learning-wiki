@@ -9,7 +9,6 @@ generated:
   at: 2026-09-27
 evidence_strength: weak
 newest_evidence: 2012
-source_checked: 2026-12-06
 sources:
   - id: zeinab-moradi-khazaei-2012
     resource: "https://doi.org/10.5539/elt.v5n11p181"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2012 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Willingness to communicate, measured as talk time and turns of talk, was highest in the class of 5 (means 15.37 and 146), lower in the class of 10 (8.06 and 81) and lowest in the class of 15 (5.37 and 51); the difference between the two larger classes was not significant. [→ Zeinab Moradi Khazaei 2012](#zeinab-moradi-khazaei-2012)

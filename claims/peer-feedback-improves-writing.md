@@ -1,6 +1,6 @@
 ---
 type: claim
-title: "In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies"
+title: "Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results"
 status: review
 generated:
   by: claude/unspecified
@@ -48,7 +48,7 @@ sources:
     rigour: 1
 ---
 
-# In higher education, peer feedback improves writing more than no feedback or self-assessment, on evidence from only a few controlled studies
+# Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 3 causal `r1`–`r2`, 1 quant-synthesis `r?` · `q2`–`q4` · `i3` large

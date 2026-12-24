@@ -13,7 +13,7 @@ generated:
 # Composition Projects Multimodal
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 5 studies (2 quant-synthesis, 2 review, 1 causal), `q2`–`q4` · 2 of 5 report an effect size · 1 claim rests on one study
+> **Evidence** · 10 claims (8 for, 2 against) · 31 studies (12 causal, 11 quant-synthesis, 4 review, 3 theoretical, 1 associational), `q1`–`q4` · 13 of 31 report an effect size
 
 ## Description
 Multimodal composition projects ask learners to produce original artifacts that deliberately combine modes of meaning — writing, visuals, audio, video, gesture, and spatial layout — rather than text alone. Learners plan, draft, and revise across modes, making rhetorical decisions about which mode best serves their purpose and audience. The composition process, not just the artifact, is the site of learning.

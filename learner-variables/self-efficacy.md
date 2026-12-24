@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 446 claims (338 show a difference, 64 mixed, 44 no difference) · 349 studies (128 causal, 105 associational, 40 review, 29 qualitative, 23 design, 14 quant-synthesis, 9 theoretical), `q1`–`q4` · 75 of 349 report an effect size · 440 claims rest on one study
+> **Evidence** · 446 claims (338 show a difference, 64 mixed, 44 no difference) · 349 studies (127 causal, 105 associational, 40 review, 30 qualitative, 23 design, 14 quant-synthesis, 9 theoretical), `q1`–`q4` · 75 of 349 report an effect size · 440 claims rest on one study
 
 ## Description
 Self-efficacy is Bandura's term for task-specific confidence: how sure a learner is that they can do what a task requires. It is measured with self-report scales tied to a domain (mathematics self-efficacy, writing self-efficacy, computer self-efficacy). It predicts effort, persistence and achievement, it moderates some instructional effects, and it is itself an outcome that instruction can raise, chiefly through experiences of success, seeing similar others succeed, and specific feedback. It is narrower than [motivation](motivation.md) and distinct from general self-esteem.

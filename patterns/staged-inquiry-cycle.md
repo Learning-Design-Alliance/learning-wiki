@@ -14,7 +14,7 @@ grain_size: lesson
 # Staged Inquiry Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 28 claims (12 for, 16 mixed) · 27 studies (9 causal, 6 review, 6 qualitative, 3 design, 2 associational, 1 quant-synthesis), `q1`–`q4` · 2 of 27 report an effect size · 24 claims rest on one study
+> **Evidence** · 27 claims (11 for, 16 mixed) · 26 studies (9 causal, 6 qualitative, 5 review, 3 design, 2 associational, 1 quant-synthesis), `q1`–`q4` · 2 of 26 report an effect size · 23 claims rest on one study
 
 ## Description and scope
 

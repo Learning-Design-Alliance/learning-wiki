@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-22
 sources:
   - id: al-masri-2019
     resource: "https://doi.org/10.5539/ies.v12n2p82"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Posttest differences favored the experimental group on fluency (T = 3.816), flexibility (T = 3.892) and originality (T = 3.943), each significant at 0.01. [→ Al Masri 2019](#al-masri-2019)

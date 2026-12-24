@@ -13,7 +13,7 @@ generated:
 # Collaboration
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 253 claims (192 show a difference, 39 mixed, 22 no difference) · 222 studies (90 causal, 34 review, 28 qualitative, 25 associational, 23 design, 13 quant-synthesis, 9 theoretical), `q1`–`q3` · 26 of 222 report an effect size · 250 claims rest on one study
+> **Evidence** · 251 claims (190 show a difference, 39 mixed, 22 no difference) · 220 studies (90 causal, 33 review, 28 qualitative, 24 associational, 23 design, 13 quant-synthesis, 9 theoretical), `q1`–`q4` · 26 of 220 report an effect size · 248 claims rest on one study
 
 ## Description
 Collaboration is the ability to work with a diverse group toward a common goal: putting forward one's own ideas, listening to others' thoughts and needs, being flexible and compromising, and sharing responsibility for the result. It is measured in several ways, including observation, self-report, rating scales, standardised measures and performance tasks.

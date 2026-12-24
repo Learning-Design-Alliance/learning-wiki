@@ -29,7 +29,7 @@ grain_size: lesson
 # Anchored Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 4 claims (1 for, 3 mixed) · 8 studies (3 causal, 2 review, 1 quant-synthesis, 1 qualitative, 1 theoretical), `q2`–`q4` · 0 of 8 report an effect size · 3 claims rest on one study
+> **Evidence** · 19 claims (7 for, 11 mixed, 1 against) · 47 studies (24 causal, 10 quant-synthesis, 6 review, 3 qualitative, 2 theoretical, 1 associational, 1 design), `q1`–`q4` · 15 of 47 report an effect size · 9 claims rest on one study
 
 ## Description and scope
 

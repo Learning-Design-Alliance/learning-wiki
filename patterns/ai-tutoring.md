@@ -14,7 +14,7 @@ grain_size: course
 # AI Tutoring
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 465 claims (214 for, 194 mixed, 57 against) · 350 studies (160 causal, 61 review, 42 design, 27 theoretical, 23 quant-synthesis, 20 associational, 17 qualitative), `q1`–`q4` · 83 of 350 report an effect size · 438 claims rest on one study
+> **Evidence** · 459 claims (209 for, 194 mixed, 56 against) · 346 studies (158 causal, 59 review, 42 design, 27 theoretical, 23 quant-synthesis, 20 associational, 17 qualitative), `q1`–`q4` · 85 of 346 report an effect size · 432 claims rest on one study
 
 ## Description and scope
 
