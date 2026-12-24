@@ -48,7 +48,7 @@ Findings section on republic-related metaconceptual processes: interview exchang
 - [Metaconceptual teaching activities shifted all four 7th-grade participants from alternative conceptions to scientifically accurate understanding of the republic](metaconceptual-teaching-republic-conceptual-change.md) — related
 - [After metaconceptual activities, participants differentiated the republic as a form of government from democracy as its method of implementation](post-teaching-republic-democracy-differentiation.md) — related
 - [Participants' pre-teaching conceptions of the republic conflated it with democracy or associated it with Atatürk](pre-teaching-republic-alternative-conceptions.md) — related
-- [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — related
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — related
 - [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — a broader claim this one bears on
 - [A gallery feedback activity significantly improved participants' course projects](gallery-poster-feedback-improved-projects.md) — related
 - [The Five Design-Sheet method helped students explore alternative ideas and articulate them clearly](fds-explores-alternative-ideas-clearly.md) — related

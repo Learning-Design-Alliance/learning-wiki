@@ -5,8 +5,8 @@ description: Descriptively, monitoring interventions with teacher feedback on en
 id: teacher-feedback-and-revision-descriptive-advantage
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-22
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2023
 source_checked: 2026-12-10
@@ -29,6 +29,8 @@ sources:
 
 ## Subclaims
 `q3 i?` On a descriptive level, interventions including teacher feedback on self-monitoring entries and allowing direct revision of work showed higher effects. [→ Dignath 2023](#dignath-2023)
+`q3 i3` In a randomised study of 52 athletes, individual feedback on training journals raised self-reported self-regulation more than journals without feedback (d = 0.99). [→ Seok et al. 2026](#seok-et-al-2026)
+`q3 i?` In a randomised study of sixty learners of English, reflective journals with teacher feedback led to higher self-efficacy than journals without feedback, and to about the same as journals with peer feedback. [→ Baleghizadeh & Mortazavi 2014](#baleghizadeh-mortazavi-2014)
 
 ## Evidence
 
@@ -42,8 +44,34 @@ Descriptive moderator finding from the meta-analysis of 32 interventions reporte
 
 > "On a descriptive level, higher effects were found in favor of monitoring interventions that included teacher feedback on self-monitoring entries and allowed learners to directly revise their work based on this feedback."
 
+### Seok et al. 2026
+
+Seok, R., Park, S.-U., & Kwak, J.-H. (2026). Effect of feedback-enhanced reflective journaling on self-regulation and perceived performance among Taekwondo athletes. *BMC Psychology, 14*(1), 855. [https://doi.org/10.1186/s40359-026-04575-6](https://doi.org/10.1186/s40359-026-04575-6)
+
+`q3 · randomised experiment` · `i3 · large effect on self-reported self-regulation, d = 0.99` · `n=52 Taekwondo athletes` · `causal · r2`
+
+Fifty-two Taekwondo athletes from one team were randomly assigned to keep a structured training journal for 16 weeks with or without individual written feedback from a researcher. Afterwards the group with feedback reported more self-regulation (M = 4.214 against 3.764, Cohen's d = 0.99). The learners were athletes, the feedback came from a researcher and not a teacher, and the outcome was a questionnaire, not achievement. Revising work after feedback was not tested.
+
+> "The analysis revealed a statistically significant difference in self-regulation (t = 3.602, p < 0.01), with the experimental group (mean [M] = 4.214, standard deviation [SD] = 0.598) scoring higher than the control group (M = 3.764, SD = 0.221)."
+
+### Baleghizadeh & Mortazavi 2014
+
+Baleghizadeh, S., & Mortazavi, M. (2014). The impact of different types of journaling techniques on EFL learners’ self-efficacy. *PROFILE Issues in Teachers' Professional Development, 16*(1), 77–88. [https://doi.org/10.15446/profile.v16n1.37184](https://doi.org/10.15446/profile.v16n1.37184)
+
+`q3 · randomised experiment with four groups` · `i? · no effect size reported` · `n=sixty upper-intermediate learners of English` · `causal · r2`
+
+Sixty Iranian learners of English were randomly assigned to keep a reflective journal with teacher feedback, with peer feedback or with no feedback, or to keep no journal. General self-efficacy was measured by questionnaire at the end. The teacher-feedback group scored highest (M = 70.80) and was significantly above the group whose journals got no feedback; it did not differ from the peer-feedback group. The outcome is belief in one's own ability, not achievement or strategy use, and revision was not tested.
+
+> "In fact, the students in the TFC (M = 70.80) outperformed the students in the other groups on the posttest. However, the mean difference between the students in the TFC and PFC was not detected as significant"
+
 ## Discussion
 
+The pattern in Dignath et al. (2023) compares different studies and was not significant as a moderator. Two randomised studies compared journals with and without feedback directly, and both favoured feedback. They measured self-reported self-regulation in athletes and self-efficacy in language learners, not achievement, so they support the feedback half of the pattern only for how learners see themselves. In one of them feedback from peers did about as well as feedback from the teacher. No study found here tests whether being allowed to revise adds anything. Another study on this question was found but could not be read in full, so it is not weighed here: Pieper et al. (2020).
 
 ## Related Claims
 - [In a case analysis, probing instructor feedback with required revise-and-resubmit moved one teacher candidate toward citing student evidence, though his progress was not linear and another candidate improved on some criteria but not others](probing-feedback-revise-resubmit-evidence.md) — related
+- [Feedback-enhanced reflective journaling produced higher post-test self-reported self-regulation than reflective journaling alone among Taekwondo athletes](feedback-enhanced-journaling-self-regulation-taekwondo.md) — narrower: the same study as Seok et al. 2026
+- [Teacher-feedback collaborative journaling produced the highest posttest self-efficacy, significantly outperforming no-feedback and no-journal conditions](teacher-feedback-journaling-highest-self-efficacy.md) — narrower: the same study as Baleghizadeh and Mortazavi 2014
+- [In a randomized trial of SRL interventions in an online mathematics preparation course, group and time interacted significantly on SRL knowledge, self-efficacy and the SRL overall score, with Group TDP (training + diary + peer feedback) showing the most prominent gains](srl-web-training-peer-feedback-group-by-time-interaction-online-math-prep.md) — neighbouring design: diary with training and peer feedback
+- [Keeping a structured learning diary without further intervention did not improve university students' self-regulation](learning-diary-alone-no-self-regulation-gain.md) — what a diary does without feedback
+- [Monitoring tools show low effects on self-regulated learning (d = 0.19)](monitoring-tools-srl-d019.md) — the average effect in the same meta-analysis

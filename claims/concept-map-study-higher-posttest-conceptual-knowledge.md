@@ -5,8 +5,8 @@ description: Studying model concept maps after worked/completion example pairs y
 id: concept-map-study-higher-posttest-conceptual-knowledge
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-11-09
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2015
 source_checked: 2026-12-22
@@ -38,6 +38,7 @@ sources:
 ## Subclaims
 `q3 i2` Post-test conceptual knowledge showed a significant medium condition effect favoring the model concept map study condition. [→ Dyer 2015](#dyer-2015)
 `q3 i?` Post-hoc comparisons confirmed the model concept map study condition outperformed both the self-explanation and concept map completion conditions on conceptual knowledge. [→ Dyer 2015 (2)](#dyer-2015-2)
+`q3 i?` Across STEM studies, maps supplied by teachers did not produce larger achievement gains than maps students built alone. [→ Wang et al. 2025](#wang-et-al-2025)
 
 ## Evidence
 
@@ -61,8 +62,19 @@ Tukey post-hoc HSD comparisons in the same randomized experiment. The model conc
 
 > "Conceptual knowledge on the post-test in the model concept map study condition was higher than in the self-explanation (Tukey HSD, P = .008) and concept map completion (P = .006) conditions (see Table 1)."
 
+### Wang et al. 2025
+
+Wang, X.-M., Wang, J.-L., Xu, S.-Y., & Xu, S.-J. (2025). Concept mapping in STEM education: a meta-analysis of its impact on students’ achievement (2004–2023). *International Journal of STEM Education, 12*(1), 30. [https://doi.org/10.1186/s40594-025-00554-2](https://doi.org/10.1186/s40594-025-00554-2)
+
+`q3 · meta-analysis; this contrast compares different studies, not randomised groups` · `i? · no effect size reported` · `n=37 effect sizes, of which 12 used teacher-made maps and 7 maps students made alone` · `quant-synthesis · r2`
+
+This meta-analysis compared teaching with and without concept maps in science, technology, engineering and mathematics, from primary school to university. Studies in which students built maps alone showed a larger average gain (g = 0.933, 7 effect sizes) than studies in which the teacher or researcher supplied the map (g = 0.653, 12 effect sizes), but how the map was made did not make a significant difference (Q = 3.635, p = 0.304). The outcome was general achievement, the maps did not follow worked examples, and the comparison is between studies, so it does not test the physiotherapy result directly. It gives no sign that supplied maps are better in general. Dyer et al. (2015) is not in its reference list, so the pool does not include the page's study.
+
+> "construction modes revealed no statistically significant differences (Q = 3.635, p = 0.304)."
+
 ## Discussion
 
+No independent study was found that compares studying a model map, completing a map and self-explaining after worked examples. The meta-analysis bears on one part only, in other subjects and with general achievement as the outcome: supplied maps were not better than maps students built alone, and the average leaned the other way without a significant difference. The physiotherapy result should be read as one immediate finding in one setting. A second study by the same team found the advantage over completing a map gone on its delayed test. Other studies on this question were found but could not be read in full, so they are not weighed here: Schroeder et al. (2017); Oni et al. (2023); Sunday et al. (2026).
 
 ## Related Claims
 - [Concept Map Study Lower Mental Effort Learning Phase](concept-map-study-lower-mental-effort-learning-phase.md)
@@ -71,3 +83,4 @@ Tukey post-hoc HSD comparisons in the same randomized experiment. The model conc
 - [Worked example study combined with concept map completion outperforms worked example study combined with concept map study on near and far transfer in physiotherapy students](concept-map-completion-beats-study-transfer.md) — related
 - [Learning condition affected conceptual knowledge differently for advanced and novice learners: advanced learners benefited from concept map study, novices showed no condition effect](prior-ability-by-condition-conceptual-knowledge.md) — reports the opposite
 - [Post-test mental effort correlates negatively with global post-test performance in all three integrative-activity conditions](mental-effort-posttest-negatively-correlated-performance.md) — related
+- [Concept mapping improves learning over most comparison conditions by a moderate average amount, but not over time-matched retrieval practice](concept-mapping-improves-learning.md) — broader; cites a meta-analysis in which building maps (g = 0.72) helped more than studying them (g = 0.43)

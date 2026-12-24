@@ -1,12 +1,12 @@
 ---
 type: claim
-title: "Teachers trained in mastery learning reported covering as much material as in prior years, contradicting the Robin Hood contention"
-description: "Teachers trained in mastery learning reported covering as much material as in prior years, contradicting the Robin Hood contention"
+title: "Teachers trained in mastery learning reported covering as much material as in prior years, though other studies found mastery classes took longer or spent more days on tests"
+description: "Teachers trained in mastery learning reported covering as much material as in prior years, though other studies found mastery classes took longer or spent more days on tests"
 id: mastery-learning-did-not-slow-pace-or-scope
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-02
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 1985
 sources:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Teachers trained in mastery learning reported covering as much material as in prior years, contradicting the Robin Hood contention
+# Teachers trained in mastery learning reported covering as much material as in prior years, though other studies found mastery classes took longer or spent more days on tests
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -28,6 +28,9 @@ sources:
 
 ## Subclaims
 `q2 i?` Teachers reported covering the same amount of material after training as in prior years, and neither pace nor presentation time was adversely affected. [→ Fitzpatrick 1985](#fitzpatrick-1985)
+`q2 i?` Mastery classes kept about the same pace per unit as team learning classes but gave far more of their days to tests. [→ Slavin & Karweit 1982](#slavin-karweit-1982)
+`q3 i?` In one classroom study within a review, mastery classes needed 25 days for units that conventional classes finished in 20 to 21. [→ Slavin 1987](#slavin-1987)
+`q3 i0` A mastery mathematics programme covered fewer topics by design, and pupils did no worse on the omitted topics after one year. [→ Jerrim & Vignoles 2016](#jerrim-vignoles-2016)
 
 ## Evidence
 
@@ -40,6 +43,36 @@ Fitzpatrick, Kathleen A. (1985). Group-Based Mastery Learning: A Robin Hood Appr
 Teacher self-reports at semester's end indicated the same amount of material was covered as in prior years. Combined with increased presentation time, the article concludes neither breadth nor depth of instruction was diminished after teachers applied mastery learning procedures.
 
 > "Since there was no difference in the amount ofmaterial covered before and after the training, it would appear thatthe teachers did not alter the scope of instruction to accommodate the learning-for-mastery process."
+
+### Slavin & Karweit 1982
+
+Slavin, R. E., & Karweit, N. L. (1982). Student teams and mastery learning: A factorial experiment in urban math nine classes. Johns Hopkins University. ERIC ED215904. [https://doi.org/10.1037/e454282004-001](https://doi.org/10.1037/e454282004-001)
+
+`q2 · teacher logs within a year-long randomised experiment` · `i? · no effect size reported` · `n=49 ninth-grade classes` · `causal · r1`
+
+Teachers of ninth-grade general mathematics in Philadelphia were randomly assigned to mastery learning, team learning, both, or teaching with quizzes only, all with the same book and free to set their own pace for a year. Where teachers kept logs, mastery classes took about as long per unit as team learning classes. They spent 46% of their days on tests, against 18% in classes without mastery learning, so less time was left for teaching. Mastery classes did no better on the standardized test or the course test. (Read in the version hosted by ERIC, ED215904.)
+
+> "the Mastery groups spent much more time taking tests than die the non-Mastery groUps (46% of their instructional days vs. only 18%"
+
+### Slavin 1987
+
+Slavin, R. E. (1987). Mastery learning reconsidered. *Review of Educational Research, 57*(2), 175-213. [https://doi.org/10.3102/00346543057002175](https://doi.org/10.3102/00346543057002175)
+
+`q3 · best-evidence synthesis of controlled studies lasting at least four weeks` · `i? · no effect size reported` · `n=1 study within the review` · `quant-synthesis · r2`
+
+This review describes one study in which classes were free to set their own pace. Seventeen seventh-grade classes studied the same five units. Mastery classes took 25 days and conventional classes 20 to 21, and mastery classes did no better on the final test or four weeks later. The review concludes that when class time is fixed, group-based mastery learning trades coverage for mastery. That conclusion is an argument from a few studies, since pace was rarely measured. It is a synthesis and does not include Fitzpatrick (1985), which it excluded because time on task was its only outcome measure. (Read in the version hosted by ERIC, ED294891.)
+
+> "As a result, the mastery learning classes took 25 days to complete the five units on "transportation and the environment" while control classes took only 20-21 days."
+
+### Jerrim & Vignoles 2016
+
+Jerrim, J., & Vignoles, A. (2016). The link between East Asian 'mastery' teaching methods and English children's mathematics skills. *Economics of Education Review, 50*, 29-44. [https://doi.org/10.1016/j.econedurev.2015.11.003](https://doi.org/10.1016/j.econedurev.2015.11.003)
+
+`q3 · two cluster randomised trials` · `i0 · negligible effects, -0.003 SD on uncovered topics and 0.100 SD on covered ones` · `n=90 primary and 50 secondary schools` · `causal · r2`
+
+Two trials randomly assigned English schools to Mathematics Mastery, a programme that covers fewer topics in more depth and moves the whole class on together, or to their usual teaching. In the secondary trial about 40 percent of the test covered topics left out of the programme's first-year curriculum. Programme pupils did as well as others on those questions (effect -0.003) and better on the topics the programme covered (effect 0.100). Coverage was narrower by design, but scores on the omitted topics did not fall within the year. The programme also changes how mathematics is represented and taught, so it is not a test of unit tests and corrections.
+
+> "the MM intervention did not have any impact upon children’s performance on questions that covered topics outside the MM curriculum, with the estimated treatment effect essentially being zero."
 
 ## Studies bearing on this claim
 
@@ -57,6 +90,7 @@ Teacher self-reports at semester's end indicated the same amount of material was
 
 ## Discussion
 
+The studies measured coverage in different ways: teacher reports in Fitzpatrick (1985), teacher logs in Slavin and Karweit (1982), days to finish the same units in the study Slavin (1987) describes, and test questions on omitted topics in Jerrim and Vignoles (2016). Pace per unit was not always slower, but the time for tests and correction came from somewhere. None of them measured coverage directly over several years.
 
 ## Related Claims
 - [School mobility, especially frequent within-year moves, slows instructional pacing in schools with many mobile students](student-mobility-slows-instructional-pacing.md) — related
@@ -64,3 +98,6 @@ Teacher self-reports at semester's end indicated the same amount of material was
 - [Trained teachers allocated about 20 percent of class time to the feedback-corrective/enrichment loop after staff development, having devoted virtually none before](training-increases-feedback-corrective-loop-time.md) — related
 - [Teachers viewed district pacing calendars and standardized assessments as impediments when they pressured rushing through material regardless of mastery](pacing-calendars-standardized-assessments-impediments.md) — related
 - [Seventh graders required to restudy missed quiz items reach higher chapter scores than classmates who are quizzed without feedback or restudy](mastery-learning-raises-chapter-achievement-sailing-seventh-grade.md) — related
+- [Group-paced mastery learning takes almost twice as much learning time as nonmastery learning of the same chapters](mastery-learning-almost-doubles-learning-time-four-chapters.md) — mastery took almost twice the learning time over a few chapters
+- [About 80% of students under mastery learning conditions reach the level attained by the top 20% under conventional conditions, at a cost of roughly 20% extra time and help](mastery-learning-80-percent-reach-top-20-percent-level-extra-time.md) — an estimate of the extra time needed
+- [Pupils made more progress on material covered by the programme, and no negative side-effects appeared on calculator questions despite calculator use being excluded from Year 7](maths-mastery-secondary-outcomes-covered-and-calculator.md) — the secondary trial reported by Jerrim and Vignoles, from its evaluation report

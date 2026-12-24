@@ -5,8 +5,8 @@ description: The learning benefit of increasing integration is substantially lar
 id: element-interactivity-moderates-contiguity-effect
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-13
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2006
 source_checked: 2026-10-14
@@ -29,6 +29,7 @@ sources:
 
 ## Subclaims
 `q3 i2` Meta-analytic moderation testing shows effects coded as high element interactivity materials (d = 0.78) significantly exceed those for low element interactivity materials (d = 0.28), zcontrast = 3.09, p = 0.002. [→ Ginns 2006](#ginns-2006)
+`q3 i1` For high school students learning complex numbers, integrated material helped later performance with low, not high, element interactivity tasks. [→ Guzmán & Zambrano 2024](#guzmán-zambrano-2024)
 
 ## Evidence
 
@@ -41,6 +42,16 @@ Ginns, P. (2006). Integrating information: A meta-analysis of the spatial contig
 Moderator analysis within the meta-analysis of 50 effects, using the article's dichotomous coding of element interactivity (43 high vs 7 low element interactivity studies). The article reports "zcontrast = 3.09, p = 0.002" for the high-versus-low contrast.
 
 > "The mean weighted effect size was significantly larger for effects coded as using high element interactivity materials ( d = 0.78, 95% confidence interval 0.69 – 0.87) than for low element interactivity materials (d = 0.28, 95% confidence interval –0.03 – 0.58), zcontrast = 3.09, p = 0.002."
+
+### Guzmán & Zambrano 2024
+
+Guzmán, J., & Zambrano R., J. (2024). Effects of Split-Attention and Task Complexity on Individual and Collaborative Learning. *Education Sciences, 14*(9), 1035. [https://doi.org/10.3390/educsci14091035](https://doi.org/10.3390/educsci14091035)
+
+`q3 · randomised classroom experiment` · `i1 · small effect of integration with low interactivity tasks at the delayed test, partial eta squared = 0.05` · `n=192 high school students, 64 alone and 128 in pairs` · `causal · r2`
+
+High school students in Ecuador (192, of whom 128 worked in pairs) studied complex numbers with integrated or separated materials. Practice tasks were partly worked (low element interactivity) or conventional problems (high). At a test 8 days later, integrated material helped with low interactivity tasks (M = 7.91 against 5.70, partial eta squared = 0.05) but made no reliable difference with high interactivity tasks (p = 0.52). The immediate test showed no main effect of format. Complexity was varied through the amount of worked guidance, which is not the same as varying the content.
+
+> "However, for high element interactivity, both types of material are equally effective ( p = 0.52)."
 
 ## Studies bearing on this claim
 
@@ -56,6 +67,8 @@ Moderator analysis within the meta-analysis of 50 effects, using the article's d
 <!-- synthesis:end -->
 
 ## Discussion
+
+The meta-analysis compared 43 effects from complex materials with only 7 from simple ones, across different studies. A later experiment that varied both factors at once found the reverse at a delayed test: integration helped with partly worked tasks and not with conventional problems (Guzmán & Zambrano 2024). It changed complexity through the amount of worked guidance and included students working in pairs, so it does not test complex against simple content as the meta-analysis does. The question remains open. Other studies on this question were found but could not be read in full, so they are not weighed here: Florax & Ploetzner (2010); Martin (2012).
 
 ## Related Claims
 
@@ -76,3 +89,4 @@ Moderator analysis within the meta-analysis of 50 effects, using the article's d
 - [Expertise produced large main effects on test scores and interacted with element interactivity, with the expertise advantage much larger for high element interactivity material](expertise-main-effect-and-element-interactivity-interaction.md) — related
 - [STC associative interactions occur across intervals of hours, extending the temporal contiguity needed for association well beyond the tens of milliseconds typical of Hebbian associativity](stc-associative-interactions-extend-temporal-contiguity.md) — related
 - [The expertise reversal effect extends beyond the redundancy principle to other cognitive-load design principles, with direction depending on the principle](expertise-reversal-generalizes-across-principles.md) — related
+- [Adherence to the Redundancy and Spatial Contiguity principles shows small negative effects on quiz performance in this physics seminar context](redundancy-spatial-contiguity-negative-effects.md) — following the contiguity principle went with worse answers in a physics seminar

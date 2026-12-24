@@ -4,7 +4,7 @@ title: Highlighting shows low utility for improving learning outcomes
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: highlighting-low-utility
 aliases: [highlighting-alone-is-ineffective, highlighting-alone-low-utility]
 evidence_strength: moderate
@@ -32,6 +32,7 @@ Highlighting and underlining text is one of the most widely used study strategie
 ## Subclaims
 
 `q3 i?` A narrative review of highlighting/underlining research across children, undergraduates and Air Force trainees rates the technique as having low utility for learning, with little benefit over simply reading and a possible cost to inference-making. [→ Dunlosky et al. 2013](#dunlosky-et-al-2013)
+`q3 i?` Among 115 adults learning by web search, a highlighting tool gave no gain on an immediate vocabulary test, but essays written with the highlights at hand covered subtopics in more depth. [→ Roy et al. 2021](#roy-et-al-2021)
 
 ## Evidence
 
@@ -42,6 +43,16 @@ Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2
 `q3 · narrative review of primary experiments` · `i? · no pooled effect size reported` · `n=multiple primary studies (narrative synthesis; individual samples span Air Force trainees, children and undergraduates)` · `review · r3`
 
 A monograph by five cognitive/educational psychologists reviewing the empirical literature on ten study techniques, evaluated for generality across learning conditions, student characteristics, materials and criterion tasks. For highlighting/underlining specifically, the review synthesizes primary experiments (e.g., Fowler & Barker, 1974; Peterson, 1992) spanning Air Force basic trainees, children, remedial and typical undergraduates, using texts on topics from aerodynamics to enzymes, with immediate and delayed (up to two months) tests. Most studies found no benefit of highlighting over simply reading; one study (Peterson, 1992) found underlining actively hurt performance on inference questions requiring connections across the text, while leaving factual recall unaffected. The authors conclude the technique's benefit depends heavily on highlighting quality and prior knowledge, and that as typically practiced it provides little gain.
+
+### Roy et al. 2021
+
+Roy, N., Torre, M. V., Gadiraju, U., Maxwell, D., & Hauff, C. (2021). Note the Highlight: Incorporating Active Reading Tools in a Search as Learning Environment. *Proceedings of the 2021 Conference on Human Information Interaction and Retrieval*, 229–238. [https://doi.org/10.1145/3406522.3446025](https://doi.org/10.1145/3406522.3446025)
+
+`q3 · randomised experiment` · `i? · no effect size reported` · `n=115 adults recruited online` · `causal · r2`
+
+115 adults recruited online searched the web for at least 20 minutes to learn about one of two science topics. They were randomly given a search page with a highlighting tool, a note-taking tool, both, or neither. Straight afterwards, gains on a ten-term vocabulary test did not differ between the four conditions. Essays by the highlighting group covered subtopics in more depth than those of the group with neither tool (1.64 against 1.22 on a 0 to 3 scale, p < 0.05), but the number of facts did not differ reliably, and having both tools gave no reliable gain over having neither. Learners could reopen their saved highlights while writing, so the essay result shows help with using sources and not better memory; the task was web search, not study of one text.
+
+> "However, participants having access to the highlighting tool only (HIGH) covered significantly more subtopics (34%) in their critical task essays compared to the control group (CONTROL)."
 
 ## Discussion
 
@@ -71,6 +82,8 @@ A monograph by five cognitive/educational psychologists reviewing the empirical 
 
 **Open questions.** Comparative evidence on highlighting versus alternative rereading strategies, and on whether highlighting quality (selectivity) predicts outcomes, still needs to be added to this page's evidence base.
 
+The later experiment recorded here (Roy et al. 2021) agrees with the review on recall: a highlighting tool gave no reliable vocabulary gain. It differs on essay writing, where learners could look back at their highlights and covered subtopics in more depth. That is a different task from the review's, web search with highlights open at the test, so it suggests a use for highlights as a record to work from and does not show that marking a text improves memory. Other studies on this question were found but could not be read in full, so they are not weighed here: Ponce et al. (2022); Masón et al. (2023); Yue et al. (2014).
+
 ## Related Claims
 
 - [Annotating improves learning.](annotating-improves-learning.md) — written annotation adds the generative processing that highlighting lacks
@@ -79,8 +92,8 @@ A monograph by five cognitive/educational psychologists reviewing the empirical 
 - [Cognitive overload degrades learning.](cognitive-overload-degrades-learning.md) — low-effort strategies fail because they do not engage the resources needed for durable encoding
 - [Headings and highlight strategy](../strategies/headings-and-highlight-strategy-variant.md) — a structured use of highlighting embedded in a larger strategy.
 - [Von Restorff effect — text marking](../theories/von-restorff-effect-text-marking.md) — why salient, distinctive marks capture attention but do not guarantee encoding.
-- [In one experiment, students who generated their own underlining did not score significantly higher on tests than students given experimenter-generated underlining](experimenter-underlining-effective-as-student-underlining.md) — related
-- [Relevancy of emphasized text directs attention and influences test performance](relevancy-of-emphasis-directs-attention.md) — related
+- [Evidence on whether underlining a text yourself beats reading a pre-underlined one is mixed: one college experiment found no significant difference, and one high school study found an advantage on an immediate test only](experimenter-underlining-effective-as-student-underlining.md) — related
+- [Test scores follow whether relevant or irrelevant text is underlined, though in one of two experiments irrelevant underlining hurt only when students did it themselves](relevancy-of-emphasis-directs-attention.md) — related
 - [Prior knowledge is not significantly related to test performance in this sample](prior-knowledge-not-related-to-performance.md) — related
 - [Summarization, highlighting, the keyword mnemonic, imagery for text, and rereading receive low utility assessments](five-techniques-low-utility.md) — a broader claim this one bears on
 - [Practice testing and distributed practice receive high utility assessments because their benefits generalize widely across learners, tasks, and educational contexts](practice-testing-distributed-practice-high-utility.md) — related

@@ -35,7 +35,7 @@ The crosswalk is normally the *first* analysis step where it applies, because it
 - **A place to store the codes** that survives content editing: frontmatter, a mapping table, an item bank field. Codes kept only in a planning spreadsheet are gone within a year
 
 #### Constraints
-- **Coverage checklisting.** The characteristic failure: every statement is mapped to something, the table is complete and green, and nothing is taught to depth. A crosswalk certifies that a topic was addressed, never that it was learned — [Mastery Learning Improves Outcomes](../claims/mastery-learning-improves-outcomes.md) [~M] is the standard the table cannot speak to
+- **Coverage checklisting.** The characteristic failure: every statement is mapped to something, the table is complete and green, and nothing is taught to depth. A crosswalk certifies that a topic was addressed, never that it was learned — [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [~M] is the standard the table cannot speak to
 - **Breadth pressure.** A large framework mapped exhaustively onto a fixed number of weeks produces a course that touches everything briefly, which is a reliable route to [Cognitive Overload Degrades Learning](../claims/cognitive-overload-degrades-learning.md) [-M]
 - **Double counting.** One activity mapped against six codes looks like six-fold coverage and is one activity; count evidence, not mappings
 - **Granularity mismatch is the norm, not the exception.** Framework statements are written at wildly different grains — one is a semester, its neighbour is a definition. Forcing one-to-one correspondence distorts the design

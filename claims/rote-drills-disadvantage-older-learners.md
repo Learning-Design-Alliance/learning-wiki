@@ -52,7 +52,7 @@ In its classroom practices section, the digest states that oral drills and memor
 
 - [Learning ability does not decline with age in healthy older adults](learning-ability-does-not-decline-with-age.md) — the general claim this finding bears on, with the studies behind it
 - [Federally-funded adult ESL programs and citizenship classes largely exclude older beginner immigrants because instruction is designed for workforce-bound younger adults](older-beginners-excluded-from-standard-adl-esl.md) — related
-- [Redundant on-screen text impairs learning when it competes with a visualization, though written text duplicating narration alone can help](redundancy-principle.md) — related
+- [Redundant on-screen text can impair learning when it competes with a visualization, though written text duplicating narration alone can help](redundancy-principle.md) — related
 - [No evidence found that particular student groups are disadvantaged in oral versus written assessments](no-group-disadvantage-oral-assessments.md) — related
 - [Older-arriving ESL learners transfer L1 knowledge efficiently, but learning slows once they outgrow their L1](l1-transfer-efficient-until-outgrown.md) — related
 - [Design studies found that timing adults' oral reading led them to sacrifice accuracy for speed, motivating untimed repeated reading practice in the curriculum](timed-reading-adults-sacrifice-accuracy.md) — related

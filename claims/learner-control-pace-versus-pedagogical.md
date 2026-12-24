@@ -49,4 +49,4 @@ The review reports that several meta-analyses (Brown et al., 2016; Kraiger & Jer
 - [AI-supported adaptive systems are reported to enhance adult learner engagement, motivation, and outcomes when aligned with learner goals and prior knowledge](ai-adaptive-systems-enhance-adult-engagement.md) — related
 - [The educational value of GAI is contingent on pedagogical integration, not on the technology itself](gai-value-contingent-on-pedagogical-integration.md) — related
 - [Cognitive Load Management](cognitive-load-management.md) — related
-- [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) — related
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — related

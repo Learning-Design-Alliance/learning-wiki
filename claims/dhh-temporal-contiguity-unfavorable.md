@@ -53,7 +53,7 @@ Some respondents suggested that the simultaneous timing of events across visual,
 - [A narrative review cites one study in which simultaneous notes, worked example and explanation aided understanding, and another in which temporally contiguous instruction lowered perceived cognitive load](temporal-contiguity-lower-cognitive-load.md) — reports the opposite
 - [Split Attention Effect Degrades Learning](split-attention-effect-degrades-learning.md) — related
 - [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](redundancy-hurts-learning.md) — related
-- [Redundant on-screen text impairs learning when it competes with a visualization, though written text duplicating narration alone can help](redundancy-principle.md) — related
+- [Redundant on-screen text can impair learning when it competes with a visualization, though written text duplicating narration alone can help](redundancy-principle.md) — related
 - [Contiguity effects show no statistically reliable difference between static and dynamic presentation of visual information](static-dynamic-presentation-no-moderation.md) — related
 - [Temporal cueing of event boundaries, such as adding key frames to dynamic visualizations, improves posttest performance](temporal-cueing-event-boundaries-improves-learning.md) — related
 - [No temporal-contiguity advantage for narration groups on recall or transfer, but sequential text beat simultaneous text on matching (Experiment 2)](temporal-contiguity-effects-exp2.md) — reports the opposite

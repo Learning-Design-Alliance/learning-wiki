@@ -92,7 +92,7 @@ A meta-analysis of 50 controlled evaluations of intelligent computer tutoring sy
 | [Kaşarcı İsmail 2026](https://doi.org/10.3390/bs16071050) | q2 · review · r3 | i? | [In one quasi-experimental VR shooting study (n = 50), reported in a review, rule-based dyn](dda-adaptation-direction-determines-outcomes.md) (qualifies) |
 | [engagement-1](https://doi.org/10.48550/arxiv.2605.17857) | q2 · qualitative · r? | i? | [Two K-12 beginners said an AI programming tutor kept them engaged because it adapted to their pace and prior knowledge](ai-tutor-pace-adaptation-strengthened-engagement.md) (qualifies) |
 | [Chai Rui 2026](https://doi.org/10.1038/s41598-026-51608-6) | q3 · causal · r? | i3 | [Over eight weeks, university learners receiving reinforcement learning-optimized oral prac](rl-sequencing-beats-fixed-oral-curriculum.md) (supports) |
-| [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i2 · medium effect, mean ES = 0.52 SD (SE 0.033) across 103 studies of examination performance | [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) (supports) |
+| [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i2 · medium effect, mean ES = 0.52 SD (SE 0.033) across 103 studies of examination performance | [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) (supports) |
 | [Pane et al. 2017](https://doi.org/10.7249/rr2042) | q2 · causal · r2 | i0 · negligible-to-small, overall effect size 0.09 SD (math, sig.) / 0.07 SD (reading, n.s.) | [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) (qualifies) |
 <!-- synthesis:end -->
 
@@ -122,7 +122,7 @@ A meta-analysis of 50 controlled evaluations of intelligent computer tutoring sy
 - [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — related
 - [Scaffolding improves learning](scaffolding-improves-learning.md) — related
 - [The survey reports, citing Long and Aleven, that students who used DragonBox enjoyed the experience more, while students who used the Lynnette intelligent tutoring system performed significantly better on the test.](intelligent-tutor-lynnette-outperformed-dragonbox-on-test.md) — related
-- [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) — related
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — related
 - [The measured advantage of computer-based instruction over conventional teaching shrinks when the same teacher teaches both versions](cbi-advantage-shrinks-same-teacher-comparisons.md) — related
 - [System compensation as implemented is not a satisfactory adaptive variable](system-compensation-unsatisfactory-adaptive-variable.md) — related
 - [An intelligent reading tutor used 20 minutes a day offered time efficiencies over conventional human tutoring of 30 or more minutes a day](intelligent-reading-tutor-time-efficiency-over-human-tutoring.md) — related

@@ -38,7 +38,7 @@ The authors found that their modules "primarily present information in a reading
 
 ## Claims
 
-- [In one 37-student classroom experiment, learning scores differ across media combinations in the direction Dual Coding Theory predicts](../claims/media-combinations-affect-recall-and-retention.md) [+W]
+- [Learners score higher when words come with pictures than with words alone, as Dual Coding Theory predicts, though one experiment found no gain for older adults](../claims/media-combinations-affect-recall-and-retention.md) [+W]
 
 ## Related Strategies
 

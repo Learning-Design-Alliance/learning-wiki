@@ -45,7 +45,7 @@ The article summarises psychology research within Cognitive Load Theory as repor
 
 
 ## Related Claims
-- [Redundant on-screen text impairs learning when it competes with a visualization, though written text duplicating narration alone can help](redundancy-principle.md) — related
+- [Redundant on-screen text can impair learning when it competes with a visualization, though written text duplicating narration alone can help](redundancy-principle.md) — related
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — possibly the same claim (merge candidate)
 - [Multimedia Principle Improves Learning](multimedia-principle-improves-learning.md) — related
 - [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](redundancy-hurts-learning.md) — reports the opposite

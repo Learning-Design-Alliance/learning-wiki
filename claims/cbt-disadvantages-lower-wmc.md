@@ -53,7 +53,7 @@ The review reports evidence that multimedia design complexities disadvantage low
 - [Working memory includes partially independent subcomponents for auditory/verbal and visual/2- or 3-dimensional information](working-memory-partially-independent-modality-subcomponents.md) — related
 - [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](redundancy-hurts-learning.md) — related
 - [Voice-based multimedia settings (animation+voice and picture+voice) produce better learning performance than picture+text](voice-media-outperform-picture-text-overall.md) — related
-- [Redundant on-screen text impairs learning when it competes with a visualization, though written text duplicating narration alone can help](redundancy-principle.md) — related
+- [Redundant on-screen text can impair learning when it competes with a visualization, though written text duplicating narration alone can help](redundancy-principle.md) — related
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — related
 - [No modality or redundancy effects on knowledge gain (retention or transfer, short or long term) were found in children with or without dyslexia in a user-paced multimedia environment](no-modality-redundancy-knowledge-gain-dyslexia.md) — reports the opposite
 - [Cognitive Load Theory effects constrain the design of multiple external representations in QIST teaching](clt-effects-constrain-mer-design-qist.md) — related

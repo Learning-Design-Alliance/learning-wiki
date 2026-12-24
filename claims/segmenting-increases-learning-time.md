@@ -5,8 +5,8 @@ description: Segmentation increases learning time
 id: segmenting-increases-learning-time
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-13
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2019
 source_checked: 2026-12-23
@@ -29,6 +29,7 @@ sources:
 
 ## Subclaims
 `q3 i?` Segmented multimedia instruction increases learning time relative to continuous presentation. [→ Rey 2019](#rey-2019)
+`q3 i?` Screeners took about a minute longer to finish an 11-minute lesson when it was split into segments they started themselves. [→ Wyssenbach et al. 2025](#wyssenbach-et-al-2025)
 
 ## Evidence
 
@@ -41,6 +42,16 @@ Rey, G.D., Beege, M., Nebel, S., Wirzberger, M., Schmitt, T.H., & Schneider, S. 
 The meta-analysis reports that segmentation "increases learning time"; no magnitude or test statistic for this outcome is printed in the available text.
 
 > "Segmentation also reduces the overall cognitive load and increases learning time."
+
+### Wyssenbach et al. 2025
+
+Wyssenbach, T., Kaufmann, K., & Schwaninger, A. (2025). Segmentation influences learning: A study of knowledge acquisition through virtual reality and 2D video with airport security screeners. *Virtual Reality, 29*(3), 107. [https://doi.org/10.1007/s10055-025-01186-1](https://doi.org/10.1007/s10055-025-01186-1)
+
+`q3 · randomised experiment` · `i? · no effect size reported` · `n=130 airport security screeners in the four lesson groups` · `causal · r2`
+
+At an airport, 130 security screeners were randomly assigned to a lesson on 3D scanning as 2D video or in a virtual reality headset, played continuously or in 14 segments that learners started themselves. Logged time on the learning content was longer in the segmented versions: 700.42 against 644.53 seconds for video and 701.25 against 644.70 seconds in virtual reality, all ps < 0.001, one-tailed. The segmented times include the time learners took to start the next segment.
+
+> "participants in the segmented conditions took more time to complete the learning content than in the continuous condition (all ps < 0.001"
 
 ## Studies bearing on this claim
 
@@ -55,7 +66,10 @@ The meta-analysis reports that segmentation "increases learning time"; no magnit
 <!-- synthesis:end -->
 
 ## Discussion
+
 Problems in the article itself, found on checking this page against it: abstract only
+
+The experiment that logged time directly agrees with the meta-analysis: segments that learners start themselves add time, about a minute on an 11-minute lesson. Longer time did not bring better learning there: the segmented group scored lower on objective knowledge.
 
 ## Related Claims
 
@@ -64,3 +78,4 @@ Problems in the article itself, found on checking this page against it: abstract
 - [Cognitive Load Management](cognitive-load-management.md) — a broader claim this one bears on
 - [The segmenting, cognitive-load, and learning-time effects are confirmed for system-paced segmentation](segmenting-effects-confirmed-system-paced.md) — a narrower finding that bears on this claim
 - [Learner control substantially increases time-on-task in animated multimedia instruction](learner-control-increases-time-on-task.md) — related
+- [Continuous presentation produced significantly higher Objective Knowledge than segmented presentation, contradicting the segmenting principle](continuous-beats-segmented-objective-knowledge.md) — the same screener study: longer time, lower knowledge score

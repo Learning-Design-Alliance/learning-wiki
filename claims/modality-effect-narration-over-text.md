@@ -128,7 +128,7 @@ Mousavi et al.'s (1995) geometry-learning experiment, first test of the modality
 | [Noetel 2022](https://doi.org/10.3102/00346543211052329) | q2 / q3 · quant-synthesis · r3 | i1; i2 | this claim; [Multimedia design interventions yield small average improvements in cognitive load managem](design-principles-improve-cognitive-load-management.md) (supports) |
 | [Sweller 2019](https://doi.org/10.1007/s10648-019-09465-5) | q2 · review · r2 | i? | this claim |
 | [Richard E. Mayer 2008](https://doi.org/10.1037/0003-066x.63.8.760) | q3 · review · r2 | i3 | [Modality principle: graphics with spoken text beat graphics with printed text for transfer](modality-principle-mayer-2008.md) (supports) |
-| Kutbay 2020 | q2 · causal · r2 | i1; i? | [In one middle-school quasi-experiment on electricity, spoken-text groups outperform writte](modality-effect-holds-middle-school-electricity.md) (supports); [Spoken text modality does not significantly differ from signaled written text modality, or](spoken-versus-signaled-written-null.md) (qualifies) |
+| Kutbay 2020 | q2 · causal · r2 | i1; i? | [In one middle-school quasi-experiment on electricity, spoken-text groups outperform writte](modality-effect-holds-middle-school-electricity.md) (supports); [In one middle-school quasi-experiment, spoken text did not differ reliably from signaled written text, or from signaled written plus spoken text, with either abstract or concrete animation](spoken-versus-signaled-written-null.md) (qualifies) |
 | [Guttormsen Schär 2007](https://doi.org/10.1080/15391523.2007.10782497) | q2 · causal · r2 | i? | [Voice-based multimedia settings (animation+voice and picture+voice) produce better learnin](voice-media-outperform-picture-text-overall.md) (supports) |
 <!-- synthesis:end -->
 
@@ -168,19 +168,19 @@ Open questions include how the effect interacts with learner control over pacing
 - [Adding relevant pictures or graphics to text improves learning from it, with a small pooled effect on reading comprehension, though whether dual coding explains the benefit is disputed](dual-coding-improves-learning.md) — related
 - [Audio narration with finger-tracking animation directs bilingual preschoolers' attention to the target-language print in dual-language e-books, including the nondominant language](enhancing-features-direct-attention-dual-language-e-books.md) — related
 - [Expertise Reversal Guidance Hurts Experts](expertise-reversal-effect.md) — related
-- [Redundant on-screen text impairs learning when it competes with a visualization, though written text duplicating narration alone can help](redundancy-principle.md) — related
+- [Redundant on-screen text can impair learning when it competes with a visualization, though written text duplicating narration alone can help](redundancy-principle.md) — related
 - [On-screen text that duplicates the narration of a diagram can hurt learning, but spoken–written redundancy is not harmful on average and helps over spoken-only presentation in some conditions](redundancy-hurts-learning.md) — related
 - [Screencast design findings: static vs. dynamic screen movement, explicit vs. implicit narration, and handwriting preferred though typefaces judged more legible](screencast-design-movement-narration-handwriting.md) — related
 - [Most surveyed Algerian university teachers of English (61.9%) report presenting words and corresponding graphics simultaneously](teachers-report-simultaneous-words-graphics-presentation.md) — related
 - [In one middle-school quasi-experiment on electricity, spoken-text groups outperform written-text groups with both abstract and concrete animation (d = .35)](modality-effect-holds-middle-school-electricity.md) — a narrower finding that bears on this claim
 - [In one middle-school quasi-experiment, adding written text to spoken narration makes no significant difference to achievement with either abstract or concrete animation](redundancy-effect-not-significant-middle-school.md) — related
-- [Spoken text modality does not significantly differ from signaled written text modality, or from signaled written plus spoken text, for either abstract or concrete animation](spoken-versus-signaled-written-null.md) — a narrower finding that bears on this claim
+- [In one middle-school quasi-experiment, spoken text did not differ reliably from signaled written text, or from signaled written plus spoken text, with either abstract or concrete animation](spoken-versus-signaled-written-null.md) — a narrower finding that bears on this claim
 - [Avoiding double load on the visual channel improves visual knowledge (channel-overload effect)](voice-media-outperform-picture-text-overall.md) — related
 - [Students find reflective prompts accompanied by visual elements more actionable and easier to interpret than plain-text prompts](visual-prompts-more-actionable-than-plain-text.md) — related
 - [Degree of anthropomorphism attributed to the agent was shaped by both interaction modality and, within audio conditions, voice accent](anthropomorphism-shaped-by-modality-and-accent.md) — related
 - [Voice modality roughly doubled dialogue turns and question-asking on equal engaged time within the same students](voice-doubles-turns-and-questions-equal-engaged-time.md) — related
 - [Modality principle: graphics with spoken text beat graphics with printed text for transfer](modality-principle-mayer-2008.md) — a narrower finding that bears on this claim
-- [Redundancy principle: animation plus narration beats animation, narration, and on-screen text for transfer](redundancy-principle-mayer-2008.md) — a narrower finding that bears on this claim
+- [In Mayer's five experiments, animation with narration beat animation with narration and on-screen text for transfer](redundancy-principle-mayer-2008.md) — a narrower finding that bears on this claim
 - [Verbal redundancy does not facilitate learning when materials include images or animation](images-animation-eliminate-redundancy-benefit.md) — related
 - [The spoken–written advantage over spoken-only presentation appears for system-paced but not learner-paced materials](system-paced-moderates-verbal-redundancy.md) — related
 - [Verbal redundancy (spoken–written presentation) yields a small overall learning benefit with large between-study heterogeneity](verbal-redundancy-small-overall-effect.md) — related

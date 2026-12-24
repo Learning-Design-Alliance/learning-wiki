@@ -6,7 +6,7 @@ id: lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-24
+  at: 2026-12-24
 evidence_strength: mixed
 newest_evidence: 2020
 sources:
@@ -37,6 +37,8 @@ sources:
 ## Subclaims
 `q3 i?` In follow-up analysis on the difficult tasks, lower-prior-knowledge learners performed better on the posttest with full-worked than completion-worked examples (t(1,26) = 1.98, p = .05, 2-tailed). [→ Gupta 2020](#gupta-2020)
 `q3 i?` On the difficult tasks, higher-prior-knowledge learners had a higher posttest mean with completion-worked (M = 11.19) than full-worked examples (M = 10.00), but the difference did not reach significance (p = .22). [→ Gupta 2020 (2)](#gupta-2020-2)
+`q3 i?` In a logic tutor, students with low prior knowledge did better after partly worked examples with step hints than after complete ones. [→ Tithi et al. 2026](#tithi-et-al-2026)
+`q3 i?` Among technical-school students, fully worked statistics problems beat partly worked ones on similar test problems but not on problems in a new format. [→ Paas 1992](#paas-1992)
 
 ## Evidence
 
@@ -60,7 +62,29 @@ Same factorial experiment, follow-up within the higher-prior-knowledge group: th
 
 > "In contrast, higher-prior knowledge learners demonstrated higher performance mean in completion-worked examples (M = 11.19, SD = 2.06) than full-worked examples (M = 10.00, SD = 2.78). However, the difference did not reach significant level (p = .22, ns.)."
 
+### Tithi et al. 2026
+
+Tithi, S. D., Tian, X., Limke, A., Chi, M., & Barnes, T. (2026). Exploring the design and impact of interactive worked examples for learners with varying prior knowledge. *Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems*, 1–16. [https://doi.org/10.1145/3772318.3791631](https://doi.org/10.1145/3772318.3791631)
+
+`q3 · randomised experiment` · `i? · no effect size reported` · `n=155 undergraduates (26 per group with low prior knowledge in the comparison used here)` · `causal · r2`
+
+155 undergraduates in a discrete mathematics course practised logic proofs in a tutoring system, with random assignment stratified by pretest score. Practice problems were mixed with either complete worked examples or guided examples in which students supplied missing rules with the help of step hints. Among students with low prior knowledge, the guided group later applied rules more accurately on the posttest (78.7 against 71.8, p = 0.013, A = .59) and finished problems faster. This is the reverse of a complete-example advantage for less knowledgeable learners. The step hints, the logic content and the mixing with ordinary problems all differ from the algebra study.
+
+> "These results suggest that Guided examples helped novices gain a better understanding of logic rules and complete the proof in less time."
+
+### Paas 1992
+
+Paas, F. G. W. C. (1992). Training strategies for attaining transfer of problem-solving skill in statistics: A cognitive-load approach. *Journal of Educational Psychology, 84*(4), 429–434. [https://doi.org/10.1037/0022-0663.84.4.429](https://doi.org/10.1037/0022-0663.84.4.429)
+
+`q3 · randomised experiment` · `i? · no effect size reported` · `n=42 technical-school students analysed (46 took part)` · `causal · r2`
+
+46 Dutch technical-school students were randomly assigned to learn basic statistics from conventional, fully worked or partly worked problems, and 42 were analysed. The fully worked group did best on test problems like those practised. On problems in a new format, the fully worked and partly worked groups scored at the same high level, above the conventional group. The study did not separate students by prior knowledge or by task difficulty.
+
+> "Multiple comparisons revealed superior near-transfer performance in the worked condition."
+
 ## Discussion
+
+The studies do not agree. Paas (1992) found complete examples better only for test problems like those practised, without looking at prior knowledge. Tithi et al. (2026) did split students by prior knowledge and found the reverse of this page's result, but their partly worked examples came with hints for each missing step. One possible reading is that less knowledgeable learners can use partly worked examples when help is given at the gaps; no study here tests that directly. Another study on this question was found but could not be read in full, so it is not weighed here: Vrugte et al. (2016).
 
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it
@@ -79,3 +103,7 @@ Same factorial experiment, follow-up within the higher-prior-knowledge group: th
 - [In Experiment 1, the effect of worked-example assignments did not differ between low and high prior knowledge students](exp1-no-prior-knowledge-interaction.md) — related
 - [For more knowledgeable learners, problem solving showed only a non-significant trend over worked examples (f = 0.36)](problem-solving-trend-experts-not-significant.md) — related
 - [In one circuit-analysis lesson, learners with low prior knowledge did better on same-structure problems with slow fading of worked steps, and learners with high prior knowledge did better with fast fading or none](fading-pace-effect-depends-on-prior-knowledge.md) — related
+- [Worked example type interacted with prior knowledge: Guided examples benefited low prior knowledge students while Buggy examples benefited high prior knowledge students](ati-buggy-high-guided-low-prior-knowledge.md) — the same Tithi et al. result on its own page; points the other way for low prior knowledge
+- [Worked examples were superior for near transfer, while both worked and completion training beat conventional training for far transfer in statistics](near-far-transfer-condition-effects-statistics.md) — the Paas 1992 result on its own page
+- [Complete and faded double-content examples did not differentially affect student teachers' professional vision](fading-no-differential-effect-pvcm.md) — complete and faded examples did not differ for student teachers' professional vision
+- [Completing steps in partially worked-out examples leads students to underestimate their test performance and report higher mental effort than studying fully worked examples](completion-problems-underestimation-higher-effort.md) — partly worked examples cost more effort than complete ones

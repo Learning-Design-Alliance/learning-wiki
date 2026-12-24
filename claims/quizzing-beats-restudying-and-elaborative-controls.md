@@ -49,7 +49,7 @@ Meta-analytic moderator analysis of control-condition strategy across classroom 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Yang 2020](https://doi.org/10.1037/bul0000309) | q4 · quant-synthesis · r? | i2 | this claim |
-| [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r2 | i? | [A review chapter (Karpicke 2017) reports, second-hand, experiments in which retrieval prac](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) (supports) |
+| [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r2 | i? | [Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no difference from concept mapping once concept mappers had equal time to memorise](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -58,7 +58,7 @@ Meta-analytic moderator analysis of control-condition strategy across classroom 
 ## Related Claims
 - [Classroom testing (quizzing) significantly boosts student academic achievement to a medium extent (g = 0.499).](classroom-quizzing-medium-effect-achievement.md) — related
 - [Rereading Is A Low Utility Study Strategy](rereading-is-a-low-utility-study-strategy.md) — related
-- [A review chapter (Karpicke 2017) reports, second-hand, experiments in which retrieval practice produced more learning than concept mapping (Karpicke & Blunt 2011) and than imagery strategies such as the keyword mnemonic (Karpicke & Smith 2012)](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) — related
+- [Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no difference from concept mapping once concept mappers had equal time to memorise](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) — related
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — related
 - [Retrieval Failure Reduces Benefit](retrieval-failure-reduces-benefit.md) — related
 - [Practice testing yields transferrable learning relative to a nontesting reexposure control condition (d = 0.40)](testing-yields-transfer-versus-reexposure-control-d-040.md) — related

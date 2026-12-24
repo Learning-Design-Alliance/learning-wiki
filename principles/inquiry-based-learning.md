@@ -146,7 +146,7 @@ Each question below links a general claim that gathers the studies behind it int
 <!-- Restored 2026-10-02 (maintainer's decision): claims this page cited before the 2026-10-02 rewrite which are not used as core evidence above. Each marker keeps its old direction, capped by the claim's recorded evidence (strength_cap); each label says how far the claim's own entries have been checked against their sources by check_load_bearing.py. None has been re-read for the conditional model above, so treat them as candidates for it, not as part of it. -->
 The heading is kept because tools look for it; new links land here unread. Re-read against the model on 2026-10-19. Of the 27 claims listed here then, 18 are now used above (two were duplicate links to claims the model already cited). What remains is relevant but does not change the model, for the reason given beside each.
 
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+M] — checked by the judge: all 1 entries pass (abstract). A design argument with no experiment recorded; it does not test inquiry, and its own advice to lower load early for novices is already the model's.
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+M] — checked by the judge: all 1 entries pass (abstract). A design argument with no experiment recorded; it does not test inquiry, and its own advice to lower load early for novices is already the model's.
 - [Students Difficulties Solar Movement Observable Changes](../claims/students-difficulties-solar-movement-observable-changes.md) [+M] — a narrative review of secondary students' difficulties with the Sun's apparent motion; it informs an astronomy design's starting point (see the shadow-to-sundial design under Examples), not the general relationship.
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M] — theory syntheses, not tests; consistent with step 8's self-assessment note, and no inquiry evidence.
 - [Students rated the image decoding, poster sharing, and synthesis lecture components of a digital-images inquiry highest on a five-point feedback scale](../claims/digital-images-inquiry-student-feedback-ratings.md) [+W] — learner ratings (about 25 students) that favour the sharing and synthesis phases; consistent with steps 5–6, but ratings are not learning.
@@ -499,7 +499,7 @@ The pattern is most useful when the instructional goal is not just finding infor
 ### Claims
 #### Supporting
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M]
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [~M]
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~M]
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M]
 #### Contradicting
 - [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [~M]
@@ -903,7 +903,7 @@ The pattern is useful when the goal is to build conceptual understanding through
 #### Supporting
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [+M]
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S]
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [~M]
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~M]
 #### Contradicting
 
 - [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [~M]

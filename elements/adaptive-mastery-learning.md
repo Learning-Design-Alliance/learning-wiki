@@ -77,9 +77,9 @@ Adaptive mastery systems ensure that foundational gaps are closed before higher-
 
 ## The evidence by question
 
-- *Does making progress depend on reaching a unit criterion, with correction and a recheck, raise examination performance over conventional pacing?* [Mastery Learning Improves Outcomes](../claims/mastery-learning-improves-outcomes.md) [+M]
+- *Does making progress depend on reaching a unit criterion, with correction and a recheck, raise examination performance over conventional pacing?* [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M]
 - *Does adaptive instruction raise achievement over non-individualised instruction or the same content in a fixed sequence?* [Intelligent tutoring systems improve achievement over non-individualised instruction](../claims/adaptive-learning-improves-outcomes.md) [+S]
-- *What does it cost in time and coverage, and what happens when learners do not reach the criterion?* [Teachers trained in mastery learning reported covering as much material as in prior years, contradicting the Robin Hood contention](../claims/mastery-learning-did-not-slow-pace-or-scope.md) [+M]
+- *What does it cost in time and coverage, and what happens when learners do not reach the criterion?* [Teachers trained in mastery learning reported covering as much material as in prior years, though other studies found mastery classes took longer or spent more days on tests](../claims/mastery-learning-did-not-slow-pace-or-scope.md) [+M]
 
 ## Related Elements
 - [Mastery Learning](mastery-learning.md) — the underlying model; adaptive systems automate its pacing and remediation decisions

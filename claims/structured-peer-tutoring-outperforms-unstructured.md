@@ -83,7 +83,7 @@ A meta-analysis of 36 elementary-school peer-assisted-learning studies examined 
 - [Active learning improves exam performance.](active-learning-improves-exam-performance.md) — peer tutoring is one active-learning structure whose benefits depend on how interaction is organized
 - [Cognitive Load Theory](../theories/cognitive-load-theory.md) — explains why novice tutors need scaffolds and protocols to avoid overload
 - [Expertise reversal effect](../theories/expertise-reversal-effect.md) — the amount of structure that helps novice tutors may need to fade as tutors gain competence
-- [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) — related
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — related
 - [Peer-assisted learning interventions improve achievement for elementary students](peer-assisted-learning-improves-achievement.md) — related
 - [A descriptive report defines peer assisted learning and asserts, without a tested result, that it promotes knowledge construction, collaboration ability and interpersonal interaction](peer-assisted-learning-improves-learning-outcomes.md) — a broader claim this one bears on
 - [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — related

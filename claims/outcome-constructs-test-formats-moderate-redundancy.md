@@ -5,8 +5,8 @@ description: Spoken–written advantages are larger for retention outcomes and m
 id: outcome-constructs-test-formats-moderate-redundancy
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-13
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2012
 sources:
@@ -29,6 +29,8 @@ sources:
 ## Subclaims
 `q3 i2` The retention-only outcome showed a significantly larger effect (g = 0.53) than the transfer-only outcome (g = 0.01) and the mixed retention-and-transfer outcome (g = 0.11). [→ Adesope 2012](#adesope-2012)
 `q3 i2` The multiple-choice objective test format was associated with a significantly larger effect (g = 0.63) than mixed test formats (g = 0.11). [→ Adesope 2012](#adesope-2012)
+`q3 i?` The effect of adding printed words to narration did not differ between retention and transfer questions when all were multiple choice. [→ Fenesi et al. 2015](#fenesi-et-al-2015)
+`q3 i1` For primary pupils, printed text added to narration made no reliable difference to multiple-choice retention or open-ended transfer. [→ Knoop-van Campen et al. 2018](#knoop-van-campen-et-al-2018)
 
 ## Evidence
 
@@ -42,7 +44,29 @@ Moderator analysis of outcome constructs and test formats (Table 6): retention o
 
 > "Post hoc analyses revealed that the retention-only outcome was associated with a significantly different and larger effect size ( g = 0.53) than was the transfer-only outcome ( g = 0.01) and mixed retention and transfer outcome (g = 0.11). Similarly, the multiple choice objec- tive test format was associated with a significantly different and larger effect size ( g = 0.63) than were mixed test formats ( g = 0.11)."
 
+### Fenesi et al. 2015
+
+Fenesi, B., Vandermorris, S., Kim, J. A., Shore, D. I., & Heisz, J. J. (2015). One size does not fit all: Older adults benefit from redundant text in multimedia instruction. *Frontiers in Psychology, 6*, 1076. [https://doi.org/10.3389/fpsyg.2015.01076](https://doi.org/10.3389/fpsyg.2015.01076)
+
+`q3 · randomised experiment` · `i? · no effect size reported` · `n=101 undergraduates and 75 adults over 65 recruited` · `causal · r2`
+
+Undergraduates and adults over 65 were randomly assigned to a system-paced slide show with narration only, narration plus the same words on screen, or narration plus images. The immediate quiz had 10 retention and 10 transfer questions, all multiple choice. The authors report that the conditions did not differ between the two question types and so combined them. They print no statistics for that comparison, and test format did not vary.
+
+> "Preliminary analyses found no differences among conditions (across both age groups) in comprehension scores between basic retention and problem-transfer questions; we therefore collapsed across question type."
+
+### Knoop-van Campen et al. 2018
+
+Knoop-van Campen, C. A. N., Segers, E., & Verhoeven, L. (2018). The modality and redundancy effects in multimedia learning in children with dyslexia. *Dyslexia, 24*(2), 140–155. [https://doi.org/10.1002/dys.1585](https://doi.org/10.1002/dys.1585)
+
+`q3 · randomised within-subjects experiment` · `i1 · small and not reliable, partial η2 = .026 for retention and .006 for transfer` · `n=64 Dutch primary pupils aged about 11, 26 of them with dyslexia` · `causal · r2`
+
+Dutch pupils, 26 with dyslexia and 38 without, each studied learner-paced lessons with pictures and printed text, narration, or both. Retention was tested with multiple-choice questions and transfer with open questions, straight after and a week later. Adding printed text to narration made no reliable difference to retention (p = .208) or transfer (p = .556). The two outcomes were analysed separately, so the study does not test the difference between them.
+
+> "No significant main effects were found on the redundancy effect: text condition versus combined text‐and‐audio condition, F(1, 60) = 1.13, p = .292, η2 p = .019, or audio condition versus combined text‐and‐audio condition, F(1, 60) = 1.62, p = .208, η2 p = .026"
+
 ## Discussion
+
+The meta-analysis compared different studies that used different tests, so test type is mixed up with everything else that varied between them. Two experiments gave the same learners both kinds of question. One reports the same pattern for retention and transfer (Fenesi et al. 2015), and the other found no reliable effect on either (Knoop-van Campen et al. 2018). Neither formally tested equality or varied the test format for the same content.
 
 ## Related Claims
 
@@ -56,3 +80,6 @@ Moderator analysis of outcome constructs and test formats (Table 6): retention o
 - [Misalignment between learning-strategy modality and test modality can mask or distort the detected benefits of drawing](modality-alignment-moderates-drawing-benefits.md) — related
 - [Transfer from mini-game practice to spoken production is smaller than transfer to written tasks](spoken-transfer-weaker-than-written-transfer.md) — related
 - [Objective outcome assessment is associated with larger blended learning effect sizes than subjective assessment](objective-assessment-larger-effects.md) — related
+- [No modality or redundancy effects on knowledge gain (retention or transfer, short or long term) were found in children with or without dyslexia in a user-paced multimedia environment](no-modality-redundancy-knowledge-gain-dyslexia.md) — the same Knoop-van Campen experiment
+- [Presentation-format effects were obtained on transfer questions but not on factual retention in either experiment](redundancy-effect-transfer-not-factual.md) — reports the format effect on transfer but not on factual questions, for a neighbouring comparison
+- [Neither modal nor codal redundancy significantly affected recall task learning](no-redundancy-effects-recall-learning.md) — no effect on recall tasks in another redundancy experiment

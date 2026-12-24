@@ -281,7 +281,7 @@ Multimedia Learning is the short-form canonical target for patterns that combine
 
 ## Claims
 
-- [Redundant on-screen text impairs learning when it competes with a visualization, though written text duplicating narration alone can help](../claims/redundancy-principle.md) [~W]
+- [Redundant on-screen text can impair learning when it competes with a visualization, though written text duplicating narration alone can help](../claims/redundancy-principle.md) [~W]
 - [Redundancy Effect Impairs Learning](../claims/redundancy-principle.md) [~M]
 - [Redundancy Hurts Learning](../claims/redundancy-hurts-learning.md) [~S]
 -->

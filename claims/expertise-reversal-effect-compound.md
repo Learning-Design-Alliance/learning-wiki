@@ -5,8 +5,8 @@ description: "Expertise reversal: cognitive load effects for novices decrease, d
 id: expertise-reversal-effect-compound
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-13
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2019
 source_checked: 2026-12-04
@@ -29,6 +29,8 @@ sources:
 
 ## Subclaims
 `q2 i?` Instructional procedures benefiting novices processing high element interactivity information become counterproductive with increasing expertise as elements become embedded in long-term memory structures. [→ Sweller 2019](#sweller-2019)
+`q4 i3` Across 60 experiments, more assistance helped learners with low prior knowledge and hurt learners with high prior knowledge, with a larger benefit for novices than cost for experts. [→ Tetzlaff et al. 2025](#tetzlaff-et-al-2025)
+`q3 i?` In one small experiment with ill-defined statistics problems, the effect of worked examples did not depend on university students' prior knowledge. [→ Bichler et al. 2022](#bichler-et-al-2022)
 
 ## Evidence
 
@@ -42,7 +44,29 @@ This narrative review attributes the expertise reversal effect to Kalyuga et al.
 
 > "As a consequence, with increasing expertise, the above effects first decrease in size, then disappear, and can eventually reverse (Kalyuga et al. 2003, 2012)."
 
+### Tetzlaff et al. 2025
+
+Tetzlaff, L., Simonsmeier, B., Peters, T., & Brod, G. (2025). A cornerstone of adaptivity – A meta-analysis of the expertise reversal effect. *Learning and Instruction, 98*, 102142. [https://doi.org/10.1016/j.learninstruc.2025.102142](https://doi.org/10.1016/j.learninstruc.2025.102142)
+
+`q4 · meta-analysis of 60 experimental studies` · `i3 · large interaction effect, d = 0.971` · `n=5924 participants in 60 studies` · `quant-synthesis · r3`
+
+This meta-analysis pooled 60 experimental studies that gave learners with low and high prior knowledge more or less instructional assistance and then measured learning. Learners with low prior knowledge learned more with high assistance (d = 0.505, 95% CI 0.260 to 0.750), and learners with high prior knowledge learned less with it (d = -0.428, 95% CI -0.647 to -0.209). The difference between the two was d = 0.971 (95% CI 0.631 to 1.312). Results varied widely between studies, the estimate for primary education rested on two studies and showed no reliable benefit for novices (-0.29, 95% CI -0.84 to 0.27), and the benefit for novices was larger than the cost for experts. The page's study is a narrative review with no data of its own, so it is not in the pool. The meta-analysis builds on the same literature, cites work by Kalyuga and Sweller, and probably pools some experiments from that research group; the text fetched does not list the included studies, so the share could not be counted.
+
+> "the Expertise Reversal Effect in general as a strong effect (d =0.971, 95 % CI [0.631, 1.312], k =88, j =60)"
+
+### Bichler et al. 2022
+
+Bichler, S., Stadler, M., Bühner, M., Greiff, S., & Fischer, F. (2022). Learning to solve ill-defined statistics problems: does self-explanation quality mediate the worked example effect? *Instructional Science, 50*(3), 335–359. [https://doi.org/10.1007/s11251-022-09579-4](https://doi.org/10.1007/s11251-022-09579-4)
+
+`q3 · randomised experiment (reanalysis of Schwaighofer et al. 2016 data)` · `i? · no effect size reported` · `n=74 university students` · `causal · r2`
+
+Seventy-four university students were randomly assigned to study worked examples (36) or solve the same problems (38) on choosing statistical methods, a task with no fixed solution procedure, and took a test straight after a 60-minute learning phase. The advantage of worked examples on the test did not depend on prior knowledge (b = −0.02, one-tailed p = .473, 95% CI −0.62 to 0.43). The study was small for detecting an interaction and used university students rather than comparing novices with experts, so it does not show that prior knowledge makes no difference.
+
+> "direct effect of worked examples on post-test knowledge was not moderated by prior"
+
 ## Discussion
+
+The meta-analysis tests the claim directly, by comparing how assistance affects learners with low and high prior knowledge, and finds the reversal on average. The effect is uneven: it varies widely between studies, evidence from primary school is thin, and novices gain more from help than experts lose. One small experiment with ill-defined statistics problems found that the effect of worked examples did not depend on prior knowledge, but its students differed little in expertise and it was not large enough to rule an interaction out. Other studies on this question were found but could not be read in full, so they are not weighed here: Rey & Buchwald (2011); Richter et al. (2021).
 
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it
@@ -86,3 +110,8 @@ This narrative review attributes the expertise reversal effect to Kalyuga et al.
 - [Instructional support effective for low prior knowledge learners can be less effective or detrimental for high prior knowledge learners (expertise reversal)](expertise-reversal-prior-knowledge-simulation-support.md) — a broader claim this one bears on
 - [In an IVR laboratory, signaling and prior knowledge interact on self-rated cognitive load: with signals, low-prior-knowledge learners rated their load lower and high-prior-knowledge learners rated it higher](ivr-signaling-prior-knowledge-cognitive-load-interaction.md) — a narrower finding that bears on this claim
 - [With worked examples, primary students with low prior knowledge gained more in evidence skills than those with high prior knowledge, but not in claim or reasoning skills](worked-examples-advantage-low-prior-knowledge-students.md) — a narrower finding that bears on this claim
+- [The expertise reversal effect is a strong overall interaction effect (d = 0.971)](expertise-reversal-strong-interaction-effect.md) — the meta-analytic size of the same interaction (Tetzlaff et al. 2025)
+- [The expertise reversal effect is asymmetric: providing novices with assistance has a stronger effect than withholding assistance from experts](expertise-reversal-asymmetric-provide-assistance.md) — qualifies: novices gain more from help than experts lose
+- [Prior knowledge and working memory capacity did not moderate the worked example effect](no-prior-knowledge-wmc-moderation-worked-examples.md) — the null result from Bichler et al. 2022
+- [Propositional knowledge showed a prior knowledge main effect but no instructional method × prior knowledge interaction](no-expertise-reversal-propositional-knowledge.md) — a null result on propositional knowledge, from Maastricht, so not independent of this page's review
+- [Pretest scores strongly predicted posttest performance and there was no expertise-reversal effect of context](no-expertise-reversal-context.md) — a null result for context, from Maastricht, so not independent of this page's review

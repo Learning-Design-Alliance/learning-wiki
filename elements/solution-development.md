@@ -33,7 +33,7 @@ Solution development asks learners to synthesize information from multiple sourc
 
 ## Design Implications
 
-Solution development strengthens analytical reasoning by requiring learners to integrate knowledge rather than recall it, and to justify choices against alternatives [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+W]. Its effectiveness depends on structure: learners need access to relevant information, criteria for evaluating candidate solutions, and opportunities to test proposals and receive feedback. Requiring learners to explain and defend their proposed solution deepens the reasoning the activity is meant to build [Self-explanation improves conceptual understanding.](../claims/self-explanation-improves-conceptual-understanding.md) [+S].
+Solution development strengthens analytical reasoning by requiring learners to integrate knowledge rather than recall it, and to justify choices against alternatives [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]. Its effectiveness depends on structure: learners need access to relevant information, criteria for evaluating candidate solutions, and opportunities to test proposals and receive feedback. Requiring learners to explain and defend their proposed solution deepens the reasoning the activity is meant to build [Self-explanation improves conceptual understanding.](../claims/self-explanation-improves-conceptual-understanding.md) [+S].
 
 ### Context
 #### Requirements
@@ -57,7 +57,7 @@ Solution development strengthens analytical reasoning by requiring learners to i
 - Analytical reasoning: weighing evidence and trade-offs among alternatives
 - Problem-solving strategy: planning, testing, and revising an approach
 - Argumentation: justifying a proposed solution against criteria and counterarguments
-- Transfer: applying concepts to novel, authentic situations [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [+W]
+- Transfer: applying concepts to novel, authentic situations [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [+W]
 
 ### Affordances
 - [Constructivism](../principles/cognitive-activation.md) — solution development enacts this principle by making learners generate and test their own knowledge structures rather than receive finished solutions

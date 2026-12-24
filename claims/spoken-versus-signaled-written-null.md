@@ -1,12 +1,12 @@
 ---
 type: claim
-title: Spoken text modality does not significantly differ from signaled written text modality, or from signaled written plus spoken text, for either abstract or concrete animation
-description: Spoken text modality does not significantly differ from signaled written text modality, or from signaled written plus spoken text, for either abstract or concrete animation
+title: "In one middle-school quasi-experiment, spoken text did not differ reliably from signaled written text, or from signaled written plus spoken text, with either abstract or concrete animation"
+description: "In one middle-school quasi-experiment, spoken text did not differ reliably from signaled written text, or from signaled written plus spoken text, with either abstract or concrete animation"
 id: spoken-versus-signaled-written-null
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-02
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2020
 source_checked: 2026-12-23
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# Spoken text modality does not significantly differ from signaled written text modality, or from signaled written plus spoken text, for either abstract or concrete animation
+# In one middle-school quasi-experiment, spoken text did not differ reliably from signaled written text, or from signaled written plus spoken text, with either abstract or concrete animation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
@@ -39,6 +39,7 @@ sources:
 ## Subclaims
 `q2 i?` Sp-A versus Sg-A and Sp-C versus Sg-C comparisons were not significant. [→ Kutbay 2020](#kutbay-2020)
 `q2 i?` Spoken text versus signaled written plus spoken text, and written+spoken versus signaled written+spoken, showed no significant differences in either representation. [→ Kutbay 2020 (2)](#kutbay-2020-2)
+`q3 i1` With the described part of a picture highlighted for everyone, spoken text beat written text on labelling only when the system set the pace; with learner pacing the two did not differ reliably. [→ Stiller et al. 2009](#stiller-et-al-2009)
 
 ## Evidence
 
@@ -62,8 +63,21 @@ Independent-sample t-test comparing signaled written plus spoken text versus wri
 
 > "there was not a significant difference between the mean achievement scores of Sg+Sp-A group and of the W+Sp-A group; t (158) = .76, p = .441"
 
+### Stiller et al. 2009
+
+Stiller, K. D., Freitag, A., Zinnbauer, P., & Freitag, C. (2009). How pacing of multimedia instructions can influence modality effects: A case of superiority of visual texts. *Australasian Journal of Educational Technology, 25*(2), 184-203. [https://doi.org/10.14742/ajet.1149](https://doi.org/10.14742/ajet.1149)
+
+`q3 · randomised online experiment` · `i1 · small effect, partial eta squared = .05 for the pacing by modality interaction on picture labelling` · `n=110 university students` · `causal · r2`
+
+In an online experiment, 110 university students were randomly assigned to study a labelled picture of the eye with spoken or written text, paced by the system or by the learner. The part of the picture being described was highlighted in every condition, so the cue was on the picture and accompanied both kinds of text, unlike the signaled words in the original study. On an immediate picture-labelling test, spoken text beat written text when the system set the pace, t(55) = 2.31, p ≤ .01, one sided. With learner pacing there was no reliable difference, t(51) = -1.03, p > .15, one sided, and transfer did not differ under either pacing.
+
+> "a clear modality effect with system paced presentations was revealed (post-hoc t-test; t(55) = 2.31, p ≤ .01, one sided), whereas with learner paced presentations, modality effect vanished (post-hoc t-test; t(51) = - 1.03, p > .15, one sided)"
+
 ## Discussion
+
 Problems in the article itself, found on checking this page against it: Some printed statistics disagree with each other: t(178) = .47 is given with p = .967 (it implies about .64), and t(148) = 2.49 with d = .35 (it implies about .41); no claim's direction or significance changes.
+
+The two studies do not test the same contrast. The first signaled the written words and compared them with unsignaled speech, in middle school. Stiller et al. highlighted the picture for both spoken and written text, with university students. There, spoken text still had an advantage under system pacing, so cueing alone does not make written and spoken text equal. Neither study tested equivalence.
 
 ## Related Claims
 

@@ -54,7 +54,7 @@ Only 6 of the 242 studies examined high-ability students and 13 low-ability stud
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Donoghue & Hattie 2021](https://doi.org/10.3389/feduc.2021.581216) | q3 · quant-synthesis · r? | i2 · medium effect for low-ability students, d = 0.47; d = -0.11 for high-ability | this claim |
-| [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i2 · medium effect, ES = 0.61 SD low-aptitude vs 0.40 SD high-aptitude | [Mastery learning effects are larger for lower-aptitude students, narrowing the spread of a](mastery-learning-effects-larger-for-lower-aptitude-students.md) (supports) |
+| [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i2 · medium effect, ES = 0.61 SD low-aptitude vs 0.40 SD high-aptitude | [Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes](mastery-learning-effects-larger-for-lower-aptitude-students.md) (supports) |
 | Fluency Formula™ WWC Intervention Report 2007 | q3 · causal · r? | i? | [Fluency effects of Fluency Formula™ differ by initial ability: positive for low-ability st](fluency-formula-fluency-effects-differ-by-initial-ability.md) (supports) |
 | [Luiten et al. 1980](https://doi.org/10.3102/00028312017002211) | q3 · quant-synthesis · r? | i1 · small effect, mean ES=0.21 on learning | [Advance organizers produce a small average learning benefit, larger for high-ability than ](advance-organizers-improve-learning.md) (counts against) |
 | [Stone 1983](https://doi.org/10.1080/00220973.1983.11011862) | q3 · quant-synthesis · r? | i? | [Advance organizers produce a small average learning benefit, larger for high-ability than ](advance-organizers-improve-learning.md) (counts against) |
@@ -76,7 +76,7 @@ This rests on 19 studies and is consistent with expertise-reversal accounts, whe
 ## Related Claims
 
 - [Across ten learning techniques, distributed practice and practice testing have the largest effects and underlining and summarization the smallest](ten-learning-techniques-ranked-distributed-practice-and-practice-testing-highest.md) — related
-- [Mastery learning effects are larger for lower-aptitude students, narrowing the spread of achievement in a class](mastery-learning-effects-larger-for-lower-aptitude-students.md) — related
+- [Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes](mastery-learning-effects-larger-for-lower-aptitude-students.md) — related
 - [Advance organizers produce a small average learning benefit, larger for high-ability than for low-ability learners](advance-organizers-improve-learning.md) — reports the opposite
 - [Aptitude-by-treatment interactions for instructional structure show mixed support: crossovers in some studies, nulls in others](ati-structure-ability-interactions-mixed.md) — related
 - [Graphic organizers such as concept maps improve comprehension and retention with a medium average effect; that novices benefit more rests on a few small subgroups](graphic-organizers-support-novice-comprehension.md) — related

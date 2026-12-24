@@ -5,8 +5,8 @@ description: Spaced recall quizzing improves long-term retention even when immed
 id: testing-effect-persists-without-immediate-feedback
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-18
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2024
 source_checked: 2026-12-05
@@ -30,6 +30,8 @@ sources:
 
 ## Subclaims
 `q3 i?` The retention quizzes produced statistically significant improvements in long-term retention despite the study design preventing immediate feedback and not ensuring students reviewed delayed feedback. [→ Lindquist 2024](#lindquist-2024)
+`q3 i?` In a university lecture, one round of quizzing without feedback beat rereading on tests up to 23 weeks later only for short-answer questions on content most students could recall; multiple-choice questions gave no benefit. [→ Greving & Richter 2018](#greving-richter-2018)
+`q3 i1` In a cluster-randomised trial with 404 students, a short quiz without feedback raised scores on the quizzed topic three days later by a small amount (effect size 0.31); long-term retention was not tested. [→ Olde Bekkink et al. 2011](#olde-bekkink-et-al-2011)
 
 ## Evidence
 
@@ -43,8 +45,29 @@ Authors' interpretation of the main retention result in light of the feedback de
 
 > "This is worth noting because even without a way of providing immediate feedback or ensuring that students engaged with that feedback later, the RQs produced statistically significant improvements in students' long-term retention (see Sect. 3). Consequently, even in classroom situations where providing immediate feedback is not possible, quizzing alone is still effective in improving long-term retention."
 
+### Greving & Richter 2018
+
+Greving, S., & Richter, T. (2018). Examining the Testing Effect in University Teaching: Retrievability and Question Format Matter. *Frontiers in Psychology, 9*, 2412. [https://doi.org/10.3389/fpsyg.2018.02412](https://doi.org/10.3389/fpsyg.2018.02412)
+
+`q3 · randomised field experiment` · `i? · no effect size reported` · `n=92 students in the short-answer analysis, 91 in the multiple-choice analysis` · `causal · r2`
+
+In seven sessions of a university psychology lecture, students spent the last 10 minutes reviewing eight points by answering short-answer questions, answering multiple-choice questions, or reading summary statements, assigned at random each time. They got no feedback. Unannounced tests followed 1, 12 and 23 weeks after the last session. Short-answer questions beat rereading only for the content students found easiest to recall during practice (46 to 81% correct; one-tailed p = 0.032), not for medium or hard content. Multiple-choice questions showed no benefit. Each point was quizzed once, so this is not a spaced series of quizzes like the one in the precalculus study.
+
+> "Planned contrasts revealed a testing effect only for items with high retrievability (z = 1.85, p = 0.032, one-tailed) but not for items with medium (z = −0.74, p = 0.771, one-tailed) or low retrievability (z = −0.66, p = 0.746, one-tailed)"
+
+### Olde Bekkink et al. 2011
+
+Olde Bekkink, M., Donders, R., van Muijen, G. N. P., & Ruiter, D. J. (2011). Challenging medical students with an interim assessment: a positive effect on formal examination score in a randomized controlled study. *Advances in Health Sciences Education, 17*(1), 27–37. [https://doi.org/10.1007/s10459-011-9291-6](https://doi.org/10.1007/s10459-011-9291-6)
+
+`q3 · cluster-randomised trial` · `i1 · small effect, 0.31 on the tested topic` · `n=404 medical and biomedical students` · `causal · r2`
+
+Small work groups of second-year medical and biomedical students (404 analysed) were randomly given a seven-question multiple-choice quiz during a pathology session, once or twice, or no quiz. They got no explicit feedback on the results. On the course examination three days later, the quizzed groups scored 0.47 points higher out of 10 on the quizzed topic (p = 0.007, effect size 0.31) and 0.29 points higher overall. Taking the quiz twice within two hours was no better than once. The delay was three days and the quiz was not spaced over weeks, so this does not show long-term retention.
+
+> "For the questions in the formal examination related to the topic of tumour pathology, the score amounted to 0.47 points higher (p = 0.007)"
+
 ## Discussion
 
+All three studies found some benefit of quizzing without immediate feedback, but they are not the same test. The precalculus study used repeated quizzes with scores and solutions released later the same day, and measured retention after months. The two added studies gave no feedback at all and quizzed each point once or twice within a single session. One found a small gain after three days (Olde Bekkink et al. 2011). The other followed students for up to 23 weeks and found a gain only for short-answer questions on content most students could recall (Greving and Richter 2018). When many answers are wrong, or questions are multiple choice, leaving out feedback may remove the benefit. Other studies on this question were found but could not be read in full, so they are not weighed here: Greving et al. (2022); Hao et al. (2026).
 
 ## Related Claims
 - [Spaced recall quizzing significantly improves overall post-test performance on fundamental mathematics, with no significant difference on the exam covering current material](spaced-recall-improves-posttest-without-harming-new-learning.md) — related
@@ -61,3 +84,6 @@ Authors' interpretation of the main retention result in light of the feedback de
 - [Secondary classes with weekly quizzes scored better on final exams than classes with only one or two quizzes](rosenshine-weekly-quizzes-better-final-exams.md) — related
 - [Testing effects are strongest at long retention delays of several days to weeks](testing-effects-strongest-long-delays.md) — related
 - [In applied classroom studies, immediate feedback on quizzes outperformed delayed feedback by 0.28 standard deviations on criterion examinations](applied-studies-immediate-feedback-es-028.md) — related
+- [Testing effect operates in a realistic ongoing medical curriculum even without explicit feedback](testing-effect-in-ongoing-medical-curriculum.md) — a course trial without explicit feedback, tested after three days
+- [Retrieval Failure Reduces Benefit](retrieval-failure-reduces-benefit.md) — why quizzing without feedback may fail when most answers are wrong
+- [Retrieval practice with feedback yields higher recall than restudy, which yields higher recall than no-feedback retrieval practice](feedback-retrieval-outperforms-restudy-and-nrp.md) — a study in which retrieval without feedback did worse than restudy

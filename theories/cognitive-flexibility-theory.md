@@ -70,7 +70,7 @@ The pattern often relies on case collections, cross-linking, comparison, and rev
 - [Completing the CFT-based Handling Transfusion Hazards module significantly improved medical students' transfusion medicine test scores](../claims/cft-module-pretest-posttest-score-gains.md) [+W] — attached 2026-12-01 from Heath Scott et al. (2008), which proposed "Cognitive Flexibility Theory for advanced knowledge acquisition in ill-structured domains".
 
 #### Supporting
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [~M]
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~M]
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [~S]
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
 #### Contradicting

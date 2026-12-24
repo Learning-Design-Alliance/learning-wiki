@@ -75,7 +75,7 @@ RAND matched students in NGLC schools implementing PL practices (adaptive softwa
 
 - [Gatekeeper course completion rates were slightly lower for CBE participants than for comparison students, and credential completion differences varied by college](cbe-gatekeeper-completion-lower-than-comparison.md) — the general claim this finding bears on, with the studies behind it
 
-- [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — the general claim this finding bears on, with the studies behind it
 
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — the technology-mediated subset of personalization, where dosage and usage patterns are key fidelity variables
 - [Blended learning improves outcomes](blended-learning-improves-outcomes.md) — another multi-component model whose effects hinge on how the blend is actually enacted

@@ -38,7 +38,7 @@ The authors state that their "findings of wide variation in individual final-pro
 
 ## Claims
 
-- [Mastery learning effects are larger for lower-aptitude students, narrowing the spread of achievement in a class](../claims/mastery-learning-effects-larger-for-lower-aptitude-students.md) [+M]
+- [Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes](../claims/mastery-learning-effects-larger-for-lower-aptitude-students.md) [+M]
 
 ## Related Patterns
 - [Mastery Learning](../patterns/mastery-learning.md): carries out the whole pattern

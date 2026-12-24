@@ -85,7 +85,7 @@ Underlining alone is one of the weakest studied techniques for durable learning;
 
 ## The evidence by question
 - *Does asking learners to highlight or underline while reading improve learning over reading alone, and for which outcomes?* [Learner highlighting of text gives a small memory benefit but no reliable comprehension benefit, and evidence on other forms of annotation is not yet recorded here](../claims/annotating-improves-learning.md) [+S]
-- *Does it matter what is marked, and who marks it (learner or instructor)?* [Relevancy of emphasized text directs attention and influences test performance](../claims/relevancy-of-emphasis-directs-attention.md) [+M]
+- *Does it matter what is marked, and who marks it (learner or instructor)?* [Test scores follow whether relevant or irrelevant text is underlined, though in one of two experiments irrelevant underlining hurt only when students did it themselves](../claims/relevancy-of-emphasis-directs-attention.md) [+M]
 
 ## Related Elements
 - [Advance Organizers](advance-organizers.md) — provide the relevance framework novices need before marking selectively

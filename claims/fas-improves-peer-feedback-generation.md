@@ -48,7 +48,7 @@ Two-factorial quasi-experimental study in which 75 vocational students gave peer
 ## Related Claims
 - [FAS support does not increase detection of missing information or improvement suggestions in students' internal feedback on their own drafts](fas-no-gain-missing-info-suggestions-own-draft.md) — related
 - [FAS support partially improves internal feedback: more comments on and fewer ignored erroneous elements in students' own drafts](fas-partially-improves-internal-feedback.md) — related
-- [Peer Feedback Improves Writing](peer-feedback-improves-writing.md) — a broader claim this one bears on
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — a broader claim this one bears on
 - [Generating peer feedback prior to internal feedback does not improve the quality of assessors' subsequent internal feedback](peer-feedback-first-no-effect-internal-feedback.md) — related
 - [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](peer-assessment-improves-performance.md) — a broader claim this one bears on
 - [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](peer-feedback-accuracy-depends-on-expertise.md) — related

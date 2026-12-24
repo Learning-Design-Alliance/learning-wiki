@@ -84,7 +84,7 @@ Ask for four facts when the brief omits them: **the unit criterion and how it is
 
 | If the brief says… | Then change… | Basis |
 |---|---|---|
-| A course of cumulative units, with the course examination as the outcome | Use the full loop: unit check, corrective work, parallel recheck, then advance | [Mastery learning improves outcomes](../claims/mastery-learning-improves-outcomes.md) [+M]; [Group-based mastery positive in every included study](../claims/group-mastery-positive-achievement-all-studies.md) [+M] |
+| A course of cumulative units, with the course examination as the outcome | Use the full loop: unit check, corrective work, parallel recheck, then advance | [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M]; [Group-based mastery positive in every included study](../claims/group-mastery-positive-achievement-all-studies.md) [+M] |
 | Choosing the cut score | Set a high standard for each unit; record it and tell learners | [Effects vary with standard, pacing and test type](../claims/mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) [~M] |
 | College course, self-paced (`online-self-paced` or Keller-style) | Add deadlines or pacing checkpoints, because self-paced mastery courses lose more students | [Self-paced mastery programmes reduce course completion](../claims/self-paced-mastery-programs-reduce-college-course-completion.md) [-M] |
 | Group-paced class with a teacher | Keep the class together and run correction and enrichment in a shared loop; attrition was lower in group-based mastery classes | [Mastery improves engagement and lowers attrition](../claims/mastery-improves-engagement-attrition.md) [+W] |
@@ -97,9 +97,9 @@ Ask for four facts when the brief omits them: **the unit criterion and how it is
 
 ## The evidence by question
 
-- *Does making progress depend on reaching a unit criterion, with correction and a recheck, raise examination performance over conventional pacing?* [Mastery Learning Improves Outcomes](../claims/mastery-learning-improves-outcomes.md) [+M]
+- *Does making progress depend on reaching a unit criterion, with correction and a recheck, raise examination performance over conventional pacing?* [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M]
 - *Which variant: how high a criterion, group-paced or self-paced, and measured how?* [Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group](../claims/mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) [~M]
-- *What does it cost in time and coverage, and what happens when learners do not reach the criterion?* [Teachers trained in mastery learning reported covering as much material as in prior years, contradicting the Robin Hood contention](../claims/mastery-learning-did-not-slow-pace-or-scope.md) [~M]
+- *What does it cost in time and coverage, and what happens when learners do not reach the criterion?* [Teachers trained in mastery learning reported covering as much material as in prior years, though other studies found mastery classes took longer or spent more days on tests](../claims/mastery-learning-did-not-slow-pace-or-scope.md) [~M]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->
@@ -148,7 +148,7 @@ This pattern is scoped to cumulative units with a definable check. Performances 
 - [Group-based mastery learning improves retention of learned material, with an average effect size of .62 across four studies](../claims/mastery-improves-retention.md) [+W]
 - [Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group](../claims/mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) [~M]
 - [Mastery learning gains persist at follow-up examinations about eight weeks after instruction](../claims/mastery-learning-gains-persist-at-follow-up.md) [+M]
-- [Mastery learning effects are larger for lower-aptitude students, narrowing the spread of achievement in a class](../claims/mastery-learning-effects-larger-for-lower-aptitude-students.md) [~M]
+- [Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes](../claims/mastery-learning-effects-larger-for-lower-aptitude-students.md) [~M]
 - [Self-paced mastery programs (PSI) reduce college course completion, though not by enough to explain their examination advantage](../claims/self-paced-mastery-programs-reduce-college-course-completion.md) [-M]
 - [Mastery learning improves students' attitudes toward the instruction and toward the subject](../claims/mastery-learning-improves-attitudes-toward-instruction.md) [+M]
 - [Recorded natural-language feedback was associated with lower odds of subsequent persistent failure than no feedback in the randomized course subset](../claims/natural-language-feedback-lower-persistent-failure-odds.md) [~W]

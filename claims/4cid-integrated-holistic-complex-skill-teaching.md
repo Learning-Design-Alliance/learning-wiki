@@ -66,7 +66,7 @@ The review, citing van Merriënboer and Kirschner (2018), reports reduced cognit
 ## Related Claims
 - [Review reports that 4C/ID implementation significantly improved learners' academic performance, citing a meta-analysis of 1992–2022 studies](4cid-implementation-improves-academic-performance.md) — related
 - [The advantage of the 4C/ID-based environment over conventional instruction was much larger on learning transfer than on knowledge reproduction](4cid-transfer-advantage-exceeds-reproduction-advantage.md) — a narrower finding that bears on this claim
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](whole-task-performance-improves-transfer.md) — related
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](whole-task-performance-improves-transfer.md) — related
 - [A companion quasi-experimental study attributed greater performance and lower perceived mental effort to the 4C/ID digital environment, especially on transfer](melo-miranda-2015-efficiency-findings-attributed.md) — a narrower finding that bears on this claim
 - [The 4C/ID group scored higher on consent-taking OSCEs than the lecture group, but the difference was not statistically significant](osce-advantage-4cid-not-significant.md) — related
 - [Progressive scaffold fading moved teachers from guided participation toward independent justification, generalization, and task design](ai-scaffold-fading-independent-justification.md) — related

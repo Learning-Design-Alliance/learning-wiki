@@ -4,7 +4,7 @@ title: Segmenting Improves Multimedia Learning
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: segmenting-improves-multimedia-learning
 aliases: [segmenting-principle-improves-multimedia-learning, segmenting-effect-retention-transfer-meta-analysis]
 evidence_strength:
@@ -38,6 +38,9 @@ Presenting continuous multimedia material (e.g., a narrated animation) in segmen
 <!-- deprecated (2026-10-05, did not say the effects held for system-paced segmentation): `q4 i?` A meta-analysis of 56 studies (88 pairwise comparisons) finds a significant segmenting effect — learner- or system-paced segmentation of multimedia instruction improves retention and transfer versus continuous presentation, with reported effects described as small to medium. -->
 
 `q4 i?` Across 56 investigations and 88 pairwise comparisons, people learn better when multimedia instructions are presented in meaningful, coherent learner-paced segments rather than as continuous units, with significant small-to-medium effects for retention and transfer. [→ Rey 2019](#rey-et-al-2019)
+`q3 i2` Undergraduates who could pause a narrated slideshow, or for whom it paused at complex slides, did better than a continuous group on at least one of two tests given equal time. [→ Liu et al. 2021](#liu-et-al-2021)
+`q3 i?` Splitting a 14-minute lecture video into three parts made no reliable difference to university students' quiz scores. [→ Thompson et al. 2021](#thompson-et-al-2021)
+`q3 i1` Working security screeners knew slightly more after a continuous lesson than after the same lesson in learner-paced segments. [→ Wyssenbach et al. 2025](#wyssenbach-et-al-2025)
 
 ## Evidence
 
@@ -60,6 +63,36 @@ Meta-analysis of the segmenting effect covering "56 investigations including 88 
 
 > "This meta-analysis contains 56 investigations including 88 pairwise comparisons and reveals a significant segmenting effect with small to medium effects for retention and transfer performance."
 -->
+
+### Liu et al. 2021
+
+Liu, T.-C., Lin, Y.-C., & Kalyuga, S. (2021). Effects of complexity-determined system pausing on learning from multimedia presentations. *Australasian Journal of Educational Technology, 38*(1), 102-114. [https://doi.org/10.14742/ajet.7267](https://doi.org/10.14742/ajet.7267)
+
+`q3 · randomised experiment` · `i2 · medium effects of learner pausing, d = 0.43 immediate and d = 0.54 one week later; d = 0.42 to 0.46 where automatic pauses helped` · `n=128 undergraduates` · `causal · r2`
+
+Taiwanese undergraduates were randomly assigned to a narrated slideshow on mindfulness that played continuously, paused automatically before or after its complex slides, or could be paused by the learner. All 128 had the same 12 minutes. Learners who could pause scored higher than the continuous group on the immediate test (d = 0.43) and one week later (d = 0.54). Pausing before complex slides helped only on the later test (d = 0.42), and pausing after them only on the immediate test (d = 0.46). The tests were one-sided, and only 10 of the 32 learners who could pause did so.
+
+> "the learner pausing group performed significantly better than the continuous presentation group in terms of immediate post-test score, t(124) = 1.74, p = .042, Cohen's d =0.43, delayed post-test score, t(124) = 2.04, p = .022, Cohen's d = 0.54"
+
+### Thompson et al. 2021
+
+Thompson, P., Xiu, Y., Tsotsoros, J. D., & Robertson, M. A. (2021). The Effect of Designing and Segmenting Instructional Video. *Journal of Information Technology Education: Research, 20*, 173-200. [https://doi.org/10.28945/4756](https://doi.org/10.28945/4756)
+
+`q3 · randomised online experiment` · `i? · no effect size reported` · `n=82 university students` · `causal · r2`
+
+University students were randomly assigned online to one 14-minute narrated slide video or the same video split into three parts. Quiz scores did not differ reliably (long video M = 4.98, SD = 2.67; segmented M = 5.58, SD = 2.54; p = .301), and neither did the number of pauses. The segments were four to five minutes long, much longer than the steps used in most laboratory studies, and the quiz tested declarative knowledge. With 82 students the study could miss a small effect.
+
+> "There was no significant difference between the Long Video and Segmented Video groups on the quiz score (see Table 4)."
+
+### Wyssenbach et al. 2025
+
+Wyssenbach, T., Kaufmann, K., & Schwaninger, A. (2025). Segmentation influences learning: a study of knowledge acquisition through virtual reality and 2D video with airport security screeners. *Virtual Reality, 29*(3), 107. [https://doi.org/10.1007/s10055-025-01186-1](https://doi.org/10.1007/s10055-025-01186-1)
+
+`q3 · randomised experiment` · `i1 · small effect favouring continuous presentation, partial eta squared = 0.04` · `n=130 security screeners in the four lesson groups (162 with controls)` · `causal · r2`
+
+Working airport security screeners were randomly assigned to a lesson shown as 2D video or in a virtual reality headset, either continuous or in learner-paced segments. On ten multiple-choice questions given after training, the continuous groups scored higher than the segmented groups (M = 6.40, SD = 1.60 against M = 5.75, SD = 1.61; partial eta squared = 0.04), whichever medium was used. Ratings of cognitive load did not differ by segmentation. The items asked mainly for declarative knowledge, and transfer was not the focus.
+
+> "Participants experiencing a continuous multimedia lesson achieved better Objective Knowledge scores (M = 6.40, SD = 1.60) than the segmented groups (M = 5.75, SD = 1.61)."
 
 ## Studies bearing on this claim
 
@@ -102,6 +135,8 @@ Meta-analysis of the segmenting effect covering "56 investigations including 88 
 <!-- deprecated (2026-09-29): written before this page had evidence entries; it now has them.
 **Evidence status.** This page currently has no verified evidence entries. The segmenting principle is one of the best-established multimedia learning principles in the literature, but per wiki policy, specific studies must be added through a verified evidence pass before any strength rating is assigned.
 -->
+
+Independent experiments do not all agree with the meta-analysis. Undergraduates gained from pauses in a short narrated slideshow (Liu et al. 2021), university students did no better with a 14-minute video cut into three long parts (Thompson et al. 2021), and working security screeners scored slightly higher after a continuous lesson (Wyssenbach et al. 2025). The studies differ in segment length, in learners and in who controlled the pauses, and the two without a benefit tested mainly declarative knowledge, so none of them settles when segmenting fails. Other studies on this question were found but could not be read in full, so they are not weighed here: Klingenberg et al. (2022); Nazari et al. (2020); Aalioui et al. (2022).
 
 ## Related Claims
 

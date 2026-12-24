@@ -109,7 +109,7 @@ Open questions the recorded evidence does not settle: how large the effect is re
 - [Chunking reduces working memory load](chunking-reduces-working-memory-load.md) — relevant to why writing mechanics can crowd out content reasoning for novice writers.
 - [Cognitive load management](cognitive-load-management.md) — managing transcription and composition demands is a precondition for writing to support content learning.
 - [Brief expressive writing before an exam can raise test-anxious students' scores, but across the wider literature its effect on test performance is negligible](expressive-writing-improves-exam-performance.md) — related
-- [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) — related
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](mastery-learning-improves-outcomes.md) — related
 - [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — related
 - [Reflective Practice Improves Outcomes When Structured](reflective-practice-improves-outcomes-when-structured.md) — related
 - [Metacognitive strategy instruction, which includes comprehension monitoring, improves academic performance by a medium amount, and in one non-randomised study comprehension-monitoring training raised low achievers' reading scores](self-monitoring-comprehension-improves-learning.md) — related

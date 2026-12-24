@@ -23,7 +23,7 @@ Peer feedback is the element in which learners respond to one another's work wit
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Peer Feedback Improves Writing](../claims/peer-feedback-improves-writing.md) [+M]
+- [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](../claims/peer-feedback-improves-writing.md) [+M]
 - [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](../claims/peer-assessment-improves-performance.md) [+M]
 - [A feedback provision scaffold of prompts plus a sample solution significantly improves the quality of feedback messages pre-service teachers provide on peers' case analyses](../claims/feedback-provision-scaffold-improves-feedback-quality.md) [+W] — attached 2026-10-18 from Julia Hornstein et al. (2025), which proposed "Feedback provision scaffold: three feed-up/feed-back/feed-forward prompts with a sample solution".
 - [Feedback provision support improves quality of feedback provision (g = 0.72) and quality of feedback reception (g = 0.69) but not subject-matter-related knowledge](../claims/provision-support-improves-both-process-qualities.md) [+W]

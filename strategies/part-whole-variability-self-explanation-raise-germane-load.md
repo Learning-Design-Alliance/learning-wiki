@@ -40,7 +40,7 @@ The article lists ways to manage intrinsic load and increase germane load: a par
 ## Claims
 
 - [Cognitive Load Management](../claims/cognitive-load-management.md) [+M]
-- [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [~W]
+- [Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer](../claims/whole-task-performance-improves-transfer.md) [~W]
 
 ## Related Strategies
 

@@ -52,7 +52,7 @@ Simulation tuning experiment across 25 b,f combinations. Expertise heatmaps show
 - [Recommended CFLS settings: b=f with b scaled to aptitude level (1, 2, or 3)](cfls-recommended-settings-b-equals-f.md) — possibly the same claim (merge candidate)
 - [Effectiveness of pedagogical tools depends on learners' initial grasp of the object of learning (aptitude–treatment interaction)](tool-effectiveness-depends-initial-grasp.md) — a broader claim this one bears on
 - [In the few studies that split by ability, learning techniques helped low-ability students and not high-ability students](learning-techniques-benefit-low-ability-not-high-ability-students.md) — reports the opposite
-- [Mastery learning effects are larger for lower-aptitude students, narrowing the spread of achievement in a class](mastery-learning-effects-larger-for-lower-aptitude-students.md) — reports the opposite
+- [Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes](mastery-learning-effects-larger-for-lower-aptitude-students.md) — reports the opposite
 - [CFLS planner outperforms the Random planner at nearly all b and f settings](cfls-outperforms-random-planner.md) — related
 - [CFLS planner outperforms the SPP for medium and high aptitude learners within the success triangle despite lacking prerequisite knowledge](cfls-outperforms-spp-medium-high-aptitude.md) — related
 - [The introduction reports that in a simulation study the CFLS planner, relying only on inferred learner behaviour, worked highly effectively even compared to a planner using external prerequisite metadata](cfls-planner-effective-without-external-metadata.md) — related

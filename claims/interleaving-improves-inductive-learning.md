@@ -4,7 +4,7 @@ title: "Interleaving category examples improves inductive category learning for 
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: interleaving-improves-inductive-learning
 aliases: [interleaved-practice-improves-retention, interleaving-improves-learning, interleaving-improves-transfer, moderate-overall-interleaving-effect]
 evidence_strength:
@@ -33,6 +33,9 @@ Interleaving — mixing different problem or category types within a practice se
 ## Subclaims
 
 `q4 i2` A multilevel meta-analysis of 59 studies (238 effect sizes) finds a moderate overall benefit of interleaved over blocked inductive-learning presentation (Hedges' g = 0.42), but the effect is strongly moderated by material type — strongest for visual/perceptual category learning (paintings, photographs), smaller for mathematical tasks, and reversed (favoring blocking) for word-based category learning. [→ Brunmair & Richter 2019](#brunmair-richter-2019)
+`q4 i2` In two pre-registered experiments with 288 and 276 adults, interleaving paintings by artist improved recognition of the artists' new paintings over blocking (dz = 0.48 and 0.43). [→ Donenfeld et al. 2026](#donenfeld-et-al-2026)
+`q4 i3` In a pre-registered trial in 54 seventh-grade classes, mostly interleaved practice gave higher mathematics problem-solving scores a month later than mostly blocked practice (61% against 38%, d = 0.83); classifying examples was not tested on its own. [→ Rohrer et al. 2020](#rohrer-et-al-2020)
+`q2 i?` Among 94 eighth graders reading passages about rock types, interleaved and blocked order did not differ reliably in recall of facts or in transfer after two weeks, though the interleaved group forgot less on true-false questions. [→ Park et al. 2023](#park-et-al-2023)
 
 ## Evidence
 
@@ -55,6 +58,36 @@ Multilevel random-effects meta-analysis of 59 studies (238 effect sizes, 158 sam
 
 > "We found a moderate overall positive effect of interleaving (k = 238; g = 0.42; p < .001, 95% CI [0.34, 0.50])."
 -->
+
+### Donenfeld et al. 2026
+
+Donenfeld, J., Kaldy, Z., & Blaser, E. (2026). Testing the interleaving effect without response bias: A forced-choice reevaluation of Kornell and Bjork (2008). *Psychonomic Bulletin & Review, 33*(6), 179. [https://doi.org/10.3758/s13423-026-02944-1](https://doi.org/10.3758/s13423-026-02944-1)
+
+`q4 · pre-registered within-subject experiments` · `i2 · medium effect, dz = 0.48` · `n=288 and 276 adults aged 18 to 30` · `causal · r3`
+
+Two pre-registered online experiments (288 and 276 adults aged 18 to 30) repeated a well-known study with its original paintings. Each person saw six paintings by each of 12 artists, half the artists in blocks and half interleaved, then judged new paintings after a short filler task. In the first experiment people named the artist correctly more often after interleaved study (0.38 against 0.29, dz = 0.48). The second used a two-choice test that removes response bias and also favoured interleaving (dz = 0.43). It covers paintings and an immediate test only.
+
+> "Participants performed significantly better when learning materials were interleaved rather than blocked (t(287) = 8.08, p < 0.001, dz = 0.48, 95% CI [0.36, 0.59],"
+
+### Rohrer et al. 2020
+
+Rohrer, D., Dedrick, R. F., Hartwig, M. K., & Cheung, C.-N. (2020). A randomized controlled trial of interleaved mathematics practice. *Journal of Educational Psychology, 112*(1), 40–52. [https://doi.org/10.1037/edu0000367](https://doi.org/10.1037/edu0000367)
+
+`q4 · pre-registered cluster-randomised trial` · `i3 · large effect, d = 0.83` · `n=787 seventh-grade students in 54 classes` · `causal · r3`
+
+54 seventh-grade mathematics classes in Florida were randomly assigned to worksheets with mostly interleaved or mostly blocked problems over four months. Both groups then did an interleaved review. On an unannounced test one month later (787 students), the interleaved group scored 61% and the blocked group 38% (d = 0.83). The test asked students to solve problems, which needs choosing a method as well as carrying it out, so it is broader than sorting new examples into categories. Problems of one kind were also more spread out in time in the interleaved worksheets. (Read in the version hosted by ERIC, ED595322.)
+
+> "One month later, students took an unannounced test, and the interleaved group outscored the blocked group, 61% vs. 38%, d = 0.83."
+
+### Park et al. 2023
+
+Park, J., Varma, K., & Varma, S. (2023). The role of executive function abilities in interleaved vs. blocked learning of science concepts. *Frontiers in Psychology, 14*, 1199682. [https://doi.org/10.3389/fpsyg.2023.1199682](https://doi.org/10.3389/fpsyg.2023.1199682)
+
+`q2 · classroom quasi-experiment` · `i? · no effect size reported` · `n=94 eighth-grade students` · `causal · r1`
+
+94 eighth graders in one school read short textbook passages with pictures about three kinds of rock, ordered either by rock type (blocked) or by attribute across rock types (interleaved). Whole classes were assigned to an order. Two weeks later the groups did not differ in filling in missing facts (p = 0.76), and the blocked group's lead on a three-item transfer test was not reliable (p = 0.058, d = 0.39). On true-false questions the interleaved group kept its score over the two weeks while the blocked group's fell. The tests measured facts and transfer from text, not sorting of new examples.
+
+> "However, this difference not statistically significant, t(92) = −1.924, p = 0.058, d = 0.39. Thus, we found no support for the second hypothesis."
 
 ## Studies bearing on this claim
 
@@ -112,6 +145,8 @@ Multilevel random-effects meta-analysis of 59 studies (238 effect sizes, 158 sam
 **Boundary conditions.** Benefits are strongest when the interleaved categories are highly confusable (e.g., volume of a wedge vs. a cone; painting styles of similar artists) and when each category has already received some initial exposure — interleaving entirely novel material can overload novices and reverse the benefit. Interleaving is also domain-sensitive: it applies naturally to categorization and strategy-selection tasks, but is less obviously applicable to skills with a single procedure. The added difficulty also interacts with working-memory demands — see [Chunking reduces working memory load.](chunking-reduces-working-memory-load.md) and [Cognitive overload degrades learning.](cognitive-overload-degrades-learning.md). A practical implication is a *fading* schedule: begin with blocked introduction of each category, then transition to mixed practice once minimal familiarity is established, analogous to fading in example-based instruction — see [Worked examples can become redundant or counterproductive for advanced learners.](worked-examples-less-effective-with-expertise.md) for the parallel expertise-reversal logic.
 
 **Open questions.** Optimal interleaving schedules (fixed rotation vs. random mixing), the ideal ratio of interleaved to blocked practice for novices, and durability of benefits over long retention intervals remain active research areas. Most published studies use short laboratory or classroom interventions with immediate or short-delay tests; evidence for very long-term retention is thinner. <!-- deprecated (2026-10-05, stale: an entry had been added): Until controlled studies are added to the Evidence section, this claim should be treated as directionally plausible but not yet quantitatively established. --> The one meta-analysis recorded above quantifies the effect on classification tests (g = 0.42 overall) but does not measure transfer to new problem types or long retention intervals, so this folded page's transfer claim is untested here.
+
+The added studies fit the split by material that the meta-analysis found, with different strength. For paintings, two large pre-registered experiments repeated the benefit, on an immediate test. For mathematics, a trial in 54 classes found a large gain a month later, but on solving problems and not on classifying examples, and the interleaved worksheets also spaced the practice. For textbook passages, a small classroom study found no reliable difference in recall or transfer, which does not show that order makes no difference. No study found here retests the reversal for word categories. Other studies on this question were found but could not be read in full, so they are not weighed here: Rowlandson & Simpson (2025); Firth et al. (2021).
 
 ## Related Claims
 
@@ -188,3 +223,4 @@ Multilevel random-effects meta-analysis of 59 studies (238 effect sizes, 158 sam
 - [The effectiveness of interleaving depends on the processing requirements of the task: it benefits discriminative-contrast tasks but impairs shared-feature analysis](interleaving-effectiveness-depends-task-processing-requirements.md) — related
 - [Low-discriminability materials produced lower overall inductive-learning accuracy than high-discriminability materials](low-discriminability-lower-overall-accuracy.md) — related
 - [No discernible test-score benefit has been found from working long blocks of similar practice problems in immediate succession](no-discernible-benefit-long-blocks-similar-problems.md) — related
+- [Interleaved study yields better generalization for high-similarity categories, whereas blocked study yields better generalization for low-similarity categories in successive presentation](category-structure-moderates-interleaving-benefit.md) — when blocking does better: categories whose members differ widely

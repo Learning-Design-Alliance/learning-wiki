@@ -173,7 +173,7 @@ A learner's preference for a mode, immediate comprehension, the ability to trans
 
 ## Claims
 
-- [Spoken text modality does not significantly differ from signaled written text modality, or from signaled written plus spoken text, for either abstract or concrete animation](../claims/spoken-versus-signaled-written-null.md) [~W]
+- [In one middle-school quasi-experiment, spoken text did not differ reliably from signaled written text, or from signaled written plus spoken text, with either abstract or concrete animation](../claims/spoken-versus-signaled-written-null.md) [~W]
 - [Participants valued multimodal experiences combining visualization with hands-on interaction, while reporting challenges with complex or unclear visualizations](../claims/multimodal-valued-complex-visualizations-hinder.md) [~W]
 - [Students answered questions requiring coordination of two or more representations less accurately than questions answerable from a single representation](../claims/coordination-of-two-representations-correctless.md) [-W]
 - [No evidence for a mapping between representational format and enhancement of a specific kind of understanding](../claims/no-format-knowledge-type-mapping.md) [~W]

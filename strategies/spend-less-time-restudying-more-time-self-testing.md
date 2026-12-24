@@ -45,7 +45,7 @@ The chapter closes with a concrete study recipe for learners: "try to spend less
 
 - [Using tests as learning events—retrieval practice rather than restudying—produces better long-term recall, yields metacognitive diagnostic benefits, and potentiates later study even when retrieval fails](../claims/testing-as-learning-event-enhances-retention.md) [+M]
 - [Rereading Is A Low Utility Study Strategy](../claims/rereading-is-a-low-utility-study-strategy.md) [+M]
-- [A review chapter (Karpicke 2017) reports, second-hand, experiments in which retrieval practice produced more learning than concept mapping (Karpicke & Blunt 2011) and than imagery strategies such as the keyword mnemonic (Karpicke & Smith 2012)](../claims/retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) [+M]
+- [Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no difference from concept mapping once concept mappers had equal time to memorise](../claims/retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) [+M]
 
 ## Related Strategies
 - 

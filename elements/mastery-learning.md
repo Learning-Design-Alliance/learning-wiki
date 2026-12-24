@@ -26,7 +26,7 @@ Mastery learning is the element in which progression depends on demonstrated und
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Mastery Learning Improves Outcomes](../claims/mastery-learning-improves-outcomes.md) [+M]
+- [Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](../claims/mastery-learning-improves-outcomes.md) [+M]
 - [Competency-based progression simulation combined with e-learning yields higher communication competence than e-learning alone or standard simulation](../claims/competency-based-progression-simulation-communication.md) [+W]
 - [Upside-down mastery inversion occurs only as Na becomes greater than Nu, transitioning from bell-shaped to exponential-shaped curves](../claims/na-greater-than-nu-inversion-upside-down.md) [~W] — attached 2026-11-17 from Danilo T. Alves et al. (2022), which proposed "Personalized System of Instruction (PSI) with mastery, self-pacing, repeated testing and immediate feedback".
 

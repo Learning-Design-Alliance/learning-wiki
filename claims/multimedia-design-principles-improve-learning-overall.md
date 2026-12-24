@@ -5,8 +5,8 @@ description: "Multimedia design principles improve learning by g = 0.38 on avera
 id: multimedia-design-principles-improve-learning-overall
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-13
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2022
 source_checked: 2026-12-04
@@ -40,6 +40,8 @@ sources:
 ## Subclaims
 `q3 i1` Across the 11 largest reviews, multimedia design principles had a statistically significant average effect on learning of g = 0.38, which the authors call moderate (small on this wiki's scale). [→ Noetel 2022](#noetel-2022)
 `q2 i?` The specific design principle explained most of the variance in learning outcomes, with some principles much larger than others. [→ Noetel 2022 (2)](#noetel-2022-2)
+`q4 i0` Lecture videos built on multimedia design principles taught no more than versions that broke them or had no visuals, in one preregistered experiment with online adults. [→ Schmidt et al. 2025](#schmidt-et-al-2025)
+`q2 i?` In student talks in a physics seminar, following a multimedia principle went with smaller gains than in laboratory studies, and two principles went with worse quiz answers. [→ Tarr & Alicea-Muñoz 2024](#tarr-alicea-muñoz-2024)
 
 ## Evidence
 
@@ -63,6 +65,26 @@ Moderation analysis across 16 pooled effects found the design principle itself e
 
 > "The specific design principle explained most of the variance in learning outcomes (NPooledEffects = 16, R22 = 1.00, p < 0.001). As shown in Figure 3, some design principles had much larger effects than others"
 
+### Schmidt et al. 2025
+
+Schmidt, K. J., Dukewich, K. R., Symonds, C. I., & Thrasher, A. V. (2025). When more isn't better: evidence for an instructional equivalence hypothesis in multimedia design. *Frontiers in Psychology, 16*, 1718397. [https://doi.org/10.3389/fpsyg.2025.1718397](https://doi.org/10.3389/fpsyg.2025.1718397)
+
+`q4 · preregistered within-subjects experiment` · `i0 · negligible, partial eta squared = 0.008` · `n=65 adults recruited online` · `causal · r3`
+
+In a preregistered experiment, 65 adults recruited online each watched three 10-minute lectures on perception. One had slides built on multimedia design principles, one had bullet-point slides that broke several of them, and one showed only a title slide. Knowledge test scores did not differ (M = 7.00, 6.78 and 6.63 of 10; F(2, 126) = 0.52, p = 0.60, partial eta squared = 0.008), and a Bayesian analysis favoured no effect. Learners did rate the principled version as more engaging. The study tested the principles as a package, not one by one.
+
+> "The main effect of multimedia condition was not significant, F(2, 126) = 0.52, p = 0.60, ηp2 = 0.008."
+
+### Tarr & Alicea-Muñoz 2024
+
+Tarr, S. W., & Alicea-Muñoz, E. (2024). Reflecting to learn in a physics multimedia communication course. *2024 Physics Education Research Conference Proceedings*, 432-437. [https://doi.org/10.1119/perc.2024.pr.tarr](https://doi.org/10.1119/perc.2024.pr.tarr)
+
+`q2 · observational comparison within a course` · `i? · no effect size reported` · `n=1033 quiz responses from two classes of 32 and 17 physics majors` · `associational · r1`
+
+In two offerings of a physics seminar (32 and 17 students), the authors compared 1033 audience quiz answers on student talks that did or did not follow each of seven multimedia principles. Personalization went with better answers (d = 0.53) and coherence with slightly better ones (d = 0.14). Modality made almost no difference (d = 0.030), and talks that followed the redundancy and spatial contiguity principles went with worse answers (d = -0.25 and -0.22). Talks were not assigned to conditions, so topic and presenter could explain these differences.
+
+> "Across all seven principles, we observed noticeably smaller effect size magnitudes than Mayer."
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
@@ -78,6 +100,7 @@ Moderation analysis across 16 pooled effects found the design principle itself e
 
 ## Discussion
 
+Two later studies outside the reviews found less. A preregistered experiment that applied the principles as a package found no gain in knowledge (Schmidt et al. 2025), and in a physics seminar the principles went with mostly small and sometimes negative differences (Tarr & Alicea-Muñoz 2024). The seminar study was observational and the other tested a whole package in online adults, so neither shows which single principles fail. Studies of redesigned medical lectures that report gains could not be read in full and are not counted here. Another study on this question was found but could not be read in full, so it is not weighed here: Nagamoti (2017).
 
 ## Related Claims
 - [Multimedia design interventions yield small average improvements in cognitive load management (g = 0.22), with personalisation and modality showing the largest effects](design-principles-improve-cognitive-load-management.md) — a narrower finding that bears on this claim
@@ -90,3 +113,4 @@ Moderation analysis across 16 pooled effects found the design principle itself e
 - [Clear Structure Improves Learning](clear-structure-improves-learning.md) — a narrower finding that bears on this claim
 - [Learning with multimedia pedagogical agents is more effective than learning without these agents, with a small overall effect (g+ = 0.20)](pedagogical-agents-small-overall-learning-benefit.md) — a narrower finding that bears on this claim
 - [CTML multimedia design principles show much smaller effects on quiz performance in an authentic physics classroom than in Mayer's laboratory studies](ctml-principles-muted-effects-physics-classroom.md) — a narrower finding that bears on this claim
+- [Signaling and segmenting principles positively affected learning in roughly two-thirds or more of reviewed studies](signaling-segmenting-positive-effects.md) — a systematic review counting results by principle

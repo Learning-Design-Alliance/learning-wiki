@@ -1,10 +1,10 @@
 ---
 type: claim
-title: "A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills"
+title: "Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer"
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-04-06
+  by: claude/unspecified
+  at: 2026-12-24
 sources:
   - id: van-merriënboer-et-al-2006
     resource: "https://doi.org/10.1002/acp.1250"
@@ -21,7 +21,7 @@ newest_evidence: 2006
 source_checked: 2026-12-04
 ---
 
-# A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills
+# Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r?` · `q2` · n=N/A
@@ -34,6 +34,7 @@ The one source recorded here, van Merriënboer, Kester & Paas (2006), is a train
 
 ## Subclaims
 `q2 i?` A design argument, not an experiment, holds that whole-task practice leads to better transfer for complex cognitive skills. [→ van Merriënboer et al. 2006](#van-merrienboer-et-al-2006)
+`q3 i2` Courses built with the whole-task 4C/ID model raised performance on average across 12 small, varied studies, without isolating whole-task practice or transfer. [→ Costa et al. 2022](#costa-et-al-2022)
 
 ## Evidence
 
@@ -46,6 +47,16 @@ van Merriënboer, J. J. G., Kester, L., & Paas, F. (2006). Teaching complex rath
 `q2 · narrative review proposing a training-design approach (abstract only)` · `i? · no effect size; not an experiment` · `n=N/A` · `theoretical · r?`
 
 This article presents a training-design approach rather than a new study. Drawing on prior research, it argues that the load-reducing methods that work for practising complex tasks to high retention (low variability, complete guidance and feedback) are the ones that hinder transfer. Its proposal is to pair learning tasks with methods that induce germane load, such as high variability and limited guidance, and, for novices, to lower intrinsic load early in training by reducing the element interactivity of the tasks.
+
+### Costa et al. 2022
+
+Costa, J. M., Miranda, G. L., & Melo, M. (2022). Four-component instructional design (4C/ID) model: A meta-analysis on use and effect. *Learning Environments Research, 25*(2), 445–463. [https://doi.org/10.1007/s10984-021-09373-y](https://doi.org/10.1007/s10984-021-09373-y)
+
+`q3 · meta-analysis of 12 mostly quasi-experimental studies` · `i2 · medium effect, d = 0.79` · `n=12 studies` · `quant-synthesis · r2`
+
+This meta-analysis pooled 12 studies of courses built with the 4C/ID model, which organises teaching around whole tasks. On average the courses raised performance on knowledge and skill tests (d = 0.79, 95% interval 0.50 to 1.08), with large differences between studies (I2 = 78.6%). Individual results ran from d = 0.02 in Dutch primary schools to d = 1.48 in Portuguese physics classes. Most studies were quasi-experiments, and three had no separate control group by the authors' coding. The pooled result covers the whole model, including its support and practice components, and it is not a measure of transfer alone. The original is a design argument with no data, so it is not pooled. Two of the 12 pooled studies are by the meta-analysis authors (Melo and Miranda 2014, 2015).
+
+> "These results suggest a high effect of the use of 4C/ID model on knowledge acquisition (d = 0.79 [0.50 ; 18 1.08]"
 
 ## Studies bearing on this claim
 
@@ -64,8 +75,11 @@ This article presents a training-design approach rather than a new study. Drawin
 <!-- synthesis:end -->
 
 ## Discussion
+
 <!-- deprecated (2026-10-05, overstated its evidence): The effect is strongest when tasks are sequenced from simple-to-complex and include appropriate [scaffolding](../elements/scaffolding.md). -->
 The source proposes lowering intrinsic load early in training for novices, for example by reducing the element interactivity of the tasks; whether that makes whole-task practice work better is not tested by any study recorded here. An experiment comparing whole-task with part-task practice on a transfer measure is what this page still lacks.
+
+The meta-analysis is indirect evidence. It compares complete 4C/ID courses with other teaching, so whole-task practice cannot be separated from the support that came with it, and it pools knowledge tests with skill and transfer tests. Another synthesis in the wiki compared part-task with whole-task training more directly and found only a small cost of part-task training, concentrated in tasks whose parts are performed at the same time. Two trials that set whole-task against part-task teaching (Lim et al., 2009; Rosenberg-Kima et al., 2022) could be read only as abstracts, so they are not entered as evidence. Other studies on this question were found but could not be read in full, so they are not weighed here: Lim et al. (2008); Rosenberg‐Kima et al. (2022).
 
 ## Related Claims
 
@@ -84,3 +98,8 @@ The source proposes lowering intrinsic load early in training for novices, for e
 - [4C/ID shifts instruction from fragmented teaching toward integrated, holistic learning of complex professional skills](4cid-integrated-holistic-complex-skill-teaching.md) — related
 - [Review reports that three higher-education cases across IT, the humanities and medicine successfully built authentic tasks and varied support; part-task practice could be absent](4cid-three-cases-authentic-tasks-part-task-optional.md) — related
 - [A whole-task hypothesis-driven physical examination with somewhat higher intrinsic cognitive load yielded better backward and forward diagnostic reasoning than a part-task OSCE](hdpe-whole-task-higher-intrinsic-load-better-diagnostic-reasoning.md) — a narrower finding that bears on this claim
+- [Part-task training produced an overall transfer cost relative to whole-task training](ptt-overall-transfer-cost.md) — the more direct comparison: part-task training transferred slightly worse than whole-task training
+- [The PTT transfer cost was localized in fractionation tasks, with neither cost nor benefit for segmentation](ptt-fractionation-cost-segmentation-null.md) — the cost appears only when the parts must be performed together
+- [9th-grade students taught electrical circuits with a 4C/ID-based digital learning environment performed better on a learning transfer test than students taught by conventional teacher-centred instruction](4cid-digital-environment-better-transfer-than-conventional.md) — one of the author group's 4C/ID trials, with a transfer test
+- [Review reports that 4C/ID implementation significantly improved learners' academic performance, citing a meta-analysis of 1992–2022 studies](4cid-implementation-improves-academic-performance.md) — a review citing a meta-analysis of 4C/ID
+- [Part-to-whole transfer optimization: some mixture of part-task and whole-task practice is expected to beat practicing only one](part-whole-transfer-optimization-mixture.md) — argues that a mixture of part and whole practice is best

@@ -5,8 +5,8 @@ description: "Signaling principle: highlighting essential words improves transfe
 id: signaling-principle-mayer-2008
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-13
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2008
 sources:
@@ -28,6 +28,9 @@ sources:
 
 ## Subclaims
 `q3 i2` In 6 of 6 experiments, learners who received signaled lessons performed better on transfer tests than students who received nonsignaled lessons, median d = 0.52. [→ Richard E. Mayer 2008](#richard-e-mayer-2008)
+`q3 i1` Marking the main concepts of an online text in red improved transfer but not retention. [→ Beege et al. 2021](#beege-et-al-2021)
+`q4 i1` Across multimedia experiments, cues of any kind had a small average benefit for transfer that varied widely. [→ Xie et al. 2017](#xie-et-al-2017)
+`q3 i?` Signals linking text and picture helped prevocational students make inferences, but the result did not repeat with university students. [→ Désiron et al. 2021](#désiron-et-al-2021)
 
 ## Evidence
 
@@ -41,13 +44,45 @@ Controlled experiments comparing signaled versus nonsignaled lessons (overview s
 
 > "In 6 out of 6 experiments, involving both computer-based lessons on airplanes and paper-based lessons on lightning and biology, learners who received signaled lessons performed better on transfer tests than students who received nonsignaled lessons"
 
+### Beege et al. 2021
+
+Beege, M., Nebel, S., Schneider, S., & Rey, G. D. (2021). The effect of signaling in dependence on the extraneous cognitive load in learning environments. *Cognitive Processing, 22*(2), 209–225. [https://doi.org/10.1007/s10339-020-01002-5](https://doi.org/10.1007/s10339-020-01002-5)
+
+`q3 · randomised experiment` · `i1 · small effect on transfer, partial η2 = .05` · `n=138 German university students` · `causal · r2`
+
+Students were randomly assigned to a self-paced online text on tsunamis with the main concepts marked in red or unmarked, in an easy or hard-to-read font. After a filler task of 25 min, the marked-text groups scored higher on transfer (F(1, 132) = 6.24, p = .01, partial η2 = .05). They did not differ on retention (p = .91), and the font made no difference to learning. The lesson was mostly text, with one added graphic.
+
+> "A significant main effect with a small to medium effect size could be found for transfer: F(1, 132) = 6.24; p = .01; ηp2 = .05. Transfer performance was enhanced in the signaled conditions, in contrast to the non-signaled conditions."
+
+### Xie et al. 2017
+
+Xie, H., Wang, F., Hao, Y., Chen, J., An, J., Wang, Y., & Liu, H. (2017). The more total cognitive load is reduced by cues, the better retention and transfer of multimedia learning: A meta-analysis and two meta-regression analyses. *PLOS ONE, 12*(8), e0183884. [https://doi.org/10.1371/journal.pone.0183884](https://doi.org/10.1371/journal.pone.0183884)
+
+`q4 · meta-analysis` · `i1 · small effect on transfer, d = 0.34` · `n=29 study-level effects on transfer, 3,204 participants` · `quant-synthesis · r3`
+
+This meta-analysis pooled experiments comparing multimedia lessons with and without cues such as arrows, colour coding or highlighting. Cues improved transfer (d = 0.34, 95% CI [0.12, 0.56], 29 effects) and retention (d = 0.27). Results varied widely between studies. Only studies that also measured perceived mental load were included, and the cues were of any kind, so the result is not specific to highlighted words.
+
+> "Concerning learning outcomes, there were small-to-medium cueing effects for both retention (d = 0.27, 95% CI = [0.08, 0.46], p < 0.01) and transfer (d = 0.34, 95% CI = [0.12, 0.56], p < 0.01)."
+
+### Désiron et al. 2021
+
+Désiron, J. C., Bétrancourt, M., & de Vries, E. (2021). Cross-representational signaling and cohesion support inferential comprehension of text–picture documents. *Frontiers in Psychology, 11*, 592509. [https://doi.org/10.3389/fpsyg.2020.592509](https://doi.org/10.3389/fpsyg.2020.592509)
+
+`q3 · two experiments, the first randomised` · `i? · no effect size reported` · `n=91 prevocational school students and 47 university students` · `causal · r2`
+
+Students read an illustrated document on river rapids with or without captions, arrows and matching colours that linked the text to the picture. In Experiment 1, prevocational students with these signals did better on questions needing inferences across the text (p = 0.017, partial η2 = 0.065), but not on facts stated in it. In Experiment 2, with university students, the signals made no reliable difference to comprehension (p = 0.703). The signals linked text and picture and did not only mark words, and inference questions stand in for transfer.
+
+> "however, the differences did not reach statistical significance, V = 0.033, F(3, 42) = 0.47, p = 0.703, failing to replicate the results of Experiment 1."
+
 ## Discussion
+
+The nearest independent test agrees: marking the main concepts of a text improved transfer (Beege et al. 2021), by a smaller amount than the median Mayer reports. A meta-analysis of cues of any kind also finds a small average benefit for transfer with wide variation (Xie et al. 2017). The benefit is not uniform: signals linking text and picture helped prevocational students but made no reliable difference for university students (Désiron et al. 2021).
 
 ## Related Claims
 
 - [Signaling Improves Learning](signaling-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 
-- [Relevancy of emphasized text directs attention and influences test performance](relevancy-of-emphasis-directs-attention.md) — the general claim this finding bears on, with the studies behind it
+- [Test scores follow whether relevant or irrelevant text is underlined, though in one of two experiments irrelevant underlining hurt only when students did it themselves](relevancy-of-emphasis-directs-attention.md) — the general claim this finding bears on, with the studies behind it
 
 - [Clear Structure Improves Learning](clear-structure-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 -

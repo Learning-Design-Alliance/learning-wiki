@@ -57,7 +57,10 @@ Moderation analysis within the meta-analysis of 56 investigations found that "le
 <!-- synthesis:end -->
 
 ## Discussion
+
 Problems in the article itself, found on checking this page against it: abstract only
+
+An earlier narrative review (Spanjers et al., 2010) describes two experiments in which learners with less prior knowledge gained more from segmenting, the opposite direction, but on pretest to posttest gain and learning efficiency, not retention; see [Segmenting benefits shrink with expertise](segmentation-benefits-shrink-with-expertise.md). The meta-analysis may include those experiments. No independent test of the interaction could be read in full, so the question stays open here.
 
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it
@@ -73,3 +76,4 @@ Problems in the article itself, found on checking this page against it: abstract
 - [Prior knowledge may moderate EMME effectiveness, but support for novices benefiting more is inconsistent across studies](emme-prior-knowledge-moderation-inconsistent.md) — related
 - [Feedback benefits are stronger for children with low prior knowledge, resembling an expertise-reversal effect](feedback-stronger-for-low-prior-knowledge-children.md) — related
 - [Instructional approach interacts with prior knowledge for lasting learning, with benefits concentrated among stronger students](aptitude-treatment-interaction-prior-knowledge-lasting-learning.md) — related
+- [Design principle effects are larger in system-paced and in complex media, and learner prior knowledge was not a significant moderator (p = 0.14)](design-principle-effects-moderated-by-pacing-and-complexity.md) — broader: across multimedia design principles, prior knowledge was not a significant moderator

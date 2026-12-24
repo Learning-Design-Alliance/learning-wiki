@@ -1,10 +1,10 @@
 ---
 type: claim
-title: Mastery Learning Improves Outcomes
+title: "Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests"
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: mastery-learning-improves-outcomes
 evidence_strength: pending
 newest_evidence: 1990
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# Mastery Learning Improves Outcomes
+# Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i2` medium · n=108 studies
@@ -31,6 +31,9 @@ When learners must demonstrate mastery of each unit before advancing, achievemen
 ## Subclaims
 
 `q4 i2` A meta-analysis of 108 controlled evaluations found mastery learning programs had positive effects on examination performance in college, high-school and upper-elementary settings, apparently stronger for the weaker students in a class (mean effect 0.52 SD across the 103 studies that measured examination performance). [→ Kulik et al. 1990](#kulik-et-al-1990)
+`q3 i0` In equal-time classroom studies of at least four weeks, group-based mastery learning had a median effect near zero on standardized tests and a small one on experimenter-made tests. [→ Slavin 1987](#slavin-1987)
+`q4 i?` In a randomised trial, an online mastery requirement alone gave no higher exam scores than face-to-face teaching, while mastery plus tailored instructor support did. [→ Fleming et al. 2018](#fleming-et-al-2018)
+`q2 i1` Self-paced mastery students in one physics course scored 0.39 standard deviations higher on a shared final exam than lecture students. [→ Masi et al. 2015](#masi-et-al-2015)
 
 ## Evidence
 
@@ -46,6 +49,36 @@ This meta-analysis pooled 108 controlled evaluations of mastery learning program
 
 <!-- deprecated (2026-10-13, written from the abstract only; replaced after reading the full text): This meta-analysis pooled 108 controlled evaluations of mastery learning programs at the college, high-school and upper-elementary levels. It reports that mastery programs had positive effects on examination performance, that the effects appear stronger for the weaker students in a class and vary with the mastery procedures used, the studies' designs and course content, that mastery programs have positive effects on attitudes toward course content and instruction but may increase student time on instructional tasks, and that self-paced mastery programs often reduce completion rates in college classes. Only the abstract was available for this entry; the full JSTOR text could not be retrieved (returned a bot-challenge page), so no pooled *d* or confidence interval is asserted here — see Discussion's existing note that a numeric effect size is still needed. -->
 
+### Slavin 1987
+
+Slavin, R. E. (1987). Mastery learning reconsidered. *Review of Educational Research, 57*(2), 175-213. [https://doi.org/10.3102/00346543057002175](https://doi.org/10.3102/00346543057002175)
+
+`q3 · best-evidence synthesis of controlled studies lasting at least four weeks` · `i0 · negligible on standardized tests, median ES = +.04` · `n=16 studies emphasised, 7 with standardized tests` · `quant-synthesis · r2`
+
+This review kept only controlled studies of group-based mastery learning in ordinary elementary and secondary classrooms that lasted at least four weeks. In the seven studies that gave both groups equal time and used standardized achievement tests, the median effect was essentially zero (ES = +.04), and none reached statistical significance. On tests made by the experimenters, the median effect at the end of instruction was +.24 in equal-time studies. The author reads this as mastery classes learning the taught objectives better, not learning more overall. Reviews the same research literature as Kulik et al. 1990. Slavin reports that only four of the 19 pre-college studies cited by Kulik et al. (1986), the forerunner of the 1990 meta-analysis, met his rules, so some primary studies are shared. (Read in the version hosted by ERIC, ED294891.)
+
+> "Table 1 clearly indicates that the effects of mastery learning on standardized achievement measure are extremely small, at best. The median effect size across all seven studies is essentially zero (ES= + .04)."
+
+### Fleming et al. 2018
+
+Fleming, R., Pedrick, L. E., Stoiber, L., Kienzler, S., Fleming, R. R., & Reddy, D. M. (2018). Increasing undergraduate success: A randomized controlled trial of U-Pace instruction. *Online Learning, 22*(3). [https://doi.org/10.24059/olj.v22i3.1317](https://doi.org/10.24059/olj.v22i3.1317)
+
+`q4 · randomised experiment, students assigned to four conditions` · `i? · no effect size reported` · `n=914 undergraduates` · `causal · r3`
+
+Undergraduates in introductory psychology were randomly assigned to online self-paced units with a 90% mastery requirement, the same with weekly tailored support from the instructor (U-Pace), the support without the mastery requirement, or face-to-face teaching. On a proctored cumulative exam that did not count toward grades, U-Pace students scored highest (mean 66.92). Students who had the mastery requirement alone (59.2) did not differ from face-to-face students (58.38). The mastery requirement helped on this exam only when joined with the instructor support.
+
+> "Scheffe tests revealed that the cumulative exam scores of the concept mastery, amplified assistance, and face-to-face students did not differ (all p values > .05)."
+
+### Masi et al. 2015
+
+Masi, B., Watson, D., Bodek, A., Khaitan, D. A., & Garcell, E. (2015). Comparison of mastery learning and traditional lecture-exam models in a large enrollment physics course. *2015 ASEE Annual Conference and Exposition Proceedings*, 26.380.1-26.380.23. [https://doi.org/10.18260/p.23719](https://doi.org/10.18260/p.23719)
+
+`q2 · quasi-experiment, students chose their section` · `i1 · small effect, 0.39 SD on the final exam` · `n=311 undergraduates` · `causal · r2`
+
+Engineering and science undergraduates took first-semester mechanics either as a self-paced mastery course (17 unit tests, 90% needed to pass each) or as a lecture, recitation and exam course. The groups did not differ on five entry measures. On the same written final exam the mastery group averaged 67.4 and the lecture group 60.6, a difference the authors print as 0.39 standard deviations. Students chose their section, and the mastery section used more teaching assistants, so the format is not the only possible cause. The printed means, standard deviations and p value fit each other; the printed t value (2.179) does not.
+
+> "Final exam results showed that the MSP group mean score was higher (Mean = 67.4, SD=15.7, N=151) than that for the LRE group (Mean = 60.6, SD=17.5, N=160) (t(309)=2.179, p<0.001)."
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
@@ -53,7 +86,7 @@ This meta-analysis pooled 108 controlled evaluations of mastery learning program
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i2 · medium effect, mean ES = 0.52 SD (SE 0.033) across 103 studies of examination performance; i2 · medium effect, ES = 0.61 SD low-aptitude vs 0.40 SD high-aptitude | this claim; [Mastery learning effects are larger for lower-aptitude students, narrowing the spread of a](mastery-learning-effects-larger-for-lower-aptitude-students.md) (qualifies) |
+| [Kulik et al. 1990](https://doi.org/10.3102/00346543060002265) | q4 · quant-synthesis · r? | i2 · medium effect, mean ES = 0.52 SD (SE 0.033) across 103 studies of examination performance; i2 · medium effect, ES = 0.61 SD low-aptitude vs 0.40 SD high-aptitude | this claim; [Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes](mastery-learning-effects-larger-for-lower-aptitude-students.md) (qualifies) |
 | Guskey 1985 | q3 · quant-synthesis · r2 | i? | [Group-based mastery learning programs yield positive achievement effects in every included](group-mastery-positive-achievement-all-studies.md) (supports) |
 | [Weatherholtz 2024](https://doi.org/10.1007/978-3-031-72315-5_32) | q2 · associational · r2 | i? | [Longitudinal within-student analysis of a mathematics mastery learning platform replicates](mastery-platform-longitudinal-positive-effects.md) (supports) |
 | Bonczar 1983 | q2 · associational · r1 | i? | [At one of the City Colleges of Chicago, mastery learning sections had higher earned credit](mastery-learning-higher-earned-credit-rates.md) (qualifies) |
@@ -76,6 +109,8 @@ This meta-analysis pooled 108 controlled evaluations of mastery learning program
 **Open questions.** Two of the earlier questions are answered by Kulik et al. (1990): group-based programs produced larger effects than self-paced ones ([Mastery learning effects vary with the mastery standard, pacing, test type and the control group's feedback](mastery-learning-effects-vary-with-standard-pacing-and-test-type.md)), and the gains held at follow-up about eight weeks later ([Mastery learning gains persist at follow-up](mastery-learning-gains-persist-at-follow-up.md)). Still open in the wiki: evidence after 1990, effects on standardized tests specifically, and how the self-paced completion cost ([Self-paced mastery programs reduce college course completion](self-paced-mastery-programs-reduce-college-course-completion.md)) plays out in online and adaptive courses.
 <!-- deprecated (2026-10-13, answered by the full text of Kulik et al. 1990): **Open questions.** One meta-analysis is recorded (Kulik et al. 1990, 108 studies). Still open: effect sizes for group-based versus individually paced variants, and how durable the gains are. -->
 <!-- deprecated (2026-09-30, stale once evidence was recorded): **Open questions.** Evidence entries are still needed here to establish effect sizes, compare group-based versus individually paced variants, and test durability of gains over time. This page should not be treated as evidentially supported until those entries are added. -->
+
+The studies agree that mastery students usually do better on exams written for the course. They disagree on how far that goes. Slavin (1987), who dropped studies shorter than four weeks, found almost no effect on standardized tests, and Fleming et al. (2018) found no exam advantage for an online mastery requirement unless the instructor also gave tailored support. Kulik et al. (1990) included shorter studies and mostly college self-paced courses, so the two reviews answer partly different questions. Other studies on this question were found but could not be read in full, so they are not weighed here: Cook et al. (2013); Kault (2026).
 
 ## Related Claims
 
@@ -110,3 +145,8 @@ This meta-analysis pooled 108 controlled evaluations of mastery learning program
 - [Mastery learning shows an effect size of ES = 0.58, with effects of .94 in elementary, .72 in high school, and .65 in college](mastery-learning-effect-size-levels.md) — related
 - [Active learning benefits college humanities and social science students, with larger effects in smaller classes (≤20 students) and upper-level courses](active-learning-humanities-kozamitis-moderators.md) — related
 - [In adapting instruction and time to individual learners, the correlation between aptitude and achievement should approach zero](aptitude-achievement-correlation-approaches-zero.md) — related
+- [No mastery-versus-traditional difference was seen in the end-of-semester Newton's laws trial (trial three)](no-difference-newtons-laws-trial.md) — a null result for mastery-style homework in college physics
+- [No mastery-versus-traditional difference was seen in the calculus-based friction trial (trial two)](no-difference-calculus-friction-trial.md) — a null result for mastery-style homework in college physics
+- [Mastery-style homework outperformed traditional-style homework on 9 of 12 post-test questions in the first clinical trial, significantly on 3](mastery-homework-outperformed-trial-one.md) — mastery-style homework, positive on some questions
+- [Mastery learning instruction produced significantly higher post-test achievement in quantitative chemistry than conventional teaching among Senior Secondary 2 students](mastery-learning-higher-quantitative-chemistry-posttest.md) — a single quasi-experiment, positive
+- [Mathematics Mastery showed a similar small non-significant effect for FSM-eligible pupils (+0.07)](maths-mastery-secondary-fsm-subgroup-effect.md) — a school programme with a mastery element, small non-significant effect

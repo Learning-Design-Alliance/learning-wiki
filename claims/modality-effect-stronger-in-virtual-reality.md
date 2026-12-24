@@ -5,8 +5,8 @@ description: "In one meta-analysis, modality-effect studies using virtual realit
 id: modality-effect-stronger-in-virtual-reality
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-13
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2005
 source_checked: 2026-10-18
@@ -31,6 +31,8 @@ sources:
 
 ## Subclaims
 `q3 i3` Larger effects were found in studies using virtual reality head-mounted displays than computer screens or audio-tapes, suggesting the modality effect may be particularly strong in virtual reality media. [→ Ginns 2005](#ginns-2005)
+`q3 i3` In a self-paced headset lesson, printed text led to higher recall than narration, the reverse of the modality effect. [→ Albus & Seufert 2023](#albus-seufert-2023)
+`q3 i?` In an augmented-reality headset, narrated instructions had no clearly reliable advantage over printed ones for a folding skill. [→ Candido et al. 2026](#candido-et-al-2026)
 
 ## Evidence
 
@@ -44,7 +46,29 @@ Pairwise moderator comparisons of presentation modality (audio-tape, computer sc
 
 > "Larger effects were found in studies using virtual reality head mounted displays compared to studies using computer screens, z contrast = 3.43, p < 0.01; and larger effects were found in studies using head mounted displays compared to studies using audio-tapes, zcontrast = 2.81, p < 0.01."
 
+### Albus & Seufert 2023
+
+Albus, P., & Seufert, T. (2023). The modality effect reverses in a virtual reality learning environment and influences cognitive load. *Instructional Science, 51*(4), 545–570. [https://doi.org/10.1007/s11251-022-09611-7](https://doi.org/10.1007/s11251-022-09611-7)
+
+`q3 · randomised experiment` · `i3 · large effect in the opposite direction for recall, partial η2 = 0.14` · `n=61 adults, 55 of them students` · `causal · r2`
+
+German-speaking adults, most of them students, were randomly assigned to a lesson on HIV in an immersive headset, with explanations as printed text (n = 31) or as narration (n = 30). Learners moved on when ready but could not go back. The printed-text group scored higher on recall (F(1,58) = 9.60, p = .002, partial η2 = 0.14), the reverse of the usual modality effect. Comprehension and transfer also favoured printed text. The study used only a headset, so it does not compare headsets with screens.
+
+> "the visual-only condition scored significantly higher than the audio-visual condition on recall (H1: F(1,58) = 9.60, p = .002, ηp 2 = 0.14)"
+
+### Candido et al. 2026
+
+Candido, V., Lam, F., Petko, D., & Cattaneo, A. (2026). No news is good news: Testing modality and redundancy in immersive augmented reality. *Journal of Computer Assisted Learning, 42*(1), e70185. [https://doi.org/10.1002/jcal.70185](https://doi.org/10.1002/jcal.70185)
+
+`q3 · randomised experiment` · `i? · no effect size reported` · `n=104 male vocational students in Switzerland` · `causal · r2`
+
+Male vocational students learned to fold a T-shirt through an augmented-reality headset, with step instructions as narration, printed text, or both (104 students, randomly assigned). The share who folded the shirt correctly from memory was 74.3% with narration, 70.6% with printed text and 85.6% with both. The combined path from hearing the instructions to folding success was small and not reliable on a two-sided test (β = 0.118, p = 0.076). The study used augmented reality, not virtual reality, and had no screen comparison.
+
+> "the indirect path Condition Modality → Folding success suggests that the experimental condition alone, without considering the ICL, could have a one- sided significant impact on participants' folding success."
+
 ## Discussion
+
+The meta-analysis compared effect sizes across studies published by 2005. Two later headset experiments do not show a large advantage for narration: one found the reverse with self-paced printed text in virtual reality (Albus & Seufert 2023), and one found a small advantage that was not reliable on a two-sided test in augmented reality (Candido et al. 2026). Neither compared a headset with a screen, so they do not test the difference between media directly. Self-pacing may explain part of the change.
 
 ## Related Claims
 

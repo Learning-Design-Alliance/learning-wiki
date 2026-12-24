@@ -39,7 +39,7 @@ The study's learning material is an expository illustrated text on mitosis distr
 ### Claims
 
 - [Multimedia Principle Improves Learning](../claims/multimedia-principle-improves-learning.md) [+M]
-- [In one 37-student classroom experiment, learning scores differ across media combinations in the direction Dual Coding Theory predicts](../claims/media-combinations-affect-recall-and-retention.md) [+W]
+- [Learners score higher when words come with pictures than with words alone, as Dual Coding Theory predicts, though one experiment found no gain for older adults](../claims/media-combinations-affect-recall-and-retention.md) [+W]
 
 ## Patterns Used
 - [Multimedia Learning](../patterns/multimedia-learning.md): presenting the mitosis explanation as complementary text and picture on each of 11 pages, with placement (text left, picture right), segmentation and enforced pacing (≥50 s per page) so learners process both channels to build one mental model
